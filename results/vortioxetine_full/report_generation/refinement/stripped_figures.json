@@ -1,0 +1,31 @@
+{
+ "why": "단계별 그림의 내부 번호가 보고서 번호와 달라 생기는 혼란을 없앴다. 번호만 지우고 설명과 자료는 그대로 두었다.",
+ "originals_untouched": true,
+ "figures": [
+  {
+   "source": "results/vortioxetine_full/route_analysis/figures/fig06_reaction_class_distribution.png",
+   "output": "results/vortioxetine_full/report_generation/refinement/figures/rpt_reaction_class_distribution.png",
+   "title_band_px": 62,
+   "new_title": [
+    "반응 유형 분포"
+   ],
+   "size": [
+    1181,
+    778
+   ]
+  },
+  {
+   "source": "results/vortioxetine_full/literature_validation/figures/p5_fig03_three_values.png",
+   "output": "results/vortioxetine_full/report_generation/refinement/figures/rpt_three_values.png",
+   "title_band_px": 76,
+   "new_title": [
+    "모델 원시 출력과 문헌 실험 수율은 다른 값이다",
+    "② 검증을 통과한 AI 수율(accepted_yield_percent)은 5종 모두 null 이라 막대가 없다"
+   ],
+   "size": [
+    1423,
+    809
+   ]
+  }
+ ]
+}

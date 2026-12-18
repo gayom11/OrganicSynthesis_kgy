@@ -1,0 +1,36 @@
+{
+ "generated_at": "2026-12-18T08:06:11Z",
+ "why": "기존 그림에 반응 ID 가 없어 보고서의 표와 맞춰 볼 수 없었다. 반응 ID 표시만 더해 다시 그렸다.",
+ "source": "route_analysis/selected_routes.json",
+ "originals_untouched": "route_analysis/figures/ 는 그대로다",
+ "renderer": "RDKit. 이미지 생성형 AI 를 쓰지 않았다. 결합 강조는 원자 매핑으로 확인된 반응 중심에만 적용했다.",
+ "figures": [
+  {
+   "stem": "fig14_primary_route",
+   "file": "fig14_primary_route.png",
+   "route_id": "R004",
+   "reaction_ids": [
+    "X004"
+   ]
+  },
+  {
+   "stem": "fig15_alternative_route",
+   "file": "fig15_alternative_route.png",
+   "route_id": "R017",
+   "reaction_ids": [
+    "X020",
+    "X019"
+   ]
+  },
+  {
+   "stem": "fig16_research_route",
+   "file": "fig16_research_route.png",
+   "route_id": "R005",
+   "reaction_ids": [
+    "X006",
+    "X005"
+   ]
+  }
+ ],
+ "unparsed_smiles": []
+}

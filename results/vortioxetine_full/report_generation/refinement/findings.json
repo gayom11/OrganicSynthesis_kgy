@@ -1,0 +1,117 @@
+{
+ "generated_at": "2026-12-18T08:16:39Z",
+ "what_this_is": "보고서 보완을 위해 기존 결과와 본문을 대조해 찾은 것. 새 계산은 하지 않았다. 각 항목에 증상·원인·근거 파일을 적었다.",
+ "findings": [
+  {
+   "id": "RF-01",
+   "spec": "§5.1",
+   "severity": "높음",
+   "symptom": "본문이 '모델 10종과 계산·시각화 프로그램 2종' 이라고 적었다. 더하면 12종이 된다.",
+   "truth": "model_execution_manifest.json 의 항목은 모두 10개다. 모델 7종(AiZynthFinder, SynthEx, ASKCOS, Parrot, Yield-BERT, DRFP, ReactionT5v2-yield)과 프로그램 3종(MOPAC, EPI Suite, Discovery Studio Visualizer)이다.",
+   "also_wrong": "표 1 설명의 '모델·프로그램 10종(및 Discovery Studio Visualizer)' 도 10 + 1 로 읽혀 11종이 된다. DSV 는 그 10종 안에 이미 들어 있다.",
+   "source": "integrated_analysis/model_execution_manifest.json"
+  },
+  {
+   "id": "RF-02",
+   "spec": "§5.2",
+   "severity": "높음",
+   "symptom": "795 를 '탐색한 경로' 로 적었다.",
+   "truth": "원시 출력의 필드 이름은 `leaf_node_count` 로, MCTS 탐색에서 생긴 **말단 노드 수**다. 경로 수가 아니다. 재고에서 해결된 말단 노드가 359, 모델이 모은 경로가 359, 내보낸 경로가 359, 분석에 쓴 고유 경로가 359 다.",
+   "source": "raw/aizynth_summary.json, route_analysis/phase2_summary.json"
+  },
+  {
+   "id": "RF-03",
+   "spec": "§5.3",
+   "severity": "중간",
+   "symptom": "359개 경로가 export 상한에 걸린 결과인지 본문이 밝히지 않았다.",
+   "truth": "전체 실행의 원시 출력에서 `export_truncated` 가 false 다. 359개는 잘린 수가 아니다. 초기 실행에서 50개로 잘렸던 문제는 Phase 2 확장으로 해소됐다.",
+   "source": "raw/aizynth_summary.json, docs/phase2_extension_summary.md"
+  },
+  {
+   "id": "RF-04",
+   "spec": "§5.4",
+   "severity": "높음",
+   "symptom": "'C-S 결합 형성: 175' 의 단위를 본문이 밝히지 않았다.",
+   "truth": "175 는 **고유 반응 수**다. 분포 합계가 357 로 고유 반응 357종과 같다. 경로 안 출현 횟수로 세면 C-S 결합 형성은 381회이고 전체 합계는 1,201 로 전체 반응 단계 수와 같다.",
+   "note": "그림(반응 유형 분포)은 두 단위를 이미 나란히 보여 준다.",
+   "source": "route_analysis/phase2_summary.json, reaction_registry.json"
+  },
+  {
+   "id": "RF-05",
+   "spec": "§5.5",
+   "severity": "중간",
+   "symptom": "조건 후보 5,355개와 판정 73건·284건이 같은 단위처럼 읽힌다.",
+   "truth": "5,355 는 **후보 단위**(반응 357종 × 후보 15개), 73·284 는 **반응 단위** 판정 수다. 더하거나 비교할 수 없다.",
+   "source": "condition_prediction/predictions/condition_predictions.json, analysis/chemical_plausibility_review.json"
+  },
+  {
+   "id": "RF-06",
+   "spec": "§5.6",
+   "severity": "중간",
+   "symptom": "문헌 예시 18건의 내역이 14 + 3 으로만 적혀 합이 17 이다.",
+   "truth": "18 = verbatim 14 + summary_only 3 + verbatim_but_not_an_example 1(L08-DESC) 이다. 요약 파일의 examples_verbatim 과 examples_summary_only 만 더하면 세 번째 범주가 빠진다.",
+   "source": "literature_validation/evidence/literature_evidence.json"
+  },
+  {
+   "id": "RF-07",
+   "spec": "§5.7 / §4.4",
+   "severity": "치명",
+   "symptom": "Buchwald-Hartwig 평가의 R² 0.72 가 다른 독립 평가와 나란히 적혀 있다.",
+   "truth": "그 평가셋은 참조 키 15개가 **모두** 학습 분할과 겹쳤고 겹친 행이 4,312개다. 독립 평가 성능으로 읽으면 안 된다. 실제 독립 평가는 ORD 쪽이며 R² 0.31~0.36, MAE 약 17%p 이고, 피페라진 고리 형성(n=19)은 R² 가 음수(-0.174)다.",
+   "source": "yield_prediction/analysis/dataset_audit.json"
+  },
+  {
+   "id": "RF-08",
+   "spec": "§4.2 / §5.9 / §5.11",
+   "severity": "치명",
+   "symptom": "그림 3 의 설명은 'R004 와 R017 의 2D 구조' 인데 실제 이미지에는 화학 구조가 하나도 없다. 세 경로의 수치를 적은 글상자 세 개다. 설명과 그림이 맞지 않는다.",
+   "truth": "실제 2D 구조 그림은 이미 있었다. route_analysis/figures/fig14~16 이 출발물질·생성물·반응 방향·반응명·결합 강조까지 담고 있다. 보고서가 그 대신 전략 비교 글상자(fig17)를 썼다.",
+   "fix": "fig14(R004)·fig15(R017)를 반응 ID 표시를 더해 다시 그려 그림 3·4 로 쓰고, 글상자에 있던 수치는 경로 비교표로 옮긴다.",
+   "source": "route_analysis/figures/fig17_representative_route_comparison.png"
+  },
+  {
+   "id": "RF-09",
+   "spec": "§5.9",
+   "severity": "중간",
+   "symptom": "그림 안에 박힌 번호가 보고서 번호와 다르다. 본문이 '그림 2' 라 부르는 그림의 머리에 'Figure 6', '그림 5' 라 부르는 그림의 머리에 '그림 3' 이라고 적혀 있다.",
+   "cause": "단계별 생성기가 그 단계 기준 번호를 제목에 박는다.",
+   "fix": "보고서에 싣는 그림의 제목에서 번호만 지웠다. 자료는 그대로다.",
+   "source": "make_route_figures.py 의 set_title, literature_validation/figures/p5_fig03_three_values.png"
+  },
+  {
+   "id": "RF-10",
+   "spec": "§5.12",
+   "severity": "높음",
+   "symptom": "12절에 '새 물질에 이 Skill 을 적용할 때는 입력 검증(validate)까지 확인할 수 있다. 전체 실행(full)은 아직 하지 않은 상태로 둘 수 있다' 가 남아 있다. Phase 14 이전의 서술이다.",
+   "truth": "Phase 14 에서 아세트아미노펜으로 전체 실행을 끝까지 했다. 범용 코드 결함 20건을 고쳤고 회귀 시험 561개가 통과했으며 별도 검증 보고서 8쪽을 냈다. 판정은 CONDITIONAL GO 다. Phase 15 에서 GitHub 에 올렸다.",
+   "source": "results/reproducibility_validation/acetaminophen/validation/phase14_summary.json, phase15_summary.json"
+  },
+  {
+   "id": "RF-11",
+   "spec": "§4.3",
+   "severity": "높음",
+   "symptom": "구체적인 촉매·용매·시약이 본문에 거의 없다. 후보 개수와 검토 통계만 있다.",
+   "truth": "Parrot 의 실제 출력이 반응마다 후보 15개씩 있다. 대표·대안·연구용 경로의 다섯 반응(X004, X020, X019, X006, X005)에 대해 1순위 후보를 표로 뽑았다.",
+   "important": "ASKCOS 는 이 다섯 반응 어느 것에도 조건을 예측하지 않았다. 실제로 응답을 받은 것은 X009 뿐이다. Parrot 은 온도를 예측하지 않으므로 온도는 전부 미제공이다.",
+   "source": "condition_prediction/predictions/condition_predictions.json, raw/askcos_raw.json"
+  },
+  {
+   "id": "RF-12",
+   "spec": "§4.5",
+   "severity": "높음",
+   "symptom": "핵심 발견이 본문에서 또렷하지 않다.",
+   "truth": "AI 종합 평가 1위는 R004(반응 X004)인데, 원문으로 확인한 실험 수율이 있는 반응은 X019 이고 이는 대안 경로 R017 의 2단계다. X004 는 Level A·B 일치 사례가 없다. 곧 **AI 가 가장 높게 매긴 경로와 문헌 근거가 가장 강한 반응이 서로 다른 경로에 있다.**",
+   "source": "literature_validation/phase5_summary.json, route_analysis/selected_routes.json"
+  }
+ ],
+ "not_errors": [
+  {
+   "what": "표·그림 참조",
+   "checked": "본문이 가리키는 표 1·4 와 그림 1~9 가 모두 실제로 삽입돼 있고 등장 순서도 번호 순이다. 없는 참조 0건."
+  },
+  {
+   "what": "경로 순위·수율 판정·문헌 등급",
+   "checked": "이번 작업에서 바꾸지 않았다. R004 1위, 채택 수율 0건, Level A 는 X019 그대로다."
+  }
+ ]
+}

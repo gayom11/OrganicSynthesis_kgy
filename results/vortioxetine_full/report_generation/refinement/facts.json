@@ -1,0 +1,300 @@
+{
+ "source_note": "모든 값은 아래 출처 파일에서 그대로 읽었다. 새로 계산하지 않았다.",
+ "routes": {
+  "mcts_routes_explored": 795,
+  "mcts_solved_routes": 359,
+  "routes_exported_by_model": 359,
+  "unique_reaction_count": 357,
+  "total_step_count": 1201,
+  "strategy_cluster_count": 59,
+  "reaction_class_distribution_unit": "반응 유형 분포의 값은 **고유 반응 수**다. 합계가 357 으로 고유 반응 357종과 같다. 예를 들어 'C-S 결합 형성 175' 는 고유 반응 175종이라는 뜻이지 175번 나왔다는 뜻이 아니다. 경로 안 출현 횟수로 세면 C-S 결합 형성은 381회이고 전체 합계는 1201 로 전체 반응 단계 수와 같다.",
+  "reaction_class_distribution": {
+   "C-S 결합 형성": 175,
+   "C-N 결합 형성": 78,
+   "작용기 변환": 45,
+   "기타 반응": 38,
+   "고리 형성 (C-N 2개)": 20,
+   "C-O 결합 형성": 1
+  },
+  "reaction_class_occurrence_total": 1201,
+  "leaf_node_vs_route": "795 는 원시 출력의 `leaf_node_count`, 곧 MCTS 탐색에서 생긴 **말단 노드 수**다. 합성 경로 수가 아니다. 재고에서 해결된 말단 노드는 359 개이고, 모델이 모은 경로와 파일로 내보낸 경로가 각각 359 개이며, 분석에 쓴 고유 경로가 359 개다. '탐색한 경로 795' 라고 쓰면 두 단위를 섞는 것이다.",
+  "export_truncated": false,
+  "export_note": "전체 실행의 원시 출력에서 `export_truncated` 가 False 다. 곧 최종 359 개 경로는 export 상한에 잘린 결과가 아니다. 초기 실행에서 50개로 잘렸던 문제는 Phase 2 확장으로 해소됐다(docs/phase2_extension_summary.md).",
+  "source": "route_analysis/phase2_summary.json, raw/aizynth_summary.json"
+ },
+ "conditions": {
+  "total_condition_candidates": 5355,
+  "reactions_with_prediction": 357,
+  "status_counts": {
+   "predicted": 355,
+   "reused": 2
+  },
+  "review_verdict_counts": {
+   "not_contradicted": 73,
+   "requires_review": 284
+  },
+  "unit_note": "조건 후보 5355개는 **후보 단위**이고, 검토 판정 {\"not_contradicted\": 73, \"requires_review\": 284} 는 **반응 단위**다. 두 수를 더하거나 비교하지 않는다.",
+  "askcos_actually_predicted": [
+   "X009"
+  ],
+  "askcos_detail": [
+   {
+    "unique_reaction_id": "U2",
+    "smiles": "Sc1ccccc1Br.Cc1ccc(I)c(C)c1>>Cc1ccc(Sc2ccccc2Br)c(C)c1",
+    "registry_reaction_id": null,
+    "n_conditions": 3
+   },
+   {
+    "unique_reaction_id": "U1",
+    "smiles": "C1CNCCN1.Cc1ccc(Sc2ccccc2Br)c(C)c1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+    "registry_reaction_id": "X009",
+    "n_conditions": 3
+   }
+  ],
+  "askcos_note": "ASKCOS 는 대표·대안·연구용 경로의 반응 어느 것에도 조건을 예측하지 않았다. 실제로 응답을 받은 것은 위 목록뿐이다.",
+  "parrot_temperature": "Parrot 은 온도를 예측하지 않는다. 모든 후보의 temperature_status 가 not_predicted_by_model 이다.",
+  "source": "condition_prediction/predictions/condition_predictions.json, analysis/chemical_plausibility_review.json, raw/askcos_raw.json"
+ },
+ "yield": {
+  "models_evaluated": 6,
+  "models_with_real_inference": 2,
+  "total_model_calls": 5910,
+  "target_reactions": 357,
+  "prediction_rows": 714,
+  "row_identity": "714행 = 반응 357종 × 모델 2종",
+  "applicability_status_counts": {
+   "uncertain": 40,
+   "not_applicable": 674
+  },
+  "accepted_yield_count": 0,
+  "routes_with_any_accepted_yield": 0,
+  "independent_performance": {
+   "ord_test_general": {
+    "n": 1000,
+    "r2": 0.329849,
+    "mae_percentage_points": 17.8061
+   },
+   "ord_test_aryl_cs": {
+    "n": 1172,
+    "r2": 0.362929,
+    "mae_percentage_points": 16.766
+   },
+   "ord_test_n_aryl_pz": {
+    "n": 946,
+    "r2": 0.305303,
+    "mae_percentage_points": 17.5562
+   },
+   "ord_test_pz_ring": {
+    "n": 19,
+    "r2": -0.174339,
+    "mae_percentage_points": 23.0121
+   },
+   "bh_test1_heldout": {
+    "n": 898,
+    "r2": 0.722453,
+    "mae_percentage_points": 10.8187
+   },
+   "bh_random400": {
+    "n": 400,
+    "r2": 0.720188,
+    "mae_percentage_points": 10.5901
+   }
+  },
+  "bh_overlap": {
+   "reference_keys": 15,
+   "matched_keys": 15,
+   "matched_rows": 4312,
+   "note": "Buchwald-Hartwig 평가셋이 학습 분할과 겹치는지 확인한 결과다. 겹친다면 그 평가를 독립 검증이라 부를 수 없다."
+  },
+  "bh_note": "Buchwald–Hartwig 평가셋은 참조 키 15개가 모두 학습 분할과 겹쳤고 겹친 행이 4312개다. 그 R² 를 독립 평가 성능으로 읽으면 안 된다.",
+  "source": "yield_prediction/phase4_summary.json, analysis/dataset_audit.json"
+ },
+ "literature": {
+  "sources_investigated": 11,
+  "patents": 9,
+  "articles": 2,
+  "independent_patent_families": 9,
+  "identifiers_verified_existing": 11,
+  "fabricated_identifiers": 0,
+  "literature_examples": 18,
+  "evidence_grade_counts": {
+   "verbatim": 14,
+   "verbatim_but_not_an_example": 1,
+   "summary_only": 3
+  },
+  "grade_note": "문헌 예시 18건은 verbatim 14 + summary_only 3 + verbatim_but_not_an_example 1 다. 요약 문서의 examples_verbatim 과 examples_summary_only 만 더하면 17 가 되어 전체와 맞지 않는다. 세 번째 범주를 빠뜨리지 않아야 한다.",
+  "match_level_counts": {
+   "C": 84,
+   "B": 4,
+   "A": 2
+  },
+  "level_a_reactions": [
+   "X019"
+  ],
+  "level_b_reactions": [
+   "X020"
+  ],
+  "no_ab_match_reactions": [
+   "X004",
+   "X005",
+   "X006"
+  ],
+  "experimental_yield_detail": [
+   {
+    "reaction_id": "X019",
+    "yields": [
+     {
+      "example_id": "L07-CB",
+      "value_percent": 50.0,
+      "yield_definition": "isolated",
+      "isolated_form": "4-chlorobenzoate salt",
+      "yield_basis": "4-클로로벤조산염 기준",
+      "patent": "US9920021B2",
+      "locator": "보티옥세틴 4-클로로벤조에이트 제조 절차 (명세서 본문)"
+     }
+    ]
+   }
+  ],
+  "access_failed": 2,
+  "source": "literature_validation/phase5_summary.json"
+ },
+ "key_finding": "AI 종합 평가 1위는 R004 이고 그 반응은 X004 다. 그런데 원문으로 확인한 실험 수율이 있는 반응은 X019 이고, 이는 대안 경로 R017 의 2단계다. 즉 **AI 가 가장 높게 매긴 경로와 문헌 근거가 가장 강한 반응이 서로 다른 경로에 있다.** X004 는 Level A·B 일치 사례를 찾지 못했다.",
+ "condition_candidate_rule": "조건표에는 모델이 매긴 순위 1위 후보만 실었다. 모든 후보를 나열하지 않았다. 순위는 Parrot 의 model_score 순서이며, 실험으로 검증된 최적 조건이라는 뜻이 아니다.",
+ "route_rows": [
+  {
+   "route_id": "R004",
+   "role": "대표",
+   "forward_step": 1,
+   "reaction_id": "X004",
+   "reaction_class": "C-S 결합 형성",
+   "named_reaction_candidate": "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)",
+   "condition_model": "Parrot",
+   "candidate_count": 15,
+   "top_rank_components": {
+    "catalyst1": null,
+    "solvent1": "CN1CCCC1=O",
+    "solvent2": null,
+    "reagent1": "Cl",
+    "reagent2": null
+   },
+   "top_rank_model_score": -1.7756,
+   "temperature_status": "not_predicted_by_model",
+   "askcos_predicted": false,
+   "plausibility_verdict": "requires_review",
+   "plausibility_meaning": "추가 검토가 필요한 항목이 있다.",
+   "high_severity_findings": 2,
+   "accepted_ai_yield": null,
+   "literature_yield": null
+  },
+  {
+   "route_id": "R017",
+   "role": "대안",
+   "forward_step": 1,
+   "reaction_id": "X020",
+   "reaction_class": "C-S 결합 형성",
+   "named_reaction_candidate": "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)",
+   "condition_model": "Parrot",
+   "candidate_count": 15,
+   "top_rank_components": {
+    "catalyst1": "I[Cu]I",
+    "solvent1": "CN(C)C=O",
+    "solvent2": null,
+    "reagent1": "O=C([O-])[O-].[K+].[K+]",
+    "reagent2": null
+   },
+   "top_rank_model_score": -2.2487,
+   "temperature_status": "not_predicted_by_model",
+   "askcos_predicted": false,
+   "plausibility_verdict": "not_contradicted",
+   "plausibility_meaning": "구조·일반 화학 규칙과 모순되는 점을 찾지 못했다. 실험적으로 타당하다는 뜻이 아니다.",
+   "high_severity_findings": 0,
+   "accepted_ai_yield": null,
+   "literature_yield": null
+  },
+  {
+   "route_id": "R017",
+   "role": "대안",
+   "forward_step": 2,
+   "reaction_id": "X019",
+   "reaction_class": "고리 형성 (C-N 2개)",
+   "named_reaction_candidate": "이중 N-알킬화에 의한 피페라진 고리 형성",
+   "condition_model": "Parrot",
+   "candidate_count": 15,
+   "top_rank_components": {
+    "catalyst1": null,
+    "solvent1": "Clc1ccccc1",
+    "solvent2": null,
+    "reagent1": "Cl",
+    "reagent2": null
+   },
+   "top_rank_model_score": -0.6831,
+   "temperature_status": "not_predicted_by_model",
+   "askcos_predicted": false,
+   "plausibility_verdict": "requires_review",
+   "plausibility_meaning": "추가 검토가 필요한 항목이 있다.",
+   "high_severity_findings": 0,
+   "accepted_ai_yield": null,
+   "literature_yield": [
+    {
+     "example_id": "L07-CB",
+     "value_percent": 50.0,
+     "yield_definition": "isolated",
+     "isolated_form": "4-chlorobenzoate salt",
+     "yield_basis": "4-클로로벤조산염 기준",
+     "patent": "US9920021B2",
+     "locator": "보티옥세틴 4-클로로벤조에이트 제조 절차 (명세서 본문)"
+    }
+   ]
+  },
+  {
+   "route_id": "R005",
+   "role": "연구용",
+   "forward_step": 1,
+   "reaction_id": "X006",
+   "reaction_class": "고리 형성 (C-N 2개)",
+   "named_reaction_candidate": "이중 N-알킬화에 의한 피페라진 고리 형성",
+   "condition_model": "Parrot",
+   "candidate_count": 15,
+   "top_rank_components": {
+    "catalyst1": null,
+    "solvent1": "CCO",
+    "solvent2": null,
+    "reagent1": "Cl",
+    "reagent2": "O=C([O-])[O-].[K+].[K+]"
+   },
+   "top_rank_model_score": -0.8732,
+   "temperature_status": "not_predicted_by_model",
+   "askcos_predicted": false,
+   "plausibility_verdict": "requires_review",
+   "plausibility_meaning": "추가 검토가 필요한 항목이 있다.",
+   "high_severity_findings": 0,
+   "accepted_ai_yield": null,
+   "literature_yield": null
+  },
+  {
+   "route_id": "R005",
+   "role": "연구용",
+   "forward_step": 2,
+   "reaction_id": "X005",
+   "reaction_class": "C-S 결합 형성",
+   "named_reaction_candidate": "다이아조늄 경유 싸이오에터화 (Sandmeyer 형)",
+   "condition_model": "Parrot",
+   "candidate_count": 15,
+   "top_rank_components": {
+    "catalyst1": null,
+    "solvent1": "ClCCl",
+    "solvent2": null,
+    "reagent1": "[Na+].[OH-]",
+    "reagent2": null
+   },
+   "top_rank_model_score": -2.7886,
+   "temperature_status": "not_predicted_by_model",
+   "askcos_predicted": false,
+   "plausibility_verdict": "requires_review",
+   "plausibility_meaning": "추가 검토가 필요한 항목이 있다.",
+   "high_severity_findings": 1,
+   "accepted_ai_yield": null,
+   "literature_yield": null
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "when": "보고서 보완 작업 시작 전",
+ "generated_at": "2026-12-18T08:04:12Z",
+ "method": "파일별 SHA-256",
+ "report": {
+  "report/vortioxetine_synthesis_report.md": {
+   "sha256": "9d5e38d0f72ddf5d45c92d64e1312b4fb17d16e46a66aa8615634aeffb0b479c",
+   "bytes": 53126
+  },
+  "report/vortioxetine_synthesis_report.docx": {
+   "sha256": "4fc8c81ab6f8b98dda187767a1e8932155075d4c3bf78457299b7a8b7f36374f",
+   "bytes": 1306213
+  },
+  "report/vortioxetine_synthesis_report.pdf": {
+   "sha256": "c6b9648084c0288512dbe1dd8638f47d0900b589aa7d198e3a8c1595687a7abe",
+   "bytes": 1097081
+  }
+ },
+ "guarded_results": {
+  "results/vortioxetine_full/route_analysis/phase2_summary.json": "f2e4e6e5118217e6311ea3e450f49f2aae1a978e6d83cbef111c82de0c927b9a",
+  "results/vortioxetine_full/condition_prediction/phase3_summary.json": "085460e7e664e6088a835afed01c0867d493c92b4d2da68e1d8d2314e5d0aec4",
+  "results/vortioxetine_full/yield_prediction/phase4_summary.json": "840b265612c55a87cc78a71efced5ab398cbde41bbb3eb5bf58a560574b8e198",
+  "results/vortioxetine_full/literature_validation/phase5_summary.json": "bd1b1457dc1e3323b372cc574f22b611f48be0f03f92277da88b1343cc607189",
+  "results/vortioxetine_full/quantum_chemistry/phase7_summary.json": "d26fa8cec6d881153b1963841dabbcb5c1c5ad4de323e51faaeb32c69d5d0a49",
+  "results/vortioxetine_full/physicochemical_properties/phase8_summary.json": "4354b11f1ed6358650460f3387fcd7f83e4e88643e696424681ed9c268135790",
+  "results/vortioxetine_full/structure_visualization/phase9_summary.json": "4524aa49a93520e7c92da13e5ecbcc78cfe29c9a8a157e89166cab13274bd24f",
+  "results/vortioxetine_full/integrated_analysis/integrated_results.json": "473a6222460403ad0c5f4e918ce1c84e6e3b74e32a14a1d177a4c2d3c4dffac2",
+  "results/vortioxetine_full/integrated_analysis/integrated_evidence.json": "231f9a8fc8eeae7cf2758b1356ad8e9211cbe487ad005fe3d115552d3b86bdb2",
+  "skill/synthesis-report/SKILL.md": "1e90a962567ff494ddba0a85ea137cd604a259db5ca519baff4d7a68ab68c783"
+ }
+}

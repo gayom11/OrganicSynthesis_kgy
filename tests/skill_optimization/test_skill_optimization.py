@@ -295,9 +295,9 @@ class ReportReadiness(unittest.TestCase):
         # 적어 둔 서식 값만 되돌린다.
         for now, was in (
                 ("line_spacing = 1.08", "line_spacing = 1.15"),
-                ("normal.paragraph_format.space_after = Pt(3)",
+                ("normal.paragraph_format.space_after = Pt(2)",
                  "normal.paragraph_format.space_after = Pt(5)"),
-                ('Pt(9 if name != "Title" else 0)',
+                ('Pt(7 if name != "Title" else 0)',
                  'Pt(14 if name != "Title" else 0)'),
                 ("st.paragraph_format.space_after = Pt(4)",
                  "st.paragraph_format.space_after = Pt(6)"),
@@ -309,19 +309,62 @@ class ReportReadiness(unittest.TestCase):
             self.assertIn(now, stripped, "사본에 %r 이 없다" % now)
             stripped = stripped.replace(now, was)
 
+        # 글자 크기를 한 곳에서 정하도록 상수로 뺐다. 견줄 때는 원본의
+        # 숫자 표기로 되돌린다.
+        head = stripped.find("# 본문 글자 크기(pt)")
+        tail = stripped.find("def setup(doc):")
+        self.assertNotEqual(head, -1, "사본에 글자 크기 상수가 없다")
+        stripped = stripped[:head] + stripped[tail:]
+        for now, was in (
+                ("normal.font.size = Pt(BODY_PT)",
+                 "normal.font.size = Pt(10)"),
+                ('for name, size, color in (("Title", TITLE_PT, NAVY),\n'
+                 '                              ("Heading 1", H1_PT, TEAL),\n'
+                 '                              ("Heading 2", H2_PT, NAVY)):',
+                 'for name, size, color in (("Title", 20, NAVY),'
+                 ' ("Heading 1", 14, TEAL), ("Heading 2", 11.5, NAVY)):'),
+                ("add_runs(cell.paragraphs[0], h, size=TABLE_HEAD_PT,\n"
+                 "                 bold=True)",
+                 "add_runs(cell.paragraphs[0], h, size=9, bold=True)"),
+                ("add_runs(par, line.strip(), size=TABLE_PT)",
+                 "add_runs(par, line.strip(), size=9)"),
+                ("r.font.size, r.bold = Pt(CAPTION_PT), True",
+                 "r.font.size, r.bold = Pt(9.5), True")):
+            self.assertIn(now, stripped, "사본에 %r 이 없다" % now)
+            stripped = stripped.replace(now, was)
+
         self.assertEqual(stripped, theirs,
                          "서식 값 말고 다른 곳이 바뀌었다. reuse_log 를 "
                          "고치거나 되돌려라.")
 
-    def test_R2c_글자_크기와_위아래_여백은_그대로다(self):
-        """글자를 작게 만들어 쪽수를 줄이지 않았는지 본다."""
+    def test_R2c_본문_글자_크기는_11pt_로_고정이다(self):
+        """글자를 작게 만들어 쪽수를 줄이지 않았는지 본다.
+
+        본문 11pt 는 사용자가 정한 값이다. 쪽수가 넘치면 글자 크기가
+        아니라 본문 내용을 줄인다. 그래서 여기서 값을 못 박는다.
+        """
         mine_path, _ = self._converter_paths()
         mine = io.open(mine_path, encoding="utf-8").read()
-        self.assertIn("normal.font.size = Pt(10)", mine, "본문 글자 크기가 바뀌었다")
+        self.assertIn("BODY_PT = 11.0", mine, "본문 글자 크기가 11pt 가 아니다")
+        self.assertIn("normal.font.size = Pt(BODY_PT)", mine,
+                      "본문이 BODY_PT 를 쓰지 않는다")
         self.assertIn("sec.top_margin = sec.bottom_margin = Cm(1.8)", mine,
                       "위아래 여백이 바뀌었다")
-        for size in ('("Title", 20,', '("Heading 1", 14,', '("Heading 2", 11.5,'):
-            self.assertIn(size, mine, "제목 글자 크기가 바뀌었다: %s" % size)
+
+        import importlib.util
+        spec = importlib.util.spec_from_file_location("_conv", mine_path)
+        m = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(m)
+        self.assertEqual(m.BODY_PT, 11.0)
+        # 표와 설명 글은 본문보다 작고, 제목은 본문보다 커야 한다.
+        for name in ("CAPTION_PT", "TABLE_PT", "TABLE_HEAD_PT"):
+            v = getattr(m, name)
+            self.assertLess(v, m.BODY_PT, "%s 가 본문보다 작지 않다" % name)
+            self.assertGreaterEqual(v, m.BODY_PT - 2.0,
+                                    "%s 가 본문보다 너무 작다" % name)
+        self.assertLess(m.BODY_PT, m.H2_PT, "Heading 2 가 본문보다 작다")
+        self.assertLess(m.H2_PT, m.H1_PT, "Heading 1 이 Heading 2 보다 작다")
+        self.assertLess(m.H1_PT, m.TITLE_PT, "Title 이 Heading 1 보다 작다")
 
     def test_R3_지시문이_본문을_담지_않는다(self):
         r = load(os.path.join(self.d, "report_generation_readiness.json"))

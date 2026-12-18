@@ -38,22 +38,37 @@ def set_font(style_or_run, name=FONT):
         rfonts.set(qn(attr), name)
 
 
+# 본문 글자 크기(pt). **이 값을 분량 맞추려고 줄이지 않는다.**
+# 20쪽을 넘기면 글자 크기가 아니라 본문 내용을 줄인다.
+BODY_PT = 11.0
+# 아래 크기들은 본문 크기에서 끌어온다. 본문보다 제목이 작아지거나
+# 표가 본문만큼 커지는 일이 없도록 한 곳에서 맞춘다.
+CAPTION_PT = BODY_PT - 1.0      # 그림·표 설명
+TABLE_PT = BODY_PT - 1.0        # 표 안 글자
+TABLE_HEAD_PT = BODY_PT - 1.0   # 표 머리글
+H2_PT = BODY_PT + 1.5
+H1_PT = BODY_PT + 3.0
+TITLE_PT = BODY_PT + 9.0
+
+
 def setup(doc):
     sec = doc.sections[0]
     sec.page_width, sec.page_height = Cm(21), Cm(29.7)
     sec.left_margin = sec.right_margin = Cm(2.0)
     sec.top_margin = sec.bottom_margin = Cm(1.8)
     normal = doc.styles["Normal"]
-    normal.font.size = Pt(10)
+    normal.font.size = Pt(BODY_PT)
     set_font(normal)
-    normal.paragraph_format.space_after = Pt(3)
+    normal.paragraph_format.space_after = Pt(2)
     normal.paragraph_format.line_spacing = 1.08
-    for name, size, color in (("Title", 20, NAVY), ("Heading 1", 14, TEAL), ("Heading 2", 11.5, NAVY)):
+    for name, size, color in (("Title", TITLE_PT, NAVY),
+                              ("Heading 1", H1_PT, TEAL),
+                              ("Heading 2", H2_PT, NAVY)):
         st = doc.styles[name]
         st.font.size, st.font.bold = Pt(size), True
         st.font.color.rgb = color
         set_font(st)
-        st.paragraph_format.space_before = Pt(9 if name != "Title" else 0)
+        st.paragraph_format.space_before = Pt(7 if name != "Title" else 0)
         st.paragraph_format.space_after = Pt(4)
         st.paragraph_format.keep_with_next = True
     for name in ("List Bullet", "List Number"):
@@ -135,7 +150,8 @@ def add_table(doc, rows):
     for i, h in enumerate(header):
         cell = table.rows[0].cells[i]
         cell.text = ""
-        add_runs(cell.paragraphs[0], h, size=9, bold=True)
+        add_runs(cell.paragraphs[0], h, size=TABLE_HEAD_PT,
+                 bold=True)
         shade(cell, "D9EBEB")
     for r in body:
         cells = table.add_row().cells
@@ -144,7 +160,7 @@ def add_table(doc, rows):
             lines = v.split("<br>")
             for k, line in enumerate(lines):
                 par = cells[i].paragraphs[0] if k == 0 else cells[i].add_paragraph()
-                add_runs(par, line.strip(), size=9)
+                add_runs(par, line.strip(), size=TABLE_PT)
     widths = column_widths(rows)
     for j, w in enumerate(widths):
         table.columns[j].width = Cm(w)
@@ -189,7 +205,7 @@ def convert(md_path, out_path):
             if re.match(r"^(표|그림) ?\d+[.:]", buf[0].strip()):
                 par.paragraph_format.keep_with_next = buf[0].strip().startswith("표")
                 for r in par.runs:
-                    r.font.size, r.bold = Pt(9.5), True
+                    r.font.size, r.bold = Pt(CAPTION_PT), True
             buf.clear()
 
     while i < len(lines):

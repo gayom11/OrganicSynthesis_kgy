@@ -50,7 +50,12 @@ FORBIDDEN = [("로컬 사용자명", r"KKY"),
              ("소속 대학명", r"덕성여자대학교"),
              ("Google API 키", r"AIza[0-9A-Za-z_\-]{35}"),
              ("sk-/up- 키", r"\b(sk|up)-[A-Za-z0-9]{20,}"),
-             ("사용자 메일", r"intern@aplus-sim\.com")]
+             # 메일 주소는 여기에 적지 않는다. 적어 두면 이 파일 자체가
+             # 주소를 퍼뜨리게 된다. 대신 주소 모양을 찾되, 커밋에 쓰는
+             # noreply 주소만 지나가게 둔다.
+             ("메일 주소",
+              r"\b[A-Za-z0-9._%%+-]+@(?!users\.noreply\.github\.com)"
+              r"[A-Za-z0-9.-]+\.[A-Za-z]{2,}\b")]
 
 
 def sha_bytes(b):

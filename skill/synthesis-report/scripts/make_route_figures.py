@@ -678,8 +678,15 @@ def fig_route_scheme(block, figdir, stem, title, unparsed):
             x += CELL + PLUS
         ax0 = x - PLUS + 6
         arrow(d, ax0, ax0 + GAP - 12, y + CELL // 2)
-        d.text((ax0 - 6, y + CELL // 2 - 48), "%d단계" % s["forward_step"],
+        # 단계 번호와 함께 반응 ID 를 적는다. 보고서의 조건표·수율표·
+        # 문헌표가 모두 반응 ID 로 가리키므로, 그림에서 그 ID 를 찾을 수
+        # 없으면 독자가 표와 그림을 맞춰 볼 수 없다.
+        d.text((ax0 - 6, y + CELL // 2 - 62), "%d단계" % s["forward_step"],
                font=font(17, True), fill=TEAL)
+        rid = s.get("reaction_id")
+        if rid:
+            d.text((ax0 - 6, y + CELL // 2 - 42), rid,
+                   font=font(16, True), fill=NAVY)
         xp = ax0 + GAP
         mapped = MAPPED_BY_STEP.get(s["step_id"])
         mol, hla, hlb = product_with_centers(mapped)
