@@ -17,6 +17,6 @@
 
 표 1. 모델·프로그램 10종의 실행 현황과 유효 결과 확보 여부. 실행 성공은 설치·파일 변환·스크립트 종료를 뜻하며 예측 정확성을 뜻하지 않는다. 유효 결과 확보는 해당 단계에서 쓸 수 있는 값이 확보된 여부다. 어떤 모델도 이 과제에서 실험으로 검증되지 않았다. 전체 주소는 13절에 있다.
 
-사용한 모델의 버전, 체크포인트, 실행 환경은 모델 실행 매니페스트(model_execution_manifest.json)에 기록된다. 실제로 돌린 모델만 표에 적었다. 받아 두기만 한 모델은 실행 완료 목록에 넣지 않는다. ASKCOS Context Recommender는 Phase 1에서 대상 경로 2단계에 대해 조건 후보를 받았다. ASKCOS 결과를 Phase 3의 Parrot 추론으로 대체하지 않았다.
+사용한 모델의 버전, 체크포인트, 실행 환경은 모델 실행 매니페스트에 기록된다. 실제로 돌린 모델만 표에 적었으며, 실행 완료 목록에는 실행이 이루어진 모델만 포함하였다. ASKCOS Context Recommender는 Phase 1에서 대상 경로의 두 반응, 곧 2단계(피페라진 + (2-브로모페닐)(2,4-다이메틸페닐)싸이오페인 → 보티옥세틴, 반응 번호 X009)와 1단계(2-브로모벤젠싸이올 + 4-아이오도-m-자일렌 → 싸이오에터, 반응 번호 X010)에 대해 조건 후보를 요청하였고, 요청한 2건 모두 조건 후보 3건씩을 응답받았으며 실패한 반응은 없었다. 이 두 반응은 이 보고서의 대표 경로 R004, 대안 경로 R017, 연구용 경로 R005에는 포함되지 않는다. ASKCOS 결과를 Phase 3의 Parrot 추론으로 대체하지 않았으며, Phase 3의 357종 중 X009와 X010 두 건은 Phase 1의 Parrot 결과를 재사용하였고 나머지 355종은 새로 추론하였다.
 
-MOPAC은 버전 23.2.6, 방법 PM7, 기체상 조건에서 실행했다. EPI Suite는 US EPA EPI Suite v4.11을 사용했고, 모듈 버전은 MPBPWIN v1.44, KOWWIN v1.69, WSKOWWIN v1.43, WATERNT v1.02다. Discovery Studio Visualizer는 BIOVIA Discovery Studio 2025 Client v25.1.0, DiscoveryScript(Perl) 인터페이스를 썼다. Discovery Studio Visualizer는 구조를 새로 최적화하지 않았고 Phase 7의 MOPAC 좌표를 그대로 읽었다.
+MOPAC은 버전 23.2.6, 방법 PM7, 기체상 조건에서 실행했다. EPI Suite는 US EPA EPI Suite v4.11을 사용했고, 모듈 버전은 MPBPWIN v1.44, KOWWIN v1.69, WSKOWWIN v1.43, WATERNT v1.02다. Discovery Studio Visualizer는 BIOVIA Discovery Studio 2025 Client v25.1.0, DiscoveryScript(Perl) 인터페이스를 썼으며 구조를 새로 최적화하지 않고 Phase 7의 MOPAC 좌표를 그대로 읽었다.

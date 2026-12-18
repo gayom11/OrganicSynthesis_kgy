@@ -328,6 +328,25 @@ class ReportReadiness(unittest.TestCase):
                  "add_runs(cell.paragraphs[0], h, size=9, bold=True)"),
                 ("add_runs(par, line.strip(), size=TABLE_PT)",
                  "add_runs(par, line.strip(), size=9)"),
+                # 표가 쪽을 넘어갈 수 있게 바꿨다. 원본은 머리글을 뺀
+                # 모든 행을 다음 행에 붙여 표 전체를 한 덩어리로 묶는다.
+                ("""        trpr = row._tr.get_or_add_trPr()
+        # 한 행이 쪽 경계에서 반으로 갈리지는 않게 한다.
+        trpr.append(OxmlElement("w:cantSplit"))
+        if ri == 0:
+            # 머리글은 표가 쪽을 넘어갈 때마다 다시 찍는다. 그래야
+            # 둘째 쪽에서도 어느 열이 무엇인지 알 수 있다.
+            trpr.append(OxmlElement("w:tblHeader"))
+""",
+                 """        row._tr.get_or_add_trPr().append(OxmlElement("w:cantSplit"))
+"""),
+                ("""                # 머리글만 다음 행과 붙여 둔다. 예전에는 마지막 행을
+                # 뺀 모든 행에 이것을 걸었는데, 그러면 표 전체가 한
+                # 덩어리가 되어 남은 공간에 못 들어갈 때 통째로 다음
+                # 쪽으로 밀렸다. 그 탓에 앞쪽에 반 쪽 넘게 비는 일이
+                # 생겼다. 머리글이 반복되므로 갈려도 읽을 수 있다.
+                if ri == 0:""",
+                 "                if ri < len(table.rows) - 1:"),
                 ("r.font.size, r.bold = Pt(CAPTION_PT), True",
                  "r.font.size, r.bold = Pt(9.5), True")):
             self.assertIn(now, stripped, "사본에 %r 이 없다" % now)

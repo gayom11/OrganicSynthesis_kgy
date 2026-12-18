@@ -159,8 +159,23 @@ SKILL.md 는 새 물질이 들어올 때마다 읽는 문서다. 길면 안 읽�
 **본문은 Solar Pro4 가 쓴다.** 코딩 에이전트는 본문을 쓰지 않는다.
 표, 그림, 근거 패키지, 작성 지시문, 변환·검증 도구까지 만든다.
 
+- 작성 모델: **Solar Pro4** (`upstage/solar-pro4`), 하네스: **OpenCode**
 - 계획: 13개 절, 19쪽 (상한 20쪽)
 - 작성 지시문: `results/vortioxetine_full/integrated_analysis/solar_pro4_report_prompt.md`
+
+작업은 두 갈래다. 계산과 자료 준비는 위 `run_pipeline.py` 가 하고,
+본문은 OpenCode 에서 Solar Pro4 가 쓴다.
+
+```
+# 본문 작성 — OpenCode 에서 Solar Pro4 가 한다
+opencode run -m upstage/solar-pro4 \
+    "$(cat results/vortioxetine_full/integrated_analysis/solar_pro4_report_prompt.md)"
+```
+
+자세한 실행 순서(키 등록, 모델 확인)는
+`results/vortioxetine_full/report_generation/RUN_IN_OPENCODE.md` 에 있다.
+
+변환과 검증은 다시 코딩 에이전트가 한다.
 
 ```
 python skill/synthesis-report/scripts/md_to_docx.py <보고서.md> <보고서.docx>

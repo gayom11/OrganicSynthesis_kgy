@@ -74,6 +74,33 @@ PHRASES = [
     ("채택된 AI 수율 0건", r"채택(된)?\s*(AI\s*)?수율[^.]{0,20}0건"),
     ("CONDITIONAL GO", r"CONDITIONAL GO"),
     ("아세트아미노펜 검증", r"아세트아미노펜"),
+    # --- Phase 16 에서 바로잡은 사실들 -------------------------------
+    # 이 네 가지는 원시 기록과 어긋났던 서술이다. 다시 틀리면 여기서
+    # 잡는다.
+    ("ASKCOS 조건은 X009 와 X010 두 건",
+     r"X009\s*(와|과|,)\s*X010|X010\s*(와|과|,)\s*X009"),
+    ("ASKCOS 가 다섯 반응에는 없음",
+     r"ASKCOS[^.]{0,80}(다섯|5)\s*반응[^.]{0,30}(않|없)"),
+    ("SynthEx 경로 1건 생성",
+     r"SynthEx[\s\S]{0,400}?(경로[^.]{0,30}1\s*건|1\s*건[^.]{0,30}경로)"),
+    ("SynthEx 503 실패 2건",
+     r"503[\s\S]{0,200}?2\s*건|2\s*건[\s\S]{0,200}?503"),
+    ("X009 는 개별 반응이지 R005 구성 반응이 아님",
+     r"X009[^.]{0,120}(개별|따로|교차 모델)"),
+    ("물성 해석: 상태 추정이 잠정적임",
+     r"(방법|추정)[^.]{0,60}(갈리|벌어지|뒤집|잠정|불확실)"),
+    ("유리 염기와 염 형태 구분", r"유리 염기[\s\S]{0,300}?염\s*(형태|$|의)"),
+    ("Solar Pro4 가 본문을 씀", r"Solar Pro4"),
+    ("OpenCode 하네스", r"OpenCode"),
+]
+
+# 보고서에 남으면 안 되는 서술. Phase 16 에서 고친 것이 되살아나는지 본다.
+FORBIDDEN = [
+    ("ASKCOS 응답이 X009 하나뿐이라는 옛 서술",
+     r"응답을 받은 반응은 X009 하나"),
+    ("SynthEx 가 전략 비교까지만 했다는 옛 서술",
+     r"전략 비교까지만 (수행|했)"),
+    ("X009 를 연구용 경로로 부르는 옛 서술", r"연구용 경로\s*\(?X009"),
 ]
 
 
@@ -118,6 +145,9 @@ def main():
     for label, pat in PHRASES:
         if not re.search(pat, whole, re.S):
             bad.append("서술이 사라졌다: %s" % label)
+    for label, pat in FORBIDDEN:
+        if re.search(pat, whole, re.S):
+            bad.append("고친 옛 서술이 되살아났다: %s" % label)
 
     if bad:
         print("  문제 %d건" % len(bad))
@@ -125,8 +155,9 @@ def main():
             print("    - %s" % b)
         return 1
     if not a.quiet:
-        print("  그림 8장, 자리표 3개, 수치 %d개, 서술 %d개 모두 있다"
-              % (len(NUMBERS), len(PHRASES)))
+        print("  그림 8장, 자리표 3개, 수치 %d개, 서술 %d개 모두 있고 "
+              "되살아난 옛 서술 %d종 없다"
+              % (len(NUMBERS), len(PHRASES), len(FORBIDDEN)))
     return 0
 
 

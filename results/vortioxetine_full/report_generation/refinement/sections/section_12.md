@@ -1,7 +1,15 @@
 ## 12. Skill 및 연구 재현성
 
-이 보고서는 synthesis-report Skill의 지시에 따라 작성되었다. Skill 입력은 물질명 보티옥세틴, SMILES `CC1=CC(=C(C=C1)SC2=CC=CC=C2N3CCNCC3)C`, InChIKey `YQNWZWMKLDQSAC-UHFFFAOYSA-N`이며, 실행 명령은 `python scripts/run_pipeline.py --mode report-only --name vortioxetine --smiles "CC1=CC(=C(C=C1)SC2=CC=CC=C2N3CCNCC3)C" --output-dir results/vortioxetine_full`이다. 실제 실행은 preflight, report-only 등 단계를 거치며 실패 단계도 상태로 기록해 보고서에 반영했고, 재실행은 원본 결과를 바꾸지 않고 이미 있는 결과를 다시 묶는 방식으로 할 수 있다.
+이 보고서의 본문은 OpenCode 하네스 위에서 Solar Pro4(`upstage/solar-pro4`)가 synthesis-report Skill의 지시에 따라 작성하였다. Skill 입력은 물질명 보티옥세틴, SMILES `CC1=CC(=C(C=C1)SC2=CC=CC=C2N3CCNCC3)C`, InChIKey `YQNWZWMKLDQSAC-UHFFFAOYSA-N`이다. 보고서 본문 작성은 Solar Pro4가 맡았고, 계산·자료 추출·표와 그림 생성·작성 지시문 작성·검증·DOCX/PDF 변환은 코딩 에이전트가 수행했으며, 코딩 에이전트는 본문을 쓰지 않았다. 문체와 분량 조정도 코딩 에이전트가 직접 본문을 고치지 않고 Skill과 작성 지시문을 수정해 Solar Pro4가 해당 절을 다시 쓰게 하는 방식으로 이루어졌다.
 
-같은 Skill을 수정하지 않고 아세트아미노펜(C8H9NO2, InChIKey RZVAJINKPMORJF-UHFFFAOYSA-N)에 적용하여 end-to-end로 실행하였다. 그 과정에서 범용 코드 결함 20건을 수정하였고, 회귀 시험 561개가 모두 통과한다. 검증 결과는 별도 보고서 8쪽으로 작성되었으며, 경로는 `results/reproducibility_validation/acetaminophen/report/`이다. 범용성 검증의 판정은 CONDITIONAL GO이며, 조건은 다음 네 가지이다. 그림 두 개의 파일 없음, 이 물질의 문헌 검증 미수행, Phase 2·3의 판정 미기재, 수율 목표 미달성. 이 조건들은 수정 가능한 결함이 아니라 범위에서 제외된 작업, 외부 환경 제약, 또는 측정된 부정적 결과에 해당한다. 저장소는 GitHub에 공개되었다.
+계산과 자료 준비는 실행 스크립트로 돌렸다. 실행 명령은 README에 있으며, 준비 상태 확인·전체 실행·작성 지시문 생성의 세 단계로 나뉜다. 보티옥세틴은 이미 결과가 있으므로 `--mode report-only`로 기존 결과를 다시 묶을 수 있고, 원본 결과는 바뀌지 않는다. 보고서 본문 작성은 OpenCode에서 Solar Pro4가 다음 한 줄로 수행하였다.
 
-Discovery Studio Visualizer의 SaveImage 자동 저장은 실패하였고 원인은 밝히지 못했다. 보고서용 3D 화면 이미지(F9)는 사용자가 클라이언트 화면을 직접 캡처한 것이며, 같은 화면을 같은 조건에서 자동으로 다시 얻었다고 보장하지 않는다. 이 문제는 GUI로만 가능한 작업이므로, 자동 재현이 필요한 경우 사용자 조작 항목으로 남는다.
+```bash
+opencode run -m upstage/solar-pro4 "$(cat <작성 지시문 경로>)"
+```
+
+Solar Pro4는 코딩 에이전트가 만든 통합 근거 패키지와 작성 지시문을 읽고 본문을 쓴다. 지시문에는 절 구성, 들어가야 할 수치와 출처, 쓰면 안 되는 표현이 들어 있다. 변환 단계는 코딩 에이전트가 `python skill/synthesis-report/scripts/md_to_docx.py <보고서.md> <보고서.docx>`로 수행하였다.
+
+같은 Skill을 수정하지 않고 아세트아미노펜(C8H9NO2, InChIKey RZVAJINKPMORJF-UHFFFAOYSA-N)에 적용하여 end-to-end로 실행하였고, 범용성 검증 결과는 별도 보고서 8쪽으로 작성되었으며 경로는 `results/reproducibility_validation/acetaminophen/report/`이다. 그 과정에서 범용 코드 결함 20건을 수정하였고 회귀 시험 561개가 모두 통과하였으며, 검증 보고서는 해당 경로에 남아 있다. 범용성 검증 판정은 CONDITIONAL GO이며, 그림 두 개 없음, 이 물질의 문헌 검증 미수행, Phase 2·3 판정 미기재, 수율 목표 미달성의 네 조건이 그대로 남았다.
+
+Discovery Studio Visualizer의 SaveImage 자동 저장은 실패하였고 원인은 밝히지 못했다. 보고서용 3D 화면 이미지(F9)는 사용자가 클라이언트 화면을 직접 캡처한 것이며, 같은 화면을 같은 조건에서 자동으로 다시 얻었다고 보장하지 않는다. SaveImage 실패와 직접 캡처 방식은 GUI로만 가능한 작업이므로, 자동 재현이 필요한 경우 사용자 조작 항목으로 남는다.

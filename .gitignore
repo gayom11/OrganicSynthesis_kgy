@@ -109,3 +109,4 @@ scratchpad/
 # 이전 판은 git 역사에 있으므로 따로 올리지 않는다.
 results/vortioxetine_full/report_generation/refinement/sections_r*/
 results/vortioxetine_full/report_generation/refinement/baseline/
+results/vortioxetine_full/report_generation/refinement/sections_p16_*/
