@@ -1,0 +1,41 @@
+{
+ "generated": [
+  {
+   "figure_id": "P8-F1",
+   "title": "분자별 끓는점·녹는점 예측값과 실험값",
+   "actual_tool": "EPI Suite MPBPWIN v1.44 (값) / matplotlib (작도)",
+   "data_source": "property_registry.json, experimental_reference.json",
+   "files": [
+    "fig1_bp_mp_comparison.png",
+    "fig1_bp_mp_comparison.svg"
+   ],
+   "report_priority": "높음",
+   "caption_guidance": "막대는 EPI Suite 예측값, 마름모는 EPI Suite 내장 실험값 DB, 별은 M03 의 공개 실험 녹는점이다.",
+   "interpretation_limits": [
+    "예측 끓는점은 정상 끓는점이며 실제 증류 조건이 아니다.",
+    "녹는점 예측 오차가 끓는점보다 크다."
+   ]
+  },
+  {
+   "figure_id": "P8-F2",
+   "title": "실험값이 확인된 분자에서의 예측 오차",
+   "actual_tool": "EPI Suite (값) / matplotlib (작도)",
+   "data_source": "property_comparison.json",
+   "files": [
+    "fig2_prediction_error.png",
+    "fig2_prediction_error.svg"
+   ],
+   "report_priority": "중간",
+   "caption_guidance": "예측값에서 실험값을 뺀 차이다. 표본 수가 적다.",
+   "interpretation_limits": [
+    "비교 가능한 분자가 4종뿐이라 일반 정확도로 읽지 않는다."
+   ]
+  }
+ ],
+ "skipped": [],
+ "report_candidates": [
+  "P8-F1",
+  "P8-F2"
+ ],
+ "policy": "실제 계산값이 없는 항목은 그리지 않는다. 색과 함께 텍스트 라벨도 병기한다."
+}

@@ -1,0 +1,114 @@
+{
+ "generated_at": "2026-12-17T12:24:45Z",
+ "sources": {
+  "reaction_registry": "results\\reproducibility_validation\\acetaminophen\\route_analysis\\reaction_registry.json",
+  "literature_match": null,
+  "synthex_mapping": null,
+  "synthex_routes": null
+ },
+ "principle": "이전 단계 판정을 인용만 하고 바꾸지 않는다.",
+ "X009": {
+  "aizynth": {
+   "reaction_id": "X009",
+   "reaction_class": "C-N 결합 형성",
+   "reaction_smiles": "CC(=O)O.Nc1ccc(O)cc1>>CC(=O)Nc1ccc(O)cc1",
+   "policy_probability": 0.003100000089034438,
+   "policy_name": "uspto",
+   "template_library_occurrence": 5693,
+   "occurrence_route_count": 1,
+   "occurrence_step_count": 1,
+   "named_reaction_top": null,
+   "note": "policy probability 는 템플릿 선택 확률이며 실제 합성 성공 확률이 아니다."
+  },
+  "synthex_strategy": {
+   "status": "not_matched",
+   "note": "SynthEx 전략이 이 반응으로 해석되지 않았다"
+  },
+  "synthex_route": {
+   "status": "not_generated",
+   "note": "SynthEx 경로 생성 단계에서 이 전략의 구조화된 경로가 만들어지지 않았다. Phase 6 기록 참조."
+  },
+  "literature": {
+   "status": "not_targeted",
+   "note": "Phase 5 문헌 검증 대상 반응에 포함되지 않았다. 문헌 근거가 없다는 뜻이 아니라 검증을 수행하지 않았다는 뜻이다."
+  }
+ },
+ "X003": {
+  "aizynth": {
+   "reaction_id": "X003",
+   "reaction_class": "작용기 변환",
+   "reaction_smiles": "COc1ccc(NC(C)=O)cc1>>CC(=O)Nc1ccc(O)cc1",
+   "policy_probability": 0.08399999886751175,
+   "policy_name": "uspto",
+   "template_library_occurrence": 13100,
+   "occurrence_route_count": 1,
+   "occurrence_step_count": 1,
+   "named_reaction_top": null,
+   "note": "policy probability 는 템플릿 선택 확률이며 실제 합성 성공 확률이 아니다."
+  },
+  "synthex_strategy": {
+   "status": "not_matched",
+   "note": "SynthEx 전략이 이 반응으로 해석되지 않았다"
+  },
+  "synthex_route": {
+   "status": "not_generated",
+   "note": "SynthEx 경로 생성 단계에서 이 전략의 구조화된 경로가 만들어지지 않았다. Phase 6 기록 참조."
+  },
+  "literature": {
+   "status": "not_targeted",
+   "note": "Phase 5 문헌 검증 대상 반응에 포함되지 않았다. 문헌 근거가 없다는 뜻이 아니라 검증을 수행하지 않았다는 뜻이다."
+  }
+ },
+ "X020": {
+  "aizynth": {
+   "reaction_id": "X020",
+   "reaction_class": "C-N 결합 형성",
+   "reaction_smiles": "CC(=O)OC(C)=O.Nc1ccc(O)cc1Br>>CC(=O)Nc1ccc(O)cc1Br",
+   "policy_probability": 0.30070000886917114,
+   "policy_name": "uspto",
+   "template_library_occurrence": 1706,
+   "occurrence_route_count": 1,
+   "occurrence_step_count": 1,
+   "named_reaction_top": null,
+   "note": "policy probability 는 템플릿 선택 확률이며 실제 합성 성공 확률이 아니다."
+  },
+  "synthex_strategy": {
+   "status": "not_matched",
+   "note": "SynthEx 전략이 이 반응으로 해석되지 않았다"
+  },
+  "synthex_route": {
+   "status": "not_generated",
+   "note": "SynthEx 경로 생성 단계에서 이 전략의 구조화된 경로가 만들어지지 않았다. Phase 6 기록 참조."
+  },
+  "literature": {
+   "status": "not_targeted",
+   "note": "Phase 5 문헌 검증 대상 반응에 포함되지 않았다. 문헌 근거가 없다는 뜻이 아니라 검증을 수행하지 않았다는 뜻이다."
+  }
+ },
+ "X019": {
+  "aizynth": {
+   "reaction_id": "X019",
+   "reaction_class": "작용기 변환",
+   "reaction_smiles": "CC(=O)Nc1ccc(O)cc1Br>>CC(=O)Nc1ccc(O)cc1",
+   "policy_probability": 0.0007999999797903001,
+   "policy_name": "uspto",
+   "template_library_occurrence": 433,
+   "occurrence_route_count": 5,
+   "occurrence_step_count": 5,
+   "named_reaction_top": null,
+   "note": "policy probability 는 템플릿 선택 확률이며 실제 합성 성공 확률이 아니다."
+  },
+  "synthex_strategy": {
+   "status": "not_matched",
+   "note": "SynthEx 전략이 이 반응으로 해석되지 않았다"
+  },
+  "synthex_route": {
+   "status": "not_generated",
+   "note": "SynthEx 경로 생성 단계에서 이 전략의 구조화된 경로가 만들어지지 않았다. Phase 6 기록 참조."
+  },
+  "literature": {
+   "status": "not_targeted",
+   "note": "Phase 5 문헌 검증 대상 반응에 포함되지 않았다. 문헌 근거가 없다는 뜻이 아니라 검증을 수행하지 않았다는 뜻이다."
+  }
+ }
+}

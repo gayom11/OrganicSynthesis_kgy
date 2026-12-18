@@ -1,0 +1,19 @@
+$ <PYTHON_ENV:core>\python.exe <PROJECT_ROOT>\skill\synthesis-report\scripts\make_figures.py --dir <HOME>\AppData\Local\Temp\claude\s\663405288581\scratchpad\repro\acetaminophen --out <HOME>\AppData\Local\Temp\claude\s\663405288581\scratchpad\repro\acetaminophen\figures
+
+--- stdout ---
+
+--- stderr ---
+Traceback (most recent call last):
+  File "<PROJECT_ROOT>\skill\synthesis-report\scripts\make_figures.py", line 365, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "<PROJECT_ROOT>\skill\synthesis-report\scripts\make_figures.py", line 342, in main
+    summary = json.loads((args.dir / "summary.json").read_text(encoding="utf-8"))
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<PYTHON_ENV:core>\Lib\pathlib.py", line 1058, in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<PYTHON_ENV:core>\Lib\pathlib.py", line 1044, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '<HOME>\\AppData\\Local\\Temp\\claude\\s\\663405288581\\scratchpad\\repro\\acetaminophen\\summary.json'

@@ -1,0 +1,124 @@
+{
+  "generated_at": "2026-12-15T09:42:52Z",
+  "target_dir": "route_analysis",
+  "check_count": 23,
+  "passed_count": 23,
+  "failed_count": 0,
+  "checks": [
+    {
+      "check": "집계 항등식 (원본 = 고유 + 중복 + 제외)",
+      "passed": true,
+      "detail": "359 = 359 + 0 + 0"
+    },
+    {
+      "check": "정규화 경로 수와 원본 경로 수 일치",
+      "passed": true,
+      "detail": "normalized=359 dedup_original=359"
+    },
+    {
+      "check": "고유 경로 파일의 경로 수 일치",
+      "passed": true,
+      "detail": "declared=359 listed=359 dedup=359"
+    },
+    {
+      "check": "반응 단계 수 합계 일치",
+      "passed": true,
+      "detail": "registry=1201 normalized=1201"
+    },
+    {
+      "check": "고유 반응 수와 CSV 행 수 일치",
+      "passed": true,
+      "detail": "json=357 csv=357"
+    },
+    {
+      "check": "경로 지표 행 수와 고유 경로 수 일치",
+      "passed": true,
+      "detail": "csv=359 unique=359"
+    },
+    {
+      "check": "평가 CSV 와 순위 CSV 행 수 일치",
+      "passed": true,
+      "detail": "scoring=359 ranking=359"
+    },
+    {
+      "check": "평가 CSV 와 순위 CSV 의 경로 ID 집합 일치",
+      "passed": true,
+      "detail": "차집합 []"
+    },
+    {
+      "check": "전략군 경로 수 합계와 고유 경로 수 일치",
+      "passed": true,
+      "detail": "clusters=359 unique=359"
+    },
+    {
+      "check": "선정 경로 primary 가 고유 경로에 존재",
+      "passed": true,
+      "detail": "R004"
+    },
+    {
+      "check": "선정 경로 alternative 가 고유 경로에 존재",
+      "passed": true,
+      "detail": "R017"
+    },
+    {
+      "check": "선정 경로 research 가 고유 경로에 존재",
+      "passed": true,
+      "detail": "R005"
+    },
+    {
+      "check": "요약의 고유 경로 수가 중복 제거 결과와 일치",
+      "passed": true,
+      "detail": "summary=359 dedup=359"
+    },
+    {
+      "check": "요약의 고유 반응 수가 반응 등기부와 일치",
+      "passed": true,
+      "detail": "summary=357 registry=357"
+    },
+    {
+      "check": "요약의 대표 경로가 선정 결과와 일치",
+      "passed": true,
+      "detail": "summary=R004 selected=R004"
+    },
+    {
+      "check": "수율 예측값이 생성되지 않았다",
+      "passed": true,
+      "detail": "생성된 수율 0건"
+    },
+    {
+      "check": "manifest 에 적힌 그림 파일이 모두 존재",
+      "passed": true,
+      "detail": "없는 파일 []"
+    },
+    {
+      "check": "primary 그림의 경로 ID 가 선정 결과와 일치",
+      "passed": true,
+      "detail": "figure=R004 selected=R004"
+    },
+    {
+      "check": "alternative 그림의 경로 ID 가 선정 결과와 일치",
+      "passed": true,
+      "detail": "figure=R017 selected=R017"
+    },
+    {
+      "check": "research 그림의 경로 ID 가 선정 결과와 일치",
+      "passed": true,
+      "detail": "figure=R005 selected=R005"
+    },
+    {
+      "check": "근거 파일의 수치가 원본과 일치",
+      "passed": true,
+      "detail": "불일치 []"
+    },
+    {
+      "check": "평가 가중치 합이 1.0",
+      "passed": true,
+      "detail": "weight_sum=1.0"
+    },
+    {
+      "check": "모든 시나리오의 가중치 합이 100",
+      "passed": true,
+      "detail": "틀린 시나리오 []"
+    }
+  ]
+}

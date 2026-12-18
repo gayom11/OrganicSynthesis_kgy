@@ -1,0 +1,132 @@
+{
+ "tool": "BIOVIA Discovery Studio Visualizer",
+ "interface": "DiscoveryScript (Perl)",
+ "mode": "headless",
+ "ds_root": "C:/Program Files/BIOVIA/Discovery Studio 2025",
+ "priority_reactions": [
+  "X004",
+  "X009",
+  "X019"
+ ],
+ "status": "success",
+ "dynaloader_shim": {
+  "path": "C:\\Users\\KKY\\AppData\\Local\\organic_synthesis_kgy\\ds_work\\perl_shim",
+  "modules": [
+   "PerlBinding",
+   "DiscoveryScript",
+   "MdmDiscoveryScript",
+   "DSScript",
+   "AcfDiscoveryScript",
+   "ChartDiscoveryScript"
+  ],
+  "reason": "Discovery Studio 설치본을 고치지 않고 XS 모듈을 읽게 하려고 작업 폴더에 auto/ 트리를 따로 만들었다."
+ },
+ "command": "\"C:/Program Files/BIOVIA/Discovery Studio 2025\\bin\\perl.exe\" -IC:\\Users\\KKY\\AppData\\Local\\organic_synthesis_kgy\\ds_work\\perl_shim \"-IC:/Program Files/BIOVIA/Discovery Studio 2025\\lib\\vendor_perl\\5.36.3\" \"C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy\\skill\\synthesis-report\\scripts\\ds_analyze.pl\" C:\\Users\\KKY\\AppData\\Local\\organic_synthesis_kgy\\ds_work\\ds_job.json C:\\Users\\KKY\\AppData\\Local\\organic_synthesis_kgy\\ds_work\\ds_raw.json",
+ "return_code": 0,
+ "molecules_requested": [
+  "M01",
+  "M02",
+  "M03"
+ ],
+ "molecules_returned": [
+  "M01",
+  "M02",
+  "M03"
+ ],
+ "targets": [
+  {
+   "molecule_id": "M01",
+   "name": "acetic acid",
+   "canonical_smiles": "CC(=O)O",
+   "inchikey": "QTBSBXVTEAMEQO-UHFFFAOYSA-N",
+   "representative_conformer": "M01_c1",
+   "sdf_file": "structures/export/M01.sdf",
+   "xyz_file": "structures/export/M01.xyz",
+   "atom_count_phase7": 8,
+   "connectivity_preserved_phase7": true,
+   "site_atoms": [
+    {
+     "atom_id": 2,
+     "reaction_id": "X009",
+     "role": "reactant",
+     "element_phase7": "C",
+     "charge_e": 0.664571,
+     "homo_contribution_pct": 1.19,
+     "lumo_contribution_pct": 66.197,
+     "ambiguous_mapping": false,
+     "conformer_id": "M01_c1"
+    }
+   ],
+   "staged_file": "C:\\Users\\KKY\\AppData\\Local\\organic_synthesis_kgy\\ds_work\\in\\M01.sdf",
+   "source_file": "results\\reproducibility_validation\\acetaminophen\\quantum_chemistry\\structures\\export\\M01.sdf"
+  },
+  {
+   "molecule_id": "M02",
+   "name": "4-aminophenol",
+   "canonical_smiles": "Nc1ccc(O)cc1",
+   "inchikey": "PLIKAWJENQZMHA-UHFFFAOYSA-N",
+   "representative_conformer": "M02_c1",
+   "sdf_file": "structures/export/M02.sdf",
+   "xyz_file": "structures/export/M02.xyz",
+   "atom_count_phase7": 15,
+   "connectivity_preserved_phase7": true,
+   "site_atoms": [
+    {
+     "atom_id": 1,
+     "reaction_id": "X009",
+     "role": "reactant",
+     "element_phase7": "N",
+     "charge_e": -0.623566,
+     "homo_contribution_pct": 26.175,
+     "lumo_contribution_pct": 0.007,
+     "ambiguous_mapping": false,
+     "conformer_id": "M02_c1"
+    }
+   ],
+   "staged_file": "C:\\Users\\KKY\\AppData\\Local\\organic_synthesis_kgy\\ds_work\\in\\M02.sdf",
+   "source_file": "results\\reproducibility_validation\\acetaminophen\\quantum_chemistry\\structures\\export\\M02.sdf"
+  },
+  {
+   "molecule_id": "M03",
+   "name": "N-(4-hydroxyphenyl)acetamide",
+   "canonical_smiles": "CC(=O)Nc1ccc(O)cc1",
+   "inchikey": "RZVAJINKPMORJF-UHFFFAOYSA-N",
+   "representative_conformer": "M03_c1",
+   "sdf_file": "structures/export/M03.sdf",
+   "xyz_file": "structures/export/M03.xyz",
+   "atom_count_phase7": 20,
+   "connectivity_preserved_phase7": true,
+   "site_atoms": [
+    {
+     "atom_id": 2,
+     "reaction_id": "X009",
+     "role": "product",
+     "element_phase7": "C",
+     "charge_e": 0.613833,
+     "homo_contribution_pct": 1.114,
+     "lumo_contribution_pct": 1.962,
+     "ambiguous_mapping": false,
+     "conformer_id": "M03_c1"
+    },
+    {
+     "atom_id": 4,
+     "reaction_id": "X009",
+     "role": "product",
+     "element_phase7": "N",
+     "charge_e": -0.578839,
+     "homo_contribution_pct": 19.202,
+     "lumo_contribution_pct": 0.04,
+     "ambiguous_mapping": false,
+     "conformer_id": "M03_c1"
+    }
+   ],
+   "staged_file": "C:\\Users\\KKY\\AppData\\Local\\organic_synthesis_kgy\\ds_work\\in\\M03.sdf",
+   "source_file": "results\\reproducibility_validation\\acetaminophen\\quantum_chemistry\\structures\\export\\M03.sdf"
+  }
+ ],
+ "image_capability": {
+  "save_image_headless": false,
+  "evidence": "SaveImage 호출 시 Discovery Studio 가 'only available to scripts run within the client' 경고와 함께 모든 형식 인자를 거부했다. 확인한 형식 인자를 logs/ 에 남겼다.",
+  "consequence": "보고서용 이미지는 클라이언트 안에서 ds_render.pl 로 만들어야 한다."
+ }
+}

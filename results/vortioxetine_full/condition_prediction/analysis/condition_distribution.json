@@ -1,0 +1,252 @@
+{
+  "generated_at": "2026-12-15T10:27:36Z",
+  "total_condition_candidates": 5355,
+  "distinct_condition_combinations": 1432,
+  "most_repeated_combinations": [
+    {
+      "combination": {
+        "catalyst1": "",
+        "solvent1": "CN(C)C=O",
+        "solvent2": "",
+        "reagent1": "O=C([O-])[O-].[K+].[K+]",
+        "reagent2": ""
+      },
+      "count": 116
+    },
+    {
+      "combination": {
+        "catalyst1": "",
+        "solvent1": "CN(C)C=O",
+        "solvent2": "",
+        "reagent1": "[H-].[Na+]",
+        "reagent2": ""
+      },
+      "count": 91
+    },
+    {
+      "combination": {
+        "catalyst1": "[Cu]",
+        "solvent1": "",
+        "solvent2": "",
+        "reagent1": "",
+        "reagent2": ""
+      },
+      "count": 74
+    },
+    {
+      "combination": {
+        "catalyst1": "[Cu]",
+        "solvent1": "CN(C)C=O",
+        "solvent2": "",
+        "reagent1": "O=C([O-])[O-].[K+].[K+]",
+        "reagent2": ""
+      },
+      "count": 67
+    },
+    {
+      "combination": {
+        "catalyst1": "",
+        "solvent1": "CN(C)C=O",
+        "solvent2": "",
+        "reagent1": "O",
+        "reagent2": "O=C([O-])[O-].[K+].[K+]"
+      },
+      "count": 66
+    },
+    {
+      "combination": {
+        "catalyst1": "CN(C)c1ccncc1",
+        "solvent1": "ClCCl",
+        "solvent2": "",
+        "reagent1": "CCN(CC)CC",
+        "reagent2": ""
+      },
+      "count": 61
+    },
+    {
+      "combination": {
+        "catalyst1": "",
+        "solvent1": "ClCCl",
+        "solvent2": "",
+        "reagent1": "",
+        "reagent2": ""
+      },
+      "count": 54
+    },
+    {
+      "combination": {
+        "catalyst1": "[Cu]",
+        "solvent1": "",
+        "solvent2": "",
+        "reagent1": "[K+].[OH-]",
+        "reagent2": ""
+      },
+      "count": 48
+    },
+    {
+      "combination": {
+        "catalyst1": "CN(C)c1ccncc1",
+        "solvent1": "ClCCl",
+        "solvent2": "",
+        "reagent1": "",
+        "reagent2": ""
+      },
+      "count": 46
+    },
+    {
+      "combination": {
+        "catalyst1": "",
+        "solvent1": "ClCCl",
+        "solvent2": "",
+        "reagent1": "CCN(CC)CC",
+        "reagent2": ""
+      },
+      "count": 45
+    }
+  ],
+  "interpretation_note": "조건 출현 빈도는 모델의 추천 경향을 보여 주는 값이며 해당 조건이 실제로 최적이라는 뜻이 아니다.",
+  "reaction_type_rows": [
+    {
+      "reaction_type": "C-S 결합 형성",
+      "reaction_count": 175,
+      "with_conditions": 175,
+      "predicted": 174,
+      "reused": 1,
+      "other_status": 0,
+      "coverage_numerator": 175,
+      "coverage_denominator": 175,
+      "coverage_rate": 1.0,
+      "top1_catalyst_most_common": "(없음)",
+      "top1_catalyst_count": 115,
+      "top1_solvent_most_common": "CN(C)C=O",
+      "top1_solvent_count": 93,
+      "top1_reagent_most_common": "O=C([O-])[O-].[K+].[K+]",
+      "top1_reagent_count": 66,
+      "distinct_condition_combinations": 649,
+      "total_condition_candidates": 2625,
+      "model_score_min": -13.5686,
+      "model_score_median": -4.7639,
+      "model_score_max": -0.9812,
+      "small_sample": false
+    },
+    {
+      "reaction_type": "C-N 결합 형성",
+      "reaction_count": 78,
+      "with_conditions": 78,
+      "predicted": 77,
+      "reused": 1,
+      "other_status": 0,
+      "coverage_numerator": 78,
+      "coverage_denominator": 78,
+      "coverage_rate": 1.0,
+      "top1_catalyst_most_common": "(없음)",
+      "top1_catalyst_count": 69,
+      "top1_solvent_most_common": "ClCCl",
+      "top1_solvent_count": 24,
+      "top1_reagent_most_common": "(없음)",
+      "top1_reagent_count": 23,
+      "distinct_condition_combinations": 414,
+      "total_condition_candidates": 1170,
+      "model_score_min": -13.8901,
+      "model_score_median": -5.0226,
+      "model_score_max": -0.8386,
+      "small_sample": false
+    },
+    {
+      "reaction_type": "작용기 변환",
+      "reaction_count": 45,
+      "with_conditions": 45,
+      "predicted": 45,
+      "reused": 0,
+      "other_status": 0,
+      "coverage_numerator": 45,
+      "coverage_denominator": 45,
+      "coverage_rate": 1.0,
+      "top1_catalyst_most_common": "(없음)",
+      "top1_catalyst_count": 33,
+      "top1_solvent_most_common": "CCO",
+      "top1_solvent_count": 13,
+      "top1_reagent_most_common": "(없음)",
+      "top1_reagent_count": 10,
+      "distinct_condition_combinations": 280,
+      "total_condition_candidates": 675,
+      "model_score_min": -13.046,
+      "model_score_median": -5.0607,
+      "model_score_max": -0.5929,
+      "small_sample": false
+    },
+    {
+      "reaction_type": "기타 반응",
+      "reaction_count": 38,
+      "with_conditions": 38,
+      "predicted": 38,
+      "reused": 0,
+      "other_status": 0,
+      "coverage_numerator": 38,
+      "coverage_denominator": 38,
+      "coverage_rate": 1.0,
+      "top1_catalyst_most_common": "(없음)",
+      "top1_catalyst_count": 36,
+      "top1_solvent_most_common": "ClCCl",
+      "top1_solvent_count": 20,
+      "top1_reagent_most_common": "CCN(CC)CC",
+      "top1_reagent_count": 13,
+      "distinct_condition_combinations": 255,
+      "total_condition_candidates": 570,
+      "model_score_min": -11.2761,
+      "model_score_median": -4.8392,
+      "model_score_max": -0.8654,
+      "small_sample": false
+    },
+    {
+      "reaction_type": "고리 형성 (C-N 2개)",
+      "reaction_count": 20,
+      "with_conditions": 20,
+      "predicted": 20,
+      "reused": 0,
+      "other_status": 0,
+      "coverage_numerator": 20,
+      "coverage_denominator": 20,
+      "coverage_rate": 1.0,
+      "top1_catalyst_most_common": "(없음)",
+      "top1_catalyst_count": 20,
+      "top1_solvent_most_common": "CCO",
+      "top1_solvent_count": 4,
+      "top1_reagent_most_common": "Cl",
+      "top1_reagent_count": 11,
+      "distinct_condition_combinations": 191,
+      "total_condition_candidates": 300,
+      "model_score_min": -15.7148,
+      "model_score_median": -6.0146,
+      "model_score_max": -0.5633,
+      "small_sample": false
+    },
+    {
+      "reaction_type": "C-O 결합 형성",
+      "reaction_count": 1,
+      "with_conditions": 1,
+      "predicted": 1,
+      "reused": 0,
+      "other_status": 0,
+      "coverage_numerator": 1,
+      "coverage_denominator": 1,
+      "coverage_rate": 1.0,
+      "top1_catalyst_most_common": "(없음)",
+      "top1_catalyst_count": 1,
+      "top1_solvent_most_common": "c1ccccc1",
+      "top1_solvent_count": 1,
+      "top1_reagent_most_common": "c1ccncc1",
+      "top1_reagent_count": 1,
+      "distinct_condition_combinations": 15,
+      "total_condition_candidates": 15,
+      "model_score_min": -8.4514,
+      "model_score_median": -4.2011,
+      "model_score_max": -2.5094,
+      "small_sample": true
+    }
+  ],
+  "small_sample_types": [
+    "C-O 결합 형성"
+  ],
+  "small_sample_note": "표본이 10종 미만인 유형은 분포 해석을 제한한다."
+}

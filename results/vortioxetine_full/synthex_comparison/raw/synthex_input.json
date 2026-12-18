@@ -1,0 +1,12 @@
+{
+ "target_id": "vortioxetine",
+ "target_smiles": "Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+ "isomeric_smiles": "Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+ "inchikey": "YQNWZWMKLDQSAC-UHFFFAOYSA-N",
+ "molecular_formula": "C18H22N2S",
+ "form": "free base",
+ "hydrobromide_inchikey": "VNGRUFUIHGGOOM-UHFFFAOYSA-N",
+ "source": "results/vortioxetine_full/route_analysis/selected_routes.json",
+ "matches_phase2_routes": true,
+ "note": "Phase 1~5 와 동일한 free base 구조다. 염 형태를 입력하지 않았다."
+}

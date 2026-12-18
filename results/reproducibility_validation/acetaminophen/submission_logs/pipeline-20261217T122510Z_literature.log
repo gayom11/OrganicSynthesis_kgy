@@ -1,0 +1,7 @@
+$ <PYTHON_ENV:core>\python.exe <PROJECT_ROOT>\skill\synthesis-report\scripts\build_literature_evidence.py --out-dir results\reproducibility_validation\acetaminophen\literature_validation
+
+--- stdout ---
+출처 11건, 특허 패밀리 9개, 전문 확인 2건, 접근 실패 2건
+실험 예시 18건 (verbatim 14 / 명세서서술 1 / 요약본경유 3)
+
+--- stderr ---

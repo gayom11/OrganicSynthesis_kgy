@@ -1,0 +1,152 @@
+{
+ "generated_at": "2026-12-17T12:24:40Z",
+ "source": "results\\reproducibility_validation\\acetaminophen\\route_analysis\\reaction_registry.json",
+ "selected_reactions": [
+  "X009",
+  "X003",
+  "X020",
+  "X019"
+ ],
+ "handoff_list": "results\\reproducibility_validation\\acetaminophen\\route_analysis\\phase7_9_molecule_list.json",
+ "tier_counts": {
+  "tier1": 7,
+  "tier2": 0,
+  "tier3": 0
+ },
+ "selection_rule": "Tier 1 — 지정한 반응의 실제 유기 반응물과 생성물. 중복 구조는 한 번만 계산한다. 촉매·용매·시약은 단독 전자구조 분석 대상이 아니므로 넣지 않는다. Tier 2 — 이전 단계가 Phase 7~9 대상으로 이미 지정한 분자. Tier 3 — 반응식 균형용 부산물, 엔탈피 계산 전용.",
+ "deduplicated": true,
+ "molecule_count": 7,
+ "molecules": [
+  {
+   "molecule_id": "M01",
+   "smiles": "CC(=O)O",
+   "inchikey": "QTBSBXVTEAMEQO-UHFFFAOYSA-N",
+   "formula": "C2H4O2",
+   "heavy_atoms": 4,
+   "formal_charge": 0,
+   "reactions": [
+    "X009"
+   ],
+   "roles": [
+    "reactant"
+   ],
+   "tier": 1,
+   "role": "reactant",
+   "selection_reason": "반응 X009 의 reactant. 기존 reaction registry 의 canonical SMILES 를 그대로 썼다.",
+   "name": "acetic acid"
+  },
+  {
+   "molecule_id": "M02",
+   "smiles": "Nc1ccc(O)cc1",
+   "inchikey": "PLIKAWJENQZMHA-UHFFFAOYSA-N",
+   "formula": "C6H7NO",
+   "heavy_atoms": 8,
+   "formal_charge": 0,
+   "reactions": [
+    "X009"
+   ],
+   "roles": [
+    "reactant"
+   ],
+   "tier": 1,
+   "role": "reactant",
+   "selection_reason": "반응 X009 의 reactant. 기존 reaction registry 의 canonical SMILES 를 그대로 썼다.",
+   "name": "4-aminophenol"
+  },
+  {
+   "molecule_id": "M03",
+   "smiles": "CC(=O)Nc1ccc(O)cc1",
+   "inchikey": "RZVAJINKPMORJF-UHFFFAOYSA-N",
+   "formula": "C8H9NO2",
+   "heavy_atoms": 11,
+   "formal_charge": 0,
+   "reactions": [
+    "X009",
+    "X003",
+    "X019"
+   ],
+   "roles": [
+    "product"
+   ],
+   "tier": 1,
+   "role": "product",
+   "selection_reason": "반응 X009, X003, X019 의 product. 기존 reaction registry 의 canonical SMILES 를 그대로 썼다.",
+   "name": "N-(4-hydroxyphenyl)acetamide"
+  },
+  {
+   "molecule_id": "M04",
+   "smiles": "COc1ccc(NC(C)=O)cc1",
+   "inchikey": "XVAIDCNLVLTVFM-UHFFFAOYSA-N",
+   "formula": "C9H11NO2",
+   "heavy_atoms": 12,
+   "formal_charge": 0,
+   "reactions": [
+    "X003"
+   ],
+   "roles": [
+    "reactant"
+   ],
+   "tier": 1,
+   "role": "reactant",
+   "selection_reason": "반응 X003 의 reactant. 기존 reaction registry 의 canonical SMILES 를 그대로 썼다.",
+   "name": "COc1ccc(NC(C)=O)cc1"
+  },
+  {
+   "molecule_id": "M05",
+   "smiles": "CC(=O)OC(C)=O",
+   "inchikey": "WFDIJRYMOXRFFG-UHFFFAOYSA-N",
+   "formula": "C4H6O3",
+   "heavy_atoms": 7,
+   "formal_charge": 0,
+   "reactions": [
+    "X020"
+   ],
+   "roles": [
+    "reactant"
+   ],
+   "tier": 1,
+   "role": "reactant",
+   "selection_reason": "반응 X020 의 reactant. 기존 reaction registry 의 canonical SMILES 를 그대로 썼다.",
+   "name": "acetyl acetate"
+  },
+  {
+   "molecule_id": "M06",
+   "smiles": "Nc1ccc(O)cc1Br",
+   "inchikey": "JIRZAMLWKLMYLD-UHFFFAOYSA-N",
+   "formula": "C6H6BrNO",
+   "heavy_atoms": 9,
+   "formal_charge": 0,
+   "reactions": [
+    "X020"
+   ],
+   "roles": [
+    "reactant"
+   ],
+   "tier": 1,
+   "role": "reactant",
+   "selection_reason": "반응 X020 의 reactant. 기존 reaction registry 의 canonical SMILES 를 그대로 썼다.",
+   "name": "4-amino-3-bromophenol"
+  },
+  {
+   "molecule_id": "M07",
+   "smiles": "CC(=O)Nc1ccc(O)cc1Br",
+   "inchikey": "UWFVPIONPFBCMV-UHFFFAOYSA-N",
+   "formula": "C8H8BrNO2",
+   "heavy_atoms": 12,
+   "formal_charge": 0,
+   "reactions": [
+    "X020",
+    "X019"
+   ],
+   "roles": [
+    "product",
+    "reactant"
+   ],
+   "tier": 1,
+   "role": "product/reactant",
+   "selection_reason": "반응 X020, X019 의 product/reactant. 기존 reaction registry 의 canonical SMILES 를 그대로 썼다.",
+   "name": "N-(2-bromo-4-hydroxyphenyl)acetamide"
+  }
+ ],
+ "name_source": "사람이 붙인 관용명이다. 표·그림 라벨로만 쓴다."
+}

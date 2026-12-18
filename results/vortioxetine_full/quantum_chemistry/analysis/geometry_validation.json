@@ -1,0 +1,662 @@
+{
+ "generated_at": "2026-12-15T15:37:43Z",
+ "method": "원자 수, 원소 조성, 원자 순서, 거리 기반 결합 연결성을 최적화 전후로 비교했다.",
+ "validations": {
+  "M01_c1": {
+   "initial_atom_count": 26,
+   "final_atom_count": 26,
+   "atom_count_preserved": true,
+   "initial_composition": {
+    "Br": 1,
+    "C": 10,
+    "H": 13,
+    "N": 2
+   },
+   "final_composition": {
+    "Br": 1,
+    "C": 10,
+    "H": 13,
+    "N": 2
+   },
+   "composition_preserved": true,
+   "atom_order_preserved": true,
+   "connectivity_checked": true,
+   "connectivity_preserved": true,
+   "bonds_initial": 27,
+   "bonds_final": 27,
+   "bonds_broken": [],
+   "bonds_formed": [],
+   "connectivity_note": "최적화 전후 결합 연결성이 같다",
+   "same_molecule": true,
+   "local_minimum_note": "진동수 계산을 하지 않았으므로 local minimum 임이 완전히 검증된 것은 아니다."
+  },
+  "M01_c2": {
+   "initial_atom_count": 26,
+   "final_atom_count": 26,
+   "atom_count_preserved": true,
+   "initial_composition": {
+    "Br": 1,
+    "C": 10,
+    "H": 13,
+    "N": 2
+   },
+   "final_composition": {
+    "Br": 1,
+    "C": 10,
+    "H": 13,
+    "N": 2
+   },
+   "composition_preserved": true,
+   "atom_order_preserved": true,
+   "connectivity_checked": true,
+   "connectivity_preserved": true,
+   "bonds_initial": 27,
+   "bonds_final": 27,
+   "bonds_broken": [],
+   "bonds_formed": [],
+   "connectivity_note": "최적화 전후 결합 연결성이 같다",
+   "same_molecule": true,
+   "local_minimum_note": "진동수 계산을 하지 않았으므로 local minimum 임이 완전히 검증된 것은 아니다."
+  },
+  "M02_c1": {
+   "initial_atom_count": 19,
+   "final_atom_count": 19,
+   "atom_count_preserved": true,
+   "initial_composition": {
+    "C": 8,
+    "H": 10,
+    "S": 1
+   },
+   "final_composition": {
+    "C": 8,
+    "H": 10,
+    "S": 1
+   },
+   "composition_preserved": true,
+   "atom_order_preserved": true,
+   "connectivity_checked": true,
+   "connectivity_preserved": true,
+   "bonds_initial": 19,
+   "bonds_final": 19,
+   "bonds_broken": [],
+   "bonds_formed": [],
+   "connectivity_note": "최적화 전후 결합 연결성이 같다",
+   "same_molecule": true,
+   "local_minimum_note": "진동수 계산을 하지 않았으므로 local minimum 임이 완전히 검증된 것은 아니다."
+  },
+  "M03_c1": {
+   "initial_atom_count": 43,
+   "final_atom_count": 43,
+   "atom_count_preserved": true,
+   "initial_composition": {
+    "C": 18,
+    "H": 22,
+    "N": 2,
+    "S": 1
+   },
+   "final_composition": {
+    "C": 18,
+    "H": 22,
+    "N": 2,
+    "S": 1
+   },
+   "composition_preserved": true,
+   "atom_order_preserved": true,
+   "connectivity_checked": true,
+   "connectivity_preserved": true,
+   "bonds_initial": 45,
+   "bonds_final": 45,
+   "bonds_broken": [],
+   "bonds_formed": [],
+   "connectivity_note": "최적화 전후 결합 연결성이 같다",
+   "same_molecule": true,
+   "local_minimum_note": "진동수 계산을 하지 않았으므로 local minimum 임이 완전히 검증된 것은 아니다."
+  },
+  "M03_c2": {
+   "initial_atom_count": 43,
+   "final_atom_count": 43,
+   "atom_count_preserved": true,
+   "initial_composition": {
+    "C": 18,
+    "H": 22,
+    "N": 2,
+    "S": 1
+   },
+   "final_composition": {
+    "C": 18,
+    "H": 22,
+    "N": 2,
+    "S": 1
+   },
+   "composition_preserved": true,
+   "atom_order_preserved": true,
+   "connectivity_checked": true,
+   "connectivity_preserved": true,
+   "bonds_initial": 45,
+   "bonds_final": 45,
+   "bonds_broken": [],
+   "bonds_formed": [],
+   "connectivity_note": "최적화 전후 결합 연결성이 같다",
+   "same_molecule": true,
+   "local_minimum_note": "진동수 계산을 하지 않았으므로 local minimum 임이 완전히 검증된 것은 아니다."
+  },
+  "M03_c3": {
+   "initial_atom_count": 43,
+   "final_atom_count": 43,
+   "atom_count_preserved": true,
+   "initial_composition": {
+    "C": 18,
+    "H": 22,
+    "N": 2,
+    "S": 1
+   },
+   "final_composition": {
+    "C": 18,
+    "H": 22,
+    "N": 2,
+    "S": 1
+   },
+   "composition_preserved": true,
+   "atom_order_preserved": true,
+   "connectivity_checked": true,
+   "connectivity_preserved": true,
+   "bonds_initial": 45,
+   "bonds_final": 45,
+   "bonds_broken": [],
+   "bonds_formed": [],
+   "connectivity_note": "최적화 전후 결합 연결성이 같다",
+   "same_molecule": true,
+   "local_minimum_note": "진동수 계산을 하지 않았으므로 local minimum 임이 완전히 검증된 것은 아니다."
+  },
+  "M04_c1": {
+   "initial_atom_count": 16,
+   "final_atom_count": 16,
+   "atom_count_preserved": true,
+   "initial_composition": {
+    "C": 4,
+    "H": 10,
+    "N": 2
+   },
+   "final_composition": {
+    "C": 4,
+    "H": 10,
+    "N": 2
+   },
+   "composition_preserved": true,
+   "atom_order_preserved": true,
+   "connectivity_checked": true,
+   "connectivity_preserved": true,
+   "bonds_initial": 16,
+   "bonds_final": 16,
+   "bonds_broken": [],
+   "bonds_formed": [],
+   "connectivity_note": "최적화 전후 결합 연결성이 같다",
+   "same_molecule": true,
+   "local_minimum_note": "진동수 계산을 하지 않았으므로 local minimum 임이 완전히 검증된 것은 아니다."
+  },
+  "M04_c2": {
+   "initial_atom_count": 16,
+   "final_atom_count": 16,
+   "atom_count_preserved": true,
+   "initial_composition": {
+    "C": 4,
+    "H": 10,
+    "N": 2
+   },
+   "final_composition": {
+    "C": 4,
+    "H": 10,
+    "N": 2
+   },
+   "composition_preserved": true,
+   "atom_order_preserved": true,
+   "connectivity_checked": true,
+   "connectivity_preserved": true,
+   "bonds_initial": 16,
+   "bonds_final": 16,
+   "bonds_broken": [],
+   "bonds_formed": [],
+   "connectivity_note": "최적화 전후 결합 연결성이 같다",
+   "same_molecule": true,
+   "local_minimum_note": "진동수 계산을 하지 않았으므로 local minimum 임이 완전히 검증된 것은 아니다."
+  },
+  "M05_c1": {
+   "initial_atom_count": 29,
+   "final_atom_count": 29,
+   "atom_count_preserved": true,
+   "initial_composition": {
+    "Br": 1,
+    "C": 14,
+    "H": 13,
+    "S": 1
+   },
+   "final_composition": {
+    "Br": 1,
+    "C": 14,
+    "H": 13,
+    "S": 1
+   },
+   "composition_preserved": true,
+   "atom_order_preserved": true,
+   "connectivity_checked": true,
+   "connectivity_preserved": true,
+   "bonds_initial": 30,
+   "bonds_final": 30,
+   "bonds_broken": [],
+   "bonds_formed": [],
+   "connectivity_note": "최적화 전후 결합 연결성이 같다",
+   "same_molecule": true,
+   "local_minimum_note": "진동수 계산을 하지 않았으므로 local minimum 임이 완전히 검증된 것은 아니다."
+  },
+  "M05_c2": {
+   "initial_atom_count": 29,
+   "final_atom_count": 29,
+   "atom_count_preserved": true,
+   "initial_composition": {
+    "Br": 1,
+    "C": 14,
+    "H": 13,
+    "S": 1
+   },
+   "final_composition": {
+    "Br": 1,
+    "C": 14,
+    "H": 13,
+    "S": 1
+   },
+   "composition_preserved": true,
+   "atom_order_preserved": true,
+   "connectivity_checked": true,
+   "connectivity_preserved": true,
+   "bonds_initial": 30,
+   "bonds_final": 30,
+   "bonds_broken": [],
+   "bonds_formed": [],
+   "connectivity_note": "최적화 전후 결합 연결성이 같다",
+   "same_molecule": true,
+   "local_minimum_note": "진동수 계산을 하지 않았으므로 local minimum 임이 완전히 검증된 것은 아니다."
+  },
+  "M05_c3": {
+   "initial_atom_count": 29,
+   "final_atom_count": 29,
+   "atom_count_preserved": true,
+   "initial_composition": {
+    "Br": 1,
+    "C": 14,
+    "H": 13,
+    "S": 1
+   },
+   "final_composition": {
+    "Br": 1,
+    "C": 14,
+    "H": 13,
+    "S": 1
+   },
+   "composition_preserved": true,
+   "atom_order_preserved": true,
+   "connectivity_checked": true,
+   "connectivity_preserved": true,
+   "bonds_initial": 30,
+   "bonds_final": 30,
+   "bonds_broken": [],
+   "bonds_formed": [],
+   "connectivity_note": "최적화 전후 결합 연결성이 같다",
+   "same_molecule": true,
+   "local_minimum_note": "진동수 계산을 하지 않았으므로 local minimum 임이 완전히 검증된 것은 아니다."
+  },
+  "M06_c1": {
+   "initial_atom_count": 31,
+   "final_atom_count": 31,
+   "atom_count_preserved": true,
+   "initial_composition": {
+    "C": 14,
+    "H": 15,
+    "N": 1,
+    "S": 1
+   },
+   "final_composition": {
+    "C": 14,
+    "H": 15,
+    "N": 1,
+    "S": 1
+   },
+   "composition_preserved": true,
+   "atom_order_preserved": true,
+   "connectivity_checked": true,
+   "connectivity_preserved": true,
+   "bonds_initial": 32,
+   "bonds_final": 32,
+   "bonds_broken": [],
+   "bonds_formed": [],
+   "connectivity_note": "최적화 전후 결합 연결성이 같다",
+   "same_molecule": true,
+   "local_minimum_note": "진동수 계산을 하지 않았으므로 local minimum 임이 완전히 검증된 것은 아니다."
+  },
+  "M06_c2": {
+   "initial_atom_count": 31,
+   "final_atom_count": 31,
+   "atom_count_preserved": true,
+   "initial_composition": {
+    "C": 14,
+    "H": 15,
+    "N": 1,
+    "S": 1
+   },
+   "final_composition": {
+    "C": 14,
+    "H": 15,
+    "N": 1,
+    "S": 1
+   },
+   "composition_preserved": true,
+   "atom_order_preserved": true,
+   "connectivity_checked": true,
+   "connectivity_preserved": true,
+   "bonds_initial": 32,
+   "bonds_final": 32,
+   "bonds_broken": [],
+   "bonds_formed": [],
+   "connectivity_note": "최적화 전후 결합 연결성이 같다",
+   "same_molecule": true,
+   "local_minimum_note": "진동수 계산을 하지 않았으므로 local minimum 임이 완전히 검증된 것은 아니다."
+  },
+  "M06_c3": {
+   "initial_atom_count": 31,
+   "final_atom_count": 31,
+   "atom_count_preserved": true,
+   "initial_composition": {
+    "C": 14,
+    "H": 15,
+    "N": 1,
+    "S": 1
+   },
+   "final_composition": {
+    "C": 14,
+    "H": 15,
+    "N": 1,
+    "S": 1
+   },
+   "composition_preserved": true,
+   "atom_order_preserved": true,
+   "connectivity_checked": true,
+   "connectivity_preserved": true,
+   "bonds_initial": 32,
+   "bonds_final": 32,
+   "bonds_broken": [],
+   "bonds_formed": [],
+   "connectivity_note": "최적화 전후 결합 연결성이 같다",
+   "same_molecule": true,
+   "local_minimum_note": "진동수 계산을 하지 않았으므로 local minimum 임이 완전히 검증된 것은 아니다."
+  },
+  "M07_c1": {
+   "initial_atom_count": 16,
+   "final_atom_count": 16,
+   "atom_count_preserved": true,
+   "initial_composition": {
+    "C": 4,
+    "Cl": 2,
+    "H": 9,
+    "N": 1
+   },
+   "final_composition": {
+    "C": 4,
+    "Cl": 2,
+    "H": 9,
+    "N": 1
+   },
+   "composition_preserved": true,
+   "atom_order_preserved": true,
+   "connectivity_checked": true,
+   "connectivity_preserved": true,
+   "bonds_initial": 15,
+   "bonds_final": 15,
+   "bonds_broken": [],
+   "bonds_formed": [],
+   "connectivity_note": "최적화 전후 결합 연결성이 같다",
+   "same_molecule": true,
+   "local_minimum_note": "진동수 계산을 하지 않았으므로 local minimum 임이 완전히 검증된 것은 아니다."
+  },
+  "M07_c2": {
+   "initial_atom_count": 16,
+   "final_atom_count": 16,
+   "atom_count_preserved": true,
+   "initial_composition": {
+    "C": 4,
+    "Cl": 2,
+    "H": 9,
+    "N": 1
+   },
+   "final_composition": {
+    "C": 4,
+    "Cl": 2,
+    "H": 9,
+    "N": 1
+   },
+   "composition_preserved": true,
+   "atom_order_preserved": true,
+   "connectivity_checked": true,
+   "connectivity_preserved": true,
+   "bonds_initial": 15,
+   "bonds_final": 15,
+   "bonds_broken": [],
+   "bonds_formed": [],
+   "connectivity_note": "최적화 전후 결합 연결성이 같다",
+   "same_molecule": true,
+   "local_minimum_note": "진동수 계산을 하지 않았으므로 local minimum 임이 완전히 검증된 것은 아니다."
+  },
+  "M07_c3": {
+   "initial_atom_count": 16,
+   "final_atom_count": 16,
+   "atom_count_preserved": true,
+   "initial_composition": {
+    "C": 4,
+    "Cl": 2,
+    "H": 9,
+    "N": 1
+   },
+   "final_composition": {
+    "C": 4,
+    "Cl": 2,
+    "H": 9,
+    "N": 1
+   },
+   "composition_preserved": true,
+   "atom_order_preserved": true,
+   "connectivity_checked": true,
+   "connectivity_preserved": true,
+   "bonds_initial": 15,
+   "bonds_final": 15,
+   "bonds_broken": [],
+   "bonds_formed": [],
+   "connectivity_note": "최적화 전후 결합 연결성이 같다",
+   "same_molecule": true,
+   "local_minimum_note": "진동수 계산을 하지 않았으므로 local minimum 임이 완전히 검증된 것은 아니다."
+  },
+  "M08_c1": {
+   "initial_atom_count": 14,
+   "final_atom_count": 14,
+   "atom_count_preserved": true,
+   "initial_composition": {
+    "C": 6,
+    "H": 6,
+    "I": 1,
+    "N": 1
+   },
+   "final_composition": {
+    "C": 6,
+    "H": 6,
+    "I": 1,
+    "N": 1
+   },
+   "composition_preserved": true,
+   "atom_order_preserved": true,
+   "connectivity_checked": true,
+   "connectivity_preserved": true,
+   "bonds_initial": 14,
+   "bonds_final": 14,
+   "bonds_broken": [],
+   "bonds_formed": [],
+   "connectivity_note": "최적화 전후 결합 연결성이 같다",
+   "same_molecule": true,
+   "local_minimum_note": "진동수 계산을 하지 않았으므로 local minimum 임이 완전히 검증된 것은 아니다."
+  },
+  "M09_c1": {
+   "initial_atom_count": 20,
+   "final_atom_count": 20,
+   "atom_count_preserved": true,
+   "initial_composition": {
+    "C": 8,
+    "H": 11,
+    "N": 1
+   },
+   "final_composition": {
+    "C": 8,
+    "H": 11,
+    "N": 1
+   },
+   "composition_preserved": true,
+   "atom_order_preserved": true,
+   "connectivity_checked": true,
+   "connectivity_preserved": true,
+   "bonds_initial": 20,
+   "bonds_final": 20,
+   "bonds_broken": [],
+   "bonds_formed": [],
+   "connectivity_note": "최적화 전후 결합 연결성이 같다",
+   "same_molecule": true,
+   "local_minimum_note": "진동수 계산을 하지 않았으므로 local minimum 임이 완전히 검증된 것은 아니다."
+  },
+  "M10_c1": {
+   "initial_atom_count": 15,
+   "final_atom_count": 15,
+   "atom_count_preserved": true,
+   "initial_composition": {
+    "C": 6,
+    "H": 7,
+    "N": 1,
+    "S": 1
+   },
+   "final_composition": {
+    "C": 6,
+    "H": 7,
+    "N": 1,
+    "S": 1
+   },
+   "composition_preserved": true,
+   "atom_order_preserved": true,
+   "connectivity_checked": true,
+   "connectivity_preserved": true,
+   "bonds_initial": 15,
+   "bonds_final": 15,
+   "bonds_broken": [],
+   "bonds_formed": [],
+   "connectivity_note": "최적화 전후 결합 연결성이 같다",
+   "same_molecule": true,
+   "local_minimum_note": "진동수 계산을 하지 않았으므로 local minimum 임이 완전히 검증된 것은 아니다."
+  },
+  "M11_c1": {
+   "initial_atom_count": 27,
+   "final_atom_count": 27,
+   "atom_count_preserved": true,
+   "initial_composition": {
+    "C": 10,
+    "H": 14,
+    "N": 2,
+    "S": 1
+   },
+   "final_composition": {
+    "C": 10,
+    "H": 14,
+    "N": 2,
+    "S": 1
+   },
+   "composition_preserved": true,
+   "atom_order_preserved": true,
+   "connectivity_checked": true,
+   "connectivity_preserved": true,
+   "bonds_initial": 28,
+   "bonds_final": 28,
+   "bonds_broken": [],
+   "bonds_formed": [],
+   "connectivity_note": "최적화 전후 결합 연결성이 같다",
+   "same_molecule": true,
+   "local_minimum_note": "진동수 계산을 하지 않았으므로 local minimum 임이 완전히 검증된 것은 아니다."
+  },
+  "M11_c2": {
+   "initial_atom_count": 27,
+   "final_atom_count": 27,
+   "atom_count_preserved": true,
+   "initial_composition": {
+    "C": 10,
+    "H": 14,
+    "N": 2,
+    "S": 1
+   },
+   "final_composition": {
+    "C": 10,
+    "H": 14,
+    "N": 2,
+    "S": 1
+   },
+   "composition_preserved": true,
+   "atom_order_preserved": true,
+   "connectivity_checked": true,
+   "connectivity_preserved": true,
+   "bonds_initial": 28,
+   "bonds_final": 28,
+   "bonds_broken": [],
+   "bonds_formed": [],
+   "connectivity_note": "최적화 전후 결합 연결성이 같다",
+   "same_molecule": true,
+   "local_minimum_note": "진동수 계산을 하지 않았으므로 local minimum 임이 완전히 검증된 것은 아니다."
+  },
+  "M12_c1": {
+   "initial_atom_count": 2,
+   "final_atom_count": 2,
+   "atom_count_preserved": true,
+   "initial_composition": {
+    "Br": 1,
+    "H": 1
+   },
+   "final_composition": {
+    "Br": 1,
+    "H": 1
+   },
+   "composition_preserved": true,
+   "atom_order_preserved": true,
+   "connectivity_checked": true,
+   "connectivity_preserved": true,
+   "bonds_initial": 1,
+   "bonds_final": 1,
+   "bonds_broken": [],
+   "bonds_formed": [],
+   "connectivity_note": "최적화 전후 결합 연결성이 같다",
+   "same_molecule": true,
+   "local_minimum_note": "진동수 계산을 하지 않았으므로 local minimum 임이 완전히 검증된 것은 아니다."
+  },
+  "M13_c1": {
+   "initial_atom_count": 2,
+   "final_atom_count": 2,
+   "atom_count_preserved": true,
+   "initial_composition": {
+    "Cl": 1,
+    "H": 1
+   },
+   "final_composition": {
+    "Cl": 1,
+    "H": 1
+   },
+   "composition_preserved": true,
+   "atom_order_preserved": true,
+   "connectivity_checked": true,
+   "connectivity_preserved": true,
+   "bonds_initial": 1,
+   "bonds_final": 1,
+   "bonds_broken": [],
+   "bonds_formed": [],
+   "connectivity_note": "최적화 전후 결합 연결성이 같다",
+   "same_molecule": true,
+   "local_minimum_note": "진동수 계산을 하지 않았으므로 local minimum 임이 완전히 검증된 것은 아니다."
+  }
+ }
+}

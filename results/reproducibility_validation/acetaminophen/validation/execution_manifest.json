@@ -1,0 +1,899 @@
+{
+ "generated_at": "2026-12-17T15:09:24Z",
+ "phase": "Phase 14 - 실행 기록",
+ "target": "acetaminophen",
+ "target_smiles": "CC(=O)Nc1ccc(O)cc1",
+ "output_dir": "results/reproducibility_validation/acetaminophen",
+ "entry_point": "skill/synthesis-report/scripts/run_pipeline.py",
+ "how_to_read": "한 단계를 여러 번 돌린 것은 결함을 고치고 다시 돌렸기 때문이다. 고친 내용은 issues_and_fixes.json 에 있다.",
+ "distinct_stages_run": 33,
+ "stages_run": [
+  "aizynth",
+  "askcos",
+  "collect",
+  "conditions",
+  "drfp",
+  "ds",
+  "ds_analyze",
+  "ds_figures",
+  "ds_package",
+  "episuite",
+  "episuite_analyze",
+  "episuite_figures",
+  "episuite_package",
+  "episuite_parse",
+  "episuite_smoke",
+  "evidence_package",
+  "figures",
+  "integrate",
+  "literature",
+  "mopac",
+  "names",
+  "opencode_package",
+  "parrot",
+  "report_package",
+  "report_prompt",
+  "routes",
+  "synthex",
+  "synthex_full",
+  "validate",
+  "verify",
+  "versions",
+  "yieldbert",
+  "yields"
+ ],
+ "total_invocations": 106,
+ "invocations_with_traceback": 21,
+ "first_at": "20261214T163159Z",
+ "last_at": "20261217T122656Z",
+ "invocations": [
+  {
+   "stage": "aizynth",
+   "at": "20261214T163159Z",
+   "log": "logs/pipeline-20261214T163159Z_aizynth.log",
+   "command": "C:\\Users\\KKY\\AppData\\Local\\micromamba\\envs\\aizynth\\python.exe C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy\\skill\\synthesis-report\\scripts\\run_aizynthfinder.py --out C:\\Users\\KKY\\AppData\\Local\\Temp\\claude\\s\\663405288581\\scratchpad\\repro\\acetaminophen --name acetaminophen --smiles CC(=O)Nc1ccc(O)cc1 --data-dir C:\\Users\\KKY\\AppData\\Local\\organic_synthesis_kgy\\models\\aizynthfinder --seed 42",
+   "had_traceback": false,
+   "bytes": 1037
+  },
+  {
+   "stage": "askcos",
+   "at": "20261214T163159Z",
+   "log": "logs/pipeline-20261214T163159Z_askcos.log",
+   "command": "C:\\Users\\KKY\\AppData\\Local\\micromamba\\envs\\core\\python.exe C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy\\skill\\synthesis-report\\scripts\\run_askcos.py --dir C:\\Users\\KKY\\AppData\\Local\\Temp\\claude\\s\\663405288581\\scratchpad\\repro\\acetaminophen --url http://localhost:9901",
+   "had_traceback": false,
+   "bytes": 549
+  },
+  {
+   "stage": "collect",
+   "at": "20261214T163159Z",
+   "log": "logs/pipeline-20261214T163159Z_collect.log",
+   "command": "C:\\Users\\KKY\\AppData\\Local\\micromamba\\envs\\core\\python.exe C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy\\skill\\synthesis-report\\scripts\\collect_results.py --dir C:\\Users\\KKY\\AppData\\Local\\Temp\\claude\\s\\663405288581\\scratchpad\\repro\\acetaminophen",
+   "had_traceback": true,
+   "bytes": 1893
+  },
+  {
+   "stage": "drfp",
+   "at": "20261214T163159Z",
+   "log": "logs/pipeline-20261214T163159Z_drfp.log",
+   "command": "C:\\Users\\KKY\\AppData\\Local\\micromamba\\envs\\drfp\\python.exe C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy\\skill\\synthesis-report\\scripts\\run_drfp.py --dir C:\\Users\\KKY\\AppData\\Local\\Temp\\claude\\s\\663405288581\\scratchpad\\repro\\acetaminophen --repo C:\\Users\\KKY\\AppData\\Local\\organic_synthesis_kgy\\repos\\drfp --seed 42",
+   "had_traceback": false,
+   "bytes": 1008
+  },
+  {
+   "stage": "figures",
+   "at": "20261214T163159Z",
+   "log": "logs/pipeline-20261214T163159Z_figures.log",
+   "command": "C:\\Users\\KKY\\AppData\\Local\\micromamba\\envs\\core\\python.exe C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy\\skill\\synthesis-report\\scripts\\make_figures.py --dir C:\\Users\\KKY\\AppData\\Local\\Temp\\claude\\s\\663405288581\\scratchpad\\repro\\acetaminophen --out C:\\Users\\KKY\\AppData\\Local\\Temp\\claude\\s\\663405288581\\scratchpad\\repro\\acetaminophen\\figures",
+   "had_traceback": true,
+   "bytes": 1612
+  },
+  {
+   "stage": "names",
+   "at": "20261214T163159Z",
+   "log": "logs/pipeline-20261214T163159Z_names.log",
+   "command": "C:\\Users\\KKY\\AppData\\Local\\micromamba\\envs\\core\\python.exe C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy\\skill\\synthesis-report\\scripts\\resolve_names.py --dir C:\\Users\\KKY\\AppData\\Local\\Temp\\claude\\s\\663405288581\\scratchpad\\repro\\acetaminophen",
+   "had_traceback": false,
+   "bytes": 777
+  },
+  {
+   "stage": "parrot",
+   "at": "20261214T163159Z",
+   "log": "logs/pipeline-20261214T163159Z_parrot.log",
+   "command": "C:\\Users\\KKY\\AppData\\Local\\micromamba\\envs\\core\\python.exe C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy\\skill\\synthesis-report\\scripts\\run_parrot.py --dir C:\\Users\\KKY\\AppData\\Local\\Temp\\claude\\s\\663405288581\\scratchpad\\repro\\acetaminophen --repo C:\\Users\\KKY\\AppData\\Local\\organic_synthesis_kgy\\repos\\Parrot --python C:\\Users\\KKY\\AppData\\Local\\micromamba\\envs\\parrot39\\python.exe --adapter C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy\\skill\\synthesis-report\\scripts\\parrot_windows_adapter.py",
+   "had_traceback": false,
+   "bytes": 1409
+  },
+  {
+   "stage": "synthex",
+   "at": "20261214T163159Z",
+   "log": "logs/pipeline-20261214T163159Z_synthex.log",
+   "command": "C:\\Users\\KKY\\AppData\\Local\\micromamba\\envs\\core\\python.exe C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy\\skill\\synthesis-report\\scripts\\run_synthex.py --dir C:\\Users\\KKY\\AppData\\Local\\Temp\\claude\\s\\663405288581\\scratchpad\\repro\\acetaminophen --repo C:\\Users\\KKY\\AppData\\Local\\organic_synthesis_kgy\\repos\\synthex",
+   "had_traceback": false,
+   "bytes": 997
+  },
+  {
+   "stage": "validate",
+   "at": "20261214T163159Z",
+   "log": "logs/pipeline-20261214T163159Z_validate.log",
+   "command": "C:\\Users\\KKY\\AppData\\Local\\micromamba\\envs\\core\\python.exe C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy\\skill\\synthesis-report\\scripts\\validate_input.py --name acetaminophen --smiles CC(=O)Nc1ccc(O)cc1 --out C:\\Users\\KKY\\AppData\\Local\\Temp\\claude\\s\\663405288581\\scratchpad\\repro\\acetaminophen --name-ko 아세트아미노펜",
+   "had_traceback": false,
+   "bytes": 734
+  },
+  {
+   "stage": "verify",
+   "at": "20261214T163159Z",
+   "log": "logs/pipeline-20261214T163159Z_verify.log",
+   "command": "C:\\Users\\KKY\\AppData\\Local\\micromamba\\envs\\core\\python.exe C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy\\skill\\synthesis-report\\scripts\\verify_route.py --dir C:\\Users\\KKY\\AppData\\Local\\Temp\\claude\\s\\663405288581\\scratchpad\\repro\\acetaminophen",
+   "had_traceback": false,
+   "bytes": 1087
+  },
+  {
+   "stage": "versions",
+   "at": "20261214T163159Z",
+   "log": "logs/pipeline-20261214T163159Z_versions.log",
+   "command": "C:\\Users\\KKY\\AppData\\Local\\micromamba\\envs\\core\\python.exe C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy\\skill\\synthesis-report\\scripts\\write_model_versions.py --dir C:\\Users\\KKY\\AppData\\Local\\Temp\\claude\\s\\663405288581\\scratchpad\\repro\\acetaminophen",
+   "had_traceback": false,
+   "bytes": 859
+  },
+  {
+   "stage": "yieldbert",
+   "at": "20261214T163159Z",
+   "log": "logs/pipeline-20261214T163159Z_yieldbert.log",
+   "command": "C:\\Users\\KKY\\AppData\\Local\\micromamba\\envs\\yieldbert\\python.exe C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy\\skill\\synthesis-report\\scripts\\run_yieldbert.py --dir C:\\Users\\KKY\\AppData\\Local\\Temp\\claude\\s\\663405288581\\scratchpad\\repro\\acetaminophen --repo C:\\Users\\KKY\\AppData\\Local\\organic_synthesis_kgy\\repos\\rxn_yields --seed 42",
+   "had_traceback": false,
+   "bytes": 1290
+  },
+  {
+   "stage": "collect",
+   "at": "20261214T163341Z",
+   "log": "logs/pipeline-20261214T163341Z_collect.log",
+   "command": "C:\\Users\\KKY\\AppData\\Local\\micromamba\\envs\\core\\python.exe C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy\\skill\\synthesis-report\\scripts\\collect_results.py --dir C:\\Users\\KKY\\AppData\\Local\\Temp\\claude\\s\\663405288581\\scratchpad\\repro\\acetaminophen",
+   "had_traceback": false,
+   "bytes": 687
+  },
+  {
+   "stage": "figures",
+   "at": "20261214T163341Z",
+   "log": "logs/pipeline-20261214T163341Z_figures.log",
+   "command": "C:\\Users\\KKY\\AppData\\Local\\micromamba\\envs\\core\\python.exe C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy\\skill\\synthesis-report\\scripts\\make_figures.py --dir C:\\Users\\KKY\\AppData\\Local\\Temp\\claude\\s\\663405288581\\scratchpad\\repro\\acetaminophen --out C:\\Users\\KKY\\AppData\\Local\\Temp\\claude\\s\\663405288581\\scratchpad\\repro\\acetaminophen\\figures",
+   "had_traceback": false,
+   "bytes": 899
+  },
+  {
+   "stage": "collect",
+   "at": "20261214T163359Z",
+   "log": "logs/pipeline-20261214T163359Z_collect.log",
+   "command": "C:\\Users\\KKY\\AppData\\Local\\micromamba\\envs\\core\\python.exe C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy\\skill\\synthesis-report\\scripts\\collect_results.py --dir C:\\Users\\KKY\\AppData\\Local\\Temp\\claude\\s\\663405288581\\scratchpad\\repro\\acetaminophen",
+   "had_traceback": false,
+   "bytes": 622
+  },
+  {
+   "stage": "figures",
+   "at": "20261214T163359Z",
+   "log": "logs/pipeline-20261214T163359Z_figures.log",
+   "command": "C:\\Users\\KKY\\AppData\\Local\\micromamba\\envs\\core\\python.exe C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy\\skill\\synthesis-report\\scripts\\make_figures.py --dir C:\\Users\\KKY\\AppData\\Local\\Temp\\claude\\s\\663405288581\\scratchpad\\repro\\acetaminophen --out C:\\Users\\KKY\\AppData\\Local\\Temp\\claude\\s\\663405288581\\scratchpad\\repro\\acetaminophen\\figures",
+   "had_traceback": false,
+   "bytes": 899
+  },
+  {
+   "stage": "names",
+   "at": "20261214T163359Z",
+   "log": "logs/pipeline-20261214T163359Z_names.log",
+   "command": "C:\\Users\\KKY\\AppData\\Local\\micromamba\\envs\\core\\python.exe C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy\\skill\\synthesis-report\\scripts\\resolve_names.py --dir C:\\Users\\KKY\\AppData\\Local\\Temp\\claude\\s\\663405288581\\scratchpad\\repro\\acetaminophen",
+   "had_traceback": false,
+   "bytes": 1804
+  },
+  {
+   "stage": "collect",
+   "at": "20261214T163531Z",
+   "log": "logs/pipeline-20261214T163531Z_collect.log",
+   "command": "C:\\Users\\KKY\\AppData\\Local\\micromamba\\envs\\core\\python.exe C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy\\skill\\synthesis-report\\scripts\\collect_results.py --dir C:\\Users\\KKY\\AppData\\Local\\Temp\\claude\\s\\663405288581\\scratchpad\\repro\\acetaminophen",
+   "had_traceback": false,
+   "bytes": 545
+  },
+  {
+   "stage": "figures",
+   "at": "20261214T163531Z",
+   "log": "logs/pipeline-20261214T163531Z_figures.log",
+   "command": "C:\\Users\\KKY\\AppData\\Local\\micromamba\\envs\\core\\python.exe C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy\\skill\\synthesis-report\\scripts\\make_figures.py --dir C:\\Users\\KKY\\AppData\\Local\\Temp\\claude\\s\\663405288581\\scratchpad\\repro\\acetaminophen --out C:\\Users\\KKY\\AppData\\Local\\Temp\\claude\\s\\663405288581\\scratchpad\\repro\\acetaminophen\\figures",
+   "had_traceback": false,
+   "bytes": 899
+  },
+  {
+   "stage": "names",
+   "at": "20261214T163531Z",
+   "log": "logs/pipeline-20261214T163531Z_names.log",
+   "command": "C:\\Users\\KKY\\AppData\\Local\\micromamba\\envs\\core\\python.exe C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy\\skill\\synthesis-report\\scripts\\resolve_names.py --dir C:\\Users\\KKY\\AppData\\Local\\Temp\\claude\\s\\663405288581\\scratchpad\\repro\\acetaminophen",
+   "had_traceback": false,
+   "bytes": 1879
+  },
+  {
+   "stage": "validate",
+   "at": "20261216T051728Z",
+   "log": "logs/pipeline-20261216T051728Z_validate.log",
+   "command": "C:\\Users\\KKY\\AppData\\Local\\micromamba\\envs\\core\\python.exe C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy\\skill\\synthesis-report\\scripts\\validate_input.py --name acetaminophen --smiles CC(=O)Nc1ccc(O)cc1 --out C:\\Users\\KKY\\.claude\\jobs\\56bb45b7\\tmp\\gen_test --name-ko 아세트아미노펜",
+   "had_traceback": false,
+   "bytes": 697
+  },
+  {
+   "stage": "validate",
+   "at": "20261216T051820Z",
+   "log": "logs/pipeline-20261216T051820Z_validate.log",
+   "command": "C:\\Users\\KKY\\AppData\\Local\\micromamba\\envs\\core\\python.exe C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy\\skill\\synthesis-report\\scripts\\validate_input.py --name acetaminophen --smiles CC(=O)Nc1ccc(O)cc1 --out C:\\Users\\KKY\\.claude\\jobs\\56bb45b7\\tmp\\gen_test --name-ko 아세트아미노펜",
+   "had_traceback": false,
+   "bytes": 697
+  },
+  {
+   "stage": "validate",
+   "at": "20261217T104739Z",
+   "log": "logs/pipeline-20261217T104739Z_validate.log",
+   "command": "C:\\Users\\KKY\\AppData\\Local\\micromamba\\envs\\core\\python.exe C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy\\skill\\synthesis-report\\scripts\\validate_input.py --name acetaminophen --smiles CC(=O)NC1=CC=C(C=C1)O --out results\\reproducibility_validation\\acetaminophen --name-ko 아세트아미노펜",
+   "had_traceback": false,
+   "bytes": 704
+  },
+  {
+   "stage": "aizynth",
+   "at": "20261217T104829Z",
+   "log": "logs/pipeline-20261217T104829Z_aizynth.log",
+   "command": "C:\\Users\\KKY\\AppData\\Local\\micromamba\\envs\\aizynth\\python.exe C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy\\skill\\synthesis-report\\scripts\\run_aizynthfinder.py --out results\\reproducibility_validation\\acetaminophen --name acetaminophen --smiles CC(=O)NC1=CC=C(C=C1)O --data-dir C:\\Users\\KKY\\AppData\\Local\\organic_synthesis_kgy\\models\\aizynthfinder --seed 42",
+   "had_traceback": false,
+   "bytes": 968
+  },
+  {
+   "stage": "verify",
+   "at": "20261217T104829Z",
+   "log": "logs/pipeline-20261217T104829Z_verify.log",
+   "command": "C:\\Users\\KKY\\AppData\\Local\\micromamba\\envs\\core\\python.exe C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy\\skill\\synthesis-report\\scripts\\verify_route.py --dir results\\reproducibility_validation\\acetaminophen",
+   "had_traceback": false,
+   "bytes": 1104
+  },
+  {
+   "stage": "askcos",
+   "at": "20261217T104929Z",
+   "log": "logs/pipeline-20261217T104929Z_askcos.log",
+   "command": "C:\\Users\\KKY\\AppData\\Local\\micromamba\\envs\\core\\python.exe C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy\\skill\\synthesis-report\\scripts\\run_askcos.py --dir results\\reproducibility_validation\\acetaminophen --url http://localhost:9901",
+   "had_traceback": false,
+   "bytes": 547
+  },
+  {
+   "stage": "collect",
+   "at": "20261217T104929Z",
+   "log": "logs/pipeline-20261217T104929Z_collect.log",
+   "command": "C:\\Users\\KKY\\AppData\\Local\\micromamba\\envs\\core\\python.exe C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy\\skill\\synthesis-report\\scripts\\collect_results.py --dir results\\reproducibility_validation\\acetaminophen",
+   "had_traceback": false,
+   "bytes": 477
+  },
+  {
+   "stage": "drfp",
+   "at": "20261217T104929Z",
+   "log": "logs/pipeline-20261217T104929Z_drfp.log",
+   "command": "C:\\Users\\KKY\\AppData\\Local\\micromamba\\envs\\drfp\\python.exe C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy\\skill\\synthesis-report\\scripts\\run_drfp.py --dir results\\reproducibility_validation\\acetaminophen --repo C:\\Users\\KKY\\AppData\\Local\\organic_synthesis_kgy\\repos\\drfp --seed 42",
+   "had_traceback": false,
+   "bytes": 936
+  },
+  {
+   "stage": "figures",
+   "at": "20261217T104929Z",
+   "log": "logs/pipeline-20261217T104929Z_figures.log",
+   "command": "C:\\Users\\KKY\\AppData\\Local\\micromamba\\envs\\core\\python.exe C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy\\skill\\synthesis-report\\scripts\\make_figures.py --dir results\\reproducibility_validation\\acetaminophen --out results\\reproducibility_validation\\acetaminophen\\figures",
+   "had_traceback": false,
+   "bytes": 683
+  },
+  {
+   "stage": "names",
+   "at": "20261217T104929Z",
+   "log": "logs/pipeline-20261217T104929Z_names.log",
+   "command": "C:\\Users\\KKY\\AppData\\Local\\micromamba\\envs\\core\\python.exe C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy\\skill\\synthesis-report\\scripts\\resolve_names.py --dir results\\reproducibility_validation\\acetaminophen",
+   "had_traceback": false,
+   "bytes": 1800
+  },
+  {
+   "stage": "parrot",
+   "at": "20261217T104929Z",
+   "log": "logs/pipeline-20261217T104929Z_parrot.log",
+   "command": "C:\\Users\\KKY\\AppData\\Local\\micromamba\\envs\\core\\python.exe C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy\\skill\\synthesis-report\\scripts\\run_parrot.py --dir results\\reproducibility_validation\\acetaminophen --repo C:\\Users\\KKY\\AppData\\Local\\organic_synthesis_kgy\\repos\\Parrot --python C:\\Users\\KKY\\AppData\\Local\\micromamba\\envs\\parrot39\\python.exe --adapter C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy\\skill\\synthesis-report\\scripts\\parrot_windows_adapter.py",
+   "had_traceback": false,
+   "bytes": 1314
+  },
+  {
+   "stage": "versions",
+   "at": "20261217T104929Z",
+   "log": "logs/pipeline-20261217T104929Z_versions.log",
+   "command": "C:\\Users\\KKY\\AppData\\Local\\micromamba\\envs\\core\\python.exe C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy\\skill\\synthesis-report\\scripts\\write_model_versions.py --dir results\\reproducibility_validation\\acetaminophen",
+   "had_traceback": false,
+   "bytes": 793
+  },
+  {
+   "stage": "yieldbert",
+   "at": "20261217T104929Z",
+   "log": "logs/pipeline-20261217T104929Z_yieldbert.log",
+   "command": "C:\\Users\\KKY\\AppData\\Local\\micromamba\\envs\\yieldbert\\python.exe C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy\\skill\\synthesis-report\\scripts\\run_yieldbert.py --dir results\\reproducibility_validation\\acetaminophen --repo C:\\Users\\KKY\\AppData\\Local\\organic_synthesis_kgy\\repos\\rxn_yields --seed 42",
+   "had_traceback": false,
+   "bytes": 1218
+  },
+  {
+   "stage": "conditions",
+   "at": "20261217T105231Z",
+   "log": "logs/pipeline-20261217T105231Z_conditions.log",
+   "command": "C:\\Users\\KKY\\AppData\\Local\\micromamba\\envs\\core\\python.exe C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy\\skill\\synthesis-report\\scripts\\run_phase3.py --input-dir results\\reproducibility_validation\\acetaminophen\\route_analysis --output-dir results\\reproducibility_validation\\acetaminophen\\condition_prediction --repo C:\\Users\\KKY\\AppData\\Local\\organic_synthesis_kgy\\repos\\Parrot --python C:\\Users\\KKY\\AppData\\Local\\micromamba\\envs\\parrot39\\python.exe --adapter C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy\\skill\\synthesis-report\\scripts\\parrot_windows_adapter.py",
+   "had_traceback": true,
+   "bytes": 2008
+  },
+  {
+   "stage": "routes",
+   "at": "20261217T105231Z",
+   "log": "logs/pipeline-20261217T105231Z_routes.log",
+   "command": "C:\\Users\\KKY\\AppData\\Local\\micromamba\\envs\\core\\python.exe C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy\\skill\\synthesis-report\\scripts\\analyze_routes.py --input-dir results\\reproducibility_validation\\acetaminophen --output-dir results\\reproducibility_validation\\acetaminophen\\route_analysis --seed 42",
+   "had_traceback": true,
+   "bytes": 7073
+  },
+  {
+   "stage": "yields",
+   "at": "20261217T105231Z",
+   "log": "logs/pipeline-20261217T105231Z_yields.log",
+   "command": "C:\\Users\\KKY\\AppData\\Local\\micromamba\\envs\\core\\python.exe C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy\\skill\\synthesis-report\\scripts\\run_phase4.py --yield-dir results\\reproducibility_validation\\acetaminophen\\yield_prediction --route-analysis results\\reproducibility_validation\\acetaminophen\\route_analysis --conditions results\\reproducibility_validation\\acetaminophen\\condition_prediction --ord-dir C:\\Users\\KKY\\AppData\\Local\\organic_synthesis_kgy\\models\\ord --repo C:\\Users\\KKY\\AppData\\Local\\organic_synthesis_kgy\\repos\\ReactionT5",
+   "had_traceback": true,
+   "bytes": 23974
+  },
+  {
+   "stage": "routes",
+   "at": "20261217T105733Z",
+   "log": "logs/pipeline-20261217T105733Z_routes.log",
+   "command": "C:\\Users\\KKY\\AppData\\Local\\micromamba\\envs\\core\\python.exe C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy\\skill\\synthesis-report\\scripts\\analyze_routes.py --input-dir results\\reproducibility_validation\\acetaminophen --output-dir results\\reproducibility_validation\\acetaminophen\\route_analysis --seed 42",
+   "had_traceback": false,
+   "bytes": 647
+  },
+  {
+   "stage": "conditions",
+   "at": "20261217T105821Z",
+   "log": "logs/pipeline-20261217T105821Z_conditions.log",
+   "command": "C:\\Users\\KKY\\AppData\\Local\\micromamba\\envs\\core\\python.exe C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy\\skill\\synthesis-report\\scripts\\run_phase3.py --input-dir results\\reproducibility_validation\\acetaminophen --output-dir results\\reproducibility_validation\\acetaminophen\\condition_prediction --repo C:\\Users\\KKY\\AppData\\Local\\organic_synthesis_kgy\\repos\\Parrot --python C:\\Users\\KKY\\AppData\\Local\\micromamba\\envs\\parrot39\\python.exe --adapter C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy\\skill\\synthesis-report\\scripts\\parrot_windows_adapter.py",
+   "had_traceback": false,
+   "bytes": 4207
+  },
+  {
+   "stage": "yields",
+   "at": "20261217T110114Z",
+   "log": "logs/pipeline-20261217T110114Z_yields.log",
+   "command": "C:\\Users\\KKY\\AppData\\Local\\micromamba\\envs\\core\\python.exe C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy\\skill\\synthesis-report\\scripts\\run_phase4.py --yield-dir results\\reproducibility_validation\\acetaminophen\\yield_prediction --route-analysis results\\reproducibility_validation\\acetaminophen\\route_analysis --conditions results\\reproducibility_validation\\acetaminophen\\condition_prediction --ord-dir C:\\Users\\KKY\\AppData\\Local\\organic_synthesis_kgy\\models\\ord --repo C:\\Users\\KKY\\AppData\\Local\\organic_synthesis_kgy\\repos\\ReactionT5",
+   "had_traceback": true,
+   "bytes": 24122
+  },
+  {
+   "stage": "yields",
+   "at": "20261217T110238Z",
+   "log": "logs/pipeline-20261217T110238Z_yields.log",
+   "command": "C:\\Users\\KKY\\AppData\\Local\\micromamba\\envs\\core\\python.exe C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy\\skill\\synthesis-report\\scripts\\run_phase4.py --yield-dir results\\reproducibility_validation\\acetaminophen\\yield_prediction --route-analysis results\\reproducibility_validation\\acetaminophen\\route_analysis --conditions results\\reproducibility_validation\\acetaminophen\\condition_prediction\\predictions\\condition_predictions.json --ord-dir C:\\Users\\KKY\\AppData\\Local\\organic_synthesis_kgy\\models\\ord --repo C:\\Users\\KKY\\AppData\\Local\\organic_synthesis_kgy\\repos\\ReactionT5",
+   "had_traceback": true,
+   "bytes": 24465
+  },
+  {
+   "stage": "yields",
+   "at": "20261217T110359Z",
+   "log": "logs/pipeline-20261217T110359Z_yields.log",
+   "command": "C:\\Users\\KKY\\AppData\\Local\\micromamba\\envs\\core\\python.exe C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy\\skill\\synthesis-report\\scripts\\run_phase4.py --yield-dir results\\reproducibility_validation\\acetaminophen\\yield_prediction --route-analysis results\\reproducibility_validation\\acetaminophen\\route_analysis --conditions results\\reproducibility_validation\\acetaminophen\\condition_prediction\\predictions\\condition_predictions.json --ord-dir C:\\Users\\KKY\\AppData\\Local\\organic_synthesis_kgy\\models\\ord --repo C:\\Users\\KKY\\AppData\\Local\\organic_synthesis_kgy\\repos\\ReactionT5 --model-python C:\\Users\\KKY\\AppData\\Local\\micromamba\\envs\\yieldbert\\python.exe --drfp-python C:\\Users\\KKY\\AppData\\Local\\micromamba\\envs\\drfp\\python.exe --analysis-python C:\\Users\\KKY\\AppData\\Local\\micromamba\\envs\\core\\python.exe",
+   "had_traceback": true,
+   "bytes": 23246
+  },
+  {
+   "stage": "yields",
+   "at": "20261217T110642Z",
+   "log": "logs/pipeline-20261217T110642Z_yields.log",
+   "command": "C:\\Users\\KKY\\AppData\\Local\\micromamba\\envs\\core\\python.exe C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy\\skill\\synthesis-report\\scripts\\run_phase4.py --yield-dir results\\reproducibility_validation\\acetaminophen\\yield_prediction --route-analysis results\\reproducibility_validation\\acetaminophen\\route_analysis --conditions results\\reproducibility_validation\\acetaminophen\\condition_prediction\\predictions\\condition_predictions.json --ord-dir C:\\Users\\KKY\\AppData\\Local\\organic_synthesis_kgy\\datasets\\reactiont5_ord\\extracted --repo C:\\Users\\KKY\\AppData\\Local\\organic_synthesis_kgy\\repos\\ReactionT5 --model-python C:\\Users\\KKY\\AppData\\Local\\micromamba\\envs\\yieldbert\\python.exe --drfp-python C:\\Users\\KKY\\AppData\\Local\\micromamba\\envs\\drfp\\python.exe --analysis-python C:\\Users\\KKY\\AppData\\Local\\micromamba\\envs\\core\\python.exe",
+   "had_traceback": true,
+   "bytes": 19946
+  },
+  {
+   "stage": "mopac",
+   "at": "20261217T120059Z",
+   "log": "logs/pipeline-20261217T120059Z_mopac.log",
+   "command": "C:\\Users\\KKY\\AppData\\Local\\micromamba\\envs\\core\\python.exe C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy\\skill\\synthesis-report\\scripts\\run_phase7.py --out-dir results\\reproducibility_validation\\acetaminophen\\quantum_chemistry --reaction-registry results\\reproducibility_validation\\acetaminophen\\route_analysis\\reaction_registry.json --bond-changes results\\reproducibility_validation\\acetaminophen\\route_analysis\\bond_change_analysis.json --reactions X009 X003 X020 X019 --target-molecule CC(=O)Nc1ccc(O)cc1",
+   "had_traceback": true,
+   "bytes": 8636
+  },
+  {
+   "stage": "mopac",
+   "at": "20261217T120333Z",
+   "log": "logs/pipeline-20261217T120333Z_mopac.log",
+   "command": "C:\\Users\\KKY\\AppData\\Local\\micromamba\\envs\\core\\python.exe C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy\\skill\\synthesis-report\\scripts\\run_phase7.py --out-dir results\\reproducibility_validation\\acetaminophen\\quantum_chemistry --reaction-registry results\\reproducibility_validation\\acetaminophen\\route_analysis\\reaction_registry.json --bond-changes results\\reproducibility_validation\\acetaminophen\\route_analysis\\bond_change_analysis.json --reactions X009 X003 X020 X019 --handoff-list results\\reproducibility_validation\\acetaminophen\\route_analysis\\phase7_9_molecule_list.json --names results\\reproducibility_validation\\acetaminophen\\raw\\name_lookup.json --target-molecule CC(=O)Nc1ccc(O)cc1",
+   "had_traceback": true,
+   "bytes": 9379
+  },
+  {
+   "stage": "mopac",
+   "at": "20261217T120438Z",
+   "log": "logs/pipeline-20261217T120438Z_mopac.log",
+   "command": "C:\\Users\\KKY\\AppData\\Local\\micromamba\\envs\\core\\python.exe C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy\\skill\\synthesis-report\\scripts\\run_phase7.py --out-dir results\\reproducibility_validation\\acetaminophen\\quantum_chemistry --reaction-registry results\\reproducibility_validation\\acetaminophen\\route_analysis\\reaction_registry.json --bond-changes results\\reproducibility_validation\\acetaminophen\\route_analysis\\bond_change_analysis.json --reactions X009 X003 X020 X019 --handoff-list results\\reproducibility_validation\\acetaminophen\\route_analysis\\phase7_9_molecule_list.json --names results\\reproducibility_validation\\acetaminophen\\raw\\name_lookup.json --target-molecule CC(=O)Nc1ccc(O)cc1",
+   "had_traceback": false,
+   "bytes": 4131
+  },
+  {
+   "stage": "episuite",
+   "at": "20261217T120607Z",
+   "log": "logs/pipeline-20261217T120607Z_episuite.log",
+   "command": "C:\\Users\\KKY\\AppData\\Local\\micromamba\\envs\\core\\python.exe C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy\\skill\\synthesis-report\\scripts\\run_episuite.py --episuite-dir C:/Users/KKY/AppData/Local/organic_synthesis_kgy/episuite --input-json results\\reproducibility_validation\\acetaminophen\\quantum_chemistry\\phase8_input.json --out-dir results\\reproducibility_validation\\acetaminophen\\physicochemical_properties",
+   "had_traceback": false,
+   "bytes": 749
+  },
+  {
+   "stage": "episuite_package",
+   "at": "20261217T120714Z",
+   "log": "logs/pipeline-20261217T120714Z_episuite_package.log",
+   "command": "C:\\Users\\KKY\\AppData\\Local\\micromamba\\envs\\core\\python.exe C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy\\skill\\synthesis-report\\scripts\\build_phase8_package.py --dir results\\reproducibility_validation\\acetaminophen\\physicochemical_properties --target-molecule CC(=O)Nc1ccc(O)cc1",
+   "had_traceback": true,
+   "bytes": 1341
+  },
+  {
+   "stage": "episuite_parse",
+   "at": "20261217T120714Z",
+   "log": "logs/pipeline-20261217T120714Z_episuite_parse.log",
+   "command": "C:\\Users\\KKY\\AppData\\Local\\micromamba\\envs\\core\\python.exe C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy\\skill\\synthesis-report\\scripts\\parse_episuite.py --run-manifest results\\reproducibility_validation\\acetaminophen\\physicochemical_properties\\run_manifest.json --out-dir results\\reproducibility_validation\\acetaminophen\\physicochemical_properties",
+   "had_traceback": false,
+   "bytes": 650
+  },
+  {
+   "stage": "episuite_analyze",
+   "at": "20261217T120810Z",
+   "log": "logs/pipeline-20261217T120810Z_episuite_analyze.log",
+   "command": "C:\\Users\\KKY\\AppData\\Local\\micromamba\\envs\\core\\python.exe C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy\\skill\\synthesis-report\\scripts\\analyze_properties.py --parsed results\\reproducibility_validation\\acetaminophen\\physicochemical_properties\\parsed\\parsed_properties.json --run-manifest results\\reproducibility_validation\\acetaminophen\\physicochemical_properties\\run_manifest.json --targets results\\reproducibility_validation\\acetaminophen\\quantum_chemistry\\phase8_input.json --out-dir results\\reproducibility_validation\\acetaminophen\\physicochemical_properties",
+   "had_traceback": false,
+   "bytes": 875
+  },
+  {
+   "stage": "episuite_figures",
+   "at": "20261217T120810Z",
+   "log": "logs/pipeline-20261217T120810Z_episuite_figures.log",
+   "command": "C:\\Users\\KKY\\AppData\\Local\\micromamba\\envs\\core\\python.exe C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy\\skill\\synthesis-report\\scripts\\make_property_figures.py --registry results\\reproducibility_validation\\acetaminophen\\physicochemical_properties\\property_registry.json --comparison results\\reproducibility_validation\\acetaminophen\\physicochemical_properties\\property_comparison.json --out-dir results\\reproducibility_validation\\acetaminophen\\physicochemical_properties\\figures",
+   "had_traceback": false,
+   "bytes": 817
+  },
+  {
+   "stage": "episuite_package",
+   "at": "20261217T120810Z",
+   "log": "logs/pipeline-20261217T120810Z_episuite_package.log",
+   "command": "C:\\Users\\KKY\\AppData\\Local\\micromamba\\envs\\core\\python.exe C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy\\skill\\synthesis-report\\scripts\\build_phase8_package.py --dir results\\reproducibility_validation\\acetaminophen\\physicochemical_properties --target-molecule CC(=O)Nc1ccc(O)cc1",
+   "had_traceback": true,
+   "bytes": 1102
+  },
+  {
+   "stage": "episuite_package",
+   "at": "20261217T120828Z",
+   "log": "logs/pipeline-20261217T120828Z_episuite_package.log",
+   "command": "C:\\Users\\KKY\\AppData\\Local\\micromamba\\envs\\core\\python.exe C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy\\skill\\synthesis-report\\scripts\\build_phase8_package.py --dir results\\reproducibility_validation\\acetaminophen\\physicochemical_properties --target-molecule CC(=O)Nc1ccc(O)cc1",
+   "had_traceback": true,
+   "bytes": 1102
+  },
+  {
+   "stage": "episuite_smoke",
+   "at": "20261217T120828Z",
+   "log": "logs/pipeline-20261217T120828Z_episuite_smoke.log",
+   "command": "C:\\Users\\KKY\\AppData\\Local\\micromamba\\envs\\core\\python.exe C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy\\skill\\synthesis-report\\scripts\\smoke_test_episuite.py --smoke-dir results\\reproducibility_validation\\acetaminophen\\physicochemical_properties\\smoke_test --parsed results\\reproducibility_validation\\acetaminophen\\physicochemical_properties\\parsed\\parsed_properties.json --run-manifest results\\reproducibility_validation\\acetaminophen\\physicochemical_properties\\run_manifest.json --input-smi results\\reproducibility_validation\\acetaminophen\\physicochemical_properties\\logs\\run_input.smi",
+   "had_traceback": true,
+   "bytes": 1378
+  },
+  {
+   "stage": "episuite_package",
+   "at": "20261217T120844Z",
+   "log": "logs/pipeline-20261217T120844Z_episuite_package.log",
+   "command": "C:\\Users\\KKY\\AppData\\Local\\micromamba\\envs\\core\\python.exe C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy\\skill\\synthesis-report\\scripts\\build_phase8_package.py --dir results\\reproducibility_validation\\acetaminophen\\physicochemical_properties --target-molecule CC(=O)Nc1ccc(O)cc1",
+   "had_traceback": true,
+   "bytes": 1343
+  },
+  {
+   "stage": "episuite_smoke",
+   "at": "20261217T120844Z",
+   "log": "logs/pipeline-20261217T120844Z_episuite_smoke.log",
+   "command": "C:\\Users\\KKY\\AppData\\Local\\micromamba\\envs\\core\\python.exe C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy\\skill\\synthesis-report\\scripts\\smoke_test_episuite.py --smoke-dir results\\reproducibility_validation\\acetaminophen\\physicochemical_properties\\smoke_test --parsed results\\reproducibility_validation\\acetaminophen\\physicochemical_properties\\parsed\\parsed_properties.json --run-manifest results\\reproducibility_validation\\acetaminophen\\physicochemical_properties\\run_manifest.json --input-smi results\\reproducibility_validation\\acetaminophen\\physicochemical_properties\\logs\\run_input.smi",
+   "had_traceback": false,
+   "bytes": 2075
+  },
+  {
+   "stage": "episuite_smoke",
+   "at": "20261217T120956Z",
+   "log": "logs/pipeline-20261217T120956Z_episuite_smoke.log",
+   "command": "C:\\Users\\KKY\\AppData\\Local\\micromamba\\envs\\core\\python.exe C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy\\skill\\synthesis-report\\scripts\\smoke_test_episuite.py --smoke-dir results\\reproducibility_validation\\acetaminophen\\physicochemical_properties\\smoke_test --parsed results\\reproducibility_validation\\acetaminophen\\physicochemical_properties\\parsed\\parsed_properties.json --run-manifest results\\reproducibility_validation\\acetaminophen\\physicochemical_properties\\run_manifest.json --input-smi results\\reproducibility_validation\\acetaminophen\\physicochemical_properties\\logs\\run_input.smi",
+   "had_traceback": true,
+   "bytes": 1167
+  },
+  {
+   "stage": "episuite_smoke",
+   "at": "20261217T121026Z",
+   "log": "logs/pipeline-20261217T121026Z_episuite_smoke.log",
+   "command": "C:\\Users\\KKY\\AppData\\Local\\micromamba\\envs\\core\\python.exe C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy\\skill\\synthesis-report\\scripts\\smoke_test_episuite.py --smoke-dir results\\reproducibility_validation\\acetaminophen\\physicochemical_properties\\smoke_test --parsed results\\reproducibility_validation\\acetaminophen\\physicochemical_properties\\parsed\\parsed_properties.json --run-manifest results\\reproducibility_validation\\acetaminophen\\physicochemical_properties\\run_manifest.json --input-smi results\\reproducibility_validation\\acetaminophen\\physicochemical_properties\\logs\\run_input.smi",
+   "had_traceback": false,
+   "bytes": 2076
+  },
+  {
+   "stage": "episuite_smoke",
+   "at": "20261217T121224Z",
+   "log": "logs/pipeline-20261217T121224Z_episuite_smoke.log",
+   "command": "C:\\Users\\KKY\\AppData\\Local\\micromamba\\envs\\core\\python.exe C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy\\skill\\synthesis-report\\scripts\\smoke_test_episuite.py --smoke-dir results\\reproducibility_validation\\acetaminophen\\physicochemical_properties\\smoke_test --parsed results\\reproducibility_validation\\acetaminophen\\physicochemical_properties\\parsed\\parsed_properties.json --run-manifest results\\reproducibility_validation\\acetaminophen\\physicochemical_properties\\run_manifest.json --input-smi results\\reproducibility_validation\\acetaminophen\\physicochemical_properties\\logs\\run_input.smi",
+   "had_traceback": false,
+   "bytes": 2076
+  },
+  {
+   "stage": "episuite_package",
+   "at": "20261217T121258Z",
+   "log": "logs/pipeline-20261217T121258Z_episuite_package.log",
+   "command": "C:\\Users\\KKY\\AppData\\Local\\micromamba\\envs\\core\\python.exe C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy\\skill\\synthesis-report\\scripts\\build_phase8_package.py --dir results\\reproducibility_validation\\acetaminophen\\physicochemical_properties --target-molecule CC(=O)Nc1ccc(O)cc1",
+   "had_traceback": false,
+   "bytes": 1240
+  },
+  {
+   "stage": "ds",
+   "at": "20261217T121341Z",
+   "log": "logs/pipeline-20261217T121341Z_ds.log",
+   "command": "C:\\Users\\KKY\\AppData\\Local\\micromamba\\envs\\core\\python.exe C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy\\skill\\synthesis-report\\scripts\\run_ds_analysis.py --ds-root C:/Program Files/BIOVIA/Discovery Studio 2025 --qc-dir results\\reproducibility_validation\\acetaminophen\\quantum_chemistry --work-dir C:\\Users\\KKY\\AppData\\Local\\organic_synthesis_kgy\\ds_work --out-dir results\\reproducibility_validation\\acetaminophen\\structure_visualization --script C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy\\skill\\synthesis-report\\scripts\\ds_analysis.pl",
+   "had_traceback": false,
+   "bytes": 964
+  },
+  {
+   "stage": "ds",
+   "at": "20261217T121413Z",
+   "log": "logs/pipeline-20261217T121413Z_ds.log",
+   "command": "C:\\Users\\KKY\\AppData\\Local\\micromamba\\envs\\core\\python.exe C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy\\skill\\synthesis-report\\scripts\\run_ds_analysis.py --ds-root C:/Program Files/BIOVIA/Discovery Studio 2025 --qc-dir results\\reproducibility_validation\\acetaminophen\\quantum_chemistry --work-dir C:\\Users\\KKY\\AppData\\Local\\organic_synthesis_kgy\\ds_work --out-dir results\\reproducibility_validation\\acetaminophen\\structure_visualization --script C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy\\skill\\synthesis-report\\scripts\\ds_analyze.pl",
+   "had_traceback": false,
+   "bytes": 948
+  },
+  {
+   "stage": "evidence_package",
+   "at": "20261217T121436Z",
+   "log": "logs/pipeline-20261217T121436Z_evidence_package.log",
+   "command": "C:\\Users\\KKY\\AppData\\Local\\micromamba\\envs\\core\\python.exe C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy\\skill\\synthesis-report\\scripts\\build_evidence_package.py --root C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy --results-dir results/reproducibility_validation/acetaminophen",
+   "had_traceback": false,
+   "bytes": 577
+  },
+  {
+   "stage": "integrate",
+   "at": "20261217T121436Z",
+   "log": "logs/pipeline-20261217T121436Z_integrate.log",
+   "command": "C:\\Users\\KKY\\AppData\\Local\\micromamba\\envs\\core\\python.exe C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy\\skill\\synthesis-report\\scripts\\build_integration.py --root C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy --results-dir results/reproducibility_validation/acetaminophen --out-dir results\\reproducibility_validation\\acetaminophen\\integrated_analysis",
+   "had_traceback": false,
+   "bytes": 3531
+  },
+  {
+   "stage": "opencode_package",
+   "at": "20261217T121436Z",
+   "log": "logs/pipeline-20261217T121436Z_opencode_package.log",
+   "command": "C:\\Users\\KKY\\AppData\\Local\\micromamba\\envs\\core\\python.exe C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy\\skill\\synthesis-report\\scripts\\build_opencode_package.py --root C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy --results-dir results/reproducibility_validation/acetaminophen",
+   "had_traceback": false,
+   "bytes": 880
+  },
+  {
+   "stage": "report_package",
+   "at": "20261217T121436Z",
+   "log": "logs/pipeline-20261217T121436Z_report_package.log",
+   "command": "C:\\Users\\KKY\\AppData\\Local\\micromamba\\envs\\core\\python.exe C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy\\skill\\synthesis-report\\scripts\\build_report_package.py --root C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy --results-dir results/reproducibility_validation/acetaminophen",
+   "had_traceback": false,
+   "bytes": 683
+  },
+  {
+   "stage": "report_prompt",
+   "at": "20261217T121436Z",
+   "log": "logs/pipeline-20261217T121436Z_report_prompt.log",
+   "command": "C:\\Users\\KKY\\AppData\\Local\\micromamba\\envs\\core\\python.exe C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy\\skill\\synthesis-report\\scripts\\build_report_prompt.py --root C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy --results-dir results/reproducibility_validation/acetaminophen",
+   "had_traceback": false,
+   "bytes": 710
+  },
+  {
+   "stage": "evidence_package",
+   "at": "20261217T121701Z",
+   "log": "logs/pipeline-20261217T121701Z_evidence_package.log",
+   "command": "C:\\Users\\KKY\\AppData\\Local\\micromamba\\envs\\core\\python.exe C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy\\skill\\synthesis-report\\scripts\\build_evidence_package.py --root C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy --results-dir results/reproducibility_validation/acetaminophen",
+   "had_traceback": false,
+   "bytes": 550
+  },
+  {
+   "stage": "integrate",
+   "at": "20261217T121701Z",
+   "log": "logs/pipeline-20261217T121701Z_integrate.log",
+   "command": "C:\\Users\\KKY\\AppData\\Local\\micromamba\\envs\\core\\python.exe C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy\\skill\\synthesis-report\\scripts\\build_integration.py --root C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy --results-dir results/reproducibility_validation/acetaminophen --out-dir results\\reproducibility_validation\\acetaminophen\\integrated_analysis",
+   "had_traceback": false,
+   "bytes": 3178
+  },
+  {
+   "stage": "opencode_package",
+   "at": "20261217T121701Z",
+   "log": "logs/pipeline-20261217T121701Z_opencode_package.log",
+   "command": "C:\\Users\\KKY\\AppData\\Local\\micromamba\\envs\\core\\python.exe C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy\\skill\\synthesis-report\\scripts\\build_opencode_package.py --root C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy --results-dir results/reproducibility_validation/acetaminophen",
+   "had_traceback": false,
+   "bytes": 880
+  },
+  {
+   "stage": "report_package",
+   "at": "20261217T121701Z",
+   "log": "logs/pipeline-20261217T121701Z_report_package.log",
+   "command": "C:\\Users\\KKY\\AppData\\Local\\micromamba\\envs\\core\\python.exe C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy\\skill\\synthesis-report\\scripts\\build_report_package.py --root C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy --results-dir results/reproducibility_validation/acetaminophen",
+   "had_traceback": false,
+   "bytes": 683
+  },
+  {
+   "stage": "report_prompt",
+   "at": "20261217T121701Z",
+   "log": "logs/pipeline-20261217T121701Z_report_prompt.log",
+   "command": "C:\\Users\\KKY\\AppData\\Local\\micromamba\\envs\\core\\python.exe C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy\\skill\\synthesis-report\\scripts\\build_report_prompt.py --root C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy --results-dir results/reproducibility_validation/acetaminophen",
+   "had_traceback": false,
+   "bytes": 710
+  },
+  {
+   "stage": "ds_analyze",
+   "at": "20261217T121827Z",
+   "log": "logs/pipeline-20261217T121827Z_ds_analyze.log",
+   "command": "C:\\Users\\KKY\\AppData\\Local\\micromamba\\envs\\core\\python.exe C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy\\skill\\synthesis-report\\scripts\\analyze_ds_structures.py --dir results\\reproducibility_validation\\acetaminophen\\structure_visualization --qc-dir results\\reproducibility_validation\\acetaminophen\\quantum_chemistry",
+   "had_traceback": false,
+   "bytes": 546
+  },
+  {
+   "stage": "ds_figures",
+   "at": "20261217T121827Z",
+   "log": "logs/pipeline-20261217T121827Z_ds_figures.log",
+   "command": "C:\\Users\\KKY\\AppData\\Local\\micromamba\\envs\\core\\python.exe C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy\\skill\\synthesis-report\\scripts\\make_structure_figures.py --dir results\\reproducibility_validation\\acetaminophen\\structure_visualization --qc-dir results\\reproducibility_validation\\acetaminophen\\quantum_chemistry",
+   "had_traceback": true,
+   "bytes": 1549
+  },
+  {
+   "stage": "ds_package",
+   "at": "20261217T121827Z",
+   "log": "logs/pipeline-20261217T121827Z_ds_package.log",
+   "command": "C:\\Users\\KKY\\AppData\\Local\\micromamba\\envs\\core\\python.exe C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy\\skill\\synthesis-report\\scripts\\build_phase9_package.py --dir results\\reproducibility_validation\\acetaminophen\\structure_visualization --qc-dir results\\reproducibility_validation\\acetaminophen\\quantum_chemistry --ds-root C:/Program Files/BIOVIA/Discovery Studio 2025 --work-dir C:\\Users\\KKY\\AppData\\Local\\organic_synthesis_kgy\\ds_work",
+   "had_traceback": true,
+   "bytes": 1466
+  },
+  {
+   "stage": "ds_figures",
+   "at": "20261217T121900Z",
+   "log": "logs/pipeline-20261217T121900Z_ds_figures.log",
+   "command": "C:\\Users\\KKY\\AppData\\Local\\micromamba\\envs\\core\\python.exe C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy\\skill\\synthesis-report\\scripts\\make_structure_figures.py --dir results\\reproducibility_validation\\acetaminophen\\structure_visualization --qc-dir results\\reproducibility_validation\\acetaminophen\\quantum_chemistry",
+   "had_traceback": false,
+   "bytes": 610
+  },
+  {
+   "stage": "ds_package",
+   "at": "20261217T121900Z",
+   "log": "logs/pipeline-20261217T121900Z_ds_package.log",
+   "command": "C:\\Users\\KKY\\AppData\\Local\\micromamba\\envs\\core\\python.exe C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy\\skill\\synthesis-report\\scripts\\build_phase9_package.py --dir results\\reproducibility_validation\\acetaminophen\\structure_visualization --qc-dir results\\reproducibility_validation\\acetaminophen\\quantum_chemistry --ds-root C:/Program Files/BIOVIA/Discovery Studio 2025 --work-dir C:\\Users\\KKY\\AppData\\Local\\organic_synthesis_kgy\\ds_work",
+   "had_traceback": true,
+   "bytes": 1125
+  },
+  {
+   "stage": "ds_package",
+   "at": "20261217T121923Z",
+   "log": "logs/pipeline-20261217T121923Z_ds_package.log",
+   "command": "C:\\Users\\KKY\\AppData\\Local\\micromamba\\envs\\core\\python.exe C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy\\skill\\synthesis-report\\scripts\\build_phase9_package.py --dir results\\reproducibility_validation\\acetaminophen\\structure_visualization --qc-dir results\\reproducibility_validation\\acetaminophen\\quantum_chemistry --ds-root C:/Program Files/BIOVIA/Discovery Studio 2025 --work-dir C:\\Users\\KKY\\AppData\\Local\\organic_synthesis_kgy\\ds_work",
+   "had_traceback": false,
+   "bytes": 952
+  },
+  {
+   "stage": "evidence_package",
+   "at": "20261217T121934Z",
+   "log": "logs/pipeline-20261217T121934Z_evidence_package.log",
+   "command": "C:\\Users\\KKY\\AppData\\Local\\micromamba\\envs\\core\\python.exe C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy\\skill\\synthesis-report\\scripts\\build_evidence_package.py --root C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy --results-dir results/reproducibility_validation/acetaminophen",
+   "had_traceback": false,
+   "bytes": 550
+  },
+  {
+   "stage": "integrate",
+   "at": "20261217T121934Z",
+   "log": "logs/pipeline-20261217T121934Z_integrate.log",
+   "command": "C:\\Users\\KKY\\AppData\\Local\\micromamba\\envs\\core\\python.exe C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy\\skill\\synthesis-report\\scripts\\build_integration.py --root C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy --results-dir results/reproducibility_validation/acetaminophen --out-dir results\\reproducibility_validation\\acetaminophen\\integrated_analysis",
+   "had_traceback": false,
+   "bytes": 2903
+  },
+  {
+   "stage": "opencode_package",
+   "at": "20261217T121934Z",
+   "log": "logs/pipeline-20261217T121934Z_opencode_package.log",
+   "command": "C:\\Users\\KKY\\AppData\\Local\\micromamba\\envs\\core\\python.exe C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy\\skill\\synthesis-report\\scripts\\build_opencode_package.py --root C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy --results-dir results/reproducibility_validation/acetaminophen",
+   "had_traceback": false,
+   "bytes": 880
+  },
+  {
+   "stage": "report_package",
+   "at": "20261217T121934Z",
+   "log": "logs/pipeline-20261217T121934Z_report_package.log",
+   "command": "C:\\Users\\KKY\\AppData\\Local\\micromamba\\envs\\core\\python.exe C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy\\skill\\synthesis-report\\scripts\\build_report_package.py --root C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy --results-dir results/reproducibility_validation/acetaminophen",
+   "had_traceback": false,
+   "bytes": 683
+  },
+  {
+   "stage": "report_prompt",
+   "at": "20261217T121934Z",
+   "log": "logs/pipeline-20261217T121934Z_report_prompt.log",
+   "command": "C:\\Users\\KKY\\AppData\\Local\\micromamba\\envs\\core\\python.exe C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy\\skill\\synthesis-report\\scripts\\build_report_prompt.py --root C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy --results-dir results/reproducibility_validation/acetaminophen",
+   "had_traceback": false,
+   "bytes": 710
+  },
+  {
+   "stage": "ds_figures",
+   "at": "20261217T122245Z",
+   "log": "logs/pipeline-20261217T122245Z_ds_figures.log",
+   "command": "C:\\Users\\KKY\\AppData\\Local\\micromamba\\envs\\core\\python.exe C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy\\skill\\synthesis-report\\scripts\\make_structure_figures.py --dir results\\reproducibility_validation\\acetaminophen\\structure_visualization --qc-dir results\\reproducibility_validation\\acetaminophen\\quantum_chemistry",
+   "had_traceback": false,
+   "bytes": 610
+  },
+  {
+   "stage": "ds_package",
+   "at": "20261217T122245Z",
+   "log": "logs/pipeline-20261217T122245Z_ds_package.log",
+   "command": "C:\\Users\\KKY\\AppData\\Local\\micromamba\\envs\\core\\python.exe C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy\\skill\\synthesis-report\\scripts\\build_phase9_package.py --dir results\\reproducibility_validation\\acetaminophen\\structure_visualization --qc-dir results\\reproducibility_validation\\acetaminophen\\quantum_chemistry --ds-root C:/Program Files/BIOVIA/Discovery Studio 2025 --work-dir C:\\Users\\KKY\\AppData\\Local\\organic_synthesis_kgy\\ds_work",
+   "had_traceback": false,
+   "bytes": 832
+  },
+  {
+   "stage": "ds_package",
+   "at": "20261217T122307Z",
+   "log": "logs/pipeline-20261217T122307Z_ds_package.log",
+   "command": "C:\\Users\\KKY\\AppData\\Local\\micromamba\\envs\\core\\python.exe C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy\\skill\\synthesis-report\\scripts\\build_phase9_package.py --dir results\\reproducibility_validation\\acetaminophen\\structure_visualization --qc-dir results\\reproducibility_validation\\acetaminophen\\quantum_chemistry --ds-root C:/Program Files/BIOVIA/Discovery Studio 2025 --work-dir C:\\Users\\KKY\\AppData\\Local\\organic_synthesis_kgy\\ds_work",
+   "had_traceback": false,
+   "bytes": 952
+  },
+  {
+   "stage": "evidence_package",
+   "at": "20261217T122406Z",
+   "log": "logs/pipeline-20261217T122406Z_evidence_package.log",
+   "command": "C:\\Users\\KKY\\AppData\\Local\\micromamba\\envs\\core\\python.exe C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy\\skill\\synthesis-report\\scripts\\build_evidence_package.py --root C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy --results-dir results/reproducibility_validation/acetaminophen",
+   "had_traceback": false,
+   "bytes": 550
+  },
+  {
+   "stage": "integrate",
+   "at": "20261217T122406Z",
+   "log": "logs/pipeline-20261217T122406Z_integrate.log",
+   "command": "C:\\Users\\KKY\\AppData\\Local\\micromamba\\envs\\core\\python.exe C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy\\skill\\synthesis-report\\scripts\\build_integration.py --root C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy --results-dir results/reproducibility_validation/acetaminophen --out-dir results\\reproducibility_validation\\acetaminophen\\integrated_analysis",
+   "had_traceback": false,
+   "bytes": 2903
+  },
+  {
+   "stage": "opencode_package",
+   "at": "20261217T122406Z",
+   "log": "logs/pipeline-20261217T122406Z_opencode_package.log",
+   "command": "C:\\Users\\KKY\\AppData\\Local\\micromamba\\envs\\core\\python.exe C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy\\skill\\synthesis-report\\scripts\\build_opencode_package.py --root C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy --results-dir results/reproducibility_validation/acetaminophen",
+   "had_traceback": false,
+   "bytes": 880
+  },
+  {
+   "stage": "report_package",
+   "at": "20261217T122406Z",
+   "log": "logs/pipeline-20261217T122406Z_report_package.log",
+   "command": "C:\\Users\\KKY\\AppData\\Local\\micromamba\\envs\\core\\python.exe C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy\\skill\\synthesis-report\\scripts\\build_report_package.py --root C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy --results-dir results/reproducibility_validation/acetaminophen",
+   "had_traceback": false,
+   "bytes": 683
+  },
+  {
+   "stage": "report_prompt",
+   "at": "20261217T122406Z",
+   "log": "logs/pipeline-20261217T122406Z_report_prompt.log",
+   "command": "C:\\Users\\KKY\\AppData\\Local\\micromamba\\envs\\core\\python.exe C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy\\skill\\synthesis-report\\scripts\\build_report_prompt.py --root C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy --results-dir results/reproducibility_validation/acetaminophen",
+   "had_traceback": false,
+   "bytes": 710
+  },
+  {
+   "stage": "mopac",
+   "at": "20261217T122439Z",
+   "log": "logs/pipeline-20261217T122439Z_mopac.log",
+   "command": "C:\\Users\\KKY\\AppData\\Local\\micromamba\\envs\\core\\python.exe C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy\\skill\\synthesis-report\\scripts\\run_phase7.py --out-dir results\\reproducibility_validation\\acetaminophen\\quantum_chemistry --reaction-registry results\\reproducibility_validation\\acetaminophen\\route_analysis\\reaction_registry.json --bond-changes results\\reproducibility_validation\\acetaminophen\\route_analysis\\bond_change_analysis.json --reactions X009 X003 X020 X019 --handoff-list results\\reproducibility_validation\\acetaminophen\\route_analysis\\phase7_9_molecule_list.json --names results\\reproducibility_validation\\acetaminophen\\raw\\name_lookup.json --target-molecule CC(=O)Nc1ccc(O)cc1",
+   "had_traceback": false,
+   "bytes": 5271
+  },
+  {
+   "stage": "ds_analyze",
+   "at": "20261217T122510Z",
+   "log": "logs/pipeline-20261217T122510Z_ds_analyze.log",
+   "command": "C:\\Users\\KKY\\AppData\\Local\\micromamba\\envs\\core\\python.exe C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy\\skill\\synthesis-report\\scripts\\analyze_ds_structures.py --dir results\\reproducibility_validation\\acetaminophen\\structure_visualization --qc-dir results\\reproducibility_validation\\acetaminophen\\quantum_chemistry",
+   "had_traceback": false,
+   "bytes": 546
+  },
+  {
+   "stage": "ds_figures",
+   "at": "20261217T122510Z",
+   "log": "logs/pipeline-20261217T122510Z_ds_figures.log",
+   "command": "C:\\Users\\KKY\\AppData\\Local\\micromamba\\envs\\core\\python.exe C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy\\skill\\synthesis-report\\scripts\\make_structure_figures.py --dir results\\reproducibility_validation\\acetaminophen\\structure_visualization --qc-dir results\\reproducibility_validation\\acetaminophen\\quantum_chemistry",
+   "had_traceback": false,
+   "bytes": 610
+  },
+  {
+   "stage": "ds_package",
+   "at": "20261217T122510Z",
+   "log": "logs/pipeline-20261217T122510Z_ds_package.log",
+   "command": "C:\\Users\\KKY\\AppData\\Local\\micromamba\\envs\\core\\python.exe C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy\\skill\\synthesis-report\\scripts\\build_phase9_package.py --dir results\\reproducibility_validation\\acetaminophen\\structure_visualization --qc-dir results\\reproducibility_validation\\acetaminophen\\quantum_chemistry --ds-root C:/Program Files/BIOVIA/Discovery Studio 2025 --work-dir C:\\Users\\KKY\\AppData\\Local\\organic_synthesis_kgy\\ds_work",
+   "had_traceback": false,
+   "bytes": 952
+  },
+  {
+   "stage": "episuite_analyze",
+   "at": "20261217T122510Z",
+   "log": "logs/pipeline-20261217T122510Z_episuite_analyze.log",
+   "command": "C:\\Users\\KKY\\AppData\\Local\\micromamba\\envs\\core\\python.exe C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy\\skill\\synthesis-report\\scripts\\analyze_properties.py --parsed results\\reproducibility_validation\\acetaminophen\\physicochemical_properties\\parsed\\parsed_properties.json --run-manifest results\\reproducibility_validation\\acetaminophen\\physicochemical_properties\\run_manifest.json --targets results\\reproducibility_validation\\acetaminophen\\quantum_chemistry\\phase8_input.json --out-dir results\\reproducibility_validation\\acetaminophen\\physicochemical_properties",
+   "had_traceback": false,
+   "bytes": 875
+  },
+  {
+   "stage": "episuite_figures",
+   "at": "20261217T122510Z",
+   "log": "logs/pipeline-20261217T122510Z_episuite_figures.log",
+   "command": "C:\\Users\\KKY\\AppData\\Local\\micromamba\\envs\\core\\python.exe C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy\\skill\\synthesis-report\\scripts\\make_property_figures.py --registry results\\reproducibility_validation\\acetaminophen\\physicochemical_properties\\property_registry.json --comparison results\\reproducibility_validation\\acetaminophen\\physicochemical_properties\\property_comparison.json --out-dir results\\reproducibility_validation\\acetaminophen\\physicochemical_properties\\figures",
+   "had_traceback": false,
+   "bytes": 817
+  },
+  {
+   "stage": "episuite_package",
+   "at": "20261217T122510Z",
+   "log": "logs/pipeline-20261217T122510Z_episuite_package.log",
+   "command": "C:\\Users\\KKY\\AppData\\Local\\micromamba\\envs\\core\\python.exe C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy\\skill\\synthesis-report\\scripts\\build_phase8_package.py --dir results\\reproducibility_validation\\acetaminophen\\physicochemical_properties --target-molecule CC(=O)Nc1ccc(O)cc1",
+   "had_traceback": false,
+   "bytes": 1240
+  },
+  {
+   "stage": "episuite_parse",
+   "at": "20261217T122510Z",
+   "log": "logs/pipeline-20261217T122510Z_episuite_parse.log",
+   "command": "C:\\Users\\KKY\\AppData\\Local\\micromamba\\envs\\core\\python.exe C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy\\skill\\synthesis-report\\scripts\\parse_episuite.py --run-manifest results\\reproducibility_validation\\acetaminophen\\physicochemical_properties\\run_manifest.json --out-dir results\\reproducibility_validation\\acetaminophen\\physicochemical_properties",
+   "had_traceback": false,
+   "bytes": 650
+  },
+  {
+   "stage": "episuite_smoke",
+   "at": "20261217T122510Z",
+   "log": "logs/pipeline-20261217T122510Z_episuite_smoke.log",
+   "command": "C:\\Users\\KKY\\AppData\\Local\\micromamba\\envs\\core\\python.exe C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy\\skill\\synthesis-report\\scripts\\smoke_test_episuite.py --smoke-dir results\\reproducibility_validation\\acetaminophen\\physicochemical_properties\\smoke_test --parsed results\\reproducibility_validation\\acetaminophen\\physicochemical_properties\\parsed\\parsed_properties.json --run-manifest results\\reproducibility_validation\\acetaminophen\\physicochemical_properties\\run_manifest.json --input-smi results\\reproducibility_validation\\acetaminophen\\physicochemical_properties\\logs\\run_input.smi",
+   "had_traceback": false,
+   "bytes": 2076
+  },
+  {
+   "stage": "figures",
+   "at": "20261217T122510Z",
+   "log": "logs/pipeline-20261217T122510Z_figures.log",
+   "command": "C:\\Users\\KKY\\AppData\\Local\\micromamba\\envs\\core\\python.exe C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy\\skill\\synthesis-report\\scripts\\make_figures.py --dir results\\reproducibility_validation\\acetaminophen --out results\\reproducibility_validation\\acetaminophen\\figures",
+   "had_traceback": false,
+   "bytes": 683
+  },
+  {
+   "stage": "literature",
+   "at": "20261217T122510Z",
+   "log": "logs/pipeline-20261217T122510Z_literature.log",
+   "command": "C:\\Users\\KKY\\AppData\\Local\\micromamba\\envs\\core\\python.exe C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy\\skill\\synthesis-report\\scripts\\build_literature_evidence.py --out-dir results\\reproducibility_validation\\acetaminophen\\literature_validation",
+   "had_traceback": false,
+   "bytes": 466
+  },
+  {
+   "stage": "opencode_package",
+   "at": "20261217T122510Z",
+   "log": "logs/pipeline-20261217T122510Z_opencode_package.log",
+   "command": "C:\\Users\\KKY\\AppData\\Local\\micromamba\\envs\\core\\python.exe C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy\\skill\\synthesis-report\\scripts\\build_opencode_package.py --root C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy --results-dir results/reproducibility_validation/acetaminophen",
+   "had_traceback": false,
+   "bytes": 880
+  },
+  {
+   "stage": "report_prompt",
+   "at": "20261217T122510Z",
+   "log": "logs/pipeline-20261217T122510Z_report_prompt.log",
+   "command": "C:\\Users\\KKY\\AppData\\Local\\micromamba\\envs\\core\\python.exe C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy\\skill\\synthesis-report\\scripts\\build_report_prompt.py --root C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy --results-dir results/reproducibility_validation/acetaminophen",
+   "had_traceback": false,
+   "bytes": 710
+  },
+  {
+   "stage": "synthex",
+   "at": "20261217T122510Z",
+   "log": "logs/pipeline-20261217T122510Z_synthex.log",
+   "command": "C:\\Users\\KKY\\AppData\\Local\\micromamba\\envs\\core\\python.exe C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy\\skill\\synthesis-report\\scripts\\run_synthex.py --dir results\\reproducibility_validation\\acetaminophen --repo C:\\Users\\KKY\\AppData\\Local\\organic_synthesis_kgy\\repos\\synthex",
+   "had_traceback": false,
+   "bytes": 859
+  },
+  {
+   "stage": "synthex_full",
+   "at": "20261217T122510Z",
+   "log": "logs/pipeline-20261217T122510Z_synthex_full.log",
+   "command": "C:\\Users\\KKY\\AppData\\Local\\micromamba\\envs\\core\\python.exe C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy\\skill\\synthesis-report\\scripts\\run_phase6.py --target CC(=O)Nc1ccc(O)cc1 --target-id acetaminophen --out-dir results\\reproducibility_validation\\acetaminophen\\synthex_comparison --repo C:\\Users\\KKY\\AppData\\Local\\organic_synthesis_kgy\\repos\\synthex",
+   "had_traceback": true,
+   "bytes": 2895
+  },
+  {
+   "stage": "literature",
+   "at": "20261217T122656Z",
+   "log": "logs/pipeline-20261217T122656Z_literature.log",
+   "command": "C:\\Users\\KKY\\AppData\\Local\\micromamba\\envs\\core\\python.exe C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy\\skill\\synthesis-report\\scripts\\build_literature_evidence.py --out-dir results\\reproducibility_validation\\acetaminophen\\literature_validation --target CC(=O)Nc1ccc(O)cc1",
+   "had_traceback": false,
+   "bytes": 542
+  }
+ ]
+}

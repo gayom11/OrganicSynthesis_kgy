@@ -1,0 +1,3 @@
+﻿forward_step,id,reaction_class_ko,reactants,product,policy_probability,aizynth_template_label,reactant_stock
+1,U2,아릴 싸이오에터 형성(C–S 교차 짝지음),"2-브로모벤젠싸이올 + 1-아이오도-2,4-다이메틸벤젠","1-[(2-브로모페닐)설파닐]-2,4-다이메틸벤젠",0.9335,0.0 Unrecognized,"2-브로모벤젠싸이올: zinc; 1-아이오도-2,4-다이메틸벤젠: zinc"
+2,U1,Buchwald–Hartwig C–N 아릴 아민화,"피페라진 + 1-[(2-브로모페닐)설파닐]-2,4-다이메틸벤젠",보티옥세틴,0.0932,0.0 Unrecognized,"피페라진: zinc; 1-[(2-브로모페닐)설파닐]-2,4-다이메틸벤젠: 앞 단계 생성물"

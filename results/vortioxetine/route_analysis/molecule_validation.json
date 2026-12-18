@@ -1,0 +1,14 @@
+{
+  "generated_at": "2026-12-15T09:37:47Z",
+  "cache_stats": {
+    "lookup_count": 35,
+    "unique_canonical_count": 35,
+    "parse_failure_count": 0
+  },
+  "parse_failures": [],
+  "inchikey_unavailable": [],
+  "multi_fragment_molecules": [],
+  "charged_molecules": [],
+  "stereocenter_molecules": [],
+  "notice": "염 제거나 호변이성질체 통합은 하지 않았다. 동일 구조 판정은 입체화학을 보존한 canonical SMILES 로 한다."
+}

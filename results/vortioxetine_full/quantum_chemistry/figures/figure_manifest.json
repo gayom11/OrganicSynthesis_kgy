@@ -1,0 +1,18 @@
+{
+ "generated_at": "2026-12-15T15:37:45Z",
+ "data_source": "MOPAC PM7 실제 계산 결과",
+ "generated": [
+  "fig1_optimized_structure",
+  "fig2_orbital_diagram",
+  "fig3_reaction_site_charges",
+  "fig4_orbital_atom_contribution"
+ ],
+ "skipped": [],
+ "report_candidates": [
+  "fig1_optimized_structure",
+  "fig2_orbital_diagram",
+  "fig3_reaction_site_charges"
+ ],
+ "candidate_note": "보고서에는 2~3개만 싣는다. 나머지는 부록 또는 results/ 참조용이다.",
+ "isosurface_note": "HOMO/LUMO 공간 isosurface 는 그리지 않았다. fig4 는 궤도 계수에서 얻은 원자별 기여도이지 공간 분포 그림이 아니다. 원자 전하 색칠 그림을 isosurface 로 제시하지 않는다."
+}

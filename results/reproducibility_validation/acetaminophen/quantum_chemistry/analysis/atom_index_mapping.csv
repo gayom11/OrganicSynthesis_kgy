@@ -1,0 +1,98 @@
+﻿ambiguous_mapping,atom_map_number,conformer_id,element,is_reaction_center,molecule_id,mopac_index,name,rdkit_index,reaction_id,role
+False,1,M01_c1,C,False,M01,1,acetic acid,0,X009,reactant
+False,2,M01_c1,C,True,M01,2,acetic acid,1,X009,reactant
+False,3,M01_c1,O,False,M01,3,acetic acid,2,X009,reactant
+False,12,M01_c1,O,False,M01,4,acetic acid,3,X009,reactant
+False,4,M02_c1,N,True,M02,1,4-aminophenol,0,X009,reactant
+False,5,M02_c1,C,False,M02,2,4-aminophenol,1,X009,reactant
+True,6,M02_c1,C,False,M02,3,4-aminophenol,2,X009,reactant
+True,7,M02_c1,C,False,M02,4,4-aminophenol,3,X009,reactant
+False,8,M02_c1,C,False,M02,5,4-aminophenol,4,X009,reactant
+False,9,M02_c1,O,False,M02,6,4-aminophenol,5,X009,reactant
+True,10,M02_c1,C,False,M02,4,4-aminophenol,3,X009,reactant
+True,11,M02_c1,C,False,M02,3,4-aminophenol,2,X009,reactant
+False,1,M03_c1,C,False,M03,1,N-(4-hydroxyphenyl)acetamide,0,X009,product
+False,2,M03_c1,C,True,M03,2,N-(4-hydroxyphenyl)acetamide,1,X009,product
+False,3,M03_c1,O,False,M03,3,N-(4-hydroxyphenyl)acetamide,2,X009,product
+False,4,M03_c1,N,True,M03,4,N-(4-hydroxyphenyl)acetamide,3,X009,product
+False,5,M03_c1,C,False,M03,5,N-(4-hydroxyphenyl)acetamide,4,X009,product
+True,6,M03_c1,C,False,M03,6,N-(4-hydroxyphenyl)acetamide,5,X009,product
+True,7,M03_c1,C,False,M03,7,N-(4-hydroxyphenyl)acetamide,6,X009,product
+False,8,M03_c1,C,False,M03,8,N-(4-hydroxyphenyl)acetamide,7,X009,product
+False,9,M03_c1,O,False,M03,9,N-(4-hydroxyphenyl)acetamide,8,X009,product
+True,10,M03_c1,C,False,M03,7,N-(4-hydroxyphenyl)acetamide,6,X009,product
+True,11,M03_c1,C,False,M03,6,N-(4-hydroxyphenyl)acetamide,5,X009,product
+False,1,M04_c1,C,False,M04,9,COc1ccc(NC(C)=O)cc1,8,X003,reactant
+False,2,M04_c1,C,False,M04,8,COc1ccc(NC(C)=O)cc1,7,X003,reactant
+False,3,M04_c1,O,False,M04,10,COc1ccc(NC(C)=O)cc1,9,X003,reactant
+False,4,M04_c1,N,False,M04,7,COc1ccc(NC(C)=O)cc1,6,X003,reactant
+False,5,M04_c1,C,False,M04,6,COc1ccc(NC(C)=O)cc1,5,X003,reactant
+True,6,M04_c1,C,False,M04,5,COc1ccc(NC(C)=O)cc1,4,X003,reactant
+True,7,M04_c1,C,False,M04,4,COc1ccc(NC(C)=O)cc1,3,X003,reactant
+False,8,M04_c1,C,False,M04,3,COc1ccc(NC(C)=O)cc1,2,X003,reactant
+False,9,M04_c1,O,False,M04,2,COc1ccc(NC(C)=O)cc1,1,X003,reactant
+True,10,M04_c1,C,False,M04,4,COc1ccc(NC(C)=O)cc1,3,X003,reactant
+True,11,M04_c1,C,False,M04,5,COc1ccc(NC(C)=O)cc1,4,X003,reactant
+False,12,M04_c1,C,False,M04,1,COc1ccc(NC(C)=O)cc1,0,X003,reactant
+False,1,M03_c1,C,False,M03,1,N-(4-hydroxyphenyl)acetamide,0,X003,product
+False,2,M03_c1,C,False,M03,2,N-(4-hydroxyphenyl)acetamide,1,X003,product
+False,3,M03_c1,O,False,M03,3,N-(4-hydroxyphenyl)acetamide,2,X003,product
+False,4,M03_c1,N,False,M03,4,N-(4-hydroxyphenyl)acetamide,3,X003,product
+False,5,M03_c1,C,False,M03,5,N-(4-hydroxyphenyl)acetamide,4,X003,product
+True,6,M03_c1,C,False,M03,6,N-(4-hydroxyphenyl)acetamide,5,X003,product
+True,7,M03_c1,C,False,M03,7,N-(4-hydroxyphenyl)acetamide,6,X003,product
+False,8,M03_c1,C,False,M03,8,N-(4-hydroxyphenyl)acetamide,7,X003,product
+False,9,M03_c1,O,False,M03,9,N-(4-hydroxyphenyl)acetamide,8,X003,product
+True,10,M03_c1,C,False,M03,7,N-(4-hydroxyphenyl)acetamide,6,X003,product
+True,11,M03_c1,C,False,M03,6,N-(4-hydroxyphenyl)acetamide,5,X003,product
+True,1,M05_c1,C,False,M05,1,acetyl acetate,0,X020,reactant
+True,2,M05_c1,C,True,M05,2,acetyl acetate,1,X020,reactant
+True,3,M05_c1,O,False,M05,3,acetyl acetate,2,X020,reactant
+False,13,M05_c1,O,False,M05,4,acetyl acetate,3,X020,reactant
+True,14,M05_c1,C,False,M05,2,acetyl acetate,1,X020,reactant
+True,15,M05_c1,C,False,M05,1,acetyl acetate,0,X020,reactant
+True,16,M05_c1,O,False,M05,3,acetyl acetate,2,X020,reactant
+False,4,M06_c1,N,True,M06,1,4-amino-3-bromophenol,0,X020,reactant
+False,5,M06_c1,C,False,M06,2,4-amino-3-bromophenol,1,X020,reactant
+False,6,M06_c1,C,False,M06,8,4-amino-3-bromophenol,7,X020,reactant
+False,7,M06_c1,C,False,M06,7,4-amino-3-bromophenol,6,X020,reactant
+False,8,M06_c1,C,False,M06,5,4-amino-3-bromophenol,4,X020,reactant
+False,9,M06_c1,O,False,M06,6,4-amino-3-bromophenol,5,X020,reactant
+False,10,M06_c1,C,False,M06,4,4-amino-3-bromophenol,3,X020,reactant
+False,11,M06_c1,C,False,M06,3,4-amino-3-bromophenol,2,X020,reactant
+False,12,M06_c1,Br,False,M06,9,4-amino-3-bromophenol,8,X020,reactant
+False,1,M07_c1,C,False,M07,1,N-(2-bromo-4-hydroxyphenyl)acetamide,0,X020,product
+False,2,M07_c1,C,True,M07,2,N-(2-bromo-4-hydroxyphenyl)acetamide,1,X020,product
+False,3,M07_c1,O,False,M07,3,N-(2-bromo-4-hydroxyphenyl)acetamide,2,X020,product
+False,4,M07_c1,N,True,M07,4,N-(2-bromo-4-hydroxyphenyl)acetamide,3,X020,product
+False,5,M07_c1,C,False,M07,5,N-(2-bromo-4-hydroxyphenyl)acetamide,4,X020,product
+False,6,M07_c1,C,False,M07,11,N-(2-bromo-4-hydroxyphenyl)acetamide,10,X020,product
+False,7,M07_c1,C,False,M07,10,N-(2-bromo-4-hydroxyphenyl)acetamide,9,X020,product
+False,8,M07_c1,C,False,M07,8,N-(2-bromo-4-hydroxyphenyl)acetamide,7,X020,product
+False,9,M07_c1,O,False,M07,9,N-(2-bromo-4-hydroxyphenyl)acetamide,8,X020,product
+False,10,M07_c1,C,False,M07,7,N-(2-bromo-4-hydroxyphenyl)acetamide,6,X020,product
+False,11,M07_c1,C,False,M07,6,N-(2-bromo-4-hydroxyphenyl)acetamide,5,X020,product
+False,12,M07_c1,Br,False,M07,12,N-(2-bromo-4-hydroxyphenyl)acetamide,11,X020,product
+False,1,M07_c1,C,False,M07,1,N-(2-bromo-4-hydroxyphenyl)acetamide,0,X019,reactant
+False,2,M07_c1,C,False,M07,2,N-(2-bromo-4-hydroxyphenyl)acetamide,1,X019,reactant
+False,3,M07_c1,O,False,M07,3,N-(2-bromo-4-hydroxyphenyl)acetamide,2,X019,reactant
+False,4,M07_c1,N,False,M07,4,N-(2-bromo-4-hydroxyphenyl)acetamide,3,X019,reactant
+False,5,M07_c1,C,False,M07,5,N-(2-bromo-4-hydroxyphenyl)acetamide,4,X019,reactant
+False,6,M07_c1,C,False,M07,11,N-(2-bromo-4-hydroxyphenyl)acetamide,10,X019,reactant
+False,7,M07_c1,C,False,M07,10,N-(2-bromo-4-hydroxyphenyl)acetamide,9,X019,reactant
+False,8,M07_c1,C,False,M07,8,N-(2-bromo-4-hydroxyphenyl)acetamide,7,X019,reactant
+False,9,M07_c1,O,False,M07,9,N-(2-bromo-4-hydroxyphenyl)acetamide,8,X019,reactant
+False,10,M07_c1,C,False,M07,7,N-(2-bromo-4-hydroxyphenyl)acetamide,6,X019,reactant
+False,11,M07_c1,C,False,M07,6,N-(2-bromo-4-hydroxyphenyl)acetamide,5,X019,reactant
+False,12,M07_c1,Br,False,M07,12,N-(2-bromo-4-hydroxyphenyl)acetamide,11,X019,reactant
+False,1,M03_c1,C,False,M03,1,N-(4-hydroxyphenyl)acetamide,0,X019,product
+False,2,M03_c1,C,False,M03,2,N-(4-hydroxyphenyl)acetamide,1,X019,product
+False,3,M03_c1,O,False,M03,3,N-(4-hydroxyphenyl)acetamide,2,X019,product
+False,4,M03_c1,N,False,M03,4,N-(4-hydroxyphenyl)acetamide,3,X019,product
+False,5,M03_c1,C,False,M03,5,N-(4-hydroxyphenyl)acetamide,4,X019,product
+True,6,M03_c1,C,False,M03,6,N-(4-hydroxyphenyl)acetamide,5,X019,product
+True,7,M03_c1,C,False,M03,7,N-(4-hydroxyphenyl)acetamide,6,X019,product
+False,8,M03_c1,C,False,M03,8,N-(4-hydroxyphenyl)acetamide,7,X019,product
+False,9,M03_c1,O,False,M03,9,N-(4-hydroxyphenyl)acetamide,8,X019,product
+True,10,M03_c1,C,False,M03,7,N-(4-hydroxyphenyl)acetamide,6,X019,product
+True,11,M03_c1,C,False,M03,6,N-(4-hydroxyphenyl)acetamide,5,X019,product

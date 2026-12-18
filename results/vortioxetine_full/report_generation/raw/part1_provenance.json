@@ -1,0 +1,12 @@
+{
+ "provenance": "Solar Pro4 (upstage/solar-pro4) 가 OpenCode 세션 ses_d7e3fafc6ffedo8GQ0tenUxqt0 에서 생성",
+ "how_recovered": "write 도구 호출이 JSON 파싱 실패로 5회 거부됐다. 모델이 보내려던 본문이 오류 메시지 안에 남아 있어 그대로 꺼냈다. 파일로 저장된 적은 없다.",
+ "edited_by_coding_agent": false,
+ "what_was_done": "11절 바로 앞에서 끊었다. 글자는 고치지 않았다.",
+ "sections_complete": "1~10",
+ "sections_missing": "11(종합 논의 및 결론), 12(Skill 및 연구 재현성), 13(참고문헌)",
+ "why_truncated": "출력 토큰 상한. 시도마다 출력이 9,360~10,497 토큰에서 멈췄다. 레지스트리가 적은 131,072 보다 훨씬 낮다.",
+ "chars": 23104,
+ "lines": 419,
+ "sha256": "e4b6aa4f16fb6fc4d4c45707a828367bde7623739319d018b70675c0d4cf0e9b"
+}

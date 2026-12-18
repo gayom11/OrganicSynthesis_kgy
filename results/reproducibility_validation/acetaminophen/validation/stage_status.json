@@ -1,0 +1,277 @@
+{
+ "generated_at": "2026-12-17T15:09:24Z",
+ "phase": "Phase 14 - 단계별 상태",
+ "how_to_read": "'완료' 는 결과 파일이 실제로 있다는 뜻이다. '실패' 는 돌렸지만 결과가 없다는 뜻이고, '돌리지 않음' 은 실행 자체를 하지 않았다는 뜻이다. 돌리지 않은 것을 성공으로 적지 않는다.",
+ "completed": 26,
+ "failed": 0,
+ "not_run": 0,
+ "total": 26,
+ "stages": [
+  {
+   "stage": "aizynth",
+   "expected_output": "raw/aizynth_routes_all.json",
+   "output_exists": true,
+   "attempts": 2,
+   "last_attempt_at": "20261217T104829Z",
+   "last_log": "logs/pipeline-20261217T104829Z_aizynth.log",
+   "status": "완료",
+   "output_bytes": 215283
+  },
+  {
+   "stage": "askcos",
+   "expected_output": "raw/askcos_status.json",
+   "output_exists": true,
+   "attempts": 2,
+   "last_attempt_at": "20261217T104929Z",
+   "last_log": "logs/pipeline-20261217T104929Z_askcos.log",
+   "status": "완료",
+   "output_bytes": 919,
+   "external_service": "ASKCOS context recommender (localhost HTTP 서버)",
+   "caution": "'완료' 는 이 단계가 돌아 결과를 기록했다는 뜻이지, 외부 서비스가 응답했다는 뜻이 아니다. 실제 응답 여부는 그 기록 파일 안에 있다."
+  },
+  {
+   "stage": "collect",
+   "expected_output": "raw/route_reactions.json",
+   "output_exists": true,
+   "attempts": 5,
+   "last_attempt_at": "20261217T104929Z",
+   "last_log": "logs/pipeline-20261217T104929Z_collect.log",
+   "status": "완료",
+   "output_bytes": 1093
+  },
+  {
+   "stage": "conditions",
+   "expected_output": "condition_prediction/phase3_summary.json",
+   "output_exists": true,
+   "attempts": 2,
+   "last_attempt_at": "20261217T105821Z",
+   "last_log": "logs/pipeline-20261217T105821Z_conditions.log",
+   "status": "완료",
+   "output_bytes": 5788
+  },
+  {
+   "stage": "drfp",
+   "expected_output": "raw/drfp_route_results.json",
+   "output_exists": true,
+   "attempts": 2,
+   "last_attempt_at": "20261217T104929Z",
+   "last_log": "logs/pipeline-20261217T104929Z_drfp.log",
+   "status": "완료",
+   "output_bytes": 6509
+  },
+  {
+   "stage": "ds",
+   "expected_output": "structure_visualization/run_manifest.json",
+   "output_exists": true,
+   "attempts": 2,
+   "last_attempt_at": "20261217T121413Z",
+   "last_log": "logs/pipeline-20261217T121413Z_ds.log",
+   "status": "완료",
+   "output_bytes": 4724
+  },
+  {
+   "stage": "ds_package",
+   "expected_output": "structure_visualization/phase9_summary.json",
+   "output_exists": true,
+   "attempts": 6,
+   "last_attempt_at": "20261217T122510Z",
+   "last_log": "logs/pipeline-20261217T122510Z_ds_package.log",
+   "status": "완료",
+   "output_bytes": 3732
+  },
+  {
+   "stage": "episuite",
+   "expected_output": "physicochemical_properties/raw/MPBPWIN_BATCH01.OUT",
+   "output_exists": true,
+   "attempts": 1,
+   "last_attempt_at": "20261217T120607Z",
+   "last_log": "logs/pipeline-20261217T120607Z_episuite.log",
+   "status": "완료",
+   "output_bytes": 18474
+  },
+  {
+   "stage": "episuite_package",
+   "expected_output": "physicochemical_properties/phase8_summary.json",
+   "output_exists": true,
+   "attempts": 6,
+   "last_attempt_at": "20261217T122510Z",
+   "last_log": "logs/pipeline-20261217T122510Z_episuite_package.log",
+   "status": "완료",
+   "output_bytes": 7795
+  },
+  {
+   "stage": "evidence_package",
+   "expected_output": "integrated_analysis/integrated_evidence.json",
+   "output_exists": true,
+   "attempts": 4,
+   "last_attempt_at": "20261217T122406Z",
+   "last_log": "logs/pipeline-20261217T122406Z_evidence_package.log",
+   "status": "완료",
+   "output_bytes": 98876
+  },
+  {
+   "stage": "figures",
+   "expected_output": "figures/fig1_route.png",
+   "output_exists": true,
+   "attempts": 6,
+   "last_attempt_at": "20261217T122510Z",
+   "last_log": "logs/pipeline-20261217T122510Z_figures.log",
+   "status": "완료",
+   "output_bytes": 91144
+  },
+  {
+   "stage": "integrate",
+   "expected_output": "integrated_analysis/integrated_results.json",
+   "output_exists": true,
+   "attempts": 4,
+   "last_attempt_at": "20261217T122406Z",
+   "last_log": "logs/pipeline-20261217T122406Z_integrate.log",
+   "status": "완료",
+   "output_bytes": 28373
+  },
+  {
+   "stage": "literature",
+   "expected_output": "literature_validation/evidence/literature_evidence.json",
+   "output_exists": true,
+   "attempts": 2,
+   "last_attempt_at": "20261217T122656Z",
+   "last_log": "logs/pipeline-20261217T122656Z_literature.log",
+   "status": "완료",
+   "output_bytes": 755
+  },
+  {
+   "stage": "mopac",
+   "expected_output": "quantum_chemistry/phase7_summary.json",
+   "output_exists": true,
+   "attempts": 4,
+   "last_attempt_at": "20261217T122439Z",
+   "last_log": "logs/pipeline-20261217T122439Z_mopac.log",
+   "status": "완료",
+   "output_bytes": 12910
+  },
+  {
+   "stage": "names",
+   "expected_output": "raw/name_lookup.json",
+   "output_exists": true,
+   "attempts": 4,
+   "last_attempt_at": "20261217T104929Z",
+   "last_log": "logs/pipeline-20261217T104929Z_names.log",
+   "status": "완료",
+   "output_bytes": 11829,
+   "external_service": "PubChem (이름 조회)",
+   "caution": "'완료' 는 이 단계가 돌아 결과를 기록했다는 뜻이지, 외부 서비스가 응답했다는 뜻이 아니다. 실제 응답 여부는 그 기록 파일 안에 있다."
+  },
+  {
+   "stage": "opencode_package",
+   "expected_output": "report_generation/solar_pro4_full_prompt.md",
+   "output_exists": true,
+   "attempts": 5,
+   "last_attempt_at": "20261217T122510Z",
+   "last_log": "logs/pipeline-20261217T122510Z_opencode_package.log",
+   "status": "완료",
+   "output_bytes": 55640
+  },
+  {
+   "stage": "parrot",
+   "expected_output": "raw/parrot_status.json",
+   "output_exists": true,
+   "attempts": 2,
+   "last_attempt_at": "20261217T104929Z",
+   "last_log": "logs/pipeline-20261217T104929Z_parrot.log",
+   "status": "완료",
+   "output_bytes": 3189
+  },
+  {
+   "stage": "report_package",
+   "expected_output": "integrated_analysis/figure_manifest.json",
+   "output_exists": true,
+   "attempts": 4,
+   "last_attempt_at": "20261217T122406Z",
+   "last_log": "logs/pipeline-20261217T122406Z_report_package.log",
+   "status": "완료",
+   "output_bytes": 13249
+  },
+  {
+   "stage": "report_prompt",
+   "expected_output": "integrated_analysis/solar_pro4_report_prompt.md",
+   "output_exists": true,
+   "attempts": 5,
+   "last_attempt_at": "20261217T122510Z",
+   "last_log": "logs/pipeline-20261217T122510Z_report_prompt.log",
+   "status": "완료",
+   "output_bytes": 29206
+  },
+  {
+   "stage": "routes",
+   "expected_output": "route_analysis/phase2_summary.json",
+   "output_exists": true,
+   "attempts": 2,
+   "last_attempt_at": "20261217T105733Z",
+   "last_log": "logs/pipeline-20261217T105733Z_routes.log",
+   "status": "완료",
+   "output_bytes": 47258
+  },
+  {
+   "stage": "synthex",
+   "expected_output": "synthex_comparison/logs/phase6_pipeline.json",
+   "output_exists": true,
+   "attempts": 2,
+   "last_attempt_at": "20261217T122510Z",
+   "last_log": "logs/pipeline-20261217T122510Z_synthex.log",
+   "status": "완료",
+   "output_bytes": 402,
+   "external_service": "SynthEx (Gemini API 경유)",
+   "caution": "'완료' 는 이 단계가 돌아 결과를 기록했다는 뜻이지, 외부 서비스가 응답했다는 뜻이 아니다. 실제 응답 여부는 그 기록 파일 안에 있다."
+  },
+  {
+   "stage": "validate",
+   "expected_output": "raw/aizynth_summary.json",
+   "output_exists": true,
+   "attempts": 4,
+   "last_attempt_at": "20261217T104739Z",
+   "last_log": "logs/pipeline-20261217T104739Z_validate.log",
+   "status": "완료",
+   "output_bytes": 17352
+  },
+  {
+   "stage": "verify",
+   "expected_output": "raw/route_validation.json",
+   "output_exists": true,
+   "attempts": 2,
+   "last_attempt_at": "20261217T104829Z",
+   "last_log": "logs/pipeline-20261217T104829Z_verify.log",
+   "status": "완료",
+   "output_bytes": 3215
+  },
+  {
+   "stage": "versions",
+   "expected_output": "raw/model_versions.json",
+   "output_exists": true,
+   "attempts": 2,
+   "last_attempt_at": "20261217T104929Z",
+   "last_log": "logs/pipeline-20261217T104929Z_versions.log",
+   "status": "완료",
+   "output_bytes": 7506
+  },
+  {
+   "stage": "yieldbert",
+   "expected_output": "raw/yieldbert_route_results.json",
+   "output_exists": true,
+   "attempts": 2,
+   "last_attempt_at": "20261217T104929Z",
+   "last_log": "logs/pipeline-20261217T104929Z_yieldbert.log",
+   "status": "완료",
+   "output_bytes": 10267
+  },
+  {
+   "stage": "yields",
+   "expected_output": "yield_prediction/phase4_summary.json",
+   "output_exists": true,
+   "attempts": 5,
+   "last_attempt_at": "20261217T110642Z",
+   "last_log": "logs/pipeline-20261217T110642Z_yields.log",
+   "status": "완료",
+   "output_bytes": 3315
+  }
+ ]
+}

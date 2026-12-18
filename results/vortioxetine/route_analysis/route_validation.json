@@ -1,0 +1,1356 @@
+{
+  "generated_at": "2026-12-15T09:37:47Z",
+  "input_target_canonical_smiles": "Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+  "input_target_source": "validation.json",
+  "route_count": 50,
+  "status_counts": {
+    "valid": 50,
+    "valid_with_warnings": 0,
+    "insufficient_data": 0,
+    "invalid": 0
+  },
+  "check_definitions": {
+    "target_matches_input": "목표 생성물이 입력 분자와 일치하는가",
+    "all_structures_parsable": "모든 단계의 분자 구조를 해석할 수 있는가",
+    "steps_connected": "각 반응의 생성물이 상위 반응의 반응물과 연결되는가",
+    "no_cycle": "순환 또는 자기 참조가 없는가",
+    "no_isolated_node": "목표 분자까지 연결되지 않는 고립 노드가 없는가",
+    "leaf_stock_known": "모든 말단 물질의 재고 상태를 확인할 수 있는가",
+    "repeated_compounds_explained": "같은 화합물의 반복 등장을 설명할 수 있는가",
+    "solved_flag_consistent": "원본 solved 상태와 저장된 말단 정보가 일관적인가",
+    "reactant_product_related": "반응물과 생성물의 구조적 관계를 확인할 수 있는가",
+    "template_or_mapping_present": "원자 매핑 또는 반응 템플릿 정보가 있는가"
+  },
+  "check_failure_counts": {},
+  "check_undetermined_counts": {},
+  "strict_validation": false,
+  "notice": "구조적 연결성 확인은 실험적 합성 가능성을 뜻하지 않는다. 시약·염기·촉매·부산물이 생략될 수 있으므로 원자 수 불일치만으로 반응 불가로 판정하지 않았다.",
+  "routes": [
+    {
+      "route_id": "R001",
+      "original_rank": 1,
+      "validation_status": "valid",
+      "checks": {
+        "target_matches_input": true,
+        "all_structures_parsable": true,
+        "steps_connected": true,
+        "no_cycle": true,
+        "no_isolated_node": true,
+        "leaf_stock_known": true,
+        "repeated_compounds_explained": true,
+        "solved_flag_consistent": true,
+        "reactant_product_related": true,
+        "template_or_mapping_present": true
+      },
+      "structural_problems": [],
+      "warnings": [],
+      "undetermined_checks": [],
+      "repeated_compounds": {}
+    },
+    {
+      "route_id": "R002",
+      "original_rank": 2,
+      "validation_status": "valid",
+      "checks": {
+        "target_matches_input": true,
+        "all_structures_parsable": true,
+        "steps_connected": true,
+        "no_cycle": true,
+        "no_isolated_node": true,
+        "leaf_stock_known": true,
+        "repeated_compounds_explained": true,
+        "solved_flag_consistent": true,
+        "reactant_product_related": true,
+        "template_or_mapping_present": true
+      },
+      "structural_problems": [],
+      "warnings": [],
+      "undetermined_checks": [],
+      "repeated_compounds": {}
+    },
+    {
+      "route_id": "R003",
+      "original_rank": 3,
+      "validation_status": "valid",
+      "checks": {
+        "target_matches_input": true,
+        "all_structures_parsable": true,
+        "steps_connected": true,
+        "no_cycle": true,
+        "no_isolated_node": true,
+        "leaf_stock_known": true,
+        "repeated_compounds_explained": true,
+        "solved_flag_consistent": true,
+        "reactant_product_related": true,
+        "template_or_mapping_present": true
+      },
+      "structural_problems": [],
+      "warnings": [],
+      "undetermined_checks": [],
+      "repeated_compounds": {}
+    },
+    {
+      "route_id": "R004",
+      "original_rank": 4,
+      "validation_status": "valid",
+      "checks": {
+        "target_matches_input": true,
+        "all_structures_parsable": true,
+        "steps_connected": true,
+        "no_cycle": true,
+        "no_isolated_node": true,
+        "leaf_stock_known": true,
+        "repeated_compounds_explained": true,
+        "solved_flag_consistent": true,
+        "reactant_product_related": true,
+        "template_or_mapping_present": true
+      },
+      "structural_problems": [],
+      "warnings": [],
+      "undetermined_checks": [],
+      "repeated_compounds": {}
+    },
+    {
+      "route_id": "R005",
+      "original_rank": 5,
+      "validation_status": "valid",
+      "checks": {
+        "target_matches_input": true,
+        "all_structures_parsable": true,
+        "steps_connected": true,
+        "no_cycle": true,
+        "no_isolated_node": true,
+        "leaf_stock_known": true,
+        "repeated_compounds_explained": true,
+        "solved_flag_consistent": true,
+        "reactant_product_related": true,
+        "template_or_mapping_present": true
+      },
+      "structural_problems": [],
+      "warnings": [],
+      "undetermined_checks": [],
+      "repeated_compounds": {
+        "Cc1ccc(Sc2ccccc2Br)c(C)c1": {
+          "as_product": 1,
+          "as_reactant": 1,
+          "explained": true
+        }
+      }
+    },
+    {
+      "route_id": "R006",
+      "original_rank": 6,
+      "validation_status": "valid",
+      "checks": {
+        "target_matches_input": true,
+        "all_structures_parsable": true,
+        "steps_connected": true,
+        "no_cycle": true,
+        "no_isolated_node": true,
+        "leaf_stock_known": true,
+        "repeated_compounds_explained": true,
+        "solved_flag_consistent": true,
+        "reactant_product_related": true,
+        "template_or_mapping_present": true
+      },
+      "structural_problems": [],
+      "warnings": [],
+      "undetermined_checks": [],
+      "repeated_compounds": {
+        "Cc1ccc(Sc2ccccc2Br)c(C)c1": {
+          "as_product": 1,
+          "as_reactant": 1,
+          "explained": true
+        }
+      }
+    },
+    {
+      "route_id": "R007",
+      "original_rank": 7,
+      "validation_status": "valid",
+      "checks": {
+        "target_matches_input": true,
+        "all_structures_parsable": true,
+        "steps_connected": true,
+        "no_cycle": true,
+        "no_isolated_node": true,
+        "leaf_stock_known": true,
+        "repeated_compounds_explained": true,
+        "solved_flag_consistent": true,
+        "reactant_product_related": true,
+        "template_or_mapping_present": true
+      },
+      "structural_problems": [],
+      "warnings": [],
+      "undetermined_checks": [],
+      "repeated_compounds": {
+        "Cc1ccc(Sc2ccccc2Br)c(C)c1": {
+          "as_product": 1,
+          "as_reactant": 1,
+          "explained": true
+        }
+      }
+    },
+    {
+      "route_id": "R008",
+      "original_rank": 8,
+      "validation_status": "valid",
+      "checks": {
+        "target_matches_input": true,
+        "all_structures_parsable": true,
+        "steps_connected": true,
+        "no_cycle": true,
+        "no_isolated_node": true,
+        "leaf_stock_known": true,
+        "repeated_compounds_explained": true,
+        "solved_flag_consistent": true,
+        "reactant_product_related": true,
+        "template_or_mapping_present": true
+      },
+      "structural_problems": [],
+      "warnings": [],
+      "undetermined_checks": [],
+      "repeated_compounds": {
+        "Cc1ccc(Sc2ccccc2Br)c(C)c1": {
+          "as_product": 1,
+          "as_reactant": 1,
+          "explained": true
+        }
+      }
+    },
+    {
+      "route_id": "R009",
+      "original_rank": 9,
+      "validation_status": "valid",
+      "checks": {
+        "target_matches_input": true,
+        "all_structures_parsable": true,
+        "steps_connected": true,
+        "no_cycle": true,
+        "no_isolated_node": true,
+        "leaf_stock_known": true,
+        "repeated_compounds_explained": true,
+        "solved_flag_consistent": true,
+        "reactant_product_related": true,
+        "template_or_mapping_present": true
+      },
+      "structural_problems": [],
+      "warnings": [],
+      "undetermined_checks": [],
+      "repeated_compounds": {
+        "Cc1ccc(Sc2ccccc2Br)c(C)c1": {
+          "as_product": 1,
+          "as_reactant": 1,
+          "explained": true
+        }
+      }
+    },
+    {
+      "route_id": "R010",
+      "original_rank": 10,
+      "validation_status": "valid",
+      "checks": {
+        "target_matches_input": true,
+        "all_structures_parsable": true,
+        "steps_connected": true,
+        "no_cycle": true,
+        "no_isolated_node": true,
+        "leaf_stock_known": true,
+        "repeated_compounds_explained": true,
+        "solved_flag_consistent": true,
+        "reactant_product_related": true,
+        "template_or_mapping_present": true
+      },
+      "structural_problems": [],
+      "warnings": [],
+      "undetermined_checks": [],
+      "repeated_compounds": {
+        "Cc1ccc(Sc2ccccc2Br)c(C)c1": {
+          "as_product": 1,
+          "as_reactant": 1,
+          "explained": true
+        }
+      }
+    },
+    {
+      "route_id": "R011",
+      "original_rank": 11,
+      "validation_status": "valid",
+      "checks": {
+        "target_matches_input": true,
+        "all_structures_parsable": true,
+        "steps_connected": true,
+        "no_cycle": true,
+        "no_isolated_node": true,
+        "leaf_stock_known": true,
+        "repeated_compounds_explained": true,
+        "solved_flag_consistent": true,
+        "reactant_product_related": true,
+        "template_or_mapping_present": true
+      },
+      "structural_problems": [],
+      "warnings": [],
+      "undetermined_checks": [],
+      "repeated_compounds": {
+        "Cc1ccc(Sc2ccccc2Br)c(C)c1": {
+          "as_product": 1,
+          "as_reactant": 1,
+          "explained": true
+        }
+      }
+    },
+    {
+      "route_id": "R012",
+      "original_rank": 12,
+      "validation_status": "valid",
+      "checks": {
+        "target_matches_input": true,
+        "all_structures_parsable": true,
+        "steps_connected": true,
+        "no_cycle": true,
+        "no_isolated_node": true,
+        "leaf_stock_known": true,
+        "repeated_compounds_explained": true,
+        "solved_flag_consistent": true,
+        "reactant_product_related": true,
+        "template_or_mapping_present": true
+      },
+      "structural_problems": [],
+      "warnings": [],
+      "undetermined_checks": [],
+      "repeated_compounds": {
+        "Cc1ccc(Sc2ccccc2Br)c(C)c1": {
+          "as_product": 1,
+          "as_reactant": 1,
+          "explained": true
+        }
+      }
+    },
+    {
+      "route_id": "R013",
+      "original_rank": 13,
+      "validation_status": "valid",
+      "checks": {
+        "target_matches_input": true,
+        "all_structures_parsable": true,
+        "steps_connected": true,
+        "no_cycle": true,
+        "no_isolated_node": true,
+        "leaf_stock_known": true,
+        "repeated_compounds_explained": true,
+        "solved_flag_consistent": true,
+        "reactant_product_related": true,
+        "template_or_mapping_present": true
+      },
+      "structural_problems": [],
+      "warnings": [],
+      "undetermined_checks": [],
+      "repeated_compounds": {
+        "Cc1ccc(Sc2ccccc2Br)c(C)c1": {
+          "as_product": 1,
+          "as_reactant": 1,
+          "explained": true
+        }
+      }
+    },
+    {
+      "route_id": "R014",
+      "original_rank": 14,
+      "validation_status": "valid",
+      "checks": {
+        "target_matches_input": true,
+        "all_structures_parsable": true,
+        "steps_connected": true,
+        "no_cycle": true,
+        "no_isolated_node": true,
+        "leaf_stock_known": true,
+        "repeated_compounds_explained": true,
+        "solved_flag_consistent": true,
+        "reactant_product_related": true,
+        "template_or_mapping_present": true
+      },
+      "structural_problems": [],
+      "warnings": [],
+      "undetermined_checks": [],
+      "repeated_compounds": {
+        "Cc1ccc(Sc2ccccc2N)c(C)c1": {
+          "as_product": 1,
+          "as_reactant": 1,
+          "explained": true
+        }
+      }
+    },
+    {
+      "route_id": "R015",
+      "original_rank": 15,
+      "validation_status": "valid",
+      "checks": {
+        "target_matches_input": true,
+        "all_structures_parsable": true,
+        "steps_connected": true,
+        "no_cycle": true,
+        "no_isolated_node": true,
+        "leaf_stock_known": true,
+        "repeated_compounds_explained": true,
+        "solved_flag_consistent": true,
+        "reactant_product_related": true,
+        "template_or_mapping_present": true
+      },
+      "structural_problems": [],
+      "warnings": [],
+      "undetermined_checks": [],
+      "repeated_compounds": {
+        "Cc1ccc(Sc2ccccc2N)c(C)c1": {
+          "as_product": 1,
+          "as_reactant": 1,
+          "explained": true
+        }
+      }
+    },
+    {
+      "route_id": "R016",
+      "original_rank": 16,
+      "validation_status": "valid",
+      "checks": {
+        "target_matches_input": true,
+        "all_structures_parsable": true,
+        "steps_connected": true,
+        "no_cycle": true,
+        "no_isolated_node": true,
+        "leaf_stock_known": true,
+        "repeated_compounds_explained": true,
+        "solved_flag_consistent": true,
+        "reactant_product_related": true,
+        "template_or_mapping_present": true
+      },
+      "structural_problems": [],
+      "warnings": [],
+      "undetermined_checks": [],
+      "repeated_compounds": {
+        "Cc1ccc(Sc2ccccc2N)c(C)c1": {
+          "as_product": 1,
+          "as_reactant": 1,
+          "explained": true
+        }
+      }
+    },
+    {
+      "route_id": "R017",
+      "original_rank": 17,
+      "validation_status": "valid",
+      "checks": {
+        "target_matches_input": true,
+        "all_structures_parsable": true,
+        "steps_connected": true,
+        "no_cycle": true,
+        "no_isolated_node": true,
+        "leaf_stock_known": true,
+        "repeated_compounds_explained": true,
+        "solved_flag_consistent": true,
+        "reactant_product_related": true,
+        "template_or_mapping_present": true
+      },
+      "structural_problems": [],
+      "warnings": [],
+      "undetermined_checks": [],
+      "repeated_compounds": {
+        "Cc1ccc(Sc2ccccc2N)c(C)c1": {
+          "as_product": 1,
+          "as_reactant": 1,
+          "explained": true
+        }
+      }
+    },
+    {
+      "route_id": "R018",
+      "original_rank": 18,
+      "validation_status": "valid",
+      "checks": {
+        "target_matches_input": true,
+        "all_structures_parsable": true,
+        "steps_connected": true,
+        "no_cycle": true,
+        "no_isolated_node": true,
+        "leaf_stock_known": true,
+        "repeated_compounds_explained": true,
+        "solved_flag_consistent": true,
+        "reactant_product_related": true,
+        "template_or_mapping_present": true
+      },
+      "structural_problems": [],
+      "warnings": [],
+      "undetermined_checks": [],
+      "repeated_compounds": {
+        "Cc1ccc(Sc2ccccc2N)c(C)c1": {
+          "as_product": 1,
+          "as_reactant": 1,
+          "explained": true
+        }
+      }
+    },
+    {
+      "route_id": "R019",
+      "original_rank": 19,
+      "validation_status": "valid",
+      "checks": {
+        "target_matches_input": true,
+        "all_structures_parsable": true,
+        "steps_connected": true,
+        "no_cycle": true,
+        "no_isolated_node": true,
+        "leaf_stock_known": true,
+        "repeated_compounds_explained": true,
+        "solved_flag_consistent": true,
+        "reactant_product_related": true,
+        "template_or_mapping_present": true
+      },
+      "structural_problems": [],
+      "warnings": [],
+      "undetermined_checks": [],
+      "repeated_compounds": {
+        "Cc1ccc(Sc2ccccc2N)c(C)c1": {
+          "as_product": 1,
+          "as_reactant": 1,
+          "explained": true
+        }
+      }
+    },
+    {
+      "route_id": "R020",
+      "original_rank": 20,
+      "validation_status": "valid",
+      "checks": {
+        "target_matches_input": true,
+        "all_structures_parsable": true,
+        "steps_connected": true,
+        "no_cycle": true,
+        "no_isolated_node": true,
+        "leaf_stock_known": true,
+        "repeated_compounds_explained": true,
+        "solved_flag_consistent": true,
+        "reactant_product_related": true,
+        "template_or_mapping_present": true
+      },
+      "structural_problems": [],
+      "warnings": [],
+      "undetermined_checks": [],
+      "repeated_compounds": {
+        "Cc1ccc(Sc2ccccc2N)c(C)c1": {
+          "as_product": 1,
+          "as_reactant": 1,
+          "explained": true
+        }
+      }
+    },
+    {
+      "route_id": "R021",
+      "original_rank": 21,
+      "validation_status": "valid",
+      "checks": {
+        "target_matches_input": true,
+        "all_structures_parsable": true,
+        "steps_connected": true,
+        "no_cycle": true,
+        "no_isolated_node": true,
+        "leaf_stock_known": true,
+        "repeated_compounds_explained": true,
+        "solved_flag_consistent": true,
+        "reactant_product_related": true,
+        "template_or_mapping_present": true
+      },
+      "structural_problems": [],
+      "warnings": [],
+      "undetermined_checks": [],
+      "repeated_compounds": {
+        "Cc1ccc(Sc2ccccc2N)c(C)c1": {
+          "as_product": 1,
+          "as_reactant": 1,
+          "explained": true
+        }
+      }
+    },
+    {
+      "route_id": "R022",
+      "original_rank": 22,
+      "validation_status": "valid",
+      "checks": {
+        "target_matches_input": true,
+        "all_structures_parsable": true,
+        "steps_connected": true,
+        "no_cycle": true,
+        "no_isolated_node": true,
+        "leaf_stock_known": true,
+        "repeated_compounds_explained": true,
+        "solved_flag_consistent": true,
+        "reactant_product_related": true,
+        "template_or_mapping_present": true
+      },
+      "structural_problems": [],
+      "warnings": [],
+      "undetermined_checks": [],
+      "repeated_compounds": {
+        "Cc1ccc(Sc2ccccc2N)c(C)c1": {
+          "as_product": 1,
+          "as_reactant": 1,
+          "explained": true
+        }
+      }
+    },
+    {
+      "route_id": "R023",
+      "original_rank": 23,
+      "validation_status": "valid",
+      "checks": {
+        "target_matches_input": true,
+        "all_structures_parsable": true,
+        "steps_connected": true,
+        "no_cycle": true,
+        "no_isolated_node": true,
+        "leaf_stock_known": true,
+        "repeated_compounds_explained": true,
+        "solved_flag_consistent": true,
+        "reactant_product_related": true,
+        "template_or_mapping_present": true
+      },
+      "structural_problems": [],
+      "warnings": [],
+      "undetermined_checks": [],
+      "repeated_compounds": {
+        "Cc1ccc(Sc2ccccc2N)c(C)c1": {
+          "as_product": 1,
+          "as_reactant": 1,
+          "explained": true
+        }
+      }
+    },
+    {
+      "route_id": "R024",
+      "original_rank": 24,
+      "validation_status": "valid",
+      "checks": {
+        "target_matches_input": true,
+        "all_structures_parsable": true,
+        "steps_connected": true,
+        "no_cycle": true,
+        "no_isolated_node": true,
+        "leaf_stock_known": true,
+        "repeated_compounds_explained": true,
+        "solved_flag_consistent": true,
+        "reactant_product_related": true,
+        "template_or_mapping_present": true
+      },
+      "structural_problems": [],
+      "warnings": [],
+      "undetermined_checks": [],
+      "repeated_compounds": {
+        "Ic1ccccc1N1CCNCC1": {
+          "as_product": 1,
+          "as_reactant": 1,
+          "explained": true
+        }
+      }
+    },
+    {
+      "route_id": "R025",
+      "original_rank": 25,
+      "validation_status": "valid",
+      "checks": {
+        "target_matches_input": true,
+        "all_structures_parsable": true,
+        "steps_connected": true,
+        "no_cycle": true,
+        "no_isolated_node": true,
+        "leaf_stock_known": true,
+        "repeated_compounds_explained": true,
+        "solved_flag_consistent": true,
+        "reactant_product_related": true,
+        "template_or_mapping_present": true
+      },
+      "structural_problems": [],
+      "warnings": [],
+      "undetermined_checks": [],
+      "repeated_compounds": {
+        "Ic1ccccc1N1CCNCC1": {
+          "as_product": 1,
+          "as_reactant": 1,
+          "explained": true
+        }
+      }
+    },
+    {
+      "route_id": "R026",
+      "original_rank": 26,
+      "validation_status": "valid",
+      "checks": {
+        "target_matches_input": true,
+        "all_structures_parsable": true,
+        "steps_connected": true,
+        "no_cycle": true,
+        "no_isolated_node": true,
+        "leaf_stock_known": true,
+        "repeated_compounds_explained": true,
+        "solved_flag_consistent": true,
+        "reactant_product_related": true,
+        "template_or_mapping_present": true
+      },
+      "structural_problems": [],
+      "warnings": [],
+      "undetermined_checks": [],
+      "repeated_compounds": {
+        "Cc1ccc(Sc2ccccc2F)c(C)c1": {
+          "as_product": 1,
+          "as_reactant": 1,
+          "explained": true
+        }
+      }
+    },
+    {
+      "route_id": "R027",
+      "original_rank": 27,
+      "validation_status": "valid",
+      "checks": {
+        "target_matches_input": true,
+        "all_structures_parsable": true,
+        "steps_connected": true,
+        "no_cycle": true,
+        "no_isolated_node": true,
+        "leaf_stock_known": true,
+        "repeated_compounds_explained": true,
+        "solved_flag_consistent": true,
+        "reactant_product_related": true,
+        "template_or_mapping_present": true
+      },
+      "structural_problems": [],
+      "warnings": [],
+      "undetermined_checks": [],
+      "repeated_compounds": {
+        "Cc1ccc(Sc2ccccc2F)c(C)c1": {
+          "as_product": 1,
+          "as_reactant": 1,
+          "explained": true
+        }
+      }
+    },
+    {
+      "route_id": "R028",
+      "original_rank": 28,
+      "validation_status": "valid",
+      "checks": {
+        "target_matches_input": true,
+        "all_structures_parsable": true,
+        "steps_connected": true,
+        "no_cycle": true,
+        "no_isolated_node": true,
+        "leaf_stock_known": true,
+        "repeated_compounds_explained": true,
+        "solved_flag_consistent": true,
+        "reactant_product_related": true,
+        "template_or_mapping_present": true
+      },
+      "structural_problems": [],
+      "warnings": [],
+      "undetermined_checks": [],
+      "repeated_compounds": {
+        "Cc1ccc(Sc2ccccc2F)c(C)c1": {
+          "as_product": 1,
+          "as_reactant": 1,
+          "explained": true
+        }
+      }
+    },
+    {
+      "route_id": "R029",
+      "original_rank": 29,
+      "validation_status": "valid",
+      "checks": {
+        "target_matches_input": true,
+        "all_structures_parsable": true,
+        "steps_connected": true,
+        "no_cycle": true,
+        "no_isolated_node": true,
+        "leaf_stock_known": true,
+        "repeated_compounds_explained": true,
+        "solved_flag_consistent": true,
+        "reactant_product_related": true,
+        "template_or_mapping_present": true
+      },
+      "structural_problems": [],
+      "warnings": [],
+      "undetermined_checks": [],
+      "repeated_compounds": {
+        "Cc1ccc(Sc2ccccc2F)c(C)c1": {
+          "as_product": 1,
+          "as_reactant": 1,
+          "explained": true
+        }
+      }
+    },
+    {
+      "route_id": "R030",
+      "original_rank": 30,
+      "validation_status": "valid",
+      "checks": {
+        "target_matches_input": true,
+        "all_structures_parsable": true,
+        "steps_connected": true,
+        "no_cycle": true,
+        "no_isolated_node": true,
+        "leaf_stock_known": true,
+        "repeated_compounds_explained": true,
+        "solved_flag_consistent": true,
+        "reactant_product_related": true,
+        "template_or_mapping_present": true
+      },
+      "structural_problems": [],
+      "warnings": [],
+      "undetermined_checks": [],
+      "repeated_compounds": {
+        "Cc1ccc(Sc2ccccc2F)c(C)c1": {
+          "as_product": 1,
+          "as_reactant": 1,
+          "explained": true
+        }
+      }
+    },
+    {
+      "route_id": "R031",
+      "original_rank": 31,
+      "validation_status": "valid",
+      "checks": {
+        "target_matches_input": true,
+        "all_structures_parsable": true,
+        "steps_connected": true,
+        "no_cycle": true,
+        "no_isolated_node": true,
+        "leaf_stock_known": true,
+        "repeated_compounds_explained": true,
+        "solved_flag_consistent": true,
+        "reactant_product_related": true,
+        "template_or_mapping_present": true
+      },
+      "structural_problems": [],
+      "warnings": [],
+      "undetermined_checks": [],
+      "repeated_compounds": {
+        "Cc1ccc(Sc2ccccc2F)c(C)c1": {
+          "as_product": 1,
+          "as_reactant": 1,
+          "explained": true
+        }
+      }
+    },
+    {
+      "route_id": "R032",
+      "original_rank": 32,
+      "validation_status": "valid",
+      "checks": {
+        "target_matches_input": true,
+        "all_structures_parsable": true,
+        "steps_connected": true,
+        "no_cycle": true,
+        "no_isolated_node": true,
+        "leaf_stock_known": true,
+        "repeated_compounds_explained": true,
+        "solved_flag_consistent": true,
+        "reactant_product_related": true,
+        "template_or_mapping_present": true
+      },
+      "structural_problems": [],
+      "warnings": [],
+      "undetermined_checks": [],
+      "repeated_compounds": {
+        "Cc1ccc(Sc2ccccc2F)c(C)c1": {
+          "as_product": 1,
+          "as_reactant": 1,
+          "explained": true
+        }
+      }
+    },
+    {
+      "route_id": "R033",
+      "original_rank": 33,
+      "validation_status": "valid",
+      "checks": {
+        "target_matches_input": true,
+        "all_structures_parsable": true,
+        "steps_connected": true,
+        "no_cycle": true,
+        "no_isolated_node": true,
+        "leaf_stock_known": true,
+        "repeated_compounds_explained": true,
+        "solved_flag_consistent": true,
+        "reactant_product_related": true,
+        "template_or_mapping_present": true
+      },
+      "structural_problems": [],
+      "warnings": [],
+      "undetermined_checks": [],
+      "repeated_compounds": {
+        "Cc1ccc(Sc2ccccc2F)c(C)c1": {
+          "as_product": 1,
+          "as_reactant": 1,
+          "explained": true
+        }
+      }
+    },
+    {
+      "route_id": "R034",
+      "original_rank": 34,
+      "validation_status": "valid",
+      "checks": {
+        "target_matches_input": true,
+        "all_structures_parsable": true,
+        "steps_connected": true,
+        "no_cycle": true,
+        "no_isolated_node": true,
+        "leaf_stock_known": true,
+        "repeated_compounds_explained": true,
+        "solved_flag_consistent": true,
+        "reactant_product_related": true,
+        "template_or_mapping_present": true
+      },
+      "structural_problems": [],
+      "warnings": [],
+      "undetermined_checks": [],
+      "repeated_compounds": {
+        "Cc1ccc(Sc2ccccc2F)c(C)c1": {
+          "as_product": 1,
+          "as_reactant": 1,
+          "explained": true
+        }
+      }
+    },
+    {
+      "route_id": "R035",
+      "original_rank": 35,
+      "validation_status": "valid",
+      "checks": {
+        "target_matches_input": true,
+        "all_structures_parsable": true,
+        "steps_connected": true,
+        "no_cycle": true,
+        "no_isolated_node": true,
+        "leaf_stock_known": true,
+        "repeated_compounds_explained": true,
+        "solved_flag_consistent": true,
+        "reactant_product_related": true,
+        "template_or_mapping_present": true
+      },
+      "structural_problems": [],
+      "warnings": [],
+      "undetermined_checks": [],
+      "repeated_compounds": {
+        "Cc1ccc(Sc2ccccc2F)c(C)c1": {
+          "as_product": 1,
+          "as_reactant": 1,
+          "explained": true
+        }
+      }
+    },
+    {
+      "route_id": "R036",
+      "original_rank": 36,
+      "validation_status": "valid",
+      "checks": {
+        "target_matches_input": true,
+        "all_structures_parsable": true,
+        "steps_connected": true,
+        "no_cycle": true,
+        "no_isolated_node": true,
+        "leaf_stock_known": true,
+        "repeated_compounds_explained": true,
+        "solved_flag_consistent": true,
+        "reactant_product_related": true,
+        "template_or_mapping_present": true
+      },
+      "structural_problems": [],
+      "warnings": [],
+      "undetermined_checks": [],
+      "repeated_compounds": {
+        "Sc1ccccc1N1CCNCC1": {
+          "as_product": 1,
+          "as_reactant": 1,
+          "explained": true
+        }
+      }
+    },
+    {
+      "route_id": "R037",
+      "original_rank": 37,
+      "validation_status": "valid",
+      "checks": {
+        "target_matches_input": true,
+        "all_structures_parsable": true,
+        "steps_connected": true,
+        "no_cycle": true,
+        "no_isolated_node": true,
+        "leaf_stock_known": true,
+        "repeated_compounds_explained": true,
+        "solved_flag_consistent": true,
+        "reactant_product_related": true,
+        "template_or_mapping_present": true
+      },
+      "structural_problems": [],
+      "warnings": [],
+      "undetermined_checks": [],
+      "repeated_compounds": {
+        "Sc1ccccc1N1CCNCC1": {
+          "as_product": 1,
+          "as_reactant": 1,
+          "explained": true
+        }
+      }
+    },
+    {
+      "route_id": "R038",
+      "original_rank": 38,
+      "validation_status": "valid",
+      "checks": {
+        "target_matches_input": true,
+        "all_structures_parsable": true,
+        "steps_connected": true,
+        "no_cycle": true,
+        "no_isolated_node": true,
+        "leaf_stock_known": true,
+        "repeated_compounds_explained": true,
+        "solved_flag_consistent": true,
+        "reactant_product_related": true,
+        "template_or_mapping_present": true
+      },
+      "structural_problems": [],
+      "warnings": [],
+      "undetermined_checks": [],
+      "repeated_compounds": {
+        "Sc1ccccc1N1CCNCC1": {
+          "as_product": 1,
+          "as_reactant": 1,
+          "explained": true
+        }
+      }
+    },
+    {
+      "route_id": "R039",
+      "original_rank": 39,
+      "validation_status": "valid",
+      "checks": {
+        "target_matches_input": true,
+        "all_structures_parsable": true,
+        "steps_connected": true,
+        "no_cycle": true,
+        "no_isolated_node": true,
+        "leaf_stock_known": true,
+        "repeated_compounds_explained": true,
+        "solved_flag_consistent": true,
+        "reactant_product_related": true,
+        "template_or_mapping_present": true
+      },
+      "structural_problems": [],
+      "warnings": [],
+      "undetermined_checks": [],
+      "repeated_compounds": {
+        "Cc1ccc(Sc2ccccc2N)c(C)c1": {
+          "as_product": 1,
+          "as_reactant": 1,
+          "explained": true
+        }
+      }
+    },
+    {
+      "route_id": "R040",
+      "original_rank": 40,
+      "validation_status": "valid",
+      "checks": {
+        "target_matches_input": true,
+        "all_structures_parsable": true,
+        "steps_connected": true,
+        "no_cycle": true,
+        "no_isolated_node": true,
+        "leaf_stock_known": true,
+        "repeated_compounds_explained": true,
+        "solved_flag_consistent": true,
+        "reactant_product_related": true,
+        "template_or_mapping_present": true
+      },
+      "structural_problems": [],
+      "warnings": [],
+      "undetermined_checks": [],
+      "repeated_compounds": {
+        "Cc1ccc(Sc2ccccc2N)c(C)c1": {
+          "as_product": 1,
+          "as_reactant": 1,
+          "explained": true
+        }
+      }
+    },
+    {
+      "route_id": "R041",
+      "original_rank": 41,
+      "validation_status": "valid",
+      "checks": {
+        "target_matches_input": true,
+        "all_structures_parsable": true,
+        "steps_connected": true,
+        "no_cycle": true,
+        "no_isolated_node": true,
+        "leaf_stock_known": true,
+        "repeated_compounds_explained": true,
+        "solved_flag_consistent": true,
+        "reactant_product_related": true,
+        "template_or_mapping_present": true
+      },
+      "structural_problems": [],
+      "warnings": [],
+      "undetermined_checks": [],
+      "repeated_compounds": {
+        "Cc1ccc(Sc2ccccc2N)c(C)c1": {
+          "as_product": 1,
+          "as_reactant": 1,
+          "explained": true
+        }
+      }
+    },
+    {
+      "route_id": "R042",
+      "original_rank": 42,
+      "validation_status": "valid",
+      "checks": {
+        "target_matches_input": true,
+        "all_structures_parsable": true,
+        "steps_connected": true,
+        "no_cycle": true,
+        "no_isolated_node": true,
+        "leaf_stock_known": true,
+        "repeated_compounds_explained": true,
+        "solved_flag_consistent": true,
+        "reactant_product_related": true,
+        "template_or_mapping_present": true
+      },
+      "structural_problems": [],
+      "warnings": [],
+      "undetermined_checks": [],
+      "repeated_compounds": {
+        "Cc1ccc(Sc2ccccc2N)c(C)c1": {
+          "as_product": 1,
+          "as_reactant": 1,
+          "explained": true
+        }
+      }
+    },
+    {
+      "route_id": "R043",
+      "original_rank": 43,
+      "validation_status": "valid",
+      "checks": {
+        "target_matches_input": true,
+        "all_structures_parsable": true,
+        "steps_connected": true,
+        "no_cycle": true,
+        "no_isolated_node": true,
+        "leaf_stock_known": true,
+        "repeated_compounds_explained": true,
+        "solved_flag_consistent": true,
+        "reactant_product_related": true,
+        "template_or_mapping_present": true
+      },
+      "structural_problems": [],
+      "warnings": [],
+      "undetermined_checks": [],
+      "repeated_compounds": {
+        "Cc1ccc(Sc2ccccc2N)c(C)c1": {
+          "as_product": 1,
+          "as_reactant": 1,
+          "explained": true
+        }
+      }
+    },
+    {
+      "route_id": "R044",
+      "original_rank": 44,
+      "validation_status": "valid",
+      "checks": {
+        "target_matches_input": true,
+        "all_structures_parsable": true,
+        "steps_connected": true,
+        "no_cycle": true,
+        "no_isolated_node": true,
+        "leaf_stock_known": true,
+        "repeated_compounds_explained": true,
+        "solved_flag_consistent": true,
+        "reactant_product_related": true,
+        "template_or_mapping_present": true
+      },
+      "structural_problems": [],
+      "warnings": [],
+      "undetermined_checks": [],
+      "repeated_compounds": {
+        "Cc1ccc(Sc2ccccc2N)c(C)c1": {
+          "as_product": 1,
+          "as_reactant": 1,
+          "explained": true
+        }
+      }
+    },
+    {
+      "route_id": "R045",
+      "original_rank": 45,
+      "validation_status": "valid",
+      "checks": {
+        "target_matches_input": true,
+        "all_structures_parsable": true,
+        "steps_connected": true,
+        "no_cycle": true,
+        "no_isolated_node": true,
+        "leaf_stock_known": true,
+        "repeated_compounds_explained": true,
+        "solved_flag_consistent": true,
+        "reactant_product_related": true,
+        "template_or_mapping_present": true
+      },
+      "structural_problems": [],
+      "warnings": [],
+      "undetermined_checks": [],
+      "repeated_compounds": {
+        "Cc1ccc(Sc2ccccc2N)c(C)c1": {
+          "as_product": 1,
+          "as_reactant": 1,
+          "explained": true
+        }
+      }
+    },
+    {
+      "route_id": "R046",
+      "original_rank": 46,
+      "validation_status": "valid",
+      "checks": {
+        "target_matches_input": true,
+        "all_structures_parsable": true,
+        "steps_connected": true,
+        "no_cycle": true,
+        "no_isolated_node": true,
+        "leaf_stock_known": true,
+        "repeated_compounds_explained": true,
+        "solved_flag_consistent": true,
+        "reactant_product_related": true,
+        "template_or_mapping_present": true
+      },
+      "structural_problems": [],
+      "warnings": [],
+      "undetermined_checks": [],
+      "repeated_compounds": {
+        "Cc1ccc(Sc2ccccc2N)c(C)c1": {
+          "as_product": 1,
+          "as_reactant": 1,
+          "explained": true
+        }
+      }
+    },
+    {
+      "route_id": "R047",
+      "original_rank": 47,
+      "validation_status": "valid",
+      "checks": {
+        "target_matches_input": true,
+        "all_structures_parsable": true,
+        "steps_connected": true,
+        "no_cycle": true,
+        "no_isolated_node": true,
+        "leaf_stock_known": true,
+        "repeated_compounds_explained": true,
+        "solved_flag_consistent": true,
+        "reactant_product_related": true,
+        "template_or_mapping_present": true
+      },
+      "structural_problems": [],
+      "warnings": [],
+      "undetermined_checks": [],
+      "repeated_compounds": {
+        "Cc1ccc(Sc2ccccc2N)c(C)c1": {
+          "as_product": 1,
+          "as_reactant": 1,
+          "explained": true
+        }
+      }
+    },
+    {
+      "route_id": "R048",
+      "original_rank": 48,
+      "validation_status": "valid",
+      "checks": {
+        "target_matches_input": true,
+        "all_structures_parsable": true,
+        "steps_connected": true,
+        "no_cycle": true,
+        "no_isolated_node": true,
+        "leaf_stock_known": true,
+        "repeated_compounds_explained": true,
+        "solved_flag_consistent": true,
+        "reactant_product_related": true,
+        "template_or_mapping_present": true
+      },
+      "structural_problems": [],
+      "warnings": [],
+      "undetermined_checks": [],
+      "repeated_compounds": {
+        "Cc1ccc(Sc2ccccc2N)c(C)c1": {
+          "as_product": 1,
+          "as_reactant": 1,
+          "explained": true
+        }
+      }
+    },
+    {
+      "route_id": "R049",
+      "original_rank": 49,
+      "validation_status": "valid",
+      "checks": {
+        "target_matches_input": true,
+        "all_structures_parsable": true,
+        "steps_connected": true,
+        "no_cycle": true,
+        "no_isolated_node": true,
+        "leaf_stock_known": true,
+        "repeated_compounds_explained": true,
+        "solved_flag_consistent": true,
+        "reactant_product_related": true,
+        "template_or_mapping_present": true
+      },
+      "structural_problems": [],
+      "warnings": [],
+      "undetermined_checks": [],
+      "repeated_compounds": {
+        "Cc1ccc(Sc2ccccc2Cl)c(C)c1": {
+          "as_product": 1,
+          "as_reactant": 1,
+          "explained": true
+        }
+      }
+    },
+    {
+      "route_id": "R050",
+      "original_rank": 50,
+      "validation_status": "valid",
+      "checks": {
+        "target_matches_input": true,
+        "all_structures_parsable": true,
+        "steps_connected": true,
+        "no_cycle": true,
+        "no_isolated_node": true,
+        "leaf_stock_known": true,
+        "repeated_compounds_explained": true,
+        "solved_flag_consistent": true,
+        "reactant_product_related": true,
+        "template_or_mapping_present": true
+      },
+      "structural_problems": [],
+      "warnings": [],
+      "undetermined_checks": [],
+      "repeated_compounds": {
+        "Cc1ccc(Sc2ccccc2Cl)c(C)c1": {
+          "as_product": 1,
+          "as_reactant": 1,
+          "explained": true
+        }
+      }
+    }
+  ]
+}

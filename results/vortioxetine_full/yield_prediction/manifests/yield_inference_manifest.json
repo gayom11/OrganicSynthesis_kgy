@@ -1,0 +1,272 @@
+{
+  "generated_at": "2026-12-15T12:23:45+00:00",
+  "note": "Phase 4 에서 실제로 수행한 모델 추론 실행 기록이다. 모든 원시 출력이 보존되어 있다.",
+  "total_runs": 15,
+  "total_model_calls": 5910,
+  "device": "cpu",
+  "environment": "micromamba yieldbert (Python 3.11.18, torch 2.5.1+cpu, transformers 4.46.3)",
+  "runs": [
+    {
+      "output_file": "raw_model_outputs/reactiont5_all_no_reagent.json",
+      "sha256": "1ba8bb16bb2e5860c4c544445eb8104fedf22ff1c4a712d51614682563822cc4",
+      "label": "all/no_reagent",
+      "model": "sagawa/ReactionT5v2-yield",
+      "checkpoint": null,
+      "count": 357,
+      "elapsed_seconds": 76.0,
+      "inference_config": {
+        "max_length": 400,
+        "padding": "max_length",
+        "truncation": true,
+        "batch_size": 16,
+        "device": "cpu",
+        "padding_note": "이 구현의 디코더 교차주의는 패딩을 마스킹하지 않는다. 출력이 max_length 에 따라 조금 달라지므로 설정값을 함께 기록한다."
+      },
+      "generated_at": "2026-12-15T11:54:18+00:00"
+    },
+    {
+      "output_file": "raw_model_outputs/reactiont5_all_phase3_top1.json",
+      "sha256": "bd43018c969fdbb7a50f68ed0c92c7c5d5c94a5f4ed41873e7ff4e4b19428d2a",
+      "label": "all/phase3_top1",
+      "model": "sagawa/ReactionT5v2-yield",
+      "checkpoint": null,
+      "count": 357,
+      "elapsed_seconds": 77.75,
+      "inference_config": {
+        "max_length": 400,
+        "padding": "max_length",
+        "truncation": true,
+        "batch_size": 16,
+        "device": "cpu",
+        "padding_note": "이 구현의 디코더 교차주의는 패딩을 마스킹하지 않는다. 출력이 max_length 에 따라 조금 달라지므로 설정값을 함께 기록한다."
+      },
+      "generated_at": "2026-12-15T11:55:41+00:00"
+    },
+    {
+      "output_file": "raw_model_outputs/reactiont5_bh400.json",
+      "sha256": "bd41b191bb1a351e28fb3ec6ac7324ebad18d27f92dd283fffb27e1810507489",
+      "label": "BH 400건 평가",
+      "model": "sagawa/ReactionT5v2-yield",
+      "checkpoint": null,
+      "count": 400,
+      "elapsed_seconds": 84.61,
+      "inference_config": {
+        "max_length": 400,
+        "padding": "max_length",
+        "truncation": true,
+        "batch_size": 16,
+        "device": "cpu",
+        "padding_note": "이 구현의 디코더 교차주의는 패딩을 마스킹하지 않는다. 출력이 max_length 에 따라 조금 달라지므로 설정값을 함께 기록한다."
+      },
+      "generated_at": "2026-12-15T11:50:27+00:00"
+    },
+    {
+      "output_file": "raw_model_outputs/reactiont5_bh_test1_heldout.json",
+      "sha256": "16795414d55c07ea1279efe28764de92ae4db0898698156d8f06094e7ed8a893",
+      "label": "BH Test1 held-out (저자 학습 제외 분할)",
+      "model": "sagawa/ReactionT5v2-yield",
+      "checkpoint": null,
+      "count": 898,
+      "elapsed_seconds": 198.15,
+      "inference_config": {
+        "max_length": 400,
+        "padding": "max_length",
+        "truncation": true,
+        "batch_size": 16,
+        "device": "cpu",
+        "padding_note": "이 구현의 디코더 교차주의는 패딩을 마스킹하지 않는다. 출력이 max_length 에 따라 조금 달라지므로 설정값을 함께 기록한다."
+      },
+      "generated_at": "2026-12-15T11:59:43+00:00"
+    },
+    {
+      "output_file": "raw_model_outputs/reactiont5_controls.json",
+      "sha256": "5eb60851298eec9da2a20f21e98c4ece0fc3621b516e730b734ed0c2a7a3e4e8",
+      "label": "음성/양성 대조군",
+      "model": "sagawa/ReactionT5v2-yield",
+      "checkpoint": null,
+      "count": 27,
+      "elapsed_seconds": 5.93,
+      "inference_config": {
+        "max_length": 400,
+        "padding": "max_length",
+        "truncation": true,
+        "batch_size": 16,
+        "device": "cpu",
+        "padding_note": "이 구현의 디코더 교차주의는 패딩을 마스킹하지 않는다. 출력이 max_length 에 따라 조금 달라지므로 설정값을 함께 기록한다."
+      },
+      "generated_at": "2026-12-15T11:56:03+00:00"
+    },
+    {
+      "output_file": "raw_model_outputs/reactiont5_ord_test_aryl_cs.json",
+      "sha256": "2997fa34b67dc2f5d1367126d13e20d47adc7d19fbbcec7f432c965663aeae3d",
+      "label": "ORD test / aryl_cs",
+      "model": "sagawa/ReactionT5v2-yield",
+      "checkpoint": null,
+      "count": 1172,
+      "elapsed_seconds": 269.83,
+      "inference_config": {
+        "max_length": 400,
+        "padding": "max_length",
+        "truncation": true,
+        "batch_size": 16,
+        "device": "cpu",
+        "padding_note": "이 구현의 디코더 교차주의는 패딩을 마스킹하지 않는다. 출력이 max_length 에 따라 조금 달라지므로 설정값을 함께 기록한다."
+      },
+      "generated_at": "2026-12-15T12:12:32+00:00"
+    },
+    {
+      "output_file": "raw_model_outputs/reactiont5_ord_test_general.json",
+      "sha256": "688e8ac790c6b03022b5aefc244b9c20a86a574839aa68fd1e60045fce34910b",
+      "label": "ORD test / general",
+      "model": "sagawa/ReactionT5v2-yield",
+      "checkpoint": null,
+      "count": 1000,
+      "elapsed_seconds": 227.12,
+      "inference_config": {
+        "max_length": 400,
+        "padding": "max_length",
+        "truncation": true,
+        "batch_size": 16,
+        "device": "cpu",
+        "padding_note": "이 구현의 디코더 교차주의는 패딩을 마스킹하지 않는다. 출력이 max_length 에 따라 조금 달라지므로 설정값을 함께 기록한다."
+      },
+      "generated_at": "2026-12-15T12:07:55+00:00"
+    },
+    {
+      "output_file": "raw_model_outputs/reactiont5_ord_test_n_aryl_pz.json",
+      "sha256": "0cfc09dd9ace5b6e09f1daafd43df271331c2ec3abefa691ec5fd7a7acd7a79d",
+      "label": "ORD test / n_aryl_pz",
+      "model": "sagawa/ReactionT5v2-yield",
+      "checkpoint": null,
+      "count": 946,
+      "elapsed_seconds": 217.24,
+      "inference_config": {
+        "max_length": 400,
+        "padding": "max_length",
+        "truncation": true,
+        "batch_size": 16,
+        "device": "cpu",
+        "padding_note": "이 구현의 디코더 교차주의는 패딩을 마스킹하지 않는다. 출력이 max_length 에 따라 조금 달라지므로 설정값을 함께 기록한다."
+      },
+      "generated_at": "2026-12-15T12:16:16+00:00"
+    },
+    {
+      "output_file": "raw_model_outputs/reactiont5_ord_test_pz_ring.json",
+      "sha256": "dab172af0320014f8b1ea112e2f50f794d290a84d4e3ebb1804b88f0999069b9",
+      "label": "ORD test / pz_ring",
+      "model": "sagawa/ReactionT5v2-yield",
+      "checkpoint": null,
+      "count": 19,
+      "elapsed_seconds": 4.43,
+      "inference_config": {
+        "max_length": 400,
+        "padding": "max_length",
+        "truncation": true,
+        "batch_size": 16,
+        "device": "cpu",
+        "padding_note": "이 구현의 디코더 교차주의는 패딩을 마스킹하지 않는다. 출력이 max_length 에 따라 조금 달라지므로 설정값을 함께 기록한다."
+      },
+      "generated_at": "2026-12-15T12:16:26+00:00"
+    },
+    {
+      "output_file": "raw_model_outputs/reactiont5_tier1_no_reagent.json",
+      "sha256": "ea6c576c73df88d2eb14784bb80638fd9c4d1a7722aa85ec00f0e7da4c52c7b4",
+      "label": "tier1/no_reagent",
+      "model": "sagawa/ReactionT5v2-yield",
+      "checkpoint": null,
+      "count": 5,
+      "elapsed_seconds": 1.14,
+      "inference_config": {
+        "max_length": 400,
+        "padding": "max_length",
+        "truncation": true,
+        "batch_size": 16,
+        "device": "cpu",
+        "padding_note": "이 구현의 디코더 교차주의는 패딩을 마스킹하지 않는다. 출력이 max_length 에 따라 조금 달라지므로 설정값을 함께 기록한다."
+      },
+      "generated_at": "2026-12-15T11:52:16+00:00"
+    },
+    {
+      "output_file": "raw_model_outputs/reactiont5_tier1_phase3_top1.json",
+      "sha256": "305e9a27c7a0bb12327a4d75666e34466aaa663ac2f73ffaa1fd72b995c36c09",
+      "label": "tier1/phase3_top1",
+      "model": "sagawa/ReactionT5v2-yield",
+      "checkpoint": null,
+      "count": 5,
+      "elapsed_seconds": 1.1,
+      "inference_config": {
+        "max_length": 400,
+        "padding": "max_length",
+        "truncation": true,
+        "batch_size": 16,
+        "device": "cpu",
+        "padding_note": "이 구현의 디코더 교차주의는 패딩을 마스킹하지 않는다. 출력이 max_length 에 따라 조금 달라지므로 설정값을 함께 기록한다."
+      },
+      "generated_at": "2026-12-15T11:52:22+00:00"
+    },
+    {
+      "output_file": "raw_model_outputs/reactiont5_tier2_no_reagent.json",
+      "sha256": "aa559e936ee07ef6c9d949e107e6bd028778291f304e53baa7eba828fa39110a",
+      "label": "tier2/no_reagent",
+      "model": "sagawa/ReactionT5v2-yield",
+      "checkpoint": null,
+      "count": 5,
+      "elapsed_seconds": 1.12,
+      "inference_config": {
+        "max_length": 400,
+        "padding": "max_length",
+        "truncation": true,
+        "batch_size": 16,
+        "device": "cpu",
+        "padding_note": "이 구현의 디코더 교차주의는 패딩을 마스킹하지 않는다. 출력이 max_length 에 따라 조금 달라지므로 설정값을 함께 기록한다."
+      },
+      "generated_at": "2026-12-15T11:52:29+00:00"
+    },
+    {
+      "output_file": "raw_model_outputs/reactiont5_tier2_phase3_top1.json",
+      "sha256": "2eb36d5b77ebc275d2a1bd3e2d018be4d615c5e8c823e6315019b1ec6787f33b",
+      "label": "tier2/phase3_top1",
+      "model": "sagawa/ReactionT5v2-yield",
+      "checkpoint": null,
+      "count": 5,
+      "elapsed_seconds": 1.1,
+      "inference_config": {
+        "max_length": 400,
+        "padding": "max_length",
+        "truncation": true,
+        "batch_size": 16,
+        "device": "cpu",
+        "padding_note": "이 구현의 디코더 교차주의는 패딩을 마스킹하지 않는다. 출력이 max_length 에 따라 조금 달라지므로 설정값을 함께 기록한다."
+      },
+      "generated_at": "2026-12-15T11:52:35+00:00"
+    },
+    {
+      "output_file": "raw_model_outputs/yieldbert_uspto_gram_smooth_random_test_epochs_2_pretrained.json",
+      "sha256": "9bfcadf213a2a23b1169a9ade166e08595498935c5d59c0dc793165b73e9b0db",
+      "label": null,
+      "model": "Yield-BERT (rxn_yields)",
+      "checkpoint": "uspto_gram_smooth_random_test_epochs_2_pretrained",
+      "count": 357,
+      "elapsed_seconds": 2.23,
+      "inference_config": {
+        "max_seq_length": 300,
+        "device": "cpu"
+      },
+      "generated_at": "2026-12-15T11:58:06+00:00"
+    },
+    {
+      "output_file": "raw_model_outputs/yieldbert_uspto_milligram_smooth_random_test_epochs_2_pretrained.json",
+      "sha256": "463d17645e6539713107c18a9c0f24b694dcee0a8ce9e3dee8903f9541e3c6c1",
+      "label": null,
+      "model": "Yield-BERT (rxn_yields)",
+      "checkpoint": "uspto_milligram_smooth_random_test_epochs_2_pretrained",
+      "count": 357,
+      "elapsed_seconds": 2.29,
+      "inference_config": {
+        "max_seq_length": 300,
+        "device": "cpu"
+      },
+      "generated_at": "2026-12-15T11:58:13+00:00"
+    }
+  ]
+}

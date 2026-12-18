@@ -1,0 +1,1858 @@
+{
+  "generated_at": "2026-12-15T09:37:53Z",
+  "purpose": "Phase 4 수율 분석 대상 판단 근거",
+  "model_domain": {
+    "yield_bert_model": "Yield-BERT (rxn_yields) Buchwald-Hartwig FullCV_01 checkpoint-1730-epoch-10",
+    "yield_bert_checkpoint": "trained_models/buchwald_hartwig/FullCV_01_split_2768/checkpoint-1730-epoch-10",
+    "training_data": "data/Buchwald-Hartwig/Dreher_and_Doyle_input_data.xlsx",
+    "training_data_sha256": "d7f318abfbb42eaadca482b1e9aa54540eeed60e0089b6a0eb4e75366c31ee2e",
+    "training_reaction_class": "Buchwald-Hartwig coupling",
+    "training_input_schema": "아릴 할로젠화물 . 4-메틸아닐린 . 팔라듐 촉매 . 리간드 . 염기 . 첨가제 >> 생성물",
+    "training_amine_is_fixed": "Cc1ccc(N)cc1",
+    "held_out_evaluation": {
+      "sheet": "FullCV_01",
+      "split_index": 2768,
+      "train_samples": 2767,
+      "heldout_samples": 1188,
+      "train_mean_percent": 32.70961316731369,
+      "train_std_percent": 27.162499161167496,
+      "mae_percentage_points": 4.251022137034291,
+      "rmse_percentage_points": 6.280794938726231,
+      "r2": 0.9480965130605192,
+      "overlap_with_training": 0,
+      "overlap_check": "학습은 iloc[:2767], 평가는 iloc[2767:] 로 행이 겹치지 않는다"
+    },
+    "drfp_dataset": "reymond-group/drfp 에 포함된 AstraZeneca ELN 수율 데이터",
+    "drfp_regressor": {
+      "trees": 1000,
+      "random_state": 42
+    },
+    "drfp_training_input_schema": "reactant_smiles . solvent_smiles . base_smiles >> product_smiles",
+    "held_out_performance_provenance": "Phase 1 에서 공개 체크포인트를 받아 이 프로젝트가 직접 계산한 값이다. 학습 2767행 / 평가 1188행으로 나누었고 겹침은 0 이다. 논문에 적힌 수치를 옮겨 적은 것이 아니다."
+  },
+  "candidate_count": 0,
+  "candidate_reaction_ids": [],
+  "status_counts": {
+    "likely_out_of_domain": 47
+  },
+  "decision": "후보가 없으면 수율을 예측하지 않고, 적용 불가 사유를 보고서에 적는다.",
+  "prohibition_note": "적용 기준을 느슨하게 바꾸어 후보를 늘리지 않는다. 수율 예측값을 추측해서 만들지 않는다.",
+  "reactions": [
+    {
+      "reaction_id": "X001",
+      "forward_reaction_smiles": "Cc1ccc(S)c(C)c1.Nc1ccccc1N1CCNCC1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+      "reaction_class": "C-S 결합 형성",
+      "yield_bert_status": "likely_out_of_domain",
+      "drfp_status": "likely_out_of_domain",
+      "limitation_reasons": [
+        "학습 데이터의 반응 유형(Buchwald-Hartwig C-N 교차결합)과 다르다 (이 반응: C-S 결합 형성)",
+        "기질에 황이 들어 있다. 학습 데이터의 아릴 할로젠화물에는 황을 포함한 것이 없다",
+        "학습 데이터의 아민은 4-메틸아닐린(Cc1ccc(N)cc1)으로 고정되어 있으나 이 반응의 아민은 다르다",
+        "학습 입력은 '아릴 할로젠화물 . 아민 . Pd 촉매 . 리간드 . 염기 . 첨가제' 6개 성분이지만 이 반응에는 2개뿐이다"
+      ],
+      "screening_answers": {
+        "reaction_type_in_training_scope": false,
+        "electrophile_smiles": null,
+        "max_tanimoto_to_training_aryl_halides": null,
+        "nearest_training_aryl_halide": null,
+        "electrophile_has_ortho_substituent": null,
+        "training_set_has_ortho_substituted_substrate": false,
+        "substrate_contains_sulfur": true,
+        "contains_training_fixed_amine": false,
+        "input_component_count": 2,
+        "training_input_component_count": 6,
+        "input_schema_match": false,
+        "missing_required_inputs": [
+          "Pd 촉매",
+          "리간드",
+          "염기",
+          "첨가제"
+        ],
+        "required_inputs_available": false,
+        "reviewable_after_condition_prediction": false
+      },
+      "is_candidate": false,
+      "predicted_yield": null,
+      "predicted_yield_status": "not_run"
+    },
+    {
+      "reaction_id": "X002",
+      "forward_reaction_smiles": "Brc1ccccc1N1CCNCC1.Cc1ccc(S)c(C)c1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+      "reaction_class": "C-S 결합 형성",
+      "yield_bert_status": "likely_out_of_domain",
+      "drfp_status": "likely_out_of_domain",
+      "limitation_reasons": [
+        "학습 데이터의 반응 유형(Buchwald-Hartwig C-N 교차결합)과 다르다 (이 반응: C-S 결합 형성)",
+        "친전자체와 학습 아릴 할로젠화물의 최대 Tanimoto 유사도가 0.212 로 낮다",
+        "친전자체가 ortho 치환되어 있다. 학습 데이터의 아릴 할로젠화물에는 ortho 치환 기질이 없다",
+        "기질에 황이 들어 있다. 학습 데이터의 아릴 할로젠화물에는 황을 포함한 것이 없다",
+        "학습 데이터의 아민은 4-메틸아닐린(Cc1ccc(N)cc1)으로 고정되어 있으나 이 반응의 아민은 다르다",
+        "학습 입력은 '아릴 할로젠화물 . 아민 . Pd 촉매 . 리간드 . 염기 . 첨가제' 6개 성분이지만 이 반응에는 2개뿐이다"
+      ],
+      "screening_answers": {
+        "reaction_type_in_training_scope": false,
+        "electrophile_smiles": "Brc1ccccc1N1CCNCC1",
+        "max_tanimoto_to_training_aryl_halides": 0.2121,
+        "nearest_training_aryl_halide": "BrC1=NC=CC=C1",
+        "electrophile_has_ortho_substituent": true,
+        "training_set_has_ortho_substituted_substrate": false,
+        "substrate_contains_sulfur": true,
+        "contains_training_fixed_amine": false,
+        "input_component_count": 2,
+        "training_input_component_count": 6,
+        "input_schema_match": false,
+        "missing_required_inputs": [
+          "Pd 촉매",
+          "리간드",
+          "염기",
+          "첨가제"
+        ],
+        "required_inputs_available": false,
+        "reviewable_after_condition_prediction": false
+      },
+      "is_candidate": false,
+      "predicted_yield": null,
+      "predicted_yield_status": "not_run"
+    },
+    {
+      "reaction_id": "X003",
+      "forward_reaction_smiles": "Cc1ccc(S)c(C)c1.Clc1ccccc1N1CCNCC1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+      "reaction_class": "C-S 결합 형성",
+      "yield_bert_status": "likely_out_of_domain",
+      "drfp_status": "likely_out_of_domain",
+      "limitation_reasons": [
+        "학습 데이터의 반응 유형(Buchwald-Hartwig C-N 교차결합)과 다르다 (이 반응: C-S 결합 형성)",
+        "친전자체와 학습 아릴 할로젠화물의 최대 Tanimoto 유사도가 0.219 로 낮다",
+        "친전자체가 ortho 치환되어 있다. 학습 데이터의 아릴 할로젠화물에는 ortho 치환 기질이 없다",
+        "기질에 황이 들어 있다. 학습 데이터의 아릴 할로젠화물에는 황을 포함한 것이 없다",
+        "학습 데이터의 아민은 4-메틸아닐린(Cc1ccc(N)cc1)으로 고정되어 있으나 이 반응의 아민은 다르다",
+        "학습 입력은 '아릴 할로젠화물 . 아민 . Pd 촉매 . 리간드 . 염기 . 첨가제' 6개 성분이지만 이 반응에는 2개뿐이다"
+      ],
+      "screening_answers": {
+        "reaction_type_in_training_scope": false,
+        "electrophile_smiles": "Clc1ccccc1N1CCNCC1",
+        "max_tanimoto_to_training_aryl_halides": 0.2188,
+        "nearest_training_aryl_halide": "ClC1=NC=CC=C1",
+        "electrophile_has_ortho_substituent": true,
+        "training_set_has_ortho_substituted_substrate": false,
+        "substrate_contains_sulfur": true,
+        "contains_training_fixed_amine": false,
+        "input_component_count": 2,
+        "training_input_component_count": 6,
+        "input_schema_match": false,
+        "missing_required_inputs": [
+          "Pd 촉매",
+          "리간드",
+          "염기",
+          "첨가제"
+        ],
+        "required_inputs_available": false,
+        "reviewable_after_condition_prediction": false
+      },
+      "is_candidate": false,
+      "predicted_yield": null,
+      "predicted_yield_status": "not_run"
+    },
+    {
+      "reaction_id": "X004",
+      "forward_reaction_smiles": "Cc1ccc(S)c(C)c1.Fc1ccccc1N1CCNCC1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+      "reaction_class": "C-S 결합 형성",
+      "yield_bert_status": "likely_out_of_domain",
+      "drfp_status": "likely_out_of_domain",
+      "limitation_reasons": [
+        "학습 데이터의 반응 유형(Buchwald-Hartwig C-N 교차결합)과 다르다 (이 반응: C-S 결합 형성)",
+        "친전자체와 학습 아릴 할로젠화물의 최대 Tanimoto 유사도가 0.143 로 낮다",
+        "친전자체가 ortho 치환되어 있다. 학습 데이터의 아릴 할로젠화물에는 ortho 치환 기질이 없다",
+        "기질에 황이 들어 있다. 학습 데이터의 아릴 할로젠화물에는 황을 포함한 것이 없다",
+        "학습 데이터의 아민은 4-메틸아닐린(Cc1ccc(N)cc1)으로 고정되어 있으나 이 반응의 아민은 다르다",
+        "학습 입력은 '아릴 할로젠화물 . 아민 . Pd 촉매 . 리간드 . 염기 . 첨가제' 6개 성분이지만 이 반응에는 2개뿐이다"
+      ],
+      "screening_answers": {
+        "reaction_type_in_training_scope": false,
+        "electrophile_smiles": "Fc1ccccc1N1CCNCC1",
+        "max_tanimoto_to_training_aryl_halides": 0.1429,
+        "nearest_training_aryl_halide": "BrC1=NC=CC=C1",
+        "electrophile_has_ortho_substituent": true,
+        "training_set_has_ortho_substituted_substrate": false,
+        "substrate_contains_sulfur": true,
+        "contains_training_fixed_amine": false,
+        "input_component_count": 2,
+        "training_input_component_count": 6,
+        "input_schema_match": false,
+        "missing_required_inputs": [
+          "Pd 촉매",
+          "리간드",
+          "염기",
+          "첨가제"
+        ],
+        "required_inputs_available": false,
+        "reviewable_after_condition_prediction": false
+      },
+      "is_candidate": false,
+      "predicted_yield": null,
+      "predicted_yield_status": "not_run"
+    },
+    {
+      "reaction_id": "X005",
+      "forward_reaction_smiles": "C1CNCCN1.Cc1ccc(Sc2ccccc2Br)c(C)c1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+      "reaction_class": "C-N 결합 형성",
+      "yield_bert_status": "likely_out_of_domain",
+      "drfp_status": "likely_out_of_domain",
+      "limitation_reasons": [
+        "친전자체와 학습 아릴 할로젠화물의 최대 Tanimoto 유사도가 0.194 로 낮다",
+        "친전자체가 ortho 치환되어 있다. 학습 데이터의 아릴 할로젠화물에는 ortho 치환 기질이 없다",
+        "기질에 황이 들어 있다. 학습 데이터의 아릴 할로젠화물에는 황을 포함한 것이 없다",
+        "학습 데이터의 아민은 4-메틸아닐린(Cc1ccc(N)cc1)으로 고정되어 있으나 이 반응의 아민은 다르다",
+        "학습 입력은 '아릴 할로젠화물 . 아민 . Pd 촉매 . 리간드 . 염기 . 첨가제' 6개 성분이지만 이 반응에는 2개뿐이다"
+      ],
+      "screening_answers": {
+        "reaction_type_in_training_scope": true,
+        "electrophile_smiles": "Cc1ccc(Sc2ccccc2Br)c(C)c1",
+        "max_tanimoto_to_training_aryl_halides": 0.1944,
+        "nearest_training_aryl_halide": "BrC1=NC=CC=C1",
+        "electrophile_has_ortho_substituent": true,
+        "training_set_has_ortho_substituted_substrate": false,
+        "substrate_contains_sulfur": true,
+        "contains_training_fixed_amine": false,
+        "input_component_count": 2,
+        "training_input_component_count": 6,
+        "input_schema_match": false,
+        "missing_required_inputs": [
+          "Pd 촉매",
+          "리간드",
+          "염기",
+          "첨가제"
+        ],
+        "required_inputs_available": false,
+        "reviewable_after_condition_prediction": true
+      },
+      "is_candidate": false,
+      "predicted_yield": null,
+      "predicted_yield_status": "not_run"
+    },
+    {
+      "reaction_id": "X006",
+      "forward_reaction_smiles": "Cc1ccc(I)c(C)c1.Sc1ccccc1Br>>Cc1ccc(Sc2ccccc2Br)c(C)c1",
+      "reaction_class": "C-S 결합 형성",
+      "yield_bert_status": "likely_out_of_domain",
+      "drfp_status": "likely_out_of_domain",
+      "limitation_reasons": [
+        "학습 데이터의 반응 유형(Buchwald-Hartwig C-N 교차결합)과 다르다 (이 반응: C-S 결합 형성)",
+        "친전자체와 학습 아릴 할로젠화물의 최대 Tanimoto 유사도가 0.222 로 낮다",
+        "친전자체가 ortho 치환되어 있다. 학습 데이터의 아릴 할로젠화물에는 ortho 치환 기질이 없다",
+        "기질에 황이 들어 있다. 학습 데이터의 아릴 할로젠화물에는 황을 포함한 것이 없다",
+        "학습 데이터의 아민은 4-메틸아닐린(Cc1ccc(N)cc1)으로 고정되어 있으나 이 반응의 아민은 다르다",
+        "학습 입력은 '아릴 할로젠화물 . 아민 . Pd 촉매 . 리간드 . 염기 . 첨가제' 6개 성분이지만 이 반응에는 2개뿐이다"
+      ],
+      "screening_answers": {
+        "reaction_type_in_training_scope": false,
+        "electrophile_smiles": "Cc1ccc(I)c(C)c1",
+        "max_tanimoto_to_training_aryl_halides": 0.2222,
+        "nearest_training_aryl_halide": "IC1=CC=C(CC)C=C1",
+        "electrophile_has_ortho_substituent": true,
+        "training_set_has_ortho_substituted_substrate": false,
+        "substrate_contains_sulfur": true,
+        "contains_training_fixed_amine": false,
+        "input_component_count": 2,
+        "training_input_component_count": 6,
+        "input_schema_match": false,
+        "missing_required_inputs": [
+          "Pd 촉매",
+          "리간드",
+          "염기",
+          "첨가제"
+        ],
+        "required_inputs_available": false,
+        "reviewable_after_condition_prediction": false
+      },
+      "is_candidate": false,
+      "predicted_yield": null,
+      "predicted_yield_status": "not_run"
+    },
+    {
+      "reaction_id": "X007",
+      "forward_reaction_smiles": "Cc1ccc(N)c(C)c1.Sc1ccccc1Br>>Cc1ccc(Sc2ccccc2Br)c(C)c1",
+      "reaction_class": "C-S 결합 형성",
+      "yield_bert_status": "likely_out_of_domain",
+      "drfp_status": "likely_out_of_domain",
+      "limitation_reasons": [
+        "학습 데이터의 반응 유형(Buchwald-Hartwig C-N 교차결합)과 다르다 (이 반응: C-S 결합 형성)",
+        "친전자체와 학습 아릴 할로젠화물의 최대 Tanimoto 유사도가 0.292 로 낮다",
+        "친전자체가 ortho 치환되어 있다. 학습 데이터의 아릴 할로젠화물에는 ortho 치환 기질이 없다",
+        "기질에 황이 들어 있다. 학습 데이터의 아릴 할로젠화물에는 황을 포함한 것이 없다",
+        "학습 데이터의 아민은 4-메틸아닐린(Cc1ccc(N)cc1)으로 고정되어 있으나 이 반응의 아민은 다르다",
+        "학습 입력은 '아릴 할로젠화물 . 아민 . Pd 촉매 . 리간드 . 염기 . 첨가제' 6개 성분이지만 이 반응에는 2개뿐이다"
+      ],
+      "screening_answers": {
+        "reaction_type_in_training_scope": false,
+        "electrophile_smiles": "Sc1ccccc1Br",
+        "max_tanimoto_to_training_aryl_halides": 0.2917,
+        "nearest_training_aryl_halide": "BrC1=NC=CC=C1",
+        "electrophile_has_ortho_substituent": true,
+        "training_set_has_ortho_substituted_substrate": false,
+        "substrate_contains_sulfur": true,
+        "contains_training_fixed_amine": false,
+        "input_component_count": 2,
+        "training_input_component_count": 6,
+        "input_schema_match": false,
+        "missing_required_inputs": [
+          "Pd 촉매",
+          "리간드",
+          "염기",
+          "첨가제"
+        ],
+        "required_inputs_available": false,
+        "reviewable_after_condition_prediction": false
+      },
+      "is_candidate": false,
+      "predicted_yield": null,
+      "predicted_yield_status": "not_run"
+    },
+    {
+      "reaction_id": "X008",
+      "forward_reaction_smiles": "Cc1ccc(Br)c(C)c1.Sc1ccccc1Br>>Cc1ccc(Sc2ccccc2Br)c(C)c1",
+      "reaction_class": "C-S 결합 형성",
+      "yield_bert_status": "likely_out_of_domain",
+      "drfp_status": "likely_out_of_domain",
+      "limitation_reasons": [
+        "학습 데이터의 반응 유형(Buchwald-Hartwig C-N 교차결합)과 다르다 (이 반응: C-S 결합 형성)",
+        "친전자체와 학습 아릴 할로젠화물의 최대 Tanimoto 유사도가 0.222 로 낮다",
+        "친전자체가 ortho 치환되어 있다. 학습 데이터의 아릴 할로젠화물에는 ortho 치환 기질이 없다",
+        "기질에 황이 들어 있다. 학습 데이터의 아릴 할로젠화물에는 황을 포함한 것이 없다",
+        "학습 데이터의 아민은 4-메틸아닐린(Cc1ccc(N)cc1)으로 고정되어 있으나 이 반응의 아민은 다르다",
+        "학습 입력은 '아릴 할로젠화물 . 아민 . Pd 촉매 . 리간드 . 염기 . 첨가제' 6개 성분이지만 이 반응에는 2개뿐이다"
+      ],
+      "screening_answers": {
+        "reaction_type_in_training_scope": false,
+        "electrophile_smiles": "Cc1ccc(Br)c(C)c1",
+        "max_tanimoto_to_training_aryl_halides": 0.2222,
+        "nearest_training_aryl_halide": "BrC1=CC=C(CC)C=C1",
+        "electrophile_has_ortho_substituent": true,
+        "training_set_has_ortho_substituted_substrate": false,
+        "substrate_contains_sulfur": true,
+        "contains_training_fixed_amine": false,
+        "input_component_count": 2,
+        "training_input_component_count": 6,
+        "input_schema_match": false,
+        "missing_required_inputs": [
+          "Pd 촉매",
+          "리간드",
+          "염기",
+          "첨가제"
+        ],
+        "required_inputs_available": false,
+        "reviewable_after_condition_prediction": false
+      },
+      "is_candidate": false,
+      "predicted_yield": null,
+      "predicted_yield_status": "not_run"
+    },
+    {
+      "reaction_id": "X009",
+      "forward_reaction_smiles": "Cc1ccc(F)c(C)c1.Sc1ccccc1Br>>Cc1ccc(Sc2ccccc2Br)c(C)c1",
+      "reaction_class": "C-S 결합 형성",
+      "yield_bert_status": "likely_out_of_domain",
+      "drfp_status": "likely_out_of_domain",
+      "limitation_reasons": [
+        "학습 데이터의 반응 유형(Buchwald-Hartwig C-N 교차결합)과 다르다 (이 반응: C-S 결합 형성)",
+        "친전자체와 학습 아릴 할로젠화물의 최대 Tanimoto 유사도가 0.179 로 낮다",
+        "친전자체가 ortho 치환되어 있다. 학습 데이터의 아릴 할로젠화물에는 ortho 치환 기질이 없다",
+        "기질에 황이 들어 있다. 학습 데이터의 아릴 할로젠화물에는 황을 포함한 것이 없다",
+        "학습 데이터의 아민은 4-메틸아닐린(Cc1ccc(N)cc1)으로 고정되어 있으나 이 반응의 아민은 다르다",
+        "학습 입력은 '아릴 할로젠화물 . 아민 . Pd 촉매 . 리간드 . 염기 . 첨가제' 6개 성분이지만 이 반응에는 2개뿐이다"
+      ],
+      "screening_answers": {
+        "reaction_type_in_training_scope": false,
+        "electrophile_smiles": "Cc1ccc(F)c(C)c1",
+        "max_tanimoto_to_training_aryl_halides": 0.1786,
+        "nearest_training_aryl_halide": "ClC1=CC=C(C(F)(F)F)C=C1",
+        "electrophile_has_ortho_substituent": true,
+        "training_set_has_ortho_substituted_substrate": false,
+        "substrate_contains_sulfur": true,
+        "contains_training_fixed_amine": false,
+        "input_component_count": 2,
+        "training_input_component_count": 6,
+        "input_schema_match": false,
+        "missing_required_inputs": [
+          "Pd 촉매",
+          "리간드",
+          "염기",
+          "첨가제"
+        ],
+        "required_inputs_available": false,
+        "reviewable_after_condition_prediction": false
+      },
+      "is_candidate": false,
+      "predicted_yield": null,
+      "predicted_yield_status": "not_run"
+    },
+    {
+      "reaction_id": "X010",
+      "forward_reaction_smiles": "Cc1ccc(Cl)c(C)c1.Sc1ccccc1Br>>Cc1ccc(Sc2ccccc2Br)c(C)c1",
+      "reaction_class": "C-S 결합 형성",
+      "yield_bert_status": "likely_out_of_domain",
+      "drfp_status": "likely_out_of_domain",
+      "limitation_reasons": [
+        "학습 데이터의 반응 유형(Buchwald-Hartwig C-N 교차결합)과 다르다 (이 반응: C-S 결합 형성)",
+        "친전자체와 학습 아릴 할로젠화물의 최대 Tanimoto 유사도가 0.222 로 낮다",
+        "친전자체가 ortho 치환되어 있다. 학습 데이터의 아릴 할로젠화물에는 ortho 치환 기질이 없다",
+        "기질에 황이 들어 있다. 학습 데이터의 아릴 할로젠화물에는 황을 포함한 것이 없다",
+        "학습 데이터의 아민은 4-메틸아닐린(Cc1ccc(N)cc1)으로 고정되어 있으나 이 반응의 아민은 다르다",
+        "학습 입력은 '아릴 할로젠화물 . 아민 . Pd 촉매 . 리간드 . 염기 . 첨가제' 6개 성분이지만 이 반응에는 2개뿐이다"
+      ],
+      "screening_answers": {
+        "reaction_type_in_training_scope": false,
+        "electrophile_smiles": "Cc1ccc(Cl)c(C)c1",
+        "max_tanimoto_to_training_aryl_halides": 0.2222,
+        "nearest_training_aryl_halide": "ClC1=CC=C(CC)C=C1",
+        "electrophile_has_ortho_substituent": true,
+        "training_set_has_ortho_substituted_substrate": false,
+        "substrate_contains_sulfur": true,
+        "contains_training_fixed_amine": false,
+        "input_component_count": 2,
+        "training_input_component_count": 6,
+        "input_schema_match": false,
+        "missing_required_inputs": [
+          "Pd 촉매",
+          "리간드",
+          "염기",
+          "첨가제"
+        ],
+        "required_inputs_available": false,
+        "reviewable_after_condition_prediction": false
+      },
+      "is_candidate": false,
+      "predicted_yield": null,
+      "predicted_yield_status": "not_run"
+    },
+    {
+      "reaction_id": "X011",
+      "forward_reaction_smiles": "Cc1ccc(S)c(C)c1.Nc1ccccc1Br>>Cc1ccc(Sc2ccccc2Br)c(C)c1",
+      "reaction_class": "C-S 결합 형성",
+      "yield_bert_status": "likely_out_of_domain",
+      "drfp_status": "likely_out_of_domain",
+      "limitation_reasons": [
+        "학습 데이터의 반응 유형(Buchwald-Hartwig C-N 교차결합)과 다르다 (이 반응: C-S 결합 형성)",
+        "친전자체와 학습 아릴 할로젠화물의 최대 Tanimoto 유사도가 0.292 로 낮다",
+        "친전자체가 ortho 치환되어 있다. 학습 데이터의 아릴 할로젠화물에는 ortho 치환 기질이 없다",
+        "기질에 황이 들어 있다. 학습 데이터의 아릴 할로젠화물에는 황을 포함한 것이 없다",
+        "학습 데이터의 아민은 4-메틸아닐린(Cc1ccc(N)cc1)으로 고정되어 있으나 이 반응의 아민은 다르다",
+        "학습 입력은 '아릴 할로젠화물 . 아민 . Pd 촉매 . 리간드 . 염기 . 첨가제' 6개 성분이지만 이 반응에는 2개뿐이다"
+      ],
+      "screening_answers": {
+        "reaction_type_in_training_scope": false,
+        "electrophile_smiles": "Nc1ccccc1Br",
+        "max_tanimoto_to_training_aryl_halides": 0.2917,
+        "nearest_training_aryl_halide": "BrC1=NC=CC=C1",
+        "electrophile_has_ortho_substituent": true,
+        "training_set_has_ortho_substituted_substrate": false,
+        "substrate_contains_sulfur": true,
+        "contains_training_fixed_amine": false,
+        "input_component_count": 2,
+        "training_input_component_count": 6,
+        "input_schema_match": false,
+        "missing_required_inputs": [
+          "Pd 촉매",
+          "리간드",
+          "염기",
+          "첨가제"
+        ],
+        "required_inputs_available": false,
+        "reviewable_after_condition_prediction": false
+      },
+      "is_candidate": false,
+      "predicted_yield": null,
+      "predicted_yield_status": "not_run"
+    },
+    {
+      "reaction_id": "X012",
+      "forward_reaction_smiles": "Brc1ccccc1Br.Cc1ccc(S)c(C)c1>>Cc1ccc(Sc2ccccc2Br)c(C)c1",
+      "reaction_class": "C-S 결합 형성",
+      "yield_bert_status": "likely_out_of_domain",
+      "drfp_status": "likely_out_of_domain",
+      "limitation_reasons": [
+        "학습 데이터의 반응 유형(Buchwald-Hartwig C-N 교차결합)과 다르다 (이 반응: C-S 결합 형성)",
+        "친전자체와 학습 아릴 할로젠화물의 최대 Tanimoto 유사도가 0.368 로 낮다",
+        "친전자체가 ortho 치환되어 있다. 학습 데이터의 아릴 할로젠화물에는 ortho 치환 기질이 없다",
+        "기질에 황이 들어 있다. 학습 데이터의 아릴 할로젠화물에는 황을 포함한 것이 없다",
+        "학습 데이터의 아민은 4-메틸아닐린(Cc1ccc(N)cc1)으로 고정되어 있으나 이 반응의 아민은 다르다",
+        "학습 입력은 '아릴 할로젠화물 . 아민 . Pd 촉매 . 리간드 . 염기 . 첨가제' 6개 성분이지만 이 반응에는 2개뿐이다"
+      ],
+      "screening_answers": {
+        "reaction_type_in_training_scope": false,
+        "electrophile_smiles": "Brc1ccccc1Br",
+        "max_tanimoto_to_training_aryl_halides": 0.3684,
+        "nearest_training_aryl_halide": "BrC1=NC=CC=C1",
+        "electrophile_has_ortho_substituent": true,
+        "training_set_has_ortho_substituted_substrate": false,
+        "substrate_contains_sulfur": true,
+        "contains_training_fixed_amine": false,
+        "input_component_count": 2,
+        "training_input_component_count": 6,
+        "input_schema_match": false,
+        "missing_required_inputs": [
+          "Pd 촉매",
+          "리간드",
+          "염기",
+          "첨가제"
+        ],
+        "required_inputs_available": false,
+        "reviewable_after_condition_prediction": false
+      },
+      "is_candidate": false,
+      "predicted_yield": null,
+      "predicted_yield_status": "not_run"
+    },
+    {
+      "reaction_id": "X013",
+      "forward_reaction_smiles": "Cc1ccc(S)c(C)c1.Fc1ccccc1Br>>Cc1ccc(Sc2ccccc2Br)c(C)c1",
+      "reaction_class": "C-S 결합 형성",
+      "yield_bert_status": "likely_out_of_domain",
+      "drfp_status": "likely_out_of_domain",
+      "limitation_reasons": [
+        "학습 데이터의 반응 유형(Buchwald-Hartwig C-N 교차결합)과 다르다 (이 반응: C-S 결합 형성)",
+        "친전자체와 학습 아릴 할로젠화물의 최대 Tanimoto 유사도가 0.292 로 낮다",
+        "친전자체가 ortho 치환되어 있다. 학습 데이터의 아릴 할로젠화물에는 ortho 치환 기질이 없다",
+        "기질에 황이 들어 있다. 학습 데이터의 아릴 할로젠화물에는 황을 포함한 것이 없다",
+        "학습 데이터의 아민은 4-메틸아닐린(Cc1ccc(N)cc1)으로 고정되어 있으나 이 반응의 아민은 다르다",
+        "학습 입력은 '아릴 할로젠화물 . 아민 . Pd 촉매 . 리간드 . 염기 . 첨가제' 6개 성분이지만 이 반응에는 2개뿐이다"
+      ],
+      "screening_answers": {
+        "reaction_type_in_training_scope": false,
+        "electrophile_smiles": "Fc1ccccc1Br",
+        "max_tanimoto_to_training_aryl_halides": 0.2917,
+        "nearest_training_aryl_halide": "BrC1=NC=CC=C1",
+        "electrophile_has_ortho_substituent": true,
+        "training_set_has_ortho_substituted_substrate": false,
+        "substrate_contains_sulfur": true,
+        "contains_training_fixed_amine": false,
+        "input_component_count": 2,
+        "training_input_component_count": 6,
+        "input_schema_match": false,
+        "missing_required_inputs": [
+          "Pd 촉매",
+          "리간드",
+          "염기",
+          "첨가제"
+        ],
+        "required_inputs_available": false,
+        "reviewable_after_condition_prediction": false
+      },
+      "is_candidate": false,
+      "predicted_yield": null,
+      "predicted_yield_status": "not_run"
+    },
+    {
+      "reaction_id": "X014",
+      "forward_reaction_smiles": "Cc1ccc(S)c(C)c1.Clc1ccccc1Br>>Cc1ccc(Sc2ccccc2Br)c(C)c1",
+      "reaction_class": "C-S 결합 형성",
+      "yield_bert_status": "likely_out_of_domain",
+      "drfp_status": "likely_out_of_domain",
+      "limitation_reasons": [
+        "학습 데이터의 반응 유형(Buchwald-Hartwig C-N 교차결합)과 다르다 (이 반응: C-S 결합 형성)",
+        "친전자체와 학습 아릴 할로젠화물의 최대 Tanimoto 유사도가 0.292 로 낮다",
+        "친전자체가 ortho 치환되어 있다. 학습 데이터의 아릴 할로젠화물에는 ortho 치환 기질이 없다",
+        "기질에 황이 들어 있다. 학습 데이터의 아릴 할로젠화물에는 황을 포함한 것이 없다",
+        "학습 데이터의 아민은 4-메틸아닐린(Cc1ccc(N)cc1)으로 고정되어 있으나 이 반응의 아민은 다르다",
+        "학습 입력은 '아릴 할로젠화물 . 아민 . Pd 촉매 . 리간드 . 염기 . 첨가제' 6개 성분이지만 이 반응에는 2개뿐이다"
+      ],
+      "screening_answers": {
+        "reaction_type_in_training_scope": false,
+        "electrophile_smiles": "Clc1ccccc1Br",
+        "max_tanimoto_to_training_aryl_halides": 0.2917,
+        "nearest_training_aryl_halide": "BrC1=NC=CC=C1",
+        "electrophile_has_ortho_substituent": true,
+        "training_set_has_ortho_substituted_substrate": false,
+        "substrate_contains_sulfur": true,
+        "contains_training_fixed_amine": false,
+        "input_component_count": 2,
+        "training_input_component_count": 6,
+        "input_schema_match": false,
+        "missing_required_inputs": [
+          "Pd 촉매",
+          "리간드",
+          "염기",
+          "첨가제"
+        ],
+        "required_inputs_available": false,
+        "reviewable_after_condition_prediction": false
+      },
+      "is_candidate": false,
+      "predicted_yield": null,
+      "predicted_yield_status": "not_run"
+    },
+    {
+      "reaction_id": "X015",
+      "forward_reaction_smiles": "Cc1ccc(Sc2ccccc2N)c(C)c1.ClCCNCCCl>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+      "reaction_class": "고리 형성 (C-N 2개)",
+      "yield_bert_status": "likely_out_of_domain",
+      "drfp_status": "likely_out_of_domain",
+      "limitation_reasons": [
+        "학습 데이터의 반응 유형(Buchwald-Hartwig C-N 교차결합)과 다르다 (이 반응: 고리 형성 (C-N 2개))",
+        "기질에 황이 들어 있다. 학습 데이터의 아릴 할로젠화물에는 황을 포함한 것이 없다",
+        "학습 데이터의 아민은 4-메틸아닐린(Cc1ccc(N)cc1)으로 고정되어 있으나 이 반응의 아민은 다르다",
+        "학습 입력은 '아릴 할로젠화물 . 아민 . Pd 촉매 . 리간드 . 염기 . 첨가제' 6개 성분이지만 이 반응에는 2개뿐이다"
+      ],
+      "screening_answers": {
+        "reaction_type_in_training_scope": false,
+        "electrophile_smiles": null,
+        "max_tanimoto_to_training_aryl_halides": null,
+        "nearest_training_aryl_halide": null,
+        "electrophile_has_ortho_substituent": null,
+        "training_set_has_ortho_substituted_substrate": false,
+        "substrate_contains_sulfur": true,
+        "contains_training_fixed_amine": false,
+        "input_component_count": 2,
+        "training_input_component_count": 6,
+        "input_schema_match": false,
+        "missing_required_inputs": [
+          "Pd 촉매",
+          "리간드",
+          "염기",
+          "첨가제"
+        ],
+        "required_inputs_available": false,
+        "reviewable_after_condition_prediction": false
+      },
+      "is_candidate": false,
+      "predicted_yield": null,
+      "predicted_yield_status": "not_run"
+    },
+    {
+      "reaction_id": "X016",
+      "forward_reaction_smiles": "Cc1ccc(I)c(C)c1.Nc1ccccc1S>>Cc1ccc(Sc2ccccc2N)c(C)c1",
+      "reaction_class": "C-S 결합 형성",
+      "yield_bert_status": "likely_out_of_domain",
+      "drfp_status": "likely_out_of_domain",
+      "limitation_reasons": [
+        "학습 데이터의 반응 유형(Buchwald-Hartwig C-N 교차결합)과 다르다 (이 반응: C-S 결합 형성)",
+        "친전자체와 학습 아릴 할로젠화물의 최대 Tanimoto 유사도가 0.222 로 낮다",
+        "친전자체가 ortho 치환되어 있다. 학습 데이터의 아릴 할로젠화물에는 ortho 치환 기질이 없다",
+        "기질에 황이 들어 있다. 학습 데이터의 아릴 할로젠화물에는 황을 포함한 것이 없다",
+        "학습 데이터의 아민은 4-메틸아닐린(Cc1ccc(N)cc1)으로 고정되어 있으나 이 반응의 아민은 다르다",
+        "학습 입력은 '아릴 할로젠화물 . 아민 . Pd 촉매 . 리간드 . 염기 . 첨가제' 6개 성분이지만 이 반응에는 2개뿐이다"
+      ],
+      "screening_answers": {
+        "reaction_type_in_training_scope": false,
+        "electrophile_smiles": "Cc1ccc(I)c(C)c1",
+        "max_tanimoto_to_training_aryl_halides": 0.2222,
+        "nearest_training_aryl_halide": "IC1=CC=C(CC)C=C1",
+        "electrophile_has_ortho_substituent": true,
+        "training_set_has_ortho_substituted_substrate": false,
+        "substrate_contains_sulfur": true,
+        "contains_training_fixed_amine": false,
+        "input_component_count": 2,
+        "training_input_component_count": 6,
+        "input_schema_match": false,
+        "missing_required_inputs": [
+          "Pd 촉매",
+          "리간드",
+          "염기",
+          "첨가제"
+        ],
+        "required_inputs_available": false,
+        "reviewable_after_condition_prediction": false
+      },
+      "is_candidate": false,
+      "predicted_yield": null,
+      "predicted_yield_status": "not_run"
+    },
+    {
+      "reaction_id": "X017",
+      "forward_reaction_smiles": "Cc1ccc(Cl)c(C)c1.Nc1ccccc1S>>Cc1ccc(Sc2ccccc2N)c(C)c1",
+      "reaction_class": "C-S 결합 형성",
+      "yield_bert_status": "likely_out_of_domain",
+      "drfp_status": "likely_out_of_domain",
+      "limitation_reasons": [
+        "학습 데이터의 반응 유형(Buchwald-Hartwig C-N 교차결합)과 다르다 (이 반응: C-S 결합 형성)",
+        "친전자체와 학습 아릴 할로젠화물의 최대 Tanimoto 유사도가 0.222 로 낮다",
+        "친전자체가 ortho 치환되어 있다. 학습 데이터의 아릴 할로젠화물에는 ortho 치환 기질이 없다",
+        "기질에 황이 들어 있다. 학습 데이터의 아릴 할로젠화물에는 황을 포함한 것이 없다",
+        "학습 데이터의 아민은 4-메틸아닐린(Cc1ccc(N)cc1)으로 고정되어 있으나 이 반응의 아민은 다르다",
+        "학습 입력은 '아릴 할로젠화물 . 아민 . Pd 촉매 . 리간드 . 염기 . 첨가제' 6개 성분이지만 이 반응에는 2개뿐이다"
+      ],
+      "screening_answers": {
+        "reaction_type_in_training_scope": false,
+        "electrophile_smiles": "Cc1ccc(Cl)c(C)c1",
+        "max_tanimoto_to_training_aryl_halides": 0.2222,
+        "nearest_training_aryl_halide": "ClC1=CC=C(CC)C=C1",
+        "electrophile_has_ortho_substituent": true,
+        "training_set_has_ortho_substituted_substrate": false,
+        "substrate_contains_sulfur": true,
+        "contains_training_fixed_amine": false,
+        "input_component_count": 2,
+        "training_input_component_count": 6,
+        "input_schema_match": false,
+        "missing_required_inputs": [
+          "Pd 촉매",
+          "리간드",
+          "염기",
+          "첨가제"
+        ],
+        "required_inputs_available": false,
+        "reviewable_after_condition_prediction": false
+      },
+      "is_candidate": false,
+      "predicted_yield": null,
+      "predicted_yield_status": "not_run"
+    },
+    {
+      "reaction_id": "X018",
+      "forward_reaction_smiles": "Cc1ccc(S)c(C)c1.Nc1ccccc1F>>Cc1ccc(Sc2ccccc2N)c(C)c1",
+      "reaction_class": "C-S 결합 형성",
+      "yield_bert_status": "likely_out_of_domain",
+      "drfp_status": "likely_out_of_domain",
+      "limitation_reasons": [
+        "학습 데이터의 반응 유형(Buchwald-Hartwig C-N 교차결합)과 다르다 (이 반응: C-S 결합 형성)",
+        "친전자체와 학습 아릴 할로젠화물의 최대 Tanimoto 유사도가 0.192 로 낮다",
+        "친전자체가 ortho 치환되어 있다. 학습 데이터의 아릴 할로젠화물에는 ortho 치환 기질이 없다",
+        "기질에 황이 들어 있다. 학습 데이터의 아릴 할로젠화물에는 황을 포함한 것이 없다",
+        "학습 데이터의 아민은 4-메틸아닐린(Cc1ccc(N)cc1)으로 고정되어 있으나 이 반응의 아민은 다르다",
+        "학습 입력은 '아릴 할로젠화물 . 아민 . Pd 촉매 . 리간드 . 염기 . 첨가제' 6개 성분이지만 이 반응에는 2개뿐이다"
+      ],
+      "screening_answers": {
+        "reaction_type_in_training_scope": false,
+        "electrophile_smiles": "Nc1ccccc1F",
+        "max_tanimoto_to_training_aryl_halides": 0.1923,
+        "nearest_training_aryl_halide": "BrC1=NC=CC=C1",
+        "electrophile_has_ortho_substituent": true,
+        "training_set_has_ortho_substituted_substrate": false,
+        "substrate_contains_sulfur": true,
+        "contains_training_fixed_amine": false,
+        "input_component_count": 2,
+        "training_input_component_count": 6,
+        "input_schema_match": false,
+        "missing_required_inputs": [
+          "Pd 촉매",
+          "리간드",
+          "염기",
+          "첨가제"
+        ],
+        "required_inputs_available": false,
+        "reviewable_after_condition_prediction": false
+      },
+      "is_candidate": false,
+      "predicted_yield": null,
+      "predicted_yield_status": "not_run"
+    },
+    {
+      "reaction_id": "X019",
+      "forward_reaction_smiles": "Cc1ccc(Br)c(C)c1.Nc1ccccc1S>>Cc1ccc(Sc2ccccc2N)c(C)c1",
+      "reaction_class": "C-S 결합 형성",
+      "yield_bert_status": "likely_out_of_domain",
+      "drfp_status": "likely_out_of_domain",
+      "limitation_reasons": [
+        "학습 데이터의 반응 유형(Buchwald-Hartwig C-N 교차결합)과 다르다 (이 반응: C-S 결합 형성)",
+        "친전자체와 학습 아릴 할로젠화물의 최대 Tanimoto 유사도가 0.222 로 낮다",
+        "친전자체가 ortho 치환되어 있다. 학습 데이터의 아릴 할로젠화물에는 ortho 치환 기질이 없다",
+        "기질에 황이 들어 있다. 학습 데이터의 아릴 할로젠화물에는 황을 포함한 것이 없다",
+        "학습 데이터의 아민은 4-메틸아닐린(Cc1ccc(N)cc1)으로 고정되어 있으나 이 반응의 아민은 다르다",
+        "학습 입력은 '아릴 할로젠화물 . 아민 . Pd 촉매 . 리간드 . 염기 . 첨가제' 6개 성분이지만 이 반응에는 2개뿐이다"
+      ],
+      "screening_answers": {
+        "reaction_type_in_training_scope": false,
+        "electrophile_smiles": "Cc1ccc(Br)c(C)c1",
+        "max_tanimoto_to_training_aryl_halides": 0.2222,
+        "nearest_training_aryl_halide": "BrC1=CC=C(CC)C=C1",
+        "electrophile_has_ortho_substituent": true,
+        "training_set_has_ortho_substituted_substrate": false,
+        "substrate_contains_sulfur": true,
+        "contains_training_fixed_amine": false,
+        "input_component_count": 2,
+        "training_input_component_count": 6,
+        "input_schema_match": false,
+        "missing_required_inputs": [
+          "Pd 촉매",
+          "리간드",
+          "염기",
+          "첨가제"
+        ],
+        "required_inputs_available": false,
+        "reviewable_after_condition_prediction": false
+      },
+      "is_candidate": false,
+      "predicted_yield": null,
+      "predicted_yield_status": "not_run"
+    },
+    {
+      "reaction_id": "X020",
+      "forward_reaction_smiles": "Cc1ccc(S)c(C)c1.Nc1ccccc1N>>Cc1ccc(Sc2ccccc2N)c(C)c1",
+      "reaction_class": "C-S 결합 형성",
+      "yield_bert_status": "likely_out_of_domain",
+      "drfp_status": "likely_out_of_domain",
+      "limitation_reasons": [
+        "학습 데이터의 반응 유형(Buchwald-Hartwig C-N 교차결합)과 다르다 (이 반응: C-S 결합 형성)",
+        "기질에 황이 들어 있다. 학습 데이터의 아릴 할로젠화물에는 황을 포함한 것이 없다",
+        "학습 데이터의 아민은 4-메틸아닐린(Cc1ccc(N)cc1)으로 고정되어 있으나 이 반응의 아민은 다르다",
+        "학습 입력은 '아릴 할로젠화물 . 아민 . Pd 촉매 . 리간드 . 염기 . 첨가제' 6개 성분이지만 이 반응에는 2개뿐이다"
+      ],
+      "screening_answers": {
+        "reaction_type_in_training_scope": false,
+        "electrophile_smiles": null,
+        "max_tanimoto_to_training_aryl_halides": null,
+        "nearest_training_aryl_halide": null,
+        "electrophile_has_ortho_substituent": null,
+        "training_set_has_ortho_substituted_substrate": false,
+        "substrate_contains_sulfur": true,
+        "contains_training_fixed_amine": false,
+        "input_component_count": 2,
+        "training_input_component_count": 6,
+        "input_schema_match": false,
+        "missing_required_inputs": [
+          "Pd 촉매",
+          "리간드",
+          "염기",
+          "첨가제"
+        ],
+        "required_inputs_available": false,
+        "reviewable_after_condition_prediction": false
+      },
+      "is_candidate": false,
+      "predicted_yield": null,
+      "predicted_yield_status": "not_run"
+    },
+    {
+      "reaction_id": "X021",
+      "forward_reaction_smiles": "Cc1ccc(S)c(C)c1.Nc1ccccc1I>>Cc1ccc(Sc2ccccc2N)c(C)c1",
+      "reaction_class": "C-S 결합 형성",
+      "yield_bert_status": "likely_out_of_domain",
+      "drfp_status": "likely_out_of_domain",
+      "limitation_reasons": [
+        "학습 데이터의 반응 유형(Buchwald-Hartwig C-N 교차결합)과 다르다 (이 반응: C-S 결합 형성)",
+        "친전자체와 학습 아릴 할로젠화물의 최대 Tanimoto 유사도가 0.292 로 낮다",
+        "친전자체가 ortho 치환되어 있다. 학습 데이터의 아릴 할로젠화물에는 ortho 치환 기질이 없다",
+        "기질에 황이 들어 있다. 학습 데이터의 아릴 할로젠화물에는 황을 포함한 것이 없다",
+        "학습 데이터의 아민은 4-메틸아닐린(Cc1ccc(N)cc1)으로 고정되어 있으나 이 반응의 아민은 다르다",
+        "학습 입력은 '아릴 할로젠화물 . 아민 . Pd 촉매 . 리간드 . 염기 . 첨가제' 6개 성분이지만 이 반응에는 2개뿐이다"
+      ],
+      "screening_answers": {
+        "reaction_type_in_training_scope": false,
+        "electrophile_smiles": "Nc1ccccc1I",
+        "max_tanimoto_to_training_aryl_halides": 0.2917,
+        "nearest_training_aryl_halide": "IC1=NC=CC=C1",
+        "electrophile_has_ortho_substituent": true,
+        "training_set_has_ortho_substituted_substrate": false,
+        "substrate_contains_sulfur": true,
+        "contains_training_fixed_amine": false,
+        "input_component_count": 2,
+        "training_input_component_count": 6,
+        "input_schema_match": false,
+        "missing_required_inputs": [
+          "Pd 촉매",
+          "리간드",
+          "염기",
+          "첨가제"
+        ],
+        "required_inputs_available": false,
+        "reviewable_after_condition_prediction": false
+      },
+      "is_candidate": false,
+      "predicted_yield": null,
+      "predicted_yield_status": "not_run"
+    },
+    {
+      "reaction_id": "X022",
+      "forward_reaction_smiles": "Cc1ccc(S)c(C)c1.Nc1ccccc1Cl>>Cc1ccc(Sc2ccccc2N)c(C)c1",
+      "reaction_class": "C-S 결합 형성",
+      "yield_bert_status": "likely_out_of_domain",
+      "drfp_status": "likely_out_of_domain",
+      "limitation_reasons": [
+        "학습 데이터의 반응 유형(Buchwald-Hartwig C-N 교차결합)과 다르다 (이 반응: C-S 결합 형성)",
+        "친전자체와 학습 아릴 할로젠화물의 최대 Tanimoto 유사도가 0.292 로 낮다",
+        "친전자체가 ortho 치환되어 있다. 학습 데이터의 아릴 할로젠화물에는 ortho 치환 기질이 없다",
+        "기질에 황이 들어 있다. 학습 데이터의 아릴 할로젠화물에는 황을 포함한 것이 없다",
+        "학습 데이터의 아민은 4-메틸아닐린(Cc1ccc(N)cc1)으로 고정되어 있으나 이 반응의 아민은 다르다",
+        "학습 입력은 '아릴 할로젠화물 . 아민 . Pd 촉매 . 리간드 . 염기 . 첨가제' 6개 성분이지만 이 반응에는 2개뿐이다"
+      ],
+      "screening_answers": {
+        "reaction_type_in_training_scope": false,
+        "electrophile_smiles": "Nc1ccccc1Cl",
+        "max_tanimoto_to_training_aryl_halides": 0.2917,
+        "nearest_training_aryl_halide": "ClC1=NC=CC=C1",
+        "electrophile_has_ortho_substituent": true,
+        "training_set_has_ortho_substituted_substrate": false,
+        "substrate_contains_sulfur": true,
+        "contains_training_fixed_amine": false,
+        "input_component_count": 2,
+        "training_input_component_count": 6,
+        "input_schema_match": false,
+        "missing_required_inputs": [
+          "Pd 촉매",
+          "리간드",
+          "염기",
+          "첨가제"
+        ],
+        "required_inputs_available": false,
+        "reviewable_after_condition_prediction": false
+      },
+      "is_candidate": false,
+      "predicted_yield": null,
+      "predicted_yield_status": "not_run"
+    },
+    {
+      "reaction_id": "X023",
+      "forward_reaction_smiles": "Cc1ccc(F)c(C)c1.Nc1ccccc1S>>Cc1ccc(Sc2ccccc2N)c(C)c1",
+      "reaction_class": "C-S 결합 형성",
+      "yield_bert_status": "likely_out_of_domain",
+      "drfp_status": "likely_out_of_domain",
+      "limitation_reasons": [
+        "학습 데이터의 반응 유형(Buchwald-Hartwig C-N 교차결합)과 다르다 (이 반응: C-S 결합 형성)",
+        "친전자체와 학습 아릴 할로젠화물의 최대 Tanimoto 유사도가 0.179 로 낮다",
+        "친전자체가 ortho 치환되어 있다. 학습 데이터의 아릴 할로젠화물에는 ortho 치환 기질이 없다",
+        "기질에 황이 들어 있다. 학습 데이터의 아릴 할로젠화물에는 황을 포함한 것이 없다",
+        "학습 데이터의 아민은 4-메틸아닐린(Cc1ccc(N)cc1)으로 고정되어 있으나 이 반응의 아민은 다르다",
+        "학습 입력은 '아릴 할로젠화물 . 아민 . Pd 촉매 . 리간드 . 염기 . 첨가제' 6개 성분이지만 이 반응에는 2개뿐이다"
+      ],
+      "screening_answers": {
+        "reaction_type_in_training_scope": false,
+        "electrophile_smiles": "Cc1ccc(F)c(C)c1",
+        "max_tanimoto_to_training_aryl_halides": 0.1786,
+        "nearest_training_aryl_halide": "ClC1=CC=C(C(F)(F)F)C=C1",
+        "electrophile_has_ortho_substituent": true,
+        "training_set_has_ortho_substituted_substrate": false,
+        "substrate_contains_sulfur": true,
+        "contains_training_fixed_amine": false,
+        "input_component_count": 2,
+        "training_input_component_count": 6,
+        "input_schema_match": false,
+        "missing_required_inputs": [
+          "Pd 촉매",
+          "리간드",
+          "염기",
+          "첨가제"
+        ],
+        "required_inputs_available": false,
+        "reviewable_after_condition_prediction": false
+      },
+      "is_candidate": false,
+      "predicted_yield": null,
+      "predicted_yield_status": "not_run"
+    },
+    {
+      "reaction_id": "X024",
+      "forward_reaction_smiles": "Cc1ccc(S)c(C)c1.Nc1ccccc1Br>>Cc1ccc(Sc2ccccc2N)c(C)c1",
+      "reaction_class": "C-S 결합 형성",
+      "yield_bert_status": "likely_out_of_domain",
+      "drfp_status": "likely_out_of_domain",
+      "limitation_reasons": [
+        "학습 데이터의 반응 유형(Buchwald-Hartwig C-N 교차결합)과 다르다 (이 반응: C-S 결합 형성)",
+        "친전자체와 학습 아릴 할로젠화물의 최대 Tanimoto 유사도가 0.292 로 낮다",
+        "친전자체가 ortho 치환되어 있다. 학습 데이터의 아릴 할로젠화물에는 ortho 치환 기질이 없다",
+        "기질에 황이 들어 있다. 학습 데이터의 아릴 할로젠화물에는 황을 포함한 것이 없다",
+        "학습 데이터의 아민은 4-메틸아닐린(Cc1ccc(N)cc1)으로 고정되어 있으나 이 반응의 아민은 다르다",
+        "학습 입력은 '아릴 할로젠화물 . 아민 . Pd 촉매 . 리간드 . 염기 . 첨가제' 6개 성분이지만 이 반응에는 2개뿐이다"
+      ],
+      "screening_answers": {
+        "reaction_type_in_training_scope": false,
+        "electrophile_smiles": "Nc1ccccc1Br",
+        "max_tanimoto_to_training_aryl_halides": 0.2917,
+        "nearest_training_aryl_halide": "BrC1=NC=CC=C1",
+        "electrophile_has_ortho_substituent": true,
+        "training_set_has_ortho_substituted_substrate": false,
+        "substrate_contains_sulfur": true,
+        "contains_training_fixed_amine": false,
+        "input_component_count": 2,
+        "training_input_component_count": 6,
+        "input_schema_match": false,
+        "missing_required_inputs": [
+          "Pd 촉매",
+          "리간드",
+          "염기",
+          "첨가제"
+        ],
+        "required_inputs_available": false,
+        "reviewable_after_condition_prediction": false
+      },
+      "is_candidate": false,
+      "predicted_yield": null,
+      "predicted_yield_status": "not_run"
+    },
+    {
+      "reaction_id": "X025",
+      "forward_reaction_smiles": "Cc1ccc(N)c(C)c1.Nc1ccccc1S>>Cc1ccc(Sc2ccccc2N)c(C)c1",
+      "reaction_class": "C-S 결합 형성",
+      "yield_bert_status": "likely_out_of_domain",
+      "drfp_status": "likely_out_of_domain",
+      "limitation_reasons": [
+        "학습 데이터의 반응 유형(Buchwald-Hartwig C-N 교차결합)과 다르다 (이 반응: C-S 결합 형성)",
+        "기질에 황이 들어 있다. 학습 데이터의 아릴 할로젠화물에는 황을 포함한 것이 없다",
+        "학습 데이터의 아민은 4-메틸아닐린(Cc1ccc(N)cc1)으로 고정되어 있으나 이 반응의 아민은 다르다",
+        "학습 입력은 '아릴 할로젠화물 . 아민 . Pd 촉매 . 리간드 . 염기 . 첨가제' 6개 성분이지만 이 반응에는 2개뿐이다"
+      ],
+      "screening_answers": {
+        "reaction_type_in_training_scope": false,
+        "electrophile_smiles": null,
+        "max_tanimoto_to_training_aryl_halides": null,
+        "nearest_training_aryl_halide": null,
+        "electrophile_has_ortho_substituent": null,
+        "training_set_has_ortho_substituted_substrate": false,
+        "substrate_contains_sulfur": true,
+        "contains_training_fixed_amine": false,
+        "input_component_count": 2,
+        "training_input_component_count": 6,
+        "input_schema_match": false,
+        "missing_required_inputs": [
+          "Pd 촉매",
+          "리간드",
+          "염기",
+          "첨가제"
+        ],
+        "required_inputs_available": false,
+        "reviewable_after_condition_prediction": false
+      },
+      "is_candidate": false,
+      "predicted_yield": null,
+      "predicted_yield_status": "not_run"
+    },
+    {
+      "reaction_id": "X026",
+      "forward_reaction_smiles": "Cc1ccc(S)c(C)c1.Ic1ccccc1N1CCNCC1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+      "reaction_class": "C-S 결합 형성",
+      "yield_bert_status": "likely_out_of_domain",
+      "drfp_status": "likely_out_of_domain",
+      "limitation_reasons": [
+        "학습 데이터의 반응 유형(Buchwald-Hartwig C-N 교차결합)과 다르다 (이 반응: C-S 결합 형성)",
+        "친전자체와 학습 아릴 할로젠화물의 최대 Tanimoto 유사도가 0.212 로 낮다",
+        "친전자체가 ortho 치환되어 있다. 학습 데이터의 아릴 할로젠화물에는 ortho 치환 기질이 없다",
+        "기질에 황이 들어 있다. 학습 데이터의 아릴 할로젠화물에는 황을 포함한 것이 없다",
+        "학습 데이터의 아민은 4-메틸아닐린(Cc1ccc(N)cc1)으로 고정되어 있으나 이 반응의 아민은 다르다",
+        "학습 입력은 '아릴 할로젠화물 . 아민 . Pd 촉매 . 리간드 . 염기 . 첨가제' 6개 성분이지만 이 반응에는 2개뿐이다"
+      ],
+      "screening_answers": {
+        "reaction_type_in_training_scope": false,
+        "electrophile_smiles": "Ic1ccccc1N1CCNCC1",
+        "max_tanimoto_to_training_aryl_halides": 0.2121,
+        "nearest_training_aryl_halide": "IC1=NC=CC=C1",
+        "electrophile_has_ortho_substituent": true,
+        "training_set_has_ortho_substituted_substrate": false,
+        "substrate_contains_sulfur": true,
+        "contains_training_fixed_amine": false,
+        "input_component_count": 2,
+        "training_input_component_count": 6,
+        "input_schema_match": false,
+        "missing_required_inputs": [
+          "Pd 촉매",
+          "리간드",
+          "염기",
+          "첨가제"
+        ],
+        "required_inputs_available": false,
+        "reviewable_after_condition_prediction": false
+      },
+      "is_candidate": false,
+      "predicted_yield": null,
+      "predicted_yield_status": "not_run"
+    },
+    {
+      "reaction_id": "X027",
+      "forward_reaction_smiles": "ClCCNCCCl.Nc1ccccc1I>>Ic1ccccc1N1CCNCC1",
+      "reaction_class": "고리 형성 (C-N 2개)",
+      "yield_bert_status": "likely_out_of_domain",
+      "drfp_status": "likely_out_of_domain",
+      "limitation_reasons": [
+        "학습 데이터의 반응 유형(Buchwald-Hartwig C-N 교차결합)과 다르다 (이 반응: 고리 형성 (C-N 2개))",
+        "친전자체와 학습 아릴 할로젠화물의 최대 Tanimoto 유사도가 0.292 로 낮다",
+        "친전자체가 ortho 치환되어 있다. 학습 데이터의 아릴 할로젠화물에는 ortho 치환 기질이 없다",
+        "학습 데이터의 아민은 4-메틸아닐린(Cc1ccc(N)cc1)으로 고정되어 있으나 이 반응의 아민은 다르다",
+        "학습 입력은 '아릴 할로젠화물 . 아민 . Pd 촉매 . 리간드 . 염기 . 첨가제' 6개 성분이지만 이 반응에는 2개뿐이다"
+      ],
+      "screening_answers": {
+        "reaction_type_in_training_scope": false,
+        "electrophile_smiles": "Nc1ccccc1I",
+        "max_tanimoto_to_training_aryl_halides": 0.2917,
+        "nearest_training_aryl_halide": "IC1=NC=CC=C1",
+        "electrophile_has_ortho_substituent": true,
+        "training_set_has_ortho_substituted_substrate": false,
+        "substrate_contains_sulfur": false,
+        "contains_training_fixed_amine": false,
+        "input_component_count": 2,
+        "training_input_component_count": 6,
+        "input_schema_match": false,
+        "missing_required_inputs": [
+          "Pd 촉매",
+          "리간드",
+          "염기",
+          "첨가제"
+        ],
+        "required_inputs_available": false,
+        "reviewable_after_condition_prediction": false
+      },
+      "is_candidate": false,
+      "predicted_yield": null,
+      "predicted_yield_status": "not_run"
+    },
+    {
+      "reaction_id": "X028",
+      "forward_reaction_smiles": "C1CNCCN1.Fc1ccccc1I>>Ic1ccccc1N1CCNCC1",
+      "reaction_class": "C-N 결합 형성",
+      "yield_bert_status": "likely_out_of_domain",
+      "drfp_status": "likely_out_of_domain",
+      "limitation_reasons": [
+        "학습 데이터의 반응 유형(Buchwald-Hartwig C-N 교차결합)과 다르다 (이 반응: C-N 결합 형성)",
+        "친전자체와 학습 아릴 할로젠화물의 최대 Tanimoto 유사도가 0.292 로 낮다",
+        "친전자체가 ortho 치환되어 있다. 학습 데이터의 아릴 할로젠화물에는 ortho 치환 기질이 없다",
+        "학습 데이터의 아민은 4-메틸아닐린(Cc1ccc(N)cc1)으로 고정되어 있으나 이 반응의 아민은 다르다",
+        "학습 입력은 '아릴 할로젠화물 . 아민 . Pd 촉매 . 리간드 . 염기 . 첨가제' 6개 성분이지만 이 반응에는 2개뿐이다"
+      ],
+      "screening_answers": {
+        "reaction_type_in_training_scope": false,
+        "electrophile_smiles": "Fc1ccccc1I",
+        "max_tanimoto_to_training_aryl_halides": 0.2917,
+        "nearest_training_aryl_halide": "IC1=NC=CC=C1",
+        "electrophile_has_ortho_substituent": true,
+        "training_set_has_ortho_substituted_substrate": false,
+        "substrate_contains_sulfur": false,
+        "contains_training_fixed_amine": false,
+        "input_component_count": 2,
+        "training_input_component_count": 6,
+        "input_schema_match": false,
+        "missing_required_inputs": [
+          "Pd 촉매",
+          "리간드",
+          "염기",
+          "첨가제"
+        ],
+        "required_inputs_available": false,
+        "reviewable_after_condition_prediction": false
+      },
+      "is_candidate": false,
+      "predicted_yield": null,
+      "predicted_yield_status": "not_run"
+    },
+    {
+      "reaction_id": "X029",
+      "forward_reaction_smiles": "C1CNCCN1.Cc1ccc(Sc2ccccc2F)c(C)c1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+      "reaction_class": "C-N 결합 형성",
+      "yield_bert_status": "likely_out_of_domain",
+      "drfp_status": "likely_out_of_domain",
+      "limitation_reasons": [
+        "학습 데이터의 반응 유형(Buchwald-Hartwig C-N 교차결합)과 다르다 (이 반응: C-N 결합 형성)",
+        "친전자체와 학습 아릴 할로젠화물의 최대 Tanimoto 유사도가 0.132 로 낮다",
+        "친전자체가 ortho 치환되어 있다. 학습 데이터의 아릴 할로젠화물에는 ortho 치환 기질이 없다",
+        "기질에 황이 들어 있다. 학습 데이터의 아릴 할로젠화물에는 황을 포함한 것이 없다",
+        "학습 데이터의 아민은 4-메틸아닐린(Cc1ccc(N)cc1)으로 고정되어 있으나 이 반응의 아민은 다르다",
+        "학습 입력은 '아릴 할로젠화물 . 아민 . Pd 촉매 . 리간드 . 염기 . 첨가제' 6개 성분이지만 이 반응에는 2개뿐이다"
+      ],
+      "screening_answers": {
+        "reaction_type_in_training_scope": false,
+        "electrophile_smiles": "Cc1ccc(Sc2ccccc2F)c(C)c1",
+        "max_tanimoto_to_training_aryl_halides": 0.1316,
+        "nearest_training_aryl_halide": "BrC1=NC=CC=C1",
+        "electrophile_has_ortho_substituent": true,
+        "training_set_has_ortho_substituted_substrate": false,
+        "substrate_contains_sulfur": true,
+        "contains_training_fixed_amine": false,
+        "input_component_count": 2,
+        "training_input_component_count": 6,
+        "input_schema_match": false,
+        "missing_required_inputs": [
+          "Pd 촉매",
+          "리간드",
+          "염기",
+          "첨가제"
+        ],
+        "required_inputs_available": false,
+        "reviewable_after_condition_prediction": false
+      },
+      "is_candidate": false,
+      "predicted_yield": null,
+      "predicted_yield_status": "not_run"
+    },
+    {
+      "reaction_id": "X030",
+      "forward_reaction_smiles": "Cc1ccc(S)c(C)c1.Fc1ccccc1I>>Cc1ccc(Sc2ccccc2F)c(C)c1",
+      "reaction_class": "C-S 결합 형성",
+      "yield_bert_status": "likely_out_of_domain",
+      "drfp_status": "likely_out_of_domain",
+      "limitation_reasons": [
+        "학습 데이터의 반응 유형(Buchwald-Hartwig C-N 교차결합)과 다르다 (이 반응: C-S 결합 형성)",
+        "친전자체와 학습 아릴 할로젠화물의 최대 Tanimoto 유사도가 0.292 로 낮다",
+        "친전자체가 ortho 치환되어 있다. 학습 데이터의 아릴 할로젠화물에는 ortho 치환 기질이 없다",
+        "기질에 황이 들어 있다. 학습 데이터의 아릴 할로젠화물에는 황을 포함한 것이 없다",
+        "학습 데이터의 아민은 4-메틸아닐린(Cc1ccc(N)cc1)으로 고정되어 있으나 이 반응의 아민은 다르다",
+        "학습 입력은 '아릴 할로젠화물 . 아민 . Pd 촉매 . 리간드 . 염기 . 첨가제' 6개 성분이지만 이 반응에는 2개뿐이다"
+      ],
+      "screening_answers": {
+        "reaction_type_in_training_scope": false,
+        "electrophile_smiles": "Fc1ccccc1I",
+        "max_tanimoto_to_training_aryl_halides": 0.2917,
+        "nearest_training_aryl_halide": "IC1=NC=CC=C1",
+        "electrophile_has_ortho_substituent": true,
+        "training_set_has_ortho_substituted_substrate": false,
+        "substrate_contains_sulfur": true,
+        "contains_training_fixed_amine": false,
+        "input_component_count": 2,
+        "training_input_component_count": 6,
+        "input_schema_match": false,
+        "missing_required_inputs": [
+          "Pd 촉매",
+          "리간드",
+          "염기",
+          "첨가제"
+        ],
+        "required_inputs_available": false,
+        "reviewable_after_condition_prediction": false
+      },
+      "is_candidate": false,
+      "predicted_yield": null,
+      "predicted_yield_status": "not_run"
+    },
+    {
+      "reaction_id": "X031",
+      "forward_reaction_smiles": "Cc1ccc(S)c(C)c1.Fc1ccccc1Br>>Cc1ccc(Sc2ccccc2F)c(C)c1",
+      "reaction_class": "C-S 결합 형성",
+      "yield_bert_status": "likely_out_of_domain",
+      "drfp_status": "likely_out_of_domain",
+      "limitation_reasons": [
+        "학습 데이터의 반응 유형(Buchwald-Hartwig C-N 교차결합)과 다르다 (이 반응: C-S 결합 형성)",
+        "친전자체와 학습 아릴 할로젠화물의 최대 Tanimoto 유사도가 0.292 로 낮다",
+        "친전자체가 ortho 치환되어 있다. 학습 데이터의 아릴 할로젠화물에는 ortho 치환 기질이 없다",
+        "기질에 황이 들어 있다. 학습 데이터의 아릴 할로젠화물에는 황을 포함한 것이 없다",
+        "학습 데이터의 아민은 4-메틸아닐린(Cc1ccc(N)cc1)으로 고정되어 있으나 이 반응의 아민은 다르다",
+        "학습 입력은 '아릴 할로젠화물 . 아민 . Pd 촉매 . 리간드 . 염기 . 첨가제' 6개 성분이지만 이 반응에는 2개뿐이다"
+      ],
+      "screening_answers": {
+        "reaction_type_in_training_scope": false,
+        "electrophile_smiles": "Fc1ccccc1Br",
+        "max_tanimoto_to_training_aryl_halides": 0.2917,
+        "nearest_training_aryl_halide": "BrC1=NC=CC=C1",
+        "electrophile_has_ortho_substituent": true,
+        "training_set_has_ortho_substituted_substrate": false,
+        "substrate_contains_sulfur": true,
+        "contains_training_fixed_amine": false,
+        "input_component_count": 2,
+        "training_input_component_count": 6,
+        "input_schema_match": false,
+        "missing_required_inputs": [
+          "Pd 촉매",
+          "리간드",
+          "염기",
+          "첨가제"
+        ],
+        "required_inputs_available": false,
+        "reviewable_after_condition_prediction": false
+      },
+      "is_candidate": false,
+      "predicted_yield": null,
+      "predicted_yield_status": "not_run"
+    },
+    {
+      "reaction_id": "X032",
+      "forward_reaction_smiles": "Cc1ccc(F)c(C)c1.Fc1ccccc1S>>Cc1ccc(Sc2ccccc2F)c(C)c1",
+      "reaction_class": "C-S 결합 형성",
+      "yield_bert_status": "likely_out_of_domain",
+      "drfp_status": "likely_out_of_domain",
+      "limitation_reasons": [
+        "학습 데이터의 반응 유형(Buchwald-Hartwig C-N 교차결합)과 다르다 (이 반응: C-S 결합 형성)",
+        "친전자체와 학습 아릴 할로젠화물의 최대 Tanimoto 유사도가 0.179 로 낮다",
+        "친전자체가 ortho 치환되어 있다. 학습 데이터의 아릴 할로젠화물에는 ortho 치환 기질이 없다",
+        "기질에 황이 들어 있다. 학습 데이터의 아릴 할로젠화물에는 황을 포함한 것이 없다",
+        "학습 데이터의 아민은 4-메틸아닐린(Cc1ccc(N)cc1)으로 고정되어 있으나 이 반응의 아민은 다르다",
+        "학습 입력은 '아릴 할로젠화물 . 아민 . Pd 촉매 . 리간드 . 염기 . 첨가제' 6개 성분이지만 이 반응에는 2개뿐이다"
+      ],
+      "screening_answers": {
+        "reaction_type_in_training_scope": false,
+        "electrophile_smiles": "Cc1ccc(F)c(C)c1",
+        "max_tanimoto_to_training_aryl_halides": 0.1786,
+        "nearest_training_aryl_halide": "ClC1=CC=C(C(F)(F)F)C=C1",
+        "electrophile_has_ortho_substituent": true,
+        "training_set_has_ortho_substituted_substrate": false,
+        "substrate_contains_sulfur": true,
+        "contains_training_fixed_amine": false,
+        "input_component_count": 2,
+        "training_input_component_count": 6,
+        "input_schema_match": false,
+        "missing_required_inputs": [
+          "Pd 촉매",
+          "리간드",
+          "염기",
+          "첨가제"
+        ],
+        "required_inputs_available": false,
+        "reviewable_after_condition_prediction": false
+      },
+      "is_candidate": false,
+      "predicted_yield": null,
+      "predicted_yield_status": "not_run"
+    },
+    {
+      "reaction_id": "X033",
+      "forward_reaction_smiles": "Cc1ccc(S)c(C)c1.Nc1ccccc1F>>Cc1ccc(Sc2ccccc2F)c(C)c1",
+      "reaction_class": "C-S 결합 형성",
+      "yield_bert_status": "likely_out_of_domain",
+      "drfp_status": "likely_out_of_domain",
+      "limitation_reasons": [
+        "학습 데이터의 반응 유형(Buchwald-Hartwig C-N 교차결합)과 다르다 (이 반응: C-S 결합 형성)",
+        "친전자체와 학습 아릴 할로젠화물의 최대 Tanimoto 유사도가 0.192 로 낮다",
+        "친전자체가 ortho 치환되어 있다. 학습 데이터의 아릴 할로젠화물에는 ortho 치환 기질이 없다",
+        "기질에 황이 들어 있다. 학습 데이터의 아릴 할로젠화물에는 황을 포함한 것이 없다",
+        "학습 데이터의 아민은 4-메틸아닐린(Cc1ccc(N)cc1)으로 고정되어 있으나 이 반응의 아민은 다르다",
+        "학습 입력은 '아릴 할로젠화물 . 아민 . Pd 촉매 . 리간드 . 염기 . 첨가제' 6개 성분이지만 이 반응에는 2개뿐이다"
+      ],
+      "screening_answers": {
+        "reaction_type_in_training_scope": false,
+        "electrophile_smiles": "Nc1ccccc1F",
+        "max_tanimoto_to_training_aryl_halides": 0.1923,
+        "nearest_training_aryl_halide": "BrC1=NC=CC=C1",
+        "electrophile_has_ortho_substituent": true,
+        "training_set_has_ortho_substituted_substrate": false,
+        "substrate_contains_sulfur": true,
+        "contains_training_fixed_amine": false,
+        "input_component_count": 2,
+        "training_input_component_count": 6,
+        "input_schema_match": false,
+        "missing_required_inputs": [
+          "Pd 촉매",
+          "리간드",
+          "염기",
+          "첨가제"
+        ],
+        "required_inputs_available": false,
+        "reviewable_after_condition_prediction": false
+      },
+      "is_candidate": false,
+      "predicted_yield": null,
+      "predicted_yield_status": "not_run"
+    },
+    {
+      "reaction_id": "X034",
+      "forward_reaction_smiles": "Cc1ccc(Cl)c(C)c1.Fc1ccccc1S>>Cc1ccc(Sc2ccccc2F)c(C)c1",
+      "reaction_class": "C-S 결합 형성",
+      "yield_bert_status": "likely_out_of_domain",
+      "drfp_status": "likely_out_of_domain",
+      "limitation_reasons": [
+        "학습 데이터의 반응 유형(Buchwald-Hartwig C-N 교차결합)과 다르다 (이 반응: C-S 결합 형성)",
+        "친전자체와 학습 아릴 할로젠화물의 최대 Tanimoto 유사도가 0.222 로 낮다",
+        "친전자체가 ortho 치환되어 있다. 학습 데이터의 아릴 할로젠화물에는 ortho 치환 기질이 없다",
+        "기질에 황이 들어 있다. 학습 데이터의 아릴 할로젠화물에는 황을 포함한 것이 없다",
+        "학습 데이터의 아민은 4-메틸아닐린(Cc1ccc(N)cc1)으로 고정되어 있으나 이 반응의 아민은 다르다",
+        "학습 입력은 '아릴 할로젠화물 . 아민 . Pd 촉매 . 리간드 . 염기 . 첨가제' 6개 성분이지만 이 반응에는 2개뿐이다"
+      ],
+      "screening_answers": {
+        "reaction_type_in_training_scope": false,
+        "electrophile_smiles": "Cc1ccc(Cl)c(C)c1",
+        "max_tanimoto_to_training_aryl_halides": 0.2222,
+        "nearest_training_aryl_halide": "ClC1=CC=C(CC)C=C1",
+        "electrophile_has_ortho_substituent": true,
+        "training_set_has_ortho_substituted_substrate": false,
+        "substrate_contains_sulfur": true,
+        "contains_training_fixed_amine": false,
+        "input_component_count": 2,
+        "training_input_component_count": 6,
+        "input_schema_match": false,
+        "missing_required_inputs": [
+          "Pd 촉매",
+          "리간드",
+          "염기",
+          "첨가제"
+        ],
+        "required_inputs_available": false,
+        "reviewable_after_condition_prediction": false
+      },
+      "is_candidate": false,
+      "predicted_yield": null,
+      "predicted_yield_status": "not_run"
+    },
+    {
+      "reaction_id": "X035",
+      "forward_reaction_smiles": "Cc1ccc(I)c(C)c1.Fc1ccccc1S>>Cc1ccc(Sc2ccccc2F)c(C)c1",
+      "reaction_class": "C-S 결합 형성",
+      "yield_bert_status": "likely_out_of_domain",
+      "drfp_status": "likely_out_of_domain",
+      "limitation_reasons": [
+        "학습 데이터의 반응 유형(Buchwald-Hartwig C-N 교차결합)과 다르다 (이 반응: C-S 결합 형성)",
+        "친전자체와 학습 아릴 할로젠화물의 최대 Tanimoto 유사도가 0.222 로 낮다",
+        "친전자체가 ortho 치환되어 있다. 학습 데이터의 아릴 할로젠화물에는 ortho 치환 기질이 없다",
+        "기질에 황이 들어 있다. 학습 데이터의 아릴 할로젠화물에는 황을 포함한 것이 없다",
+        "학습 데이터의 아민은 4-메틸아닐린(Cc1ccc(N)cc1)으로 고정되어 있으나 이 반응의 아민은 다르다",
+        "학습 입력은 '아릴 할로젠화물 . 아민 . Pd 촉매 . 리간드 . 염기 . 첨가제' 6개 성분이지만 이 반응에는 2개뿐이다"
+      ],
+      "screening_answers": {
+        "reaction_type_in_training_scope": false,
+        "electrophile_smiles": "Cc1ccc(I)c(C)c1",
+        "max_tanimoto_to_training_aryl_halides": 0.2222,
+        "nearest_training_aryl_halide": "IC1=CC=C(CC)C=C1",
+        "electrophile_has_ortho_substituent": true,
+        "training_set_has_ortho_substituted_substrate": false,
+        "substrate_contains_sulfur": true,
+        "contains_training_fixed_amine": false,
+        "input_component_count": 2,
+        "training_input_component_count": 6,
+        "input_schema_match": false,
+        "missing_required_inputs": [
+          "Pd 촉매",
+          "리간드",
+          "염기",
+          "첨가제"
+        ],
+        "required_inputs_available": false,
+        "reviewable_after_condition_prediction": false
+      },
+      "is_candidate": false,
+      "predicted_yield": null,
+      "predicted_yield_status": "not_run"
+    },
+    {
+      "reaction_id": "X036",
+      "forward_reaction_smiles": "Cc1ccc(Br)c(C)c1.Fc1ccccc1S>>Cc1ccc(Sc2ccccc2F)c(C)c1",
+      "reaction_class": "C-S 결합 형성",
+      "yield_bert_status": "likely_out_of_domain",
+      "drfp_status": "likely_out_of_domain",
+      "limitation_reasons": [
+        "학습 데이터의 반응 유형(Buchwald-Hartwig C-N 교차결합)과 다르다 (이 반응: C-S 결합 형성)",
+        "친전자체와 학습 아릴 할로젠화물의 최대 Tanimoto 유사도가 0.222 로 낮다",
+        "친전자체가 ortho 치환되어 있다. 학습 데이터의 아릴 할로젠화물에는 ortho 치환 기질이 없다",
+        "기질에 황이 들어 있다. 학습 데이터의 아릴 할로젠화물에는 황을 포함한 것이 없다",
+        "학습 데이터의 아민은 4-메틸아닐린(Cc1ccc(N)cc1)으로 고정되어 있으나 이 반응의 아민은 다르다",
+        "학습 입력은 '아릴 할로젠화물 . 아민 . Pd 촉매 . 리간드 . 염기 . 첨가제' 6개 성분이지만 이 반응에는 2개뿐이다"
+      ],
+      "screening_answers": {
+        "reaction_type_in_training_scope": false,
+        "electrophile_smiles": "Cc1ccc(Br)c(C)c1",
+        "max_tanimoto_to_training_aryl_halides": 0.2222,
+        "nearest_training_aryl_halide": "BrC1=CC=C(CC)C=C1",
+        "electrophile_has_ortho_substituent": true,
+        "training_set_has_ortho_substituted_substrate": false,
+        "substrate_contains_sulfur": true,
+        "contains_training_fixed_amine": false,
+        "input_component_count": 2,
+        "training_input_component_count": 6,
+        "input_schema_match": false,
+        "missing_required_inputs": [
+          "Pd 촉매",
+          "리간드",
+          "염기",
+          "첨가제"
+        ],
+        "required_inputs_available": false,
+        "reviewable_after_condition_prediction": false
+      },
+      "is_candidate": false,
+      "predicted_yield": null,
+      "predicted_yield_status": "not_run"
+    },
+    {
+      "reaction_id": "X037",
+      "forward_reaction_smiles": "Cc1ccc(S)c(C)c1.Fc1ccccc1F>>Cc1ccc(Sc2ccccc2F)c(C)c1",
+      "reaction_class": "C-S 결합 형성",
+      "yield_bert_status": "likely_out_of_domain",
+      "drfp_status": "likely_out_of_domain",
+      "limitation_reasons": [
+        "학습 데이터의 반응 유형(Buchwald-Hartwig C-N 교차결합)과 다르다 (이 반응: C-S 결합 형성)",
+        "친전자체와 학습 아릴 할로젠화물의 최대 Tanimoto 유사도가 0.238 로 낮다",
+        "친전자체가 ortho 치환되어 있다. 학습 데이터의 아릴 할로젠화물에는 ortho 치환 기질이 없다",
+        "기질에 황이 들어 있다. 학습 데이터의 아릴 할로젠화물에는 황을 포함한 것이 없다",
+        "학습 데이터의 아민은 4-메틸아닐린(Cc1ccc(N)cc1)으로 고정되어 있으나 이 반응의 아민은 다르다",
+        "학습 입력은 '아릴 할로젠화물 . 아민 . Pd 촉매 . 리간드 . 염기 . 첨가제' 6개 성분이지만 이 반응에는 2개뿐이다"
+      ],
+      "screening_answers": {
+        "reaction_type_in_training_scope": false,
+        "electrophile_smiles": "Fc1ccccc1F",
+        "max_tanimoto_to_training_aryl_halides": 0.2381,
+        "nearest_training_aryl_halide": "BrC1=NC=CC=C1",
+        "electrophile_has_ortho_substituent": true,
+        "training_set_has_ortho_substituted_substrate": false,
+        "substrate_contains_sulfur": true,
+        "contains_training_fixed_amine": false,
+        "input_component_count": 2,
+        "training_input_component_count": 6,
+        "input_schema_match": false,
+        "missing_required_inputs": [
+          "Pd 촉매",
+          "리간드",
+          "염기",
+          "첨가제"
+        ],
+        "required_inputs_available": false,
+        "reviewable_after_condition_prediction": false
+      },
+      "is_candidate": false,
+      "predicted_yield": null,
+      "predicted_yield_status": "not_run"
+    },
+    {
+      "reaction_id": "X038",
+      "forward_reaction_smiles": "Cc1ccc(N)c(C)c1.Fc1ccccc1S>>Cc1ccc(Sc2ccccc2F)c(C)c1",
+      "reaction_class": "C-S 결합 형성",
+      "yield_bert_status": "likely_out_of_domain",
+      "drfp_status": "likely_out_of_domain",
+      "limitation_reasons": [
+        "학습 데이터의 반응 유형(Buchwald-Hartwig C-N 교차결합)과 다르다 (이 반응: C-S 결합 형성)",
+        "친전자체와 학습 아릴 할로젠화물의 최대 Tanimoto 유사도가 0.192 로 낮다",
+        "친전자체가 ortho 치환되어 있다. 학습 데이터의 아릴 할로젠화물에는 ortho 치환 기질이 없다",
+        "기질에 황이 들어 있다. 학습 데이터의 아릴 할로젠화물에는 황을 포함한 것이 없다",
+        "학습 데이터의 아민은 4-메틸아닐린(Cc1ccc(N)cc1)으로 고정되어 있으나 이 반응의 아민은 다르다",
+        "학습 입력은 '아릴 할로젠화물 . 아민 . Pd 촉매 . 리간드 . 염기 . 첨가제' 6개 성분이지만 이 반응에는 2개뿐이다"
+      ],
+      "screening_answers": {
+        "reaction_type_in_training_scope": false,
+        "electrophile_smiles": "Fc1ccccc1S",
+        "max_tanimoto_to_training_aryl_halides": 0.1923,
+        "nearest_training_aryl_halide": "BrC1=CC=C(C(F)(F)F)C=C1",
+        "electrophile_has_ortho_substituent": true,
+        "training_set_has_ortho_substituted_substrate": false,
+        "substrate_contains_sulfur": true,
+        "contains_training_fixed_amine": false,
+        "input_component_count": 2,
+        "training_input_component_count": 6,
+        "input_schema_match": false,
+        "missing_required_inputs": [
+          "Pd 촉매",
+          "리간드",
+          "염기",
+          "첨가제"
+        ],
+        "required_inputs_available": false,
+        "reviewable_after_condition_prediction": false
+      },
+      "is_candidate": false,
+      "predicted_yield": null,
+      "predicted_yield_status": "not_run"
+    },
+    {
+      "reaction_id": "X039",
+      "forward_reaction_smiles": "Cc1ccc(S)c(C)c1.Fc1ccccc1Cl>>Cc1ccc(Sc2ccccc2F)c(C)c1",
+      "reaction_class": "C-S 결합 형성",
+      "yield_bert_status": "likely_out_of_domain",
+      "drfp_status": "likely_out_of_domain",
+      "limitation_reasons": [
+        "학습 데이터의 반응 유형(Buchwald-Hartwig C-N 교차결합)과 다르다 (이 반응: C-S 결합 형성)",
+        "친전자체와 학습 아릴 할로젠화물의 최대 Tanimoto 유사도가 0.292 로 낮다",
+        "친전자체가 ortho 치환되어 있다. 학습 데이터의 아릴 할로젠화물에는 ortho 치환 기질이 없다",
+        "기질에 황이 들어 있다. 학습 데이터의 아릴 할로젠화물에는 황을 포함한 것이 없다",
+        "학습 데이터의 아민은 4-메틸아닐린(Cc1ccc(N)cc1)으로 고정되어 있으나 이 반응의 아민은 다르다",
+        "학습 입력은 '아릴 할로젠화물 . 아민 . Pd 촉매 . 리간드 . 염기 . 첨가제' 6개 성분이지만 이 반응에는 2개뿐이다"
+      ],
+      "screening_answers": {
+        "reaction_type_in_training_scope": false,
+        "electrophile_smiles": "Fc1ccccc1Cl",
+        "max_tanimoto_to_training_aryl_halides": 0.2917,
+        "nearest_training_aryl_halide": "ClC1=NC=CC=C1",
+        "electrophile_has_ortho_substituent": true,
+        "training_set_has_ortho_substituted_substrate": false,
+        "substrate_contains_sulfur": true,
+        "contains_training_fixed_amine": false,
+        "input_component_count": 2,
+        "training_input_component_count": 6,
+        "input_schema_match": false,
+        "missing_required_inputs": [
+          "Pd 촉매",
+          "리간드",
+          "염기",
+          "첨가제"
+        ],
+        "required_inputs_available": false,
+        "reviewable_after_condition_prediction": false
+      },
+      "is_candidate": false,
+      "predicted_yield": null,
+      "predicted_yield_status": "not_run"
+    },
+    {
+      "reaction_id": "X040",
+      "forward_reaction_smiles": "Cc1ccc(Cl)c(C)c1.Sc1ccccc1N1CCNCC1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+      "reaction_class": "C-S 결합 형성",
+      "yield_bert_status": "likely_out_of_domain",
+      "drfp_status": "likely_out_of_domain",
+      "limitation_reasons": [
+        "학습 데이터의 반응 유형(Buchwald-Hartwig C-N 교차결합)과 다르다 (이 반응: C-S 결합 형성)",
+        "친전자체와 학습 아릴 할로젠화물의 최대 Tanimoto 유사도가 0.222 로 낮다",
+        "친전자체가 ortho 치환되어 있다. 학습 데이터의 아릴 할로젠화물에는 ortho 치환 기질이 없다",
+        "기질에 황이 들어 있다. 학습 데이터의 아릴 할로젠화물에는 황을 포함한 것이 없다",
+        "학습 데이터의 아민은 4-메틸아닐린(Cc1ccc(N)cc1)으로 고정되어 있으나 이 반응의 아민은 다르다",
+        "학습 입력은 '아릴 할로젠화물 . 아민 . Pd 촉매 . 리간드 . 염기 . 첨가제' 6개 성분이지만 이 반응에는 2개뿐이다"
+      ],
+      "screening_answers": {
+        "reaction_type_in_training_scope": false,
+        "electrophile_smiles": "Cc1ccc(Cl)c(C)c1",
+        "max_tanimoto_to_training_aryl_halides": 0.2222,
+        "nearest_training_aryl_halide": "ClC1=CC=C(CC)C=C1",
+        "electrophile_has_ortho_substituent": true,
+        "training_set_has_ortho_substituted_substrate": false,
+        "substrate_contains_sulfur": true,
+        "contains_training_fixed_amine": false,
+        "input_component_count": 2,
+        "training_input_component_count": 6,
+        "input_schema_match": false,
+        "missing_required_inputs": [
+          "Pd 촉매",
+          "리간드",
+          "염기",
+          "첨가제"
+        ],
+        "required_inputs_available": false,
+        "reviewable_after_condition_prediction": false
+      },
+      "is_candidate": false,
+      "predicted_yield": null,
+      "predicted_yield_status": "not_run"
+    },
+    {
+      "reaction_id": "X041",
+      "forward_reaction_smiles": "ClCCNCCCl.Nc1ccccc1S>>Sc1ccccc1N1CCNCC1",
+      "reaction_class": "고리 형성 (C-N 2개)",
+      "yield_bert_status": "likely_out_of_domain",
+      "drfp_status": "likely_out_of_domain",
+      "limitation_reasons": [
+        "학습 데이터의 반응 유형(Buchwald-Hartwig C-N 교차결합)과 다르다 (이 반응: 고리 형성 (C-N 2개))",
+        "기질에 황이 들어 있다. 학습 데이터의 아릴 할로젠화물에는 황을 포함한 것이 없다",
+        "학습 데이터의 아민은 4-메틸아닐린(Cc1ccc(N)cc1)으로 고정되어 있으나 이 반응의 아민은 다르다",
+        "학습 입력은 '아릴 할로젠화물 . 아민 . Pd 촉매 . 리간드 . 염기 . 첨가제' 6개 성분이지만 이 반응에는 2개뿐이다"
+      ],
+      "screening_answers": {
+        "reaction_type_in_training_scope": false,
+        "electrophile_smiles": null,
+        "max_tanimoto_to_training_aryl_halides": null,
+        "nearest_training_aryl_halide": null,
+        "electrophile_has_ortho_substituent": null,
+        "training_set_has_ortho_substituted_substrate": false,
+        "substrate_contains_sulfur": true,
+        "contains_training_fixed_amine": false,
+        "input_component_count": 2,
+        "training_input_component_count": 6,
+        "input_schema_match": false,
+        "missing_required_inputs": [
+          "Pd 촉매",
+          "리간드",
+          "염기",
+          "첨가제"
+        ],
+        "required_inputs_available": false,
+        "reviewable_after_condition_prediction": false
+      },
+      "is_candidate": false,
+      "predicted_yield": null,
+      "predicted_yield_status": "not_run"
+    },
+    {
+      "reaction_id": "X042",
+      "forward_reaction_smiles": "C1CNCCN1.Sc1ccccc1Br>>Sc1ccccc1N1CCNCC1",
+      "reaction_class": "C-N 결합 형성",
+      "yield_bert_status": "likely_out_of_domain",
+      "drfp_status": "likely_out_of_domain",
+      "limitation_reasons": [
+        "친전자체와 학습 아릴 할로젠화물의 최대 Tanimoto 유사도가 0.292 로 낮다",
+        "친전자체가 ortho 치환되어 있다. 학습 데이터의 아릴 할로젠화물에는 ortho 치환 기질이 없다",
+        "기질에 황이 들어 있다. 학습 데이터의 아릴 할로젠화물에는 황을 포함한 것이 없다",
+        "학습 데이터의 아민은 4-메틸아닐린(Cc1ccc(N)cc1)으로 고정되어 있으나 이 반응의 아민은 다르다",
+        "학습 입력은 '아릴 할로젠화물 . 아민 . Pd 촉매 . 리간드 . 염기 . 첨가제' 6개 성분이지만 이 반응에는 2개뿐이다"
+      ],
+      "screening_answers": {
+        "reaction_type_in_training_scope": true,
+        "electrophile_smiles": "Sc1ccccc1Br",
+        "max_tanimoto_to_training_aryl_halides": 0.2917,
+        "nearest_training_aryl_halide": "BrC1=NC=CC=C1",
+        "electrophile_has_ortho_substituent": true,
+        "training_set_has_ortho_substituted_substrate": false,
+        "substrate_contains_sulfur": true,
+        "contains_training_fixed_amine": false,
+        "input_component_count": 2,
+        "training_input_component_count": 6,
+        "input_schema_match": false,
+        "missing_required_inputs": [
+          "Pd 촉매",
+          "리간드",
+          "염기",
+          "첨가제"
+        ],
+        "required_inputs_available": false,
+        "reviewable_after_condition_prediction": true
+      },
+      "is_candidate": false,
+      "predicted_yield": null,
+      "predicted_yield_status": "not_run"
+    },
+    {
+      "reaction_id": "X043",
+      "forward_reaction_smiles": "C1CNCCN1.Fc1ccccc1S>>Sc1ccccc1N1CCNCC1",
+      "reaction_class": "C-N 결합 형성",
+      "yield_bert_status": "likely_out_of_domain",
+      "drfp_status": "likely_out_of_domain",
+      "limitation_reasons": [
+        "학습 데이터의 반응 유형(Buchwald-Hartwig C-N 교차결합)과 다르다 (이 반응: C-N 결합 형성)",
+        "친전자체와 학습 아릴 할로젠화물의 최대 Tanimoto 유사도가 0.192 로 낮다",
+        "친전자체가 ortho 치환되어 있다. 학습 데이터의 아릴 할로젠화물에는 ortho 치환 기질이 없다",
+        "기질에 황이 들어 있다. 학습 데이터의 아릴 할로젠화물에는 황을 포함한 것이 없다",
+        "학습 데이터의 아민은 4-메틸아닐린(Cc1ccc(N)cc1)으로 고정되어 있으나 이 반응의 아민은 다르다",
+        "학습 입력은 '아릴 할로젠화물 . 아민 . Pd 촉매 . 리간드 . 염기 . 첨가제' 6개 성분이지만 이 반응에는 2개뿐이다"
+      ],
+      "screening_answers": {
+        "reaction_type_in_training_scope": false,
+        "electrophile_smiles": "Fc1ccccc1S",
+        "max_tanimoto_to_training_aryl_halides": 0.1923,
+        "nearest_training_aryl_halide": "BrC1=CC=C(C(F)(F)F)C=C1",
+        "electrophile_has_ortho_substituent": true,
+        "training_set_has_ortho_substituted_substrate": false,
+        "substrate_contains_sulfur": true,
+        "contains_training_fixed_amine": false,
+        "input_component_count": 2,
+        "training_input_component_count": 6,
+        "input_schema_match": false,
+        "missing_required_inputs": [
+          "Pd 촉매",
+          "리간드",
+          "염기",
+          "첨가제"
+        ],
+        "required_inputs_available": false,
+        "reviewable_after_condition_prediction": false
+      },
+      "is_candidate": false,
+      "predicted_yield": null,
+      "predicted_yield_status": "not_run"
+    },
+    {
+      "reaction_id": "X044",
+      "forward_reaction_smiles": "BrCCNCCBr.Cc1ccc(Sc2ccccc2N)c(C)c1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+      "reaction_class": "고리 형성 (C-N 2개)",
+      "yield_bert_status": "likely_out_of_domain",
+      "drfp_status": "likely_out_of_domain",
+      "limitation_reasons": [
+        "학습 데이터의 반응 유형(Buchwald-Hartwig C-N 교차결합)과 다르다 (이 반응: 고리 형성 (C-N 2개))",
+        "기질에 황이 들어 있다. 학습 데이터의 아릴 할로젠화물에는 황을 포함한 것이 없다",
+        "학습 데이터의 아민은 4-메틸아닐린(Cc1ccc(N)cc1)으로 고정되어 있으나 이 반응의 아민은 다르다",
+        "학습 입력은 '아릴 할로젠화물 . 아민 . Pd 촉매 . 리간드 . 염기 . 첨가제' 6개 성분이지만 이 반응에는 2개뿐이다"
+      ],
+      "screening_answers": {
+        "reaction_type_in_training_scope": false,
+        "electrophile_smiles": null,
+        "max_tanimoto_to_training_aryl_halides": null,
+        "nearest_training_aryl_halide": null,
+        "electrophile_has_ortho_substituent": null,
+        "training_set_has_ortho_substituted_substrate": false,
+        "substrate_contains_sulfur": true,
+        "contains_training_fixed_amine": false,
+        "input_component_count": 2,
+        "training_input_component_count": 6,
+        "input_schema_match": false,
+        "missing_required_inputs": [
+          "Pd 촉매",
+          "리간드",
+          "염기",
+          "첨가제"
+        ],
+        "required_inputs_available": false,
+        "reviewable_after_condition_prediction": false
+      },
+      "is_candidate": false,
+      "predicted_yield": null,
+      "predicted_yield_status": "not_run"
+    },
+    {
+      "reaction_id": "X045",
+      "forward_reaction_smiles": "C1CNCCN1.Cc1ccc(Sc2ccccc2Cl)c(C)c1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+      "reaction_class": "C-N 결합 형성",
+      "yield_bert_status": "likely_out_of_domain",
+      "drfp_status": "likely_out_of_domain",
+      "limitation_reasons": [
+        "친전자체와 학습 아릴 할로젠화물의 최대 Tanimoto 유사도가 0.194 로 낮다",
+        "친전자체가 ortho 치환되어 있다. 학습 데이터의 아릴 할로젠화물에는 ortho 치환 기질이 없다",
+        "기질에 황이 들어 있다. 학습 데이터의 아릴 할로젠화물에는 황을 포함한 것이 없다",
+        "학습 데이터의 아민은 4-메틸아닐린(Cc1ccc(N)cc1)으로 고정되어 있으나 이 반응의 아민은 다르다",
+        "학습 입력은 '아릴 할로젠화물 . 아민 . Pd 촉매 . 리간드 . 염기 . 첨가제' 6개 성분이지만 이 반응에는 2개뿐이다"
+      ],
+      "screening_answers": {
+        "reaction_type_in_training_scope": true,
+        "electrophile_smiles": "Cc1ccc(Sc2ccccc2Cl)c(C)c1",
+        "max_tanimoto_to_training_aryl_halides": 0.1944,
+        "nearest_training_aryl_halide": "ClC1=NC=CC=C1",
+        "electrophile_has_ortho_substituent": true,
+        "training_set_has_ortho_substituted_substrate": false,
+        "substrate_contains_sulfur": true,
+        "contains_training_fixed_amine": false,
+        "input_component_count": 2,
+        "training_input_component_count": 6,
+        "input_schema_match": false,
+        "missing_required_inputs": [
+          "Pd 촉매",
+          "리간드",
+          "염기",
+          "첨가제"
+        ],
+        "required_inputs_available": false,
+        "reviewable_after_condition_prediction": true
+      },
+      "is_candidate": false,
+      "predicted_yield": null,
+      "predicted_yield_status": "not_run"
+    },
+    {
+      "reaction_id": "X046",
+      "forward_reaction_smiles": "Cc1ccc(I)c(C)c1.Sc1ccccc1Cl>>Cc1ccc(Sc2ccccc2Cl)c(C)c1",
+      "reaction_class": "C-S 결합 형성",
+      "yield_bert_status": "likely_out_of_domain",
+      "drfp_status": "likely_out_of_domain",
+      "limitation_reasons": [
+        "학습 데이터의 반응 유형(Buchwald-Hartwig C-N 교차결합)과 다르다 (이 반응: C-S 결합 형성)",
+        "친전자체와 학습 아릴 할로젠화물의 최대 Tanimoto 유사도가 0.222 로 낮다",
+        "친전자체가 ortho 치환되어 있다. 학습 데이터의 아릴 할로젠화물에는 ortho 치환 기질이 없다",
+        "기질에 황이 들어 있다. 학습 데이터의 아릴 할로젠화물에는 황을 포함한 것이 없다",
+        "학습 데이터의 아민은 4-메틸아닐린(Cc1ccc(N)cc1)으로 고정되어 있으나 이 반응의 아민은 다르다",
+        "학습 입력은 '아릴 할로젠화물 . 아민 . Pd 촉매 . 리간드 . 염기 . 첨가제' 6개 성분이지만 이 반응에는 2개뿐이다"
+      ],
+      "screening_answers": {
+        "reaction_type_in_training_scope": false,
+        "electrophile_smiles": "Cc1ccc(I)c(C)c1",
+        "max_tanimoto_to_training_aryl_halides": 0.2222,
+        "nearest_training_aryl_halide": "IC1=CC=C(CC)C=C1",
+        "electrophile_has_ortho_substituent": true,
+        "training_set_has_ortho_substituted_substrate": false,
+        "substrate_contains_sulfur": true,
+        "contains_training_fixed_amine": false,
+        "input_component_count": 2,
+        "training_input_component_count": 6,
+        "input_schema_match": false,
+        "missing_required_inputs": [
+          "Pd 촉매",
+          "리간드",
+          "염기",
+          "첨가제"
+        ],
+        "required_inputs_available": false,
+        "reviewable_after_condition_prediction": false
+      },
+      "is_candidate": false,
+      "predicted_yield": null,
+      "predicted_yield_status": "not_run"
+    },
+    {
+      "reaction_id": "X047",
+      "forward_reaction_smiles": "Cc1ccc(S)c(C)c1.Fc1ccccc1Cl>>Cc1ccc(Sc2ccccc2Cl)c(C)c1",
+      "reaction_class": "C-S 결합 형성",
+      "yield_bert_status": "likely_out_of_domain",
+      "drfp_status": "likely_out_of_domain",
+      "limitation_reasons": [
+        "학습 데이터의 반응 유형(Buchwald-Hartwig C-N 교차결합)과 다르다 (이 반응: C-S 결합 형성)",
+        "친전자체와 학습 아릴 할로젠화물의 최대 Tanimoto 유사도가 0.292 로 낮다",
+        "친전자체가 ortho 치환되어 있다. 학습 데이터의 아릴 할로젠화물에는 ortho 치환 기질이 없다",
+        "기질에 황이 들어 있다. 학습 데이터의 아릴 할로젠화물에는 황을 포함한 것이 없다",
+        "학습 데이터의 아민은 4-메틸아닐린(Cc1ccc(N)cc1)으로 고정되어 있으나 이 반응의 아민은 다르다",
+        "학습 입력은 '아릴 할로젠화물 . 아민 . Pd 촉매 . 리간드 . 염기 . 첨가제' 6개 성분이지만 이 반응에는 2개뿐이다"
+      ],
+      "screening_answers": {
+        "reaction_type_in_training_scope": false,
+        "electrophile_smiles": "Fc1ccccc1Cl",
+        "max_tanimoto_to_training_aryl_halides": 0.2917,
+        "nearest_training_aryl_halide": "ClC1=NC=CC=C1",
+        "electrophile_has_ortho_substituent": true,
+        "training_set_has_ortho_substituted_substrate": false,
+        "substrate_contains_sulfur": true,
+        "contains_training_fixed_amine": false,
+        "input_component_count": 2,
+        "training_input_component_count": 6,
+        "input_schema_match": false,
+        "missing_required_inputs": [
+          "Pd 촉매",
+          "리간드",
+          "염기",
+          "첨가제"
+        ],
+        "required_inputs_available": false,
+        "reviewable_after_condition_prediction": false
+      },
+      "is_candidate": false,
+      "predicted_yield": null,
+      "predicted_yield_status": "not_run"
+    }
+  ]
+}

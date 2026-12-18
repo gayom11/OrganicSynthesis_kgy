@@ -1,0 +1,56 @@
+{
+  "generated_at": "2026-12-15T12:20:28+00:00",
+  "models": {
+    "ReactionT5v2-yield": {
+      "model_id": "sagawa/ReactionT5v2-yield",
+      "revision_snapshot": "f0658bfd360bceaaf560f11b850781c50221fe0b",
+      "repository": "https://github.com/sagawatatsuya/ReactionT5v2",
+      "paper_doi": "10.1186/s13321-025-01075-4",
+      "license": "MIT",
+      "parameter_count": 200424961,
+      "files": {
+        "pytorch_model.bin": {
+          "sha256": "29f5cc9a91aaa74b768d348d18f1bf0e01914f480102cf94142015a6a52cb3d9",
+          "bytes": 800968726
+        },
+        "config.json": {
+          "sha256": "d4d6a02dc1591adbf30528ae1c2d6d0a66513ddb9099e6be2d3e010ebec9c66d",
+          "bytes": 760
+        },
+        "tokenizer.json": {
+          "sha256": "486a79883b7b07e23cff5a3a678701a7a174a3f99c327769b99101a29444c035",
+          "bytes": 36598
+        },
+        "CompoundT5_best.pth": {
+          "sha256": "25aeb4551f9048ee0d0e622dafab5c85237ab8feca475a1fbfa00644e0630160",
+          "bytes": 801800106
+        }
+      },
+      "local_cache": "C:/Users/KKY/AppData/Local/organic_synthesis_kgy/models/hf_cache/hub/models--sagawa--ReactionT5v2-yield/snapshots/f0658bfd360bceaaf560f11b850781c50221fe0b"
+    },
+    "Yield-BERT (rxn_yields) USPTO": {
+      "repository": "https://github.com/rxn4chemistry/rxn_yields",
+      "checkpoints_used": [
+        "uspto_gram_smooth_random_test_epochs_2_pretrained",
+        "uspto_milligram_smooth_random_test_epochs_2_pretrained"
+      ],
+      "checkpoint_root": "repos/rxn_yields/trained_models/uspto",
+      "note": "저장소에 함께 배포된 체크포인트다. 별도 공개 내려받기 주소는 찾지 못했다."
+    }
+  },
+  "environment": {
+    "env_name": "yieldbert",
+    "python": "3.11.18",
+    "torch": "2.5.1+cpu",
+    "transformers": "4.46.3",
+    "tokenizers": "0.20.3",
+    "device": "cpu",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "note": "기존에 동작하던 환경을 바꾸지 않았다. 패키지를 새로 설치하지 않고 yieldbert 환경에 이미 있던 torch/transformers 로 실행했다. sentencepiece 없이 tokenizer.json 기반 T5TokenizerFast 가 동작한다.",
+    "official_pinned_versions": {
+      "transformers": "4.40.2",
+      "tokenizers": "0.19.1",
+      "note": "ReactionT5v2 README 가 권장하는 버전. 이 작업에서는 설치된 4.46.3 을 썼다."
+    }
+  }
+}

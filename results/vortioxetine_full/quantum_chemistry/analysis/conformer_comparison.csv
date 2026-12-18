@@ -1,0 +1,25 @@
+﻿conformer_id,dipole_total_debye,gradient_norm,heat_of_formation_kcal_mol,homo_ev,homo_lumo_gap_ev,is_representative,lumo_ev,molecule_id,name,relative_kcal_mol,same_conditions
+M01_c1,3.732,0.04999,35.80574,-8.888,8.709,True,-0.179,M01,1-(2-bromophenyl)piperazine,0.0,True
+M01_c2,1.348,0.0364,39.2235,-8.769,8.618,False,-0.151,M01,1-(2-bromophenyl)piperazine,3.4178,True
+M02_c1,2.501,0.03913,4.38477,-8.514,8.26,True,-0.254,M02,"2,4-dimethylbenzenethiol",0.0,True
+M03_c3,2.414,0.02985,39.289,-8.252,7.979,True,-0.273,M03,vortioxetine (free base),0.0,True
+M03_c2,4.024,0.04186,41.339,-8.325,8.047,False,-0.278,M03,vortioxetine (free base),2.05,True
+M03_c1,2.71,0.0439,43.15226,-8.217,7.983,False,-0.234,M03,vortioxetine (free base),3.8633,True
+M04_c2,0.438,0.04638,4.72978,-8.846,11.567,True,2.721,M04,piperazine,0.0,True
+M04_c1,0.788,0.04552,8.21776,-8.819,11.75,False,2.931,M04,piperazine,3.488,True
+M05_c2,3.879,0.04577,33.29148,-8.388,7.98,True,-0.408,M05,"(2-bromophenyl)(2,4-dimethylphenyl)sulfane",0.0,True
+M05_c1,3.883,0.04032,33.29214,-8.386,7.978,False,-0.408,M05,"(2-bromophenyl)(2,4-dimethylphenyl)sulfane",0.0007,True
+M05_c3,3.936,0.02332,33.29863,-8.389,7.979,False,-0.41,M05,"(2-bromophenyl)(2,4-dimethylphenyl)sulfane",0.0072,True
+M06_c2,2.576,0.04332,27.47502,-8.104,7.958,True,-0.146,M06,"2-((2,4-dimethylphenyl)thio)aniline",0.0,True
+M06_c3,2.603,0.02489,27.47622,-8.104,7.957,False,-0.147,M06,"2-((2,4-dimethylphenyl)thio)aniline",0.0012,True
+M06_c1,1.834,0.04954,27.70262,-8.152,8.023,False,-0.129,M06,"2-((2,4-dimethylphenyl)thio)aniline",0.2276,True
+M07_c3,3.929,0.03692,-31.33852,-9.593,10.318,True,0.725,M07,bis(2-chloroethyl)amine,0.0,True
+M07_c1,1.959,0.03821,-30.14849,-9.726,10.328,False,0.602,M07,bis(2-chloroethyl)amine,1.19,True
+M07_c2,1.795,0.02721,-28.61639,-9.847,10.328,False,0.481,M07,bis(2-chloroethyl)amine,2.7221,True
+M08_c1,2.452,0.04511,38.4996,-8.47,8.371,True,-0.099,M08,2-iodoaniline,0.0,True
+M09_c1,1.532,0.02974,4.12262,-8.151,8.594,True,0.443,M09,"2,4-dimethylaniline",0.0,True
+M10_c1,2.071,0.0398,21.07092,-8.639,8.306,True,-0.333,M10,2-aminobenzenethiol,0.0,True
+M11_c1,3.621,0.0392,31.93579,-8.338,8.205,True,-0.133,M11,2-(piperazin-1-yl)benzenethiol,0.0,True
+M11_c2,2.885,0.03321,32.55772,-8.402,8.214,False,-0.188,M11,2-(piperazin-1-yl)benzenethiol,0.6219,True
+M12_c1,1.638,0.00043,-4.07747,-10.655,12.535,True,1.88,M12,hydrogen bromide,0.0,True
+M13_c1,1.747,0.01414,-20.48616,-11.727,13.796,True,2.069,M13,hydrogen chloride,0.0,True

@@ -1,0 +1,78 @@
+[
+ {
+  "id": "X009::no_reagent",
+  "reaction_id": "X009",
+  "condition_variant": "no_reagent",
+  "reactant": "CC(=O)O.Nc1ccc(O)cc1",
+  "product": "CC(=O)Nc1ccc(O)cc1",
+  "reaction_class": "C-N 결합 형성",
+  "used_in_selected_route": true,
+  "used_in_route_count": 1,
+  "route_ids": [
+   "R009"
+  ],
+  "route_roles": [
+   "대표 경로"
+  ],
+  "reagent": null,
+  "catalyst": null,
+  "condition_source": "없음 (REAGENT 슬롯 비움)"
+ },
+ {
+  "id": "X003::no_reagent",
+  "reaction_id": "X003",
+  "condition_variant": "no_reagent",
+  "reactant": "COc1ccc(NC(C)=O)cc1",
+  "product": "CC(=O)Nc1ccc(O)cc1",
+  "reaction_class": "작용기 변환",
+  "used_in_selected_route": true,
+  "used_in_route_count": 1,
+  "route_ids": [
+   "R003"
+  ],
+  "route_roles": [
+   "대안 경로"
+  ],
+  "reagent": null,
+  "catalyst": null,
+  "condition_source": "없음 (REAGENT 슬롯 비움)"
+ },
+ {
+  "id": "X019::no_reagent",
+  "reaction_id": "X019",
+  "condition_variant": "no_reagent",
+  "reactant": "CC(=O)Nc1ccc(O)cc1Br",
+  "product": "CC(=O)Nc1ccc(O)cc1",
+  "reaction_class": "작용기 변환",
+  "used_in_selected_route": true,
+  "used_in_route_count": 5,
+  "route_ids": [
+   "R019"
+  ],
+  "route_roles": [
+   "연구용 경로"
+  ],
+  "reagent": null,
+  "catalyst": null,
+  "condition_source": "없음 (REAGENT 슬롯 비움)"
+ },
+ {
+  "id": "X020::no_reagent",
+  "reaction_id": "X020",
+  "condition_variant": "no_reagent",
+  "reactant": "CC(=O)OC(C)=O.Nc1ccc(O)cc1Br",
+  "product": "CC(=O)Nc1ccc(O)cc1Br",
+  "reaction_class": "C-N 결합 형성",
+  "used_in_selected_route": true,
+  "used_in_route_count": 1,
+  "route_ids": [
+   "R019"
+  ],
+  "route_roles": [
+   "연구용 경로"
+  ],
+  "reagent": null,
+  "catalyst": null,
+  "condition_source": "없음 (REAGENT 슬롯 비움)"
+ }
+]

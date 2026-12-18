@@ -1,0 +1,3202 @@
+[
+ {
+  "id": "BH2619",
+  "reactant": "COc1ccc(I)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C2CCCCC2)C2CCCCC2)c(C(C)C)c1.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.Cc1ccno1",
+  "product": "COc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 4.112217946,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH0456",
+  "reactant": "CCc1ccc(I)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C(C)(C)C)C(C)(C)C)c(C(C)C)c1.CN1CCCN2CCCN=C12.CCOC(=O)c1cnoc1C",
+  "product": "CCc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 61.5016932,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH0102",
+  "reactant": "CCc1ccc(Br)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P([C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)[C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN1CCCN2CCCN=C12.Cc1ccon1",
+  "product": "CCc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 80.68492948,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH3037",
+  "reactant": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C(C)(C)C)C(C)(C)C)c(C(C)C)c1.CN1CCCN2CCCN=C12.c1ccc(-c2cnoc2)cc1",
+  "product": "Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1",
+  "true_yield": 26.05284451,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH1126",
+  "reactant": "COc1ccc(Cl)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C2CCCCC2)C2CCCCC2)c(C(C)C)c1.CN1CCCN2CCCN=C12.CCOC(=O)c1cc(C)on1",
+  "product": "COc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 0.828206999,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH1003",
+  "reactant": "FC(F)(F)c1ccc(Br)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C(C)(C)C)C(C)(C)C)c(C(C)C)c1.CN(C)C(=NC(C)(C)C)N(C)C.c1ccc2nocc2c1",
+  "product": "Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1",
+  "true_yield": 5.800095284,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH0914",
+  "reactant": "FC(F)(F)c1ccc(Br)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P(C(C)(C)C)C(C)(C)C)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN1CCCN2CCCN=C12.c1ccc(-c2ccno2)cc1",
+  "product": "Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1",
+  "true_yield": 37.21381762,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH0571",
+  "reactant": "Brc1cccnc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P(C(C)(C)C)C(C)(C)C)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.c1ccc(-c2ccon2)cc1",
+  "product": "Cc1ccc(Nc2cccnc2)cc1",
+  "true_yield": 4.80921591,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH3016",
+  "reactant": "CCc1ccc(Br)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P(C(C)(C)C)C(C)(C)C)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN(C)C(=NC(C)(C)C)N(C)C.c1ccc2oncc2c1",
+  "product": "CCc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 38.52322666,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH0419",
+  "reactant": "CCc1ccc(Cl)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P([C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)[C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.CCOC(=O)c1cc(C)on1",
+  "product": "CCc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 0.737631078,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH2771",
+  "reactant": "COc1ccc(Cl)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P([C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)[C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN1CCCN2CCCN=C12.c1ccc(-c2ccon2)cc1",
+  "product": "COc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 1.068125406,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH3033",
+  "reactant": "Brc1cccnc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P(C(C)(C)C)C(C)(C)C)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN1CCCN2CCCN=C12.Cc1cc(-n2cccc2)no1",
+  "product": "Cc1ccc(Nc2cccnc2)cc1",
+  "true_yield": 76.95155975,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH3654",
+  "reactant": "COc1ccc(I)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P(C(C)(C)C)C(C)(C)C)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN1CCCN2CCCN=C12.CCOC(=O)c1cc(C)on1",
+  "product": "COc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 45.98211557,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH2233",
+  "reactant": "COc1ccc(I)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C2CCCCC2)C2CCCCC2)c(C(C)C)c1.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.CCOC(=O)c1cnoc1",
+  "product": "COc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 0.0,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH0356",
+  "reactant": "CCc1ccc(I)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P([C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)[C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN(C)C(=NC(C)(C)C)N(C)C.COC(=O)c1ccno1",
+  "product": "CCc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 39.2434395,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH2418",
+  "reactant": "Ic1cccnc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P([C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)[C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN1CCCN2CCCN=C12.Fc1cccc(F)c1-c1ccno1",
+  "product": "Cc1ccc(Nc2cccnc2)cc1",
+  "true_yield": 76.73986616,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH1728",
+  "reactant": "FC(F)(F)c1ccc(Br)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P(C(C)(C)C)C(C)(C)C)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN(C)C(=NC(C)(C)C)N(C)C.Cc1ccno1",
+  "product": "Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1",
+  "true_yield": 28.48464058,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH0130",
+  "reactant": "CCc1ccc(Cl)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P([C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)[C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN1CCCN2CCCN=C12.Cc1ccon1",
+  "product": "CCc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 0.968826586,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH0122",
+  "reactant": "COc1ccc(Cl)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C(C)(C)C)C(C)(C)C)c(C(C)C)c1.CN(C)C(=NC(C)(C)C)N(C)C.CCOC(=O)c1cnoc1C",
+  "product": "COc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 0.0,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH0383",
+  "reactant": "Clc1cccnc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C2CCCCC2)C2CCCCC2)c(C(C)C)c1.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.COC(=O)c1cc(-c2cccs2)on1",
+  "product": "Cc1ccc(Nc2cccnc2)cc1",
+  "true_yield": 3.037744154,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH0895",
+  "reactant": "Brc1ccccn1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P(C(C)(C)C)C(C)(C)C)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.Fc1cccc(F)c1-c1ccno1",
+  "product": "Cc1ccc(Nc2ccccn2)cc1",
+  "true_yield": 27.98543221,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH0952",
+  "reactant": "COc1ccc(Br)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C2CCCCC2)C2CCCCC2)c(C(C)C)c1.CN(C)C(=NC(C)(C)C)N(C)C.Cc1cc(-c2ccccc2)on1",
+  "product": "COc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 13.27473408,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH2069",
+  "reactant": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P(C(C)(C)C)C(C)(C)C)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN(C)C(=NC(C)(C)C)N(C)C.COC(=O)c1cc(-c2cccs2)on1",
+  "product": "Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1",
+  "true_yield": 6.090802245,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH2465",
+  "reactant": "COc1ccc(I)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P(C(C)(C)C)C(C)(C)C)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN(C)C(=NC(C)(C)C)N(C)C.c1ccc(-c2ccno2)cc1",
+  "product": "COc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 40.37403082,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH0108",
+  "reactant": "Ic1cccnc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C2CCCCC2)C2CCCCC2)c(C(C)C)c1.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.COC(=O)c1ccno1",
+  "product": "Cc1ccc(Nc2cccnc2)cc1",
+  "true_yield": 8.546147234,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH2298",
+  "reactant": "COc1ccc(I)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C2CCCCC2)C2CCCCC2)c(C(C)C)c1.CN1CCCN2CCCN=C12.Cc1cc(-c2ccccc2)on1",
+  "product": "COc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 21.41511712,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH0814",
+  "reactant": "Brc1cccnc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C(C)(C)C)C(C)(C)C)c(C(C)C)c1.CN1CCCN2CCCN=C12.c1ccc(CN(Cc2ccccc2)c2ccon2)cc1",
+  "product": "Cc1ccc(Nc2cccnc2)cc1",
+  "true_yield": 78.63353277,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH2932",
+  "reactant": "Brc1ccccn1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P([C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)[C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.Cc1cc(-c2ccccc2)on1",
+  "product": "Cc1ccc(Nc2ccccn2)cc1",
+  "true_yield": 75.06901133,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH2661",
+  "reactant": "COc1ccc(I)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C(C)(C)C)C(C)(C)C)c(C(C)C)c1.CN(C)C(=NC(C)(C)C)N(C)C.Cc1ccno1",
+  "product": "COc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 42.00742206,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH2872",
+  "reactant": "Ic1cccnc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P([C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)[C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN(C)C(=NC(C)(C)C)N(C)C.CCOC(=O)c1cc(OC)no1",
+  "product": "Cc1ccc(Nc2cccnc2)cc1",
+  "true_yield": 64.8702395,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH2232",
+  "reactant": "FC(F)(F)c1ccc(I)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P(C(C)(C)C)C(C)(C)C)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.c1ccc(CN(Cc2ccccc2)c2ccno2)cc1",
+  "product": "Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1",
+  "true_yield": 34.70800352,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH1718",
+  "reactant": "CCc1ccc(Br)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C2CCCCC2)C2CCCCC2)c(C(C)C)c1.CN(C)C(=NC(C)(C)C)N(C)C.c1ccc(-c2ccon2)cc1",
+  "product": "CCc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 37.71186321,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH0902",
+  "reactant": "CCc1ccc(I)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C2CCCCC2)C2CCCCC2)c(C(C)C)c1.CN(C)C(=NC(C)(C)C)N(C)C.c1ccc(-c2ccon2)cc1",
+  "product": "CCc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 36.02889558,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH1839",
+  "reactant": "CCc1ccc(Br)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C2CCCCC2)C2CCCCC2)c(C(C)C)c1.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.CCOC(=O)c1cc(C)no1",
+  "product": "CCc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 59.0196812,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH2413",
+  "reactant": "Clc1cccnc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P(C(C)(C)C)C(C)(C)C)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN(C)C(=NC(C)(C)C)N(C)C.Fc1cccc(F)c1-c1ccno1",
+  "product": "Cc1ccc(Nc2cccnc2)cc1",
+  "true_yield": 1.607816561,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH1139",
+  "reactant": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C2CCCCC2)C2CCCCC2)c(C(C)C)c1.CN(C)C(=NC(C)(C)C)N(C)C.c1ccc(-c2ccno2)cc1",
+  "product": "Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1",
+  "true_yield": 14.01864146,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH3315",
+  "reactant": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C(C)(C)C)C(C)(C)C)c(C(C)C)c1.CN(C)C(=NC(C)(C)C)N(C)C.CCOC(=O)c1ccon1",
+  "product": "Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1",
+  "true_yield": 24.21309665,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH3560",
+  "reactant": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C(C)(C)C)C(C)(C)C)c(C(C)C)c1.CN1CCCN2CCCN=C12.Cc1cc(-n2cccc2)no1",
+  "product": "Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1",
+  "true_yield": 33.03637259,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH0026",
+  "reactant": "Brc1ccccn1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P([C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)[C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN(C)C(=NC(C)(C)C)N(C)C.Cc1ccno1",
+  "product": "Cc1ccc(Nc2ccccn2)cc1",
+  "true_yield": 37.45572206,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH3108",
+  "reactant": "Ic1cccnc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C2CCCCC2)C2CCCCC2)c(C(C)C)c1.CN1CCCN2CCCN=C12.Fc1cccc(F)c1-c1ccno1",
+  "product": "Cc1ccc(Nc2cccnc2)cc1",
+  "true_yield": 16.38360507,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH3300",
+  "reactant": "Clc1ccccn1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P([C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)[C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.CCOC(=O)c1cc(C)on1",
+  "product": "Cc1ccc(Nc2ccccn2)cc1",
+  "true_yield": 64.02888238,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH0653",
+  "reactant": "FC(F)(F)c1ccc(Br)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P(C(C)(C)C)C(C)(C)C)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.CCOC(=O)c1cc(OC)no1",
+  "product": "Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1",
+  "true_yield": 28.25277351,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH2859",
+  "reactant": "Ic1ccccn1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C2CCCCC2)C2CCCCC2)c(C(C)C)c1.CN1CCCN2CCCN=C12.c1ccc(-c2cnoc2)cc1",
+  "product": "Cc1ccc(Nc2ccccn2)cc1",
+  "true_yield": 34.44632451,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH1731",
+  "reactant": "COc1ccc(Cl)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C(C)(C)C)C(C)(C)C)c(C(C)C)c1.CN(C)C(=NC(C)(C)C)N(C)C.Fc1cccc(F)c1-c1ccno1",
+  "product": "COc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 0.0,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH1393",
+  "reactant": "Ic1ccccn1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C(C)(C)C)C(C)(C)C)c(C(C)C)c1.CN1CCCN2CCCN=C12.Cc1ccno1",
+  "product": "Cc1ccc(Nc2ccccn2)cc1",
+  "true_yield": 79.52732954,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH1138",
+  "reactant": "Brc1ccccn1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C2CCCCC2)C2CCCCC2)c(C(C)C)c1.CN1CCCN2CCCN=C12.Cc1cc(-c2ccccc2)on1",
+  "product": "Cc1ccc(Nc2ccccn2)cc1",
+  "true_yield": 50.91041247,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH0636",
+  "reactant": "COc1ccc(I)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P([C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)[C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN(C)C(=NC(C)(C)C)N(C)C.c1ccc2oncc2c1",
+  "product": "COc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 23.34747951,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH0881",
+  "reactant": "COc1ccc(Cl)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C2CCCCC2)C2CCCCC2)c(C(C)C)c1.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.Cc1cc(C)on1",
+  "product": "COc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 1.208332351,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH3127",
+  "reactant": "Ic1ccccn1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C2CCCCC2)C2CCCCC2)c(C(C)C)c1.CN1CCCN2CCCN=C12.Cc1cc(-c2ccccc2)on1",
+  "product": "Cc1ccc(Nc2ccccn2)cc1",
+  "true_yield": 62.69909879,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH1378",
+  "reactant": "COc1ccc(I)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P(C(C)(C)C)C(C)(C)C)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN1CCCN2CCCN=C12.CCOC(=O)c1cc(OC)no1",
+  "product": "COc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 49.97942971,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH0418",
+  "reactant": "CCc1ccc(Br)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C(C)(C)C)C(C)(C)C)c(C(C)C)c1.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.CCOC(=O)c1cnoc1",
+  "product": "CCc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 5.425616594,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH0379",
+  "reactant": "FC(F)(F)c1ccc(Br)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C2CCCCC2)C2CCCCC2)c(C(C)C)c1.CN1CCCN2CCCN=C12.CCOC(=O)c1cc(OC)no1",
+  "product": "Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1",
+  "true_yield": 22.46669781,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH1556",
+  "reactant": "FC(F)(F)c1ccc(Br)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P(C(C)(C)C)C(C)(C)C)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.CCOC(=O)c1cnoc1C",
+  "product": "Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1",
+  "true_yield": 10.82736056,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH0396",
+  "reactant": "COc1ccc(I)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C(C)(C)C)C(C)(C)C)c(C(C)C)c1.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.c1ccc(CN(Cc2ccccc2)c2ccno2)cc1",
+  "product": "COc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 11.09901507,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH1470",
+  "reactant": "Clc1cccnc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C2CCCCC2)C2CCCCC2)c(C(C)C)c1.CN(C)C(=NC(C)(C)C)N(C)C.Fc1cccc(F)c1-c1ccno1",
+  "product": "Cc1ccc(Nc2cccnc2)cc1",
+  "true_yield": 2.419663487,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH3471",
+  "reactant": "Brc1cccnc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C(C)(C)C)C(C)(C)C)c(C(C)C)c1.CN1CCCN2CCCN=C12.COC(=O)c1ccno1",
+  "product": "Cc1ccc(Nc2cccnc2)cc1",
+  "true_yield": 73.72948461,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH1408",
+  "reactant": "Clc1cccnc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P(C(C)(C)C)C(C)(C)C)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN1CCCN2CCCN=C12.c1ccc(CN(Cc2ccccc2)c2ccno2)cc1",
+  "product": "Cc1ccc(Nc2cccnc2)cc1",
+  "true_yield": 2.394294255,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH2472",
+  "reactant": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P(C(C)(C)C)C(C)(C)C)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN(C)C(=NC(C)(C)C)N(C)C.Cc1ccno1",
+  "product": "Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1",
+  "true_yield": 2.874679313,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH1083",
+  "reactant": "FC(F)(F)c1ccc(I)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P([C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)[C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN1CCCN2CCCN=C12.CCOC(=O)c1cc(C)no1",
+  "product": "Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1",
+  "true_yield": 52.67302388,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH3305",
+  "reactant": "Clc1cccnc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P([C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)[C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN(C)C(=NC(C)(C)C)N(C)C.Cc1cc(-c2ccccc2)on1",
+  "product": "Cc1ccc(Nc2cccnc2)cc1",
+  "true_yield": 5.956665819,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH0177",
+  "reactant": "Brc1cccnc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P([C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)[C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN1CCCN2CCCN=C12.Cc1ccno1",
+  "product": "Cc1ccc(Nc2cccnc2)cc1",
+  "true_yield": 79.68761126,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH2988",
+  "reactant": "COc1ccc(Br)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P(C(C)(C)C)C(C)(C)C)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.c1ccc(-c2ccno2)cc1",
+  "product": "COc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 12.592787,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH1881",
+  "reactant": "CCc1ccc(I)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C(C)(C)C)C(C)(C)C)c(C(C)C)c1.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.c1ccc(-c2cnoc2)cc1",
+  "product": "CCc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 27.04861196,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH2196",
+  "reactant": "Clc1cccnc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C(C)(C)C)C(C)(C)C)c(C(C)C)c1.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.Cc1cc(-n2cccc2)no1",
+  "product": "Cc1ccc(Nc2cccnc2)cc1",
+  "true_yield": 52.55158103,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH0511",
+  "reactant": "COc1ccc(Cl)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C2CCCCC2)C2CCCCC2)c(C(C)C)c1.CN(C)C(=NC(C)(C)C)N(C)C.c1ccc(-c2ccno2)cc1",
+  "product": "COc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 0.456472494,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH3777",
+  "reactant": "Clc1ccccn1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C(C)(C)C)C(C)(C)C)c(C(C)C)c1.CN(C)C(=NC(C)(C)C)N(C)C.c1ccc2nocc2c1",
+  "product": "Cc1ccc(Nc2ccccn2)cc1",
+  "true_yield": 8.246523526,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH1550",
+  "reactant": "CCc1ccc(Br)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P(C(C)(C)C)C(C)(C)C)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.Fc1cccc(F)c1-c1ccno1",
+  "product": "CCc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 24.42477517,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH0322",
+  "reactant": "FC(F)(F)c1ccc(Br)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P(C(C)(C)C)C(C)(C)C)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN(C)C(=NC(C)(C)C)N(C)C.Cc1cc(-c2ccccc2)on1",
+  "product": "Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1",
+  "true_yield": 37.08529427,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH2261",
+  "reactant": "Clc1cccnc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P([C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)[C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN(C)C(=NC(C)(C)C)N(C)C.CCOC(=O)c1ccon1",
+  "product": "Cc1ccc(Nc2cccnc2)cc1",
+  "true_yield": 14.93339955,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH1200",
+  "reactant": "COc1ccc(Br)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P(C(C)(C)C)C(C)(C)C)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN(C)C(=NC(C)(C)C)N(C)C.CCOC(=O)c1cnoc1C",
+  "product": "COc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 3.292807267,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH3397",
+  "reactant": "Clc1ccccn1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C2CCCCC2)C2CCCCC2)c(C(C)C)c1.CN(C)C(=NC(C)(C)C)N(C)C.Cc1cc(-n2cccc2)no1",
+  "product": "Cc1ccc(Nc2ccccn2)cc1",
+  "true_yield": 26.66040937,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH2574",
+  "reactant": "FC(F)(F)c1ccc(Br)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C(C)(C)C)C(C)(C)C)c(C(C)C)c1.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.CCOC(=O)c1cnoc1C",
+  "product": "Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1",
+  "true_yield": 16.09836574,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH2533",
+  "reactant": "FC(F)(F)c1ccc(Br)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P(C(C)(C)C)C(C)(C)C)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN1CCCN2CCCN=C12.c1ccc2nocc2c1",
+  "product": "Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1",
+  "true_yield": 9.508022367,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH3626",
+  "reactant": "COc1ccc(Br)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C2CCCCC2)C2CCCCC2)c(C(C)C)c1.CN(C)C(=NC(C)(C)C)N(C)C.Cc1ccon1",
+  "product": "COc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 23.41191123,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH3529",
+  "reactant": "Clc1cccnc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P(C(C)(C)C)C(C)(C)C)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN(C)C(=NC(C)(C)C)N(C)C.CCOC(=O)c1cnoc1C",
+  "product": "Cc1ccc(Nc2cccnc2)cc1",
+  "true_yield": 0.0,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH1481",
+  "reactant": "Clc1cccnc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C(C)(C)C)C(C)(C)C)c(C(C)C)c1.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.CCOC(=O)c1ccon1",
+  "product": "Cc1ccc(Nc2cccnc2)cc1",
+  "true_yield": 0.0,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH2364",
+  "reactant": "CCc1ccc(Cl)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P(C(C)(C)C)C(C)(C)C)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.CCOC(=O)c1cc(C)on1",
+  "product": "CCc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 0.858974836,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH0787",
+  "reactant": "COc1ccc(Cl)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P(C(C)(C)C)C(C)(C)C)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.CCOC(=O)c1cc(OC)no1",
+  "product": "COc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 0.471327258,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH2885",
+  "reactant": "FC(F)(F)c1ccc(Br)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P([C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)[C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN1CCCN2CCCN=C12.c1ccc(-c2ccno2)cc1",
+  "product": "Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1",
+  "true_yield": 37.52076416,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH0284",
+  "reactant": "FC(F)(F)c1ccc(I)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C(C)(C)C)C(C)(C)C)c(C(C)C)c1.CN(C)C(=NC(C)(C)C)N(C)C.COC(=O)c1cc(-c2cccs2)on1",
+  "product": "Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1",
+  "true_yield": 37.37794419,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH0187",
+  "reactant": "COc1ccc(I)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P(C(C)(C)C)C(C)(C)C)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN1CCCN2CCCN=C12.Cc1ccon1",
+  "product": "COc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 43.57558027,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH2708",
+  "reactant": "FC(F)(F)c1ccc(I)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C(C)(C)C)C(C)(C)C)c(C(C)C)c1.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.CCOC(=O)c1cc(C)on1",
+  "product": "Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1",
+  "true_yield": 44.65371267,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH0933",
+  "reactant": "COc1ccc(Cl)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C(C)(C)C)C(C)(C)C)c(C(C)C)c1.CN1CCCN2CCCN=C12.Cc1cc(C)on1",
+  "product": "COc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 1.413781414,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH3166",
+  "reactant": "CCc1ccc(I)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P(C(C)(C)C)C(C)(C)C)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN1CCCN2CCCN=C12.Cc1ccno1",
+  "product": "CCc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 75.71719698,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH1185",
+  "reactant": "Ic1ccccn1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C(C)(C)C)C(C)(C)C)c(C(C)C)c1.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.COC(=O)c1cc(-c2cccs2)on1",
+  "product": "Cc1ccc(Nc2ccccn2)cc1",
+  "true_yield": 70.29330199,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH0326",
+  "reactant": "Brc1cccnc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C(C)(C)C)C(C)(C)C)c(C(C)C)c1.CN1CCCN2CCCN=C12.c1ccc2oncc2c1",
+  "product": "Cc1ccc(Nc2cccnc2)cc1",
+  "true_yield": 76.23035085,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH3503",
+  "reactant": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C(C)(C)C)C(C)(C)C)c(C(C)C)c1.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.Cc1cc(C)on1",
+  "product": "Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1",
+  "true_yield": 21.18588073,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH0953",
+  "reactant": "CCc1ccc(Cl)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P(C(C)(C)C)C(C)(C)C)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN1CCCN2CCCN=C12.c1ccc(-c2ccno2)cc1",
+  "product": "CCc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 0.0,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH3549",
+  "reactant": "Brc1ccccn1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P([C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)[C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN1CCCN2CCCN=C12.c1ccc(-c2ccon2)cc1",
+  "product": "Cc1ccc(Nc2ccccn2)cc1",
+  "true_yield": 92.89765441,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH0413",
+  "reactant": "COc1ccc(Br)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P(C(C)(C)C)C(C)(C)C)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.CCOC(=O)c1cnoc1",
+  "product": "COc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 3.26158183,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH3902",
+  "reactant": "Ic1ccccn1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C(C)(C)C)C(C)(C)C)c(C(C)C)c1.CN1CCCN2CCCN=C12.CCOC(=O)c1cc(C)no1",
+  "product": "Cc1ccc(Nc2ccccn2)cc1",
+  "true_yield": 99.61910732,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH3909",
+  "reactant": "CCc1ccc(Cl)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P([C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)[C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.Cc1ccno1",
+  "product": "CCc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 0.628858286,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH1857",
+  "reactant": "Clc1ccccn1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P(C(C)(C)C)C(C)(C)C)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN(C)C(=NC(C)(C)C)N(C)C.Cc1cc(C)on1",
+  "product": "Cc1ccc(Nc2ccccn2)cc1",
+  "true_yield": 57.83107149,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH2603",
+  "reactant": "COc1ccc(I)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C(C)(C)C)C(C)(C)C)c(C(C)C)c1.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.COC(=O)c1cc(-c2ccco2)on1",
+  "product": "COc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 44.8781348,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH3416",
+  "reactant": "COc1ccc(I)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P([C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)[C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN1CCCN2CCCN=C12.COC(=O)c1cc(-c2ccco2)on1",
+  "product": "COc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 44.44845486,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH1494",
+  "reactant": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C(C)(C)C)C(C)(C)C)c(C(C)C)c1.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.c1ccc(CN(Cc2ccccc2)c2ccno2)cc1",
+  "product": "Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1",
+  "true_yield": 10.16290719,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH0666",
+  "reactant": "FC(F)(F)c1ccc(I)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P([C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)[C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN1CCCN2CCCN=C12.CCOC(=O)c1cc(C)on1",
+  "product": "Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1",
+  "true_yield": 48.86581696,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH1516",
+  "reactant": "Clc1ccccn1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C(C)(C)C)C(C)(C)C)c(C(C)C)c1.CN(C)C(=NC(C)(C)C)N(C)C.Cc1ccon1",
+  "product": "Cc1ccc(Nc2ccccn2)cc1",
+  "true_yield": 76.63515592,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH1455",
+  "reactant": "Clc1cccnc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C(C)(C)C)C(C)(C)C)c(C(C)C)c1.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.c1ccc2nocc2c1",
+  "product": "Cc1ccc(Nc2cccnc2)cc1",
+  "true_yield": 12.14875689,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH0858",
+  "reactant": "CCc1ccc(Cl)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P([C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)[C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN(C)C(=NC(C)(C)C)N(C)C.Cc1ccon1",
+  "product": "CCc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 0.841459123,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH2745",
+  "reactant": "Ic1ccccn1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C2CCCCC2)C2CCCCC2)c(C(C)C)c1.CN1CCCN2CCCN=C12.c1ccc(-c2ccno2)cc1",
+  "product": "Cc1ccc(Nc2ccccn2)cc1",
+  "true_yield": 54.83360857,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH1093",
+  "reactant": "CCc1ccc(I)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C2CCCCC2)C2CCCCC2)c(C(C)C)c1.CN1CCCN2CCCN=C12.CCOC(=O)c1cc(C)on1",
+  "product": "CCc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 66.76359549,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH2874",
+  "reactant": "Brc1ccccn1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P(C(C)(C)C)C(C)(C)C)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN1CCCN2CCCN=C12.Cc1cc(-c2ccccc2)on1",
+  "product": "Cc1ccc(Nc2ccccn2)cc1",
+  "true_yield": 84.33974431,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH3836",
+  "reactant": "Brc1cccnc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C2CCCCC2)C2CCCCC2)c(C(C)C)c1.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.CCOC(=O)c1cc(C)on1",
+  "product": "Cc1ccc(Nc2cccnc2)cc1",
+  "true_yield": 20.73475671,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH2799",
+  "reactant": "Brc1cccnc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C2CCCCC2)C2CCCCC2)c(C(C)C)c1.CN1CCCN2CCCN=C12.CCOC(=O)c1cc(C)no1",
+  "product": "Cc1ccc(Nc2cccnc2)cc1",
+  "true_yield": 31.6780045,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH2654",
+  "reactant": "Clc1ccccn1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P(C(C)(C)C)C(C)(C)C)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN(C)C(=NC(C)(C)C)N(C)C.c1ccc2oncc2c1",
+  "product": "Cc1ccc(Nc2ccccn2)cc1",
+  "true_yield": 36.66758858,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH0292",
+  "reactant": "CCc1ccc(Cl)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C2CCCCC2)C2CCCCC2)c(C(C)C)c1.CN(C)C(=NC(C)(C)C)N(C)C.c1ccc(CN(Cc2ccccc2)c2ccon2)cc1",
+  "product": "CCc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 6.262930072,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH2495",
+  "reactant": "FC(F)(F)c1ccc(Br)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C2CCCCC2)C2CCCCC2)c(C(C)C)c1.CN1CCCN2CCCN=C12.COC(=O)c1cc(-c2cccs2)on1",
+  "product": "Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1",
+  "true_yield": 26.03173318,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH2600",
+  "reactant": "COc1ccc(Br)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P(C(C)(C)C)C(C)(C)C)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.Fc1cccc(F)c1-c1ccno1",
+  "product": "COc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 12.59161714,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH0700",
+  "reactant": "Brc1ccccn1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P(C(C)(C)C)C(C)(C)C)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN(C)C(=NC(C)(C)C)N(C)C.c1ccc(CN(Cc2ccccc2)c2ccon2)cc1",
+  "product": "Cc1ccc(Nc2ccccn2)cc1",
+  "true_yield": 59.21092574,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH2187",
+  "reactant": "CCc1ccc(I)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C2CCCCC2)C2CCCCC2)c(C(C)C)c1.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.c1ccc2nocc2c1",
+  "product": "CCc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 6.083579291,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH2986",
+  "reactant": "Clc1ccccn1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C2CCCCC2)C2CCCCC2)c(C(C)C)c1.CN1CCCN2CCCN=C12.COC(=O)c1cc(-c2ccco2)on1",
+  "product": "Cc1ccc(Nc2ccccn2)cc1",
+  "true_yield": 25.48313253,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH1002",
+  "reactant": "Brc1cccnc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P([C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)[C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.c1ccc(CN(Cc2ccccc2)c2ccno2)cc1",
+  "product": "Cc1ccc(Nc2cccnc2)cc1",
+  "true_yield": 52.20286143,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH0669",
+  "reactant": "CCc1ccc(Br)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C(C)(C)C)C(C)(C)C)c(C(C)C)c1.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.c1ccc(-c2ccno2)cc1",
+  "product": "CCc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 28.39231834,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH1893",
+  "reactant": "FC(F)(F)c1ccc(I)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C(C)(C)C)C(C)(C)C)c(C(C)C)c1.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.Cc1cc(-c2ccccc2)on1",
+  "product": "Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1",
+  "true_yield": 38.41251828,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH1554",
+  "reactant": "COc1ccc(Br)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C2CCCCC2)C2CCCCC2)c(C(C)C)c1.CN1CCCN2CCCN=C12.Cc1ccno1",
+  "product": "COc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 4.057606054,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH1105",
+  "reactant": "CCc1ccc(Cl)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C2CCCCC2)C2CCCCC2)c(C(C)C)c1.CN(C)C(=NC(C)(C)C)N(C)C.c1ccc(CN(Cc2ccccc2)c2ccno2)cc1",
+  "product": "CCc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 1.378417368,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH3790",
+  "reactant": "COc1ccc(I)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C2CCCCC2)C2CCCCC2)c(C(C)C)c1.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.Cc1cc(-n2cccc2)no1",
+  "product": "COc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 47.37967992,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH2621",
+  "reactant": "CCc1ccc(I)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C(C)(C)C)C(C)(C)C)c(C(C)C)c1.CN1CCCN2CCCN=C12.CCOC(=O)c1ccon1",
+  "product": "CCc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 74.44046437,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH2818",
+  "reactant": "COc1ccc(Cl)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P(C(C)(C)C)C(C)(C)C)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.COC(=O)c1cc(-c2cccs2)on1",
+  "product": "COc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 0.0,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH2281",
+  "reactant": "COc1ccc(Cl)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C(C)(C)C)C(C)(C)C)c(C(C)C)c1.CN(C)C(=NC(C)(C)C)N(C)C.c1ccc(-c2cnoc2)cc1",
+  "product": "COc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 0.529819216,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH0899",
+  "reactant": "CCc1ccc(Cl)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P([C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)[C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN(C)C(=NC(C)(C)C)N(C)C.COC(=O)c1ccno1",
+  "product": "CCc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 0.0,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH2804",
+  "reactant": "COc1ccc(I)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C2CCCCC2)C2CCCCC2)c(C(C)C)c1.CN1CCCN2CCCN=C12.COC(=O)c1cc(-c2ccco2)on1",
+  "product": "COc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 8.109204436,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH1328",
+  "reactant": "Ic1ccccn1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C(C)(C)C)C(C)(C)C)c(C(C)C)c1.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.CCOC(=O)c1cc(OC)no1",
+  "product": "Cc1ccc(Nc2ccccn2)cc1",
+  "true_yield": 73.95050649,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH3452",
+  "reactant": "Clc1cccnc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C2CCCCC2)C2CCCCC2)c(C(C)C)c1.CN1CCCN2CCCN=C12.COC(=O)c1cc(-c2ccco2)on1",
+  "product": "Cc1ccc(Nc2cccnc2)cc1",
+  "true_yield": 3.609434473,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH3147",
+  "reactant": "FC(F)(F)c1ccc(Br)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P([C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)[C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN1CCCN2CCCN=C12.CCOC(=O)c1cnoc1C",
+  "product": "Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1",
+  "true_yield": 27.06341711,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH3178",
+  "reactant": "Brc1cccnc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C2CCCCC2)C2CCCCC2)c(C(C)C)c1.CN1CCCN2CCCN=C12.CCOC(=O)c1cc(OC)no1",
+  "product": "Cc1ccc(Nc2cccnc2)cc1",
+  "true_yield": 21.19444726,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH0229",
+  "reactant": "CCc1ccc(Br)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P([C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)[C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN1CCCN2CCCN=C12.Cc1cc(-n2cccc2)no1",
+  "product": "CCc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 69.84952946,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH0938",
+  "reactant": "CCc1ccc(I)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C(C)(C)C)C(C)(C)C)c(C(C)C)c1.CN(C)C(=NC(C)(C)C)N(C)C.CCOC(=O)c1cnoc1C",
+  "product": "CCc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 41.96736477,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH3366",
+  "reactant": "CCc1ccc(I)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C(C)(C)C)C(C)(C)C)c(C(C)C)c1.CN(C)C(=NC(C)(C)C)N(C)C.c1ccc2nocc2c1",
+  "product": "CCc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 30.40581968,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH0131",
+  "reactant": "COc1ccc(I)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P(C(C)(C)C)C(C)(C)C)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN(C)C(=NC(C)(C)C)N(C)C.c1ccc2oncc2c1",
+  "product": "COc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 18.20662132,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH3297",
+  "reactant": "Brc1cccnc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C(C)(C)C)C(C)(C)C)c(C(C)C)c1.CN(C)C(=NC(C)(C)C)N(C)C.Cc1cc(C)on1",
+  "product": "Cc1ccc(Nc2cccnc2)cc1",
+  "true_yield": 66.0578891,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH1292",
+  "reactant": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C(C)(C)C)C(C)(C)C)c(C(C)C)c1.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.Cc1ccno1",
+  "product": "Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1",
+  "true_yield": 9.616112883,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH1643",
+  "reactant": "COc1ccc(Br)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C2CCCCC2)C2CCCCC2)c(C(C)C)c1.CN1CCCN2CCCN=C12.CCOC(=O)c1cc(C)no1",
+  "product": "COc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 11.74218494,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH1096",
+  "reactant": "CCc1ccc(Cl)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P(C(C)(C)C)C(C)(C)C)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.COC(=O)c1cc(-c2cccs2)on1",
+  "product": "CCc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 5.761815995,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH0271",
+  "reactant": "FC(F)(F)c1ccc(Br)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P([C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)[C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.c1ccc2oncc2c1",
+  "product": "Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1",
+  "true_yield": 14.26125924,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH0864",
+  "reactant": "CCc1ccc(I)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C(C)(C)C)C(C)(C)C)c(C(C)C)c1.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.Cc1ccon1",
+  "product": "CCc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 67.19184926,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH3740",
+  "reactant": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C2CCCCC2)C2CCCCC2)c(C(C)C)c1.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.c1ccc(-c2cnoc2)cc1",
+  "product": "Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1",
+  "true_yield": 12.6512469,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH2323",
+  "reactant": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P(C(C)(C)C)C(C)(C)C)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN(C)C(=NC(C)(C)C)N(C)C.c1ccc(-c2cnoc2)cc1",
+  "product": "Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1",
+  "true_yield": 3.468901589,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH3589",
+  "reactant": "Brc1ccccn1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P([C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)[C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN1CCCN2CCCN=C12.CCOC(=O)c1ccon1",
+  "product": "Cc1ccc(Nc2ccccn2)cc1",
+  "true_yield": 93.56409267,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH2940",
+  "reactant": "COc1ccc(Cl)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P(C(C)(C)C)C(C)(C)C)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN(C)C(=NC(C)(C)C)N(C)C.CCOC(=O)c1cc(C)no1",
+  "product": "COc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 0.0,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH1288",
+  "reactant": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C(C)(C)C)C(C)(C)C)c(C(C)C)c1.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.c1ccc2nocc2c1",
+  "product": "Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1",
+  "true_yield": 10.05139356,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH0870",
+  "reactant": "Clc1cccnc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P(C(C)(C)C)C(C)(C)C)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN1CCCN2CCCN=C12.Cc1ccno1",
+  "product": "Cc1ccc(Nc2cccnc2)cc1",
+  "true_yield": 8.955957809,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH2684",
+  "reactant": "FC(F)(F)c1ccc(Br)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C2CCCCC2)C2CCCCC2)c(C(C)C)c1.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.c1ccc(-c2ccon2)cc1",
+  "product": "Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1",
+  "true_yield": 2.391870808,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH2044",
+  "reactant": "Brc1cccnc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P([C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)[C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.CCOC(=O)c1cnoc1C",
+  "product": "Cc1ccc(Nc2cccnc2)cc1",
+  "true_yield": 12.60415393,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH1620",
+  "reactant": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P(C(C)(C)C)C(C)(C)C)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN1CCCN2CCCN=C12.CCOC(=O)c1cnoc1C",
+  "product": "Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1",
+  "true_yield": 20.24596352,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH3623",
+  "reactant": "COc1ccc(Br)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C(C)(C)C)C(C)(C)C)c(C(C)C)c1.CN(C)C(=NC(C)(C)C)N(C)C.c1ccc(-c2cnoc2)cc1",
+  "product": "COc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 47.2768797,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH3745",
+  "reactant": "FC(F)(F)c1ccc(Br)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P([C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)[C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN(C)C(=NC(C)(C)C)N(C)C.c1ccc(CN(Cc2ccccc2)c2ccno2)cc1",
+  "product": "Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1",
+  "true_yield": 26.32369704,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH2633",
+  "reactant": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P(C(C)(C)C)C(C)(C)C)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN1CCCN2CCCN=C12.c1ccc(-c2ccon2)cc1",
+  "product": "Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1",
+  "true_yield": 23.89038147,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH1879",
+  "reactant": "CCc1ccc(Br)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P([C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)[C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN(C)C(=NC(C)(C)C)N(C)C.Cc1ccon1",
+  "product": "CCc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 72.1822742,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH0585",
+  "reactant": "COc1ccc(Br)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C(C)(C)C)C(C)(C)C)c(C(C)C)c1.CN(C)C(=NC(C)(C)C)N(C)C.c1ccc2oncc2c1",
+  "product": "COc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 13.25145725,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH1084",
+  "reactant": "Clc1ccccn1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C(C)(C)C)C(C)(C)C)c(C(C)C)c1.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.CCOC(=O)c1cnoc1C",
+  "product": "Cc1ccc(Nc2ccccn2)cc1",
+  "true_yield": 21.68221926,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH3947",
+  "reactant": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C(C)(C)C)C(C)(C)C)c(C(C)C)c1.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.COC(=O)c1cc(-c2cccs2)on1",
+  "product": "Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1",
+  "true_yield": 15.75654156,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH1010",
+  "reactant": "COc1ccc(I)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P(C(C)(C)C)C(C)(C)C)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN(C)C(=NC(C)(C)C)N(C)C.CCOC(=O)c1ccon1",
+  "product": "COc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 34.24307349,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH3051",
+  "reactant": "Ic1ccccn1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C(C)(C)C)C(C)(C)C)c(C(C)C)c1.CN(C)C(=NC(C)(C)C)N(C)C.c1ccc(CN(Cc2ccccc2)c2ccno2)cc1",
+  "product": "Cc1ccc(Nc2ccccn2)cc1",
+  "true_yield": 60.13886073,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH2299",
+  "reactant": "FC(F)(F)c1ccc(I)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C2CCCCC2)C2CCCCC2)c(C(C)C)c1.CN(C)C(=NC(C)(C)C)N(C)C.Cc1ccno1",
+  "product": "Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1",
+  "true_yield": 34.38141407,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH2207",
+  "reactant": "CCc1ccc(Cl)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C2CCCCC2)C2CCCCC2)c(C(C)C)c1.CN1CCCN2CCCN=C12.c1ccc(CN(Cc2ccccc2)c2ccno2)cc1",
+  "product": "CCc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 0.0,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH1076",
+  "reactant": "COc1ccc(I)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P([C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)[C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN1CCCN2CCCN=C12.c1ccc2oncc2c1",
+  "product": "COc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 41.68551837,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH3059",
+  "reactant": "Ic1cccnc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C(C)(C)C)C(C)(C)C)c(C(C)C)c1.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.Cc1ccno1",
+  "product": "Cc1ccc(Nc2cccnc2)cc1",
+  "true_yield": 23.04134387,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH2394",
+  "reactant": "COc1ccc(I)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P(C(C)(C)C)C(C)(C)C)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN1CCCN2CCCN=C12.CCOC(=O)c1cnoc1C",
+  "product": "COc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 29.42310745,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH1754",
+  "reactant": "COc1ccc(I)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C(C)(C)C)C(C)(C)C)c(C(C)C)c1.CN(C)C(=NC(C)(C)C)N(C)C.COC(=O)c1cc(-c2ccco2)on1",
+  "product": "COc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 31.57364304,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH3677",
+  "reactant": "Ic1ccccn1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C2CCCCC2)C2CCCCC2)c(C(C)C)c1.CN1CCCN2CCCN=C12.c1ccc2oncc2c1",
+  "product": "Cc1ccc(Nc2ccccn2)cc1",
+  "true_yield": 27.31009438,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH2390",
+  "reactant": "COc1ccc(Br)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P([C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)[C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.CCOC(=O)c1ccon1",
+  "product": "COc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 0.0,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH1635",
+  "reactant": "Clc1cccnc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P(C(C)(C)C)C(C)(C)C)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.c1ccc(-c2ccon2)cc1",
+  "product": "Cc1ccc(Nc2cccnc2)cc1",
+  "true_yield": 6.160292213,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH1482",
+  "reactant": "Ic1ccccn1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P(C(C)(C)C)C(C)(C)C)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.c1ccc(CN(Cc2ccccc2)c2ccon2)cc1",
+  "product": "Cc1ccc(Nc2ccccn2)cc1",
+  "true_yield": 79.30639259,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH0898",
+  "reactant": "Clc1ccccn1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P([C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)[C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN(C)C(=NC(C)(C)C)N(C)C.Fc1cccc(F)c1-c1ccno1",
+  "product": "Cc1ccc(Nc2ccccn2)cc1",
+  "true_yield": 20.28381752,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH0566",
+  "reactant": "FC(F)(F)c1ccc(I)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P(C(C)(C)C)C(C)(C)C)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN(C)C(=NC(C)(C)C)N(C)C.CCOC(=O)c1cc(OC)no1",
+  "product": "Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1",
+  "true_yield": 37.62624076,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH2087",
+  "reactant": "CCc1ccc(I)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P([C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)[C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.c1ccc2nocc2c1",
+  "product": "CCc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 7.957289224,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH2021",
+  "reactant": "FC(F)(F)c1ccc(I)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P(C(C)(C)C)C(C)(C)C)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.COC(=O)c1ccno1",
+  "product": "Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1",
+  "true_yield": 10.75855339,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH0372",
+  "reactant": "CCc1ccc(I)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C(C)(C)C)C(C)(C)C)c(C(C)C)c1.CN(C)C(=NC(C)(C)C)N(C)C.c1ccc(-c2cnoc2)cc1",
+  "product": "CCc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 77.78682066,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH3095",
+  "reactant": "Clc1ccccn1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P(C(C)(C)C)C(C)(C)C)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN(C)C(=NC(C)(C)C)N(C)C.COC(=O)c1cc(-c2cccs2)on1",
+  "product": "Cc1ccc(Nc2ccccn2)cc1",
+  "true_yield": 58.01064055,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH0192",
+  "reactant": "COc1ccc(Cl)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C2CCCCC2)C2CCCCC2)c(C(C)C)c1.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.CCOC(=O)c1cc(C)on1",
+  "product": "COc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 0.948128865,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH3527",
+  "reactant": "COc1ccc(Cl)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P([C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)[C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.c1ccc(CN(Cc2ccccc2)c2ccno2)cc1",
+  "product": "COc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 0.979807222,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH0449",
+  "reactant": "CCc1ccc(Br)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P([C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)[C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN(C)C(=NC(C)(C)C)N(C)C.c1ccc2nocc2c1",
+  "product": "CCc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 4.677881799,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH0626",
+  "reactant": "Brc1cccnc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P(C(C)(C)C)C(C)(C)C)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN(C)C(=NC(C)(C)C)N(C)C.COC(=O)c1ccno1",
+  "product": "Cc1ccc(Nc2cccnc2)cc1",
+  "true_yield": 26.20309393,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH2570",
+  "reactant": "COc1ccc(Cl)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P(C(C)(C)C)C(C)(C)C)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN(C)C(=NC(C)(C)C)N(C)C.CCOC(=O)c1ccon1",
+  "product": "COc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 0.438548426,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH0655",
+  "reactant": "CCc1ccc(I)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P(C(C)(C)C)C(C)(C)C)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN(C)C(=NC(C)(C)C)N(C)C.COC(=O)c1cc(-c2ccco2)on1",
+  "product": "CCc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 61.65083258,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH3244",
+  "reactant": "Clc1ccccn1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C2CCCCC2)C2CCCCC2)c(C(C)C)c1.CN(C)C(=NC(C)(C)C)N(C)C.c1ccc2oncc2c1",
+  "product": "Cc1ccc(Nc2ccccn2)cc1",
+  "true_yield": 6.819997972,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH2787",
+  "reactant": "CCc1ccc(Br)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C2CCCCC2)C2CCCCC2)c(C(C)C)c1.CN1CCCN2CCCN=C12.Cc1cc(C)on1",
+  "product": "CCc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 36.58244249,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH1729",
+  "reactant": "CCc1ccc(Br)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C2CCCCC2)C2CCCCC2)c(C(C)C)c1.CN1CCCN2CCCN=C12.CCOC(=O)c1cc(C)on1",
+  "product": "CCc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 39.80435813,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH2442",
+  "reactant": "COc1ccc(Br)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P(C(C)(C)C)C(C)(C)C)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.CCOC(=O)c1cc(C)no1",
+  "product": "COc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 40.45135336,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH0260",
+  "reactant": "CCc1ccc(Cl)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C(C)(C)C)C(C)(C)C)c(C(C)C)c1.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.Fc1cccc(F)c1-c1ccno1",
+  "product": "CCc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 7.108204477,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH1576",
+  "reactant": "Ic1cccnc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P(C(C)(C)C)C(C)(C)C)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.Fc1cccc(F)c1-c1ccno1",
+  "product": "Cc1ccc(Nc2cccnc2)cc1",
+  "true_yield": 19.90695412,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH1563",
+  "reactant": "FC(F)(F)c1ccc(I)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C2CCCCC2)C2CCCCC2)c(C(C)C)c1.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.COC(=O)c1ccno1",
+  "product": "Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1",
+  "true_yield": 8.674987339,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH2440",
+  "reactant": "COc1ccc(Cl)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C(C)(C)C)C(C)(C)C)c(C(C)C)c1.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.c1ccc(-c2cnoc2)cc1",
+  "product": "COc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 2.060581853,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH1917",
+  "reactant": "COc1ccc(Cl)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P([C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)[C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN(C)C(=NC(C)(C)C)N(C)C.c1ccc(-c2ccon2)cc1",
+  "product": "COc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 0.85894734,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH2167",
+  "reactant": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C2CCCCC2)C2CCCCC2)c(C(C)C)c1.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.Fc1cccc(F)c1-c1ccno1",
+  "product": "Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1",
+  "true_yield": 13.9614152,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH1029",
+  "reactant": "Brc1cccnc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C(C)(C)C)C(C)(C)C)c(C(C)C)c1.CN(C)C(=NC(C)(C)C)N(C)C.c1ccc(-c2ccno2)cc1",
+  "product": "Cc1ccc(Nc2cccnc2)cc1",
+  "true_yield": 83.87445444,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH2266",
+  "reactant": "Clc1cccnc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P(C(C)(C)C)C(C)(C)C)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN1CCCN2CCCN=C12.Cc1ccon1",
+  "product": "Cc1ccc(Nc2cccnc2)cc1",
+  "true_yield": 14.59032311,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH3525",
+  "reactant": "Clc1cccnc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C2CCCCC2)C2CCCCC2)c(C(C)C)c1.CN(C)C(=NC(C)(C)C)N(C)C.c1ccc2nocc2c1",
+  "product": "Cc1ccc(Nc2cccnc2)cc1",
+  "true_yield": 0.0,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH0047",
+  "reactant": "Ic1cccnc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P([C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)[C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN1CCCN2CCCN=C12.Cc1cc(C)on1",
+  "product": "Cc1ccc(Nc2cccnc2)cc1",
+  "true_yield": 92.12702212,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH2786",
+  "reactant": "FC(F)(F)c1ccc(I)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C(C)(C)C)C(C)(C)C)c(C(C)C)c1.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.Cc1cc(-n2cccc2)no1",
+  "product": "Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1",
+  "true_yield": 36.80129147,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH2952",
+  "reactant": "Ic1ccccn1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P([C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)[C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN(C)C(=NC(C)(C)C)N(C)C.CCOC(=O)c1cc(C)on1",
+  "product": "Cc1ccc(Nc2ccccn2)cc1",
+  "true_yield": 68.60611463,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH0469",
+  "reactant": "COc1ccc(Br)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P([C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)[C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN1CCCN2CCCN=C12.Fc1cccc(F)c1-c1ccno1",
+  "product": "COc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 26.95590806,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH2792",
+  "reactant": "FC(F)(F)c1ccc(Br)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P(C(C)(C)C)C(C)(C)C)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN1CCCN2CCCN=C12.c1ccc(-c2ccon2)cc1",
+  "product": "Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1",
+  "true_yield": 46.79588748,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH3624",
+  "reactant": "Clc1ccccn1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C2CCCCC2)C2CCCCC2)c(C(C)C)c1.CN(C)C(=NC(C)(C)C)N(C)C.CCOC(=O)c1ccon1",
+  "product": "Cc1ccc(Nc2ccccn2)cc1",
+  "true_yield": 26.14998957,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH2199",
+  "reactant": "FC(F)(F)c1ccc(Br)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P(C(C)(C)C)C(C)(C)C)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.Cc1ccno1",
+  "product": "Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1",
+  "true_yield": 1.983204496,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH3075",
+  "reactant": "Clc1ccccn1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P([C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)[C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN(C)C(=NC(C)(C)C)N(C)C.c1ccc(-c2cnoc2)cc1",
+  "product": "Cc1ccc(Nc2ccccn2)cc1",
+  "true_yield": 17.3168226,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH1092",
+  "reactant": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C(C)(C)C)C(C)(C)C)c(C(C)C)c1.CN(C)C(=NC(C)(C)C)N(C)C.Cc1cc(C)on1",
+  "product": "Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1",
+  "true_yield": 26.29043032,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH3148",
+  "reactant": "CCc1ccc(Cl)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C2CCCCC2)C2CCCCC2)c(C(C)C)c1.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.CCOC(=O)c1cnoc1",
+  "product": "CCc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 0.0,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH2625",
+  "reactant": "Ic1ccccn1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C(C)(C)C)C(C)(C)C)c(C(C)C)c1.CN(C)C(=NC(C)(C)C)N(C)C.CCOC(=O)c1cc(C)on1",
+  "product": "Cc1ccc(Nc2ccccn2)cc1",
+  "true_yield": 86.21979782,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH3910",
+  "reactant": "Clc1cccnc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P([C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)[C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN1CCCN2CCCN=C12.Cc1cc(-c2ccccc2)on1",
+  "product": "Cc1ccc(Nc2cccnc2)cc1",
+  "true_yield": 4.936303419,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH3953",
+  "reactant": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P([C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)[C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.c1ccc(CN(Cc2ccccc2)c2ccno2)cc1",
+  "product": "Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1",
+  "true_yield": 15.5615648,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH1202",
+  "reactant": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P(C(C)(C)C)C(C)(C)C)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN1CCCN2CCCN=C12.Cc1ccno1",
+  "product": "Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1",
+  "true_yield": 4.68080841,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH1780",
+  "reactant": "Brc1cccnc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C2CCCCC2)C2CCCCC2)c(C(C)C)c1.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.Cc1ccno1",
+  "product": "Cc1ccc(Nc2cccnc2)cc1",
+  "true_yield": 10.26328927,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH0647",
+  "reactant": "FC(F)(F)c1ccc(I)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C(C)(C)C)C(C)(C)C)c(C(C)C)c1.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.CCOC(=O)c1cnoc1C",
+  "product": "Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1",
+  "true_yield": 15.87410565,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH1858",
+  "reactant": "FC(F)(F)c1ccc(Br)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P(C(C)(C)C)C(C)(C)C)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.c1ccc2oncc2c1",
+  "product": "Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1",
+  "true_yield": 30.61272696,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH0013",
+  "reactant": "CCc1ccc(Cl)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P(C(C)(C)C)C(C)(C)C)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN1CCCN2CCCN=C12.Cc1cc(-c2ccccc2)on1",
+  "product": "CCc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 4.961974313,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH2957",
+  "reactant": "Brc1ccccn1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C(C)(C)C)C(C)(C)C)c(C(C)C)c1.CN1CCCN2CCCN=C12.Cc1cc(-c2ccccc2)on1",
+  "product": "Cc1ccc(Nc2ccccn2)cc1",
+  "true_yield": 84.42429873,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH3587",
+  "reactant": "CCc1ccc(Br)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P(C(C)(C)C)C(C)(C)C)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN1CCCN2CCCN=C12.c1ccc2nocc2c1",
+  "product": "CCc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 16.32124134,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH2947",
+  "reactant": "Brc1ccccn1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C(C)(C)C)C(C)(C)C)c(C(C)C)c1.CN1CCCN2CCCN=C12.c1ccc2oncc2c1",
+  "product": "Cc1ccc(Nc2ccccn2)cc1",
+  "true_yield": 83.68183531,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH1078",
+  "reactant": "FC(F)(F)c1ccc(I)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P(C(C)(C)C)C(C)(C)C)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN(C)C(=NC(C)(C)C)N(C)C.CCOC(=O)c1cc(C)no1",
+  "product": "Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1",
+  "true_yield": 45.87563784,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH2050",
+  "reactant": "Clc1ccccn1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C2CCCCC2)C2CCCCC2)c(C(C)C)c1.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.Fc1cccc(F)c1-c1ccno1",
+  "product": "Cc1ccc(Nc2ccccn2)cc1",
+  "true_yield": 12.25099464,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH3120",
+  "reactant": "Clc1cccnc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P([C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)[C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN1CCCN2CCCN=C12.CCOC(=O)c1cc(C)no1",
+  "product": "Cc1ccc(Nc2cccnc2)cc1",
+  "true_yield": 2.310618854,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH0731",
+  "reactant": "COc1ccc(Cl)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C(C)(C)C)C(C)(C)C)c(C(C)C)c1.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.CCOC(=O)c1cnoc1C",
+  "product": "COc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 1.879419954,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH2079",
+  "reactant": "COc1ccc(I)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C2CCCCC2)C2CCCCC2)c(C(C)C)c1.CN1CCCN2CCCN=C12.c1ccc(-c2cnoc2)cc1",
+  "product": "COc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 7.774794319,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH3738",
+  "reactant": "CCc1ccc(Br)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P([C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)[C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN(C)C(=NC(C)(C)C)N(C)C.CCOC(=O)c1cc(C)no1",
+  "product": "CCc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 39.83155733,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH0435",
+  "reactant": "FC(F)(F)c1ccc(Br)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P([C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)[C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.c1ccc2nocc2c1",
+  "product": "Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1",
+  "true_yield": 5.105134806,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH3565",
+  "reactant": "FC(F)(F)c1ccc(I)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P([C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)[C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN(C)C(=NC(C)(C)C)N(C)C.c1ccc(-c2ccon2)cc1",
+  "product": "Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1",
+  "true_yield": 48.00212967,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH2561",
+  "reactant": "Brc1cccnc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C2CCCCC2)C2CCCCC2)c(C(C)C)c1.CN1CCCN2CCCN=C12.Cc1cc(C)on1",
+  "product": "Cc1ccc(Nc2cccnc2)cc1",
+  "true_yield": 30.61273502,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH1222",
+  "reactant": "CCc1ccc(Cl)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P(C(C)(C)C)C(C)(C)C)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN1CCCN2CCCN=C12.CCOC(=O)c1cnoc1C",
+  "product": "CCc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 7.689322987,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH3447",
+  "reactant": "Ic1ccccn1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C2CCCCC2)C2CCCCC2)c(C(C)C)c1.CN1CCCN2CCCN=C12.CCOC(=O)c1cnoc1",
+  "product": "Cc1ccc(Nc2ccccn2)cc1",
+  "true_yield": 13.49999802,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH2617",
+  "reactant": "Clc1ccccn1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C(C)(C)C)C(C)(C)C)c(C(C)C)c1.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.CCOC(=O)c1ccon1",
+  "product": "Cc1ccc(Nc2ccccn2)cc1",
+  "true_yield": 3.510094374,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH3739",
+  "reactant": "CCc1ccc(I)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P(C(C)(C)C)C(C)(C)C)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN(C)C(=NC(C)(C)C)N(C)C.c1ccc(CN(Cc2ccccc2)c2ccno2)cc1",
+  "product": "CCc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 62.9440737,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH2494",
+  "reactant": "Brc1cccnc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P([C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)[C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN1CCCN2CCCN=C12.c1ccc(-c2cnoc2)cc1",
+  "product": "Cc1ccc(Nc2cccnc2)cc1",
+  "true_yield": 68.89095082,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH3928",
+  "reactant": "Ic1ccccn1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P(C(C)(C)C)C(C)(C)C)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN1CCCN2CCCN=C12.Cc1ccon1",
+  "product": "Cc1ccc(Nc2ccccn2)cc1",
+  "true_yield": 98.84920594,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH3780",
+  "reactant": "CCc1ccc(Cl)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C(C)(C)C)C(C)(C)C)c(C(C)C)c1.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.Cc1cc(C)on1",
+  "product": "CCc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 13.82100293,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH1531",
+  "reactant": "COc1ccc(I)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P(C(C)(C)C)C(C)(C)C)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.COC(=O)c1ccno1",
+  "product": "COc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 12.42396719,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH3123",
+  "reactant": "CCc1ccc(Br)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C2CCCCC2)C2CCCCC2)c(C(C)C)c1.CN(C)C(=NC(C)(C)C)N(C)C.CCOC(=O)c1cnoc1C",
+  "product": "CCc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 3.339136515,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH0661",
+  "reactant": "Clc1ccccn1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P([C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)[C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN(C)C(=NC(C)(C)C)N(C)C.c1ccc(CN(Cc2ccccc2)c2ccno2)cc1",
+  "product": "Cc1ccc(Nc2ccccn2)cc1",
+  "true_yield": 20.49711258,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH2209",
+  "reactant": "FC(F)(F)c1ccc(Br)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P([C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)[C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.COC(=O)c1cc(-c2ccco2)on1",
+  "product": "Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1",
+  "true_yield": 16.04849725,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH3189",
+  "reactant": "CCc1ccc(I)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C2CCCCC2)C2CCCCC2)c(C(C)C)c1.CN1CCCN2CCCN=C12.Fc1cccc(F)c1-c1ccno1",
+  "product": "CCc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 20.36311527,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH2172",
+  "reactant": "FC(F)(F)c1ccc(I)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C(C)(C)C)C(C)(C)C)c(C(C)C)c1.CN(C)C(=NC(C)(C)C)N(C)C.c1ccc2oncc2c1",
+  "product": "Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1",
+  "true_yield": 31.83731475,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH0002",
+  "reactant": "CCc1ccc(I)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C2CCCCC2)C2CCCCC2)c(C(C)C)c1.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.COC(=O)c1ccno1",
+  "product": "CCc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 10.22354965,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH2453",
+  "reactant": "COc1ccc(Cl)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P([C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)[C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN1CCCN2CCCN=C12.COC(=O)c1cc(-c2ccco2)on1",
+  "product": "COc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 0.0,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH1327",
+  "reactant": "Brc1ccccn1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C2CCCCC2)C2CCCCC2)c(C(C)C)c1.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.Cc1ccon1",
+  "product": "Cc1ccc(Nc2ccccn2)cc1",
+  "true_yield": 17.56349703,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH2001",
+  "reactant": "CCc1ccc(I)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P([C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)[C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN1CCCN2CCCN=C12.CCOC(=O)c1cc(C)no1",
+  "product": "CCc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 85.89473594,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH0079",
+  "reactant": "COc1ccc(Cl)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P([C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)[C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN(C)C(=NC(C)(C)C)N(C)C.c1ccc(-c2cnoc2)cc1",
+  "product": "COc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 0.0,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH0458",
+  "reactant": "CCc1ccc(I)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P([C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)[C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN(C)C(=NC(C)(C)C)N(C)C.c1ccc(-c2cnoc2)cc1",
+  "product": "CCc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 67.48065191,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH1486",
+  "reactant": "Ic1cccnc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P(C(C)(C)C)C(C)(C)C)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN1CCCN2CCCN=C12.c1ccc(CN(Cc2ccccc2)c2ccno2)cc1",
+  "product": "Cc1ccc(Nc2cccnc2)cc1",
+  "true_yield": 81.55614964,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH3599",
+  "reactant": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P(C(C)(C)C)C(C)(C)C)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN1CCCN2CCCN=C12.CCOC(=O)c1cc(C)on1",
+  "product": "Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1",
+  "true_yield": 23.09132333,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH3406",
+  "reactant": "FC(F)(F)c1ccc(I)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C2CCCCC2)C2CCCCC2)c(C(C)C)c1.CN(C)C(=NC(C)(C)C)N(C)C.c1ccc(-c2ccon2)cc1",
+  "product": "Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1",
+  "true_yield": 34.68866542,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH3304",
+  "reactant": "Brc1cccnc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P(C(C)(C)C)C(C)(C)C)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN1CCCN2CCCN=C12.c1ccc(CN(Cc2ccccc2)c2ccno2)cc1",
+  "product": "Cc1ccc(Nc2cccnc2)cc1",
+  "true_yield": 47.68791361,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH1259",
+  "reactant": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P(C(C)(C)C)C(C)(C)C)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN1CCCN2CCCN=C12.Cc1ccon1",
+  "product": "Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1",
+  "true_yield": 18.21528105,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH0980",
+  "reactant": "COc1ccc(Br)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C(C)(C)C)C(C)(C)C)c(C(C)C)c1.CN(C)C(=NC(C)(C)C)N(C)C.c1ccc2nocc2c1",
+  "product": "COc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 6.77799041,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH0237",
+  "reactant": "COc1ccc(Br)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C(C)(C)C)C(C)(C)C)c(C(C)C)c1.CN(C)C(=NC(C)(C)C)N(C)C.COC(=O)c1cc(-c2cccs2)on1",
+  "product": "COc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 37.13655068,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH0986",
+  "reactant": "FC(F)(F)c1ccc(Br)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P(C(C)(C)C)C(C)(C)C)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.CCOC(=O)c1cc(C)no1",
+  "product": "Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1",
+  "true_yield": 28.35051675,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH3596",
+  "reactant": "FC(F)(F)c1ccc(Br)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P([C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)[C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.c1ccc(CN(Cc2ccccc2)c2ccno2)cc1",
+  "product": "Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1",
+  "true_yield": 24.35604753,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH3816",
+  "reactant": "CCc1ccc(Br)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C(C)(C)C)C(C)(C)C)c(C(C)C)c1.CN(C)C(=NC(C)(C)C)N(C)C.CCOC(=O)c1cnoc1C",
+  "product": "CCc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 14.43583555,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH3887",
+  "reactant": "COc1ccc(Br)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C2CCCCC2)C2CCCCC2)c(C(C)C)c1.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.Cc1cc(C)on1",
+  "product": "COc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 39.67142934,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH0350",
+  "reactant": "Ic1cccnc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C2CCCCC2)C2CCCCC2)c(C(C)C)c1.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.CCOC(=O)c1cc(OC)no1",
+  "product": "Cc1ccc(Nc2cccnc2)cc1",
+  "true_yield": 52.2237426,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH2997",
+  "reactant": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C(C)(C)C)C(C)(C)C)c(C(C)C)c1.CN1CCCN2CCCN=C12.Fc1cccc(F)c1-c1ccno1",
+  "product": "Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1",
+  "true_yield": 17.84178388,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH1990",
+  "reactant": "CCc1ccc(Cl)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C(C)(C)C)C(C)(C)C)c(C(C)C)c1.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.c1ccc(CN(Cc2ccccc2)c2ccno2)cc1",
+  "product": "CCc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 6.581266653,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH3342",
+  "reactant": "Ic1ccccn1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P(C(C)(C)C)C(C)(C)C)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.COC(=O)c1cc(-c2ccco2)on1",
+  "product": "Cc1ccc(Nc2ccccn2)cc1",
+  "true_yield": 77.54678733,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH0283",
+  "reactant": "CCc1ccc(Br)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C(C)(C)C)C(C)(C)C)c(C(C)C)c1.CN1CCCN2CCCN=C12.COC(=O)c1cc(-c2cccs2)on1",
+  "product": "CCc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 69.58481273,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH3115",
+  "reactant": "FC(F)(F)c1ccc(I)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C(C)(C)C)C(C)(C)C)c(C(C)C)c1.CN1CCCN2CCCN=C12.CCOC(=O)c1cc(C)on1",
+  "product": "Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1",
+  "true_yield": 49.58296909,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH2181",
+  "reactant": "CCc1ccc(Br)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P([C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)[C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN1CCCN2CCCN=C12.c1ccc(CN(Cc2ccccc2)c2ccno2)cc1",
+  "product": "CCc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 34.47263315,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH3136",
+  "reactant": "COc1ccc(I)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P([C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)[C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.Fc1cccc(F)c1-c1ccno1",
+  "product": "COc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 16.26779165,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH0515",
+  "reactant": "Ic1ccccn1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C(C)(C)C)C(C)(C)C)c(C(C)C)c1.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.CCOC(=O)c1cnoc1",
+  "product": "Cc1ccc(Nc2ccccn2)cc1",
+  "true_yield": 10.03634536,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH0525",
+  "reactant": "CCc1ccc(Br)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C2CCCCC2)C2CCCCC2)c(C(C)C)c1.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.c1ccc(CN(Cc2ccccc2)c2ccno2)cc1",
+  "product": "CCc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 14.02250347,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH2702",
+  "reactant": "CCc1ccc(Cl)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P(C(C)(C)C)C(C)(C)C)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN1CCCN2CCCN=C12.COC(=O)c1cc(-c2ccco2)on1",
+  "product": "CCc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 4.390150349,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH1946",
+  "reactant": "Clc1ccccn1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C(C)(C)C)C(C)(C)C)c(C(C)C)c1.CN(C)C(=NC(C)(C)C)N(C)C.CCOC(=O)c1cc(C)on1",
+  "product": "Cc1ccc(Nc2ccccn2)cc1",
+  "true_yield": 73.64322424,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH2251",
+  "reactant": "CCc1ccc(Br)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P(C(C)(C)C)C(C)(C)C)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN1CCCN2CCCN=C12.CCOC(=O)c1cc(C)no1",
+  "product": "CCc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 72.38342011,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH0676",
+  "reactant": "COc1ccc(Cl)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P(C(C)(C)C)C(C)(C)C)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.Cc1cc(C)on1",
+  "product": "COc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 0.0,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH1085",
+  "reactant": "CCc1ccc(Cl)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C(C)(C)C)C(C)(C)C)c(C(C)C)c1.CN1CCCN2CCCN=C12.c1ccc(-c2cnoc2)cc1",
+  "product": "CCc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 16.2490011,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH2161",
+  "reactant": "COc1ccc(Br)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C(C)(C)C)C(C)(C)C)c(C(C)C)c1.CN1CCCN2CCCN=C12.COC(=O)c1cc(-c2cccs2)on1",
+  "product": "COc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 49.01650319,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH3573",
+  "reactant": "CCc1ccc(I)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C(C)(C)C)C(C)(C)C)c(C(C)C)c1.CN(C)C(=NC(C)(C)C)N(C)C.c1ccc(-c2ccon2)cc1",
+  "product": "CCc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 80.13587028,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH2484",
+  "reactant": "Brc1cccnc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P([C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)[C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.CCOC(=O)c1cnoc1",
+  "product": "Cc1ccc(Nc2cccnc2)cc1",
+  "true_yield": 2.42482932,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH1733",
+  "reactant": "Ic1cccnc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C2CCCCC2)C2CCCCC2)c(C(C)C)c1.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.CCOC(=O)c1cnoc1C",
+  "product": "Cc1ccc(Nc2cccnc2)cc1",
+  "true_yield": 11.59336493,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH0867",
+  "reactant": "COc1ccc(Br)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C(C)(C)C)C(C)(C)C)c(C(C)C)c1.CN1CCCN2CCCN=C12.Cc1cc(-n2cccc2)no1",
+  "product": "COc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 49.69104828,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH2208",
+  "reactant": "FC(F)(F)c1ccc(I)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C(C)(C)C)C(C)(C)C)c(C(C)C)c1.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.Cc1ccno1",
+  "product": "Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1",
+  "true_yield": 11.85429164,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH3093",
+  "reactant": "Brc1ccccn1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P(C(C)(C)C)C(C)(C)C)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.COC(=O)c1ccno1",
+  "product": "Cc1ccc(Nc2ccccn2)cc1",
+  "true_yield": 19.93006899,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH2989",
+  "reactant": "FC(F)(F)c1ccc(I)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C2CCCCC2)C2CCCCC2)c(C(C)C)c1.CN1CCCN2CCCN=C12.COC(=O)c1ccno1",
+  "product": "Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1",
+  "true_yield": 18.90594075,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH2825",
+  "reactant": "Brc1ccccn1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C2CCCCC2)C2CCCCC2)c(C(C)C)c1.CN(C)C(=NC(C)(C)C)N(C)C.Cc1ccno1",
+  "product": "Cc1ccc(Nc2ccccn2)cc1",
+  "true_yield": 37.83294904,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH0823",
+  "reactant": "Brc1cccnc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C(C)(C)C)C(C)(C)C)c(C(C)C)c1.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.CCOC(=O)c1cc(C)on1",
+  "product": "Cc1ccc(Nc2cccnc2)cc1",
+  "true_yield": 68.55764886,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH2920",
+  "reactant": "Clc1cccnc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C(C)(C)C)C(C)(C)C)c(C(C)C)c1.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.c1ccc(-c2cnoc2)cc1",
+  "product": "Cc1ccc(Nc2cccnc2)cc1",
+  "true_yield": 68.76495224,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH1276",
+  "reactant": "Ic1ccccn1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C2CCCCC2)C2CCCCC2)c(C(C)C)c1.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.CCOC(=O)c1cnoc1",
+  "product": "Cc1ccc(Nc2ccccn2)cc1",
+  "true_yield": 0.0,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH1634",
+  "reactant": "CCc1ccc(I)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C(C)(C)C)C(C)(C)C)c(C(C)C)c1.CN(C)C(=NC(C)(C)C)N(C)C.CCOC(=O)c1cnoc1",
+  "product": "CCc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 6.363967977,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH2751",
+  "reactant": "FC(F)(F)c1ccc(Br)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C(C)(C)C)C(C)(C)C)c(C(C)C)c1.CN1CCCN2CCCN=C12.Cc1cc(-n2cccc2)no1",
+  "product": "Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1",
+  "true_yield": 39.20587876,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH3926",
+  "reactant": "FC(F)(F)c1ccc(Br)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C2CCCCC2)C2CCCCC2)c(C(C)C)c1.CN1CCCN2CCCN=C12.Cc1cc(-c2ccccc2)on1",
+  "product": "Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1",
+  "true_yield": 22.12521071,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH1529",
+  "reactant": "FC(F)(F)c1ccc(Br)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C(C)(C)C)C(C)(C)C)c(C(C)C)c1.CN1CCCN2CCCN=C12.CCOC(=O)c1cc(C)no1",
+  "product": "Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1",
+  "true_yield": 53.59986981,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH1794",
+  "reactant": "CCc1ccc(Br)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C2CCCCC2)C2CCCCC2)c(C(C)C)c1.CN1CCCN2CCCN=C12.CCOC(=O)c1cnoc1C",
+  "product": "CCc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 19.26994536,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH2119",
+  "reactant": "Clc1ccccn1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P(C(C)(C)C)C(C)(C)C)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN(C)C(=NC(C)(C)C)N(C)C.Cc1cc(-c2ccccc2)on1",
+  "product": "Cc1ccc(Nc2ccccn2)cc1",
+  "true_yield": 56.33395035,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH1849",
+  "reactant": "COc1ccc(Br)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C2CCCCC2)C2CCCCC2)c(C(C)C)c1.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.c1ccc(-c2ccon2)cc1",
+  "product": "COc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 11.1309805,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH0495",
+  "reactant": "Ic1cccnc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P([C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)[C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.c1ccc(-c2cnoc2)cc1",
+  "product": "Cc1ccc(Nc2cccnc2)cc1",
+  "true_yield": 68.57486471,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH1015",
+  "reactant": "FC(F)(F)c1ccc(Br)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P([C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)[C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN(C)C(=NC(C)(C)C)N(C)C.c1ccc(-c2cnoc2)cc1",
+  "product": "Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1",
+  "true_yield": 19.84794125,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH0920",
+  "reactant": "COc1ccc(I)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P([C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)[C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.c1ccc2oncc2c1",
+  "product": "COc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 28.28230111,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH0262",
+  "reactant": "FC(F)(F)c1ccc(I)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C(C)(C)C)C(C)(C)C)c(C(C)C)c1.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.Cc1cc(C)on1",
+  "product": "Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1",
+  "true_yield": 39.51659226,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH1384",
+  "reactant": "COc1ccc(Cl)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P([C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)[C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.Cc1cc(C)on1",
+  "product": "COc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 0.0,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH0086",
+  "reactant": "CCc1ccc(Br)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P([C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)[C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN(C)C(=NC(C)(C)C)N(C)C.c1ccc(-c2ccon2)cc1",
+  "product": "CCc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 73.85492194,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH2409",
+  "reactant": "COc1ccc(Cl)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P([C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)[C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN(C)C(=NC(C)(C)C)N(C)C.CCOC(=O)c1cnoc1",
+  "product": "COc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 0.0,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH2268",
+  "reactant": "Brc1ccccn1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C(C)(C)C)C(C)(C)C)c(C(C)C)c1.CN(C)C(=NC(C)(C)C)N(C)C.c1ccc2oncc2c1",
+  "product": "Cc1ccc(Nc2ccccn2)cc1",
+  "true_yield": 50.50908656,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH0942",
+  "reactant": "COc1ccc(I)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P([C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)[C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN1CCCN2CCCN=C12.Cc1ccno1",
+  "product": "COc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 50.10463357,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH2410",
+  "reactant": "Ic1ccccn1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C2CCCCC2)C2CCCCC2)c(C(C)C)c1.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.c1ccc(-c2ccno2)cc1",
+  "product": "Cc1ccc(Nc2ccccn2)cc1",
+  "true_yield": 19.59428889,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH3922",
+  "reactant": "Brc1cccnc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P(C(C)(C)C)C(C)(C)C)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN1CCCN2CCCN=C12.c1ccc(-c2cnoc2)cc1",
+  "product": "Cc1ccc(Nc2cccnc2)cc1",
+  "true_yield": 80.02767877,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH0029",
+  "reactant": "Ic1cccnc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C2CCCCC2)C2CCCCC2)c(C(C)C)c1.CN(C)C(=NC(C)(C)C)N(C)C.CCOC(=O)c1cc(OC)no1",
+  "product": "Cc1ccc(Nc2cccnc2)cc1",
+  "true_yield": 27.22195897,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH0290",
+  "reactant": "COc1ccc(Cl)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C2CCCCC2)C2CCCCC2)c(C(C)C)c1.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.COC(=O)c1cc(-c2ccco2)on1",
+  "product": "COc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 0.0,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH2899",
+  "reactant": "CCc1ccc(Cl)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C2CCCCC2)C2CCCCC2)c(C(C)C)c1.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.c1ccc2oncc2c1",
+  "product": "CCc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 8.822068949,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH2584",
+  "reactant": "CCc1ccc(Br)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C(C)(C)C)C(C)(C)C)c(C(C)C)c1.CN1CCCN2CCCN=C12.COC(=O)c1cc(-c2ccco2)on1",
+  "product": "CCc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 70.19925962,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH0241",
+  "reactant": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C2CCCCC2)C2CCCCC2)c(C(C)C)c1.CN1CCCN2CCCN=C12.Cc1cc(-n2cccc2)no1",
+  "product": "Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1",
+  "true_yield": 19.39344332,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH0937",
+  "reactant": "Brc1ccccn1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C2CCCCC2)C2CCCCC2)c(C(C)C)c1.CN1CCCN2CCCN=C12.c1ccc(CN(Cc2ccccc2)c2ccno2)cc1",
+  "product": "Cc1ccc(Nc2ccccn2)cc1",
+  "true_yield": 23.14100825,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH0276",
+  "reactant": "COc1ccc(Br)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C2CCCCC2)C2CCCCC2)c(C(C)C)c1.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.c1ccc(-c2ccno2)cc1",
+  "product": "COc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 6.119058475,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH0128",
+  "reactant": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P([C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)[C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.Cc1cc(C)on1",
+  "product": "Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1",
+  "true_yield": 1.831351486,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH3521",
+  "reactant": "CCc1ccc(Cl)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P(C(C)(C)C)C(C)(C)C)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.c1ccc(CN(Cc2ccccc2)c2ccno2)cc1",
+  "product": "CCc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 13.95905877,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH1353",
+  "reactant": "Clc1cccnc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C2CCCCC2)C2CCCCC2)c(C(C)C)c1.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.c1ccc2nocc2c1",
+  "product": "Cc1ccc(Nc2cccnc2)cc1",
+  "true_yield": 3.23775549,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH3658",
+  "reactant": "FC(F)(F)c1ccc(I)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P(C(C)(C)C)C(C)(C)C)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN1CCCN2CCCN=C12.Cc1ccno1",
+  "product": "Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1",
+  "true_yield": 43.56818344,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH2105",
+  "reactant": "Brc1ccccn1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P(C(C)(C)C)C(C)(C)C)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN1CCCN2CCCN=C12.c1ccc(-c2ccno2)cc1",
+  "product": "Cc1ccc(Nc2ccccn2)cc1",
+  "true_yield": 85.4419715,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH0974",
+  "reactant": "FC(F)(F)c1ccc(Br)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P(C(C)(C)C)C(C)(C)C)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.COC(=O)c1cc(-c2ccco2)on1",
+  "product": "Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1",
+  "true_yield": 27.00233561,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH1140",
+  "reactant": "CCc1ccc(I)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C2CCCCC2)C2CCCCC2)c(C(C)C)c1.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.c1ccc(CN(Cc2ccccc2)c2ccno2)cc1",
+  "product": "CCc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 13.30215474,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH2740",
+  "reactant": "Clc1ccccn1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C2CCCCC2)C2CCCCC2)c(C(C)C)c1.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.Cc1cc(-c2ccccc2)on1",
+  "product": "Cc1ccc(Nc2ccccn2)cc1",
+  "true_yield": 20.97581455,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH1988",
+  "reactant": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C2CCCCC2)C2CCCCC2)c(C(C)C)c1.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.c1ccc2oncc2c1",
+  "product": "Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1",
+  "true_yield": 16.76617673,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH0877",
+  "reactant": "CCc1ccc(Cl)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P([C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)[C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.CCOC(=O)c1cnoc1C",
+  "product": "CCc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 1.582170389,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH3684",
+  "reactant": "COc1ccc(I)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P([C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)[C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN1CCCN2CCCN=C12.CCOC(=O)c1cc(OC)no1",
+  "product": "COc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 49.75811265,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH0541",
+  "reactant": "Ic1ccccn1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P([C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)[C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.Cc1ccno1",
+  "product": "Cc1ccc(Nc2ccccn2)cc1",
+  "true_yield": 27.05720868,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH2962",
+  "reactant": "CCc1ccc(Br)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P([C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)[C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.Cc1cc(-n2cccc2)no1",
+  "product": "CCc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 67.14890203,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH3614",
+  "reactant": "Brc1ccccn1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P([C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)[C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.COC(=O)c1cc(-c2cccs2)on1",
+  "product": "Cc1ccc(Nc2ccccn2)cc1",
+  "true_yield": 66.42814295,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH2338",
+  "reactant": "CCc1ccc(I)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C(C)(C)C)C(C)(C)C)c(C(C)C)c1.CN(C)C(=NC(C)(C)C)N(C)C.c1ccc(CN(Cc2ccccc2)c2ccon2)cc1",
+  "product": "CCc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 59.81582481,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH2360",
+  "reactant": "Ic1cccnc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C2CCCCC2)C2CCCCC2)c(C(C)C)c1.CN1CCCN2CCCN=C12.COC(=O)c1ccno1",
+  "product": "Cc1ccc(Nc2cccnc2)cc1",
+  "true_yield": 12.53742021,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH1936",
+  "reactant": "Ic1cccnc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P([C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)[C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN(C)C(=NC(C)(C)C)N(C)C.c1ccc(-c2cnoc2)cc1",
+  "product": "Cc1ccc(Nc2cccnc2)cc1",
+  "true_yield": 58.943816,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH0995",
+  "reactant": "Ic1ccccn1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C(C)(C)C)C(C)(C)C)c(C(C)C)c1.CN1CCCN2CCCN=C12.c1ccc(-c2cnoc2)cc1",
+  "product": "Cc1ccc(Nc2ccccn2)cc1",
+  "true_yield": 99.99999,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH3213",
+  "reactant": "CCc1ccc(I)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C(C)(C)C)C(C)(C)C)c(C(C)C)c1.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.COC(=O)c1cc(-c2ccco2)on1",
+  "product": "CCc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 66.67600965,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH1937",
+  "reactant": "COc1ccc(Cl)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C(C)(C)C)C(C)(C)C)c(C(C)C)c1.CN1CCCN2CCCN=C12.CCOC(=O)c1cnoc1C",
+  "product": "COc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 2.863405084,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH3307",
+  "reactant": "Ic1ccccn1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C2CCCCC2)C2CCCCC2)c(C(C)C)c1.CN(C)C(=NC(C)(C)C)N(C)C.CCOC(=O)c1cnoc1C",
+  "product": "Cc1ccc(Nc2ccccn2)cc1",
+  "true_yield": 21.49059564,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH1667",
+  "reactant": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C(C)(C)C)C(C)(C)C)c(C(C)C)c1.CN1CCCN2CCCN=C12.c1ccc2nocc2c1",
+  "product": "Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1",
+  "true_yield": 0.419612341,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH0779",
+  "reactant": "CCc1ccc(I)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P([C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)[C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.c1ccc(-c2cnoc2)cc1",
+  "product": "CCc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 26.3918508,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH0386",
+  "reactant": "COc1ccc(I)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C2CCCCC2)C2CCCCC2)c(C(C)C)c1.CN(C)C(=NC(C)(C)C)N(C)C.c1ccc(-c2ccon2)cc1",
+  "product": "COc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 28.37187434,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH0397",
+  "reactant": "Clc1cccnc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C2CCCCC2)C2CCCCC2)c(C(C)C)c1.CN1CCCN2CCCN=C12.Cc1cc(-n2cccc2)no1",
+  "product": "Cc1ccc(Nc2cccnc2)cc1",
+  "true_yield": 7.71156711,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH2699",
+  "reactant": "FC(F)(F)c1ccc(Br)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P([C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)[C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN1CCCN2CCCN=C12.c1ccc(-c2cnoc2)cc1",
+  "product": "Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1",
+  "true_yield": 33.22033214,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH1765",
+  "reactant": "FC(F)(F)c1ccc(Br)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C2CCCCC2)C2CCCCC2)c(C(C)C)c1.CN1CCCN2CCCN=C12.COC(=O)c1cc(-c2ccco2)on1",
+  "product": "Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1",
+  "true_yield": 19.02499104,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH1451",
+  "reactant": "FC(F)(F)c1ccc(Br)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P([C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)[C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.Cc1cc(-n2cccc2)no1",
+  "product": "Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1",
+  "true_yield": 19.11941212,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH1734",
+  "reactant": "Brc1cccnc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P([C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)[C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN1CCCN2CCCN=C12.c1ccc(CN(Cc2ccccc2)c2ccon2)cc1",
+  "product": "Cc1ccc(Nc2cccnc2)cc1",
+  "true_yield": 80.0652435,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH1683",
+  "reactant": "FC(F)(F)c1ccc(I)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C2CCCCC2)C2CCCCC2)c(C(C)C)c1.CN(C)C(=NC(C)(C)C)N(C)C.CCOC(=O)c1cc(C)no1",
+  "product": "Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1",
+  "true_yield": 41.2456065,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH1912",
+  "reactant": "Brc1cccnc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P(C(C)(C)C)C(C)(C)C)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN1CCCN2CCCN=C12.CCOC(=O)c1cc(C)no1",
+  "product": "Cc1ccc(Nc2cccnc2)cc1",
+  "true_yield": 89.32288292,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH3538",
+  "reactant": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P([C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)[C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN1CCCN2CCCN=C12.CCOC(=O)c1cc(C)no1",
+  "product": "Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1",
+  "true_yield": 2.510510682,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH3843",
+  "reactant": "Brc1cccnc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C2CCCCC2)C2CCCCC2)c(C(C)C)c1.CN(C)C(=NC(C)(C)C)N(C)C.Cc1ccon1",
+  "product": "Cc1ccc(Nc2cccnc2)cc1",
+  "true_yield": 42.70687587,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH0221",
+  "reactant": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P([C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)[C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN(C)C(=NC(C)(C)C)N(C)C.CCOC(=O)c1cc(C)no1",
+  "product": "Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1",
+  "true_yield": 2.256359852,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH2758",
+  "reactant": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C(C)(C)C)C(C)(C)C)c(C(C)C)c1.CN(C)C(=NC(C)(C)C)N(C)C.c1ccc(CN(Cc2ccccc2)c2ccon2)cc1",
+  "product": "Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1",
+  "true_yield": 33.27025402,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH2676",
+  "reactant": "CCc1ccc(I)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P([C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)[C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.Cc1cc(-n2cccc2)no1",
+  "product": "CCc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 68.20094264,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH2646",
+  "reactant": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P(C(C)(C)C)C(C)(C)C)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN1CCCN2CCCN=C12.Cc1cc(-c2ccccc2)on1",
+  "product": "Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1",
+  "true_yield": 11.32681683,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH0403",
+  "reactant": "COc1ccc(I)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C2CCCCC2)C2CCCCC2)c(C(C)C)c1.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.CCOC(=O)c1ccon1",
+  "product": "COc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 0.0,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH0248",
+  "reactant": "COc1ccc(Cl)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P(C(C)(C)C)C(C)(C)C)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN(C)C(=NC(C)(C)C)N(C)C.Cc1ccon1",
+  "product": "COc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 0.0,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH1649",
+  "reactant": "COc1ccc(Br)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C2CCCCC2)C2CCCCC2)c(C(C)C)c1.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.Cc1ccon1",
+  "product": "COc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 28.77482765,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH2982",
+  "reactant": "CCc1ccc(I)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P(C(C)(C)C)C(C)(C)C)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.c1ccc2oncc2c1",
+  "product": "CCc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 59.29246641,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH1389",
+  "reactant": "Brc1ccccn1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C(C)(C)C)C(C)(C)C)c(C(C)C)c1.CN(C)C(=NC(C)(C)C)N(C)C.c1ccc(CN(Cc2ccccc2)c2ccno2)cc1",
+  "product": "Cc1ccc(Nc2ccccn2)cc1",
+  "true_yield": 51.21151631,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH3279",
+  "reactant": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P([C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)[C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN(C)C(=NC(C)(C)C)N(C)C.Cc1cc(-n2cccc2)no1",
+  "product": "Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1",
+  "true_yield": 17.43734901,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH3880",
+  "reactant": "Brc1ccccn1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P([C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)[C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN1CCCN2CCCN=C12.c1ccc2nocc2c1",
+  "product": "Cc1ccc(Nc2ccccn2)cc1",
+  "true_yield": 36.35900481,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH0447",
+  "reactant": "COc1ccc(I)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C(C)(C)C)C(C)(C)C)c(C(C)C)c1.CN1CCCN2CCCN=C12.COC(=O)c1ccno1",
+  "product": "COc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 42.55967392,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH1018",
+  "reactant": "Ic1ccccn1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C2CCCCC2)C2CCCCC2)c(C(C)C)c1.CN(C)C(=NC(C)(C)C)N(C)C.CCOC(=O)c1cc(OC)no1",
+  "product": "Cc1ccc(Nc2ccccn2)cc1",
+  "true_yield": 42.79858664,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH0784",
+  "reactant": "Brc1ccccn1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P(C(C)(C)C)C(C)(C)C)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN1CCCN2CCCN=C12.c1ccc(CN(Cc2ccccc2)c2ccno2)cc1",
+  "product": "Cc1ccc(Nc2ccccn2)cc1",
+  "true_yield": 73.49750543,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH3630",
+  "reactant": "Brc1ccccn1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P(C(C)(C)C)C(C)(C)C)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN1CCCN2CCCN=C12.CCOC(=O)c1cc(C)no1",
+  "product": "Cc1ccc(Nc2ccccn2)cc1",
+  "true_yield": 96.59121826,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH3891",
+  "reactant": "CCc1ccc(Br)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C2CCCCC2)C2CCCCC2)c(C(C)C)c1.CN(C)C(=NC(C)(C)C)N(C)C.CCOC(=O)c1ccon1",
+  "product": "CCc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 34.68012306,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH1837",
+  "reactant": "CCc1ccc(Cl)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C2CCCCC2)C2CCCCC2)c(C(C)C)c1.CN(C)C(=NC(C)(C)C)N(C)C.Cc1ccno1",
+  "product": "CCc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 3.045865819,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH0574",
+  "reactant": "COc1ccc(I)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P([C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)[C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.c1ccc(CN(Cc2ccccc2)c2ccon2)cc1",
+  "product": "COc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 66.01585424,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH3938",
+  "reactant": "Clc1ccccn1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C(C)(C)C)C(C)(C)C)c(C(C)C)c1.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.c1ccc(-c2cnoc2)cc1",
+  "product": "Cc1ccc(Nc2ccccn2)cc1",
+  "true_yield": 31.29909936,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH0751",
+  "reactant": "Clc1ccccn1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P(C(C)(C)C)C(C)(C)C)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN(C)C(=NC(C)(C)C)N(C)C.c1ccc(CN(Cc2ccccc2)c2ccno2)cc1",
+  "product": "Cc1ccc(Nc2ccccn2)cc1",
+  "true_yield": 29.74076309,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH3646",
+  "reactant": "CCc1ccc(I)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P([C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)[C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN(C)C(=NC(C)(C)C)N(C)C.Cc1cc(-c2ccccc2)on1",
+  "product": "CCc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 63.72449893,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH1894",
+  "reactant": "COc1ccc(I)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C2CCCCC2)C2CCCCC2)c(C(C)C)c1.CN(C)C(=NC(C)(C)C)N(C)C.Fc1cccc(F)c1-c1ccno1",
+  "product": "COc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 4.296191189,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH1023",
+  "reactant": "Clc1ccccn1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P(C(C)(C)C)C(C)(C)C)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.Fc1cccc(F)c1-c1ccno1",
+  "product": "Cc1ccc(Nc2ccccn2)cc1",
+  "true_yield": 24.72320112,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH3581",
+  "reactant": "COc1ccc(Br)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P(C(C)(C)C)C(C)(C)C)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN(C)C(=NC(C)(C)C)N(C)C.c1ccc(CN(Cc2ccccc2)c2ccno2)cc1",
+  "product": "COc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 21.09483753,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH0308",
+  "reactant": "FC(F)(F)c1ccc(I)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P([C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)[C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN(C)C(=NC(C)(C)C)N(C)C.CCOC(=O)c1cc(C)on1",
+  "product": "Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1",
+  "true_yield": 43.87448476,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH1815",
+  "reactant": "COc1ccc(I)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P(C(C)(C)C)C(C)(C)C)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN(C)C(=NC(C)(C)C)N(C)C.Cc1cc(-c2ccccc2)on1",
+  "product": "COc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 40.08752213,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH3309",
+  "reactant": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C2CCCCC2)C2CCCCC2)c(C(C)C)c1.CN(C)C(=NC(C)(C)C)N(C)C.c1ccc(-c2cnoc2)cc1",
+  "product": "Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1",
+  "true_yield": 14.26895253,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH3528",
+  "reactant": "COc1ccc(Cl)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P([C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)[C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.CCOC(=O)c1cc(OC)no1",
+  "product": "COc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 0.706381042,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH3506",
+  "reactant": "FC(F)(F)c1ccc(Br)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P(C(C)(C)C)C(C)(C)C)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN(C)C(=NC(C)(C)C)N(C)C.CCOC(=O)c1cc(OC)no1",
+  "product": "Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1",
+  "true_yield": 35.33279168,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH2254",
+  "reactant": "Clc1ccccn1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P(C(C)(C)C)C(C)(C)C)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN(C)C(=NC(C)(C)C)N(C)C.COC(=O)c1ccno1",
+  "product": "Cc1ccc(Nc2ccccn2)cc1",
+  "true_yield": 13.57914578,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH0401",
+  "reactant": "FC(F)(F)c1ccc(I)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C(C)(C)C)C(C)(C)C)c(C(C)C)c1.CN(C)C(=NC(C)(C)C)N(C)C.c1ccc(CN(Cc2ccccc2)c2ccno2)cc1",
+  "product": "Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1",
+  "true_yield": 34.91039433,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH0207",
+  "reactant": "COc1ccc(Cl)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C2CCCCC2)C2CCCCC2)c(C(C)C)c1.CN(C)C(=NC(C)(C)C)N(C)C.Cc1cc(C)on1",
+  "product": "COc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 0.542497492,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH2671",
+  "reactant": "Clc1ccccn1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P([C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)[C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN1CCCN2CCCN=C12.c1ccc(-c2ccon2)cc1",
+  "product": "Cc1ccc(Nc2ccccn2)cc1",
+  "true_yield": 89.88953077,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH2214",
+  "reactant": "Ic1ccccn1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C2CCCCC2)C2CCCCC2)c(C(C)C)c1.CN(C)C(=NC(C)(C)C)N(C)C.COC(=O)c1ccno1",
+  "product": "Cc1ccc(Nc2ccccn2)cc1",
+  "true_yield": 29.2582978,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH3424",
+  "reactant": "COc1ccc(Cl)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P([C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)[C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN1CCCN2CCCN=C12.CCOC(=O)c1cc(C)no1",
+  "product": "COc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 0.0,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH0060",
+  "reactant": "COc1ccc(Br)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P(C(C)(C)C)C(C)(C)C)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.Cc1cc(C)on1",
+  "product": "COc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 47.81434881,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH0382",
+  "reactant": "COc1ccc(Cl)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C2CCCCC2)C2CCCCC2)c(C(C)C)c1.CN(C)C(=NC(C)(C)C)N(C)C.Cc1cc(-n2cccc2)no1",
+  "product": "COc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 2.069142775,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH3086",
+  "reactant": "COc1ccc(Br)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P(C(C)(C)C)C(C)(C)C)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN(C)C(=NC(C)(C)C)N(C)C.Cc1cc(C)on1",
+  "product": "COc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 38.49679424,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH3476",
+  "reactant": "Ic1ccccn1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C2CCCCC2)C2CCCCC2)c(C(C)C)c1.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.CCOC(=O)c1cc(OC)no1",
+  "product": "Cc1ccc(Nc2ccccn2)cc1",
+  "true_yield": 47.85301388,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH0968",
+  "reactant": "CCc1ccc(Cl)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P(C(C)(C)C)C(C)(C)C)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN1CCCN2CCCN=C12.Cc1ccno1",
+  "product": "CCc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 5.688672061,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH0681",
+  "reactant": "COc1ccc(I)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P([C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)[C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.Cc1ccno1",
+  "product": "COc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 11.24955158,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH1664",
+  "reactant": "Ic1cccnc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C(C)(C)C)C(C)(C)C)c(C(C)C)c1.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.CCOC(=O)c1cc(C)on1",
+  "product": "Cc1ccc(Nc2cccnc2)cc1",
+  "true_yield": 69.0890435,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH1989",
+  "reactant": "FC(F)(F)c1ccc(Br)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P(C(C)(C)C)C(C)(C)C)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN1CCCN2CCCN=C12.CCOC(=O)c1cc(C)on1",
+  "product": "Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1",
+  "true_yield": 47.555818,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH1971",
+  "reactant": "CCc1ccc(I)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P(C(C)(C)C)C(C)(C)C)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN1CCCN2CCCN=C12.c1ccc(-c2ccno2)cc1",
+  "product": "CCc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 77.02732986,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH0875",
+  "reactant": "Clc1ccccn1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P(C(C)(C)C)C(C)(C)C)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN(C)C(=NC(C)(C)C)N(C)C.c1ccc(-c2cnoc2)cc1",
+  "product": "Cc1ccc(Nc2ccccn2)cc1",
+  "true_yield": 32.19059222,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH3541",
+  "reactant": "COc1ccc(Cl)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P([C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)[C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.c1ccc2nocc2c1",
+  "product": "COc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 0.0,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH1642",
+  "reactant": "FC(F)(F)c1ccc(Br)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P([C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)[C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN(C)C(=NC(C)(C)C)N(C)C.Cc1cc(-c2ccccc2)on1",
+  "product": "Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1",
+  "true_yield": 33.60174029,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH0240",
+  "reactant": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C2CCCCC2)C2CCCCC2)c(C(C)C)c1.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.c1ccc(-c2ccon2)cc1",
+  "product": "Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1",
+  "true_yield": 2.968869757,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH0674",
+  "reactant": "Brc1cccnc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C2CCCCC2)C2CCCCC2)c(C(C)C)c1.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.COC(=O)c1cc(-c2cccs2)on1",
+  "product": "Cc1ccc(Nc2cccnc2)cc1",
+  "true_yield": 13.63572226,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH1552",
+  "reactant": "FC(F)(F)c1ccc(I)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C(C)(C)C)C(C)(C)C)c(C(C)C)c1.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.c1ccc(CN(Cc2ccccc2)c2ccno2)cc1",
+  "product": "Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1",
+  "true_yield": 11.56918225,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH0008",
+  "reactant": "CCc1ccc(Br)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P([C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)[C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.CCOC(=O)c1ccon1",
+  "product": "CCc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 1.023181291,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH1599",
+  "reactant": "CCc1ccc(Cl)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P(C(C)(C)C)C(C)(C)C)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN1CCCN2CCCN=C12.CCOC(=O)c1cc(C)no1",
+  "product": "CCc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 0.0,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH1086",
+  "reactant": "Brc1cccnc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P(C(C)(C)C)C(C)(C)C)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN1CCCN2CCCN=C12.c1ccc2nocc2c1",
+  "product": "Cc1ccc(Nc2cccnc2)cc1",
+  "true_yield": 12.90161423,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH3211",
+  "reactant": "FC(F)(F)c1ccc(Br)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C(C)(C)C)C(C)(C)C)c(C(C)C)c1.CN(C)C(=NC(C)(C)C)N(C)C.CCOC(=O)c1ccon1",
+  "product": "Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1",
+  "true_yield": 35.9238924,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH3215",
+  "reactant": "Ic1cccnc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P([C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)[C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN(C)C(=NC(C)(C)C)N(C)C.c1ccc(-c2ccon2)cc1",
+  "product": "Cc1ccc(Nc2cccnc2)cc1",
+  "true_yield": 84.5566149,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH1863",
+  "reactant": "COc1ccc(Br)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P([C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)[C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN(C)C(=NC(C)(C)C)N(C)C.COC(=O)c1cc(-c2ccco2)on1",
+  "product": "COc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 20.89901676,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH1168",
+  "reactant": "FC(F)(F)c1ccc(Br)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P([C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)[C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.CCOC(=O)c1cnoc1C",
+  "product": "Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1",
+  "true_yield": 9.576264128,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH1732",
+  "reactant": "Brc1cccnc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P([C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)[C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN(C)C(=NC(C)(C)C)N(C)C.CCOC(=O)c1ccon1",
+  "product": "Cc1ccc(Nc2cccnc2)cc1",
+  "true_yield": 55.59012858,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH2853",
+  "reactant": "COc1ccc(I)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C2CCCCC2)C2CCCCC2)c(C(C)C)c1.CN1CCCN2CCCN=C12.c1ccc(-c2ccon2)cc1",
+  "product": "COc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 19.44976087,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH2992",
+  "reactant": "Ic1cccnc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C2CCCCC2)C2CCCCC2)c(C(C)C)c1.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.CCOC(=O)c1cc(C)on1",
+  "product": "Cc1ccc(Nc2cccnc2)cc1",
+  "true_yield": 30.87112941,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH3208",
+  "reactant": "Clc1cccnc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C2CCCCC2)C2CCCCC2)c(C(C)C)c1.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.CCOC(=O)c1cnoc1",
+  "product": "Cc1ccc(Nc2cccnc2)cc1",
+  "true_yield": 0.0,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH2276",
+  "reactant": "Ic1ccccn1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P(C(C)(C)C)C(C)(C)C)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN(C)C(=NC(C)(C)C)N(C)C.c1ccc(CN(Cc2ccccc2)c2ccno2)cc1",
+  "product": "Cc1ccc(Nc2ccccn2)cc1",
+  "true_yield": 64.15465798,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH2711",
+  "reactant": "CCc1ccc(I)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.COc1ccc(OC)c(P(C(C)(C)C)C(C)(C)C)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.c1ccc(-c2ccon2)cc1",
+  "product": "CCc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 73.4448659,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH2942",
+  "reactant": "CCc1ccc(Br)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C(C)(C)C)C(C)(C)C)c(C(C)C)c1.CN(C)C(=NC(C)(C)C)N(C)C.c1ccc(CN(Cc2ccccc2)c2ccon2)cc1",
+  "product": "CCc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 57.19204969,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ },
+ {
+  "id": "BH1993",
+  "reactant": "COc1ccc(Cl)cc1.Cc1ccc(N)cc1",
+  "reagent": "O=S(=O)(O[Pd]1c2ccccc2-c2ccccc2N~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C(C)(C)C)C(C)(C)C)c(C(C)C)c1.CN1CCCN2CCCN=C12.CCOC(=O)c1cnoc1",
+  "product": "COc1ccc(Nc2ccc(C)cc2)cc1",
+  "true_yield": 2.720923971,
+  "note": "Dreher-Doyle Buchwald-Hartwig HTE"
+ }
+]

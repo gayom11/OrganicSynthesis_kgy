@@ -1,0 +1,11 @@
+$ <PYTHON_ENV:core>\python.exe <PROJECT_ROOT>\skill\synthesis-report\scripts\run_ds_analysis.py --ds-root C:/Program Files/BIOVIA/Discovery Studio 2025 --qc-dir results\reproducibility_validation\acetaminophen\quantum_chemistry --work-dir <ORGSYN_DATA>\ds_work --out-dir results\reproducibility_validation\acetaminophen\structure_visualization --script <PROJECT_ROOT>\skill\synthesis-report\scripts\ds_analyze.pl
+
+--- stdout ---
+대상 분자 3종: M01, M02, M03
+Discovery Studio 스크립트 실행 중...
+Discovery Studio 분석 완료: 3종
+  M01  상태 opened   원자 8 결합 7 표면적 76.00 A^2
+  M02  상태 opened   원자 15 결합 15 표면적 121.76 A^2
+  M03  상태 opened   원자 20 결합 20 표면적 159.81 A^2
+
+--- stderr ---

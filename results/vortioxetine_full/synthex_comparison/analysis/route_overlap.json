@@ -1,0 +1,38 @@
+{
+  "generated_at": "2026-12-15T14:50:03Z",
+  "aizynth_route_count": 359,
+  "aizynth_unique_reaction_count": 356,
+  "synthex_route_count": 3,
+  "novelty_scope": "'기존 359개에서 찾지 못함' 은 이 프로젝트의 AiZynthFinder 계산 결과 대비 상대적 신규성이다. 문헌에 없다는 뜻이 아니고 신규 합성법이라는 뜻도 아니다 (§11).",
+  "routes": [
+    {
+      "synthex_route_id": "SX001",
+      "relation": "비교 불가",
+      "exact_route_match": [],
+      "matched": [],
+      "not_found_in_aizynth": []
+    },
+    {
+      "synthex_route_id": "SX002",
+      "relation": "일부 반응 일치",
+      "exact_route_match": [],
+      "matched": [
+        {
+          "reaction_smiles": "Cc1ccc(Sc2ccccc2Br)c(C)c1.C1CNCCN1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+          "aizynth_reaction_ids": [
+            "X009"
+          ],
+          "reaction_class": "C-N 결합 형성"
+        }
+      ],
+      "not_found_in_aizynth": []
+    },
+    {
+      "synthex_route_id": "SX003",
+      "relation": "비교 불가",
+      "exact_route_match": [],
+      "matched": [],
+      "not_found_in_aizynth": []
+    }
+  ]
+}

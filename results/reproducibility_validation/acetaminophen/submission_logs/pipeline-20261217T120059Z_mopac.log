@@ -1,0 +1,124 @@
+$ <PYTHON_ENV:core>\python.exe <PROJECT_ROOT>\skill\synthesis-report\scripts\run_phase7.py --out-dir results\reproducibility_validation\acetaminophen\quantum_chemistry --reaction-registry results\reproducibility_validation\acetaminophen\route_analysis\reaction_registry.json --bond-changes results\reproducibility_validation\acetaminophen\route_analysis\bond_change_analysis.json --reactions X009 X003 X020 X019 --target-molecule CC(=O)Nc1ccc(O)cc1
+
+--- stdout ---
+  water     success   ΔHf   -57.800 kcal/mol (실험  -57.80, 차이 +0.000)  gap 16.164 eV  dipole 2.129 D  통과
+  methane   success   ΔHf   -14.404 kcal/mol (실험  -17.80, 차이 +3.396)  gap 19.642 eV  dipole 0.000 D  통과
+  benzene   success   ΔHf    22.955 kcal/mol (실험   19.82, 차이 +3.135)  gap 10.060 eV  dipole 0.000 D  통과
+
+smoke test 3/3 통과
+반응 4개에서 분자 7종 선정
+  M01  CC(=O)O                              C2H4O2       reactant
+  M02  Nc1ccc(O)cc1                         C6H7NO       reactant
+  M03  CC(=O)Nc1ccc(O)cc1                   C8H9NO2      product
+  M04  COc1ccc(NC(C)=O)cc1                  C9H11NO2     reactant
+  M05  CC(=O)OC(C)=O                        C4H6O3       reactant
+  M06  Nc1ccc(O)cc1Br                       C6H6BrNO     reactant
+  M07  CC(=O)Nc1ccc(O)cc1Br                 C8H8BrNO2    product/reactant
+  M01                                      C2H4O2  원자 8  conformer 1/1  ok
+  M02                                      C6H7NO  원자 15  conformer 1/1  ok
+  M03                                      C8H9NO2  원자 20  conformer 1/2  ok
+  M04                                      C9H11NO2  원자 23  conformer 1/3  ok
+  M05                                      C4H6O3  원자 13  conformer 1/1  ok
+  M06                                      C6H6BrNO  원자 15  conformer 1/1  ok
+  M07                                      C8H8BrNO2  원자 20  conformer 1/3  ok
+
+분자 7종, conformer 7개 생성
+  M01_c1     success                   0.3초  SCF 와 geometry 가 모두 수렴하고 정상 종료했다 (기준 'GEOMETRY OPTIMISED USING EIGENVECTOR FOLLOWING (EF)', gradient norm 0.04592)
+  M02_c1     success                   0.4초  SCF 와 geometry 가 모두 수렴하고 정상 종료했다 (기준 'GEOMETRY OPTIMISED USING EIGENVECTOR FOLLOWING (EF)', gradient norm 0.02907)
+  M03_c1     success                   0.8초  SCF 와 geometry 가 모두 수렴하고 정상 종료했다 (기준 'GEOMETRY OPTIMISED USING EIGENVECTOR FOLLOWING (EF)', gradient norm 0.01717)
+  M04_c1     success                   1.1초  SCF 와 geometry 가 모두 수렴하고 정상 종료했다 (기준 'GEOMETRY OPTIMISED USING EIGENVECTOR FOLLOWING (EF)', gradient norm 0.02775)
+  M05_c1     success                   0.2초  SCF 와 geometry 가 모두 수렴하고 정상 종료했다 (기준 'GEOMETRY OPTIMISED USING EIGENVECTOR FOLLOWING (EF)', gradient norm 0.02111)
+  M06_c1     success                   0.5초  SCF 와 geometry 가 모두 수렴하고 정상 종료했다 (기준 'GEOMETRY OPTIMISED USING EIGENVECTOR FOLLOWING (EF)', gradient norm 0.03560)
+  M07_c1     success                   1.3초  SCF 와 geometry 가 모두 수렴하고 정상 종료했다 (기준 'GEOMETRY OPTIMISED USING EIGENVECTOR FOLLOWING (EF)', gradient norm 0.04567)
+
+계산 7건 중 성공 7건
+파싱 7건 / 검증 통과 7건
+판정: NO-GO
+  - MOPAC 버전을 확인하지 못했다
+  - 목표 분자의 PM7 계산이 성공하지 못했다
+대표 결과 0종 / 증거 3건 / 반응 자리 0건 / 엔탈피 0건
+
+[smoke test]
+
+[분자 선정]
+
+[3D 구조 생성]
+
+[MOPAC 계산]
+
+[결과 파싱]
+
+[이전 단계 연결]
+
+[통합 분석]
+  실패: 통합 분석 (종료 코드 1)
+
+[그림 생성]
+
+[구조 내보내기]
+  실패: 구조 내보내기 (종료 코드 1)
+
+[증거 묶음]
+
+일부 단계 실패  (총 18.2초)
+
+--- stderr ---
+Traceback (most recent call last):
+  File "<PROJECT_ROOT>\skill\synthesis-report\scripts\build_phase_links.py", line 124, in <module>
+    raise SystemExit(main(p.parse_args()))
+                     ^^^^^^^^^^^^^^^^^^^^
+  File "<PROJECT_ROOT>\skill\synthesis-report\scripts\build_phase_links.py", line 26, in main
+    lit = jload(a.literature_match) or {}
+          ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<PROJECT_ROOT>\skill\synthesis-report\scripts\build_phase_links.py", line 17, in jload
+    return json.loads(Path(p).read_text(encoding="utf-8"))
+                      ^^^^^^^
+  File "<PYTHON_ENV:core>\Lib\pathlib.py", line 871, in __new__
+    self = cls._from_parts(args)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "<PYTHON_ENV:core>\Lib\pathlib.py", line 509, in _from_parts
+    drv, root, parts = self._parse_args(args)
+                       ^^^^^^^^^^^^^^^^^^^^^^
+  File "<PYTHON_ENV:core>\Lib\pathlib.py", line 493, in _parse_args
+    a = os.fspath(a)
+        ^^^^^^^^^^^^
+TypeError: expected str, bytes or os.PathLike object, not NoneType
+Traceback (most recent call last):
+  File "<PROJECT_ROOT>\skill\synthesis-report\scripts\analyze_quantum_properties.py", line 435, in <module>
+    raise SystemExit(main(p.parse_args()))
+                     ^^^^^^^^^^^^^^^^^^^^
+  File "<PROJECT_ROOT>\skill\synthesis-report\scripts\analyze_quantum_properties.py", line 357, in main
+    idx_rows, site_rows, site_sum = reaction_sites(bc, registry, charges, sel, rids)
+                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<PROJECT_ROOT>\skill\synthesis-report\scripts\analyze_quantum_properties.py", line 178, in reaction_sites
+    "name": mol["name"], "canonical_smiles": can,
+            ~~~^^^^^^^^
+KeyError: 'name'
+Traceback (most recent call last):
+  File "<PROJECT_ROOT>\skill\synthesis-report\scripts\make_quantum_figures.py", line 334, in <module>
+    raise SystemExit(main(p.parse_args()))
+                     ^^^^^^^^^^^^^^^^^^^^
+  File "<PROJECT_ROOT>\skill\synthesis-report\scripts\make_quantum_figures.py", line 282, in main
+    sel = json.loads((adir / "selected_conformers.json").read_text(
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<PYTHON_ENV:core>\Lib\pathlib.py", line 1058, in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<PYTHON_ENV:core>\Lib\pathlib.py", line 1044, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'results\\reproducibility_validation\\acetaminophen\\quantum_chemistry\\analysis\\selected_conformers.json'
+Traceback (most recent call last):
+  File "<PROJECT_ROOT>\skill\synthesis-report\scripts\export_structures.py", line 224, in <module>
+    raise SystemExit(main(p.parse_args()))
+                     ^^^^^^^^^^^^^^^^^^^^
+  File "<PROJECT_ROOT>\skill\synthesis-report\scripts\export_structures.py", line 74, in main
+    sel = json.loads((adir / "selected_conformers.json").read_text(
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<PYTHON_ENV:core>\Lib\pathlib.py", line 1058, in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<PYTHON_ENV:core>\Lib\pathlib.py", line 1044, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'results\\reproducibility_validation\\acetaminophen\\quantum_chemistry\\analysis\\selected_conformers.json'

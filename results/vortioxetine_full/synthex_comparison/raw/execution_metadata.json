@@ -1,0 +1,50 @@
+{
+ "tool": "SynthEx",
+ "target_id": "vortioxetine",
+ "target_smiles": "Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+ "model": "gemini-3.7-flash",
+ "config": "configs/synthex.manuscript.yml",
+ "repo_commit": "e4ff392ef0e9bdd58799922444901d6e76e5e6fd",
+ "started_at": null,
+ "finished_at": null,
+ "duration_seconds": null,
+ "status": "inference_failed",
+ "exit_code": null,
+ "run_dir": "C:\\Users\\KKY\\AppData\\Local\\organic_synthesis_kgy\\repos\\synthex\\runs\\vortioxetine",
+ "reused_existing": true,
+ "adapter_used": false,
+ "command": null,
+ "failure": {
+  "stage": "reviewed_routes",
+  "state": "inference_failed",
+  "transient": true,
+  "retryable": true,
+  "message": "every item in stage 'reviewed_routes' failed; first failure was ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+  "completed_stages": [
+   "strategies",
+   "routes"
+  ],
+  "user_action": "제공자 쪽 일시적 용량 부족이다. --resume 으로 완료된 단계를 재사용하며 다시 시도한다.",
+  "report_can_continue": true,
+  "report_note": "SynthEx 없이 기존 AiZynthFinder 결과로 보고서 생성을 계속한다."
+ },
+ "completed_stages": [
+  "strategies",
+  "routes"
+ ],
+ "run_status": "failed",
+ "llm_usage": {
+  "calls": 3,
+  "input_tokens": 5769,
+  "cached_input_tokens": 0,
+  "output_tokens": 444,
+  "thought_tokens": 2466,
+  "total_tokens": 8679
+ },
+ "stage_durations_seconds": {
+  "strategies": 930.695705,
+  "routes": 1153.541483,
+  "reviewed_routes": 407.796551
+ },
+ "code_revision": "e4ff392ef0e9bdd58799922444901d6e76e5e6fd"
+}

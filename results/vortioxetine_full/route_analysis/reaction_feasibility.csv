@@ -1,0 +1,358 @@
+﻿reaction_id,reaction_smiles,reaction_class,named_reaction_top,feasibility_status,status_reason,high_severity_count,medium_severity_count,low_severity_count,review_aspects,structural_support_count,condition_prediction_linked,literature_verification_status
+X001,Cc1ccc(S)c(C)c1.Clc1ccccc1N1CCNCC1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1,C-S 결합 형성,Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합),requires_review,검토가 필요한 요인이 있다,0,1,2,촉매 피독 가능성;후속 반응과의 양립 가능성;이탈기 반응성,3,False,not_performed
+X002,Cc1ccc(S)c(C)c1.Fc1ccccc1N1CCNCC1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1,C-S 결합 형성,Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합),requires_review,검토가 필요한 요인이 있다,0,2,1,촉매 피독 가능성;후속 반응과의 양립 가능성;이탈기 적합성,3,False,not_performed
+X003,Cc1ccc(S)c(C)c1.Nc1ccccc1N1CCNCC1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1,C-S 결합 형성,다이아조늄 경유 싸이오에터화 (Sandmeyer 형),requires_review,검토가 필요한 중대한 요인이 있다,1,1,1,템플릿 선례 부족;후속 반응과의 양립 가능성;단계 수 과소 표시,2,False,not_performed
+X004,Brc1ccccc1N1CCNCC1.Cc1ccc(S)c(C)c1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1,C-S 결합 형성,Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합),requires_review,검토가 필요한 요인이 있다,0,1,1,촉매 피독 가능성;후속 반응과의 양립 가능성,3,False,not_performed
+X005,Cc1ccc(N)c(C)c1.Sc1ccccc1N1CCNCC1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1,C-S 결합 형성,다이아조늄 경유 싸이오에터화 (Sandmeyer 형),requires_review,검토가 필요한 중대한 요인이 있다,1,1,1,템플릿 선례 부족;후속 반응과의 양립 가능성;단계 수 과소 표시,2,True,not_performed
+X006,ClCCNCCCl.Nc1ccccc1S>>Sc1ccccc1N1CCNCC1,고리 형성 (C-N 2개),이중 N-알킬화에 의한 피페라진 고리 형성,requires_review,검토가 필요한 중대한 요인이 있다,1,0,1,후속 반응과의 양립 가능성;중간체 안정성 / 경쟁 반응,3,True,not_performed
+X007,C1CNCCN1.Sc1ccccc1Br>>Sc1ccccc1N1CCNCC1,C-N 결합 형성,Buchwald-Hartwig amination (Pd 촉매 C-N 교차결합),requires_review,검토가 필요한 중대한 요인이 있다,1,1,1,촉매 피독 가능성;위치선택성 / 과반응;후속 반응과의 양립 가능성,3,False,not_performed
+X008,C1CNCCN1.Fc1ccccc1S>>Sc1ccccc1N1CCNCC1,C-N 결합 형성,SNAr (친핵성 방향족 치환),requires_review,검토가 필요한 중대한 요인이 있다,2,0,1,위치선택성 / 과반응;후속 반응과의 양립 가능성;SNAr 활성화 부족,3,False,not_performed
+X009,C1CNCCN1.Cc1ccc(Sc2ccccc2Br)c(C)c1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1,C-N 결합 형성,Buchwald-Hartwig amination (Pd 촉매 C-N 교차결합),requires_review,검토가 필요한 중대한 요인이 있다,1,1,1,촉매 피독 가능성;위치선택성 / 과반응;후속 반응과의 양립 가능성,3,False,not_performed
+X010,Cc1ccc(I)c(C)c1.Sc1ccccc1Br>>Cc1ccc(Sc2ccccc2Br)c(C)c1,C-S 결합 형성,Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합),requires_review,검토가 필요한 요인이 있다,0,1,0,촉매 피독 가능성,3,False,not_performed
+X011,Cc1ccc(S)c(C)c1.Nc1ccccc1Br>>Cc1ccc(Sc2ccccc2Br)c(C)c1,C-S 결합 형성,다이아조늄 경유 싸이오에터화 (Sandmeyer 형),requires_review,검토가 필요한 중대한 요인이 있다,1,1,0,템플릿 선례 부족;단계 수 과소 표시,2,False,not_performed
+X012,Cc1ccc(Br)c(C)c1.Sc1ccccc1Br>>Cc1ccc(Sc2ccccc2Br)c(C)c1,C-S 결합 형성,Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합),requires_review,검토가 필요한 요인이 있다,0,1,0,촉매 피독 가능성,3,False,not_performed
+X013,Cc1ccc(S)c(C)c1.Fc1ccccc1Br>>Cc1ccc(Sc2ccccc2Br)c(C)c1,C-S 결합 형성,Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합),requires_review,검토가 필요한 요인이 있다,0,2,0,촉매 피독 가능성;이탈기 적합성,3,False,not_performed
+X014,Cc1ccc(S)c(C)c1.Clc1ccccc1Br>>Cc1ccc(Sc2ccccc2Br)c(C)c1,C-S 결합 형성,Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합),requires_review,검토가 필요한 요인이 있다,0,1,1,촉매 피독 가능성;이탈기 반응성,3,False,not_performed
+X015,Cc1ccc(N)c(C)c1.Sc1ccccc1Br>>Cc1ccc(Sc2ccccc2Br)c(C)c1,C-S 결합 형성,다이아조늄 경유 싸이오에터화 (Sandmeyer 형),requires_review,검토가 필요한 중대한 요인이 있다,1,1,0,템플릿 선례 부족;단계 수 과소 표시,2,False,not_performed
+X016,Brc1ccccc1Br.Cc1ccc(S)c(C)c1>>Cc1ccc(Sc2ccccc2Br)c(C)c1,C-S 결합 형성,Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합),requires_review,검토가 필요한 요인이 있다,0,1,0,촉매 피독 가능성,3,False,not_performed
+X017,Cc1ccc(F)c(C)c1.Sc1ccccc1Br>>Cc1ccc(Sc2ccccc2Br)c(C)c1,C-S 결합 형성,Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합),requires_review,검토가 필요한 요인이 있다,0,2,0,촉매 피독 가능성;이탈기 적합성,3,False,not_performed
+X018,Cc1ccc(Cl)c(C)c1.Sc1ccccc1Br>>Cc1ccc(Sc2ccccc2Br)c(C)c1,C-S 결합 형성,Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합),requires_review,검토가 필요한 요인이 있다,0,1,1,촉매 피독 가능성;이탈기 반응성,3,False,not_performed
+X019,Cc1ccc(Sc2ccccc2N)c(C)c1.ClCCNCCCl>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1,고리 형성 (C-N 2개),이중 N-알킬화에 의한 피페라진 고리 형성,requires_review,검토가 필요한 중대한 요인이 있다,1,0,1,후속 반응과의 양립 가능성;중간체 안정성 / 경쟁 반응,3,False,not_performed
+X020,Cc1ccc(S)c(C)c1.Nc1ccccc1I>>Cc1ccc(Sc2ccccc2N)c(C)c1,C-S 결합 형성,Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합),requires_review,검토가 필요한 요인이 있다,0,1,0,촉매 피독 가능성,3,False,not_performed
+X021,Cc1ccc(S)c(C)c1.Nc1ccccc1Cl>>Cc1ccc(Sc2ccccc2N)c(C)c1,C-S 결합 형성,Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합),requires_review,검토가 필요한 요인이 있다,0,1,1,촉매 피독 가능성;이탈기 반응성,3,False,not_performed
+X022,Cc1ccc(S)c(C)c1.Nc1ccccc1F>>Cc1ccc(Sc2ccccc2N)c(C)c1,C-S 결합 형성,Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합),requires_review,검토가 필요한 요인이 있다,0,2,0,촉매 피독 가능성;이탈기 적합성,3,False,not_performed
+X023,Cc1ccc(Br)c(C)c1.Nc1ccccc1S>>Cc1ccc(Sc2ccccc2N)c(C)c1,C-S 결합 형성,Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합),requires_review,검토가 필요한 요인이 있다,0,1,0,촉매 피독 가능성,3,False,not_performed
+X024,Cc1ccc(N)c(C)c1.Nc1ccccc1S>>Cc1ccc(Sc2ccccc2N)c(C)c1,C-S 결합 형성,다이아조늄 경유 싸이오에터화 (Sandmeyer 형),requires_review,검토가 필요한 중대한 요인이 있다,1,1,0,템플릿 선례 부족;단계 수 과소 표시,2,False,not_performed
+X025,Cc1ccc(I)c(C)c1.Nc1ccccc1S>>Cc1ccc(Sc2ccccc2N)c(C)c1,C-S 결합 형성,Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합),requires_review,검토가 필요한 요인이 있다,0,1,0,촉매 피독 가능성,3,False,not_performed
+X026,Cc1ccc(Cl)c(C)c1.Nc1ccccc1S>>Cc1ccc(Sc2ccccc2N)c(C)c1,C-S 결합 형성,Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합),requires_review,검토가 필요한 요인이 있다,0,1,1,촉매 피독 가능성;이탈기 반응성,3,False,not_performed
+X027,Cc1ccc(F)c(C)c1.Nc1ccccc1S>>Cc1ccc(Sc2ccccc2N)c(C)c1,C-S 결합 형성,Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합),requires_review,검토가 필요한 요인이 있다,0,2,0,촉매 피독 가능성;이탈기 적합성,3,False,not_performed
+X028,Cc1ccc(S)c(C)c1.Nc1ccccc1Br>>Cc1ccc(Sc2ccccc2N)c(C)c1,C-S 결합 형성,Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합),requires_review,검토가 필요한 요인이 있다,0,1,0,촉매 피독 가능성,3,False,not_performed
+X029,Cc1ccc(S)c(C)c1.Nc1ccccc1N>>Cc1ccc(Sc2ccccc2N)c(C)c1,C-S 결합 형성,다이아조늄 경유 싸이오에터화 (Sandmeyer 형),requires_review,검토가 필요한 중대한 요인이 있다,1,1,0,템플릿 선례 부족;단계 수 과소 표시,2,False,not_performed
+X030,Cc1ccc(I)c(C)c1.Sc1ccccc1N1CCNCC1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1,C-S 결합 형성,Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합),requires_review,검토가 필요한 요인이 있다,0,1,1,촉매 피독 가능성;후속 반응과의 양립 가능성,3,False,not_performed
+X031,C1CNCCN1.Cc1ccc(Sc2ccccc2F)c(C)c1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1,C-N 결합 형성,SNAr (친핵성 방향족 치환),requires_review,검토가 필요한 중대한 요인이 있다,2,0,1,위치선택성 / 과반응;후속 반응과의 양립 가능성;SNAr 활성화 부족,3,False,not_performed
+X032,Cc1ccc(S)c(C)c1.Fc1ccccc1I>>Cc1ccc(Sc2ccccc2F)c(C)c1,C-S 결합 형성,Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합),requires_review,검토가 필요한 요인이 있다,0,1,0,촉매 피독 가능성,3,False,not_performed
+X033,Cc1ccc(Br)c(C)c1.Fc1ccccc1S>>Cc1ccc(Sc2ccccc2F)c(C)c1,C-S 결합 형성,Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합),requires_review,검토가 필요한 요인이 있다,0,1,0,촉매 피독 가능성,3,False,not_performed
+X034,Cc1ccc(S)c(C)c1.Fc1ccccc1F>>Cc1ccc(Sc2ccccc2F)c(C)c1,C-S 결합 형성,Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합),requires_review,검토가 필요한 요인이 있다,0,2,0,촉매 피독 가능성;이탈기 적합성,3,False,not_performed
+X035,Cc1ccc(N)c(C)c1.Fc1ccccc1S>>Cc1ccc(Sc2ccccc2F)c(C)c1,C-S 결합 형성,다이아조늄 경유 싸이오에터화 (Sandmeyer 형),requires_review,검토가 필요한 중대한 요인이 있다,1,1,0,템플릿 선례 부족;단계 수 과소 표시,2,False,not_performed
+X036,Cc1ccc(S)c(C)c1.Fc1ccccc1Cl>>Cc1ccc(Sc2ccccc2F)c(C)c1,C-S 결합 형성,Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합),requires_review,검토가 필요한 요인이 있다,0,1,1,촉매 피독 가능성;이탈기 반응성,3,False,not_performed
+X037,Cc1ccc(I)c(C)c1.Fc1ccccc1S>>Cc1ccc(Sc2ccccc2F)c(C)c1,C-S 결합 형성,Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합),requires_review,검토가 필요한 요인이 있다,0,1,0,촉매 피독 가능성,3,False,not_performed
+X038,Cc1ccc(S)c(C)c1.Fc1ccccc1Br>>Cc1ccc(Sc2ccccc2F)c(C)c1,C-S 결합 형성,Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합),requires_review,검토가 필요한 요인이 있다,0,1,0,촉매 피독 가능성,3,False,not_performed
+X039,Cc1ccc(F)c(C)c1.Fc1ccccc1S>>Cc1ccc(Sc2ccccc2F)c(C)c1,C-S 결합 형성,Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합),requires_review,검토가 필요한 요인이 있다,0,2,0,촉매 피독 가능성;이탈기 적합성,3,False,not_performed
+X040,Cc1ccc(S)c(C)c1.Nc1ccccc1F>>Cc1ccc(Sc2ccccc2F)c(C)c1,C-S 결합 형성,다이아조늄 경유 싸이오에터화 (Sandmeyer 형),requires_review,검토가 필요한 중대한 요인이 있다,1,1,0,템플릿 선례 부족;단계 수 과소 표시,2,False,not_performed
+X041,Cc1ccc(Cl)c(C)c1.Fc1ccccc1S>>Cc1ccc(Sc2ccccc2F)c(C)c1,C-S 결합 형성,Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합),requires_review,검토가 필요한 요인이 있다,0,1,1,촉매 피독 가능성;이탈기 반응성,3,False,not_performed
+X042,BrCCNCCBr.Cc1ccc(Sc2ccccc2N)c(C)c1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1,고리 형성 (C-N 2개),이중 N-알킬화에 의한 피페라진 고리 형성,requires_review,검토가 필요한 중대한 요인이 있다,1,1,1,템플릿 선례 부족;후속 반응과의 양립 가능성;중간체 안정성 / 경쟁 반응,2,False,not_performed
+X043,C1CNCCN1.Cc1ccc(Sc2ccccc2Cl)c(C)c1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1,C-N 결합 형성,Buchwald-Hartwig amination (Pd 촉매 C-N 교차결합),requires_review,검토가 필요한 중대한 요인이 있다,1,1,2,촉매 피독 가능성;위치선택성 / 과반응;후속 반응과의 양립 가능성;이탈기 반응성,3,False,not_performed
+X044,Cc1ccc(I)c(C)c1.Sc1ccccc1Cl>>Cc1ccc(Sc2ccccc2Cl)c(C)c1,C-S 결합 형성,Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합),requires_review,검토가 필요한 요인이 있다,0,1,0,촉매 피독 가능성,3,False,not_performed
+X045,Cc1ccc(F)c(C)c1.Sc1ccccc1Cl>>Cc1ccc(Sc2ccccc2Cl)c(C)c1,C-S 결합 형성,Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합),requires_review,검토가 필요한 요인이 있다,0,2,0,촉매 피독 가능성;이탈기 적합성,3,False,not_performed
+X046,Cc1ccc(Cl)c(C)c1.Sc1ccccc1Cl>>Cc1ccc(Sc2ccccc2Cl)c(C)c1,C-S 결합 형성,Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합),requires_review,검토가 필요한 요인이 있다,0,1,1,촉매 피독 가능성;이탈기 반응성,3,False,not_performed
+X047,Cc1ccc(S)c(C)c1.Nc1ccccc1Cl>>Cc1ccc(Sc2ccccc2Cl)c(C)c1,C-S 결합 형성,다이아조늄 경유 싸이오에터화 (Sandmeyer 형),requires_review,검토가 필요한 중대한 요인이 있다,1,1,0,템플릿 선례 부족;단계 수 과소 표시,2,False,not_performed
+X048,Cc1ccc(S)c(C)c1.Clc1ccccc1Br>>Cc1ccc(Sc2ccccc2Cl)c(C)c1,C-S 결합 형성,Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합),requires_review,검토가 필요한 요인이 있다,0,1,0,촉매 피독 가능성,3,False,not_performed
+X049,Cc1ccc(S)c(C)c1.Clc1ccccc1I>>Cc1ccc(Sc2ccccc2Cl)c(C)c1,C-S 결합 형성,Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합),requires_review,검토가 필요한 요인이 있다,0,1,0,촉매 피독 가능성,3,False,not_performed
+X050,Cc1ccc(S)c(C)c1.Fc1ccccc1Cl>>Cc1ccc(Sc2ccccc2Cl)c(C)c1,C-S 결합 형성,Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합),requires_review,검토가 필요한 요인이 있다,0,2,0,촉매 피독 가능성;이탈기 적합성,3,False,not_performed
+X051,Cc1ccc(S)c(C)c1.Clc1ccccc1Cl>>Cc1ccc(Sc2ccccc2Cl)c(C)c1,C-S 결합 형성,Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합),requires_review,검토가 필요한 요인이 있다,0,1,1,촉매 피독 가능성;이탈기 반응성,3,False,not_performed
+X052,Cc1ccc(N)c(C)c1.Sc1ccccc1Cl>>Cc1ccc(Sc2ccccc2Cl)c(C)c1,C-S 결합 형성,다이아조늄 경유 싸이오에터화 (Sandmeyer 형),requires_review,검토가 필요한 중대한 요인이 있다,1,1,0,템플릿 선례 부족;단계 수 과소 표시,2,False,not_performed
+X053,Cc1ccc(Br)c(C)c1.Sc1ccccc1Cl>>Cc1ccc(Sc2ccccc2Cl)c(C)c1,C-S 결합 형성,Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합),requires_review,검토가 필요한 요인이 있다,0,1,0,촉매 피독 가능성,3,False,not_performed
+X054,Cc1ccc(Sc2ccccc2N2CCNC(=O)C2)c(C)c1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1,작용기 변환,,requires_review,검토가 필요한 요인이 있다,0,0,1,후속 반응과의 양립 가능성,2,False,not_performed
+X055,Cc1ccc(S)c(C)c1.Nc1ccccc1N1CCNC(=O)C1>>Cc1ccc(Sc2ccccc2N2CCNC(=O)C2)c(C)c1,C-S 결합 형성,다이아조늄 경유 싸이오에터화 (Sandmeyer 형),requires_review,검토가 필요한 중대한 요인이 있다,1,1,1,템플릿 선례 부족;후속 반응과의 양립 가능성;단계 수 과소 표시,2,False,not_performed
+X056,C1CNCCN1.Cc1ccc(Sc2ccccc2)c(C)c1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1,C-N 결합 형성,,requires_review,검토가 필요한 중대한 요인이 있다,1,1,1,템플릿 선례 부족;위치선택성 / 과반응;후속 반응과의 양립 가능성,2,False,not_performed
+X057,Cc1ccc(I)c(C)c1.Sc1ccccc1>>Cc1ccc(Sc2ccccc2)c(C)c1,C-S 결합 형성,Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합),requires_review,검토가 필요한 요인이 있다,0,1,0,촉매 피독 가능성,3,False,not_performed
+X058,Cc1ccc(N)c(C)c1.Sc1ccccc1>>Cc1ccc(Sc2ccccc2)c(C)c1,C-S 결합 형성,다이아조늄 경유 싸이오에터화 (Sandmeyer 형),requires_review,검토가 필요한 중대한 요인이 있다,1,1,0,템플릿 선례 부족;단계 수 과소 표시,2,False,not_performed
+X059,Cc1ccc(S)c(C)c1.Clc1ccccc1>>Cc1ccc(Sc2ccccc2)c(C)c1,C-S 결합 형성,Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합),requires_review,검토가 필요한 요인이 있다,0,1,1,촉매 피독 가능성;이탈기 반응성,3,False,not_performed
+X060,Brc1ccccc1.Cc1ccc(S)c(C)c1>>Cc1ccc(Sc2ccccc2)c(C)c1,C-S 결합 형성,Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합),requires_review,검토가 필요한 요인이 있다,0,1,0,촉매 피독 가능성,3,False,not_performed
+X061,Cc1ccc(S)c(C)c1.Fc1ccccc1>>Cc1ccc(Sc2ccccc2)c(C)c1,C-S 결합 형성,Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합),requires_review,검토가 필요한 요인이 있다,0,2,0,촉매 피독 가능성;이탈기 적합성,3,False,not_performed
+X062,Cc1ccc(S)c(C)c1.Ic1ccccc1>>Cc1ccc(Sc2ccccc2)c(C)c1,C-S 결합 형성,Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합),requires_review,검토가 필요한 요인이 있다,0,1,0,촉매 피독 가능성,3,False,not_performed
+X063,Cc1ccc(S)c(C)c1.Nc1ccccc1>>Cc1ccc(Sc2ccccc2)c(C)c1,C-S 결합 형성,다이아조늄 경유 싸이오에터화 (Sandmeyer 형),requires_review,검토가 필요한 중대한 요인이 있다,1,1,0,템플릿 선례 부족;단계 수 과소 표시,2,False,not_performed
+X064,Cc1ccc(Cl)c(C)c1.Sc1ccccc1>>Cc1ccc(Sc2ccccc2)c(C)c1,C-S 결합 형성,Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합),requires_review,검토가 필요한 요인이 있다,0,1,1,촉매 피독 가능성;이탈기 반응성,3,False,not_performed
+X065,Cc1ccc(Br)c(C)c1.Sc1ccccc1>>Cc1ccc(Sc2ccccc2)c(C)c1,C-S 결합 형성,Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합),requires_review,검토가 필요한 요인이 있다,0,1,0,촉매 피독 가능성,3,False,not_performed
+X066,Cc1ccc(F)c(C)c1.Sc1ccccc1>>Cc1ccc(Sc2ccccc2)c(C)c1,C-S 결합 형성,Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합),requires_review,검토가 필요한 요인이 있다,0,2,0,촉매 피독 가능성;이탈기 적합성,3,False,not_performed
+X067,C1CNCCN1.Cc1ccc(Sc2ccccc2I)c(C)c1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1,C-N 결합 형성,Buchwald-Hartwig amination (Pd 촉매 C-N 교차결합),requires_review,검토가 필요한 중대한 요인이 있다,1,1,1,촉매 피독 가능성;위치선택성 / 과반응;후속 반응과의 양립 가능성,3,False,not_performed
+X068,Cc1ccc(N)c(C)c1.Sc1ccccc1I>>Cc1ccc(Sc2ccccc2I)c(C)c1,C-S 결합 형성,다이아조늄 경유 싸이오에터화 (Sandmeyer 형),requires_review,검토가 필요한 중대한 요인이 있다,1,1,0,템플릿 선례 부족;단계 수 과소 표시,2,False,not_performed
+X069,Cc1ccc(Cl)c(C)c1.Sc1ccccc1I>>Cc1ccc(Sc2ccccc2I)c(C)c1,C-S 결합 형성,Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합),requires_review,검토가 필요한 요인이 있다,0,1,1,촉매 피독 가능성;이탈기 반응성,3,False,not_performed
+X070,Cc1ccc(S)c(C)c1.Fc1ccccc1I>>Cc1ccc(Sc2ccccc2I)c(C)c1,C-S 결합 형성,Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합),requires_review,검토가 필요한 요인이 있다,0,2,0,촉매 피독 가능성;이탈기 적합성,3,False,not_performed
+X071,Cc1ccc(I)c(C)c1.Sc1ccccc1I>>Cc1ccc(Sc2ccccc2I)c(C)c1,C-S 결합 형성,Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합),requires_review,검토가 필요한 요인이 있다,0,1,0,촉매 피독 가능성,3,False,not_performed
+X072,Cc1ccc(S)c(C)c1.Nc1ccccc1I>>Cc1ccc(Sc2ccccc2I)c(C)c1,C-S 결합 형성,다이아조늄 경유 싸이오에터화 (Sandmeyer 형),requires_review,검토가 필요한 중대한 요인이 있다,1,1,0,템플릿 선례 부족;단계 수 과소 표시,2,False,not_performed
+X073,Cc1ccc(S)c(C)c1.Clc1ccccc1I>>Cc1ccc(Sc2ccccc2I)c(C)c1,C-S 결합 형성,Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합),requires_review,검토가 필요한 요인이 있다,0,1,1,촉매 피독 가능성;이탈기 반응성,3,False,not_performed
+X074,Cc1ccc(F)c(C)c1.Sc1ccccc1I>>Cc1ccc(Sc2ccccc2I)c(C)c1,C-S 결합 형성,Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합),requires_review,검토가 필요한 요인이 있다,0,2,0,촉매 피독 가능성;이탈기 적합성,3,False,not_performed
+X075,Cc1ccc(Br)c(C)c1.Sc1ccccc1N1CCNCC1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1,C-S 결합 형성,Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합),requires_review,검토가 필요한 요인이 있다,0,1,1,촉매 피독 가능성;후속 반응과의 양립 가능성,3,False,not_performed
+X076,CC(C)(C)OC(=O)N1CCNCC1.Cc1ccc(Sc2ccccc2Br)c(C)c1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1,C-N 결합 형성,Buchwald-Hartwig amination (Pd 촉매 C-N 교차결합),requires_review,검토가 필요한 요인이 있다,0,2,1,템플릿 선례 부족;촉매 피독 가능성;후속 반응과의 양립 가능성,2,False,not_performed
+X077,Cc1ccc(S)c(C)c1.Ic1ccccc1N1CCNCC1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1,C-S 결합 형성,Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합),requires_review,검토가 필요한 요인이 있다,0,1,1,촉매 피독 가능성;후속 반응과의 양립 가능성,3,False,not_performed
+X078,ClCCNCCCl.Nc1ccccc1I>>Ic1ccccc1N1CCNCC1,고리 형성 (C-N 2개),이중 N-알킬화에 의한 피페라진 고리 형성,requires_review,검토가 필요한 중대한 요인이 있다,1,0,1,후속 반응과의 양립 가능성;중간체 안정성 / 경쟁 반응,3,False,not_performed
+X079,C1CNCCN1.Fc1ccccc1I>>Ic1ccccc1N1CCNCC1,C-N 결합 형성,SNAr (친핵성 방향족 치환),requires_review,검토가 필요한 중대한 요인이 있다,2,0,1,위치선택성 / 과반응;후속 반응과의 양립 가능성;SNAr 활성화 부족,3,False,not_performed
+X080,Cc1ccc(Cl)c(C)c1.Sc1ccccc1N1CCNCC1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1,C-S 결합 형성,Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합),requires_review,검토가 필요한 요인이 있다,0,1,2,촉매 피독 가능성;후속 반응과의 양립 가능성;이탈기 반응성,3,False,not_performed
+X081,Cc1ccc(F)c(C)c1.Sc1ccccc1N1CCNCC1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1,C-S 결합 형성,Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합),requires_review,검토가 필요한 요인이 있다,0,2,1,촉매 피독 가능성;후속 반응과의 양립 가능성;이탈기 적합성,3,False,not_performed
+X082,Cc1ccc(Sc2ccccc2N2CCNCC2=O)c(C)c1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1,작용기 변환,,requires_review,검토가 필요한 요인이 있다,0,0,1,후속 반응과의 양립 가능성,2,False,not_performed
+X083,Cc1ccc(S)c(C)c1.O=C1CNCCN1c1ccccc1Cl>>Cc1ccc(Sc2ccccc2N2CCNCC2=O)c(C)c1,C-S 결합 형성,Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합),requires_review,검토가 필요한 요인이 있다,0,1,2,촉매 피독 가능성;후속 반응과의 양립 가능성;이탈기 반응성,3,False,not_performed
+X084,Sc1ccccc1N1CCN(Cc2ccccc2)CC1>>Sc1ccccc1N1CCNCC1,작용기 변환,,requires_review,검토가 필요한 요인이 있다,0,0,1,후속 반응과의 양립 가능성,2,False,not_performed
+X085,ClCCN(CCCl)Cc1ccccc1.Nc1ccccc1S>>Sc1ccccc1N1CCN(Cc2ccccc2)CC1,고리 형성 (C-N 2개),이중 N-알킬화에 의한 피페라진 고리 형성,requires_review,검토가 필요한 중대한 요인이 있다,1,0,0,중간체 안정성 / 경쟁 반응,3,False,not_performed
+X086,O=C1CN(c2ccccc2S)CCN1>>Sc1ccccc1N1CCNCC1,작용기 변환,,requires_review,검토가 필요한 요인이 있다,0,0,1,후속 반응과의 양립 가능성,2,False,not_performed
+X087,Fc1ccccc1S.O=C1CNCCN1>>O=C1CN(c2ccccc2S)CCN1,C-N 결합 형성,SNAr (친핵성 방향족 치환),requires_review,검토가 필요한 중대한 요인이 있다,2,1,1,템플릿 선례 부족;위치선택성 / 과반응;후속 반응과의 양립 가능성;SNAr 활성화 부족,2,False,not_performed
+X088,Cc1ccc(Sc2ccccc2)c(C)c1.O=C1CCC(=O)N1Br>>Cc1ccc(Sc2ccccc2Br)c(C)c1,기타 반응,,plausible_but_unverified,구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다,0,0,0,,2,False,not_performed
+X089,Cc1ccc(Sc2ccccc2[N+](=O)[O-])c(C)c1>>Cc1ccc(Sc2ccccc2N)c(C)c1,작용기 변환,,plausible_but_unverified,구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다,0,0,0,,2,False,not_performed
+X090,Cc1ccc(Cl)c(C)c1.O=[N+]([O-])c1ccccc1S>>Cc1ccc(Sc2ccccc2[N+](=O)[O-])c(C)c1,C-S 결합 형성,Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합),requires_review,검토가 필요한 요인이 있다,0,1,1,촉매 피독 가능성;이탈기 반응성,3,False,not_performed
+X091,Cc1ccc(S)c(C)c1.O=[N+]([O-])c1ccccc1Cl>>Cc1ccc(Sc2ccccc2[N+](=O)[O-])c(C)c1,C-S 결합 형성,Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합),requires_review,검토가 필요한 요인이 있다,0,1,1,촉매 피독 가능성;이탈기 반응성,3,False,not_performed
+X092,Cc1ccc(Sc2ccccc2NC(=O)OC(C)(C)C)c(C)c1>>Cc1ccc(Sc2ccccc2N)c(C)c1,작용기 변환,,plausible_but_unverified,구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다,0,0,0,,2,False,not_performed
+X093,CC(C)(C)OC(=O)Nc1ccccc1S.Cc1ccc(I)c(C)c1>>Cc1ccc(Sc2ccccc2NC(=O)OC(C)(C)C)c(C)c1,C-S 결합 형성,Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합),requires_review,검토가 필요한 요인이 있다,0,1,0,촉매 피독 가능성,3,False,not_performed
+X094,CC(=O)Nc1ccccc1Sc1ccc(C)cc1C>>Cc1ccc(Sc2ccccc2N)c(C)c1,작용기 변환,,plausible_but_unverified,구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다,0,0,0,,2,False,not_performed
+X095,CC(=O)Nc1ccccc1S.Cc1ccc(I)c(C)c1>>CC(=O)Nc1ccccc1Sc1ccc(C)cc1C,C-S 결합 형성,Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합),requires_review,검토가 필요한 요인이 있다,0,1,0,촉매 피독 가능성,3,False,not_performed
+X096,Cc1ccc(Sc2ccccc2C(=O)O)c(C)c1.[N-]=[N+]=NP(=O)(c1ccccc1)c1ccccc1>>Cc1ccc(Sc2ccccc2N)c(C)c1,C-N 결합 형성,,plausible_but_unverified,구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다,0,0,0,,3,False,not_performed
+X097,Cc1ccc(S)c(C)c1.O=C(O)c1ccccc1Br>>Cc1ccc(Sc2ccccc2C(=O)O)c(C)c1,C-S 결합 형성,Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합),requires_review,검토가 필요한 요인이 있다,0,2,0,템플릿 선례 부족;촉매 피독 가능성,2,False,not_performed
+X098,Cc1ccc(Sc2ccccc2N2CCN(Cc3ccccc3)CC2)c(C)c1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1,작용기 변환,,requires_review,검토가 필요한 요인이 있다,0,0,1,후속 반응과의 양립 가능성,2,False,not_performed
+X099,Cc1ccc(S)c(C)c1.Ic1ccccc1N1CCN(Cc2ccccc2)CC1>>Cc1ccc(Sc2ccccc2N2CCN(Cc3ccccc3)CC2)c(C)c1,C-S 결합 형성,Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합),requires_review,검토가 필요한 요인이 있다,0,1,0,촉매 피독 가능성,3,False,not_performed
+X100,ClCCN(CCCl)Cc1ccccc1.Nc1ccccc1I>>Ic1ccccc1N1CCN(Cc2ccccc2)CC1,고리 형성 (C-N 2개),이중 N-알킬화에 의한 피페라진 고리 형성,requires_review,검토가 필요한 중대한 요인이 있다,1,0,0,중간체 안정성 / 경쟁 반응,3,False,not_performed
+X101,Cc1ccc(Sc2ccccc2Br)c(C)c1.c1ccc(CN2CCNCC2)cc1>>Cc1ccc(Sc2ccccc2N2CCN(Cc3ccccc3)CC2)c(C)c1,C-N 결합 형성,Buchwald-Hartwig amination (Pd 촉매 C-N 교차결합),requires_review,검토가 필요한 요인이 있다,0,1,0,촉매 피독 가능성,3,False,not_performed
+X102,Cc1ccc(F)c(C)c1.Sc1ccccc1N1CCN(Cc2ccccc2)CC1>>Cc1ccc(Sc2ccccc2N2CCN(Cc3ccccc3)CC2)c(C)c1,C-S 결합 형성,Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합),requires_review,검토가 필요한 요인이 있다,0,2,0,촉매 피독 가능성;이탈기 적합성,3,False,not_performed
+X103,Cc1ccc(I)c(C)c1.Sc1ccccc1N1CCN(Cc2ccccc2)CC1>>Cc1ccc(Sc2ccccc2N2CCN(Cc3ccccc3)CC2)c(C)c1,C-S 결합 형성,Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합),requires_review,검토가 필요한 요인이 있다,0,1,0,촉매 피독 가능성,3,False,not_performed
+X104,Cc1ccc(N)c(C)c1.Sc1ccccc1N1CCN(Cc2ccccc2)CC1>>Cc1ccc(Sc2ccccc2N2CCN(Cc3ccccc3)CC2)c(C)c1,C-S 결합 형성,다이아조늄 경유 싸이오에터화 (Sandmeyer 형),requires_review,검토가 필요한 중대한 요인이 있다,1,1,0,템플릿 선례 부족;단계 수 과소 표시,2,False,not_performed
+X105,Cc1ccc(S)c(C)c1.Fc1ccccc1N1CCN(Cc2ccccc2)CC1>>Cc1ccc(Sc2ccccc2N2CCN(Cc3ccccc3)CC2)c(C)c1,C-S 결합 형성,Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합),requires_review,검토가 필요한 요인이 있다,0,2,0,촉매 피독 가능성;이탈기 적합성,3,False,not_performed
+X106,Fc1ccccc1F.c1ccc(CN2CCNCC2)cc1>>Fc1ccccc1N1CCN(Cc2ccccc2)CC1,C-N 결합 형성,SNAr (친핵성 방향족 치환),requires_review,검토가 필요한 중대한 요인이 있다,1,0,0,SNAr 활성화 부족,3,False,not_performed
+X107,CCOC(=O)N1CCN(c2ccccc2Sc2ccc(C)cc2C)CC1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1,작용기 변환,,requires_review,검토가 필요한 요인이 있다,0,0,1,후속 반응과의 양립 가능성,2,False,not_performed
+X108,CCOC(=O)N1CCNCC1.Cc1ccc(Sc2ccccc2Br)c(C)c1>>CCOC(=O)N1CCN(c2ccccc2Sc2ccc(C)cc2C)CC1,C-N 결합 형성,Buchwald-Hartwig amination (Pd 촉매 C-N 교차결합),requires_review,검토가 필요한 요인이 있다,0,1,0,촉매 피독 가능성,3,False,not_performed
+X109,CCOC(=O)N1CCN(c2ccccc2Br)CC1.Cc1ccc(S)c(C)c1>>CCOC(=O)N1CCN(c2ccccc2Sc2ccc(C)cc2C)CC1,C-S 결합 형성,Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합),requires_review,검토가 필요한 요인이 있다,0,1,0,촉매 피독 가능성,3,False,not_performed
+X110,Brc1ccccc1N1CCNCC1.CCOC(=O)Cl>>CCOC(=O)N1CCN(c2ccccc2Br)CC1,C-N 결합 형성,,plausible_but_unverified,구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다,0,0,0,,3,False,not_performed
+X111,CCOC(=O)N1CCN(c2ccccc2Cl)CC1.Cc1ccc(S)c(C)c1>>CCOC(=O)N1CCN(c2ccccc2Sc2ccc(C)cc2C)CC1,C-S 결합 형성,Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합),requires_review,검토가 필요한 요인이 있다,0,1,1,촉매 피독 가능성;이탈기 반응성,3,False,not_performed
+X112,CCOC(=O)Cl.Clc1ccccc1N1CCNCC1>>CCOC(=O)N1CCN(c2ccccc2Cl)CC1,C-N 결합 형성,,plausible_but_unverified,구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다,0,0,0,,3,False,not_performed
+X113,CCOC(=O)N1CCN(c2ccccc2F)CC1.Cc1ccc(S)c(C)c1>>CCOC(=O)N1CCN(c2ccccc2Sc2ccc(C)cc2C)CC1,C-S 결합 형성,Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합),requires_review,검토가 필요한 요인이 있다,0,2,0,촉매 피독 가능성;이탈기 적합성,3,False,not_performed
+X114,CCOC(=O)Cl.Fc1ccccc1N1CCNCC1>>CCOC(=O)N1CCN(c2ccccc2F)CC1,C-N 결합 형성,,plausible_but_unverified,구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다,0,0,0,,3,False,not_performed
+X115,Cc1ccc(Sc2ccccc2N2CCN(C=O)CC2)c(C)c1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1,작용기 변환,,requires_review,검토가 필요한 요인이 있다,0,0,1,후속 반응과의 양립 가능성,2,False,not_performed
+X116,Cc1ccc(Sc2ccccc2Br)c(C)c1.O=CN1CCNCC1>>Cc1ccc(Sc2ccccc2N2CCN(C=O)CC2)c(C)c1,C-N 결합 형성,Buchwald-Hartwig amination (Pd 촉매 C-N 교차결합),requires_review,검토가 필요한 요인이 있다,0,1,0,촉매 피독 가능성,3,False,not_performed
+X117,Cc1ccc(Sc2ccccc2N2CCN(C(=O)OCc3ccccc3)CC2)c(C)c1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1,작용기 변환,,requires_review,검토가 필요한 요인이 있다,0,0,1,후속 반응과의 양립 가능성,2,False,not_performed
+X118,Cc1ccc(Sc2ccccc2Br)c(C)c1.O=C(OCc1ccccc1)N1CCNCC1>>Cc1ccc(Sc2ccccc2N2CCN(C(=O)OCc3ccccc3)CC2)c(C)c1,C-N 결합 형성,Buchwald-Hartwig amination (Pd 촉매 C-N 교차결합),requires_review,검토가 필요한 요인이 있다,0,1,0,촉매 피독 가능성,3,False,not_performed
+X119,Cc1ccc(S)c(C)c1.O=C(OCc1ccccc1)N1CCN(c2ccccc2F)CC1>>Cc1ccc(Sc2ccccc2N2CCN(C(=O)OCc3ccccc3)CC2)c(C)c1,C-S 결합 형성,Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합),requires_review,검토가 필요한 요인이 있다,0,2,0,촉매 피독 가능성;이탈기 적합성,3,False,not_performed
+X120,Fc1ccccc1N1CCNCC1.O=C(Cl)OCc1ccccc1>>O=C(OCc1ccccc1)N1CCN(c2ccccc2F)CC1,C-N 결합 형성,,plausible_but_unverified,구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다,0,0,0,,3,False,not_performed
+X121,Cc1ccc(S)c(C)c1.O=C(OCc1ccccc1)N1CCN(c2ccccc2Cl)CC1>>Cc1ccc(Sc2ccccc2N2CCN(C(=O)OCc3ccccc3)CC2)c(C)c1,C-S 결합 형성,Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합),requires_review,검토가 필요한 요인이 있다,0,1,1,촉매 피독 가능성;이탈기 반응성,3,False,not_performed
+X122,Clc1ccccc1N1CCNCC1.O=C(Cl)OCc1ccccc1>>O=C(OCc1ccccc1)N1CCN(c2ccccc2Cl)CC1,C-N 결합 형성,,plausible_but_unverified,구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다,0,0,0,,3,False,not_performed
+X123,Cc1ccc(S)c(C)c1.O=C(OCc1ccccc1)N1CCN(c2ccccc2Br)CC1>>Cc1ccc(Sc2ccccc2N2CCN(C(=O)OCc3ccccc3)CC2)c(C)c1,C-S 결합 형성,Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합),requires_review,검토가 필요한 요인이 있다,0,1,0,촉매 피독 가능성,3,False,not_performed
+X124,Brc1ccccc1N1CCNCC1.O=C(Cl)OCc1ccccc1>>O=C(OCc1ccccc1)N1CCN(c2ccccc2Br)CC1,C-N 결합 형성,,plausible_but_unverified,구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다,0,0,0,,3,False,not_performed
+X125,Cc1ccc(N)c(C)c1.O=C1CN(c2ccccc2S)CCN1>>Cc1ccc(Sc2ccccc2N2CCNC(=O)C2)c(C)c1,C-S 결합 형성,다이아조늄 경유 싸이오에터화 (Sandmeyer 형),requires_review,검토가 필요한 중대한 요인이 있다,1,1,1,템플릿 선례 부족;후속 반응과의 양립 가능성;단계 수 과소 표시,2,False,not_performed
+X126,Cc1ccc(I)c(C)c1.O=C1CN(c2ccccc2S)CCN1>>Cc1ccc(Sc2ccccc2N2CCNC(=O)C2)c(C)c1,C-S 결합 형성,Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합),requires_review,검토가 필요한 요인이 있다,0,1,1,촉매 피독 가능성;후속 반응과의 양립 가능성,3,False,not_performed
+X127,Cc1ccc(S)c(C)c1.O=C1CN(c2ccccc2Cl)CCN1>>Cc1ccc(Sc2ccccc2N2CCNC(=O)C2)c(C)c1,C-S 결합 형성,Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합),requires_review,검토가 필요한 요인이 있다,0,1,2,촉매 피독 가능성;후속 반응과의 양립 가능성;이탈기 반응성,3,False,not_performed
+X128,Fc1ccccc1Cl.O=C1CNCCN1>>O=C1CN(c2ccccc2Cl)CCN1,C-N 결합 형성,SNAr (친핵성 방향족 치환),requires_review,검토가 필요한 중대한 요인이 있다,2,1,1,템플릿 선례 부족;위치선택성 / 과반응;후속 반응과의 양립 가능성;SNAr 활성화 부족,2,False,not_performed
+X129,Cc1ccc(F)c(C)c1.O=C1CN(c2ccccc2S)CCN1>>Cc1ccc(Sc2ccccc2N2CCNC(=O)C2)c(C)c1,C-S 결합 형성,Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합),requires_review,검토가 필요한 요인이 있다,0,2,1,촉매 피독 가능성;후속 반응과의 양립 가능성;이탈기 적합성,3,False,not_performed
+X130,Cc1ccc(Sc2ccccc2Br)c(C)c1.O=C1CNCCN1>>Cc1ccc(Sc2ccccc2N2CCNC(=O)C2)c(C)c1,C-N 결합 형성,Buchwald-Hartwig amination (Pd 촉매 C-N 교차결합),requires_review,검토가 필요한 중대한 요인이 있다,1,2,1,템플릿 선례 부족;촉매 피독 가능성;위치선택성 / 과반응;후속 반응과의 양립 가능성,2,False,not_performed
+X131,Cc1ccc(Sc2ccccc2F)c(C)c1.O=C1CNCCN1>>Cc1ccc(Sc2ccccc2N2CCNC(=O)C2)c(C)c1,C-N 결합 형성,SNAr (친핵성 방향족 치환),requires_review,검토가 필요한 중대한 요인이 있다,2,1,1,템플릿 선례 부족;위치선택성 / 과반응;후속 반응과의 양립 가능성;SNAr 활성화 부족,2,False,not_performed
+X132,Cc1ccc(S)c(C)c1.O=C1CN(c2ccccc2I)CCN1>>Cc1ccc(Sc2ccccc2N2CCNC(=O)C2)c(C)c1,C-S 결합 형성,Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합),requires_review,검토가 필요한 요인이 있다,0,1,1,촉매 피독 가능성;후속 반응과의 양립 가능성,3,False,not_performed
+X133,Fc1ccccc1I.O=C1CNCCN1>>O=C1CN(c2ccccc2I)CCN1,C-N 결합 형성,SNAr (친핵성 방향족 치환),requires_review,검토가 필요한 중대한 요인이 있다,2,1,1,템플릿 선례 부족;위치선택성 / 과반응;후속 반응과의 양립 가능성;SNAr 활성화 부족,2,False,not_performed
+X134,Cc1ccc(Cl)c(C)c1.O=C1CN(c2ccccc2S)CCN1>>Cc1ccc(Sc2ccccc2N2CCNC(=O)C2)c(C)c1,C-S 결합 형성,Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합),requires_review,검토가 필요한 요인이 있다,0,1,2,촉매 피독 가능성;후속 반응과의 양립 가능성;이탈기 반응성,3,False,not_performed
+X135,Cc1ccc(S)c(C)c1.O=C1CN(c2ccccc2F)CCN1>>Cc1ccc(Sc2ccccc2N2CCNC(=O)C2)c(C)c1,C-S 결합 형성,Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합),requires_review,검토가 필요한 요인이 있다,0,2,1,촉매 피독 가능성;후속 반응과의 양립 가능성;이탈기 적합성,3,False,not_performed
+X136,Fc1ccccc1F.O=C1CNCCN1>>O=C1CN(c2ccccc2F)CCN1,C-N 결합 형성,SNAr (친핵성 방향족 치환),requires_review,검토가 필요한 중대한 요인이 있다,2,1,1,템플릿 선례 부족;위치선택성 / 과반응;후속 반응과의 양립 가능성;SNAr 활성화 부족,2,False,not_performed
+X137,CCCCOC(=O)N1CCN(c2ccccc2Sc2ccc(C)cc2C)CC1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1,작용기 변환,,requires_review,검토가 필요한 요인이 있다,0,1,1,템플릿 선례 부족;후속 반응과의 양립 가능성,1,False,not_performed
+X138,CCCCOC(=O)N1CCNCC1.Cc1ccc(Sc2ccccc2Br)c(C)c1>>CCCCOC(=O)N1CCN(c2ccccc2Sc2ccc(C)cc2C)CC1,C-N 결합 형성,Buchwald-Hartwig amination (Pd 촉매 C-N 교차결합),requires_review,검토가 필요한 요인이 있다,0,1,0,촉매 피독 가능성,3,False,not_performed
+X139,CCCCOC(=O)N1CCN(c2ccccc2Br)CC1.Cc1ccc(S)c(C)c1>>CCCCOC(=O)N1CCN(c2ccccc2Sc2ccc(C)cc2C)CC1,C-S 결합 형성,Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합),requires_review,검토가 필요한 요인이 있다,0,1,0,촉매 피독 가능성,3,False,not_performed
+X140,Brc1ccccc1N1CCNCC1.CCCCOC(=O)Cl>>CCCCOC(=O)N1CCN(c2ccccc2Br)CC1,C-N 결합 형성,,plausible_but_unverified,구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다,0,0,0,,3,False,not_performed
+X141,Cc1ccc(Sc2ccccc2N2CCN(C(=O)c3ccccc3)CC2)c(C)c1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1,작용기 변환,,requires_review,검토가 필요한 요인이 있다,0,0,1,후속 반응과의 양립 가능성,2,False,not_performed
+X142,Cc1ccc(Sc2ccccc2Br)c(C)c1.O=C(c1ccccc1)N1CCNCC1>>Cc1ccc(Sc2ccccc2N2CCN(C(=O)c3ccccc3)CC2)c(C)c1,C-N 결합 형성,Buchwald-Hartwig amination (Pd 촉매 C-N 교차결합),requires_review,검토가 필요한 요인이 있다,0,1,0,촉매 피독 가능성,3,False,not_performed
+X143,Cc1ccc(S)c(C)c1.O=C(c1ccccc1)N1CCN(c2ccccc2Br)CC1>>Cc1ccc(Sc2ccccc2N2CCN(C(=O)c3ccccc3)CC2)c(C)c1,C-S 결합 형성,Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합),requires_review,검토가 필요한 요인이 있다,0,1,0,촉매 피독 가능성,3,False,not_performed
+X144,Brc1ccccc1N1CCNCC1.O=C(Cl)c1ccccc1>>O=C(c1ccccc1)N1CCN(c2ccccc2Br)CC1,C-N 결합 형성,,plausible_but_unverified,구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다,0,0,0,,3,False,not_performed
+X145,Cc1ccc(S)c(C)c1.O=C(c1ccccc1)N1CCN(c2ccccc2F)CC1>>Cc1ccc(Sc2ccccc2N2CCN(C(=O)c3ccccc3)CC2)c(C)c1,C-S 결합 형성,Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합),requires_review,검토가 필요한 요인이 있다,0,2,0,촉매 피독 가능성;이탈기 적합성,3,False,not_performed
+X146,Fc1ccccc1N1CCNCC1.O=C(Cl)c1ccccc1>>O=C(c1ccccc1)N1CCN(c2ccccc2F)CC1,C-N 결합 형성,,plausible_but_unverified,구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다,0,0,0,,3,False,not_performed
+X147,Cc1ccc(S)c(C)c1.O=C(c1ccccc1)N1CCN(c2ccccc2Cl)CC1>>Cc1ccc(Sc2ccccc2N2CCN(C(=O)c3ccccc3)CC2)c(C)c1,C-S 결합 형성,Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합),requires_review,검토가 필요한 요인이 있다,0,1,1,촉매 피독 가능성;이탈기 반응성,3,False,not_performed
+X148,Clc1ccccc1N1CCNCC1.O=C(Cl)c1ccccc1>>O=C(c1ccccc1)N1CCN(c2ccccc2Cl)CC1,C-N 결합 형성,,plausible_but_unverified,구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다,0,0,0,,3,False,not_performed
+X149,Cc1ccc(Sc2ccccc2N2CCN(C(=O)O)CC2)c(C)c1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1,작용기 변환,,requires_review,검토가 필요한 요인이 있다,0,0,1,후속 반응과의 양립 가능성,2,False,not_performed
+X150,Cc1ccc(Sc2ccccc2Br)c(C)c1.O=C(O)N1CCNCC1>>Cc1ccc(Sc2ccccc2N2CCN(C(=O)O)CC2)c(C)c1,C-N 결합 형성,Buchwald-Hartwig amination (Pd 촉매 C-N 교차결합),requires_review,검토가 필요한 요인이 있다,0,1,0,촉매 피독 가능성,3,False,not_performed
+X151,Cc1ccc(S)c(C)c1.O=C(O)N1CCN(c2ccccc2Cl)CC1>>Cc1ccc(Sc2ccccc2N2CCN(C(=O)O)CC2)c(C)c1,C-S 결합 형성,Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합),requires_review,검토가 필요한 요인이 있다,0,1,1,촉매 피독 가능성;이탈기 반응성,3,False,not_performed
+X152,Clc1ccccc1Br.O=C(O)N1CCNCC1>>O=C(O)N1CCN(c2ccccc2Cl)CC1,C-N 결합 형성,Buchwald-Hartwig amination (Pd 촉매 C-N 교차결합),plausible_but_unverified,구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다,0,0,0,,3,False,not_performed
+X153,Ic1ccccc1N1CCN(Cc2ccccc2)CC1>>Ic1ccccc1N1CCNCC1,작용기 변환,,requires_review,검토가 필요한 요인이 있다,0,0,1,후속 반응과의 양립 가능성,2,False,not_performed
+X154,O=CN1CCN(c2ccccc2I)CC1>>Ic1ccccc1N1CCNCC1,작용기 변환,,requires_review,검토가 필요한 요인이 있다,0,0,1,후속 반응과의 양립 가능성,2,False,not_performed
+X155,Fc1ccccc1I.O=CN1CCNCC1>>O=CN1CCN(c2ccccc2I)CC1,C-N 결합 형성,SNAr (친핵성 방향족 치환),requires_review,검토가 필요한 중대한 요인이 있다,1,0,0,SNAr 활성화 부족,3,False,not_performed
+X156,Cc1ccc(Sc2ccccc2I)c(C)c1.O=C1CNCCN1>>Cc1ccc(Sc2ccccc2N2CCNCC2=O)c(C)c1,C-N 결합 형성,Buchwald-Hartwig amination (Pd 촉매 C-N 교차결합),requires_review,검토가 필요한 중대한 요인이 있다,1,1,1,촉매 피독 가능성;위치선택성 / 과반응;후속 반응과의 양립 가능성,3,False,not_performed
+X157,CCOC(=O)N1CCN(c2ccccc2S)CC1>>Sc1ccccc1N1CCNCC1,작용기 변환,,requires_review,검토가 필요한 요인이 있다,0,0,1,후속 반응과의 양립 가능성,2,False,not_performed
+X158,CCOC(=O)Cl.CN1CCN(c2ccccc2S)CC1>>CCOC(=O)N1CCN(c2ccccc2S)CC1,C-N 결합 형성,,plausible_but_unverified,구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다,0,0,0,,3,False,not_performed
+X159,CN(CCCl)CCCl.Nc1ccccc1S>>CN1CCN(c2ccccc2S)CC1,고리 형성 (C-N 2개),이중 N-알킬화에 의한 피페라진 고리 형성,requires_review,검토가 필요한 중대한 요인이 있다,1,0,0,중간체 안정성 / 경쟁 반응,3,False,not_performed
+X160,O=C1CNCCN1c1ccccc1S>>Sc1ccccc1N1CCNCC1,작용기 변환,,requires_review,검토가 필요한 요인이 있다,0,0,1,후속 반응과의 양립 가능성,2,False,not_performed
+X161,CC(C)(C)OC(=O)N1CCN(c2ccccc2S)C(=O)C1>>O=C1CNCCN1c1ccccc1S,작용기 변환,,requires_review,검토가 필요한 요인이 있다,0,0,1,후속 반응과의 양립 가능성,2,False,not_performed
+X162,CC(C)(C)OC(=O)N1CCNC(=O)C1.Sc1ccccc1I>>CC(C)(C)OC(=O)N1CCN(c2ccccc2S)C(=O)C1,C-N 결합 형성,Buchwald-Hartwig amination (Pd 촉매 C-N 교차결합),requires_review,검토가 필요한 요인이 있다,0,1,0,촉매 피독 가능성,3,False,not_performed
+X163,CC(C)(C)OC(=O)Nc1ccccc1I.Cc1ccc(S)c(C)c1>>Cc1ccc(Sc2ccccc2NC(=O)OC(C)(C)C)c(C)c1,C-S 결합 형성,Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합),requires_review,검토가 필요한 요인이 있다,0,1,0,촉매 피독 가능성,3,False,not_performed
+X164,CC(C)(C)OC(=O)OC(=O)OC(C)(C)C.Nc1ccccc1I>>CC(C)(C)OC(=O)Nc1ccccc1I,C-N 결합 형성,,plausible_but_unverified,구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다,0,0,0,,3,False,not_performed
+X165,Cc1ccc(Sc2ccccc2N)c(C)c1.ClCCN(CCCl)Cc1ccccc1>>Cc1ccc(Sc2ccccc2N2CCN(Cc3ccccc3)CC2)c(C)c1,고리 형성 (C-N 2개),이중 N-알킬화에 의한 피페라진 고리 형성,requires_review,검토가 필요한 중대한 요인이 있다,1,0,0,중간체 안정성 / 경쟁 반응,3,False,not_performed
+X166,Cc1ccc(S)c(C)c1.Nc1ccccc1N1CCN(Cc2ccccc2)CC1>>Cc1ccc(Sc2ccccc2N2CCN(Cc3ccccc3)CC2)c(C)c1,C-S 결합 형성,다이아조늄 경유 싸이오에터화 (Sandmeyer 형),requires_review,검토가 필요한 중대한 요인이 있다,1,1,0,템플릿 선례 부족;단계 수 과소 표시,2,False,not_performed
+X167,O=[N+]([O-])c1ccccc1N1CCN(Cc2ccccc2)CC1>>Nc1ccccc1N1CCN(Cc2ccccc2)CC1,작용기 변환,,plausible_but_unverified,구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다,0,0,0,,2,False,not_performed
+X168,O=[N+]([O-])c1ccccc1F.c1ccc(CN2CCNCC2)cc1>>O=[N+]([O-])c1ccccc1N1CCN(Cc2ccccc2)CC1,C-N 결합 형성,SNAr (친핵성 방향족 치환),plausible_but_unverified,구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다,0,0,0,,3,False,not_performed
+X169,CCOC(=O)Cl.Cc1ccc(Sc2ccccc2N2CCN(C)CC2)c(C)c1>>CCOC(=O)N1CCN(c2ccccc2Sc2ccc(C)cc2C)CC1,C-N 결합 형성,,plausible_but_unverified,구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다,0,0,0,,3,False,not_performed
+X170,CN1CCN(c2ccccc2I)CC1.Cc1ccc(S)c(C)c1>>Cc1ccc(Sc2ccccc2N2CCN(C)CC2)c(C)c1,C-S 결합 형성,Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합),requires_review,검토가 필요한 요인이 있다,0,1,0,촉매 피독 가능성,3,False,not_performed
+X171,CN(CCCl)CCCl.Nc1ccccc1I>>CN1CCN(c2ccccc2I)CC1,고리 형성 (C-N 2개),이중 N-알킬화에 의한 피페라진 고리 형성,requires_review,검토가 필요한 중대한 요인이 있다,1,0,0,중간체 안정성 / 경쟁 반응,3,False,not_performed
+X172,CCOC(=O)N1CCN(c2ccccc2S)CC1.Cc1ccc(I)c(C)c1>>CCOC(=O)N1CCN(c2ccccc2Sc2ccc(C)cc2C)CC1,C-S 결합 형성,Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합),requires_review,검토가 필요한 요인이 있다,0,1,0,촉매 피독 가능성,3,False,not_performed
+X173,CCOC(=O)Cl.Sc1ccccc1N1CCNCC1>>CCOC(=O)N1CCN(c2ccccc2S)CC1,C-N 결합 형성,,plausible_but_unverified,구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다,0,0,0,,3,False,not_performed
+X174,CCOC(=O)N1CCN(c2ccccc2N)CC1.Cc1ccc(S)c(C)c1>>CCOC(=O)N1CCN(c2ccccc2Sc2ccc(C)cc2C)CC1,C-S 결합 형성,다이아조늄 경유 싸이오에터화 (Sandmeyer 형),requires_review,검토가 필요한 중대한 요인이 있다,1,1,0,템플릿 선례 부족;단계 수 과소 표시,2,False,not_performed
+X175,CCOC(=O)N1CCN(c2ccccc2[N+](=O)[O-])CC1>>CCOC(=O)N1CCN(c2ccccc2N)CC1,작용기 변환,,plausible_but_unverified,구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다,0,0,0,,2,False,not_performed
+X176,CCOC(=O)N1CCNCC1.O=[N+]([O-])c1ccccc1F>>CCOC(=O)N1CCN(c2ccccc2[N+](=O)[O-])CC1,C-N 결합 형성,SNAr (친핵성 방향족 치환),plausible_but_unverified,구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다,0,0,0,,3,False,not_performed
+X177,CCOC(=O)N1CCN(c2ccccc2S)CC1.Cc1ccc(Br)c(C)c1>>CCOC(=O)N1CCN(c2ccccc2Sc2ccc(C)cc2C)CC1,C-S 결합 형성,Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합),requires_review,검토가 필요한 요인이 있다,0,1,0,촉매 피독 가능성,3,False,not_performed
+X178,CCOC(=O)N1CCN(c2ccccc2S)CC1.Cc1ccc(Cl)c(C)c1>>CCOC(=O)N1CCN(c2ccccc2Sc2ccc(C)cc2C)CC1,C-S 결합 형성,Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합),requires_review,검토가 필요한 요인이 있다,0,1,1,촉매 피독 가능성;이탈기 반응성,3,False,not_performed
+X179,CCOC(=O)Cl.Cc1ccc(Sc2ccccc2N2CCN(Cc3ccccc3)CC2)c(C)c1>>CCOC(=O)N1CCN(c2ccccc2Sc2ccc(C)cc2C)CC1,C-N 결합 형성,,plausible_but_unverified,구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다,0,0,0,,3,False,not_performed
+X180,CCOC(=O)N1CCN(c2ccccc2S)CC1.Cc1ccc(F)c(C)c1>>CCOC(=O)N1CCN(c2ccccc2Sc2ccc(C)cc2C)CC1,C-S 결합 형성,Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합),requires_review,검토가 필요한 요인이 있다,0,2,0,촉매 피독 가능성;이탈기 적합성,3,False,not_performed
+X181,CCOC(=O)N1CCN(c2ccccc2I)CC1.Cc1ccc(S)c(C)c1>>CCOC(=O)N1CCN(c2ccccc2Sc2ccc(C)cc2C)CC1,C-S 결합 형성,Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합),requires_review,검토가 필요한 요인이 있다,0,1,0,촉매 피독 가능성,3,False,not_performed
+X182,CCOC(=O)Cl.Ic1ccccc1N1CCNCC1>>CCOC(=O)N1CCN(c2ccccc2I)CC1,C-N 결합 형성,,plausible_but_unverified,구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다,0,0,0,,3,False,not_performed
+X183,CCOC(=O)N1CCN(c2ccccc2S)CC1.Cc1ccc(N)c(C)c1>>CCOC(=O)N1CCN(c2ccccc2Sc2ccc(C)cc2C)CC1,C-S 결합 형성,다이아조늄 경유 싸이오에터화 (Sandmeyer 형),requires_review,검토가 필요한 중대한 요인이 있다,1,1,0,템플릿 선례 부족;단계 수 과소 표시,2,False,not_performed
+X184,Cc1ccc(Sc2ccccc2OC(=O)Cl)c(C)c1>>Cc1ccc(Sc2ccccc2Cl)c(C)c1,기타 반응,,requires_review,검토가 필요한 요인이 있다,0,1,0,템플릿 선례 부족,1,False,not_performed
+X185,Cc1ccc(Sc2ccccc2O)c(C)c1.O=C(Cl)Cl>>Cc1ccc(Sc2ccccc2OC(=O)Cl)c(C)c1,C-O 결합 형성,,plausible_but_unverified,구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다,0,0,0,,3,False,not_performed
+X186,Cc1ccc(S)c(C)c1.Oc1ccccc1I>>Cc1ccc(Sc2ccccc2O)c(C)c1,C-S 결합 형성,Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합),requires_review,검토가 필요한 요인이 있다,0,1,0,촉매 피독 가능성,3,False,not_performed
+X187,Cc1ccc(I)c(C)c1.Oc1ccccc1S>>Cc1ccc(Sc2ccccc2O)c(C)c1,C-S 결합 형성,Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합),requires_review,검토가 필요한 요인이 있다,0,1,0,촉매 피독 가능성,3,False,not_performed
+X188,Cc1ccc(S)c(C)c1.Nc1ccccc1N1CCN(C=O)CC1>>Cc1ccc(Sc2ccccc2N2CCN(C=O)CC2)c(C)c1,C-S 결합 형성,다이아조늄 경유 싸이오에터화 (Sandmeyer 형),requires_review,검토가 필요한 중대한 요인이 있다,1,1,0,템플릿 선례 부족;단계 수 과소 표시,2,False,not_performed
+X189,O=CN1CCN(c2ccccc2[N+](=O)[O-])CC1>>Nc1ccccc1N1CCN(C=O)CC1,작용기 변환,,plausible_but_unverified,구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다,0,0,0,,2,False,not_performed
+X190,O=CN1CCNCC1.O=[N+]([O-])c1ccccc1F>>O=CN1CCN(c2ccccc2[N+](=O)[O-])CC1,C-N 결합 형성,SNAr (친핵성 방향족 치환),plausible_but_unverified,구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다,0,0,0,,3,False,not_performed
+X191,Cc1ccc(S)c(C)c1.O=C(OCc1ccccc1)N1CCN(c2ccccc2I)CC1>>Cc1ccc(Sc2ccccc2N2CCN(C(=O)OCc3ccccc3)CC2)c(C)c1,C-S 결합 형성,Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합),requires_review,검토가 필요한 요인이 있다,0,1,0,촉매 피독 가능성,3,False,not_performed
+X192,Ic1ccccc1N1CCNCC1.O=C(Cl)OCc1ccccc1>>O=C(OCc1ccccc1)N1CCN(c2ccccc2I)CC1,C-N 결합 형성,,plausible_but_unverified,구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다,0,0,0,,3,False,not_performed
+X193,Cc1ccc(S)c(C)c1.Nc1ccccc1N1CCN(C(=O)OCc2ccccc2)CC1>>Cc1ccc(Sc2ccccc2N2CCN(C(=O)OCc3ccccc3)CC2)c(C)c1,C-S 결합 형성,다이아조늄 경유 싸이오에터화 (Sandmeyer 형),requires_review,검토가 필요한 중대한 요인이 있다,1,1,0,템플릿 선례 부족;단계 수 과소 표시,2,False,not_performed
+X194,O=C(OCc1ccccc1)N1CCN(c2ccccc2[N+](=O)[O-])CC1>>Nc1ccccc1N1CCN(C(=O)OCc2ccccc2)CC1,작용기 변환,,plausible_but_unverified,구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다,0,0,0,,2,False,not_performed
+X195,O=C(Cl)OCc1ccccc1.O=[N+]([O-])c1ccccc1N1CCNCC1>>O=C(OCc1ccccc1)N1CCN(c2ccccc2[N+](=O)[O-])CC1,C-N 결합 형성,,plausible_but_unverified,구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다,0,0,0,,3,False,not_performed
+X196,CCCCOC(=O)Cl.Cc1ccc(Sc2ccccc2N2CCN(C)CC2)c(C)c1>>CCCCOC(=O)N1CCN(c2ccccc2Sc2ccc(C)cc2C)CC1,C-N 결합 형성,,plausible_but_unverified,구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다,0,0,0,,3,False,not_performed
+X197,CCCCOC(=O)N1CCN(c2ccccc2I)CC1.Cc1ccc(S)c(C)c1>>CCCCOC(=O)N1CCN(c2ccccc2Sc2ccc(C)cc2C)CC1,C-S 결합 형성,Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합),requires_review,검토가 필요한 요인이 있다,0,1,0,촉매 피독 가능성,3,False,not_performed
+X198,CCCCOC(=O)Cl.Ic1ccccc1N1CCNCC1>>CCCCOC(=O)N1CCN(c2ccccc2I)CC1,C-N 결합 형성,,plausible_but_unverified,구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다,0,0,0,,3,False,not_performed
+X199,CCCCOC(=O)N(CCCl)CCCl.Cc1ccc(Sc2ccccc2N)c(C)c1>>CCCCOC(=O)N1CCN(c2ccccc2Sc2ccc(C)cc2C)CC1,고리 형성 (C-N 2개),이중 N-알킬화에 의한 피페라진 고리 형성,requires_review,검토가 필요한 중대한 요인이 있다,1,0,0,중간체 안정성 / 경쟁 반응,3,False,not_performed
+X200,CCCCOC(=O)N1CCN(c2ccccc2S)CC1.Cc1ccc(N)c(C)c1>>CCCCOC(=O)N1CCN(c2ccccc2Sc2ccc(C)cc2C)CC1,C-S 결합 형성,다이아조늄 경유 싸이오에터화 (Sandmeyer 형),requires_review,검토가 필요한 중대한 요인이 있다,1,1,0,템플릿 선례 부족;단계 수 과소 표시,2,False,not_performed
+X201,CCCCOC(=O)Cl.Sc1ccccc1N1CCNCC1>>CCCCOC(=O)N1CCN(c2ccccc2S)CC1,C-N 결합 형성,,plausible_but_unverified,구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다,0,0,0,,3,False,not_performed
+X202,CCCCOC(=O)N1CCN(c2ccccc2S)CC1.Cc1ccc(I)c(C)c1>>CCCCOC(=O)N1CCN(c2ccccc2Sc2ccc(C)cc2C)CC1,C-S 결합 형성,Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합),requires_review,검토가 필요한 요인이 있다,0,1,0,촉매 피독 가능성,3,False,not_performed
+X203,CCCCOC(=O)N1CCN(c2ccccc2N)CC1.Cc1ccc(S)c(C)c1>>CCCCOC(=O)N1CCN(c2ccccc2Sc2ccc(C)cc2C)CC1,C-S 결합 형성,다이아조늄 경유 싸이오에터화 (Sandmeyer 형),requires_review,검토가 필요한 중대한 요인이 있다,1,1,0,템플릿 선례 부족;단계 수 과소 표시,2,False,not_performed
+X204,CCCCOC(=O)N1CCN(c2ccccc2[N+](=O)[O-])CC1>>CCCCOC(=O)N1CCN(c2ccccc2N)CC1,작용기 변환,,plausible_but_unverified,구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다,0,0,0,,2,False,not_performed
+X205,CCCCOC(=O)Cl.O=[N+]([O-])c1ccccc1N1CCNCC1>>CCCCOC(=O)N1CCN(c2ccccc2[N+](=O)[O-])CC1,C-N 결합 형성,,plausible_but_unverified,구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다,0,0,0,,3,False,not_performed
+X206,CCCCOC(=O)N1CCN(c2ccccc2S)CC1.Cc1ccc(Br)c(C)c1>>CCCCOC(=O)N1CCN(c2ccccc2Sc2ccc(C)cc2C)CC1,C-S 결합 형성,Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합),requires_review,검토가 필요한 요인이 있다,0,1,0,촉매 피독 가능성,3,False,not_performed
+X207,Cc1ccc(I)c(C)c1.O=C(c1ccccc1)N1CCN(c2ccccc2S)CC1>>Cc1ccc(Sc2ccccc2N2CCN(C(=O)c3ccccc3)CC2)c(C)c1,C-S 결합 형성,Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합),requires_review,검토가 필요한 요인이 있다,0,1,0,촉매 피독 가능성,3,False,not_performed
+X208,O=C(Cl)c1ccccc1.Sc1ccccc1N1CCNCC1>>O=C(c1ccccc1)N1CCN(c2ccccc2S)CC1,C-N 결합 형성,,plausible_but_unverified,구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다,0,0,0,,3,False,not_performed
+X209,Cc1ccc(S)c(C)c1.Nc1ccccc1N1CCN(C(=O)c2ccccc2)CC1>>Cc1ccc(Sc2ccccc2N2CCN(C(=O)c3ccccc3)CC2)c(C)c1,C-S 결합 형성,다이아조늄 경유 싸이오에터화 (Sandmeyer 형),requires_review,검토가 필요한 중대한 요인이 있다,1,1,0,템플릿 선례 부족;단계 수 과소 표시,2,False,not_performed
+X210,O=C(c1ccccc1)N1CCN(c2ccccc2[N+](=O)[O-])CC1>>Nc1ccccc1N1CCN(C(=O)c2ccccc2)CC1,작용기 변환,,plausible_but_unverified,구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다,0,0,0,,2,False,not_performed
+X211,O=C(Cl)c1ccccc1.O=[N+]([O-])c1ccccc1N1CCNCC1>>O=C(c1ccccc1)N1CCN(c2ccccc2[N+](=O)[O-])CC1,C-N 결합 형성,,plausible_but_unverified,구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다,0,0,0,,3,False,not_performed
+X212,Cc1ccc(F)c(C)c1.O=C(c1ccccc1)N1CCN(c2ccccc2S)CC1>>Cc1ccc(Sc2ccccc2N2CCN(C(=O)c3ccccc3)CC2)c(C)c1,C-S 결합 형성,Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합),requires_review,검토가 필요한 요인이 있다,0,2,0,촉매 피독 가능성;이탈기 적합성,3,False,not_performed
+X213,Cc1ccc(Cl)c(C)c1.O=C(c1ccccc1)N1CCN(c2ccccc2S)CC1>>Cc1ccc(Sc2ccccc2N2CCN(C(=O)c3ccccc3)CC2)c(C)c1,C-S 결합 형성,Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합),requires_review,검토가 필요한 요인이 있다,0,1,1,촉매 피독 가능성;이탈기 반응성,3,False,not_performed
+X214,Cc1ccc(S)c(C)c1.O=C(c1ccccc1)N1CCN(c2ccccc2I)CC1>>Cc1ccc(Sc2ccccc2N2CCN(C(=O)c3ccccc3)CC2)c(C)c1,C-S 결합 형성,Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합),requires_review,검토가 필요한 요인이 있다,0,1,0,촉매 피독 가능성,3,False,not_performed
+X215,Ic1ccccc1N1CCNCC1.O=C(Cl)c1ccccc1>>O=C(c1ccccc1)N1CCN(c2ccccc2I)CC1,C-N 결합 형성,,plausible_but_unverified,구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다,0,0,0,,3,False,not_performed
+X216,Cc1ccc(N)c(C)c1.O=C(c1ccccc1)N1CCN(c2ccccc2S)CC1>>Cc1ccc(Sc2ccccc2N2CCN(C(=O)c3ccccc3)CC2)c(C)c1,C-S 결합 형성,다이아조늄 경유 싸이오에터화 (Sandmeyer 형),requires_review,검토가 필요한 중대한 요인이 있다,1,1,0,템플릿 선례 부족;단계 수 과소 표시,2,False,not_performed
+X217,Cc1ccc(Br)c(C)c1.O=C(c1ccccc1)N1CCN(c2ccccc2S)CC1>>Cc1ccc(Sc2ccccc2N2CCN(C(=O)c3ccccc3)CC2)c(C)c1,C-S 결합 형성,Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합),requires_review,검토가 필요한 요인이 있다,0,1,0,촉매 피독 가능성,3,False,not_performed
+X218,Cc1ccc(S)c(C)c1.Nc1ccccc1N1CCN(C(=O)O)CC1>>Cc1ccc(Sc2ccccc2N2CCN(C(=O)O)CC2)c(C)c1,C-S 결합 형성,다이아조늄 경유 싸이오에터화 (Sandmeyer 형),requires_review,검토가 필요한 중대한 요인이 있다,1,1,0,템플릿 선례 부족;단계 수 과소 표시,2,False,not_performed
+X219,O=C(O)N1CCN(c2ccccc2[N+](=O)[O-])CC1>>Nc1ccccc1N1CCN(C(=O)O)CC1,작용기 변환,,plausible_but_unverified,구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다,0,0,0,,2,False,not_performed
+X220,O=C(O)N1CCNCC1.O=[N+]([O-])c1ccccc1F>>O=C(O)N1CCN(c2ccccc2[N+](=O)[O-])CC1,C-N 결합 형성,SNAr (친핵성 방향족 치환),plausible_but_unverified,구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다,0,0,0,,3,False,not_performed
+X221,O=C(OCc1ccccc1)N1CCN(c2ccccc2I)CC1>>Ic1ccccc1N1CCNCC1,작용기 변환,,requires_review,검토가 필요한 요인이 있다,0,0,1,후속 반응과의 양립 가능성,2,False,not_performed
+X222,Ic1ccccc1N1CCN(Cc2ccccc2)CC1.O=C(Cl)OCc1ccccc1>>O=C(OCc1ccccc1)N1CCN(c2ccccc2I)CC1,C-N 결합 형성,,plausible_but_unverified,구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다,0,0,0,,3,False,not_performed
+X223,Cc1ccc(N)c(C)c1.O=C1CNCCN1c1ccccc1S>>Cc1ccc(Sc2ccccc2N2CCNCC2=O)c(C)c1,C-S 결합 형성,다이아조늄 경유 싸이오에터화 (Sandmeyer 형),requires_review,검토가 필요한 중대한 요인이 있다,1,1,1,템플릿 선례 부족;후속 반응과의 양립 가능성;단계 수 과소 표시,2,False,not_performed
+X224,Cc1ccc(Cl)c(C)c1.O=C1CNCCN1c1ccccc1S>>Cc1ccc(Sc2ccccc2N2CCNCC2=O)c(C)c1,C-S 결합 형성,Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합),requires_review,검토가 필요한 요인이 있다,0,1,2,촉매 피독 가능성;후속 반응과의 양립 가능성;이탈기 반응성,3,False,not_performed
+X225,Cc1ccc(I)c(C)c1.O=C1CNCCN1c1ccccc1S>>Cc1ccc(Sc2ccccc2N2CCNCC2=O)c(C)c1,C-S 결합 형성,Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합),requires_review,검토가 필요한 요인이 있다,0,1,1,촉매 피독 가능성;후속 반응과의 양립 가능성,3,False,not_performed
+X226,Cc1ccc(F)c(C)c1.O=C1CNCCN1c1ccccc1S>>Cc1ccc(Sc2ccccc2N2CCNCC2=O)c(C)c1,C-S 결합 형성,Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합),requires_review,검토가 필요한 요인이 있다,0,2,1,촉매 피독 가능성;후속 반응과의 양립 가능성;이탈기 적합성,3,False,not_performed
+X227,Cc1ccc(Sc2ccccc2N2CCN(C(=O)OC(C)(C)C)CC2=O)c(C)c1>>Cc1ccc(Sc2ccccc2N2CCNCC2=O)c(C)c1,작용기 변환,,requires_review,검토가 필요한 요인이 있다,0,0,1,후속 반응과의 양립 가능성,2,False,not_performed
+X228,CC(C)(C)OC(=O)N1CCN(c2ccccc2S)C(=O)C1.Cc1ccc(I)c(C)c1>>Cc1ccc(Sc2ccccc2N2CCN(C(=O)OC(C)(C)C)CC2=O)c(C)c1,C-S 결합 형성,Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합),requires_review,검토가 필요한 요인이 있다,0,1,0,촉매 피독 가능성,3,False,not_performed
+X229,Cc1ccc(S)c(C)c1.O=C1CNCCN1c1ccccc1F>>Cc1ccc(Sc2ccccc2N2CCNCC2=O)c(C)c1,C-S 결합 형성,Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합),requires_review,검토가 필요한 요인이 있다,0,2,1,촉매 피독 가능성;후속 반응과의 양립 가능성;이탈기 적합성,3,False,not_performed
+X230,CC(C)(C)OC(=O)N1CCN(c2ccccc2F)C(=O)C1>>O=C1CNCCN1c1ccccc1F,작용기 변환,,requires_review,검토가 필요한 요인이 있다,0,0,1,후속 반응과의 양립 가능성,2,False,not_performed
+X231,CC(C)(C)OC(=O)N1CCNC(=O)C1.Fc1ccccc1I>>CC(C)(C)OC(=O)N1CCN(c2ccccc2F)C(=O)C1,C-N 결합 형성,Buchwald-Hartwig amination (Pd 촉매 C-N 교차결합),plausible_but_unverified,구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다,0,0,0,,3,False,not_performed
+X232,Cc1ccc(Sc2ccccc2N2CCNCC2=O)c(C)c1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1,작용기 변환,,requires_review,검토가 필요한 요인이 있다,0,0,1,후속 반응과의 양립 가능성,2,False,not_performed
+X233,Cc1ccc(Sc2ccccc2N2CCN(Cc3ccccc3)CC2=O)c(C)c1>>Cc1ccc(Sc2ccccc2N2CCNCC2=O)c(C)c1,작용기 변환,,requires_review,검토가 필요한 요인이 있다,0,1,1,템플릿 선례 부족;후속 반응과의 양립 가능성,1,False,not_performed
+X234,Cc1ccc(I)c(C)c1.O=C1CN(Cc2ccccc2)CCN1c1ccccc1S>>Cc1ccc(Sc2ccccc2N2CCN(Cc3ccccc3)CC2=O)c(C)c1,C-S 결합 형성,Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합),requires_review,검토가 필요한 요인이 있다,0,1,0,촉매 피독 가능성,3,False,not_performed
+X235,O=C1CN(Cc2ccccc2)CCN1.Sc1ccccc1I>>O=C1CN(Cc2ccccc2)CCN1c1ccccc1S,C-N 결합 형성,Buchwald-Hartwig amination (Pd 촉매 C-N 교차결합),requires_review,검토가 필요한 요인이 있다,0,1,0,촉매 피독 가능성,3,False,not_performed
+X236,Cc1ccc(Sc2ccccc2N2CCN(C(=O)c3ccccc3)CC2)c(C)c1>>Cc1ccc(Sc2ccccc2N2CCN(Cc3ccccc3)CC2)c(C)c1,작용기 변환,,plausible_but_unverified,구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다,0,0,0,,2,False,not_performed
+X237,Cc1ccc(Sc2ccccc2NC(=O)CNCCO)c(C)c1>>Cc1ccc(Sc2ccccc2N2CCNCC2=O)c(C)c1,C-N 결합 형성,,requires_review,검토가 필요한 요인이 있다,0,1,1,템플릿 선례 부족;후속 반응과의 양립 가능성,2,False,not_performed
+X238,Cc1ccc(Sc2ccccc2N)c(C)c1.NCCO.O=C(Cl)CCl>>Cc1ccc(Sc2ccccc2NC(=O)CNCCO)c(C)c1,고리 형성 (C-N 2개),이중 N-알킬화에 의한 피페라진 고리 형성,requires_review,검토가 필요한 중대한 요인이 있다,1,1,0,템플릿 선례 부족;중간체 안정성 / 경쟁 반응,2,False,not_performed
+X239,Cc1ccc(S)c(C)c1.Nc1ccccc1N1CCNCC1=O>>Cc1ccc(Sc2ccccc2N2CCNCC2=O)c(C)c1,C-S 결합 형성,다이아조늄 경유 싸이오에터화 (Sandmeyer 형),requires_review,검토가 필요한 중대한 요인이 있다,1,1,1,템플릿 선례 부족;후속 반응과의 양립 가능성;단계 수 과소 표시,2,False,not_performed
+X240,CC(C)(C)OC(=O)N1CCN(c2ccccc2N)C(=O)C1>>Nc1ccccc1N1CCNCC1=O,작용기 변환,,requires_review,검토가 필요한 요인이 있다,0,0,1,후속 반응과의 양립 가능성,2,False,not_performed
+X241,CC(C)(C)OC(=O)N1CCN(c2ccccc2[N+](=O)[O-])C(=O)C1>>CC(C)(C)OC(=O)N1CCN(c2ccccc2N)C(=O)C1,작용기 변환,,plausible_but_unverified,구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다,0,0,0,,2,False,not_performed
+X242,CC(C)(C)OC(=O)N1CCNC(=O)C1.O=[N+]([O-])c1ccccc1Br>>CC(C)(C)OC(=O)N1CCN(c2ccccc2[N+](=O)[O-])C(=O)C1,C-N 결합 형성,Buchwald-Hartwig amination (Pd 촉매 C-N 교차결합),plausible_but_unverified,구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다,0,0,0,,3,False,not_performed
+X243,Cc1ccc(S(=O)(=O)N2CCN(c3ccccc3Sc3ccc(C)cc3C)CC2)cc1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1,작용기 변환,,requires_review,검토가 필요한 요인이 있다,0,0,1,후속 반응과의 양립 가능성,2,False,not_performed
+X244,Cc1ccc(S(=O)(=O)N(CCCl)CCCl)cc1.Cc1ccc(Sc2ccccc2N)c(C)c1>>Cc1ccc(S(=O)(=O)N2CCN(c3ccccc3Sc3ccc(C)cc3C)CC2)cc1,고리 형성 (C-N 2개),이중 N-알킬화에 의한 피페라진 고리 형성,requires_review,검토가 필요한 중대한 요인이 있다,1,0,0,중간체 안정성 / 경쟁 반응,3,False,not_performed
+X245,Cc1ccc(S(=O)(=O)N(CCO)CCCl)cc1.O=S(Cl)Cl>>Cc1ccc(S(=O)(=O)N(CCCl)CCCl)cc1,기타 반응,,plausible_but_unverified,구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다,0,0,0,,2,False,not_performed
+X246,Cc1ccc(S(=O)(=O)Cl)cc1.OCCNCCCl>>Cc1ccc(S(=O)(=O)N(CCO)CCCl)cc1,기타 반응,,plausible_but_unverified,구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다,0,0,0,,2,False,not_performed
+X247,Cc1ccccc1.O=S(=O)(O)Cl>>Cc1ccc(S(=O)(=O)Cl)cc1,C-S 결합 형성,,plausible_but_unverified,구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다,0,0,0,,3,False,not_performed
+X248,Cc1ccc(S(=O)(=O)N2CCN(c3ccccc3I)CC2)cc1.Cc1ccc(S)c(C)c1>>Cc1ccc(S(=O)(=O)N2CCN(c3ccccc3Sc3ccc(C)cc3C)CC2)cc1,C-S 결합 형성,Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합),requires_review,검토가 필요한 요인이 있다,0,1,0,촉매 피독 가능성,3,False,not_performed
+X249,Cc1ccc(S(=O)(=O)Cl)cc1.Ic1ccccc1N1CCNCC1>>Cc1ccc(S(=O)(=O)N2CCN(c3ccccc3I)CC2)cc1,기타 반응,,plausible_but_unverified,구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다,0,0,0,,2,False,not_performed
+X250,Cc1ccc(I)c(C)c1.Cc1ccc(S(=O)(=O)N2CCN(c3ccccc3S)CC2)cc1>>Cc1ccc(S(=O)(=O)N2CCN(c3ccccc3Sc3ccc(C)cc3C)CC2)cc1,C-S 결합 형성,Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합),requires_review,검토가 필요한 요인이 있다,0,1,0,촉매 피독 가능성,3,False,not_performed
+X251,Cc1ccc(S(=O)(=O)Cl)cc1.Sc1ccccc1N1CCNCC1>>Cc1ccc(S(=O)(=O)N2CCN(c3ccccc3S)CC2)cc1,기타 반응,,plausible_but_unverified,구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다,0,0,0,,2,False,not_performed
+X252,Cc1ccc(F)c(C)c1.Cc1ccc(S(=O)(=O)N2CCN(c3ccccc3S)CC2)cc1>>Cc1ccc(S(=O)(=O)N2CCN(c3ccccc3Sc3ccc(C)cc3C)CC2)cc1,C-S 결합 형성,Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합),requires_review,검토가 필요한 요인이 있다,0,2,0,촉매 피독 가능성;이탈기 적합성,3,False,not_performed
+X253,Cc1ccc(N)c(C)c1.Cc1ccc(S(=O)(=O)N2CCN(c3ccccc3S)CC2)cc1>>Cc1ccc(S(=O)(=O)N2CCN(c3ccccc3Sc3ccc(C)cc3C)CC2)cc1,C-S 결합 형성,다이아조늄 경유 싸이오에터화 (Sandmeyer 형),requires_review,검토가 필요한 중대한 요인이 있다,1,1,0,템플릿 선례 부족;단계 수 과소 표시,2,False,not_performed
+X254,Cc1ccc(OS(=O)(=O)C(F)(F)F)c(C)c1.Sc1ccccc1N1CCNCC1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1,C-S 결합 형성,,requires_review,검토가 필요한 요인이 있다,0,0,1,후속 반응과의 양립 가능성,3,False,not_performed
+X255,Cc1ccc(O)c(C)c1.O=S(=O)(OS(=O)(=O)C(F)(F)F)C(F)(F)F>>Cc1ccc(OS(=O)(=O)C(F)(F)F)c(C)c1,기타 반응,,plausible_but_unverified,구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다,0,0,0,,2,False,not_performed
+X256,Cc1ccc(OS(=O)(=O)C(F)(F)F)c(C)c1.O=C(c1ccccc1)N1CCN(c2ccccc2S)CC1>>Cc1ccc(Sc2ccccc2N2CCN(C(=O)c3ccccc3)CC2)c(C)c1,C-S 결합 형성,,plausible_but_unverified,구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다,0,0,0,,3,False,not_performed
+X257,Cc1ccc(Sc2ccccc2N2CCN(S(=O)(=O)c3ccc([N+](=O)[O-])cc3)CC2)c(C)c1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1,작용기 변환,,requires_review,검토가 필요한 요인이 있다,0,1,1,템플릿 선례 부족;후속 반응과의 양립 가능성,1,False,not_performed
+X258,Cc1ccc(Cl)c(C)c1.O=[N+]([O-])c1ccc(S(=O)(=O)N2CCN(c3ccccc3S)CC2)cc1>>Cc1ccc(Sc2ccccc2N2CCN(S(=O)(=O)c3ccc([N+](=O)[O-])cc3)CC2)c(C)c1,C-S 결합 형성,Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합),requires_review,검토가 필요한 요인이 있다,0,1,1,촉매 피독 가능성;이탈기 반응성,3,False,not_performed
+X259,O=[N+]([O-])c1ccc(S(=O)(=O)Cl)cc1.Sc1ccccc1N1CCNCC1>>O=[N+]([O-])c1ccc(S(=O)(=O)N2CCN(c3ccccc3S)CC2)cc1,기타 반응,,plausible_but_unverified,구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다,0,0,0,,2,False,not_performed
+X260,O=S(=O)(O)Cl.O=[N+]([O-])c1ccccc1>>O=[N+]([O-])c1ccc(S(=O)(=O)Cl)cc1,C-S 결합 형성,,plausible_but_unverified,구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다,0,0,0,,3,False,not_performed
+X261,Cc1ccc(S)c(C)c1.O=[N+]([O-])c1ccc(S(=O)(=O)N2CCN(c3ccccc3I)CC2)cc1>>Cc1ccc(Sc2ccccc2N2CCN(S(=O)(=O)c3ccc([N+](=O)[O-])cc3)CC2)c(C)c1,C-S 결합 형성,Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합),requires_review,검토가 필요한 요인이 있다,0,1,0,촉매 피독 가능성,3,False,not_performed
+X262,Ic1ccccc1N1CCNCC1.O=[N+]([O-])c1ccc(S(=O)(=O)Cl)cc1>>O=[N+]([O-])c1ccc(S(=O)(=O)N2CCN(c3ccccc3I)CC2)cc1,기타 반응,,plausible_but_unverified,구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다,0,0,0,,2,False,not_performed
+X263,Cc1ccc(Sc2ccccc2F)c(C)c1.O=[N+]([O-])c1ccc(S(=O)(=O)N2CCNCC2)cc1>>Cc1ccc(Sc2ccccc2N2CCN(S(=O)(=O)c3ccc([N+](=O)[O-])cc3)CC2)c(C)c1,C-N 결합 형성,SNAr (친핵성 방향족 치환),plausible_but_unverified,구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다,0,0,0,,3,False,not_performed
+X264,C1CNCCN1.O=[N+]([O-])c1ccc(S(=O)(=O)Cl)cc1>>O=[N+]([O-])c1ccc(S(=O)(=O)N2CCNCC2)cc1,기타 반응,,requires_review,검토가 필요한 요인이 있다,0,1,1,위치선택성 / 과반응;후속 반응과의 양립 가능성,2,False,not_performed
+X265,Cc1ccc(Sc2ccccc2Cl)c(C)c1.O=[N+]([O-])c1ccc(S(=O)(=O)N2CCNCC2)cc1>>Cc1ccc(Sc2ccccc2N2CCN(S(=O)(=O)c3ccc([N+](=O)[O-])cc3)CC2)c(C)c1,C-N 결합 형성,Buchwald-Hartwig amination (Pd 촉매 C-N 교차결합),requires_review,검토가 필요한 요인이 있다,0,1,1,촉매 피독 가능성;이탈기 반응성,3,False,not_performed
+X266,Cc1ccc(F)c(C)c1.O=[N+]([O-])c1ccc(S(=O)(=O)N2CCN(c3ccccc3S)CC2)cc1>>Cc1ccc(Sc2ccccc2N2CCN(S(=O)(=O)c3ccc([N+](=O)[O-])cc3)CC2)c(C)c1,C-S 결합 형성,Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합),requires_review,검토가 필요한 요인이 있다,0,2,0,촉매 피독 가능성;이탈기 적합성,3,False,not_performed
+X267,Cc1ccc(I)c(C)c1.O=[N+]([O-])c1ccc(S(=O)(=O)N2CCN(c3ccccc3S)CC2)cc1>>Cc1ccc(Sc2ccccc2N2CCN(S(=O)(=O)c3ccc([N+](=O)[O-])cc3)CC2)c(C)c1,C-S 결합 형성,Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합),requires_review,검토가 필요한 요인이 있다,0,1,0,촉매 피독 가능성,3,False,not_performed
+X268,Cc1ccc(N)c(C)c1.O=[N+]([O-])c1ccc(S(=O)(=O)N2CCN(c3ccccc3S)CC2)cc1>>Cc1ccc(Sc2ccccc2N2CCN(S(=O)(=O)c3ccc([N+](=O)[O-])cc3)CC2)c(C)c1,C-S 결합 형성,다이아조늄 경유 싸이오에터화 (Sandmeyer 형),requires_review,검토가 필요한 중대한 요인이 있다,1,1,0,템플릿 선례 부족;단계 수 과소 표시,2,False,not_performed
+X269,NCc1ccccc1.Sc1ccccc1N(CCCl)CCCl>>Sc1ccccc1N1CCN(Cc2ccccc2)CC1,고리 형성 (C-N 2개),이중 N-알킬화에 의한 피페라진 고리 형성,requires_review,검토가 필요한 중대한 요인이 있다,1,0,0,중간체 안정성 / 경쟁 반응,3,False,not_performed
+X270,O=S(Cl)Cl.OCCN(CCCl)c1ccccc1S>>Sc1ccccc1N(CCCl)CCCl,기타 반응,,plausible_but_unverified,구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다,0,0,0,,2,False,not_performed
+X271,O=S(Cl)Cl.OCCN(CCO)c1ccccc1S>>OCCN(CCCl)c1ccccc1S,기타 반응,,plausible_but_unverified,구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다,0,0,0,,2,False,not_performed
+X272,Cc1ccc(S(=O)(=O)N2CCN(c3ccccc3S)CC2)cc1>>Sc1ccccc1N1CCNCC1,작용기 변환,,requires_review,검토가 필요한 요인이 있다,0,0,1,후속 반응과의 양립 가능성,2,False,not_performed
+X273,Cc1ccc(S(N)(=O)=O)cc1.Sc1ccccc1N(CCCl)CCCl>>Cc1ccc(S(=O)(=O)N2CCN(c3ccccc3S)CC2)cc1,고리 형성 (C-N 2개),이중 N-알킬화에 의한 피페라진 고리 형성,requires_review,검토가 필요한 중대한 요인이 있다,1,0,0,중간체 안정성 / 경쟁 반응,3,False,not_performed
+X274,O=[N+]([O-])c1ccc(S(=O)(=O)N2CCN(c3ccccc3S)CC2)cc1>>Sc1ccccc1N1CCNCC1,작용기 변환,,requires_review,검토가 필요한 요인이 있다,0,1,1,템플릿 선례 부족;후속 반응과의 양립 가능성,1,False,not_performed
+X275,Fc1ccccc1S.O=[N+]([O-])c1ccc(S(=O)(=O)N2CCNCC2)cc1>>O=[N+]([O-])c1ccc(S(=O)(=O)N2CCN(c3ccccc3S)CC2)cc1,C-N 결합 형성,SNAr (친핵성 방향족 치환),plausible_but_unverified,구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다,0,0,0,,3,False,not_performed
+X276,Cc1ccc(S(=O)(=O)N(CCCl)CCCl)cc1.Nc1ccccc1S>>Cc1ccc(S(=O)(=O)N2CCN(c3ccccc3S)CC2)cc1,고리 형성 (C-N 2개),이중 N-알킬화에 의한 피페라진 고리 형성,requires_review,검토가 필요한 중대한 요인이 있다,1,0,0,중간체 안정성 / 경쟁 반응,3,False,not_performed
+X277,ClCCN(CCCl)c1ccccc1I.NCc1ccccc1>>Ic1ccccc1N1CCN(Cc2ccccc2)CC1,고리 형성 (C-N 2개),이중 N-알킬화에 의한 피페라진 고리 형성,requires_review,검토가 필요한 중대한 요인이 있다,1,0,0,중간체 안정성 / 경쟁 반응,3,False,not_performed
+X278,O=S(Cl)Cl.OCCN(CCCl)c1ccccc1I>>ClCCN(CCCl)c1ccccc1I,기타 반응,,plausible_but_unverified,구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다,0,0,0,,2,False,not_performed
+X279,O=S(Cl)Cl.OCCN(CCO)c1ccccc1I>>OCCN(CCCl)c1ccccc1I,기타 반응,,plausible_but_unverified,구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다,0,0,0,,2,False,not_performed
+X280,Cc1ccc(Sc2ccccc2N(CCCl)CCCl)c(C)c1.NCc1ccccc1>>Cc1ccc(Sc2ccccc2N2CCN(Cc3ccccc3)CC2)c(C)c1,고리 형성 (C-N 2개),이중 N-알킬화에 의한 피페라진 고리 형성,requires_review,검토가 필요한 중대한 요인이 있다,1,0,0,중간체 안정성 / 경쟁 반응,3,False,not_performed
+X281,Cc1ccc(I)c(C)c1.Sc1ccccc1N(CCCl)CCCl>>Cc1ccc(Sc2ccccc2N(CCCl)CCCl)c(C)c1,C-S 결합 형성,Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합),requires_review,검토가 필요한 요인이 있다,0,1,0,촉매 피독 가능성,3,False,not_performed
+X282,Cc1ccc(S)c(C)c1.ClCCN(CCCl)c1ccccc1I>>Cc1ccc(Sc2ccccc2N(CCCl)CCCl)c(C)c1,C-S 결합 형성,Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합),requires_review,검토가 필요한 요인이 있다,0,1,0,촉매 피독 가능성,3,False,not_performed
+X283,Cc1ccc(S(N)(=O)=O)cc1.Cc1ccc(Sc2ccccc2N(CCCl)CCCl)c(C)c1>>Cc1ccc(S(=O)(=O)N2CCN(c3ccccc3Sc3ccc(C)cc3C)CC2)cc1,고리 형성 (C-N 2개),이중 N-알킬화에 의한 피페라진 고리 형성,requires_review,검토가 필요한 중대한 요인이 있다,1,0,0,중간체 안정성 / 경쟁 반응,3,False,not_performed
+X284,CCCCOC(N)=O.Cc1ccc(Sc2ccccc2N(CCCl)CCCl)c(C)c1>>CCCCOC(=O)N1CCN(c2ccccc2Sc2ccc(C)cc2C)CC1,고리 형성 (C-N 2개),이중 N-알킬화에 의한 피페라진 고리 형성,requires_review,검토가 필요한 중대한 요인이 있다,1,0,0,중간체 안정성 / 경쟁 반응,3,False,not_performed
+X285,Cc1ccc(Sc2ccccc2N(CCCl)CCCl)c(C)c1.NC(=O)O>>Cc1ccc(Sc2ccccc2N2CCN(C(=O)O)CC2)c(C)c1,고리 형성 (C-N 2개),이중 N-알킬화에 의한 피페라진 고리 형성,requires_review,검토가 필요한 중대한 요인이 있다,1,0,0,중간체 안정성 / 경쟁 반응,3,False,not_performed
+X286,Cc1ccc(O)c(C)c1.O=S(=O)(N(c1ccccc1)S(=O)(=O)C(F)(F)F)C(F)(F)F>>Cc1ccc(OS(=O)(=O)C(F)(F)F)c(C)c1,기타 반응,,plausible_but_unverified,구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다,0,0,0,,2,False,not_performed
+X287,BrBr.Cc1ccc(Sc2ccccc2)c(C)c1>>Cc1ccc(Sc2ccccc2Br)c(C)c1,기타 반응,,plausible_but_unverified,구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다,0,0,0,,2,False,not_performed
+X288,Brc1ccccc1I.Cc1ccc(S)c(C)c1>>Cc1ccc(Sc2ccccc2Br)c(C)c1,C-S 결합 형성,Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합),requires_review,검토가 필요한 요인이 있다,0,1,0,촉매 피독 가능성,3,False,not_performed
+X289,I.Nc1ccccc1Br>>Brc1ccccc1I,기타 반응,,plausible_but_unverified,구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다,0,0,0,,2,False,not_performed
+X290,Cc1ccc(OS(=O)(=O)C(F)(F)F)c(C)c1.Fc1ccccc1S>>Cc1ccc(Sc2ccccc2F)c(C)c1,C-S 결합 형성,,plausible_but_unverified,구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다,0,0,0,,3,False,not_performed
+X291,Cc1ccc(S)c(C)c1.O=S(=O)(Oc1ccccc1F)C(F)(F)F>>Cc1ccc(Sc2ccccc2F)c(C)c1,C-S 결합 형성,,plausible_but_unverified,구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다,0,0,0,,3,False,not_performed
+X292,O=S(=O)(OS(=O)(=O)C(F)(F)F)C(F)(F)F.Oc1ccccc1F>>O=S(=O)(Oc1ccccc1F)C(F)(F)F,기타 반응,,plausible_but_unverified,구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다,0,0,0,,2,False,not_performed
+X293,Cc1ccc(S)c(C)c1.O=S(=O)(Oc1ccccc1Cl)C(F)(F)F>>Cc1ccc(Sc2ccccc2Cl)c(C)c1,C-S 결합 형성,,plausible_but_unverified,구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다,0,0,0,,3,False,not_performed
+X294,O=S(=O)(OS(=O)(=O)C(F)(F)F)C(F)(F)F.Oc1ccccc1Cl>>O=S(=O)(Oc1ccccc1Cl)C(F)(F)F,기타 반응,,plausible_but_unverified,구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다,0,0,0,,2,False,not_performed
+X295,Cc1ccc(OS(=O)(=O)C(F)(F)F)c(C)c1.O=C1CN(c2ccccc2S)CCN1>>Cc1ccc(Sc2ccccc2N2CCNC(=O)C2)c(C)c1,C-S 결합 형성,,requires_review,검토가 필요한 요인이 있다,0,0,1,후속 반응과의 양립 가능성,3,False,not_performed
+X296,Cc1ccc(Sc2ccccc2N2CCN(C#N)CC2)c(C)c1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1,작용기 변환,,requires_review,검토가 필요한 요인이 있다,0,0,1,후속 반응과의 양립 가능성,2,False,not_performed
+X297,Cc1ccc(Sc2ccccc2F)c(C)c1.N#CN1CCNCC1>>Cc1ccc(Sc2ccccc2N2CCN(C#N)CC2)c(C)c1,C-N 결합 형성,SNAr (친핵성 방향족 치환),requires_review,검토가 필요한 중대한 요인이 있다,1,0,0,SNAr 활성화 부족,3,False,not_performed
+X298,C1CNCCN1.N#CBr>>N#CN1CCNCC1,C-N 결합 형성,,requires_review,검토가 필요한 중대한 요인이 있다,1,0,1,위치선택성 / 과반응;후속 반응과의 양립 가능성,3,False,not_performed
+X299,Cc1ccc(OS(=O)(=O)C(F)(F)F)c(C)c1.Sc1ccccc1>>Cc1ccc(Sc2ccccc2)c(C)c1,C-S 결합 형성,,plausible_but_unverified,구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다,0,0,0,,3,False,not_performed
+X300,Nc1ccc(N(S(=O)(=O)C(F)(F)F)S(=O)(=O)C(F)(F)F)cc1>>O=S(=O)(N(c1ccccc1)S(=O)(=O)C(F)(F)F)C(F)(F)F,작용기 변환,,plausible_but_unverified,구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다,0,0,0,,2,False,not_performed
+X301,Nc1cccc(N(S(=O)(=O)C(F)(F)F)S(=O)(=O)C(F)(F)F)c1>>O=S(=O)(N(c1ccccc1)S(=O)(=O)C(F)(F)F)C(F)(F)F,작용기 변환,,plausible_but_unverified,구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다,0,0,0,,2,False,not_performed
+X302,Nc1ccccc1N(S(=O)(=O)C(F)(F)F)S(=O)(=O)C(F)(F)F>>O=S(=O)(N(c1ccccc1)S(=O)(=O)C(F)(F)F)C(F)(F)F,작용기 변환,,plausible_but_unverified,구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다,0,0,0,,2,False,not_performed
+X303,Cc1ccc(S)c(C)c1.Ic1ccccc1I>>Cc1ccc(Sc2ccccc2I)c(C)c1,C-S 결합 형성,Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합),requires_review,검토가 필요한 요인이 있다,0,1,0,촉매 피독 가능성,3,False,not_performed
+X304,II.Ic1ccccc1>>Ic1ccccc1I,기타 반응,,plausible_but_unverified,구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다,0,0,0,,2,False,not_performed
+X305,Cc1ccc(Sc2ccccc2)c(C)c1.II>>Cc1ccc(Sc2ccccc2I)c(C)c1,기타 반응,,plausible_but_unverified,구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다,0,0,0,,2,False,not_performed
+X306,Cc1ccc(Sc2ccccc2Br)c(C)c1.II>>Cc1ccc(Sc2ccccc2I)c(C)c1,기타 반응,,plausible_but_unverified,구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다,0,0,0,,2,False,not_performed
+X307,C1CNCCN1.Cc1ccc(Sc2ccccc2OS(=O)(=O)C(F)(F)F)c(C)c1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1,C-N 결합 형성,,requires_review,검토가 필요한 중대한 요인이 있다,1,0,1,위치선택성 / 과반응;후속 반응과의 양립 가능성,3,False,not_performed
+X308,Cc1ccc(Sc2ccccc2O)c(C)c1.O=S(=O)(OS(=O)(=O)C(F)(F)F)C(F)(F)F>>Cc1ccc(Sc2ccccc2OS(=O)(=O)C(F)(F)F)c(C)c1,기타 반응,,plausible_but_unverified,구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다,0,0,0,,2,False,not_performed
+X309,Cc1ccc(Sc2ccccc2O)c(C)c1.O=S(=O)(N(c1ccccc1)S(=O)(=O)C(F)(F)F)C(F)(F)F>>Cc1ccc(Sc2ccccc2OS(=O)(=O)C(F)(F)F)c(C)c1,기타 반응,,plausible_but_unverified,구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다,0,0,0,,2,False,not_performed
+X310,Cc1ccc(F)c(C)c1.O=S(=O)(Oc1ccccc1S)C(F)(F)F>>Cc1ccc(Sc2ccccc2OS(=O)(=O)C(F)(F)F)c(C)c1,C-S 결합 형성,Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합),requires_review,검토가 필요한 요인이 있다,0,2,0,촉매 피독 가능성;이탈기 적합성,3,False,not_performed
+X311,O=S(=O)(OS(=O)(=O)C(F)(F)F)C(F)(F)F.Oc1ccccc1S>>O=S(=O)(Oc1ccccc1S)C(F)(F)F,기타 반응,,plausible_but_unverified,구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다,0,0,0,,2,False,not_performed
+X312,Cc1ccc(S)c(C)c1.O=S(=O)(Oc1ccccc1I)C(F)(F)F>>Cc1ccc(Sc2ccccc2OS(=O)(=O)C(F)(F)F)c(C)c1,C-S 결합 형성,Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합),requires_review,검토가 필요한 요인이 있다,0,1,0,촉매 피독 가능성,3,False,not_performed
+X313,O=S(=O)(OS(=O)(=O)C(F)(F)F)C(F)(F)F.Oc1ccccc1I>>O=S(=O)(Oc1ccccc1I)C(F)(F)F,기타 반응,,plausible_but_unverified,구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다,0,0,0,,2,False,not_performed
+X314,Cc1ccc(S)c(C)c1.O=S(=O)(Oc1ccccc1Cl)C(F)(F)F>>Cc1ccc(Sc2ccccc2OS(=O)(=O)C(F)(F)F)c(C)c1,C-S 결합 형성,Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합),requires_review,검토가 필요한 요인이 있다,0,1,1,촉매 피독 가능성;이탈기 반응성,3,False,not_performed
+X315,Cc1ccc(Br)c(C)c1.O=S(=O)(Oc1ccccc1S)C(F)(F)F>>Cc1ccc(Sc2ccccc2OS(=O)(=O)C(F)(F)F)c(C)c1,C-S 결합 형성,Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합),requires_review,검토가 필요한 요인이 있다,0,1,0,촉매 피독 가능성,3,False,not_performed
+X316,Cc1ccc(S)c(C)c1.O=S(=O)(Oc1ccccc1F)C(F)(F)F>>Cc1ccc(Sc2ccccc2OS(=O)(=O)C(F)(F)F)c(C)c1,C-S 결합 형성,Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합),requires_review,검토가 필요한 요인이 있다,0,2,0,촉매 피독 가능성;이탈기 적합성,3,False,not_performed
+X317,Cc1ccc(I)c(C)c1.O=S(=O)(Oc1ccccc1S)C(F)(F)F>>Cc1ccc(Sc2ccccc2OS(=O)(=O)C(F)(F)F)c(C)c1,C-S 결합 형성,Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합),requires_review,검토가 필요한 요인이 있다,0,1,0,촉매 피독 가능성,3,False,not_performed
+X318,Cc1ccc(Cl)c(C)c1.O=S(=O)(Oc1ccccc1S)C(F)(F)F>>Cc1ccc(Sc2ccccc2OS(=O)(=O)C(F)(F)F)c(C)c1,C-S 결합 형성,Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합),requires_review,검토가 필요한 요인이 있다,0,1,1,촉매 피독 가능성;이탈기 반응성,3,False,not_performed
+X319,Cc1ccc(S)c(C)c1.O=S(=O)(Oc1ccccc1Br)C(F)(F)F>>Cc1ccc(Sc2ccccc2OS(=O)(=O)C(F)(F)F)c(C)c1,C-S 결합 형성,Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합),requires_review,검토가 필요한 요인이 있다,0,1,0,촉매 피독 가능성,3,False,not_performed
+X320,O=S(=O)(OS(=O)(=O)C(F)(F)F)C(F)(F)F.Oc1ccccc1Br>>O=S(=O)(Oc1ccccc1Br)C(F)(F)F,기타 반응,,plausible_but_unverified,구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다,0,0,0,,2,False,not_performed
+X321,Brc1ccccc1I.C1CNCCN1>>Ic1ccccc1N1CCNCC1,C-N 결합 형성,Buchwald-Hartwig amination (Pd 촉매 C-N 교차결합),requires_review,검토가 필요한 중대한 요인이 있다,1,0,1,위치선택성 / 과반응;후속 반응과의 양립 가능성,3,False,not_performed
+X322,C1CNCCN1.Ic1ccccc1I>>Ic1ccccc1N1CCNCC1,C-N 결합 형성,Buchwald-Hartwig amination (Pd 촉매 C-N 교차결합),requires_review,검토가 필요한 중대한 요인이 있다,1,0,1,위치선택성 / 과반응;후속 반응과의 양립 가능성,3,False,not_performed
+X323,Cc1ccc(S)c(C)c1.O=S(=O)(Oc1ccccc1N1CCNCC1)C(F)(F)F>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1,C-S 결합 형성,,requires_review,검토가 필요한 요인이 있다,0,0,1,후속 반응과의 양립 가능성,3,False,not_performed
+X324,C1CNCCN1.O=S(=O)(Oc1ccccc1Br)C(F)(F)F>>O=S(=O)(Oc1ccccc1N1CCNCC1)C(F)(F)F,C-N 결합 형성,Buchwald-Hartwig amination (Pd 촉매 C-N 교차결합),requires_review,검토가 필요한 중대한 요인이 있다,1,1,1,촉매 피독 가능성;위치선택성 / 과반응;후속 반응과의 양립 가능성,3,False,not_performed
+X325,C1CNCCN1.O=S(=O)(Oc1ccccc1F)C(F)(F)F>>O=S(=O)(Oc1ccccc1N1CCNCC1)C(F)(F)F,C-N 결합 형성,SNAr (친핵성 방향족 치환),requires_review,검토가 필요한 중대한 요인이 있다,2,0,1,위치선택성 / 과반응;후속 반응과의 양립 가능성;SNAr 활성화 부족,3,False,not_performed
+X326,C1CNCCN1.O=S(=O)(Oc1ccccc1Cl)C(F)(F)F>>O=S(=O)(Oc1ccccc1N1CCNCC1)C(F)(F)F,C-N 결합 형성,Buchwald-Hartwig amination (Pd 촉매 C-N 교차결합),requires_review,검토가 필요한 중대한 요인이 있다,1,1,2,촉매 피독 가능성;위치선택성 / 과반응;후속 반응과의 양립 가능성;이탈기 반응성,3,False,not_performed
+X327,Br.Cc1ccc(Sc2ccccc2N)c(C)c1>>Cc1ccc(Sc2ccccc2Br)c(C)c1,기타 반응,,plausible_but_unverified,구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다,0,0,0,,2,False,not_performed
+X328,Cc1ccc(Sc2ccccc2N)c(C)c1.F>>Cc1ccc(Sc2ccccc2F)c(C)c1,기타 반응,,plausible_but_unverified,구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다,0,0,0,,2,False,not_performed
+X329,Cc1ccc(Sc2ccccc2N)c(C)c1.Cl>>Cc1ccc(Sc2ccccc2Cl)c(C)c1,기타 반응,,plausible_but_unverified,구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다,0,0,0,,2,False,not_performed
+X330,Cc1ccc(S(=O)(=O)N2CCN(c3ccccc3F)CC2)cc1.Cc1ccc(S)c(C)c1>>Cc1ccc(S(=O)(=O)N2CCN(c3ccccc3Sc3ccc(C)cc3C)CC2)cc1,C-S 결합 형성,Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합),requires_review,검토가 필요한 요인이 있다,0,2,0,촉매 피독 가능성;이탈기 적합성,3,False,not_performed
+X331,Cc1ccc(S(=O)(=O)Cl)cc1.Fc1ccccc1N1CCNCC1>>Cc1ccc(S(=O)(=O)N2CCN(c3ccccc3F)CC2)cc1,기타 반응,,plausible_but_unverified,구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다,0,0,0,,2,False,not_performed
+X332,Cc1ccc(S)c(C)c1.O=CN1CCN(c2ccccc2I)CC1>>Cc1ccc(Sc2ccccc2N2CCN(C=O)CC2)c(C)c1,C-S 결합 형성,Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합),requires_review,검토가 필요한 요인이 있다,0,1,0,촉매 피독 가능성,3,False,not_performed
+X333,Ic1ccccc1N1CCNCC1.O=CO>>O=CN1CCN(c2ccccc2I)CC1,C-N 결합 형성,,plausible_but_unverified,구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다,0,0,0,,3,False,not_performed
+X334,O=COP(=O)(O)O>>O=CO,작용기 변환,,requires_review,검토가 필요한 요인이 있다,0,1,0,템플릿 선례 부족,1,False,not_performed
+X335,Cc1ccc(N)c(C)c1.O=CN1CCN(c2ccccc2S)CC1>>Cc1ccc(Sc2ccccc2N2CCN(C=O)CC2)c(C)c1,C-S 결합 형성,다이아조늄 경유 싸이오에터화 (Sandmeyer 형),requires_review,검토가 필요한 중대한 요인이 있다,1,1,0,템플릿 선례 부족;단계 수 과소 표시,2,False,not_performed
+X336,O=CO.Sc1ccccc1N1CCNCC1>>O=CN1CCN(c2ccccc2S)CC1,C-N 결합 형성,,plausible_but_unverified,구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다,0,0,0,,3,False,not_performed
+X337,Cc1ccc(Cl)c(C)c1.O=CN1CCN(c2ccccc2S)CC1>>Cc1ccc(Sc2ccccc2N2CCN(C=O)CC2)c(C)c1,C-S 결합 형성,Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합),requires_review,검토가 필요한 요인이 있다,0,1,1,촉매 피독 가능성;이탈기 반응성,3,False,not_performed
+X338,Cc1ccc(I)c(C)c1.O=CN1CCN(c2ccccc2S)CC1>>Cc1ccc(Sc2ccccc2N2CCN(C=O)CC2)c(C)c1,C-S 결합 형성,Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합),requires_review,검토가 필요한 요인이 있다,0,1,0,촉매 피독 가능성,3,False,not_performed
+X339,Cc1ccc(F)c(C)c1.O=CN1CCN(c2ccccc2S)CC1>>Cc1ccc(Sc2ccccc2N2CCN(C=O)CC2)c(C)c1,C-S 결합 형성,Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합),requires_review,검토가 필요한 요인이 있다,0,2,0,촉매 피독 가능성;이탈기 적합성,3,False,not_performed
+X340,Cc1ccc(S)c(C)c1.N#CN1CCN(c2ccccc2I)CC1>>Cc1ccc(Sc2ccccc2N2CCN(C#N)CC2)c(C)c1,C-S 결합 형성,Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합),requires_review,검토가 필요한 요인이 있다,0,1,0,촉매 피독 가능성,3,False,not_performed
+X341,CN1CCN(c2ccccc2I)CC1.N#CBr>>N#CN1CCN(c2ccccc2I)CC1,C-N 결합 형성,,plausible_but_unverified,구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다,0,0,0,,3,False,not_performed
+X342,O=[N+]([O-])c1ccccc1N(S(=O)(=O)C(F)(F)F)S(=O)(=O)C(F)(F)F>>Nc1ccccc1N(S(=O)(=O)C(F)(F)F)S(=O)(=O)C(F)(F)F,작용기 변환,,plausible_but_unverified,구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다,0,0,0,,2,False,not_performed
+X343,Cc1ccc(Sc2ccccc2N)c(C)c1.I>>Cc1ccc(Sc2ccccc2I)c(C)c1,기타 반응,,plausible_but_unverified,구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다,0,0,0,,2,False,not_performed
+X344,Cc1ccc(Sc2ccccc2N)c(C)c1.II>>Cc1ccc(Sc2ccccc2I)c(C)c1,기타 반응,,plausible_but_unverified,구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다,0,0,0,,2,False,not_performed
+X345,O=[N+]([O-])c1cccc(N(S(=O)(=O)C(F)(F)F)S(=O)(=O)C(F)(F)F)c1>>Nc1cccc(N(S(=O)(=O)C(F)(F)F)S(=O)(=O)C(F)(F)F)c1,작용기 변환,,plausible_but_unverified,구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다,0,0,0,,2,False,not_performed
+X346,Cc1ccc(S)c(C)c1.O=C(c1ccccc1)N1CCN(c2ccccc2OS(=O)(=O)C(F)(F)F)CC1>>Cc1ccc(Sc2ccccc2N2CCN(C(=O)c3ccccc3)CC2)c(C)c1,C-S 결합 형성,,plausible_but_unverified,구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다,0,0,0,,3,False,not_performed
+X347,O=C(Cl)c1ccccc1.O=S(=O)(Oc1ccccc1N1CCNCC1)C(F)(F)F>>O=C(c1ccccc1)N1CCN(c2ccccc2OS(=O)(=O)C(F)(F)F)CC1,C-N 결합 형성,,plausible_but_unverified,구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다,0,0,0,,3,False,not_performed
+X348,O=S(=O)(OS(=O)(=O)C(F)(F)F)C(F)(F)F.Oc1ccccc1N1CCNCC1>>O=S(=O)(Oc1ccccc1N1CCNCC1)C(F)(F)F,기타 반응,,requires_review,검토가 필요한 요인이 있다,0,0,1,후속 반응과의 양립 가능성,2,False,not_performed
+X349,Cc1ccc(S)c(C)c1.O=C(O)N1CCN(c2ccccc2Br)CC1>>Cc1ccc(Sc2ccccc2N2CCN(C(=O)O)CC2)c(C)c1,C-S 결합 형성,Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합),requires_review,검토가 필요한 요인이 있다,0,1,0,촉매 피독 가능성,3,False,not_performed
+X350,BrBr.O=C(O)N1CCN(c2ccccc2)CC1>>O=C(O)N1CCN(c2ccccc2Br)CC1,기타 반응,,plausible_but_unverified,구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다,0,0,0,,2,False,not_performed
+X351,Brc1ccccc1.O=C(O)N1CCNCC1>>O=C(O)N1CCN(c2ccccc2)CC1,C-N 결합 형성,Buchwald-Hartwig amination (Pd 촉매 C-N 교차결합),plausible_but_unverified,구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다,0,0,0,,3,False,not_performed
+X352,Cc1ccc(S)c(C)c1.O=[N+]([O-])c1ccc(S(=O)(=O)N2CCN(c3ccccc3F)CC2)cc1>>Cc1ccc(Sc2ccccc2N2CCN(S(=O)(=O)c3ccc([N+](=O)[O-])cc3)CC2)c(C)c1,C-S 결합 형성,Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합),requires_review,검토가 필요한 요인이 있다,0,2,0,촉매 피독 가능성;이탈기 적합성,3,False,not_performed
+X353,Fc1ccccc1N1CCNCC1.O=[N+]([O-])c1ccc(S(=O)(=O)Cl)cc1>>O=[N+]([O-])c1ccc(S(=O)(=O)N2CCN(c3ccccc3F)CC2)cc1,기타 반응,,plausible_but_unverified,구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다,0,0,0,,2,False,not_performed
+X354,Cc1ccc(S)c(C)c1.Nc1ccccc1N1CCN(S(=O)(=O)c2ccc([N+](=O)[O-])cc2)CC1>>Cc1ccc(Sc2ccccc2N2CCN(S(=O)(=O)c3ccc([N+](=O)[O-])cc3)CC2)c(C)c1,C-S 결합 형성,다이아조늄 경유 싸이오에터화 (Sandmeyer 형),requires_review,검토가 필요한 중대한 요인이 있다,1,1,0,템플릿 선례 부족;단계 수 과소 표시,2,False,not_performed
+X355,Nc1ccccc1N1CCNCC1.O=[N+]([O-])c1ccc(S(=O)(=O)Cl)cc1>>Nc1ccccc1N1CCN(S(=O)(=O)c2ccc([N+](=O)[O-])cc2)CC1,기타 반응,,plausible_but_unverified,구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다,0,0,0,,2,False,not_performed
+X356,Cc1ccc(S)c(C)c1.O=[N+]([O-])c1ccc(S(=O)(=O)N2CCN(c3ccccc3Cl)CC2)cc1>>Cc1ccc(Sc2ccccc2N2CCN(S(=O)(=O)c3ccc([N+](=O)[O-])cc3)CC2)c(C)c1,C-S 결합 형성,Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합),requires_review,검토가 필요한 요인이 있다,0,1,1,촉매 피독 가능성;이탈기 반응성,3,False,not_performed
+X357,Clc1ccccc1N1CCNCC1.O=[N+]([O-])c1ccc(S(=O)(=O)Cl)cc1>>O=[N+]([O-])c1ccc(S(=O)(=O)N2CCN(c3ccccc3Cl)CC2)cc1,기타 반응,,plausible_but_unverified,구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다,0,0,0,,2,False,not_performed

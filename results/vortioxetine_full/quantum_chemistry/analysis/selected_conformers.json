@@ -1,0 +1,135 @@
+{
+ "generated_at": "2026-12-15T15:37:44Z",
+ "selection": {
+  "M01": {
+   "molecule_id": "M01",
+   "name": "1-(2-bromophenyl)piperazine",
+   "representative_conformer": "M01_c1",
+   "conformers_compared": 2,
+   "basis": "같은 방법·전하·스핀 상태·계산 환경에서 수렴한 conformer 중 heat of formation 이 가장 낮은 것을 대표로 골랐다.",
+   "conditions_identical": true,
+   "energy_spread_kcal_mol": 3.4178,
+   "caveat": "제한된 conformer 탐색 결과다. 전역 최저 에너지 구조라고 단정하지 않는다."
+  },
+  "M02": {
+   "molecule_id": "M02",
+   "name": "2,4-dimethylbenzenethiol",
+   "representative_conformer": "M02_c1",
+   "conformers_compared": 1,
+   "basis": "같은 방법·전하·스핀 상태·계산 환경에서 수렴한 conformer 중 heat of formation 이 가장 낮은 것을 대표로 골랐다.",
+   "conditions_identical": true,
+   "energy_spread_kcal_mol": 0.0,
+   "caveat": "제한된 conformer 탐색 결과다. 전역 최저 에너지 구조라고 단정하지 않는다."
+  },
+  "M03": {
+   "molecule_id": "M03",
+   "name": "vortioxetine (free base)",
+   "representative_conformer": "M03_c3",
+   "conformers_compared": 3,
+   "basis": "같은 방법·전하·스핀 상태·계산 환경에서 수렴한 conformer 중 heat of formation 이 가장 낮은 것을 대표로 골랐다.",
+   "conditions_identical": true,
+   "energy_spread_kcal_mol": 3.8633,
+   "caveat": "제한된 conformer 탐색 결과다. 전역 최저 에너지 구조라고 단정하지 않는다."
+  },
+  "M04": {
+   "molecule_id": "M04",
+   "name": "piperazine",
+   "representative_conformer": "M04_c2",
+   "conformers_compared": 2,
+   "basis": "같은 방법·전하·스핀 상태·계산 환경에서 수렴한 conformer 중 heat of formation 이 가장 낮은 것을 대표로 골랐다.",
+   "conditions_identical": true,
+   "energy_spread_kcal_mol": 3.488,
+   "caveat": "제한된 conformer 탐색 결과다. 전역 최저 에너지 구조라고 단정하지 않는다."
+  },
+  "M05": {
+   "molecule_id": "M05",
+   "name": "(2-bromophenyl)(2,4-dimethylphenyl)sulfane",
+   "representative_conformer": "M05_c2",
+   "conformers_compared": 3,
+   "basis": "같은 방법·전하·스핀 상태·계산 환경에서 수렴한 conformer 중 heat of formation 이 가장 낮은 것을 대표로 골랐다.",
+   "conditions_identical": true,
+   "energy_spread_kcal_mol": 0.0072,
+   "caveat": "제한된 conformer 탐색 결과다. 전역 최저 에너지 구조라고 단정하지 않는다."
+  },
+  "M06": {
+   "molecule_id": "M06",
+   "name": "2-((2,4-dimethylphenyl)thio)aniline",
+   "representative_conformer": "M06_c2",
+   "conformers_compared": 3,
+   "basis": "같은 방법·전하·스핀 상태·계산 환경에서 수렴한 conformer 중 heat of formation 이 가장 낮은 것을 대표로 골랐다.",
+   "conditions_identical": true,
+   "energy_spread_kcal_mol": 0.2276,
+   "caveat": "제한된 conformer 탐색 결과다. 전역 최저 에너지 구조라고 단정하지 않는다."
+  },
+  "M07": {
+   "molecule_id": "M07",
+   "name": "bis(2-chloroethyl)amine",
+   "representative_conformer": "M07_c3",
+   "conformers_compared": 3,
+   "basis": "같은 방법·전하·스핀 상태·계산 환경에서 수렴한 conformer 중 heat of formation 이 가장 낮은 것을 대표로 골랐다.",
+   "conditions_identical": true,
+   "energy_spread_kcal_mol": 2.7221,
+   "caveat": "제한된 conformer 탐색 결과다. 전역 최저 에너지 구조라고 단정하지 않는다."
+  },
+  "M08": {
+   "molecule_id": "M08",
+   "name": "2-iodoaniline",
+   "representative_conformer": "M08_c1",
+   "conformers_compared": 1,
+   "basis": "같은 방법·전하·스핀 상태·계산 환경에서 수렴한 conformer 중 heat of formation 이 가장 낮은 것을 대표로 골랐다.",
+   "conditions_identical": true,
+   "energy_spread_kcal_mol": 0.0,
+   "caveat": "제한된 conformer 탐색 결과다. 전역 최저 에너지 구조라고 단정하지 않는다."
+  },
+  "M09": {
+   "molecule_id": "M09",
+   "name": "2,4-dimethylaniline",
+   "representative_conformer": "M09_c1",
+   "conformers_compared": 1,
+   "basis": "같은 방법·전하·스핀 상태·계산 환경에서 수렴한 conformer 중 heat of formation 이 가장 낮은 것을 대표로 골랐다.",
+   "conditions_identical": true,
+   "energy_spread_kcal_mol": 0.0,
+   "caveat": "제한된 conformer 탐색 결과다. 전역 최저 에너지 구조라고 단정하지 않는다."
+  },
+  "M10": {
+   "molecule_id": "M10",
+   "name": "2-aminobenzenethiol",
+   "representative_conformer": "M10_c1",
+   "conformers_compared": 1,
+   "basis": "같은 방법·전하·스핀 상태·계산 환경에서 수렴한 conformer 중 heat of formation 이 가장 낮은 것을 대표로 골랐다.",
+   "conditions_identical": true,
+   "energy_spread_kcal_mol": 0.0,
+   "caveat": "제한된 conformer 탐색 결과다. 전역 최저 에너지 구조라고 단정하지 않는다."
+  },
+  "M11": {
+   "molecule_id": "M11",
+   "name": "2-(piperazin-1-yl)benzenethiol",
+   "representative_conformer": "M11_c1",
+   "conformers_compared": 2,
+   "basis": "같은 방법·전하·스핀 상태·계산 환경에서 수렴한 conformer 중 heat of formation 이 가장 낮은 것을 대표로 골랐다.",
+   "conditions_identical": true,
+   "energy_spread_kcal_mol": 0.6219,
+   "caveat": "제한된 conformer 탐색 결과다. 전역 최저 에너지 구조라고 단정하지 않는다."
+  },
+  "M12": {
+   "molecule_id": "M12",
+   "name": "hydrogen bromide",
+   "representative_conformer": "M12_c1",
+   "conformers_compared": 1,
+   "basis": "같은 방법·전하·스핀 상태·계산 환경에서 수렴한 conformer 중 heat of formation 이 가장 낮은 것을 대표로 골랐다.",
+   "conditions_identical": true,
+   "energy_spread_kcal_mol": 0.0,
+   "caveat": "제한된 conformer 탐색 결과다. 전역 최저 에너지 구조라고 단정하지 않는다."
+  },
+  "M13": {
+   "molecule_id": "M13",
+   "name": "hydrogen chloride",
+   "representative_conformer": "M13_c1",
+   "conformers_compared": 1,
+   "basis": "같은 방법·전하·스핀 상태·계산 환경에서 수렴한 conformer 중 heat of formation 이 가장 낮은 것을 대표로 골랐다.",
+   "conditions_identical": true,
+   "energy_spread_kcal_mol": 0.0,
+   "caveat": "제한된 conformer 탐색 결과다. 전역 최저 에너지 구조라고 단정하지 않는다."
+  }
+ }
+}

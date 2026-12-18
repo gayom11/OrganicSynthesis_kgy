@@ -1,0 +1,10 @@
+$ <PYTHON_ENV:core>\python.exe <PROJECT_ROOT>\skill\synthesis-report\scripts\build_report_prompt.py --root <PROJECT_ROOT> --results-dir results/reproducibility_validation/acetaminophen
+
+--- stdout ---
+보고서 지시문: results\reproducibility_validation\acetaminophen\integrated_analysis\solar_pro4_report_prompt.md
+  500줄, 17408자
+  근거 26건, 그림 9개, 표 5개, 절 13개, 한계 9건
+  대상: 아세트아미노펜 / 상한 20쪽
+  본문은 Solar Pro4 가 쓴다. 이 스크립트는 본문을 쓰지 않는다.
+
+--- stderr ---

@@ -1,0 +1,4 @@
+﻿target_reaction_class,target_reaction_count,training_feature,train_rows,train_rows_with_yield,train_share_of_yield_rows,test_rows_with_yield,eval_set,eval_n,eval_r2,eval_mae_pp,sufficient_for_evaluation
+C-S 결합 형성,175,aryl_CS_coupling_candidate,33755,9462,0.017251,1176,ord_test_aryl_cs,1172,0.362929,16.766,예
+고리 형성 (C-N 2개),20,piperazine_ring_formation_candidate,378,94,0.000171,19,ord_test_pz_ring,19,-0.174339,23.0121,아니오
+C-N 결합 형성,78,n_aryl_piperazine_formation_candidate,26964,7893,0.01439,949,ord_test_n_aryl_pz,946,0.305303,17.5562,예

@@ -1,0 +1,8 @@
+﻿분자 ID,이름,SMILES,HOMO (eV),LUMO (eV),Gap (eV),쌍극자 (D),BP 추정 (C),MP 추정 (C),log Kow 추정,EPI 내장 실험값 일치,DSV 분자 표면적 (A^2)
+M01,acetic acid,CC(=O)O,-11.305,0.876,12.181,1.992,122.3,-21.26,0.0868,있음,76.0008926391602
+M02,4-aminophenol,Nc1ccc(O)cc1,-8.213,0.031,8.244,2.3,241.84,53.57,0.2448,있음,121.762657165527
+M03,N-(4-hydroxyphenyl)acetamide,CC(=O)Nc1ccc(O)cc1,-8.54,-0.062,8.478,2.827,340.65,119.92,0.2685,있음,159.808959960938
+M04,COc1ccc(NC(C)=O)cc1,COc1ccc(NC(C)=O)cc1,-8.369,0.092,8.461,4.676,328.74,106.95,1.1806,있음,not_run
+M05,acetyl acetate,CC(=O)OC(C)=O,-10.732,0.534,11.266,4.853,52.62,-95.1,-0.5774,있음,not_run
+M06,4-amino-3-bromophenol,Nc1ccc(O)cc1Br,-8.385,-0.35,8.035,3.27,286.06,84.51,1.1348,없음,not_run
+M07,N-(2-bromo-4-hydroxyphenyl)acetamide,CC(=O)Nc1ccc(O)cc1Br,-8.845,-0.447,8.398,2.226,371.48,148.78,0.5951,없음,not_run

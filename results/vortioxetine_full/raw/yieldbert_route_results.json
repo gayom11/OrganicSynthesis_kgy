@@ -1,0 +1,194 @@
+{
+  "run_id": "yieldbert-20261214T154812Z",
+  "generated_at": "2026-12-14T15:48:12+00:00",
+  "model": "Yield-BERT (rxn_yields) Buchwald-Hartwig FullCV_01 checkpoint-1730-epoch-10",
+  "repository": "https://github.com/rxn4chemistry/rxn_yields",
+  "checkpoint": "trained_models/buchwald_hartwig/FullCV_01_split_2768/checkpoint-1730-epoch-10",
+  "checkpoint_sha256": {
+    "config.json": "2e6349a3db30283ec707fbc2b1f6359c04a35530cff2fea38f3b56d48648b777",
+    "pytorch_model.bin": "3e03bdaaff4b50c38bcdba966447562ebc6db71e747391afaeaa1f58320b4210",
+    "vocab.txt": "99e9ad4949844c56205ed51dc62edaecb69787d63c6c74d607116c93eb2a5738"
+  },
+  "training_data": "data/Buchwald-Hartwig/Dreher_and_Doyle_input_data.xlsx",
+  "training_data_sha256": "d7f318abfbb42eaadca482b1e9aa54540eeed60e0089b6a0eb4e75366c31ee2e",
+  "training_reaction_class": "Buchwald-Hartwig coupling",
+  "training_input_schema": "아릴 할로젠화물 . 4-메틸아닐린 . 팔라듐 촉매 . 리간드 . 염기 . 첨가제 >> 생성물",
+  "training_amine_is_fixed": "Cc1ccc(N)cc1",
+  "max_seq_length": 300,
+  "label_normalization": "(y - 학습평균) / 학습표준편차, 역변환 pred * std + mean",
+  "train_mean_percent": 32.70961316731369,
+  "train_std_percent": 27.162499161167496,
+  "held_out_evaluation": {
+    "sheet": "FullCV_01",
+    "split_index": 2768,
+    "train_samples": 2767,
+    "heldout_samples": 1188,
+    "train_mean_percent": 32.70961316731369,
+    "train_std_percent": 27.162499161167496,
+    "mae_percentage_points": 4.251022137034291,
+    "rmse_percentage_points": 6.280794938726231,
+    "r2": 0.9480965130605192,
+    "overlap_with_training": 0,
+    "overlap_check": "학습은 iloc[:2767], 평가는 iloc[2767:] 로 행이 겹치지 않는다"
+  },
+  "held_out_in_domain_controls": [
+    {
+      "label": "A",
+      "reaction_smiles": "Brc1ccccn1.Cc1ccc(N)cc1.O=S(=O)([O][Pd]1[c]2ccccc2-c2ccccc2[NH2]~1)C(F)(F)F.COc1ccc(OC)c(P(C(C)(C)C)C(C)(C)C)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CN(C)C(=NC(C)(C)C)N(C)C.c1ccc(CN(Cc2ccccc2)c2ccno2)cc1>>Cc1ccc(Nc2ccccn2)cc1",
+      "true_yield_percent": 38.06656269,
+      "predicted_yield_percent": 46.218748754870425,
+      "absolute_error_percentage_points": 8.152186064870428,
+      "in_checkpoint_reaction_class": true,
+      "control_role": "학습에 쓰이지 않은 같은 반응 유형의 실행 대조군",
+      "normalized_model_output": 0.49734508991241455,
+      "token_count_without_special_tokens": 203,
+      "unknown_token_count": 0,
+      "input_truncated": false
+    },
+    {
+      "label": "B",
+      "reaction_smiles": "Brc1cccnc1.Cc1ccc(N)cc1.O=S(=O)([O][Pd]1[c]2ccccc2-c2ccccc2[NH2]~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C(C)(C)C)C(C)(C)C)c(C(C)C)c1.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.COC(=O)c1ccno1>>Cc1ccc(Nc2cccnc2)cc1",
+      "true_yield_percent": 14.81646107,
+      "predicted_yield_percent": 11.78287130754627,
+      "absolute_error_percentage_points": 3.0335897624537314,
+      "in_checkpoint_reaction_class": true,
+      "control_role": "학습에 쓰이지 않은 같은 반응 유형의 실행 대조군",
+      "normalized_model_output": -0.7704277038574219,
+      "token_count_without_special_tokens": 199,
+      "unknown_token_count": 0,
+      "input_truncated": false
+    },
+    {
+      "label": "C",
+      "reaction_smiles": "FC(F)(F)c1ccc(Br)cc1.Cc1ccc(N)cc1.O=S(=O)([O][Pd]1[c]2ccccc2-c2ccccc2[NH2]~1)C(F)(F)F.COc1ccc(OC)c(P([C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)[C@]23C[C@H]4C[C@H](C[C@H](C4)C2)C3)c1-c1c(C(C)C)cc(C(C)C)cc1C(C)C.CCN=P(N=P(N(C)C)(N(C)C)N(C)C)(N(C)C)N(C)C.Fc1cccc(F)c1-c1ccno1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1",
+      "true_yield_percent": 12.16304801,
+      "predicted_yield_percent": 9.04428162847806,
+      "absolute_error_percentage_points": 3.11876638152194,
+      "in_checkpoint_reaction_class": true,
+      "control_role": "학습에 쓰이지 않은 같은 반응 유형의 실행 대조군",
+      "normalized_model_output": -0.8712501525878906,
+      "token_count_without_special_tokens": 255,
+      "unknown_token_count": 0,
+      "input_truncated": false
+    }
+  ],
+  "route_step_results": [
+    {
+      "step_id": "U2",
+      "forward_step": 1,
+      "reaction_smiles": "Sc1ccccc1Br.Cc1ccc(I)c(C)c1>>Cc1ccc(Sc2ccccc2Br)c(C)c1",
+      "model_input_reaction_smiles": "Sc1ccccc1Br.Cc1ccc(I)c(C)c1>>Cc1ccc(Sc2ccccc2Br)c(C)c1",
+      "model_input_variant": "structure_only_original",
+      "checkpoint": "trained_models/buchwald_hartwig/FullCV_01_split_2768/checkpoint-1730-epoch-10",
+      "reaction_type_in_domain": false,
+      "formal_bond_changes": {
+        "formed": {
+          "C-S-1.0": 1
+        },
+        "broken": {
+          "C-I-1.0": 1
+        }
+      },
+      "input_schema_match": false,
+      "input_component_count": 2,
+      "contains_training_fixed_amine": false,
+      "contains_palladium_catalyst": false,
+      "conditions_present_in_route_input": false,
+      "substrate_similarity": {
+        "metric": "Morgan radius 2, 2048 bit, 반응물 전체 Tanimoto",
+        "max_similarity_to_training": 0.13559322033898305,
+        "nearest_training_reactions": [
+          {
+            "similarity": 0.13559322033898305,
+            "training_reaction_smiles": "FC(F)(F)c1ccc(Br)cc1.Cc1ccc(N)cc1.O=S(=O)([O][Pd]1[c]2ccccc2-c2ccccc2[NH2]~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C(C)(C)C)C(C)(C)C)c(C(C)C)c1.CN(C)C(=NC(C)(C)C)N(C)C.c1ccc(CN(Cc2ccccc2)c2ccno2)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1",
+            "training_yield_percent": 7.321293774
+          },
+          {
+            "similarity": 0.13559322033898305,
+            "training_reaction_smiles": "FC(F)(F)c1ccc(I)cc1.Cc1ccc(N)cc1.O=S(=O)([O][Pd]1[c]2ccccc2-c2ccccc2[NH2]~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C(C)(C)C)C(C)(C)C)c(C(C)C)c1.CN(C)C(=NC(C)(C)C)N(C)C.c1ccc(CN(Cc2ccccc2)c2ccno2)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1",
+            "training_yield_percent": 34.91039433
+          },
+          {
+            "similarity": 0.13445378151260504,
+            "training_reaction_smiles": "FC(F)(F)c1ccc(I)cc1.Cc1ccc(N)cc1.O=S(=O)([O][Pd]1[c]2ccccc2-c2ccccc2[NH2]~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C(C)(C)C)C(C)(C)C)c(C(C)C)c1.CN(C)C(=NC(C)(C)C)N(C)C.c1ccc(CN(Cc2ccccc2)c2ccon2)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1",
+            "training_yield_percent": 39.02512557
+          }
+        ]
+      },
+      "raw_model_output_percent": 70.23991627034462,
+      "applicable_as_yield_prediction": false,
+      "accepted_yield_percent": null,
+      "applicability_reason": "형식적 결합 변화가 C–N 커플링이 아니다. 체크포인트의 학습 반응 유형과 다르다. 학습 데이터의 아민은 4-메틸아닐린 하나뿐인데 이 단계의 아민 성분이 다르다. 학습 입력에 반드시 들어가는 팔라듐 촉매·리간드·염기·첨가제가 입력에 없다.",
+      "result_source": "diagnostic_only",
+      "status": "success",
+      "normalized_model_output": 1.3816955089569092,
+      "token_count_without_special_tokens": 51,
+      "unknown_token_count": 0,
+      "input_truncated": false
+    },
+    {
+      "step_id": "U1",
+      "forward_step": 2,
+      "reaction_smiles": "C1CNCCN1.Cc1ccc(Sc2ccccc2Br)c(C)c1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+      "model_input_reaction_smiles": "C1CNCCN1.Cc1ccc(Sc2ccccc2Br)c(C)c1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+      "model_input_variant": "structure_only_original",
+      "checkpoint": "trained_models/buchwald_hartwig/FullCV_01_split_2768/checkpoint-1730-epoch-10",
+      "reaction_type_in_domain": true,
+      "formal_bond_changes": {
+        "formed": {
+          "C-N-1.0": 1
+        },
+        "broken": {
+          "Br-C-1.0": 1
+        }
+      },
+      "input_schema_match": false,
+      "input_component_count": 2,
+      "contains_training_fixed_amine": false,
+      "contains_palladium_catalyst": false,
+      "conditions_present_in_route_input": false,
+      "substrate_similarity": {
+        "metric": "Morgan radius 2, 2048 bit, 반응물 전체 Tanimoto",
+        "max_similarity_to_training": 0.10852713178294573,
+        "nearest_training_reactions": [
+          {
+            "similarity": 0.10852713178294573,
+            "training_reaction_smiles": "Brc1ccccn1.Cc1ccc(N)cc1.O=S(=O)([O][Pd]1[c]2ccccc2-c2ccccc2[NH2]~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C(C)(C)C)C(C)(C)C)c(C(C)C)c1.CN1CCCN2CCCN=C12.Cc1cc(-n2cccc2)no1>>Cc1ccc(Nc2ccccn2)cc1",
+            "training_yield_percent": 82.77010873
+          },
+          {
+            "similarity": 0.10852713178294573,
+            "training_reaction_smiles": "FC(F)(F)c1ccc(Br)cc1.Cc1ccc(N)cc1.O=S(=O)([O][Pd]1[c]2ccccc2-c2ccccc2[NH2]~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C(C)(C)C)C(C)(C)C)c(C(C)C)c1.CN1CCCN2CCCN=C12.Cc1cc(-n2cccc2)no1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1",
+            "training_yield_percent": 39.20587876
+          },
+          {
+            "similarity": 0.1076923076923077,
+            "training_reaction_smiles": "COc1ccc(Br)cc1.Cc1ccc(N)cc1.O=S(=O)([O][Pd]1[c]2ccccc2-c2ccccc2[NH2]~1)C(F)(F)F.CC(C)c1cc(C(C)C)c(-c2ccccc2P(C(C)(C)C)C(C)(C)C)c(C(C)C)c1.CN1CCCN2CCCN=C12.Cc1cc(-n2cccc2)no1>>COc1ccc(Nc2ccc(C)cc2)cc1",
+            "training_yield_percent": 49.69104828
+          }
+        ]
+      },
+      "raw_model_output_percent": 65.49822451896809,
+      "applicable_as_yield_prediction": false,
+      "accepted_yield_percent": null,
+      "applicability_reason": "형식적 결합 변화는 아릴 할로젠화물의 C–할로젠 절단과 C–N 생성으로, 체크포인트가 학습한 Buchwald–Hartwig 커플링과 같은 결합 변화다. 학습 데이터의 아민은 4-메틸아닐린 하나뿐인데 이 단계의 아민 성분이 다르다. 학습 입력에 반드시 들어가는 팔라듐 촉매·리간드·염기·첨가제가 입력에 없다.",
+      "result_source": "diagnostic_only",
+      "status": "success",
+      "normalized_model_output": 1.2071279287338257,
+      "token_count_without_special_tokens": 65,
+      "unknown_token_count": 0,
+      "input_truncated": false
+    }
+  ],
+  "applicable_route_step_count": 0,
+  "route_ranking_permitted": false,
+  "seed": 42,
+  "device": "cpu",
+  "versions": {
+    "python": "3.11.18",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "torch": "2.5.1+cpu",
+    "transformers": "4.46.3",
+    "rdkit": "2026.09.3"
+  }
+}

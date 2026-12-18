@@ -1,0 +1,46 @@
+{
+  "files": {
+    "yield_input_tier1_no_reagent.json": 5,
+    "yield_input_tier1_phase3_top1.json": 5,
+    "yield_input_tier2_no_reagent.json": 5,
+    "yield_input_tier2_phase3_top1.json": 5,
+    "yield_input_all_no_reagent.json": 357,
+    "yield_input_all_phase3_top1.json": 357
+  },
+  "tier1_reaction_ids": [
+    "X004",
+    "X019",
+    "X020",
+    "X005",
+    "X006"
+  ],
+  "tier1_route_mapping": {
+    "X004": [
+      "R004"
+    ],
+    "X019": [
+      "R017"
+    ],
+    "X020": [
+      "R017"
+    ],
+    "X005": [
+      "R005"
+    ],
+    "X006": [
+      "R005"
+    ]
+  },
+  "tier2_reaction_ids": [
+    "X195",
+    "X205",
+    "X211",
+    "X298",
+    "X351"
+  ],
+  "condition_variants": [
+    "no_reagent",
+    "phase3_top1"
+  ],
+  "solvent_limitation": "ReactionT5v2-yield 입력에 용매 자리가 없다. 용매 선택은 이 모델의 예측에 반영되지 않는다."
+}

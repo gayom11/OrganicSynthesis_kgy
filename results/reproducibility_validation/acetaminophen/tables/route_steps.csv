@@ -1,0 +1,3 @@
+﻿forward_step,id,reaction_class_ko,reactants,product,policy_probability,aizynth_template_label,reactant_stock
+1,U2,미확인,acetyl acetate + 4-amino-3-bromophenol,N-(2-bromo-4-hydroxyphenyl)acetamide,0.3007,0.0 Unrecognized,acetyl acetate: zinc; 4-amino-3-bromophenol: zinc
+2,U1,미확인,N-(2-bromo-4-hydroxyphenyl)acetamide,N-(4-hydroxyphenyl)acetamide,0.0008,0.0 Unrecognized,N-(2-bromo-4-hydroxyphenyl)acetamide: 앞 단계 생성물

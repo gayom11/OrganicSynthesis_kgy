@@ -1,0 +1,518 @@
+{
+ "tool": "BIOVIA Discovery Studio Visualizer",
+ "interface": "DiscoveryScript (Perl, headless)",
+ "comparison_basis": "Phase 7 MOPAC PM7 최적화 구조의 SDF 파일",
+ "coordinate_tolerance_a": 0.001,
+ "molecules": [
+  {
+   "molecule_id": "M01",
+   "checks": {
+    "atom_count": {
+     "dsv": 26,
+     "source": 26,
+     "match": true
+    },
+    "element_composition": {
+     "dsv": {
+      "Br": 1,
+      "C": 10,
+      "H": 13,
+      "N": 2
+     },
+     "source": {
+      "Br": 1,
+      "C": 10,
+      "N": 2,
+      "H": 13
+     },
+     "match": true
+    },
+    "atom_id_equals_file_order": {
+     "match": true,
+     "meaning": "참이면 Discovery Studio 의 원자 Id = 파일 순번 = MOPAC 번호 이다."
+    },
+    "element_order": {
+     "match": true
+    },
+    "coordinates": {
+     "max_abs_difference_a": 0.0,
+     "tolerance_a": 0.001,
+     "worst_atom_order": null,
+     "match": true,
+     "meaning": "Discovery Studio 가 MOPAC 좌표를 다시 최적화하지 않고 그대로 읽었는지 확인한다."
+    },
+    "bond_count": {
+     "dsv": 27,
+     "source": 27,
+     "match": true
+    },
+    "connectivity": {
+     "match": true,
+     "only_in_dsv": [],
+     "only_in_source": []
+    },
+    "bond_orders_nonaromatic": {
+     "mismatches": [],
+     "match": true,
+     "note": "Discovery Studio 가 방향족으로 인식한 결합은 SDF 의 Kekule 표기와 직접 비교할 수 없으므로 제외했다."
+    },
+    "aromaticity": {
+     "dsv_aromatic_bond_count": 0,
+     "dsv_double_bond_count": 3,
+     "source_double_bond_count": 3,
+     "kekule_preserved": true,
+     "finding": "Discovery Studio 는 이 SDF 의 결합을 aromaticBond 로 다시 인식하지 않고 SDF 에 적힌 Kekule 표기(단일/이중 교대)를 그대로 유지했다.",
+     "note": "방향족 인식 여부는 구조의 정확성과 별개다. 연결과 결합 차수가 원본과 같으므로 구조 자체는 올바르게 읽혔다. 보고서에서 'Discovery Studio 가 방향족을 인식했다'고 쓰지 않는다."
+    }
+   },
+   "all_required_passed": true,
+   "required_checks": [
+    "atom_count",
+    "element_composition",
+    "atom_id_equals_file_order",
+    "element_order",
+    "coordinates",
+    "bond_count",
+    "connectivity",
+    "bond_orders_nonaromatic"
+   ]
+  },
+  {
+   "molecule_id": "M02",
+   "checks": {
+    "atom_count": {
+     "dsv": 19,
+     "source": 19,
+     "match": true
+    },
+    "element_composition": {
+     "dsv": {
+      "C": 8,
+      "H": 10,
+      "S": 1
+     },
+     "source": {
+      "C": 8,
+      "S": 1,
+      "H": 10
+     },
+     "match": true
+    },
+    "atom_id_equals_file_order": {
+     "match": true,
+     "meaning": "참이면 Discovery Studio 의 원자 Id = 파일 순번 = MOPAC 번호 이다."
+    },
+    "element_order": {
+     "match": true
+    },
+    "coordinates": {
+     "max_abs_difference_a": 0.0,
+     "tolerance_a": 0.001,
+     "worst_atom_order": null,
+     "match": true,
+     "meaning": "Discovery Studio 가 MOPAC 좌표를 다시 최적화하지 않고 그대로 읽었는지 확인한다."
+    },
+    "bond_count": {
+     "dsv": 19,
+     "source": 19,
+     "match": true
+    },
+    "connectivity": {
+     "match": true,
+     "only_in_dsv": [],
+     "only_in_source": []
+    },
+    "bond_orders_nonaromatic": {
+     "mismatches": [],
+     "match": true,
+     "note": "Discovery Studio 가 방향족으로 인식한 결합은 SDF 의 Kekule 표기와 직접 비교할 수 없으므로 제외했다."
+    },
+    "aromaticity": {
+     "dsv_aromatic_bond_count": 0,
+     "dsv_double_bond_count": 3,
+     "source_double_bond_count": 3,
+     "kekule_preserved": true,
+     "finding": "Discovery Studio 는 이 SDF 의 결합을 aromaticBond 로 다시 인식하지 않고 SDF 에 적힌 Kekule 표기(단일/이중 교대)를 그대로 유지했다.",
+     "note": "방향족 인식 여부는 구조의 정확성과 별개다. 연결과 결합 차수가 원본과 같으므로 구조 자체는 올바르게 읽혔다. 보고서에서 'Discovery Studio 가 방향족을 인식했다'고 쓰지 않는다."
+    }
+   },
+   "all_required_passed": true,
+   "required_checks": [
+    "atom_count",
+    "element_composition",
+    "atom_id_equals_file_order",
+    "element_order",
+    "coordinates",
+    "bond_count",
+    "connectivity",
+    "bond_orders_nonaromatic"
+   ]
+  },
+  {
+   "molecule_id": "M03",
+   "checks": {
+    "atom_count": {
+     "dsv": 43,
+     "source": 43,
+     "match": true
+    },
+    "element_composition": {
+     "dsv": {
+      "C": 18,
+      "H": 22,
+      "N": 2,
+      "S": 1
+     },
+     "source": {
+      "C": 18,
+      "S": 1,
+      "N": 2,
+      "H": 22
+     },
+     "match": true
+    },
+    "atom_id_equals_file_order": {
+     "match": true,
+     "meaning": "참이면 Discovery Studio 의 원자 Id = 파일 순번 = MOPAC 번호 이다."
+    },
+    "element_order": {
+     "match": true
+    },
+    "coordinates": {
+     "max_abs_difference_a": 0.0,
+     "tolerance_a": 0.001,
+     "worst_atom_order": null,
+     "match": true,
+     "meaning": "Discovery Studio 가 MOPAC 좌표를 다시 최적화하지 않고 그대로 읽었는지 확인한다."
+    },
+    "bond_count": {
+     "dsv": 45,
+     "source": 45,
+     "match": true
+    },
+    "connectivity": {
+     "match": true,
+     "only_in_dsv": [],
+     "only_in_source": []
+    },
+    "bond_orders_nonaromatic": {
+     "mismatches": [],
+     "match": true,
+     "note": "Discovery Studio 가 방향족으로 인식한 결합은 SDF 의 Kekule 표기와 직접 비교할 수 없으므로 제외했다."
+    },
+    "aromaticity": {
+     "dsv_aromatic_bond_count": 0,
+     "dsv_double_bond_count": 6,
+     "source_double_bond_count": 6,
+     "kekule_preserved": true,
+     "finding": "Discovery Studio 는 이 SDF 의 결합을 aromaticBond 로 다시 인식하지 않고 SDF 에 적힌 Kekule 표기(단일/이중 교대)를 그대로 유지했다.",
+     "note": "방향족 인식 여부는 구조의 정확성과 별개다. 연결과 결합 차수가 원본과 같으므로 구조 자체는 올바르게 읽혔다. 보고서에서 'Discovery Studio 가 방향족을 인식했다'고 쓰지 않는다."
+    }
+   },
+   "all_required_passed": true,
+   "required_checks": [
+    "atom_count",
+    "element_composition",
+    "atom_id_equals_file_order",
+    "element_order",
+    "coordinates",
+    "bond_count",
+    "connectivity",
+    "bond_orders_nonaromatic"
+   ]
+  },
+  {
+   "molecule_id": "M04",
+   "checks": {
+    "atom_count": {
+     "dsv": 16,
+     "source": 16,
+     "match": true
+    },
+    "element_composition": {
+     "dsv": {
+      "C": 4,
+      "H": 10,
+      "N": 2
+     },
+     "source": {
+      "C": 4,
+      "N": 2,
+      "H": 10
+     },
+     "match": true
+    },
+    "atom_id_equals_file_order": {
+     "match": true,
+     "meaning": "참이면 Discovery Studio 의 원자 Id = 파일 순번 = MOPAC 번호 이다."
+    },
+    "element_order": {
+     "match": true
+    },
+    "coordinates": {
+     "max_abs_difference_a": 0.0,
+     "tolerance_a": 0.001,
+     "worst_atom_order": null,
+     "match": true,
+     "meaning": "Discovery Studio 가 MOPAC 좌표를 다시 최적화하지 않고 그대로 읽었는지 확인한다."
+    },
+    "bond_count": {
+     "dsv": 16,
+     "source": 16,
+     "match": true
+    },
+    "connectivity": {
+     "match": true,
+     "only_in_dsv": [],
+     "only_in_source": []
+    },
+    "bond_orders_nonaromatic": {
+     "mismatches": [],
+     "match": true,
+     "note": "Discovery Studio 가 방향족으로 인식한 결합은 SDF 의 Kekule 표기와 직접 비교할 수 없으므로 제외했다."
+    },
+    "aromaticity": {
+     "dsv_aromatic_bond_count": 0,
+     "dsv_double_bond_count": 0,
+     "source_double_bond_count": 0,
+     "kekule_preserved": true,
+     "finding": "Discovery Studio 는 이 SDF 의 결합을 aromaticBond 로 다시 인식하지 않고 SDF 에 적힌 Kekule 표기(단일/이중 교대)를 그대로 유지했다.",
+     "note": "방향족 인식 여부는 구조의 정확성과 별개다. 연결과 결합 차수가 원본과 같으므로 구조 자체는 올바르게 읽혔다. 보고서에서 'Discovery Studio 가 방향족을 인식했다'고 쓰지 않는다."
+    }
+   },
+   "all_required_passed": true,
+   "required_checks": [
+    "atom_count",
+    "element_composition",
+    "atom_id_equals_file_order",
+    "element_order",
+    "coordinates",
+    "bond_count",
+    "connectivity",
+    "bond_orders_nonaromatic"
+   ]
+  },
+  {
+   "molecule_id": "M05",
+   "checks": {
+    "atom_count": {
+     "dsv": 29,
+     "source": 29,
+     "match": true
+    },
+    "element_composition": {
+     "dsv": {
+      "Br": 1,
+      "C": 14,
+      "H": 13,
+      "S": 1
+     },
+     "source": {
+      "C": 14,
+      "S": 1,
+      "Br": 1,
+      "H": 13
+     },
+     "match": true
+    },
+    "atom_id_equals_file_order": {
+     "match": true,
+     "meaning": "참이면 Discovery Studio 의 원자 Id = 파일 순번 = MOPAC 번호 이다."
+    },
+    "element_order": {
+     "match": true
+    },
+    "coordinates": {
+     "max_abs_difference_a": 0.0,
+     "tolerance_a": 0.001,
+     "worst_atom_order": null,
+     "match": true,
+     "meaning": "Discovery Studio 가 MOPAC 좌표를 다시 최적화하지 않고 그대로 읽었는지 확인한다."
+    },
+    "bond_count": {
+     "dsv": 30,
+     "source": 30,
+     "match": true
+    },
+    "connectivity": {
+     "match": true,
+     "only_in_dsv": [],
+     "only_in_source": []
+    },
+    "bond_orders_nonaromatic": {
+     "mismatches": [],
+     "match": true,
+     "note": "Discovery Studio 가 방향족으로 인식한 결합은 SDF 의 Kekule 표기와 직접 비교할 수 없으므로 제외했다."
+    },
+    "aromaticity": {
+     "dsv_aromatic_bond_count": 0,
+     "dsv_double_bond_count": 6,
+     "source_double_bond_count": 6,
+     "kekule_preserved": true,
+     "finding": "Discovery Studio 는 이 SDF 의 결합을 aromaticBond 로 다시 인식하지 않고 SDF 에 적힌 Kekule 표기(단일/이중 교대)를 그대로 유지했다.",
+     "note": "방향족 인식 여부는 구조의 정확성과 별개다. 연결과 결합 차수가 원본과 같으므로 구조 자체는 올바르게 읽혔다. 보고서에서 'Discovery Studio 가 방향족을 인식했다'고 쓰지 않는다."
+    }
+   },
+   "all_required_passed": true,
+   "required_checks": [
+    "atom_count",
+    "element_composition",
+    "atom_id_equals_file_order",
+    "element_order",
+    "coordinates",
+    "bond_count",
+    "connectivity",
+    "bond_orders_nonaromatic"
+   ]
+  },
+  {
+   "molecule_id": "M06",
+   "checks": {
+    "atom_count": {
+     "dsv": 31,
+     "source": 31,
+     "match": true
+    },
+    "element_composition": {
+     "dsv": {
+      "C": 14,
+      "H": 15,
+      "N": 1,
+      "S": 1
+     },
+     "source": {
+      "C": 14,
+      "S": 1,
+      "N": 1,
+      "H": 15
+     },
+     "match": true
+    },
+    "atom_id_equals_file_order": {
+     "match": true,
+     "meaning": "참이면 Discovery Studio 의 원자 Id = 파일 순번 = MOPAC 번호 이다."
+    },
+    "element_order": {
+     "match": true
+    },
+    "coordinates": {
+     "max_abs_difference_a": 0.0,
+     "tolerance_a": 0.001,
+     "worst_atom_order": null,
+     "match": true,
+     "meaning": "Discovery Studio 가 MOPAC 좌표를 다시 최적화하지 않고 그대로 읽었는지 확인한다."
+    },
+    "bond_count": {
+     "dsv": 32,
+     "source": 32,
+     "match": true
+    },
+    "connectivity": {
+     "match": true,
+     "only_in_dsv": [],
+     "only_in_source": []
+    },
+    "bond_orders_nonaromatic": {
+     "mismatches": [],
+     "match": true,
+     "note": "Discovery Studio 가 방향족으로 인식한 결합은 SDF 의 Kekule 표기와 직접 비교할 수 없으므로 제외했다."
+    },
+    "aromaticity": {
+     "dsv_aromatic_bond_count": 0,
+     "dsv_double_bond_count": 6,
+     "source_double_bond_count": 6,
+     "kekule_preserved": true,
+     "finding": "Discovery Studio 는 이 SDF 의 결합을 aromaticBond 로 다시 인식하지 않고 SDF 에 적힌 Kekule 표기(단일/이중 교대)를 그대로 유지했다.",
+     "note": "방향족 인식 여부는 구조의 정확성과 별개다. 연결과 결합 차수가 원본과 같으므로 구조 자체는 올바르게 읽혔다. 보고서에서 'Discovery Studio 가 방향족을 인식했다'고 쓰지 않는다."
+    }
+   },
+   "all_required_passed": true,
+   "required_checks": [
+    "atom_count",
+    "element_composition",
+    "atom_id_equals_file_order",
+    "element_order",
+    "coordinates",
+    "bond_count",
+    "connectivity",
+    "bond_orders_nonaromatic"
+   ]
+  },
+  {
+   "molecule_id": "M07",
+   "checks": {
+    "atom_count": {
+     "dsv": 16,
+     "source": 16,
+     "match": true
+    },
+    "element_composition": {
+     "dsv": {
+      "C": 4,
+      "Cl": 2,
+      "H": 9,
+      "N": 1
+     },
+     "source": {
+      "Cl": 2,
+      "C": 4,
+      "N": 1,
+      "H": 9
+     },
+     "match": true
+    },
+    "atom_id_equals_file_order": {
+     "match": true,
+     "meaning": "참이면 Discovery Studio 의 원자 Id = 파일 순번 = MOPAC 번호 이다."
+    },
+    "element_order": {
+     "match": true
+    },
+    "coordinates": {
+     "max_abs_difference_a": 0.0,
+     "tolerance_a": 0.001,
+     "worst_atom_order": null,
+     "match": true,
+     "meaning": "Discovery Studio 가 MOPAC 좌표를 다시 최적화하지 않고 그대로 읽었는지 확인한다."
+    },
+    "bond_count": {
+     "dsv": 15,
+     "source": 15,
+     "match": true
+    },
+    "connectivity": {
+     "match": true,
+     "only_in_dsv": [],
+     "only_in_source": []
+    },
+    "bond_orders_nonaromatic": {
+     "mismatches": [],
+     "match": true,
+     "note": "Discovery Studio 가 방향족으로 인식한 결합은 SDF 의 Kekule 표기와 직접 비교할 수 없으므로 제외했다."
+    },
+    "aromaticity": {
+     "dsv_aromatic_bond_count": 0,
+     "dsv_double_bond_count": 0,
+     "source_double_bond_count": 0,
+     "kekule_preserved": true,
+     "finding": "Discovery Studio 는 이 SDF 의 결합을 aromaticBond 로 다시 인식하지 않고 SDF 에 적힌 Kekule 표기(단일/이중 교대)를 그대로 유지했다.",
+     "note": "방향족 인식 여부는 구조의 정확성과 별개다. 연결과 결합 차수가 원본과 같으므로 구조 자체는 올바르게 읽혔다. 보고서에서 'Discovery Studio 가 방향족을 인식했다'고 쓰지 않는다."
+    }
+   },
+   "all_required_passed": true,
+   "required_checks": [
+    "atom_count",
+    "element_composition",
+    "atom_id_equals_file_order",
+    "element_order",
+    "coordinates",
+    "bond_count",
+    "connectivity",
+    "bond_orders_nonaromatic"
+   ]
+  }
+ ],
+ "all_passed": true,
+ "passed_count": 7,
+ "total_count": 7
+}

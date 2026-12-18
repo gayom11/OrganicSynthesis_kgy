@@ -1,0 +1,38 @@
+# Phase 2 경로 분석 설정.
+# 여기 값은 명령줄에서 따로 주지 않은 항목에만 적용된다.
+
+# 재현성을 위한 난수 씨앗. 민감도 분석의 가중치 표본 추출에 쓴다.
+seed: 42
+
+# 상위 몇 개 경로를 상세 비교표와 그림에 넣을지.
+top_k: 5
+
+# 가중치 민감도 분석의 Monte Carlo 표본 수.
+monte_carlo_samples: 2000
+
+# 계층적 군집화 거리 임계값.
+# 비워 두면 반응 유형 기반 전략군과 가장 잘 맞는 값을 자동으로 고른다.
+cluster_threshold: null
+
+# 수율 모델 학습 데이터 경로 (선택).
+# 주면 경로의 기질과 학습 기질의 Tanimoto 유사도를 계산한다.
+# 절대 경로를 저장소에 적지 않는다. 환경에 맞춰 명령줄 --bh-dataset 로 주는 쪽을 권한다.
+bh_dataset: null
+
+# 아래 값은 코드에 정의되어 있으며 참고용으로 적는다.
+# 평가 가중치는 scoring_config.yaml 로 따로 출력된다.
+reference:
+  evaluation_weights:
+    route_length: 0.25
+    starting_materials: 0.20
+    chemical_feasibility: 0.25
+    synthetic_strategy: 0.15
+    model_score: 0.10
+    data_completeness: 0.05
+  weight_notice: >
+    이 가중치는 실험적으로 검증된 최적 가중치가 아니라
+    프로젝트 목적에 따라 연구자가 정의한 분석 기준이다.
+  deduplication_levels:
+    level1: 원본 표기·배열 순서만 다른 경우
+    level2: 그래프 구조가 같은 완전 중복
+    level3: 전략 유사성 (제거하지 않고 관계만 기록)

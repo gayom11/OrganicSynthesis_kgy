@@ -1,0 +1,128 @@
+{
+ "generated_at": "2026-12-15T14:52:55Z",
+ "phase": 6,
+ "verdict": {
+  "기술적 구현": "GO",
+  "기술적 구현 근거": "설치·공식 검증 7/7 통과, 실제 Gemini 추론으로 전략 3개와 경로 1개를 얻었다. 상류 코드를 수정하지 않았고 Windows 결함은 어댑터로 우회했다.",
+  "전체 파이프라인 완주": "CONDITIONAL GO",
+  "전체 파이프라인 완주 근거": "제공자 쪽 503 UNAVAILABLE 이 세 차례 실행에 걸쳐 지속되어 reviewed_routes 단계부터 진행하지 못했다. 자격증명·할당량·코드 문제가 아니다.",
+  "근거 조항": "Phase 6 §21 — 외부 API 문제만으로 전체 프로젝트를 NO-GO 처리하지 않는다."
+ },
+ "evidence": [
+  {
+   "id": "E1",
+   "claim": "SynthEx 를 실제로 설치하고 공식 예제를 실행했다",
+   "numbers": {
+    "공식 검증 명령": "7/7 통과",
+    "설치 버전 일치": "6/6"
+   },
+   "source": "smoke_test_results.json, model_manifest.json",
+   "caveat": "오프라인 데모는 저장된 응답 5건을 재생한다. 실제 추론이 아니다."
+  },
+  {
+   "id": "E2",
+   "claim": "실제 Gemini 추론이 이루어졌다",
+   "numbers": {
+    "LLM 호출": 3,
+    "총 토큰": 8679,
+    "완료 단계": "strategies, routes",
+    "모델": "gemini-3.7-flash"
+   },
+   "source": "raw/synthex_run/manifest.json (llm_usage, code_revision, prompt_sha256)",
+   "caveat": "논문 기본값 gemini-3.1-pro-preview 가 아니라 비용을 고려한 공식 대안 Flash 를 썼다."
+  },
+  {
+   "id": "E3",
+   "claim": "SynthEx 전략 3개가 모두 AiZynthFinder 기존 반응과 일치했다",
+   "numbers": {
+    "전략 수": 3,
+    "일치": 3,
+    "미일치": 0,
+    "대조 대상 반응": 357,
+    "일치한 반응": "X004, X009, X019"
+   },
+   "source": "analysis/strategy_to_reaction_mapping.json, figures/fig1_strategy_mapping.png",
+   "caveat": "자연어 전략을 사람이 구조로 옮긴 매핑이다. 모델이 SMILES 를 낸 것이 아니다. 실험적 타당성의 근거도 아니다."
+  },
+  {
+   "id": "E4",
+   "claim": "구조가 생성된 경로 1개가 구조 검증을 통과했고 기존 반응과 일부 일치했다",
+   "numbers": {
+    "생성된 경로": 1,
+    "시도한 전략 항목": 3,
+    "생성 실패": 2,
+    "일부 반응 일치": 1,
+    "경로 전체 일치": 0,
+    "기존 결과에서 찾지 못함": 0
+   },
+   "source": "analysis/route_validation.csv, analysis/cross_model_route_comparison.csv, figures/fig3_route_relation.png",
+   "caveat": "출처는 routes 단계 산출물이다. Critic/Editor 검토와 AiZynthFinder 말단 완성을 거치지 않았다."
+  },
+  {
+   "id": "E5",
+   "claim": "두 모델이 독립적으로 같은 절단에 수렴했다",
+   "numbers": {
+    "공통 반응": "X004, X009, X019"
+   },
+   "source": "analysis/strategy_to_reaction_mapping.json",
+   "caveat": "SynthEx 는 말단 완성에 AiZynthFinder 를 쓰므로 완전한 독립 비교가 아니다. 다만 전략 생성과 경로 구성은 독립적이다."
+  },
+  {
+   "id": "E6",
+   "claim": "Windows 에서 공식 데모가 실패하는 상류 결함을 찾아 코드 수정 없이 해결했다",
+   "numbers": {
+    "CR 포함 줄": "6/6",
+    "LF 정규화 해시 일치": "일치",
+    "디스크 바이트 해시 일치": "불일치"
+   },
+   "source": "docs/validation_and_corrections.md P6-01, model_manifest.json",
+   "caveat": "README 참조 플랫폼은 macOS 와 Ubuntu 뿐이다. Windows 는 상류 검증 대상이 아니었다."
+  },
+  {
+   "id": "E7",
+   "claim": "기존 Phase 1~5 결과를 그대로 보존했다",
+   "numbers": {
+    "대조 파일": 288,
+    "results 및 교수님 예제 변경": 0,
+    "기존 테스트": "190개 통과",
+    "Phase 6 테스트": "38개"
+   },
+   "source": "analysis/phase1to5_integrity.json",
+   "caveat": null
+  },
+  {
+   "id": "E8",
+   "claim": "503 실패를 정확히 분류하고 사용자 조치를 기록했다",
+   "numbers": {
+    "실행 시도": 3,
+    "503 으로 실패한 단계": "routes(2/3 항목), reviewed_routes(전 항목)"
+   },
+   "source": "raw/execution_metadata.json, logs/",
+   "caveat": "일시적 서비스 용량 부족이다. 할당량 초과나 인증 실패가 아니다."
+  }
+ ],
+ "forbidden_readings": [
+  "SynthEx 추론이 성공적으로 완료되었다고 쓰지 않는다. reviewed_routes 단계에서 멈췄다.",
+  "전략 3개를 경로 3개로 쓰지 않는다. 구조가 생성된 경로는 1개다.",
+  "두 모델의 점수를 직접 비교하지 않는다.",
+  "경로 수의 많고 적음을 성능 근거로 쓰지 않는다.",
+  "전략이 기존 반응과 일치했다는 것을 실험적 검증으로 쓰지 않는다.",
+  "SynthEx 가 제안한 반응의 수율이 확보된 것처럼 쓰지 않는다. Phase 4 에서 유효한 수율은 0건이다."
+ ],
+ "figures": [
+  {
+   "file": "fig1_strategy_mapping.png",
+   "shows": "전략 3개와 기존 반응의 대조"
+  },
+  {
+   "file": "fig3_route_relation.png",
+   "shows": "전략별 결과와 359개 경로의 관계"
+  }
+ ],
+ "figure_not_made": [
+  {
+   "file": "fig2 반응 유형 분포",
+   "why": "SynthEx 쪽 단계가 1개뿐이라 분포로 제시하면 치우침을 과장한다"
+  }
+ ]
+}

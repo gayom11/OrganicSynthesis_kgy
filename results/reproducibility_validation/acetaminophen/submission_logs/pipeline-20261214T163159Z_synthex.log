@@ -1,0 +1,10 @@
+$ <PYTHON_ENV:core>\python.exe <PROJECT_ROOT>\skill\synthesis-report\scripts\run_synthex.py --dir <HOME>\AppData\Local\Temp\claude\s\663405288581\scratchpad\repro\acetaminophen --repo <ORGSYN_DATA>\repos\synthex
+
+--- stdout ---
+설치 확인: success (종료 코드 0)
+  데모: complete, 단계 strategies -> routes -> reviewed_routes -> analyses -> stitched_routes, 모의 응답 5회
+목표 물질 추론: not_run
+  이유: SynthEx 의 전략·경로 생성 단계는 Google Gemini API 를 부른다. 환경에 GEMINI_API_KEY 또는 GOOGLE_API_KEY 가 없어 새 목표 물질의 경로를 만들 수 없다. 저장소의 오프라인 데모 응답은 모의 응답이므로 목표 물질의 예측으로 쓰지 않는다.
+저장: <HOME>\AppData\Local\Temp\claude\s\663405288581\scratchpad\repro\acetaminophen\raw\synthex_status.json
+
+--- stderr ---

@@ -1,0 +1,7 @@
+$ <PYTHON_ENV:core>\python.exe <PROJECT_ROOT>\skill\synthesis-report\scripts\collect_results.py --dir results\reproducibility_validation\acetaminophen
+
+--- stdout ---
+summary.json, tables/ 생성: results\reproducibility_validation\acetaminophen
+  경로 단계 2개, 조건 모델 상태 {'askcos': 'unreachable', 'parrot': 'success'}, 수율 보고 가능 False
+
+--- stderr ---

@@ -1,0 +1,9 @@
+{
+ "documents_checked": 13,
+ "references_found": 75,
+ "references_missing": 0,
+ "produced_by_analysis": 21,
+ "orphan_references": [],
+ "missing": [],
+ "note": "결과 폴더 안의 파일은 분석을 돌려야 생긴다. 없다고 잘못이 아니다."
+}

@@ -1,0 +1,114 @@
+{
+ "generated_at": "2026-12-15T13:46:29Z",
+ "phase": "Phase 5 - 문헌 및 특허 검증, 실험 수율 근거, AI 예측 비교",
+ "verdict": {
+  "overall": "CONDITIONAL GO",
+  "basis": "신뢰할 수 있는 특허 9건과 논문 2건을 조사해 식별자 11건의 실존을 모두 확인했고, 대안 경로 X019 에서 Level A 정확 구조 일치와 원문 확인 실험 수율을 확보했다. 다만 대표 경로 X004 와 정확히 일치하는 실험 사례는 확보하지 못했고, 원문 접근 실패가 2건 있다. §23 의 CONDITIONAL GO 조건에 해당한다.",
+  "go_criteria_met": [
+   "대표 경로 및 주요 비교 경로에 대한 합리적인 문헌 조사 완료",
+   "실제 존재하는 원문 근거 확보 (식별자 11/11 실존 확인)",
+   "구조 일치와 유사 사례를 RDKit 계산으로 구분",
+   "가능한 범위에서 실험 수율 근거 확보 (Level A 1건)",
+   "AI 예측과 문헌 결과의 차이를 측정값으로 해석",
+   "기존 수율 모델 적용 불가 판정 보존",
+   "보고서용 참고문헌 및 근거 패키지 생성",
+   "기존 데이터 무결성 및 테스트 검증 완료"
+  ],
+  "conditional_reasons": [
+   "대표 경로 X004 와 Level A 로 일치하는 실험 사례를 조사 범위에서 찾지 못했다.",
+   "J. Med. Chem. 2011 (10.1021/jm101459g) 실험 절 접근 실패.",
+   "RSC Adv. 2024 (10.1039/D3RA06391G) 본문 접근 실패 (오픈액세스이나 403).",
+   "문헌 예시 3건의 수율이 요약본 경유라 미확인 상태로 남았다."
+  ]
+ },
+ "sources_investigated": 11,
+ "patents": 9,
+ "articles": 2,
+ "identifiers_verified_existing": 11,
+ "fabricated_identifiers": 0,
+ "full_text_confirmed": 2,
+ "access_failed": 2,
+ "independent_patent_families": 9,
+ "duplicate_families": 0,
+ "routes_examined": 3,
+ "reactions_examined": 5,
+ "literature_examples": 18,
+ "examples_verbatim": 14,
+ "examples_summary_only": 3,
+ "comparisons": 90,
+ "match_level_counts": {
+  "C": 84,
+  "B": 4,
+  "A": 2
+ },
+ "level_a_reactions": [
+  "X019"
+ ],
+ "level_b_reactions": [
+  "X020"
+ ],
+ "no_ab_match_reactions": [
+  "X004",
+  "X005",
+  "X006"
+ ],
+ "experimental_yield_obtained": true,
+ "experimental_yield_count": 1,
+ "experimental_yield_detail": [
+  {
+   "reaction_id": "X019",
+   "yields": [
+    {
+     "example_id": "L07-CB",
+     "value_percent": 50.0,
+     "yield_definition": "isolated",
+     "isolated_form": "4-chlorobenzoate salt",
+     "yield_basis": "4-클로로벤조산염 기준",
+     "patent": "US9920021B2",
+     "locator": "보티옥세틴 4-클로로벤조에이트 제조 절차 (명세서 본문)"
+    }
+   ]
+  }
+ ],
+ "condition_comparison": {
+  "pairs": 6,
+  "model_unsupported_fields": [
+   "temperature_celsius",
+   "time_hours",
+   "pressure",
+   "predicted_yield"
+  ],
+  "top1_category_hit_pairs": 2,
+  "pairs_with_missing_category": 5
+ },
+ "yield_model": {
+  "accepted_yield_count": 0,
+  "phase4_verdict_preserved": true,
+  "comparable_cases": 1,
+  "statistics_computed": false,
+  "why": "비교 가능한 사례가 1건뿐이다. 이 수로는 R², MAE 등 어떤 성능 지표도 계산하지 않는다. 계산하면 단일 사례를 일반화 성능으로 포장하게 된다 (§13)."
+ },
+ "independence": {
+  "is_independent_external_validation": false,
+  "reason": "아니다. (1) Level A 정확 일치 사례가 1건뿐이고, (2) 그 1건조차 염 형태와 반응 조건이 모델 입력과 다르며, (3) 문헌 예시의 학습 데이터 중복 여부가 unknown 이다. 따라서 이 문헌 비교를 모델의 독립적 외부 검증이라고 부르지 않는다 (§14)."
+ },
+ "key_findings": [
+  "대표 경로 R004 의 단일 단계 X004 는 조사한 특허 9건에서 Level A·B 일치 사례가 없었다. 반면 대안 경로 R017 의 X019 는 독립 패밀리 2건에서 Level A 로 일치했다. AI 의 순위와 문헌 근거의 두께가 반대 방향이다.",
+  "공개 공정이 선호하는 전략은 아릴 싸이오에터를 먼저 만들고 피페라진 고리를 나중에 닫는 것이며, 이는 X020 -> X019 순서인 대안 경로와 같다.",
+  "Parrot 의 top-1 은 유일한 Level A 대조쌍에서 문헌과 한 범주도 겹치지 않았고 하위 후보가 더 가까웠다. 순위가 문헌 근접도를 반영하지 않는다.",
+  "X005 에 대해 다이아조화 시약이 후보 15개 전부에 없었다. 조건 모델은 성립하지 않는 반응에도 그럴듯한 조건을 출력하며, 조건 출력만으로 반응의 성립 여부를 판단할 수 없다.",
+  "문헌 실험 수율을 확보했지만 Phase 4 의 적용 불가 판정은 바뀌지 않았다. 비교 가능한 사례가 1건이라 성능 지표를 계산할 근거가 되지 못한다."
+ ],
+ "not_confirmed": [
+  "J. Med. Chem. 2011 의 실험 절 (X004 Boc 경로의 1차 출처로 지목됨)",
+  "RSC Adv. 2024 리뷰 본문",
+  "요약본 경유 수율 3건 (L05-EX2 94%, L05-EX6 61%, L05-EX7 수율 미기재)",
+  "문헌 실험 예시가 ORD 학습 데이터에 포함되었는지 여부 (unknown)",
+  "특허 실시예의 재현성 (본 연구는 실험을 수행하지 않았다)"
+ ],
+ "output_paths": {
+  "evidence": "results/vortioxetine_full/literature_validation/evidence/",
+  "analysis": "results/vortioxetine_full/literature_validation/analysis/",
+  "figures": "results/vortioxetine_full/literature_validation/figures/"
+ }
+}

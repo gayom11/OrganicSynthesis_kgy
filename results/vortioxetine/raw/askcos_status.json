@@ -1,0 +1,56 @@
+{
+  "run_id": "askcos-20261214T155829Z",
+  "generated_at": "2026-12-14T15:58:29+00:00",
+  "repository": "https://gitlab.com/mlpds_mit/askcosv2/context_recommender",
+  "endpoint": "http://localhost:9901/api/v2/condition/FP",
+  "model": "v2 FP",
+  "request_fields": [
+    "smiles",
+    "reagents",
+    "n_conditions"
+  ],
+  "temperature_unit_in_response": "kelvin",
+  "interpretation_notes": [
+    "temperature 는 켈빈이다. 섭씨는 K - 273.15 로 환산한다.",
+    "amt 는 단위가 정의되어 있지 않아 해석하지 않는다.",
+    "role 이 REACTANT 인 성분만 반응물이고 나머지에는 역할이 없다.",
+    "score 는 시약 점수의 곱이며 수율이 아니다."
+  ],
+  "health": {
+    "message": "Alive!"
+  },
+  "official_test": {
+    "request": {
+      "smiles": "CC(=O)O.Fc1ccccc1Nc1cccc2ccccc12>>Cc1c2cccc(F)c2nc2c1ccc1ccccc12",
+      "reagents": [
+        "CC(=O)O"
+      ],
+      "n_conditions": 10
+    },
+    "candidate_count": 10,
+    "first_candidate": {
+      "agents": [
+        {
+          "smi_or_name": "CC(=O)O",
+          "role": "REACTANT",
+          "amt": 1.3716886043548584
+        },
+        {
+          "smi_or_name": "Fc1ccccc1Nc1cccc2ccccc12",
+          "role": "REACTANT",
+          "amt": 1.0
+        },
+        {
+          "smi_or_name": "CC(=O)O",
+          "amt": 48.50162124633789
+        }
+      ],
+      "temperature": 326.8814967155456,
+      "score": 0.4111717641353607
+    },
+    "status": "ok"
+  },
+  "service_status": "ok",
+  "step_count": 2,
+  "failed_step_count": 0
+}

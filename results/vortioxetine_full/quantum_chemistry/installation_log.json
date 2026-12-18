@@ -1,0 +1,58 @@
+{
+ "generated_at": "2026-12-15T15:17:05Z",
+ "steps": [
+  {
+   "step": 1,
+   "action": "기존 설치 확인",
+   "result": "not_found",
+   "detail": "PATH, Program Files, Program Files (x86), AppData/Local, AppData/Roaming, 프로젝트 디렉터리를 조사했으나 MOPAC 실행 파일이 없었다."
+  },
+  {
+   "step": 2,
+   "action": "공식 출처에서 최신 버전 확인",
+   "result": "v23.2.6",
+   "detail": "openmopac.net 과 github.com/openmopac/mopac 릴리스 페이지를 확인했다. 라이선스 Apache-2.0, 활성화 키 불필요."
+  },
+  {
+   "step": 3,
+   "action": "배포 채널 확인",
+   "result": "conda-forge mopac 23.2.6 h3ee3bf4_0",
+   "detail": "공식 릴리스와 같은 버전이고 win-64 빌드가 있다."
+  },
+  {
+   "step": 4,
+   "action": "새 micromamba 환경에 설치",
+   "result": "success",
+   "detail": "micromamba create -y -n mopac -c conda-forge mopac=23.2.6. 기존 환경 미변경. 디스크 여유 138 GB."
+  },
+  {
+   "step": 5,
+   "action": "실행 파일 및 버전 확인",
+   "result": "MOPAC version 23.2.6",
+   "detail": "mopac --version 종료 코드 0."
+  },
+  {
+   "step": 6,
+   "action": "한글·공백 포함 경로에서 실행 확인",
+   "result": "success",
+   "detail": "OneDrive 한글 경로에서 정상 종료했다."
+  },
+  {
+   "step": 7,
+   "action": "smoke test (water, methane, benzene)",
+   "result": "3/3 통과",
+   "detail": "필수 항목 10개를 모두 실제 출력에서 확인했다. smoke_test_results.json 참조."
+  }
+ ],
+ "failures_encountered": [
+  {
+   "issue": "envs/mopac/Library/COPYING.txt 를 MOPAC 라이선스로 오인할 뻔했다. 실제로는 의존 패키지의 BSD-3-Clause 사본이다.",
+   "resolution": "conda-meta 패키지 메타데이터와 공식 저장소에서 Apache-2.0 을 확인했다."
+  },
+  {
+   "issue": "Python 코드 안에 /c/... 형식 경로를 쓰면 FileNotFoundError 가 난다 (Git Bash 경로 변환).",
+   "resolution": "코드 안에서는 C:/... 형식을 쓰거나 인자로 전달한다."
+  }
+ ],
+ "no_destructive_action": "실패 시 기존 설치를 삭제하거나 재설치하지 않았다. 기존 환경을 변경하지 않았다."
+}

@@ -1,0 +1,2064 @@
+{
+  "generated_at": "2026-12-15T10:27:38Z",
+  "purpose": "Phase 5 문헌 검증 대상 목록. 이번 단계에서 논문·특허의 조건·수율·DOI 를 확인하지 않았으므로 해당 필드는 비어 있다.",
+  "target_count": 73,
+  "priority_legend": {
+    "1": "대표 경로 핵심 반응",
+    "2": "주요 Pareto 경로 반응",
+    "3": "수율 모델 적용성 검토 대상",
+    "4": "조건의 화학적 타당성이 불명확한 반응"
+  },
+  "priority_counts": {
+    "1": 1,
+    "2": 45,
+    "3": 4,
+    "4": 23
+  },
+  "separation_policy": "문헌 검증 결과와 모델 예측 결과는 서로 다른 필드에 두어 섞이지 않게 한다.",
+  "targets": [
+    {
+      "reaction_id": "X004",
+      "selection_reason": "대표 경로 R004 의 핵심 반응",
+      "priority": 1,
+      "forward_reaction_smiles": "Brc1ccccc1N1CCNCC1.Cc1ccc(S)c(C)c1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+      "reaction_type_candidate": "C-S 결합 형성",
+      "named_reaction_candidate": "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)",
+      "named_reaction_is_candidate_only": true,
+      "predicted_top1_conditions": {
+        "catalyst1": null,
+        "solvent1": "CN1CCCC1=O",
+        "solvent2": null,
+        "reagent1": "Cl",
+        "reagent2": null
+      },
+      "plausibility_verdict": "requires_review",
+      "items_to_check_in_literature": [
+        "이 변환에 대한 실제 보고 사례가 있는가",
+        "보고된 촉매·용매·염기가 예측 조건과 겹치는가",
+        "보고된 온도·시간 (모델은 예측하지 않는다)",
+        "보고된 수율 (Phase 4 에서 다룬다)"
+      ],
+      "literature_found": null,
+      "literature_conditions": null,
+      "literature_yield": null,
+      "doi": null,
+      "verification_status": "not_verified"
+    },
+    {
+      "reaction_id": "X009",
+      "selection_reason": "주요 Pareto 경로 R008 의 반응",
+      "priority": 2,
+      "forward_reaction_smiles": "C1CNCCN1.Cc1ccc(Sc2ccccc2Br)c(C)c1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+      "reaction_type_candidate": "C-N 결합 형성",
+      "named_reaction_candidate": "Buchwald-Hartwig amination (Pd 촉매 C-N 교차결합)",
+      "named_reaction_is_candidate_only": true,
+      "predicted_top1_conditions": {
+        "catalyst1": null,
+        "solvent1": "O",
+        "solvent2": null,
+        "reagent1": null,
+        "reagent2": null
+      },
+      "plausibility_verdict": "requires_review",
+      "items_to_check_in_literature": [
+        "이 변환에 대한 실제 보고 사례가 있는가",
+        "보고된 촉매·용매·염기가 예측 조건과 겹치는가",
+        "보고된 온도·시간 (모델은 예측하지 않는다)",
+        "보고된 수율 (Phase 4 에서 다룬다)"
+      ],
+      "literature_found": null,
+      "literature_conditions": null,
+      "literature_yield": null,
+      "doi": null,
+      "verification_status": "not_verified"
+    },
+    {
+      "reaction_id": "X010",
+      "selection_reason": "주요 Pareto 경로 R008 의 반응",
+      "priority": 2,
+      "forward_reaction_smiles": "Cc1ccc(I)c(C)c1.Sc1ccccc1Br>>Cc1ccc(Sc2ccccc2Br)c(C)c1",
+      "reaction_type_candidate": "C-S 결합 형성",
+      "named_reaction_candidate": "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)",
+      "named_reaction_is_candidate_only": true,
+      "predicted_top1_conditions": {
+        "catalyst1": "[Cu]",
+        "solvent1": "CN(C)C=O",
+        "solvent2": null,
+        "reagent1": "[K+].[OH-]",
+        "reagent2": null
+      },
+      "plausibility_verdict": "requires_review",
+      "items_to_check_in_literature": [
+        "이 변환에 대한 실제 보고 사례가 있는가",
+        "보고된 촉매·용매·염기가 예측 조건과 겹치는가",
+        "보고된 온도·시간 (모델은 예측하지 않는다)",
+        "보고된 수율 (Phase 4 에서 다룬다)"
+      ],
+      "literature_found": null,
+      "literature_conditions": null,
+      "literature_yield": null,
+      "doi": null,
+      "verification_status": "not_verified"
+    },
+    {
+      "reaction_id": "X012",
+      "selection_reason": "주요 Pareto 경로 R010 의 반응",
+      "priority": 2,
+      "forward_reaction_smiles": "Cc1ccc(Br)c(C)c1.Sc1ccccc1Br>>Cc1ccc(Sc2ccccc2Br)c(C)c1",
+      "reaction_type_candidate": "C-S 결합 형성",
+      "named_reaction_candidate": "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)",
+      "named_reaction_is_candidate_only": true,
+      "predicted_top1_conditions": {
+        "catalyst1": null,
+        "solvent1": "CN(C)C=O",
+        "solvent2": null,
+        "reagent1": "O=C([O-])[O-].[K+].[K+]",
+        "reagent2": null
+      },
+      "plausibility_verdict": "requires_review",
+      "items_to_check_in_literature": [
+        "이 변환에 대한 실제 보고 사례가 있는가",
+        "보고된 촉매·용매·염기가 예측 조건과 겹치는가",
+        "보고된 온도·시간 (모델은 예측하지 않는다)",
+        "보고된 수율 (Phase 4 에서 다룬다)"
+      ],
+      "literature_found": null,
+      "literature_conditions": null,
+      "literature_yield": null,
+      "doi": null,
+      "verification_status": "not_verified"
+    },
+    {
+      "reaction_id": "X016",
+      "selection_reason": "주요 Pareto 경로 R014 의 반응",
+      "priority": 2,
+      "forward_reaction_smiles": "Brc1ccccc1Br.Cc1ccc(S)c(C)c1>>Cc1ccc(Sc2ccccc2Br)c(C)c1",
+      "reaction_type_candidate": "C-S 결합 형성",
+      "named_reaction_candidate": "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)",
+      "named_reaction_is_candidate_only": true,
+      "predicted_top1_conditions": {
+        "catalyst1": null,
+        "solvent1": "CN(C)C=O",
+        "solvent2": null,
+        "reagent1": "[H-].[Na+]",
+        "reagent2": null
+      },
+      "plausibility_verdict": "requires_review",
+      "items_to_check_in_literature": [
+        "이 변환에 대한 실제 보고 사례가 있는가",
+        "보고된 촉매·용매·염기가 예측 조건과 겹치는가",
+        "보고된 온도·시간 (모델은 예측하지 않는다)",
+        "보고된 수율 (Phase 4 에서 다룬다)"
+      ],
+      "literature_found": null,
+      "literature_conditions": null,
+      "literature_yield": null,
+      "doi": null,
+      "verification_status": "not_verified"
+    },
+    {
+      "reaction_id": "X019",
+      "selection_reason": "주요 Pareto 경로 R017 의 반응",
+      "priority": 2,
+      "forward_reaction_smiles": "Cc1ccc(Sc2ccccc2N)c(C)c1.ClCCNCCCl>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+      "reaction_type_candidate": "고리 형성 (C-N 2개)",
+      "named_reaction_candidate": "이중 N-알킬화에 의한 피페라진 고리 형성",
+      "named_reaction_is_candidate_only": true,
+      "predicted_top1_conditions": {
+        "catalyst1": null,
+        "solvent1": "Clc1ccccc1",
+        "solvent2": null,
+        "reagent1": "Cl",
+        "reagent2": null
+      },
+      "plausibility_verdict": "requires_review",
+      "items_to_check_in_literature": [
+        "이 변환에 대한 실제 보고 사례가 있는가",
+        "보고된 촉매·용매·염기가 예측 조건과 겹치는가",
+        "보고된 온도·시간 (모델은 예측하지 않는다)",
+        "보고된 수율 (Phase 4 에서 다룬다)"
+      ],
+      "literature_found": null,
+      "literature_conditions": null,
+      "literature_yield": null,
+      "doi": null,
+      "verification_status": "not_verified"
+    },
+    {
+      "reaction_id": "X020",
+      "selection_reason": "주요 Pareto 경로 R017 의 반응",
+      "priority": 2,
+      "forward_reaction_smiles": "Cc1ccc(S)c(C)c1.Nc1ccccc1I>>Cc1ccc(Sc2ccccc2N)c(C)c1",
+      "reaction_type_candidate": "C-S 결합 형성",
+      "named_reaction_candidate": "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)",
+      "named_reaction_is_candidate_only": true,
+      "predicted_top1_conditions": {
+        "catalyst1": "I[Cu]I",
+        "solvent1": "CN(C)C=O",
+        "solvent2": null,
+        "reagent1": "O=C([O-])[O-].[K+].[K+]",
+        "reagent2": null
+      },
+      "plausibility_verdict": "not_contradicted",
+      "items_to_check_in_literature": [
+        "이 변환에 대한 실제 보고 사례가 있는가",
+        "보고된 촉매·용매·염기가 예측 조건과 겹치는가",
+        "보고된 온도·시간 (모델은 예측하지 않는다)",
+        "보고된 수율 (Phase 4 에서 다룬다)"
+      ],
+      "literature_found": null,
+      "literature_conditions": null,
+      "literature_yield": null,
+      "doi": null,
+      "verification_status": "not_verified"
+    },
+    {
+      "reaction_id": "X023",
+      "selection_reason": "주요 Pareto 경로 R020 의 반응",
+      "priority": 2,
+      "forward_reaction_smiles": "Cc1ccc(Br)c(C)c1.Nc1ccccc1S>>Cc1ccc(Sc2ccccc2N)c(C)c1",
+      "reaction_type_candidate": "C-S 결합 형성",
+      "named_reaction_candidate": "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)",
+      "named_reaction_is_candidate_only": true,
+      "predicted_top1_conditions": {
+        "catalyst1": null,
+        "solvent1": "CCCCO",
+        "solvent2": null,
+        "reagent1": "[K+].[OH-]",
+        "reagent2": null
+      },
+      "plausibility_verdict": "requires_review",
+      "items_to_check_in_literature": [
+        "이 변환에 대한 실제 보고 사례가 있는가",
+        "보고된 촉매·용매·염기가 예측 조건과 겹치는가",
+        "보고된 온도·시간 (모델은 예측하지 않는다)",
+        "보고된 수율 (Phase 4 에서 다룬다)"
+      ],
+      "literature_found": null,
+      "literature_conditions": null,
+      "literature_yield": null,
+      "doi": null,
+      "verification_status": "not_verified"
+    },
+    {
+      "reaction_id": "X025",
+      "selection_reason": "주요 Pareto 경로 R022 의 반응",
+      "priority": 2,
+      "forward_reaction_smiles": "Cc1ccc(I)c(C)c1.Nc1ccccc1S>>Cc1ccc(Sc2ccccc2N)c(C)c1",
+      "reaction_type_candidate": "C-S 결합 형성",
+      "named_reaction_candidate": "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)",
+      "named_reaction_is_candidate_only": true,
+      "predicted_top1_conditions": {
+        "catalyst1": "I[Cu]I",
+        "solvent1": "CN(C)C=O",
+        "solvent2": null,
+        "reagent1": "O=C([O-])[O-].[K+].[K+]",
+        "reagent2": null
+      },
+      "plausibility_verdict": "not_contradicted",
+      "items_to_check_in_literature": [
+        "이 변환에 대한 실제 보고 사례가 있는가",
+        "보고된 촉매·용매·염기가 예측 조건과 겹치는가",
+        "보고된 온도·시간 (모델은 예측하지 않는다)",
+        "보고된 수율 (Phase 4 에서 다룬다)"
+      ],
+      "literature_found": null,
+      "literature_conditions": null,
+      "literature_yield": null,
+      "doi": null,
+      "verification_status": "not_verified"
+    },
+    {
+      "reaction_id": "X028",
+      "selection_reason": "주요 Pareto 경로 R025 의 반응",
+      "priority": 2,
+      "forward_reaction_smiles": "Cc1ccc(S)c(C)c1.Nc1ccccc1Br>>Cc1ccc(Sc2ccccc2N)c(C)c1",
+      "reaction_type_candidate": "C-S 결합 형성",
+      "named_reaction_candidate": "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)",
+      "named_reaction_is_candidate_only": true,
+      "predicted_top1_conditions": {
+        "catalyst1": null,
+        "solvent1": "CN(C)C=O",
+        "solvent2": null,
+        "reagent1": "Cl",
+        "reagent2": "O=C([O-])[O-].[K+].[K+]"
+      },
+      "plausibility_verdict": "requires_review",
+      "items_to_check_in_literature": [
+        "이 변환에 대한 실제 보고 사례가 있는가",
+        "보고된 촉매·용매·염기가 예측 조건과 겹치는가",
+        "보고된 온도·시간 (모델은 예측하지 않는다)",
+        "보고된 수율 (Phase 4 에서 다룬다)"
+      ],
+      "literature_found": null,
+      "literature_conditions": null,
+      "literature_yield": null,
+      "doi": null,
+      "verification_status": "not_verified"
+    },
+    {
+      "reaction_id": "X056",
+      "selection_reason": "주요 Pareto 경로 R061 의 반응",
+      "priority": 2,
+      "forward_reaction_smiles": "C1CNCCN1.Cc1ccc(Sc2ccccc2)c(C)c1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+      "reaction_type_candidate": "C-N 결합 형성",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "predicted_top1_conditions": {
+        "catalyst1": null,
+        "solvent1": "Cc1ccccc1",
+        "solvent2": null,
+        "reagent1": null,
+        "reagent2": null
+      },
+      "plausibility_verdict": "requires_review",
+      "items_to_check_in_literature": [
+        "이 변환에 대한 실제 보고 사례가 있는가",
+        "보고된 촉매·용매·염기가 예측 조건과 겹치는가",
+        "보고된 온도·시간 (모델은 예측하지 않는다)",
+        "보고된 수율 (Phase 4 에서 다룬다)"
+      ],
+      "literature_found": null,
+      "literature_conditions": null,
+      "literature_yield": null,
+      "doi": null,
+      "verification_status": "not_verified"
+    },
+    {
+      "reaction_id": "X057",
+      "selection_reason": "주요 Pareto 경로 R061 의 반응",
+      "priority": 2,
+      "forward_reaction_smiles": "Cc1ccc(I)c(C)c1.Sc1ccccc1>>Cc1ccc(Sc2ccccc2)c(C)c1",
+      "reaction_type_candidate": "C-S 결합 형성",
+      "named_reaction_candidate": "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)",
+      "named_reaction_is_candidate_only": true,
+      "predicted_top1_conditions": {
+        "catalyst1": "[Cu]",
+        "solvent1": null,
+        "solvent2": null,
+        "reagent1": "[K+].[OH-]",
+        "reagent2": null
+      },
+      "plausibility_verdict": "requires_review",
+      "items_to_check_in_literature": [
+        "이 변환에 대한 실제 보고 사례가 있는가",
+        "보고된 촉매·용매·염기가 예측 조건과 겹치는가",
+        "보고된 온도·시간 (모델은 예측하지 않는다)",
+        "보고된 수율 (Phase 4 에서 다룬다)"
+      ],
+      "literature_found": null,
+      "literature_conditions": null,
+      "literature_yield": null,
+      "doi": null,
+      "verification_status": "not_verified"
+    },
+    {
+      "reaction_id": "X060",
+      "selection_reason": "주요 Pareto 경로 R064 의 반응",
+      "priority": 2,
+      "forward_reaction_smiles": "Brc1ccccc1.Cc1ccc(S)c(C)c1>>Cc1ccc(Sc2ccccc2)c(C)c1",
+      "reaction_type_candidate": "C-S 결합 형성",
+      "named_reaction_candidate": "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)",
+      "named_reaction_is_candidate_only": true,
+      "predicted_top1_conditions": {
+        "catalyst1": "[Cu]",
+        "solvent1": null,
+        "solvent2": null,
+        "reagent1": "[K+].[OH-]",
+        "reagent2": null
+      },
+      "plausibility_verdict": "requires_review",
+      "items_to_check_in_literature": [
+        "이 변환에 대한 실제 보고 사례가 있는가",
+        "보고된 촉매·용매·염기가 예측 조건과 겹치는가",
+        "보고된 온도·시간 (모델은 예측하지 않는다)",
+        "보고된 수율 (Phase 4 에서 다룬다)"
+      ],
+      "literature_found": null,
+      "literature_conditions": null,
+      "literature_yield": null,
+      "doi": null,
+      "verification_status": "not_verified"
+    },
+    {
+      "reaction_id": "X062",
+      "selection_reason": "주요 Pareto 경로 R066 의 반응",
+      "priority": 2,
+      "forward_reaction_smiles": "Cc1ccc(S)c(C)c1.Ic1ccccc1>>Cc1ccc(Sc2ccccc2)c(C)c1",
+      "reaction_type_candidate": "C-S 결합 형성",
+      "named_reaction_candidate": "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)",
+      "named_reaction_is_candidate_only": true,
+      "predicted_top1_conditions": {
+        "catalyst1": "Cl[Cu]",
+        "solvent1": "CN(C)C=O",
+        "solvent2": null,
+        "reagent1": "O=C([O-])[O-].[K+].[K+]",
+        "reagent2": null
+      },
+      "plausibility_verdict": "not_contradicted",
+      "items_to_check_in_literature": [
+        "이 변환에 대한 실제 보고 사례가 있는가",
+        "보고된 촉매·용매·염기가 예측 조건과 겹치는가",
+        "보고된 온도·시간 (모델은 예측하지 않는다)",
+        "보고된 수율 (Phase 4 에서 다룬다)"
+      ],
+      "literature_found": null,
+      "literature_conditions": null,
+      "literature_yield": null,
+      "doi": null,
+      "verification_status": "not_verified"
+    },
+    {
+      "reaction_id": "X065",
+      "selection_reason": "주요 Pareto 경로 R069 의 반응",
+      "priority": 2,
+      "forward_reaction_smiles": "Cc1ccc(Br)c(C)c1.Sc1ccccc1>>Cc1ccc(Sc2ccccc2)c(C)c1",
+      "reaction_type_candidate": "C-S 결합 형성",
+      "named_reaction_candidate": "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)",
+      "named_reaction_is_candidate_only": true,
+      "predicted_top1_conditions": {
+        "catalyst1": "[Cu]",
+        "solvent1": null,
+        "solvent2": null,
+        "reagent1": "[K+].[OH-]",
+        "reagent2": null
+      },
+      "plausibility_verdict": "requires_review",
+      "items_to_check_in_literature": [
+        "이 변환에 대한 실제 보고 사례가 있는가",
+        "보고된 촉매·용매·염기가 예측 조건과 겹치는가",
+        "보고된 온도·시간 (모델은 예측하지 않는다)",
+        "보고된 수율 (Phase 4 에서 다룬다)"
+      ],
+      "literature_found": null,
+      "literature_conditions": null,
+      "literature_yield": null,
+      "doi": null,
+      "verification_status": "not_verified"
+    },
+    {
+      "reaction_id": "X067",
+      "selection_reason": "주요 Pareto 경로 R074 의 반응",
+      "priority": 2,
+      "forward_reaction_smiles": "C1CNCCN1.Cc1ccc(Sc2ccccc2I)c(C)c1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+      "reaction_type_candidate": "C-N 결합 형성",
+      "named_reaction_candidate": "Buchwald-Hartwig amination (Pd 촉매 C-N 교차결합)",
+      "named_reaction_is_candidate_only": true,
+      "predicted_top1_conditions": {
+        "catalyst1": "[Cu]I",
+        "solvent1": "CS(C)=O",
+        "solvent2": null,
+        "reagent1": "O=C(O)[C@@H]1CCCN1",
+        "reagent2": "O=C([O-])[O-].[K+].[K+]"
+      },
+      "plausibility_verdict": "not_contradicted",
+      "items_to_check_in_literature": [
+        "이 변환에 대한 실제 보고 사례가 있는가",
+        "보고된 촉매·용매·염기가 예측 조건과 겹치는가",
+        "보고된 온도·시간 (모델은 예측하지 않는다)",
+        "보고된 수율 (Phase 4 에서 다룬다)"
+      ],
+      "literature_found": null,
+      "literature_conditions": null,
+      "literature_yield": null,
+      "doi": null,
+      "verification_status": "not_verified"
+    },
+    {
+      "reaction_id": "X071",
+      "selection_reason": "주요 Pareto 경로 R074 의 반응",
+      "priority": 2,
+      "forward_reaction_smiles": "Cc1ccc(I)c(C)c1.Sc1ccccc1I>>Cc1ccc(Sc2ccccc2I)c(C)c1",
+      "reaction_type_candidate": "C-S 결합 형성",
+      "named_reaction_candidate": "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)",
+      "named_reaction_is_candidate_only": true,
+      "predicted_top1_conditions": {
+        "catalyst1": null,
+        "solvent1": "CN(C)C=O",
+        "solvent2": null,
+        "reagent1": "O=C([O-])[O-].[K+].[K+]",
+        "reagent2": null
+      },
+      "plausibility_verdict": "requires_review",
+      "items_to_check_in_literature": [
+        "이 변환에 대한 실제 보고 사례가 있는가",
+        "보고된 촉매·용매·염기가 예측 조건과 겹치는가",
+        "보고된 온도·시간 (모델은 예측하지 않는다)",
+        "보고된 수율 (Phase 4 에서 다룬다)"
+      ],
+      "literature_found": null,
+      "literature_conditions": null,
+      "literature_yield": null,
+      "doi": null,
+      "verification_status": "not_verified"
+    },
+    {
+      "reaction_id": "X082",
+      "selection_reason": "주요 Pareto 경로 R098 의 반응",
+      "priority": 2,
+      "forward_reaction_smiles": "Cc1ccc(Sc2ccccc2N2CCNCC2=O)c(C)c1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+      "reaction_type_candidate": "작용기 변환",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "predicted_top1_conditions": {
+        "catalyst1": null,
+        "solvent1": "C1CCOC1",
+        "solvent2": null,
+        "reagent1": "[Al+3].[H-].[H-].[H-].[H-].[Li+]",
+        "reagent2": null
+      },
+      "plausibility_verdict": "requires_review",
+      "items_to_check_in_literature": [
+        "이 변환에 대한 실제 보고 사례가 있는가",
+        "보고된 촉매·용매·염기가 예측 조건과 겹치는가",
+        "보고된 온도·시간 (모델은 예측하지 않는다)",
+        "보고된 수율 (Phase 4 에서 다룬다)"
+      ],
+      "literature_found": null,
+      "literature_conditions": null,
+      "literature_yield": null,
+      "doi": null,
+      "verification_status": "not_verified"
+    },
+    {
+      "reaction_id": "X083",
+      "selection_reason": "주요 Pareto 경로 R098 의 반응",
+      "priority": 2,
+      "forward_reaction_smiles": "Cc1ccc(S)c(C)c1.O=C1CNCCN1c1ccccc1Cl>>Cc1ccc(Sc2ccccc2N2CCNCC2=O)c(C)c1",
+      "reaction_type_candidate": "C-S 결합 형성",
+      "named_reaction_candidate": "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)",
+      "named_reaction_is_candidate_only": true,
+      "predicted_top1_conditions": {
+        "catalyst1": null,
+        "solvent1": "CN(C)C=O",
+        "solvent2": null,
+        "reagent1": "[H-].[Na+]",
+        "reagent2": null
+      },
+      "plausibility_verdict": "requires_review",
+      "items_to_check_in_literature": [
+        "이 변환에 대한 실제 보고 사례가 있는가",
+        "보고된 촉매·용매·염기가 예측 조건과 겹치는가",
+        "보고된 온도·시간 (모델은 예측하지 않는다)",
+        "보고된 수율 (Phase 4 에서 다룬다)"
+      ],
+      "literature_found": null,
+      "literature_conditions": null,
+      "literature_yield": null,
+      "doi": null,
+      "verification_status": "not_verified"
+    },
+    {
+      "reaction_id": "X117",
+      "selection_reason": "주요 Pareto 경로 R129 의 반응",
+      "priority": 2,
+      "forward_reaction_smiles": "Cc1ccc(Sc2ccccc2N2CCN(C(=O)OCc3ccccc3)CC2)c(C)c1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+      "reaction_type_candidate": "작용기 변환",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "predicted_top1_conditions": {
+        "catalyst1": null,
+        "solvent1": "CCO",
+        "solvent2": null,
+        "reagent1": "[K+].[OH-]",
+        "reagent2": null
+      },
+      "plausibility_verdict": "requires_review",
+      "items_to_check_in_literature": [
+        "이 변환에 대한 실제 보고 사례가 있는가",
+        "보고된 촉매·용매·염기가 예측 조건과 겹치는가",
+        "보고된 온도·시간 (모델은 예측하지 않는다)",
+        "보고된 수율 (Phase 4 에서 다룬다)"
+      ],
+      "literature_found": null,
+      "literature_conditions": null,
+      "literature_yield": null,
+      "doi": null,
+      "verification_status": "not_verified"
+    },
+    {
+      "reaction_id": "X123",
+      "selection_reason": "주요 Pareto 경로 R129 의 반응",
+      "priority": 2,
+      "forward_reaction_smiles": "Cc1ccc(S)c(C)c1.O=C(OCc1ccccc1)N1CCN(c2ccccc2Br)CC1>>Cc1ccc(Sc2ccccc2N2CCN(C(=O)OCc3ccccc3)CC2)c(C)c1",
+      "reaction_type_candidate": "C-S 결합 형성",
+      "named_reaction_candidate": "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)",
+      "named_reaction_is_candidate_only": true,
+      "predicted_top1_conditions": {
+        "catalyst1": "O=[Cu-]",
+        "solvent1": "CN(C)C=O",
+        "solvent2": null,
+        "reagent1": null,
+        "reagent2": null
+      },
+      "plausibility_verdict": "requires_review",
+      "items_to_check_in_literature": [
+        "이 변환에 대한 실제 보고 사례가 있는가",
+        "보고된 촉매·용매·염기가 예측 조건과 겹치는가",
+        "보고된 온도·시간 (모델은 예측하지 않는다)",
+        "보고된 수율 (Phase 4 에서 다룬다)"
+      ],
+      "literature_found": null,
+      "literature_conditions": null,
+      "literature_yield": null,
+      "doi": null,
+      "verification_status": "not_verified"
+    },
+    {
+      "reaction_id": "X124",
+      "selection_reason": "주요 Pareto 경로 R129 의 반응",
+      "priority": 2,
+      "forward_reaction_smiles": "Brc1ccccc1N1CCNCC1.O=C(Cl)OCc1ccccc1>>O=C(OCc1ccccc1)N1CCN(c2ccccc2Br)CC1",
+      "reaction_type_candidate": "C-N 결합 형성",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "predicted_top1_conditions": {
+        "catalyst1": null,
+        "solvent1": "ClCCl",
+        "solvent2": null,
+        "reagent1": "CCN(CC)CC",
+        "reagent2": null
+      },
+      "plausibility_verdict": "requires_review",
+      "items_to_check_in_literature": [
+        "이 변환에 대한 실제 보고 사례가 있는가",
+        "보고된 촉매·용매·염기가 예측 조건과 겹치는가",
+        "보고된 온도·시간 (모델은 예측하지 않는다)",
+        "보고된 수율 (Phase 4 에서 다룬다)"
+      ],
+      "literature_found": null,
+      "literature_conditions": null,
+      "literature_yield": null,
+      "doi": null,
+      "verification_status": "not_verified"
+    },
+    {
+      "reaction_id": "X141",
+      "selection_reason": "주요 Pareto 경로 R145 의 반응",
+      "priority": 2,
+      "forward_reaction_smiles": "Cc1ccc(Sc2ccccc2N2CCN(C(=O)c3ccccc3)CC2)c(C)c1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+      "reaction_type_candidate": "작용기 변환",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "predicted_top1_conditions": {
+        "catalyst1": null,
+        "solvent1": "CCO",
+        "solvent2": null,
+        "reagent1": "[K+].[OH-]",
+        "reagent2": null
+      },
+      "plausibility_verdict": "requires_review",
+      "items_to_check_in_literature": [
+        "이 변환에 대한 실제 보고 사례가 있는가",
+        "보고된 촉매·용매·염기가 예측 조건과 겹치는가",
+        "보고된 온도·시간 (모델은 예측하지 않는다)",
+        "보고된 수율 (Phase 4 에서 다룬다)"
+      ],
+      "literature_found": null,
+      "literature_conditions": null,
+      "literature_yield": null,
+      "doi": null,
+      "verification_status": "not_verified"
+    },
+    {
+      "reaction_id": "X143",
+      "selection_reason": "주요 Pareto 경로 R145 의 반응",
+      "priority": 2,
+      "forward_reaction_smiles": "Cc1ccc(S)c(C)c1.O=C(c1ccccc1)N1CCN(c2ccccc2Br)CC1>>Cc1ccc(Sc2ccccc2N2CCN(C(=O)c3ccccc3)CC2)c(C)c1",
+      "reaction_type_candidate": "C-S 결합 형성",
+      "named_reaction_candidate": "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)",
+      "named_reaction_is_candidate_only": true,
+      "predicted_top1_conditions": {
+        "catalyst1": "c1ccc([P](c2ccccc2)(c2ccccc2)[Pd]([P](c2ccccc2)(c2ccccc2)c2ccccc2)([P](c2ccccc2)(c2ccccc2)c2ccccc2)[P](c2ccccc2)(c2ccccc2)c2ccccc2)cc1",
+        "solvent1": "CCCCO",
+        "solvent2": null,
+        "reagent1": "O=C([O-])[O-].[K+].[K+]",
+        "reagent2": null
+      },
+      "plausibility_verdict": "not_contradicted",
+      "items_to_check_in_literature": [
+        "이 변환에 대한 실제 보고 사례가 있는가",
+        "보고된 촉매·용매·염기가 예측 조건과 겹치는가",
+        "보고된 온도·시간 (모델은 예측하지 않는다)",
+        "보고된 수율 (Phase 4 에서 다룬다)"
+      ],
+      "literature_found": null,
+      "literature_conditions": null,
+      "literature_yield": null,
+      "doi": null,
+      "verification_status": "not_verified"
+    },
+    {
+      "reaction_id": "X144",
+      "selection_reason": "주요 Pareto 경로 R145 의 반응",
+      "priority": 2,
+      "forward_reaction_smiles": "Brc1ccccc1N1CCNCC1.O=C(Cl)c1ccccc1>>O=C(c1ccccc1)N1CCN(c2ccccc2Br)CC1",
+      "reaction_type_candidate": "C-N 결합 형성",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "predicted_top1_conditions": {
+        "catalyst1": null,
+        "solvent1": "ClCCl",
+        "solvent2": null,
+        "reagent1": "CCN(CC)CC",
+        "reagent2": null
+      },
+      "plausibility_verdict": "requires_review",
+      "items_to_check_in_literature": [
+        "이 변환에 대한 실제 보고 사례가 있는가",
+        "보고된 촉매·용매·염기가 예측 조건과 겹치는가",
+        "보고된 온도·시간 (모델은 예측하지 않는다)",
+        "보고된 수율 (Phase 4 에서 다룬다)"
+      ],
+      "literature_found": null,
+      "literature_conditions": null,
+      "literature_yield": null,
+      "doi": null,
+      "verification_status": "not_verified"
+    },
+    {
+      "reaction_id": "X149",
+      "selection_reason": "주요 Pareto 경로 R151 의 반응",
+      "priority": 2,
+      "forward_reaction_smiles": "Cc1ccc(Sc2ccccc2N2CCN(C(=O)O)CC2)c(C)c1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+      "reaction_type_candidate": "작용기 변환",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "predicted_top1_conditions": {
+        "catalyst1": null,
+        "solvent1": "ClCCl",
+        "solvent2": null,
+        "reagent1": "O=C(O)C(F)(F)F",
+        "reagent2": null
+      },
+      "plausibility_verdict": "requires_review",
+      "items_to_check_in_literature": [
+        "이 변환에 대한 실제 보고 사례가 있는가",
+        "보고된 촉매·용매·염기가 예측 조건과 겹치는가",
+        "보고된 온도·시간 (모델은 예측하지 않는다)",
+        "보고된 수율 (Phase 4 에서 다룬다)"
+      ],
+      "literature_found": null,
+      "literature_conditions": null,
+      "literature_yield": null,
+      "doi": null,
+      "verification_status": "not_verified"
+    },
+    {
+      "reaction_id": "X151",
+      "selection_reason": "주요 Pareto 경로 R151 의 반응",
+      "priority": 2,
+      "forward_reaction_smiles": "Cc1ccc(S)c(C)c1.O=C(O)N1CCN(c2ccccc2Cl)CC1>>Cc1ccc(Sc2ccccc2N2CCN(C(=O)O)CC2)c(C)c1",
+      "reaction_type_candidate": "C-S 결합 형성",
+      "named_reaction_candidate": "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)",
+      "named_reaction_is_candidate_only": true,
+      "predicted_top1_conditions": {
+        "catalyst1": null,
+        "solvent1": "CN(C)C=O",
+        "solvent2": null,
+        "reagent1": null,
+        "reagent2": null
+      },
+      "plausibility_verdict": "requires_review",
+      "items_to_check_in_literature": [
+        "이 변환에 대한 실제 보고 사례가 있는가",
+        "보고된 촉매·용매·염기가 예측 조건과 겹치는가",
+        "보고된 온도·시간 (모델은 예측하지 않는다)",
+        "보고된 수율 (Phase 4 에서 다룬다)"
+      ],
+      "literature_found": null,
+      "literature_conditions": null,
+      "literature_yield": null,
+      "doi": null,
+      "verification_status": "not_verified"
+    },
+    {
+      "reaction_id": "X152",
+      "selection_reason": "주요 Pareto 경로 R151 의 반응",
+      "priority": 2,
+      "forward_reaction_smiles": "Clc1ccccc1Br.O=C(O)N1CCNCC1>>O=C(O)N1CCN(c2ccccc2Cl)CC1",
+      "reaction_type_candidate": "C-N 결합 형성",
+      "named_reaction_candidate": "Buchwald-Hartwig amination (Pd 촉매 C-N 교차결합)",
+      "named_reaction_is_candidate_only": true,
+      "predicted_top1_conditions": {
+        "catalyst1": "[Cu]I",
+        "solvent1": "CS(C)=O",
+        "solvent2": null,
+        "reagent1": "O=C(O)[C@@H]1CCCN1",
+        "reagent2": "O=C([O-])[O-].[K+].[K+]"
+      },
+      "plausibility_verdict": "requires_review",
+      "items_to_check_in_literature": [
+        "이 변환에 대한 실제 보고 사례가 있는가",
+        "보고된 촉매·용매·염기가 예측 조건과 겹치는가",
+        "보고된 온도·시간 (모델은 예측하지 않는다)",
+        "보고된 수율 (Phase 4 에서 다룬다)"
+      ],
+      "literature_found": null,
+      "literature_conditions": null,
+      "literature_yield": null,
+      "doi": null,
+      "verification_status": "not_verified"
+    },
+    {
+      "reaction_id": "X107",
+      "selection_reason": "주요 Pareto 경로 R169 의 반응",
+      "priority": 2,
+      "forward_reaction_smiles": "CCOC(=O)N1CCN(c2ccccc2Sc2ccc(C)cc2C)CC1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+      "reaction_type_candidate": "작용기 변환",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "predicted_top1_conditions": {
+        "catalyst1": null,
+        "solvent1": "CCO",
+        "solvent2": null,
+        "reagent1": "[K+].[OH-]",
+        "reagent2": null
+      },
+      "plausibility_verdict": "requires_review",
+      "items_to_check_in_literature": [
+        "이 변환에 대한 실제 보고 사례가 있는가",
+        "보고된 촉매·용매·염기가 예측 조건과 겹치는가",
+        "보고된 온도·시간 (모델은 예측하지 않는다)",
+        "보고된 수율 (Phase 4 에서 다룬다)"
+      ],
+      "literature_found": null,
+      "literature_conditions": null,
+      "literature_yield": null,
+      "doi": null,
+      "verification_status": "not_verified"
+    },
+    {
+      "reaction_id": "X174",
+      "selection_reason": "주요 Pareto 경로 R169 의 반응",
+      "priority": 2,
+      "forward_reaction_smiles": "CCOC(=O)N1CCN(c2ccccc2N)CC1.Cc1ccc(S)c(C)c1>>CCOC(=O)N1CCN(c2ccccc2Sc2ccc(C)cc2C)CC1",
+      "reaction_type_candidate": "C-S 결합 형성",
+      "named_reaction_candidate": "다이아조늄 경유 싸이오에터화 (Sandmeyer 형)",
+      "named_reaction_is_candidate_only": true,
+      "predicted_top1_conditions": {
+        "catalyst1": null,
+        "solvent1": "ClCCl",
+        "solvent2": null,
+        "reagent1": "CC(C)(C)ON=O",
+        "reagent2": null
+      },
+      "plausibility_verdict": "requires_review",
+      "items_to_check_in_literature": [
+        "이 변환에 대한 실제 보고 사례가 있는가",
+        "보고된 촉매·용매·염기가 예측 조건과 겹치는가",
+        "보고된 온도·시간 (모델은 예측하지 않는다)",
+        "보고된 수율 (Phase 4 에서 다룬다)"
+      ],
+      "literature_found": null,
+      "literature_conditions": null,
+      "literature_yield": null,
+      "doi": null,
+      "verification_status": "not_verified"
+    },
+    {
+      "reaction_id": "X175",
+      "selection_reason": "주요 Pareto 경로 R169 의 반응",
+      "priority": 2,
+      "forward_reaction_smiles": "CCOC(=O)N1CCN(c2ccccc2[N+](=O)[O-])CC1>>CCOC(=O)N1CCN(c2ccccc2N)CC1",
+      "reaction_type_candidate": "작용기 변환",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "predicted_top1_conditions": {
+        "catalyst1": "[Pd]",
+        "solvent1": "CCO",
+        "solvent2": null,
+        "reagent1": null,
+        "reagent2": null
+      },
+      "plausibility_verdict": "requires_review",
+      "items_to_check_in_literature": [
+        "이 변환에 대한 실제 보고 사례가 있는가",
+        "보고된 촉매·용매·염기가 예측 조건과 겹치는가",
+        "보고된 온도·시간 (모델은 예측하지 않는다)",
+        "보고된 수율 (Phase 4 에서 다룬다)"
+      ],
+      "literature_found": null,
+      "literature_conditions": null,
+      "literature_yield": null,
+      "doi": null,
+      "verification_status": "not_verified"
+    },
+    {
+      "reaction_id": "X176",
+      "selection_reason": "주요 Pareto 경로 R169 의 반응",
+      "priority": 2,
+      "forward_reaction_smiles": "CCOC(=O)N1CCNCC1.O=[N+]([O-])c1ccccc1F>>CCOC(=O)N1CCN(c2ccccc2[N+](=O)[O-])CC1",
+      "reaction_type_candidate": "C-N 결합 형성",
+      "named_reaction_candidate": "SNAr (친핵성 방향족 치환)",
+      "named_reaction_is_candidate_only": true,
+      "predicted_top1_conditions": {
+        "catalyst1": null,
+        "solvent1": "CN(C)C=O",
+        "solvent2": null,
+        "reagent1": "O=C([O-])[O-].[K+].[K+]",
+        "reagent2": null
+      },
+      "plausibility_verdict": "requires_review",
+      "items_to_check_in_literature": [
+        "이 변환에 대한 실제 보고 사례가 있는가",
+        "보고된 촉매·용매·염기가 예측 조건과 겹치는가",
+        "보고된 온도·시간 (모델은 예측하지 않는다)",
+        "보고된 수율 (Phase 4 에서 다룬다)"
+      ],
+      "literature_found": null,
+      "literature_conditions": null,
+      "literature_yield": null,
+      "doi": null,
+      "verification_status": "not_verified"
+    },
+    {
+      "reaction_id": "X243",
+      "selection_reason": "주요 Pareto 경로 R216 의 반응",
+      "priority": 2,
+      "forward_reaction_smiles": "Cc1ccc(S(=O)(=O)N2CCN(c3ccccc3Sc3ccc(C)cc3C)CC2)cc1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+      "reaction_type_candidate": "작용기 변환",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "predicted_top1_conditions": {
+        "catalyst1": null,
+        "solvent1": "CC(=O)O",
+        "solvent2": null,
+        "reagent1": "Br",
+        "reagent2": null
+      },
+      "plausibility_verdict": "not_contradicted",
+      "items_to_check_in_literature": [
+        "이 변환에 대한 실제 보고 사례가 있는가",
+        "보고된 촉매·용매·염기가 예측 조건과 겹치는가",
+        "보고된 온도·시간 (모델은 예측하지 않는다)",
+        "보고된 수율 (Phase 4 에서 다룬다)"
+      ],
+      "literature_found": null,
+      "literature_conditions": null,
+      "literature_yield": null,
+      "doi": null,
+      "verification_status": "not_verified"
+    },
+    {
+      "reaction_id": "X244",
+      "selection_reason": "주요 Pareto 경로 R216 의 반응",
+      "priority": 2,
+      "forward_reaction_smiles": "Cc1ccc(S(=O)(=O)N(CCCl)CCCl)cc1.Cc1ccc(Sc2ccccc2N)c(C)c1>>Cc1ccc(S(=O)(=O)N2CCN(c3ccccc3Sc3ccc(C)cc3C)CC2)cc1",
+      "reaction_type_candidate": "고리 형성 (C-N 2개)",
+      "named_reaction_candidate": "이중 N-알킬화에 의한 피페라진 고리 형성",
+      "named_reaction_is_candidate_only": true,
+      "predicted_top1_conditions": {
+        "catalyst1": null,
+        "solvent1": "CN(C)C=O",
+        "solvent2": null,
+        "reagent1": "CCN(CC)CC",
+        "reagent2": null
+      },
+      "plausibility_verdict": "requires_review",
+      "items_to_check_in_literature": [
+        "이 변환에 대한 실제 보고 사례가 있는가",
+        "보고된 촉매·용매·염기가 예측 조건과 겹치는가",
+        "보고된 온도·시간 (모델은 예측하지 않는다)",
+        "보고된 수율 (Phase 4 에서 다룬다)"
+      ],
+      "literature_found": null,
+      "literature_conditions": null,
+      "literature_yield": null,
+      "doi": null,
+      "verification_status": "not_verified"
+    },
+    {
+      "reaction_id": "X089",
+      "selection_reason": "주요 Pareto 경로 R216 의 반응",
+      "priority": 2,
+      "forward_reaction_smiles": "Cc1ccc(Sc2ccccc2[N+](=O)[O-])c(C)c1>>Cc1ccc(Sc2ccccc2N)c(C)c1",
+      "reaction_type_candidate": "작용기 변환",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "predicted_top1_conditions": {
+        "catalyst1": "[Fe]",
+        "solvent1": "CCO",
+        "solvent2": "O",
+        "reagent1": "[Cl-].[NH4+]",
+        "reagent2": null
+      },
+      "plausibility_verdict": "not_contradicted",
+      "items_to_check_in_literature": [
+        "이 변환에 대한 실제 보고 사례가 있는가",
+        "보고된 촉매·용매·염기가 예측 조건과 겹치는가",
+        "보고된 온도·시간 (모델은 예측하지 않는다)",
+        "보고된 수율 (Phase 4 에서 다룬다)"
+      ],
+      "literature_found": null,
+      "literature_conditions": null,
+      "literature_yield": null,
+      "doi": null,
+      "verification_status": "not_verified"
+    },
+    {
+      "reaction_id": "X091",
+      "selection_reason": "주요 Pareto 경로 R216 의 반응",
+      "priority": 2,
+      "forward_reaction_smiles": "Cc1ccc(S)c(C)c1.O=[N+]([O-])c1ccccc1Cl>>Cc1ccc(Sc2ccccc2[N+](=O)[O-])c(C)c1",
+      "reaction_type_candidate": "C-S 결합 형성",
+      "named_reaction_candidate": "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)",
+      "named_reaction_is_candidate_only": true,
+      "predicted_top1_conditions": {
+        "catalyst1": null,
+        "solvent1": "CN(C)C=O",
+        "solvent2": null,
+        "reagent1": "O=C([O-])[O-].[K+].[K+]",
+        "reagent2": null
+      },
+      "plausibility_verdict": "requires_review",
+      "items_to_check_in_literature": [
+        "이 변환에 대한 실제 보고 사례가 있는가",
+        "보고된 촉매·용매·염기가 예측 조건과 겹치는가",
+        "보고된 온도·시간 (모델은 예측하지 않는다)",
+        "보고된 수율 (Phase 4 에서 다룬다)"
+      ],
+      "literature_found": null,
+      "literature_conditions": null,
+      "literature_yield": null,
+      "doi": null,
+      "verification_status": "not_verified"
+    },
+    {
+      "reaction_id": "X245",
+      "selection_reason": "주요 Pareto 경로 R216 의 반응",
+      "priority": 2,
+      "forward_reaction_smiles": "Cc1ccc(S(=O)(=O)N(CCO)CCCl)cc1.O=S(Cl)Cl>>Cc1ccc(S(=O)(=O)N(CCCl)CCCl)cc1",
+      "reaction_type_candidate": "기타 반응",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "predicted_top1_conditions": {
+        "catalyst1": null,
+        "solvent1": "ClC(Cl)Cl",
+        "solvent2": null,
+        "reagent1": null,
+        "reagent2": null
+      },
+      "plausibility_verdict": "not_contradicted",
+      "items_to_check_in_literature": [
+        "이 변환에 대한 실제 보고 사례가 있는가",
+        "보고된 촉매·용매·염기가 예측 조건과 겹치는가",
+        "보고된 온도·시간 (모델은 예측하지 않는다)",
+        "보고된 수율 (Phase 4 에서 다룬다)"
+      ],
+      "literature_found": null,
+      "literature_conditions": null,
+      "literature_yield": null,
+      "doi": null,
+      "verification_status": "not_verified"
+    },
+    {
+      "reaction_id": "X246",
+      "selection_reason": "주요 Pareto 경로 R216 의 반응",
+      "priority": 2,
+      "forward_reaction_smiles": "Cc1ccc(S(=O)(=O)Cl)cc1.OCCNCCCl>>Cc1ccc(S(=O)(=O)N(CCO)CCCl)cc1",
+      "reaction_type_candidate": "기타 반응",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "predicted_top1_conditions": {
+        "catalyst1": null,
+        "solvent1": "ClCCl",
+        "solvent2": null,
+        "reagent1": "CCN(CC)CC",
+        "reagent2": null
+      },
+      "plausibility_verdict": "requires_review",
+      "items_to_check_in_literature": [
+        "이 변환에 대한 실제 보고 사례가 있는가",
+        "보고된 촉매·용매·염기가 예측 조건과 겹치는가",
+        "보고된 온도·시간 (모델은 예측하지 않는다)",
+        "보고된 수율 (Phase 4 에서 다룬다)"
+      ],
+      "literature_found": null,
+      "literature_conditions": null,
+      "literature_yield": null,
+      "doi": null,
+      "verification_status": "not_verified"
+    },
+    {
+      "reaction_id": "X247",
+      "selection_reason": "주요 Pareto 경로 R216 의 반응",
+      "priority": 2,
+      "forward_reaction_smiles": "Cc1ccccc1.O=S(=O)(O)Cl>>Cc1ccc(S(=O)(=O)Cl)cc1",
+      "reaction_type_candidate": "C-S 결합 형성",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "predicted_top1_conditions": {
+        "catalyst1": null,
+        "solvent1": "O",
+        "solvent2": null,
+        "reagent1": null,
+        "reagent2": null
+      },
+      "plausibility_verdict": "requires_review",
+      "items_to_check_in_literature": [
+        "이 변환에 대한 실제 보고 사례가 있는가",
+        "보고된 촉매·용매·염기가 예측 조건과 겹치는가",
+        "보고된 온도·시간 (모델은 예측하지 않는다)",
+        "보고된 수율 (Phase 4 에서 다룬다)"
+      ],
+      "literature_found": null,
+      "literature_conditions": null,
+      "literature_yield": null,
+      "doi": null,
+      "verification_status": "not_verified"
+    },
+    {
+      "reaction_id": "X090",
+      "selection_reason": "주요 Pareto 경로 R217 의 반응",
+      "priority": 2,
+      "forward_reaction_smiles": "Cc1ccc(Cl)c(C)c1.O=[N+]([O-])c1ccccc1S>>Cc1ccc(Sc2ccccc2[N+](=O)[O-])c(C)c1",
+      "reaction_type_candidate": "C-S 결합 형성",
+      "named_reaction_candidate": "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)",
+      "named_reaction_is_candidate_only": true,
+      "predicted_top1_conditions": {
+        "catalyst1": null,
+        "solvent1": "CN(C)C=O",
+        "solvent2": null,
+        "reagent1": "O=C([O-])[O-].[K+].[K+]",
+        "reagent2": null
+      },
+      "plausibility_verdict": "requires_review",
+      "items_to_check_in_literature": [
+        "이 변환에 대한 실제 보고 사례가 있는가",
+        "보고된 촉매·용매·염기가 예측 조건과 겹치는가",
+        "보고된 온도·시간 (모델은 예측하지 않는다)",
+        "보고된 수율 (Phase 4 에서 다룬다)"
+      ],
+      "literature_found": null,
+      "literature_conditions": null,
+      "literature_yield": null,
+      "doi": null,
+      "verification_status": "not_verified"
+    },
+    {
+      "reaction_id": "X346",
+      "selection_reason": "주요 Pareto 경로 R348 의 반응",
+      "priority": 2,
+      "forward_reaction_smiles": "Cc1ccc(S)c(C)c1.O=C(c1ccccc1)N1CCN(c2ccccc2OS(=O)(=O)C(F)(F)F)CC1>>Cc1ccc(Sc2ccccc2N2CCN(C(=O)c3ccccc3)CC2)c(C)c1",
+      "reaction_type_candidate": "C-S 결합 형성",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "predicted_top1_conditions": {
+        "catalyst1": null,
+        "solvent1": "CN(C)C=O",
+        "solvent2": null,
+        "reagent1": "O=C([O-])[O-].[K+].[K+]",
+        "reagent2": null
+      },
+      "plausibility_verdict": "requires_review",
+      "items_to_check_in_literature": [
+        "이 변환에 대한 실제 보고 사례가 있는가",
+        "보고된 촉매·용매·염기가 예측 조건과 겹치는가",
+        "보고된 온도·시간 (모델은 예측하지 않는다)",
+        "보고된 수율 (Phase 4 에서 다룬다)"
+      ],
+      "literature_found": null,
+      "literature_conditions": null,
+      "literature_yield": null,
+      "doi": null,
+      "verification_status": "not_verified"
+    },
+    {
+      "reaction_id": "X347",
+      "selection_reason": "주요 Pareto 경로 R348 의 반응",
+      "priority": 2,
+      "forward_reaction_smiles": "O=C(Cl)c1ccccc1.O=S(=O)(Oc1ccccc1N1CCNCC1)C(F)(F)F>>O=C(c1ccccc1)N1CCN(c2ccccc2OS(=O)(=O)C(F)(F)F)CC1",
+      "reaction_type_candidate": "C-N 결합 형성",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "predicted_top1_conditions": {
+        "catalyst1": null,
+        "solvent1": "ClCCl",
+        "solvent2": null,
+        "reagent1": "CCN(CC)CC",
+        "reagent2": null
+      },
+      "plausibility_verdict": "requires_review",
+      "items_to_check_in_literature": [
+        "이 변환에 대한 실제 보고 사례가 있는가",
+        "보고된 촉매·용매·염기가 예측 조건과 겹치는가",
+        "보고된 온도·시간 (모델은 예측하지 않는다)",
+        "보고된 수율 (Phase 4 에서 다룬다)"
+      ],
+      "literature_found": null,
+      "literature_conditions": null,
+      "literature_yield": null,
+      "doi": null,
+      "verification_status": "not_verified"
+    },
+    {
+      "reaction_id": "X348",
+      "selection_reason": "주요 Pareto 경로 R348 의 반응",
+      "priority": 2,
+      "forward_reaction_smiles": "O=S(=O)(OS(=O)(=O)C(F)(F)F)C(F)(F)F.Oc1ccccc1N1CCNCC1>>O=S(=O)(Oc1ccccc1N1CCNCC1)C(F)(F)F",
+      "reaction_type_candidate": "기타 반응",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "predicted_top1_conditions": {
+        "catalyst1": null,
+        "solvent1": "ClCCl",
+        "solvent2": null,
+        "reagent1": "CCN(CC)CC",
+        "reagent2": null
+      },
+      "plausibility_verdict": "not_contradicted",
+      "items_to_check_in_literature": [
+        "이 변환에 대한 실제 보고 사례가 있는가",
+        "보고된 촉매·용매·염기가 예측 조건과 겹치는가",
+        "보고된 온도·시간 (모델은 예측하지 않는다)",
+        "보고된 수율 (Phase 4 에서 다룬다)"
+      ],
+      "literature_found": null,
+      "literature_conditions": null,
+      "literature_yield": null,
+      "doi": null,
+      "verification_status": "not_verified"
+    },
+    {
+      "reaction_id": "X349",
+      "selection_reason": "주요 Pareto 경로 R352 의 반응",
+      "priority": 2,
+      "forward_reaction_smiles": "Cc1ccc(S)c(C)c1.O=C(O)N1CCN(c2ccccc2Br)CC1>>Cc1ccc(Sc2ccccc2N2CCN(C(=O)O)CC2)c(C)c1",
+      "reaction_type_candidate": "C-S 결합 형성",
+      "named_reaction_candidate": "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)",
+      "named_reaction_is_candidate_only": true,
+      "predicted_top1_conditions": {
+        "catalyst1": null,
+        "solvent1": "CN(C)C=O",
+        "solvent2": null,
+        "reagent1": "O=C([O-])[O-].[K+].[K+]",
+        "reagent2": null
+      },
+      "plausibility_verdict": "requires_review",
+      "items_to_check_in_literature": [
+        "이 변환에 대한 실제 보고 사례가 있는가",
+        "보고된 촉매·용매·염기가 예측 조건과 겹치는가",
+        "보고된 온도·시간 (모델은 예측하지 않는다)",
+        "보고된 수율 (Phase 4 에서 다룬다)"
+      ],
+      "literature_found": null,
+      "literature_conditions": null,
+      "literature_yield": null,
+      "doi": null,
+      "verification_status": "not_verified"
+    },
+    {
+      "reaction_id": "X350",
+      "selection_reason": "주요 Pareto 경로 R352 의 반응",
+      "priority": 2,
+      "forward_reaction_smiles": "BrBr.O=C(O)N1CCN(c2ccccc2)CC1>>O=C(O)N1CCN(c2ccccc2Br)CC1",
+      "reaction_type_candidate": "기타 반응",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "predicted_top1_conditions": {
+        "catalyst1": null,
+        "solvent1": "CC(=O)O",
+        "solvent2": null,
+        "reagent1": null,
+        "reagent2": null
+      },
+      "plausibility_verdict": "requires_review",
+      "items_to_check_in_literature": [
+        "이 변환에 대한 실제 보고 사례가 있는가",
+        "보고된 촉매·용매·염기가 예측 조건과 겹치는가",
+        "보고된 온도·시간 (모델은 예측하지 않는다)",
+        "보고된 수율 (Phase 4 에서 다룬다)"
+      ],
+      "literature_found": null,
+      "literature_conditions": null,
+      "literature_yield": null,
+      "doi": null,
+      "verification_status": "not_verified"
+    },
+    {
+      "reaction_id": "X351",
+      "selection_reason": "주요 Pareto 경로 R352 의 반응",
+      "priority": 2,
+      "forward_reaction_smiles": "Brc1ccccc1.O=C(O)N1CCNCC1>>O=C(O)N1CCN(c2ccccc2)CC1",
+      "reaction_type_candidate": "C-N 결합 형성",
+      "named_reaction_candidate": "Buchwald-Hartwig amination (Pd 촉매 C-N 교차결합)",
+      "named_reaction_is_candidate_only": true,
+      "predicted_top1_conditions": {
+        "catalyst1": null,
+        "solvent1": "CN(C)C=O",
+        "solvent2": null,
+        "reagent1": "Cl",
+        "reagent2": "O=C([O-])[O-].[K+].[K+]"
+      },
+      "plausibility_verdict": "requires_review",
+      "items_to_check_in_literature": [
+        "이 변환에 대한 실제 보고 사례가 있는가",
+        "보고된 촉매·용매·염기가 예측 조건과 겹치는가",
+        "보고된 온도·시간 (모델은 예측하지 않는다)",
+        "보고된 수율 (Phase 4 에서 다룬다)"
+      ],
+      "literature_found": null,
+      "literature_conditions": null,
+      "literature_yield": null,
+      "doi": null,
+      "verification_status": "not_verified"
+    },
+    {
+      "reaction_id": "X195",
+      "selection_reason": "수율 모델 적용성 검토 대상",
+      "priority": 3,
+      "forward_reaction_smiles": "O=C(Cl)OCc1ccccc1.O=[N+]([O-])c1ccccc1N1CCNCC1>>O=C(OCc1ccccc1)N1CCN(c2ccccc2[N+](=O)[O-])CC1",
+      "reaction_type_candidate": "C-N 결합 형성",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "predicted_top1_conditions": {
+        "catalyst1": null,
+        "solvent1": "ClCCl",
+        "solvent2": null,
+        "reagent1": "CCN(CC)CC",
+        "reagent2": null
+      },
+      "plausibility_verdict": "requires_review",
+      "items_to_check_in_literature": [
+        "이 변환에 대한 실제 보고 사례가 있는가",
+        "보고된 촉매·용매·염기가 예측 조건과 겹치는가",
+        "보고된 온도·시간 (모델은 예측하지 않는다)",
+        "보고된 수율 (Phase 4 에서 다룬다)"
+      ],
+      "literature_found": null,
+      "literature_conditions": null,
+      "literature_yield": null,
+      "doi": null,
+      "verification_status": "not_verified"
+    },
+    {
+      "reaction_id": "X205",
+      "selection_reason": "수율 모델 적용성 검토 대상",
+      "priority": 3,
+      "forward_reaction_smiles": "CCCCOC(=O)Cl.O=[N+]([O-])c1ccccc1N1CCNCC1>>CCCCOC(=O)N1CCN(c2ccccc2[N+](=O)[O-])CC1",
+      "reaction_type_candidate": "C-N 결합 형성",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "predicted_top1_conditions": {
+        "catalyst1": null,
+        "solvent1": "ClCCl",
+        "solvent2": null,
+        "reagent1": "CCN(CC)CC",
+        "reagent2": null
+      },
+      "plausibility_verdict": "requires_review",
+      "items_to_check_in_literature": [
+        "이 변환에 대한 실제 보고 사례가 있는가",
+        "보고된 촉매·용매·염기가 예측 조건과 겹치는가",
+        "보고된 온도·시간 (모델은 예측하지 않는다)",
+        "보고된 수율 (Phase 4 에서 다룬다)"
+      ],
+      "literature_found": null,
+      "literature_conditions": null,
+      "literature_yield": null,
+      "doi": null,
+      "verification_status": "not_verified"
+    },
+    {
+      "reaction_id": "X211",
+      "selection_reason": "수율 모델 적용성 검토 대상",
+      "priority": 3,
+      "forward_reaction_smiles": "O=C(Cl)c1ccccc1.O=[N+]([O-])c1ccccc1N1CCNCC1>>O=C(c1ccccc1)N1CCN(c2ccccc2[N+](=O)[O-])CC1",
+      "reaction_type_candidate": "C-N 결합 형성",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "predicted_top1_conditions": {
+        "catalyst1": null,
+        "solvent1": "ClCCl",
+        "solvent2": null,
+        "reagent1": "CCN(CC)CC",
+        "reagent2": null
+      },
+      "plausibility_verdict": "requires_review",
+      "items_to_check_in_literature": [
+        "이 변환에 대한 실제 보고 사례가 있는가",
+        "보고된 촉매·용매·염기가 예측 조건과 겹치는가",
+        "보고된 온도·시간 (모델은 예측하지 않는다)",
+        "보고된 수율 (Phase 4 에서 다룬다)"
+      ],
+      "literature_found": null,
+      "literature_conditions": null,
+      "literature_yield": null,
+      "doi": null,
+      "verification_status": "not_verified"
+    },
+    {
+      "reaction_id": "X298",
+      "selection_reason": "수율 모델 적용성 검토 대상",
+      "priority": 3,
+      "forward_reaction_smiles": "C1CNCCN1.N#CBr>>N#CN1CCNCC1",
+      "reaction_type_candidate": "C-N 결합 형성",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "predicted_top1_conditions": {
+        "catalyst1": null,
+        "solvent1": "ClCCl",
+        "solvent2": null,
+        "reagent1": null,
+        "reagent2": null
+      },
+      "plausibility_verdict": "requires_review",
+      "items_to_check_in_literature": [
+        "이 변환에 대한 실제 보고 사례가 있는가",
+        "보고된 촉매·용매·염기가 예측 조건과 겹치는가",
+        "보고된 온도·시간 (모델은 예측하지 않는다)",
+        "보고된 수율 (Phase 4 에서 다룬다)"
+      ],
+      "literature_found": null,
+      "literature_conditions": null,
+      "literature_yield": null,
+      "doi": null,
+      "verification_status": "not_verified"
+    },
+    {
+      "reaction_id": "X115",
+      "selection_reason": "조건의 화학적 타당성이 불명확 (기질 작용기와 조건; 조건 슬롯 간 충돌)",
+      "priority": 4,
+      "forward_reaction_smiles": "Cc1ccc(Sc2ccccc2N2CCN(C=O)CC2)c(C)c1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+      "reaction_type_candidate": "작용기 변환",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "predicted_top1_conditions": {
+        "catalyst1": null,
+        "solvent1": "CCO",
+        "solvent2": null,
+        "reagent1": "Cl",
+        "reagent2": null
+      },
+      "plausibility_verdict": "requires_review",
+      "items_to_check_in_literature": [
+        "이 변환에 대한 실제 보고 사례가 있는가",
+        "보고된 촉매·용매·염기가 예측 조건과 겹치는가",
+        "보고된 온도·시간 (모델은 예측하지 않는다)",
+        "보고된 수율 (Phase 4 에서 다룬다)"
+      ],
+      "literature_found": null,
+      "literature_conditions": null,
+      "literature_yield": null,
+      "doi": null,
+      "verification_status": "not_verified"
+    },
+    {
+      "reaction_id": "X154",
+      "selection_reason": "조건의 화학적 타당성이 불명확 (기질 작용기와 조건; 조건 슬롯 간 충돌)",
+      "priority": 4,
+      "forward_reaction_smiles": "O=CN1CCN(c2ccccc2I)CC1>>Ic1ccccc1N1CCNCC1",
+      "reaction_type_candidate": "작용기 변환",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "predicted_top1_conditions": {
+        "catalyst1": null,
+        "solvent1": "CO",
+        "solvent2": null,
+        "reagent1": "[Na+].[OH-]",
+        "reagent2": null
+      },
+      "plausibility_verdict": "requires_review",
+      "items_to_check_in_literature": [
+        "이 변환에 대한 실제 보고 사례가 있는가",
+        "보고된 촉매·용매·염기가 예측 조건과 겹치는가",
+        "보고된 온도·시간 (모델은 예측하지 않는다)",
+        "보고된 수율 (Phase 4 에서 다룬다)"
+      ],
+      "literature_found": null,
+      "literature_conditions": null,
+      "literature_yield": null,
+      "doi": null,
+      "verification_status": "not_verified"
+    },
+    {
+      "reaction_id": "X224",
+      "selection_reason": "조건의 화학적 타당성이 불명확 (기질 작용기와 조건; 반응 유형과 조건의 관계; 조건 슬롯 간 충돌)",
+      "priority": 4,
+      "forward_reaction_smiles": "Cc1ccc(Cl)c(C)c1.O=C1CNCCN1c1ccccc1S>>Cc1ccc(Sc2ccccc2N2CCNCC2=O)c(C)c1",
+      "reaction_type_candidate": "C-S 결합 형성",
+      "named_reaction_candidate": "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)",
+      "named_reaction_is_candidate_only": true,
+      "predicted_top1_conditions": {
+        "catalyst1": null,
+        "solvent1": "CN(C)C=O",
+        "solvent2": null,
+        "reagent1": "[H-].[Na+]",
+        "reagent2": null
+      },
+      "plausibility_verdict": "requires_review",
+      "items_to_check_in_literature": [
+        "이 변환에 대한 실제 보고 사례가 있는가",
+        "보고된 촉매·용매·염기가 예측 조건과 겹치는가",
+        "보고된 온도·시간 (모델은 예측하지 않는다)",
+        "보고된 수율 (Phase 4 에서 다룬다)"
+      ],
+      "literature_found": null,
+      "literature_conditions": null,
+      "literature_yield": null,
+      "doi": null,
+      "verification_status": "not_verified"
+    },
+    {
+      "reaction_id": "X274",
+      "selection_reason": "조건의 화학적 타당성이 불명확 (조건 슬롯 간 충돌)",
+      "priority": 4,
+      "forward_reaction_smiles": "O=[N+]([O-])c1ccc(S(=O)(=O)N2CCN(c3ccccc3S)CC2)cc1>>Sc1ccccc1N1CCNCC1",
+      "reaction_type_candidate": "작용기 변환",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "predicted_top1_conditions": {
+        "catalyst1": null,
+        "solvent1": "CO",
+        "solvent2": null,
+        "reagent1": "C[O-].[Na+]",
+        "reagent2": null
+      },
+      "plausibility_verdict": "requires_review",
+      "items_to_check_in_literature": [
+        "이 변환에 대한 실제 보고 사례가 있는가",
+        "보고된 촉매·용매·염기가 예측 조건과 겹치는가",
+        "보고된 온도·시간 (모델은 예측하지 않는다)",
+        "보고된 수율 (Phase 4 에서 다룬다)"
+      ],
+      "literature_found": null,
+      "literature_conditions": null,
+      "literature_yield": null,
+      "doi": null,
+      "verification_status": "not_verified"
+    },
+    {
+      "reaction_id": "X024",
+      "selection_reason": "조건의 화학적 타당성이 불명확 (동일 성분 중복; 반응 유형과 조건의 관계; 조건 슬롯 간 충돌)",
+      "priority": 4,
+      "forward_reaction_smiles": "Cc1ccc(N)c(C)c1.Nc1ccccc1S>>Cc1ccc(Sc2ccccc2N)c(C)c1",
+      "reaction_type_candidate": "C-S 결합 형성",
+      "named_reaction_candidate": "다이아조늄 경유 싸이오에터화 (Sandmeyer 형)",
+      "named_reaction_is_candidate_only": true,
+      "predicted_top1_conditions": {
+        "catalyst1": null,
+        "solvent1": "CN(C)C=O",
+        "solvent2": null,
+        "reagent1": "Cl",
+        "reagent2": "O=C([O-])[O-].[K+].[K+]"
+      },
+      "plausibility_verdict": "requires_review",
+      "items_to_check_in_literature": [
+        "이 변환에 대한 실제 보고 사례가 있는가",
+        "보고된 촉매·용매·염기가 예측 조건과 겹치는가",
+        "보고된 온도·시간 (모델은 예측하지 않는다)",
+        "보고된 수율 (Phase 4 에서 다룬다)"
+      ],
+      "literature_found": null,
+      "literature_conditions": null,
+      "literature_yield": null,
+      "doi": null,
+      "verification_status": "not_verified"
+    },
+    {
+      "reaction_id": "X161",
+      "selection_reason": "조건의 화학적 타당성이 불명확 (기질 작용기와 조건; 조건 슬롯 간 충돌)",
+      "priority": 4,
+      "forward_reaction_smiles": "CC(C)(C)OC(=O)N1CCN(c2ccccc2S)C(=O)C1>>O=C1CNCCN1c1ccccc1S",
+      "reaction_type_candidate": "작용기 변환",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "predicted_top1_conditions": {
+        "catalyst1": null,
+        "solvent1": "ClCCl",
+        "solvent2": null,
+        "reagent1": "O=C(O)C(F)(F)F",
+        "reagent2": null
+      },
+      "plausibility_verdict": "requires_review",
+      "items_to_check_in_literature": [
+        "이 변환에 대한 실제 보고 사례가 있는가",
+        "보고된 촉매·용매·염기가 예측 조건과 겹치는가",
+        "보고된 온도·시간 (모델은 예측하지 않는다)",
+        "보고된 수율 (Phase 4 에서 다룬다)"
+      ],
+      "literature_found": null,
+      "literature_conditions": null,
+      "literature_yield": null,
+      "doi": null,
+      "verification_status": "not_verified"
+    },
+    {
+      "reaction_id": "X184",
+      "selection_reason": "조건의 화학적 타당성이 불명확 (조건 슬롯 간 충돌)",
+      "priority": 4,
+      "forward_reaction_smiles": "Cc1ccc(Sc2ccccc2OC(=O)Cl)c(C)c1>>Cc1ccc(Sc2ccccc2Cl)c(C)c1",
+      "reaction_type_candidate": "기타 반응",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "predicted_top1_conditions": {
+        "catalyst1": null,
+        "solvent1": "C1COCCO1",
+        "solvent2": null,
+        "reagent1": "[Na+].[OH-]",
+        "reagent2": null
+      },
+      "plausibility_verdict": "requires_review",
+      "items_to_check_in_literature": [
+        "이 변환에 대한 실제 보고 사례가 있는가",
+        "보고된 촉매·용매·염기가 예측 조건과 겹치는가",
+        "보고된 온도·시간 (모델은 예측하지 않는다)",
+        "보고된 수율 (Phase 4 에서 다룬다)"
+      ],
+      "literature_found": null,
+      "literature_conditions": null,
+      "literature_yield": null,
+      "doi": null,
+      "verification_status": "not_verified"
+    },
+    {
+      "reaction_id": "X272",
+      "selection_reason": "조건의 화학적 타당성이 불명확 (조건 슬롯 간 충돌)",
+      "priority": 4,
+      "forward_reaction_smiles": "Cc1ccc(S(=O)(=O)N2CCN(c3ccccc3S)CC2)cc1>>Sc1ccccc1N1CCNCC1",
+      "reaction_type_candidate": "작용기 변환",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "predicted_top1_conditions": {
+        "catalyst1": null,
+        "solvent1": "O",
+        "solvent2": null,
+        "reagent1": "Br",
+        "reagent2": "CC(=O)O"
+      },
+      "plausibility_verdict": "requires_review",
+      "items_to_check_in_literature": [
+        "이 변환에 대한 실제 보고 사례가 있는가",
+        "보고된 촉매·용매·염기가 예측 조건과 겹치는가",
+        "보고된 온도·시간 (모델은 예측하지 않는다)",
+        "보고된 수율 (Phase 4 에서 다룬다)"
+      ],
+      "literature_found": null,
+      "literature_conditions": null,
+      "literature_yield": null,
+      "doi": null,
+      "verification_status": "not_verified"
+    },
+    {
+      "reaction_id": "X173",
+      "selection_reason": "조건의 화학적 타당성이 불명확 (반응 유형과 조건의 관계; 조건 슬롯 간 충돌)",
+      "priority": 4,
+      "forward_reaction_smiles": "CCOC(=O)Cl.Sc1ccccc1N1CCNCC1>>CCOC(=O)N1CCN(c2ccccc2S)CC1",
+      "reaction_type_candidate": "C-N 결합 형성",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "predicted_top1_conditions": {
+        "catalyst1": null,
+        "solvent1": "ClCCl",
+        "solvent2": null,
+        "reagent1": "CCN(CC)CC",
+        "reagent2": null
+      },
+      "plausibility_verdict": "requires_review",
+      "items_to_check_in_literature": [
+        "이 변환에 대한 실제 보고 사례가 있는가",
+        "보고된 촉매·용매·염기가 예측 조건과 겹치는가",
+        "보고된 온도·시간 (모델은 예측하지 않는다)",
+        "보고된 수율 (Phase 4 에서 다룬다)"
+      ],
+      "literature_found": null,
+      "literature_conditions": null,
+      "literature_yield": null,
+      "doi": null,
+      "verification_status": "not_verified"
+    },
+    {
+      "reaction_id": "X273",
+      "selection_reason": "조건의 화학적 타당성이 불명확 (기질 작용기와 조건; 반응 유형과 조건의 관계; 조건 슬롯 간 충돌)",
+      "priority": 4,
+      "forward_reaction_smiles": "Cc1ccc(S(N)(=O)=O)cc1.Sc1ccccc1N(CCCl)CCCl>>Cc1ccc(S(=O)(=O)N2CCN(c3ccccc3S)CC2)cc1",
+      "reaction_type_candidate": "고리 형성 (C-N 2개)",
+      "named_reaction_candidate": "이중 N-알킬화에 의한 피페라진 고리 형성",
+      "named_reaction_is_candidate_only": true,
+      "predicted_top1_conditions": {
+        "catalyst1": null,
+        "solvent1": "O",
+        "solvent2": null,
+        "reagent1": "Cl",
+        "reagent2": "[Na+].[OH-]"
+      },
+      "plausibility_verdict": "requires_review",
+      "items_to_check_in_literature": [
+        "이 변환에 대한 실제 보고 사례가 있는가",
+        "보고된 촉매·용매·염기가 예측 조건과 겹치는가",
+        "보고된 온도·시간 (모델은 예측하지 않는다)",
+        "보고된 수율 (Phase 4 에서 다룬다)"
+      ],
+      "literature_found": null,
+      "literature_conditions": null,
+      "literature_yield": null,
+      "doi": null,
+      "verification_status": "not_verified"
+    },
+    {
+      "reaction_id": "X282",
+      "selection_reason": "조건의 화학적 타당성이 불명확 (기질 작용기와 조건; 반응 유형과 조건의 관계; 조건 슬롯 간 충돌)",
+      "priority": 4,
+      "forward_reaction_smiles": "Cc1ccc(S)c(C)c1.ClCCN(CCCl)c1ccccc1I>>Cc1ccc(Sc2ccccc2N(CCCl)CCCl)c(C)c1",
+      "reaction_type_candidate": "C-S 결합 형성",
+      "named_reaction_candidate": "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)",
+      "named_reaction_is_candidate_only": true,
+      "predicted_top1_conditions": {
+        "catalyst1": null,
+        "solvent1": "CN(C)C=O",
+        "solvent2": null,
+        "reagent1": "Cl",
+        "reagent2": "[H-].[Na+]"
+      },
+      "plausibility_verdict": "requires_review",
+      "items_to_check_in_literature": [
+        "이 변환에 대한 실제 보고 사례가 있는가",
+        "보고된 촉매·용매·염기가 예측 조건과 겹치는가",
+        "보고된 온도·시간 (모델은 예측하지 않는다)",
+        "보고된 수율 (Phase 4 에서 다룬다)"
+      ],
+      "literature_found": null,
+      "literature_conditions": null,
+      "literature_yield": null,
+      "doi": null,
+      "verification_status": "not_verified"
+    },
+    {
+      "reaction_id": "X283",
+      "selection_reason": "조건의 화학적 타당성이 불명확 (동일 성분 중복; 반응 유형과 조건의 관계; 조건 슬롯 간 충돌)",
+      "priority": 4,
+      "forward_reaction_smiles": "Cc1ccc(S(N)(=O)=O)cc1.Cc1ccc(Sc2ccccc2N(CCCl)CCCl)c(C)c1>>Cc1ccc(S(=O)(=O)N2CCN(c3ccccc3Sc3ccc(C)cc3C)CC2)cc1",
+      "reaction_type_candidate": "고리 형성 (C-N 2개)",
+      "named_reaction_candidate": "이중 N-알킬화에 의한 피페라진 고리 형성",
+      "named_reaction_is_candidate_only": true,
+      "predicted_top1_conditions": {
+        "catalyst1": null,
+        "solvent1": "CN(C)C=O",
+        "solvent2": null,
+        "reagent1": "[H-].[Na+]",
+        "reagent2": null
+      },
+      "plausibility_verdict": "requires_review",
+      "items_to_check_in_literature": [
+        "이 변환에 대한 실제 보고 사례가 있는가",
+        "보고된 촉매·용매·염기가 예측 조건과 겹치는가",
+        "보고된 온도·시간 (모델은 예측하지 않는다)",
+        "보고된 수율 (Phase 4 에서 다룬다)"
+      ],
+      "literature_found": null,
+      "literature_conditions": null,
+      "literature_yield": null,
+      "doi": null,
+      "verification_status": "not_verified"
+    },
+    {
+      "reaction_id": "X033",
+      "selection_reason": "조건의 화학적 타당성이 불명확 (기질 작용기와 조건; 조건 슬롯 간 충돌)",
+      "priority": 4,
+      "forward_reaction_smiles": "Cc1ccc(Br)c(C)c1.Fc1ccccc1S>>Cc1ccc(Sc2ccccc2F)c(C)c1",
+      "reaction_type_candidate": "C-S 결합 형성",
+      "named_reaction_candidate": "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)",
+      "named_reaction_is_candidate_only": true,
+      "predicted_top1_conditions": {
+        "catalyst1": "[Cu]",
+        "solvent1": null,
+        "solvent2": null,
+        "reagent1": "[K+].[OH-]",
+        "reagent2": null
+      },
+      "plausibility_verdict": "requires_review",
+      "items_to_check_in_literature": [
+        "이 변환에 대한 실제 보고 사례가 있는가",
+        "보고된 촉매·용매·염기가 예측 조건과 겹치는가",
+        "보고된 온도·시간 (모델은 예측하지 않는다)",
+        "보고된 수율 (Phase 4 에서 다룬다)"
+      ],
+      "literature_found": null,
+      "literature_conditions": null,
+      "literature_yield": null,
+      "doi": null,
+      "verification_status": "not_verified"
+    },
+    {
+      "reaction_id": "X048",
+      "selection_reason": "조건의 화학적 타당성이 불명확 (기질 작용기와 조건; 조건 슬롯 간 충돌)",
+      "priority": 4,
+      "forward_reaction_smiles": "Cc1ccc(S)c(C)c1.Clc1ccccc1Br>>Cc1ccc(Sc2ccccc2Cl)c(C)c1",
+      "reaction_type_candidate": "C-S 결합 형성",
+      "named_reaction_candidate": "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)",
+      "named_reaction_is_candidate_only": true,
+      "predicted_top1_conditions": {
+        "catalyst1": "[Cu]",
+        "solvent1": null,
+        "solvent2": null,
+        "reagent1": "[K+].[OH-]",
+        "reagent2": null
+      },
+      "plausibility_verdict": "requires_review",
+      "items_to_check_in_literature": [
+        "이 변환에 대한 실제 보고 사례가 있는가",
+        "보고된 촉매·용매·염기가 예측 조건과 겹치는가",
+        "보고된 온도·시간 (모델은 예측하지 않는다)",
+        "보고된 수율 (Phase 4 에서 다룬다)"
+      ],
+      "literature_found": null,
+      "literature_conditions": null,
+      "literature_yield": null,
+      "doi": null,
+      "verification_status": "not_verified"
+    },
+    {
+      "reaction_id": "X053",
+      "selection_reason": "조건의 화학적 타당성이 불명확 (기질 작용기와 조건; 조건 슬롯 간 충돌)",
+      "priority": 4,
+      "forward_reaction_smiles": "Cc1ccc(Br)c(C)c1.Sc1ccccc1Cl>>Cc1ccc(Sc2ccccc2Cl)c(C)c1",
+      "reaction_type_candidate": "C-S 결합 형성",
+      "named_reaction_candidate": "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)",
+      "named_reaction_is_candidate_only": true,
+      "predicted_top1_conditions": {
+        "catalyst1": "[Cu]",
+        "solvent1": null,
+        "solvent2": null,
+        "reagent1": "[K+].[OH-]",
+        "reagent2": null
+      },
+      "plausibility_verdict": "requires_review",
+      "items_to_check_in_literature": [
+        "이 변환에 대한 실제 보고 사례가 있는가",
+        "보고된 촉매·용매·염기가 예측 조건과 겹치는가",
+        "보고된 온도·시간 (모델은 예측하지 않는다)",
+        "보고된 수율 (Phase 4 에서 다룬다)"
+      ],
+      "literature_found": null,
+      "literature_conditions": null,
+      "literature_yield": null,
+      "doi": null,
+      "verification_status": "not_verified"
+    },
+    {
+      "reaction_id": "X086",
+      "selection_reason": "조건의 화학적 타당성이 불명확 (조건 슬롯 간 충돌)",
+      "priority": 4,
+      "forward_reaction_smiles": "O=C1CN(c2ccccc2S)CCN1>>Sc1ccccc1N1CCNCC1",
+      "reaction_type_candidate": "작용기 변환",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "predicted_top1_conditions": {
+        "catalyst1": null,
+        "solvent1": "C1CCOC1",
+        "solvent2": null,
+        "reagent1": "[Al+3].[H-].[H-].[H-].[H-].[Li+]",
+        "reagent2": null
+      },
+      "plausibility_verdict": "requires_review",
+      "items_to_check_in_literature": [
+        "이 변환에 대한 실제 보고 사례가 있는가",
+        "보고된 촉매·용매·염기가 예측 조건과 겹치는가",
+        "보고된 온도·시간 (모델은 예측하지 않는다)",
+        "보고된 수율 (Phase 4 에서 다룬다)"
+      ],
+      "literature_found": null,
+      "literature_conditions": null,
+      "literature_yield": null,
+      "doi": null,
+      "verification_status": "not_verified"
+    },
+    {
+      "reaction_id": "X232",
+      "selection_reason": "조건의 화학적 타당성이 불명확 (조건 슬롯 간 충돌)",
+      "priority": 4,
+      "forward_reaction_smiles": "Cc1ccc(Sc2ccccc2N2CCNCC2=O)c(C)c1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+      "reaction_type_candidate": "작용기 변환",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "predicted_top1_conditions": {
+        "catalyst1": null,
+        "solvent1": "C1CCOC1",
+        "solvent2": null,
+        "reagent1": "[Al+3].[H-].[H-].[H-].[H-].[Li+]",
+        "reagent2": null
+      },
+      "plausibility_verdict": "requires_review",
+      "items_to_check_in_literature": [
+        "이 변환에 대한 실제 보고 사례가 있는가",
+        "보고된 촉매·용매·염기가 예측 조건과 겹치는가",
+        "보고된 온도·시간 (모델은 예측하지 않는다)",
+        "보고된 수율 (Phase 4 에서 다룬다)"
+      ],
+      "literature_found": null,
+      "literature_conditions": null,
+      "literature_yield": null,
+      "doi": null,
+      "verification_status": "not_verified"
+    },
+    {
+      "reaction_id": "X236",
+      "selection_reason": "조건의 화학적 타당성이 불명확 (조건 슬롯 간 충돌)",
+      "priority": 4,
+      "forward_reaction_smiles": "Cc1ccc(Sc2ccccc2N2CCN(C(=O)c3ccccc3)CC2)c(C)c1>>Cc1ccc(Sc2ccccc2N2CCN(Cc3ccccc3)CC2)c(C)c1",
+      "reaction_type_candidate": "작용기 변환",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "predicted_top1_conditions": {
+        "catalyst1": null,
+        "solvent1": "C1CCOC1",
+        "solvent2": null,
+        "reagent1": "[Al+3].[H-].[H-].[H-].[H-].[Li+]",
+        "reagent2": null
+      },
+      "plausibility_verdict": "requires_review",
+      "items_to_check_in_literature": [
+        "이 변환에 대한 실제 보고 사례가 있는가",
+        "보고된 촉매·용매·염기가 예측 조건과 겹치는가",
+        "보고된 온도·시간 (모델은 예측하지 않는다)",
+        "보고된 수율 (Phase 4 에서 다룬다)"
+      ],
+      "literature_found": null,
+      "literature_conditions": null,
+      "literature_yield": null,
+      "doi": null,
+      "verification_status": "not_verified"
+    },
+    {
+      "reaction_id": "X002",
+      "selection_reason": "조건의 화학적 타당성이 불명확 (기질 작용기와 조건; 동일 성분 중복; 반응 유형과 조건의 관계; 조건 슬롯 간 충돌)",
+      "priority": 4,
+      "forward_reaction_smiles": "Cc1ccc(S)c(C)c1.Fc1ccccc1N1CCNCC1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+      "reaction_type_candidate": "C-S 결합 형성",
+      "named_reaction_candidate": "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)",
+      "named_reaction_is_candidate_only": true,
+      "predicted_top1_conditions": {
+        "catalyst1": null,
+        "solvent1": "CN(C)C=O",
+        "solvent2": null,
+        "reagent1": "[H-].[Na+]",
+        "reagent2": null
+      },
+      "plausibility_verdict": "requires_review",
+      "items_to_check_in_literature": [
+        "이 변환에 대한 실제 보고 사례가 있는가",
+        "보고된 촉매·용매·염기가 예측 조건과 겹치는가",
+        "보고된 온도·시간 (모델은 예측하지 않는다)",
+        "보고된 수율 (Phase 4 에서 다룬다)"
+      ],
+      "literature_found": null,
+      "literature_conditions": null,
+      "literature_yield": null,
+      "doi": null,
+      "verification_status": "not_verified"
+    },
+    {
+      "reaction_id": "X005",
+      "selection_reason": "조건의 화학적 타당성이 불명확 (기질 작용기와 조건; 반응 유형과 조건의 관계; 조건 슬롯 간 충돌)",
+      "priority": 4,
+      "forward_reaction_smiles": "Cc1ccc(N)c(C)c1.Sc1ccccc1N1CCNCC1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+      "reaction_type_candidate": "C-S 결합 형성",
+      "named_reaction_candidate": "다이아조늄 경유 싸이오에터화 (Sandmeyer 형)",
+      "named_reaction_is_candidate_only": true,
+      "predicted_top1_conditions": {
+        "catalyst1": null,
+        "solvent1": "ClCCl",
+        "solvent2": null,
+        "reagent1": "[Na+].[OH-]",
+        "reagent2": null
+      },
+      "plausibility_verdict": "requires_review",
+      "items_to_check_in_literature": [
+        "이 변환에 대한 실제 보고 사례가 있는가",
+        "보고된 촉매·용매·염기가 예측 조건과 겹치는가",
+        "보고된 온도·시간 (모델은 예측하지 않는다)",
+        "보고된 수율 (Phase 4 에서 다룬다)"
+      ],
+      "literature_found": null,
+      "literature_conditions": null,
+      "literature_yield": null,
+      "doi": null,
+      "verification_status": "not_verified"
+    },
+    {
+      "reaction_id": "X021",
+      "selection_reason": "조건의 화학적 타당성이 불명확 (반응 유형과 조건의 관계; 조건 슬롯 간 충돌)",
+      "priority": 4,
+      "forward_reaction_smiles": "Cc1ccc(S)c(C)c1.Nc1ccccc1Cl>>Cc1ccc(Sc2ccccc2N)c(C)c1",
+      "reaction_type_candidate": "C-S 결합 형성",
+      "named_reaction_candidate": "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)",
+      "named_reaction_is_candidate_only": true,
+      "predicted_top1_conditions": {
+        "catalyst1": null,
+        "solvent1": "CN(C)C=O",
+        "solvent2": null,
+        "reagent1": "O=C([O-])[O-].[K+].[K+]",
+        "reagent2": null
+      },
+      "plausibility_verdict": "requires_review",
+      "items_to_check_in_literature": [
+        "이 변환에 대한 실제 보고 사례가 있는가",
+        "보고된 촉매·용매·염기가 예측 조건과 겹치는가",
+        "보고된 온도·시간 (모델은 예측하지 않는다)",
+        "보고된 수율 (Phase 4 에서 다룬다)"
+      ],
+      "literature_found": null,
+      "literature_conditions": null,
+      "literature_yield": null,
+      "doi": null,
+      "verification_status": "not_verified"
+    },
+    {
+      "reaction_id": "X026",
+      "selection_reason": "조건의 화학적 타당성이 불명확 (반응 유형과 조건의 관계; 조건 슬롯 간 충돌)",
+      "priority": 4,
+      "forward_reaction_smiles": "Cc1ccc(Cl)c(C)c1.Nc1ccccc1S>>Cc1ccc(Sc2ccccc2N)c(C)c1",
+      "reaction_type_candidate": "C-S 결합 형성",
+      "named_reaction_candidate": "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)",
+      "named_reaction_is_candidate_only": true,
+      "predicted_top1_conditions": {
+        "catalyst1": null,
+        "solvent1": "CN(C)C=O",
+        "solvent2": null,
+        "reagent1": "O=C([O-])[O-].[K+].[K+]",
+        "reagent2": null
+      },
+      "plausibility_verdict": "requires_review",
+      "items_to_check_in_literature": [
+        "이 변환에 대한 실제 보고 사례가 있는가",
+        "보고된 촉매·용매·염기가 예측 조건과 겹치는가",
+        "보고된 온도·시간 (모델은 예측하지 않는다)",
+        "보고된 수율 (Phase 4 에서 다룬다)"
+      ],
+      "literature_found": null,
+      "literature_conditions": null,
+      "literature_yield": null,
+      "doi": null,
+      "verification_status": "not_verified"
+    },
+    {
+      "reaction_id": "X080",
+      "selection_reason": "조건의 화학적 타당성이 불명확 (반응 유형과 조건의 관계; 조건 슬롯 간 충돌)",
+      "priority": 4,
+      "forward_reaction_smiles": "Cc1ccc(Cl)c(C)c1.Sc1ccccc1N1CCNCC1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+      "reaction_type_candidate": "C-S 결합 형성",
+      "named_reaction_candidate": "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)",
+      "named_reaction_is_candidate_only": true,
+      "predicted_top1_conditions": {
+        "catalyst1": null,
+        "solvent1": "CN1CCCC1=O",
+        "solvent2": null,
+        "reagent1": "Cl",
+        "reagent2": "O=C([O-])[O-].[K+].[K+]"
+      },
+      "plausibility_verdict": "requires_review",
+      "items_to_check_in_literature": [
+        "이 변환에 대한 실제 보고 사례가 있는가",
+        "보고된 촉매·용매·염기가 예측 조건과 겹치는가",
+        "보고된 온도·시간 (모델은 예측하지 않는다)",
+        "보고된 수율 (Phase 4 에서 다룬다)"
+      ],
+      "literature_found": null,
+      "literature_conditions": null,
+      "literature_yield": null,
+      "doi": null,
+      "verification_status": "not_verified"
+    }
+  ]
+}

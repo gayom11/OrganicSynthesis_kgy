@@ -1,0 +1,328 @@
+{
+ "phase": 14,
+ "generated_at": "2026-12-17T12:31:42Z",
+ "대상 물질": {
+  "이름": "acetaminophen",
+  "한글": "아세트아미노펜",
+  "pubchem_cid": 1983,
+  "canonical_smiles": "CC(=O)Nc1ccc(O)cc1",
+  "inchikey": "RZVAJINKPMORJF-UHFFFAOYSA-N"
+ },
+ "요약": {
+  "고친 범용 결함": 20,
+  "미해결·보완 항목": 5,
+  "치명": 8,
+  "높음": 5,
+  "중간": 6,
+  "낮음": 1
+ },
+ "원칙": "모두 기존 범용 코드의 최소 수정이다. 물질별 전용 코드를 만들지 않았다. 보티옥세틴의 결과와 판정은 하나도 바꾸지 않았고, 검증 기준을 느슨하게 하지 않았다. 돌지 않은 것은 미확인으로 남겼다.",
+ "결함": [
+  {
+   "id": "P14-01",
+   "분류": "범용 코드 오류",
+   "심각도": "치명",
+   "증상": "새 물질로 돌렸는데 보고서 근거 단계가 보티옥세틴 결과를 읽고 거기에 덮어썼다.",
+   "원인": "run_pipeline.py 가 integrate / report_package / evidence_package / report_prompt 네 단계에 --root 만 넘겼다. 네 스크립트 모두 --results-dir 를 받을 수 있는데 넘기지 않아, 각자의 기본값인 results/vortioxetine_full 을 썼다. opencode_package 만 제대로 넘기고 있었다.",
+   "수정": "네 단계 모두에 --results-dir 를 넘긴다.",
+   "검증": "아세트아미노펜 실행이 제 폴더에만 쓴다. tests test_B1 이 네 단계의 인자를 검사한다.",
+   "고친 파일": [
+    "skill/synthesis-report/scripts/run_pipeline.py"
+   ]
+  },
+  {
+   "id": "P14-02",
+   "분류": "범용 코드 오류",
+   "심각도": "높음",
+   "증상": "그림이 제출용 report/figures 폴더에 그려졌다. 물질이 바뀌면 앞 물질의 그림을 덮어쓴다.",
+   "원인": "run_pipeline.py 의 --figures-dir 기본값과 config/pipeline.yaml 의 report.figures_dir 이 둘 다 공용 폴더를 가리켰다.",
+   "수정": "기본값을 <출력 폴더>/figures 로 바꾸고, 설정의 값도 비웠다.",
+   "검증": "아세트아미노펜 그림이 제 폴더에 있다. report/figures 는 그대로다. tests test_B2, test_B3.",
+   "고친 파일": [
+    "skill/synthesis-report/scripts/run_pipeline.py",
+    "config/pipeline.yaml"
+   ]
+  },
+  {
+   "id": "P14-03",
+   "분류": "범용 코드 오류",
+   "심각도": "치명",
+   "증상": "경로 분석의 package 단계가 TypeError: main() takes 0 positional arguments but 1 was given 으로 죽었다.",
+   "원인": "Phase 2 의 꾸러미 작성기 이름이 build_report_package.py 였는데, Phase 10 에서 같은 이름의 통합 꾸러미 작성기가 들어오며 덮어썼다. analyze_routes.py 가 엉뚱한 모듈을 부르게 됐다. (보티옥세틴의 phase2_summary.json 은 12-15 18:36, 덮어쓴 시각은 12-16 14:47 이라 기존 결과는 무사했다.)",
+   "수정": "형제 스크립트와 이름을 맞춘 build_phase2_package.py 를 복원하고 analyze_routes.py 가 그것을 부르게 했다.",
+   "검증": "보티옥세틴 사본으로 재구성해 원본과 견줬다. 18개 항목 중 18개 일치 (평균 단계 수 3.3454 와 단계 분포 포함). 근거 항목 수는 원본 33 / 재구성 9 로 다르며, 이는 기록해 둔다.",
+   "고친 파일": [
+    "skill/synthesis-report/scripts/build_phase2_package.py",
+    "skill/synthesis-report/scripts/analyze_routes.py"
+   ]
+  },
+  {
+   "id": "P14-04",
+   "분류": "범용 코드 오류",
+   "심각도": "높음",
+   "증상": "조건 예측 단계가 .../route_analysis/route_analysis/phase3_reaction_list.json 을 찾다 죽었다.",
+   "원인": "validate_phase3_inputs.py, link_route_conditions.py, build_phase3_package.py 가 모두 --input-dir 에 route_analysis 를 스스로 덧붙이는데, 오케스트레이터가 이미 route_analysis 를 가리키는 경로를 넘겼다.",
+   "수정": "route_analysis 의 부모 폴더를 넘긴다.",
+   "검증": "조건 예측이 완주하고 내부 일관성 29/29 통과. tests test_C1.",
+   "고친 파일": [
+    "skill/synthesis-report/scripts/run_pipeline.py"
+   ]
+  },
+  {
+   "id": "P14-05",
+   "분류": "범용 코드 오류",
+   "심각도": "중간",
+   "증상": "조건 일관성 검사 1건 실패 — '조건 성분이 모두 구조로 해석됨: 해석 실패 1건'.",
+   "원인": "Parrot 이 반응 X071 의 reagent2 자리에 토크나이저의 문장 종료 토큰 [EOS] 를 내놓았다. 화학 물질이 아닌데 성분으로 취급돼 예측 파일, 상태 CSV, 타당성 검토까지 번졌다. 특수 토큰을 거르는 코드가 어디에도 없었다. 보티옥세틴 결과에는 특수 토큰이 한 건도 없어 드러나지 않았다.",
+   "수정": "특수 토큰을 알아보고 성분 자리에서 빈 슬롯으로 바꾸되, 무엇이 나왔는지 special_tokens_removed 와 후보별 설명에 남긴다. 원시 출력 (raw_row, parrot_predictions_full.json)은 그대로 보존한다 — 모델의 실패를 감추지 않는다.",
+   "검증": "내부 일관성 29/29 통과. 기록은 토큰이 실제로 나온 순위 12 후보에만 붙었다. tests test_A1~A7.",
+   "고친 파일": [
+    "skill/synthesis-report/scripts/consolidate_conditions.py"
+   ]
+  },
+  {
+   "id": "P14-06",
+   "분류": "범용 코드 오류",
+   "심각도": "치명",
+   "증상": "수율 하위 단계 21개가 전부 실패했다. PermissionError: Permission denied: '.../condition_prediction'.",
+   "원인": "--conditions 는 파일 경로를 받는다 (run_phase4.py 의 도움말은 'Phase 3 condition_predictions.json', build_yield_inputs.py 의 기본값도 파일이다). 그런데 오케스트레이터가 폴더를 넘겼다. 폴더를 open() 하면 Windows 에서 PermissionError 가 나고, 첫 단계 build_inputs 가 죽자 나머지 20개가 연쇄로 무너졌다.",
+   "수정": "오케스트레이터가 파일 경로를 넘기게 하고, run_phase4.py 도 폴더를 받으면 안의 예측 파일로 풀도록 했다.",
+   "검증": "build_inputs 통과. tests test_C2, test_C3.",
+   "고친 파일": [
+    "skill/synthesis-report/scripts/run_pipeline.py",
+    "skill/synthesis-report/scripts/run_phase4.py"
+   ]
+  },
+  {
+   "id": "P14-07",
+   "분류": "범용 코드 오류",
+   "심각도": "치명",
+   "증상": "수율 추론이 ModuleNotFoundError: No module named 'torch' / 'drfp' 로 실패했다.",
+   "원인": "run_phase4.py 의 --model-python, --drfp-python, --analysis-python 기본값이 모두 sys.executable 인데 오케스트레이터가 하나도 넘기지 않아 전부 core 환경에서 돌았다. core 에는 torch 도 drfp 도 없다. 보티옥세틴은 ReactionT5 를 yieldbert 환경에서 돌렸다고 기록에 남아 있다.",
+   "수정": "config/pipeline.yaml 의 환경 이름으로 세 해석기를 넘긴다.",
+   "검증": "ReactionT5 추론 6회가 실제로 돌았다 (30.8s / 6.5s / 7.5s / 7.5s / 23.2s / 23.8s). tests test_C4.",
+   "고친 파일": [
+    "skill/synthesis-report/scripts/run_pipeline.py"
+   ]
+  },
+  {
+   "id": "P14-08",
+   "분류": "범용 코드 오류",
+   "심각도": "치명",
+   "증상": "ORD 보유 평가 단계가 all_ord_reaction_uniq_with_attr20240506_v3_test.csv 를 못 찾았다.",
+   "원인": "오케스트레이터가 <models>/ord 를 봤는데 그 폴더는 아예 없었다. 자료는 <LOCALAPPDATA>/organic_synthesis_kgy/datasets/reactiont5_ord/extracted 에 실재한다.",
+   "수정": "resolve_ord_dir() 을 넣었다. 환경 변수 ORGSYN_ORD_DIR 을 먼저 보고, 없으면 알려진 자리를 차례로 찾되 실제로 *ord_reaction* 파일이 있는지 확인한다. 어디에도 없으면 기본값을 그대로 돌려준다 — 없는 것을 있다고 하지 않는다.",
+   "검증": "ORD 평가 추론이 실제로 돌았다 (258.1s / 302.8s / 245.6s / 10.4s). tests test_C5, test_C6.",
+   "고친 파일": [
+    "skill/synthesis-report/scripts/run_pipeline.py"
+   ]
+  },
+  {
+   "id": "P14-09",
+   "분류": "범용 코드 오류",
+   "심각도": "치명",
+   "증상": "수율 검사가 새 물질에서 KeyError 와 잘못된 실패를 냈다.",
+   "원인": "verify_phase4.py 에 보티옥세틴의 수치와 ID 가 박혀 있었다: len(pred) == 714 (= 357 반응 x 2), route_count == 359, 선정 경로 {R004, R017, R005}, 서로 다른 예측값 > 100. 또 BH 평가 집합이 돌지 않으면 independent_validation 항목이 없어 KeyError 로 죽었다.",
+   "수정": "네 검사를 모두 자료에서 끌어오게 고쳤다. 행 수 = 반응 종수 x 변형 종수, 경로 수는 두 집계가 서로 맞는지, 선정 경로는 상류 selected_routes.json 과 같은지, 예측값은 절반 이상이 서로 다른지로 본다. 돌지 않은 평가는 미확인으로 남기고 통과로 바꾸지 않는다.",
+   "검증": "아세트아미노펜에서 검사가 돌아 19/22. 보티옥세틴 사본에서는 24/24 그대로이고 새 검사가 원래 값을 그대로 재현한다 (714 = 357 x 2, R004/R005/R017, 359/359). tests test_D1~D4.",
+   "고친 파일": [
+    "skill/synthesis-report/scripts/verify_phase4.py"
+   ]
+  },
+  {
+   "id": "P14-10",
+   "분류": "범용 코드 오류",
+   "심각도": "치명",
+   "증상": "수율 검사가 manifests/yield_inference_manifest.json 을 못 찾아 죽었다.",
+   "원인": "이 파일을 읽는 코드는 둘(verify_phase4.py, build_phase4_package.py) 인데 만드는 코드가 프로젝트 어디에도 없었다. 보티옥세틴 것은 Phase 4 를 돌리던 2026-12-15 21:23 에 손으로 만들어졌고 그 절차가 Skill 에 남지 않았다.",
+   "수정": "build_yield_manifest.py 를 새로 쓰고 verify 앞 단계로 이었다. raw_model_outputs 에 실제로 남은 출력 파일만 훑어서 각 파일이 스스로 적어 둔 label / model / count / elapsed_seconds / inference_config / generated_at 을 옮기고 sha256 을 계산한다. 돌지 않은 실행은 적지 않는다. 환경은 모델을 돌린 해석기에 직접 판 번호를 물어 적는다. 덧붙여 run_yieldbert_uspto.py 가 제 추론 설정을 스스로 적게 했다.",
+   "검증": "보티옥세틴 사본으로 재구성해 원본과 견줬다: 실행 15/15 건, 모델 호출 합계 5910 일치, 환경 문자열 완전 일치, 항목 120개 중 118개 일치. 남은 2개는 Yield-BERT 실행의 inference_config 로, 원시 출력에 없던 값이라 생산 스크립트 쪽을 고쳤다. tests test_E1~E4.",
+   "고친 파일": [
+    "skill/synthesis-report/scripts/build_yield_manifest.py",
+    "skill/synthesis-report/scripts/run_phase4.py",
+    "skill/synthesis-report/scripts/run_yieldbert_uspto.py"
+   ]
+  },
+  {
+   "id": "P14-11",
+   "분류": "범용 코드 오류",
+   "심각도": "높음",
+   "증상": "아세트아미노펜의 phase3_summary.json 이 \"target\": \"vortioxetine\" 이라고 적었다.",
+   "원인": "build_phase3_package.py 에 S[\"target\"] = \"vortioxetine\" 이 박혀 있었다. 같은 자리에 경로 수 359 도 문장으로 박혀 있었다.",
+   "수정": "route_analysis/phase2_summary.json 의 target_molecule 에서 읽고, 경로 수도 실제 집계값을 쓴다. target_molecule 전체도 함께 남긴다.",
+   "검증": "다시 만든 결과가 RZVAJINKPMORJF-UHFFFAOYSA-N / 경로 50개로 적혔다. tests test_F1.",
+   "고친 파일": [
+    "skill/synthesis-report/scripts/build_phase3_package.py"
+   ]
+  },
+  {
+   "id": "P14-12",
+   "분류": "범용 코드 오류",
+   "심각도": "낮음",
+   "증상": "새 물질의 결과 파일에 '보티옥세틴 특허의 조건을 섞지 않았다', '보티옥세틴 반응들에는 실측 정답이 없다' 같은 문장이 적혔다.",
+   "원인": "두 스크립트가 설명 문장에 물질 이름을 넣어 두었다.",
+   "수정": "어느 물질이든 성립하는 표현으로 바꿨다.",
+   "검증": "다시 만든 아세트아미노펜 결과에 보티옥세틴 언급이 없다 (보존 기록 파일 제외). tests test_F1.",
+   "고친 파일": [
+    "skill/synthesis-report/scripts/build_phase3_package.py",
+    "skill/synthesis-report/scripts/link_route_conditions.py"
+   ]
+  },
+  {
+   "id": "P14-13",
+   "분류": "범용 코드 오류 (다른 물질 자료 혼입)",
+   "심각도": "치명",
+   "증상": "아세트아미노펜 폴더에 보티옥세틴 문헌·특허 등록부가 통째로 쓰였다. literature_evidence.json 안에 'vortioxetine' 36회, 보티옥세틴 SMILES 15회, InChIKey 14회, 특허 실시예 X019 3회. 출처 11건·특허 패밀리 9개·화합물 28종이 전부 아세트아미노펜의 문헌인 것처럼 들어갔다.",
+   "원인": "build_literature_evidence.py 는 사람이 보티옥세틴을 조사해 정리한 등록부를 소스 코드 안에 표로 갖고 있다. 인자가 --out-dir 하나뿐이라 대상 물질이 무엇인지 알 방법이 없었고, 오케스트레이터는 그 표를 새 물질 폴더에 그대로 쓰게 했다. Phase 14 §12 가 금지한 바로 그 일이다.",
+   "수정": "REGISTRY_SUBJECT 로 '이 등록부는 보티옥세틴 자료'라고 선언하고, --target 인자와 subject_matches() 를 넣었다. 이름·InChIKey·RDKit canonical SMILES 로 대조해 다르면 자료를 쓰지 않고 status=not_applicable 기록만 남긴다. 거부 기록은 어느 물질의 등록부인지와 '사람이 직접 조사해야 한다'를 적되 실제 문헌 자료는 넣지 않는다. 오케스트레이터가 --target 으로 대상 SMILES 를 넘기게 했다.",
+   "검증": "아세트아미노펜: status=not_applicable, 출처 0건, 화합물 0종, 보티옥세틴 SMILES·InChIKey·X019 모두 없음. 보티옥세틴 회귀: 출처 11건·특허 패밀리 9개·전문 확인 2건·실시예 18건·화합물 28종으로 원본과 생성 시각만 빼고 완전 동일. subject_matches 가 이름·InChIKey·SMILES 셋 다 True, 아세트아미노펜은 False, 대상 미지정은 None(판단 보류).",
+   "고친 파일": [
+    "skill/synthesis-report/scripts/build_literature_evidence.py",
+    "skill/synthesis-report/scripts/run_pipeline.py"
+   ]
+  },
+  {
+   "id": "P14-14",
+   "분류": "범용 코드 오류 (보티옥세틴 전용 경로)",
+   "심각도": "높음",
+   "증상": "아세트아미노펜 구조 근거 8건의 출처가 전부 'results/vortioxetine_full/structure_visualization/structure_validation.json' 을 가리켰다. 읽는 사람이 근거를 확인하려고 열면 다른 물질의 파일이 열린다.",
+   "원인": "build_phase9_package.py 와 make_structure_figures.py 에 그 경로가 문자열로 박혀 있었다.",
+   "수정": "rel_source() 를 넣어 --dir 의 부모(= 이번 실행의 결과 폴더)로 출처 경로를 적게 했다.",
+   "검증": "아세트아미노펜 report_evidence.json 의 vortioxetine_full 참조 8건 → 0건. 보티옥세틴 회귀: phase9_summary.json 103개 항목 중 source_file 관련 차이 0건(다른 33건은 모두 사람이 손으로 넣은 수동 화면 캡처 기록과 SaveImage 조사 항목).",
+   "고친 파일": [
+    "skill/synthesis-report/scripts/build_phase9_package.py",
+    "skill/synthesis-report/scripts/make_structure_figures.py"
+   ]
+  },
+  {
+   "id": "P14-15",
+   "분류": "범용 코드 오류 (빈 값 처리)",
+   "심각도": "중간",
+   "증상": "ds_figures 단계가 ValueError: could not convert string to float: '' 로 죽었다. 이어서 ds_package 가 TypeError: must be real number, not NoneType 으로 죽었다.",
+   "원인": "작은 분자(아세트산, M01)는 반응 자리 4.0 Å 안에 비결합 중원자가 아예 없어 nearest_nonbonded_heavy_a 가 빈 칸이다. 실제로 그런 것이지 측정 실패가 아니다. 보티옥세틴 분자들은 모두 커서 이 경우가 없었다.",
+   "수정": "num_or_none() 과 fmt_num() 을 넣었다. 빈 값은 막대를 그리지 않고 '없음' 이라고 적는다. 0 으로 바꾸지 않았다 — 거리가 0 이라는 뜻이 되어 거짓이 된다.",
+   "검증": "ds_figures·ds_package 성공, 근거 8건, 구조 파일 3개 보존. num_or_none('')=None, fmt_num('',4,'Å')='없음', fmt_num('2.5',2)='2.50'.",
+   "고친 파일": [
+    "skill/synthesis-report/scripts/make_structure_figures.py",
+    "skill/synthesis-report/scripts/build_phase9_package.py"
+   ]
+  },
+  {
+   "id": "P14-16",
+   "분류": "범용 코드 오류 (단계 미연결)",
+   "심각도": "높음",
+   "증상": "EPI Suite 와 Discovery Studio 의 뒷단계(파싱·분석·그림·스모크·꾸러미)가 오케스트레이터에 아예 등록되어 있지 않았다. 수율 꾸러미 build_phase4_package.py 도 마찬가지였다. 보티옥세틴 때는 사람이 손으로 하나씩 돌렸기 때문에 드러나지 않았다.",
+   "원인": "run_pipeline.py 의 OPTIONAL_STAGES 와 run_phase4.py 의 단계 목록에 빠져 있었다.",
+   "수정": "episuite_parse·episuite_analyze·episuite_figures·episuite_smoke·episuite_package·ds_analyze·ds_figures·ds_package 를 OPTIONAL_STAGES 에, manifest·package 를 run_phase4.py 에 넣었다.",
+   "검증": "아세트아미노펜에서 EPI Suite GO(분자 7종, 스모크 10/10, 비교 18건), DSV 3종 분석(근거 8건), 수율 꾸러미 생성(근거 10건, 그림 6개). 보티옥세틴 phase4_summary.json 회귀 58개 항목 차이 0건.",
+   "고친 파일": [
+    "skill/synthesis-report/scripts/run_pipeline.py",
+    "skill/synthesis-report/scripts/run_phase4.py"
+   ]
+  },
+  {
+   "id": "P14-17",
+   "분류": "범용 코드 오류 (잘못된 파일 이름·인자)",
+   "심각도": "중간",
+   "증상": "mopac 단계가 없는 파일 bond_changes.json 을 찾았고, --reactions 에 반응 ID 를 쉼표로 이어 하나의 값처럼 넘겼다. ds 단계는 없는 스크립트 ds_analysis.pl 을 실행해 'Can't open perl script' 로 죽었다. episuite 단계는 --input-json 을 받지 못했다.",
+   "원인": "오케스트레이터를 쓸 때 실제 스크립트의 인자와 파일 이름을 맞추지 않았다.",
+   "수정": "bond_change_analysis.json, --reactions 를 여러 값으로, ds_analyze.pl, --input-json quantum_chemistry/phase8_input.json 으로 고쳤다. 핵심 반응은 pick_key_reactions() 가 selected_routes.json 에서 읽는다(없으면 빈 목록 — 지어내지 않는다).",
+   "검증": "mopac GO(계산 7/7, 증거 46건, 반응 자리 8건), episuite GO, ds 3종 분석 성공.",
+   "고친 파일": [
+    "skill/synthesis-report/scripts/run_pipeline.py"
+   ]
+  },
+  {
+   "id": "P14-18",
+   "분류": "범용 코드 오류 (EPI Suite 표기 변경)",
+   "심각도": "중간",
+   "증상": "EPI Suite 스모크 테스트가 10개 중 4개 분자에서 '입력 SMILES 와 출력 SMILES 가 다르다' 며 실패했다.",
+   "원인": "EPI Suite 가 SMILES 를 제 표기로 다시 쓴다. COc1ccc(NC(C)=O)cc1 → COc1ccc(NC(=O)(C))cc1, 고리 번호 재배정, ClCCNCCCl → CLCCNCCCL(대문자). 원래 코드는 문자열을 그대로 비교했다.",
+   "원인_덧붙임": "보티옥세틴의 저장된 smoke_test_results.json 은 10/10 이라고 적혀 있지만, 원래의 문자열 비교 코드를 그 저장된 자료에 그대로 돌리면 M01·M03·M07·M11 에서 실패한다. 즉 그 10/10 은 이 코드가 이 자료로 만들어 낸 값일 수 없다. 기존 기록은 건드리지 않고 사실만 적어 둔다.",
+   "수정": "same_molecule() 을 넣어 문자열 → 대소문자 무시 → RDKit canonical SMILES 순으로 대조하고, 표기만 바뀐 것은 rewritten, 진짜 다른 것은 mismatched 로 나눠 적는다.",
+   "검증": "아세트아미노펜·보티옥세틴 둘 다 10/10 통과. same_molecule 이 고리 번호 재배정과 대문자화는 같다고, CCO vs CCC 는 다르다고 판정.",
+   "고친 파일": [
+    "skill/synthesis-report/scripts/smoke_test_episuite.py"
+   ]
+  },
+  {
+   "id": "P14-19",
+   "분류": "범용 코드 오류 (없는 입력에 죽음)",
+   "심각도": "중간",
+   "증상": "build_phase8_package.py 가 experimental_reference.json·phase8_targets.json 이 없다고 죽었다. build_phase4_package.py 는 baseline_manifest.json·dataset_audit.json·negative_control 이 없다고 죽었다. analyze_quantum_properties.py 와 run_phase7.py 는 이름 조회 결과 모양이 달라 KeyError: 'name' 으로 죽었다. build_phase_links.py 는 경로가 None 일 때 TypeError 로 죽었다.",
+   "원인": "보티옥세틴 때 사람이 만들어 둔 보조 파일이 있다고 가정했다.",
+   "수정": "load_opt() 로 선택 입력을 처리하고, 없으면 '없다'는 사실과 사유를 적는다. load_name_map() 이 평면 사전과 {'compounds':[...]} 두 모양을 다 받는다. jload() 가 None 경로를 거른다.",
+   "검증": "EPI Suite·MOPAC·수율 꾸러미 모두 성공. 외부 실험값 참조가 없다는 사실이 external_reference_note 에 남았고, EPI Suite 내부 DB 일치 5건·비교 18건은 그대로 기록됐다.",
+   "고친 파일": [
+    "skill/synthesis-report/scripts/build_phase8_package.py",
+    "skill/synthesis-report/scripts/build_phase4_package.py",
+    "skill/synthesis-report/scripts/analyze_quantum_properties.py",
+    "skill/synthesis-report/scripts/run_phase7.py",
+    "skill/synthesis-report/scripts/build_phase_links.py"
+   ]
+  },
+  {
+   "id": "P14-20",
+   "분류": "범용 코드 오류 (판정에 물질 이름 박힘)",
+   "심각도": "중간",
+   "증상": "MOPAC 판정이 두 가지 엉뚱한 사유로 NO-GO 였다. 결론 문장에 '보티옥세틴 합성 경로의 반응들에 대해서는' 과 '큰 분자(보티옥세틴)만' 이 박혀 있어 다른 물질 결과에도 앞 물질 이름이 나왔다.",
+   "원인": "build_phase7_package.py 가 버전을 model_manifest.json 에서만 찾았고(실제로는 calculation_manifest.json 에 있다), 대상 분자를 ID 로만 찾았다. 결론 문장은 하드코딩이었다.",
+   "수정": "resolve_target_id() 로 ID·SMILES·RDKit canonical 순으로 찾고, 버전을 두 매니페스트 어디서든 읽는다. 문장에서 물질 이름을 뺐다.",
+   "검증": "아세트아미노펜 MOPAC 판정 GO. 보티옥세틴 회귀: M03 으로도 SMILES 로도 GO, 생성열 39.289 동일, 분자 13종·증거 85건·반응 자리 14건 그대로.",
+   "고친 파일": [
+    "skill/synthesis-report/scripts/build_phase7_package.py",
+    "skill/synthesis-report/scripts/build_phase4_package.py",
+    "skill/synthesis-report/scripts/run_mopac.py"
+   ]
+  }
+ ],
+ "미해결": [
+  {
+   "id": "P14-O1",
+   "분류": "재현 불가 — 생산 코드 없음",
+   "상태": "미해결",
+   "내용": "수율 모델의 통제군·보유 평가 입력(eval_input_controls.json, eval_input_bh400.json, eval_input_bh_test1_heldout.json, eval_input_bh_test1to4_heldout.json)과 manifests/baseline_manifest.json, smoke_test_results.json 은 프로젝트 어디에도 만드는 코드가 없다. Phase 4 때 손으로 만들어졌다.",
+   "영향": "controls / audit / similarity 단계가 새 물질에서 돌지 않는다. 수율 검사 22개 중 3개가 미확인으로 남는다 (19/22).",
+   "왜 지금 고치지 않았나": "smoke_test_results 는 모델 카드 재현 결과로 물질과 무관한 모델의 성질이며, Phase 14 §13·§24 가 재조사를 금지한다. 통제군 입력은 Buchwald-Hartwig 자료에서 뽑은 벤치마크 세트로 §11 이 금지한 '대규모 benchmark 재평가' 에 해당한다. 값을 지어내지 않고 미확인으로 남겼다."
+  },
+  {
+   "id": "P14-O2",
+   "분류": "환경 — 자료 없음",
+   "상태": "미해결",
+   "내용": "USPTO 미세조정 체크포인트(uspto_gram_smooth_random_test_epochs_2_pretrained, uspto_milligram_...)가 이 기계에 없고, ReactionT5 저장소도 repos/ 에 복제돼 있지 않다 (모델은 HuggingFace 허브로 직접 받아 쓴다).",
+   "영향": "통제군 2개 단계가 FileNotFoundError 로 실패한다.",
+   "왜 지금 고치지 않았나": "내려받기는 사용자 승인 사항이고, §24 가 추가 모델 설치를 금지한다."
+  },
+  {
+   "id": "P14-O3",
+   "분류": "외부 서비스",
+   "상태": "미해결",
+   "내용": "ASKCOS 호출이 WinError 10061 (연결 거부) 로 실패했다. askcos_raw.json 을 만들지 않았다.",
+   "영향": "역합성 비교에서 ASKCOS 항목이 빠진다.",
+   "왜 지금 고치지 않았나": "지역 서버가 떠 있지 않다. 실패를 그대로 기록했다."
+  },
+  {
+   "id": "P14-O4",
+   "분류": "기록 방식",
+   "상태": "보완함",
+   "내용": "Phase 14 시작 때 적은 baseline_integrity.json 은 폴더마다 트리 해시 한 개만 담았고 계산 방법을 남기지 않아 똑같이 다시 계산할 수 없었다. 파일 수와 바이트 합계는 네 폴더 모두 정확히 일치하는데 해시만 달라 '바뀐 것처럼' 보였다.",
+   "영향": "없음. 프로젝트 자체 검사기 check_integrity.py 로 8묶음 156 파일 전부 동일, 교수님 예제 31/31 그대로임을 확정했다.",
+   "보완": "validation/hash_tree.py 와 preserved_files.json 으로 파일별 SHA-256 과 계산 방법을 남겼다. 앞으로는 무엇이 바뀌었는지 바로 집어낼 수 있다."
+  },
+  {
+   "id": "P14-O5",
+   "분류": "범용성 한계 (고쳐야 하나 이번에 고치지 않음)",
+   "상태": "고지하고 남김",
+   "내용": "보고서 그림 설명과 한계 문구는 보티옥세틴 결과를 보고 사람이 쓴 글이다. 다른 물질로 돌리면 그 설명이 들어맞지 않을 수 있다.",
+   "영향": "figure_manifest.json 과 Solar Pro4 지시문에 '이 설명은 results/vortioxetine_full 의 결과를 보고 쓴 글이라 지금 분석하는 물질에는 맞지 않을 수 있다' 는 경고가 그대로 실려 나간다. Solar Pro4 가 본문을 쓸 때 이 경고를 보고 판단한다.",
+   "왜 지금 고치지 않았나": "그림 설명을 물질마다 자동으로 다시 쓰려면 설명문 생성기가 필요하다. Phase 14 §3 은 최소 수정만 하라고 정했고, §24 는 불필요한 범위 확장을 금지한다. 경고를 지우는 것이 더 나쁘다 — 사실을 감추게 된다. 그래서 경고를 남기는 쪽을 택했고, 혼입 검사 테스트도 이 고지 문구는 오염으로 세지 않도록 예외로 두었다."
+  }
+ ],
+ "회귀 테스트": {
+  "새 파일": "tests/reproducibility/test_generality.py",
+  "새 테스트": 43,
+  "전체": 561,
+  "실패 묶음": 0,
+  "묶음 수": 13
+ }
+}

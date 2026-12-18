@@ -1,0 +1,7 @@
+{
+  "note": "unique_reaction_id -> parrot_raw.csv 의 rxn_smiles 표기",
+  "map": {
+    "U2": "CC(=O)OC(C)=O.Nc1ccc(O)cc1Br>>CC(=O)Nc1ccc(O)cc1Br",
+    "U1": "CC(=O)Nc1ccc(O)cc1Br>>CC(=O)Nc1ccc(O)cc1"
+  }
+}

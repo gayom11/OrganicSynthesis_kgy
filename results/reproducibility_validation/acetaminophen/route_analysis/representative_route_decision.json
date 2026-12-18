@@ -1,0 +1,50 @@
+{
+  "generated_at": "2026-12-17T10:52:36Z",
+  "primary_route_id": "R009",
+  "phase1_route_id": "R019",
+  "same_as_phase1": false,
+  "phase1_route_mcda_rank": 11,
+  "phase1_route_new_role": "research",
+  "decision_rules": [
+    "모든 조건을 충족하는 경로가 없어 종합 점수 1위를 선정했다",
+    "대표 경로와 구조·전략군이 다르면서 Pareto 상태와 출발물질 대비에서 비교 가치가 가장 큰 경로. 종합 순위 2위라는 이유만으로 고르지 않았다.",
+    "후속 조건·수율 모델 분석에 쓸 근거가 이미 있거나 모델의 적용 범위 한계를 설명하기에 적합한 경로"
+  ],
+  "decisions": [
+    {
+      "role": "primary",
+      "route_id": "R009",
+      "rule": "모든 조건을 충족하는 경로가 없어 종합 점수 1위를 선정했다"
+    },
+    {
+      "role": "alternative",
+      "route_id": "R003",
+      "selection_score": 3.87,
+      "reasons": [
+        "어떤 목적 변수 집합에서는 Pareto 최적이다",
+        "모든 목적 변수 집합에서 Pareto 최적이다"
+      ],
+      "rule": "대표 경로와 구조·전략군이 다르면서 Pareto 상태와 출발물질 대비에서 비교 가치가 가장 큰 경로. 종합 순위 2위라는 이유만으로 고르지 않았다.",
+      "considered_count": 42
+    },
+    {
+      "role": "research",
+      "route_id": "R019",
+      "selection_score": 7.0,
+      "reasons": [
+        "Phase 1 에서 이미 조건 예측을 실행한 반응 2개를 포함한다",
+        "대표·대안 경로와 전략군이 다르다"
+      ],
+      "rule": "후속 조건·수율 모델 분석에 쓸 근거가 이미 있거나 모델의 적용 범위 한계를 설명하기에 적합한 경로",
+      "considered_count": 37
+    }
+  ],
+  "traceability": {
+    "scoring_file": "route_scoring.csv",
+    "ranking_file": "route_ranking.csv",
+    "sensitivity_file": "ranking_sensitivity.csv",
+    "pareto_file": "pareto_analysis.json",
+    "strategy_file": "strategy_clusters.json",
+    "signature_file": "route_signatures.json"
+  }
+}

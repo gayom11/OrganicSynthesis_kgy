@@ -1,0 +1,2888 @@
+{
+  "method": {
+    "fingerprint": "DRFP (Differential Reaction Fingerprint)",
+    "n_folded_length": 2048,
+    "radius": 3,
+    "similarity": "Tanimoto"
+  },
+  "reference_set": {
+    "label": "BH Test1 held-out",
+    "count": 898,
+    "meaning": "이 모델의 성능을 실제로 측정한 반응 집합이다. 학습 데이터가 아니다."
+  },
+  "interpretation_warning": "이 유사도는 학습 데이터와의 거리가 아니라 '성능이 측정된 집합'과의 거리다. 값이 낮다는 것은 대상 반응 근처에서 모델 성능을 확인한 적이 없다는 뜻이며, 모델이 틀렸다는 증명도 맞다는 증명도 아니다.",
+  "reference_internal_nearest_neighbor": {
+    "n_sampled": 300,
+    "min": 1.0,
+    "p05": 1.0,
+    "median": 1.0,
+    "max": 1.0,
+    "note": "참조 집합 안에서 서로 얼마나 가까운지의 눈금이다."
+  },
+  "target_to_reference": {
+    "count": 357,
+    "min": 0.0,
+    "p25": 0.030303,
+    "median": 0.083333,
+    "p75": 0.114754,
+    "max": 0.2
+  },
+  "targets": [
+    {
+      "id": "X006::no_reagent",
+      "reaction_id": "X006",
+      "reaction_class": "고리 형성 (C-N 2개)",
+      "max_tanimoto_to_reference": 0.084746,
+      "nearest_reference_id": "Test1_3057",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X019::no_reagent",
+      "reaction_id": "X019",
+      "reaction_class": "고리 형성 (C-N 2개)",
+      "max_tanimoto_to_reference": 0.084746,
+      "nearest_reference_id": "Test1_3057",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X005::no_reagent",
+      "reaction_id": "X005",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.101695,
+      "nearest_reference_id": "Test1_3065",
+      "nearest_reference_reaction": "CCc1ccc(I)cc1.Cc1ccc(N)cc1>>CCc1ccc(Nc2ccc(C)cc2)cc1"
+    },
+    {
+      "id": "X020::no_reagent",
+      "reaction_id": "X020",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.116667,
+      "nearest_reference_id": "Test1_3059",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(I)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X004::no_reagent",
+      "reaction_id": "X004",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.133333,
+      "nearest_reference_id": "Test1_3058",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Br)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X089::no_reagent",
+      "reaction_id": "X089",
+      "reaction_class": "작용기 변환",
+      "max_tanimoto_to_reference": 0.078125,
+      "nearest_reference_id": "Test1_3058",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Br)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X098::no_reagent",
+      "reaction_id": "X098",
+      "reaction_class": "작용기 변환",
+      "max_tanimoto_to_reference": 0.018519,
+      "nearest_reference_id": "Test1_3058",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Br)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X009::no_reagent",
+      "reaction_id": "X009",
+      "reaction_class": "C-N 결합 형성",
+      "max_tanimoto_to_reference": 0.107143,
+      "nearest_reference_id": "Test1_3058",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Br)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X042::no_reagent",
+      "reaction_id": "X042",
+      "reaction_class": "고리 형성 (C-N 2개)",
+      "max_tanimoto_to_reference": 0.083333,
+      "nearest_reference_id": "Test1_3058",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Br)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X076::no_reagent",
+      "reaction_id": "X076",
+      "reaction_class": "C-N 결합 형성",
+      "max_tanimoto_to_reference": 0.075,
+      "nearest_reference_id": "Test1_3058",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Br)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X307::no_reagent",
+      "reaction_id": "X307",
+      "reaction_class": "C-N 결합 형성",
+      "max_tanimoto_to_reference": 0.011905,
+      "nearest_reference_id": "Test1_3070",
+      "nearest_reference_reaction": "Brc1cccnc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2cccnc2)cc1"
+    },
+    {
+      "id": "X043::no_reagent",
+      "reaction_id": "X043",
+      "reaction_class": "C-N 결합 형성",
+      "max_tanimoto_to_reference": 0.107143,
+      "nearest_reference_id": "Test1_3057",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X067::no_reagent",
+      "reaction_id": "X067",
+      "reaction_class": "C-N 결합 형성",
+      "max_tanimoto_to_reference": 0.107143,
+      "nearest_reference_id": "Test1_3059",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(I)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X260::no_reagent",
+      "reaction_id": "X260",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.030769,
+      "nearest_reference_id": "Test1_3071",
+      "nearest_reference_reaction": "Ic1cccnc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2cccnc2)cc1"
+    },
+    {
+      "id": "X270::no_reagent",
+      "reaction_id": "X270",
+      "reaction_class": "기타 반응",
+      "max_tanimoto_to_reference": 0.036364,
+      "nearest_reference_id": "Test1_3058",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Br)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X031::no_reagent",
+      "reaction_id": "X031",
+      "reaction_class": "C-N 결합 형성",
+      "max_tanimoto_to_reference": 0.028169,
+      "nearest_reference_id": "Test1_3069",
+      "nearest_reference_reaction": "Clc1cccnc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2cccnc2)cc1"
+    },
+    {
+      "id": "X090::no_reagent",
+      "reaction_id": "X090",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.135593,
+      "nearest_reference_id": "Test1_3057",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X091::no_reagent",
+      "reaction_id": "X091",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.114754,
+      "nearest_reference_id": "Test1_3057",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X107::no_reagent",
+      "reaction_id": "X107",
+      "reaction_class": "작용기 변환",
+      "max_tanimoto_to_reference": 0.014706,
+      "nearest_reference_id": "Test1_3057",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X137::no_reagent",
+      "reaction_id": "X137",
+      "reaction_class": "작용기 변환",
+      "max_tanimoto_to_reference": 0.026667,
+      "nearest_reference_id": "Test1_3059",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(I)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X030::no_reagent",
+      "reaction_id": "X030",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.133333,
+      "nearest_reference_id": "Test1_3065",
+      "nearest_reference_reaction": "CCc1ccc(I)cc1.Cc1ccc(N)cc1>>CCc1ccc(Nc2ccc(C)cc2)cc1"
+    },
+    {
+      "id": "X054::no_reagent",
+      "reaction_id": "X054",
+      "reaction_class": "작용기 변환",
+      "max_tanimoto_to_reference": 0.020833,
+      "nearest_reference_id": "Test1_3062",
+      "nearest_reference_reaction": "COc1ccc(I)cc1.Cc1ccc(N)cc1>>COc1ccc(Nc2ccc(C)cc2)cc1"
+    },
+    {
+      "id": "X141::no_reagent",
+      "reaction_id": "X141",
+      "reaction_class": "작용기 변환",
+      "max_tanimoto_to_reference": 0.018182,
+      "nearest_reference_id": "Test1_3058",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Br)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X243::no_reagent",
+      "reaction_id": "X243",
+      "reaction_class": "작용기 변환",
+      "max_tanimoto_to_reference": 0.016949,
+      "nearest_reference_id": "Test1_3057",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X245::no_reagent",
+      "reaction_id": "X245",
+      "reaction_class": "기타 반응",
+      "max_tanimoto_to_reference": 0.021739,
+      "nearest_reference_id": "Test1_3057",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X278::no_reagent",
+      "reaction_id": "X278",
+      "reaction_class": "기타 반응",
+      "max_tanimoto_to_reference": 0.020408,
+      "nearest_reference_id": "Test1_3057",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X115::no_reagent",
+      "reaction_id": "X115",
+      "reaction_class": "작용기 변환",
+      "max_tanimoto_to_reference": 0.03125,
+      "nearest_reference_id": "Test1_3066",
+      "nearest_reference_reaction": "Clc1ccccn1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccccn2)cc1"
+    },
+    {
+      "id": "X257::no_reagent",
+      "reaction_id": "X257",
+      "reaction_class": "작용기 변환",
+      "max_tanimoto_to_reference": 0.014286,
+      "nearest_reference_id": "Test1_3058",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Br)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X264::no_reagent",
+      "reaction_id": "X264",
+      "reaction_class": "기타 반응",
+      "max_tanimoto_to_reference": 0.018519,
+      "nearest_reference_id": "Test1_3057",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X010::no_reagent",
+      "reaction_id": "X010",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.133333,
+      "nearest_reference_id": "Test1_3065",
+      "nearest_reference_reaction": "CCc1ccc(I)cc1.Cc1ccc(N)cc1>>CCc1ccc(Nc2ccc(C)cc2)cc1"
+    },
+    {
+      "id": "X056::no_reagent",
+      "reaction_id": "X056",
+      "reaction_class": "C-N 결합 형성",
+      "max_tanimoto_to_reference": 0.0,
+      "nearest_reference_id": null,
+      "nearest_reference_reaction": null
+    },
+    {
+      "id": "X075::no_reagent",
+      "reaction_id": "X075",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.114754,
+      "nearest_reference_id": "Test1_3058",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Br)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X077::no_reagent",
+      "reaction_id": "X077",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.114754,
+      "nearest_reference_id": "Test1_3059",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(I)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X082::no_reagent",
+      "reaction_id": "X082",
+      "reaction_class": "작용기 변환",
+      "max_tanimoto_to_reference": 0.021277,
+      "nearest_reference_id": "Test1_3059",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(I)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X084::no_reagent",
+      "reaction_id": "X084",
+      "reaction_class": "작용기 변환",
+      "max_tanimoto_to_reference": 0.017544,
+      "nearest_reference_id": "Test1_3058",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Br)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X078::no_reagent",
+      "reaction_id": "X078",
+      "reaction_class": "고리 형성 (C-N 2개)",
+      "max_tanimoto_to_reference": 0.084746,
+      "nearest_reference_id": "Test1_3057",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X080::no_reagent",
+      "reaction_id": "X080",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.135593,
+      "nearest_reference_id": "Test1_3057",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X081::no_reagent",
+      "reaction_id": "X081",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.046875,
+      "nearest_reference_id": "Test1_3065",
+      "nearest_reference_reaction": "CCc1ccc(I)cc1.Cc1ccc(N)cc1>>CCc1ccc(Nc2ccc(C)cc2)cc1"
+    },
+    {
+      "id": "X085::no_reagent",
+      "reaction_id": "X085",
+      "reaction_class": "고리 형성 (C-N 2개)",
+      "max_tanimoto_to_reference": 0.098361,
+      "nearest_reference_id": "Test1_3057",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X087::no_reagent",
+      "reaction_id": "X087",
+      "reaction_class": "C-N 결합 형성",
+      "max_tanimoto_to_reference": 0.036585,
+      "nearest_reference_id": "Test1_3069",
+      "nearest_reference_reaction": "Clc1cccnc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2cccnc2)cc1"
+    },
+    {
+      "id": "X162::no_reagent",
+      "reaction_id": "X162",
+      "reaction_class": "C-N 결합 형성",
+      "max_tanimoto_to_reference": 0.097222,
+      "nearest_reference_id": "Test1_3059",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(I)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X254::no_reagent",
+      "reaction_id": "X254",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.025316,
+      "nearest_reference_id": "Test1_3065",
+      "nearest_reference_reaction": "CCc1ccc(I)cc1.Cc1ccc(N)cc1>>CCc1ccc(Nc2ccc(C)cc2)cc1"
+    },
+    {
+      "id": "X269::no_reagent",
+      "reaction_id": "X269",
+      "reaction_class": "고리 형성 (C-N 2개)",
+      "max_tanimoto_to_reference": 0.048387,
+      "nearest_reference_id": "Test1_3058",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Br)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X161::no_reagent",
+      "reaction_id": "X161",
+      "reaction_class": "작용기 변환",
+      "max_tanimoto_to_reference": 0.014085,
+      "nearest_reference_id": "Test1_3057",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X255::no_reagent",
+      "reaction_id": "X255",
+      "reaction_class": "기타 반응",
+      "max_tanimoto_to_reference": 0.018519,
+      "nearest_reference_id": "Test1_3058",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Br)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X272::no_reagent",
+      "reaction_id": "X272",
+      "reaction_class": "작용기 변환",
+      "max_tanimoto_to_reference": 0.014493,
+      "nearest_reference_id": "Test1_3057",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X246::no_reagent",
+      "reaction_id": "X246",
+      "reaction_class": "기타 반응",
+      "max_tanimoto_to_reference": 0.012195,
+      "nearest_reference_id": "Test1_3068",
+      "nearest_reference_reaction": "Ic1ccccn1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccccn2)cc1"
+    },
+    {
+      "id": "X271::no_reagent",
+      "reaction_id": "X271",
+      "reaction_class": "기타 반응",
+      "max_tanimoto_to_reference": 0.046512,
+      "nearest_reference_id": "Test1_3058",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Br)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X274::no_reagent",
+      "reaction_id": "X274",
+      "reaction_class": "작용기 변환",
+      "max_tanimoto_to_reference": 0.013514,
+      "nearest_reference_id": "Test1_3057",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X275::no_reagent",
+      "reaction_id": "X275",
+      "reaction_class": "C-N 결합 형성",
+      "max_tanimoto_to_reference": 0.037037,
+      "nearest_reference_id": "Test1_3069",
+      "nearest_reference_reaction": "Clc1cccnc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2cccnc2)cc1"
+    },
+    {
+      "id": "X282::no_reagent",
+      "reaction_id": "X282",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.101449,
+      "nearest_reference_id": "Test1_3059",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(I)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X336::no_reagent",
+      "reaction_id": "X336",
+      "reaction_class": "C-N 결합 형성",
+      "max_tanimoto_to_reference": 0.046875,
+      "nearest_reference_id": "Test1_3057",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X117::no_reagent",
+      "reaction_id": "X117",
+      "reaction_class": "작용기 변환",
+      "max_tanimoto_to_reference": 0.015625,
+      "nearest_reference_id": "Test1_3057",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X149::no_reagent",
+      "reaction_id": "X149",
+      "reaction_class": "작용기 변환",
+      "max_tanimoto_to_reference": 0.017544,
+      "nearest_reference_id": "Test1_3057",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X186::no_reagent",
+      "reaction_id": "X186",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.114754,
+      "nearest_reference_id": "Test1_3059",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(I)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X247::no_reagent",
+      "reaction_id": "X247",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.017857,
+      "nearest_reference_id": "Test1_3065",
+      "nearest_reference_reaction": "CCc1ccc(I)cc1.Cc1ccc(N)cc1>>CCc1ccc(Nc2ccc(C)cc2)cc1"
+    },
+    {
+      "id": "X276::no_reagent",
+      "reaction_id": "X276",
+      "reaction_class": "고리 형성 (C-N 2개)",
+      "max_tanimoto_to_reference": 0.098361,
+      "nearest_reference_id": "Test1_3057",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X007::no_reagent",
+      "reaction_id": "X007",
+      "reaction_class": "C-N 결합 형성",
+      "max_tanimoto_to_reference": 0.107143,
+      "nearest_reference_id": "Test1_3058",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Br)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X008::no_reagent",
+      "reaction_id": "X008",
+      "reaction_class": "C-N 결합 형성",
+      "max_tanimoto_to_reference": 0.028169,
+      "nearest_reference_id": "Test1_3069",
+      "nearest_reference_reaction": "Clc1cccnc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2cccnc2)cc1"
+    },
+    {
+      "id": "X057::no_reagent",
+      "reaction_id": "X057",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.140351,
+      "nearest_reference_id": "Test1_3065",
+      "nearest_reference_reaction": "CCc1ccc(I)cc1.Cc1ccc(N)cc1>>CCc1ccc(Nc2ccc(C)cc2)cc1"
+    },
+    {
+      "id": "X062::no_reagent",
+      "reaction_id": "X062",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.2,
+      "nearest_reference_id": "Test1_3059",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(I)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X157::no_reagent",
+      "reaction_id": "X157",
+      "reaction_class": "작용기 변환",
+      "max_tanimoto_to_reference": 0.014706,
+      "nearest_reference_id": "Test1_3057",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X158::no_reagent",
+      "reaction_id": "X158",
+      "reaction_class": "C-N 결합 형성",
+      "max_tanimoto_to_reference": 0.028986,
+      "nearest_reference_id": "Test1_3066",
+      "nearest_reference_reaction": "Clc1ccccn1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccccn2)cc1"
+    },
+    {
+      "id": "X159::no_reagent",
+      "reaction_id": "X159",
+      "reaction_class": "고리 형성 (C-N 2개)",
+      "max_tanimoto_to_reference": 0.098361,
+      "nearest_reference_id": "Test1_3057",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X208::no_reagent",
+      "reaction_id": "X208",
+      "reaction_class": "C-N 결합 형성",
+      "max_tanimoto_to_reference": 0.030303,
+      "nearest_reference_id": "Test1_3057",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X244::no_reagent",
+      "reaction_id": "X244",
+      "reaction_class": "고리 형성 (C-N 2개)",
+      "max_tanimoto_to_reference": 0.098361,
+      "nearest_reference_id": "Test1_3057",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X277::no_reagent",
+      "reaction_id": "X277",
+      "reaction_class": "고리 형성 (C-N 2개)",
+      "max_tanimoto_to_reference": 0.046875,
+      "nearest_reference_id": "Test1_3058",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Br)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X279::no_reagent",
+      "reaction_id": "X279",
+      "reaction_class": "기타 반응",
+      "max_tanimoto_to_reference": 0.045455,
+      "nearest_reference_id": "Test1_3058",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Br)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X289::no_reagent",
+      "reaction_id": "X289",
+      "reaction_class": "기타 반응",
+      "max_tanimoto_to_reference": 0.169811,
+      "nearest_reference_id": "Test1_3059",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(I)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X309::no_reagent",
+      "reaction_id": "X309",
+      "reaction_class": "기타 반응",
+      "max_tanimoto_to_reference": 0.012048,
+      "nearest_reference_id": "Test1_3069",
+      "nearest_reference_reaction": "Clc1cccnc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2cccnc2)cc1"
+    },
+    {
+      "id": "X037::no_reagent",
+      "reaction_id": "X037",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.133333,
+      "nearest_reference_id": "Test1_3065",
+      "nearest_reference_reaction": "CCc1ccc(I)cc1.Cc1ccc(N)cc1>>CCc1ccc(Nc2ccc(C)cc2)cc1"
+    },
+    {
+      "id": "X086::no_reagent",
+      "reaction_id": "X086",
+      "reaction_class": "작용기 변환",
+      "max_tanimoto_to_reference": 0.018868,
+      "nearest_reference_id": "Test1_3057",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X160::no_reagent",
+      "reaction_id": "X160",
+      "reaction_class": "작용기 변환",
+      "max_tanimoto_to_reference": 0.019231,
+      "nearest_reference_id": "Test1_3059",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(I)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X173::no_reagent",
+      "reaction_id": "X173",
+      "reaction_class": "C-N 결합 형성",
+      "max_tanimoto_to_reference": 0.038462,
+      "nearest_reference_id": "Test1_3066",
+      "nearest_reference_reaction": "Clc1ccccn1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccccn2)cc1"
+    },
+    {
+      "id": "X286::no_reagent",
+      "reaction_id": "X286",
+      "reaction_class": "기타 반응",
+      "max_tanimoto_to_reference": 0.011905,
+      "nearest_reference_id": "Test1_3069",
+      "nearest_reference_reaction": "Clc1cccnc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2cccnc2)cc1"
+    },
+    {
+      "id": "X288::no_reagent",
+      "reaction_id": "X288",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.114754,
+      "nearest_reference_id": "Test1_3059",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(I)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X334::no_reagent",
+      "reaction_id": "X334",
+      "reaction_class": "작용기 변환",
+      "max_tanimoto_to_reference": 0.038462,
+      "nearest_reference_id": "Test1_3057",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X088::no_reagent",
+      "reaction_id": "X088",
+      "reaction_class": "기타 반응",
+      "max_tanimoto_to_reference": 0.080645,
+      "nearest_reference_id": "Test1_3058",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Br)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X092::no_reagent",
+      "reaction_id": "X092",
+      "reaction_class": "작용기 변환",
+      "max_tanimoto_to_reference": 0.066667,
+      "nearest_reference_id": "Test1_3057",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X259::no_reagent",
+      "reaction_id": "X259",
+      "reaction_class": "기타 반응",
+      "max_tanimoto_to_reference": 0.030303,
+      "nearest_reference_id": "Test1_3057",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X280::no_reagent",
+      "reaction_id": "X280",
+      "reaction_class": "고리 형성 (C-N 2개)",
+      "max_tanimoto_to_reference": 0.048387,
+      "nearest_reference_id": "Test1_3058",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Br)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X281::no_reagent",
+      "reaction_id": "X281",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.133333,
+      "nearest_reference_id": "Test1_3065",
+      "nearest_reference_reaction": "CCc1ccc(I)cc1.Cc1ccc(N)cc1>>CCc1ccc(Nc2ccc(C)cc2)cc1"
+    },
+    {
+      "id": "X284::no_reagent",
+      "reaction_id": "X284",
+      "reaction_class": "고리 형성 (C-N 2개)",
+      "max_tanimoto_to_reference": 0.045455,
+      "nearest_reference_id": "Test1_3057",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X287::no_reagent",
+      "reaction_id": "X287",
+      "reaction_class": "기타 반응",
+      "max_tanimoto_to_reference": 0.116279,
+      "nearest_reference_id": "Test1_3058",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Br)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X311::no_reagent",
+      "reaction_id": "X311",
+      "reaction_class": "기타 반응",
+      "max_tanimoto_to_reference": 0.030769,
+      "nearest_reference_id": "Test1_3070",
+      "nearest_reference_reaction": "Brc1cccnc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2cccnc2)cc1"
+    },
+    {
+      "id": "X327::no_reagent",
+      "reaction_id": "X327",
+      "reaction_class": "기타 반응",
+      "max_tanimoto_to_reference": 0.169811,
+      "nearest_reference_id": "Test1_3058",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Br)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X049::no_reagent",
+      "reaction_id": "X049",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.114754,
+      "nearest_reference_id": "Test1_3059",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(I)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X099::no_reagent",
+      "reaction_id": "X099",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.114754,
+      "nearest_reference_id": "Test1_3059",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(I)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X100::no_reagent",
+      "reaction_id": "X100",
+      "reaction_class": "고리 형성 (C-N 2개)",
+      "max_tanimoto_to_reference": 0.098361,
+      "nearest_reference_id": "Test1_3057",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X102::no_reagent",
+      "reaction_id": "X102",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.046875,
+      "nearest_reference_id": "Test1_3065",
+      "nearest_reference_reaction": "CCc1ccc(I)cc1.Cc1ccc(N)cc1>>CCc1ccc(Nc2ccc(C)cc2)cc1"
+    },
+    {
+      "id": "X103::no_reagent",
+      "reaction_id": "X103",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.133333,
+      "nearest_reference_id": "Test1_3065",
+      "nearest_reference_reaction": "CCc1ccc(I)cc1.Cc1ccc(N)cc1>>CCc1ccc(Nc2ccc(C)cc2)cc1"
+    },
+    {
+      "id": "X104::no_reagent",
+      "reaction_id": "X104",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.1,
+      "nearest_reference_id": "Test1_3065",
+      "nearest_reference_reaction": "CCc1ccc(I)cc1.Cc1ccc(N)cc1>>CCc1ccc(Nc2ccc(C)cc2)cc1"
+    },
+    {
+      "id": "X153::no_reagent",
+      "reaction_id": "X153",
+      "reaction_class": "작용기 변환",
+      "max_tanimoto_to_reference": 0.017544,
+      "nearest_reference_id": "Test1_3058",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Br)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X171::no_reagent",
+      "reaction_id": "X171",
+      "reaction_class": "고리 형성 (C-N 2개)",
+      "max_tanimoto_to_reference": 0.098361,
+      "nearest_reference_id": "Test1_3057",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X187::no_reagent",
+      "reaction_id": "X187",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.135593,
+      "nearest_reference_id": "Test1_3065",
+      "nearest_reference_reaction": "CCc1ccc(I)cc1.Cc1ccc(N)cc1>>CCc1ccc(Nc2ccc(C)cc2)cc1"
+    },
+    {
+      "id": "X201::no_reagent",
+      "reaction_id": "X201",
+      "reaction_class": "C-N 결합 형성",
+      "max_tanimoto_to_reference": 0.038462,
+      "nearest_reference_id": "Test1_3066",
+      "nearest_reference_reaction": "Clc1ccccn1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccccn2)cc1"
+    },
+    {
+      "id": "X221::no_reagent",
+      "reaction_id": "X221",
+      "reaction_class": "작용기 변환",
+      "max_tanimoto_to_reference": 0.014286,
+      "nearest_reference_id": "Test1_3057",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X222::no_reagent",
+      "reaction_id": "X222",
+      "reaction_class": "C-N 결합 형성",
+      "max_tanimoto_to_reference": 0.03125,
+      "nearest_reference_id": "Test1_3057",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X251::no_reagent",
+      "reaction_id": "X251",
+      "reaction_class": "기타 반응",
+      "max_tanimoto_to_reference": 0.029851,
+      "nearest_reference_id": "Test1_3057",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X292::no_reagent",
+      "reaction_id": "X292",
+      "reaction_class": "기타 반응",
+      "max_tanimoto_to_reference": 0.018182,
+      "nearest_reference_id": "Test1_3058",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Br)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X294::no_reagent",
+      "reaction_id": "X294",
+      "reaction_class": "기타 반응",
+      "max_tanimoto_to_reference": 0.018182,
+      "nearest_reference_id": "Test1_3058",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Br)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X301::no_reagent",
+      "reaction_id": "X301",
+      "reaction_class": "작용기 변환",
+      "max_tanimoto_to_reference": 0.153846,
+      "nearest_reference_id": "Test1_3057",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X302::no_reagent",
+      "reaction_id": "X302",
+      "reaction_class": "작용기 변환",
+      "max_tanimoto_to_reference": 0.097561,
+      "nearest_reference_id": "Test1_3057",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X323::no_reagent",
+      "reaction_id": "X323",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.022472,
+      "nearest_reference_id": "Test1_3070",
+      "nearest_reference_reaction": "Brc1cccnc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2cccnc2)cc1"
+    },
+    {
+      "id": "X011::no_reagent",
+      "reaction_id": "X011",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.077922,
+      "nearest_reference_id": "Test1_3067",
+      "nearest_reference_reaction": "Brc1ccccn1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccccn2)cc1"
+    },
+    {
+      "id": "X012::no_reagent",
+      "reaction_id": "X012",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.033333,
+      "nearest_reference_id": "Test1_3063",
+      "nearest_reference_reaction": "CCc1ccc(Cl)cc1.Cc1ccc(N)cc1>>CCc1ccc(Nc2ccc(C)cc2)cc1"
+    },
+    {
+      "id": "X013::no_reagent",
+      "reaction_id": "X013",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.039474,
+      "nearest_reference_id": "Test1_3069",
+      "nearest_reference_reaction": "Clc1cccnc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2cccnc2)cc1"
+    },
+    {
+      "id": "X014::no_reagent",
+      "reaction_id": "X014",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.114754,
+      "nearest_reference_id": "Test1_3057",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X015::no_reagent",
+      "reaction_id": "X015",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.092308,
+      "nearest_reference_id": "Test1_3063",
+      "nearest_reference_reaction": "CCc1ccc(Cl)cc1.Cc1ccc(N)cc1>>CCc1ccc(Nc2ccc(C)cc2)cc1"
+    },
+    {
+      "id": "X016::no_reagent",
+      "reaction_id": "X016",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.029851,
+      "nearest_reference_id": "Test1_3067",
+      "nearest_reference_reaction": "Brc1ccccn1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccccn2)cc1"
+    },
+    {
+      "id": "X017::no_reagent",
+      "reaction_id": "X017",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.046875,
+      "nearest_reference_id": "Test1_3065",
+      "nearest_reference_reaction": "CCc1ccc(I)cc1.Cc1ccc(N)cc1>>CCc1ccc(Nc2ccc(C)cc2)cc1"
+    },
+    {
+      "id": "X018::no_reagent",
+      "reaction_id": "X018",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.155172,
+      "nearest_reference_id": "Test1_3063",
+      "nearest_reference_reaction": "CCc1ccc(Cl)cc1.Cc1ccc(N)cc1>>CCc1ccc(Nc2ccc(C)cc2)cc1"
+    },
+    {
+      "id": "X021::no_reagent",
+      "reaction_id": "X021",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.114754,
+      "nearest_reference_id": "Test1_3057",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X022::no_reagent",
+      "reaction_id": "X022",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.025974,
+      "nearest_reference_id": "Test1_3069",
+      "nearest_reference_reaction": "Clc1cccnc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2cccnc2)cc1"
+    },
+    {
+      "id": "X023::no_reagent",
+      "reaction_id": "X023",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.114754,
+      "nearest_reference_id": "Test1_3058",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Br)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X024::no_reagent",
+      "reaction_id": "X024",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.033898,
+      "nearest_reference_id": "Test1_3065",
+      "nearest_reference_reaction": "CCc1ccc(I)cc1.Cc1ccc(N)cc1>>CCc1ccc(Nc2ccc(C)cc2)cc1"
+    },
+    {
+      "id": "X025::no_reagent",
+      "reaction_id": "X025",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.133333,
+      "nearest_reference_id": "Test1_3065",
+      "nearest_reference_reaction": "CCc1ccc(I)cc1.Cc1ccc(N)cc1>>CCc1ccc(Nc2ccc(C)cc2)cc1"
+    },
+    {
+      "id": "X026::no_reagent",
+      "reaction_id": "X026",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.135593,
+      "nearest_reference_id": "Test1_3057",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X027::no_reagent",
+      "reaction_id": "X027",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.046875,
+      "nearest_reference_id": "Test1_3065",
+      "nearest_reference_reaction": "CCc1ccc(I)cc1.Cc1ccc(N)cc1>>CCc1ccc(Nc2ccc(C)cc2)cc1"
+    },
+    {
+      "id": "X028::no_reagent",
+      "reaction_id": "X028",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.114754,
+      "nearest_reference_id": "Test1_3058",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Br)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X029::no_reagent",
+      "reaction_id": "X029",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.029851,
+      "nearest_reference_id": "Test1_3067",
+      "nearest_reference_reaction": "Brc1ccccn1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccccn2)cc1"
+    },
+    {
+      "id": "X032::no_reagent",
+      "reaction_id": "X032",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.114754,
+      "nearest_reference_id": "Test1_3059",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(I)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X071::no_reagent",
+      "reaction_id": "X071",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.042254,
+      "nearest_reference_id": "Test1_3067",
+      "nearest_reference_reaction": "Brc1ccccn1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccccn2)cc1"
+    },
+    {
+      "id": "X093::no_reagent",
+      "reaction_id": "X093",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.126984,
+      "nearest_reference_id": "Test1_3065",
+      "nearest_reference_reaction": "CCc1ccc(I)cc1.Cc1ccc(N)cc1>>CCc1ccc(Nc2ccc(C)cc2)cc1"
+    },
+    {
+      "id": "X094::no_reagent",
+      "reaction_id": "X094",
+      "reaction_class": "작용기 변환",
+      "max_tanimoto_to_reference": 0.074074,
+      "nearest_reference_id": "Test1_3057",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X095::no_reagent",
+      "reaction_id": "X095",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.135593,
+      "nearest_reference_id": "Test1_3065",
+      "nearest_reference_reaction": "CCc1ccc(I)cc1.Cc1ccc(N)cc1>>CCc1ccc(Nc2ccc(C)cc2)cc1"
+    },
+    {
+      "id": "X096::no_reagent",
+      "reaction_id": "X096",
+      "reaction_class": "C-N 결합 형성",
+      "max_tanimoto_to_reference": 0.070588,
+      "nearest_reference_id": "Test1_3057",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X097::no_reagent",
+      "reaction_id": "X097",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.140351,
+      "nearest_reference_id": "Test1_3058",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Br)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X118::no_reagent",
+      "reaction_id": "X118",
+      "reaction_class": "C-N 결합 형성",
+      "max_tanimoto_to_reference": 0.092308,
+      "nearest_reference_id": "Test1_3058",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Br)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X130::no_reagent",
+      "reaction_id": "X130",
+      "reaction_class": "C-N 결합 형성",
+      "max_tanimoto_to_reference": 0.089552,
+      "nearest_reference_id": "Test1_3058",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Br)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X131::no_reagent",
+      "reaction_id": "X131",
+      "reaction_class": "C-N 결합 형성",
+      "max_tanimoto_to_reference": 0.024096,
+      "nearest_reference_id": "Test1_3069",
+      "nearest_reference_reaction": "Clc1cccnc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2cccnc2)cc1"
+    },
+    {
+      "id": "X150::no_reagent",
+      "reaction_id": "X150",
+      "reaction_class": "C-N 결합 형성",
+      "max_tanimoto_to_reference": 0.092308,
+      "nearest_reference_id": "Test1_3058",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Br)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X163::no_reagent",
+      "reaction_id": "X163",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.125,
+      "nearest_reference_id": "Test1_3059",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(I)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X164::no_reagent",
+      "reaction_id": "X164",
+      "reaction_class": "C-N 결합 형성",
+      "max_tanimoto_to_reference": 0.084746,
+      "nearest_reference_id": "Test1_3059",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(I)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X165::no_reagent",
+      "reaction_id": "X165",
+      "reaction_class": "고리 형성 (C-N 2개)",
+      "max_tanimoto_to_reference": 0.098361,
+      "nearest_reference_id": "Test1_3057",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X170::no_reagent",
+      "reaction_id": "X170",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.107692,
+      "nearest_reference_id": "Test1_3059",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(I)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X179::no_reagent",
+      "reaction_id": "X179",
+      "reaction_class": "C-N 결합 형성",
+      "max_tanimoto_to_reference": 0.030303,
+      "nearest_reference_id": "Test1_3057",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X184::no_reagent",
+      "reaction_id": "X184",
+      "reaction_class": "기타 반응",
+      "max_tanimoto_to_reference": 0.101695,
+      "nearest_reference_id": "Test1_3057",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X185::no_reagent",
+      "reaction_id": "X185",
+      "reaction_class": "C-O 결합 형성",
+      "max_tanimoto_to_reference": 0.018868,
+      "nearest_reference_id": "Test1_3057",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X199::no_reagent",
+      "reaction_id": "X199",
+      "reaction_class": "고리 형성 (C-N 2개)",
+      "max_tanimoto_to_reference": 0.098361,
+      "nearest_reference_id": "Test1_3057",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X214::no_reagent",
+      "reaction_id": "X214",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.107692,
+      "nearest_reference_id": "Test1_3059",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(I)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X215::no_reagent",
+      "reaction_id": "X215",
+      "reaction_class": "C-N 결합 형성",
+      "max_tanimoto_to_reference": 0.030303,
+      "nearest_reference_id": "Test1_3057",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X237::no_reagent",
+      "reaction_id": "X237",
+      "reaction_class": "C-N 결합 형성",
+      "max_tanimoto_to_reference": 0.02381,
+      "nearest_reference_id": "Test1_3067",
+      "nearest_reference_reaction": "Brc1ccccn1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccccn2)cc1"
+    },
+    {
+      "id": "X238::no_reagent",
+      "reaction_id": "X238",
+      "reaction_class": "고리 형성 (C-N 2개)",
+      "max_tanimoto_to_reference": 0.061728,
+      "nearest_reference_id": "Test1_3057",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X263::no_reagent",
+      "reaction_id": "X263",
+      "reaction_class": "C-N 결합 형성",
+      "max_tanimoto_to_reference": 0.025,
+      "nearest_reference_id": "Test1_3069",
+      "nearest_reference_reaction": "Clc1cccnc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2cccnc2)cc1"
+    },
+    {
+      "id": "X265::no_reagent",
+      "reaction_id": "X265",
+      "reaction_class": "C-N 결합 형성",
+      "max_tanimoto_to_reference": 0.092308,
+      "nearest_reference_id": "Test1_3057",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X273::no_reagent",
+      "reaction_id": "X273",
+      "reaction_class": "고리 형성 (C-N 2개)",
+      "max_tanimoto_to_reference": 0.045455,
+      "nearest_reference_id": "Test1_3057",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X283::no_reagent",
+      "reaction_id": "X283",
+      "reaction_class": "고리 형성 (C-N 2개)",
+      "max_tanimoto_to_reference": 0.045455,
+      "nearest_reference_id": "Test1_3057",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X285::no_reagent",
+      "reaction_id": "X285",
+      "reaction_class": "고리 형성 (C-N 2개)",
+      "max_tanimoto_to_reference": 0.041096,
+      "nearest_reference_id": "Test1_3066",
+      "nearest_reference_reaction": "Clc1ccccn1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccccn2)cc1"
+    },
+    {
+      "id": "X296::no_reagent",
+      "reaction_id": "X296",
+      "reaction_class": "작용기 변환",
+      "max_tanimoto_to_reference": 0.016129,
+      "nearest_reference_id": "Test1_3066",
+      "nearest_reference_reaction": "Clc1ccccn1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccccn2)cc1"
+    },
+    {
+      "id": "X300::no_reagent",
+      "reaction_id": "X300",
+      "reaction_class": "작용기 변환",
+      "max_tanimoto_to_reference": 0.194444,
+      "nearest_reference_id": "Test1_3057",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X304::no_reagent",
+      "reaction_id": "X304",
+      "reaction_class": "기타 반응",
+      "max_tanimoto_to_reference": 0.085714,
+      "nearest_reference_id": "Test1_3059",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(I)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X305::no_reagent",
+      "reaction_id": "X305",
+      "reaction_class": "기타 반응",
+      "max_tanimoto_to_reference": 0.116279,
+      "nearest_reference_id": "Test1_3059",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(I)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X308::no_reagent",
+      "reaction_id": "X308",
+      "reaction_class": "기타 반응",
+      "max_tanimoto_to_reference": 0.018182,
+      "nearest_reference_id": "Test1_3058",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Br)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X320::no_reagent",
+      "reaction_id": "X320",
+      "reaction_class": "기타 반응",
+      "max_tanimoto_to_reference": 0.018182,
+      "nearest_reference_id": "Test1_3058",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Br)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X328::no_reagent",
+      "reaction_id": "X328",
+      "reaction_class": "기타 반응",
+      "max_tanimoto_to_reference": 0.089552,
+      "nearest_reference_id": "Test1_3069",
+      "nearest_reference_reaction": "Clc1cccnc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2cccnc2)cc1"
+    },
+    {
+      "id": "X329::no_reagent",
+      "reaction_id": "X329",
+      "reaction_class": "기타 반응",
+      "max_tanimoto_to_reference": 0.169811,
+      "nearest_reference_id": "Test1_3057",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X332::no_reagent",
+      "reaction_id": "X332",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.107692,
+      "nearest_reference_id": "Test1_3059",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(I)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X333::no_reagent",
+      "reaction_id": "X333",
+      "reaction_class": "C-N 결합 형성",
+      "max_tanimoto_to_reference": 0.046875,
+      "nearest_reference_id": "Test1_3057",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X335::no_reagent",
+      "reaction_id": "X335",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.09375,
+      "nearest_reference_id": "Test1_3057",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X337::no_reagent",
+      "reaction_id": "X337",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.129032,
+      "nearest_reference_id": "Test1_3057",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X338::no_reagent",
+      "reaction_id": "X338",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.125,
+      "nearest_reference_id": "Test1_3065",
+      "nearest_reference_reaction": "CCc1ccc(I)cc1.Cc1ccc(N)cc1>>CCc1ccc(Nc2ccc(C)cc2)cc1"
+    },
+    {
+      "id": "X339::no_reagent",
+      "reaction_id": "X339",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.044118,
+      "nearest_reference_id": "Test1_3065",
+      "nearest_reference_reaction": "CCc1ccc(I)cc1.Cc1ccc(N)cc1>>CCc1ccc(Nc2ccc(C)cc2)cc1"
+    },
+    {
+      "id": "X343::no_reagent",
+      "reaction_id": "X343",
+      "reaction_class": "기타 반응",
+      "max_tanimoto_to_reference": 0.169811,
+      "nearest_reference_id": "Test1_3059",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(I)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X344::no_reagent",
+      "reaction_id": "X344",
+      "reaction_class": "기타 반응",
+      "max_tanimoto_to_reference": 0.173077,
+      "nearest_reference_id": "Test1_3059",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(I)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X001::no_reagent",
+      "reaction_id": "X001",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.114754,
+      "nearest_reference_id": "Test1_3057",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X002::no_reagent",
+      "reaction_id": "X002",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.039474,
+      "nearest_reference_id": "Test1_3069",
+      "nearest_reference_reaction": "Clc1cccnc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2cccnc2)cc1"
+    },
+    {
+      "id": "X003::no_reagent",
+      "reaction_id": "X003",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.084507,
+      "nearest_reference_id": "Test1_3067",
+      "nearest_reference_reaction": "Brc1ccccn1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccccn2)cc1"
+    },
+    {
+      "id": "X033::no_reagent",
+      "reaction_id": "X033",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.114754,
+      "nearest_reference_id": "Test1_3058",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Br)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X034::no_reagent",
+      "reaction_id": "X034",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.046875,
+      "nearest_reference_id": "Test1_3069",
+      "nearest_reference_reaction": "Clc1cccnc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2cccnc2)cc1"
+    },
+    {
+      "id": "X035::no_reagent",
+      "reaction_id": "X035",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.092308,
+      "nearest_reference_id": "Test1_3065",
+      "nearest_reference_reaction": "CCc1ccc(I)cc1.Cc1ccc(N)cc1>>CCc1ccc(Nc2ccc(C)cc2)cc1"
+    },
+    {
+      "id": "X036::no_reagent",
+      "reaction_id": "X036",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.116667,
+      "nearest_reference_id": "Test1_3057",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X038::no_reagent",
+      "reaction_id": "X038",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.114754,
+      "nearest_reference_id": "Test1_3058",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Br)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X039::no_reagent",
+      "reaction_id": "X039",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.051724,
+      "nearest_reference_id": "Test1_3065",
+      "nearest_reference_reaction": "CCc1ccc(I)cc1.Cc1ccc(N)cc1>>CCc1ccc(Nc2ccc(C)cc2)cc1"
+    },
+    {
+      "id": "X040::no_reagent",
+      "reaction_id": "X040",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.092308,
+      "nearest_reference_id": "Test1_3057",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X041::no_reagent",
+      "reaction_id": "X041",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.135593,
+      "nearest_reference_id": "Test1_3057",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X044::no_reagent",
+      "reaction_id": "X044",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.133333,
+      "nearest_reference_id": "Test1_3065",
+      "nearest_reference_reaction": "CCc1ccc(I)cc1.Cc1ccc(N)cc1>>CCc1ccc(Nc2ccc(C)cc2)cc1"
+    },
+    {
+      "id": "X045::no_reagent",
+      "reaction_id": "X045",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.046875,
+      "nearest_reference_id": "Test1_3065",
+      "nearest_reference_reaction": "CCc1ccc(I)cc1.Cc1ccc(N)cc1>>CCc1ccc(Nc2ccc(C)cc2)cc1"
+    },
+    {
+      "id": "X046::no_reagent",
+      "reaction_id": "X046",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.050847,
+      "nearest_reference_id": "Test1_3057",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X047::no_reagent",
+      "reaction_id": "X047",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.077922,
+      "nearest_reference_id": "Test1_3067",
+      "nearest_reference_reaction": "Brc1ccccn1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccccn2)cc1"
+    },
+    {
+      "id": "X048::no_reagent",
+      "reaction_id": "X048",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.128571,
+      "nearest_reference_id": "Test1_3070",
+      "nearest_reference_reaction": "Brc1cccnc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2cccnc2)cc1"
+    },
+    {
+      "id": "X050::no_reagent",
+      "reaction_id": "X050",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.025974,
+      "nearest_reference_id": "Test1_3069",
+      "nearest_reference_reaction": "Clc1cccnc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2cccnc2)cc1"
+    },
+    {
+      "id": "X051::no_reagent",
+      "reaction_id": "X051",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.045455,
+      "nearest_reference_id": "Test1_3067",
+      "nearest_reference_reaction": "Brc1ccccn1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccccn2)cc1"
+    },
+    {
+      "id": "X052::no_reagent",
+      "reaction_id": "X052",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.092308,
+      "nearest_reference_id": "Test1_3065",
+      "nearest_reference_reaction": "CCc1ccc(I)cc1.Cc1ccc(N)cc1>>CCc1ccc(Nc2ccc(C)cc2)cc1"
+    },
+    {
+      "id": "X053::no_reagent",
+      "reaction_id": "X053",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.114754,
+      "nearest_reference_id": "Test1_3058",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Br)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X055::no_reagent",
+      "reaction_id": "X055",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.101695,
+      "nearest_reference_id": "Test1_3062",
+      "nearest_reference_reaction": "COc1ccc(I)cc1.Cc1ccc(N)cc1>>COc1ccc(Nc2ccc(C)cc2)cc1"
+    },
+    {
+      "id": "X058::no_reagent",
+      "reaction_id": "X058",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.095238,
+      "nearest_reference_id": "Test1_3065",
+      "nearest_reference_reaction": "CCc1ccc(I)cc1.Cc1ccc(N)cc1>>CCc1ccc(Nc2ccc(C)cc2)cc1"
+    },
+    {
+      "id": "X059::no_reagent",
+      "reaction_id": "X059",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.2,
+      "nearest_reference_id": "Test1_3057",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X060::no_reagent",
+      "reaction_id": "X060",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.2,
+      "nearest_reference_id": "Test1_3058",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Br)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X061::no_reagent",
+      "reaction_id": "X061",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.034483,
+      "nearest_reference_id": "Test1_3058",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Br)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X063::no_reagent",
+      "reaction_id": "X063",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.127273,
+      "nearest_reference_id": "Test1_3057",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X064::no_reagent",
+      "reaction_id": "X064",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.140351,
+      "nearest_reference_id": "Test1_3057",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X065::no_reagent",
+      "reaction_id": "X065",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.118644,
+      "nearest_reference_id": "Test1_3058",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Br)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X066::no_reagent",
+      "reaction_id": "X066",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.048387,
+      "nearest_reference_id": "Test1_3065",
+      "nearest_reference_reaction": "CCc1ccc(I)cc1.Cc1ccc(N)cc1>>CCc1ccc(Nc2ccc(C)cc2)cc1"
+    },
+    {
+      "id": "X068::no_reagent",
+      "reaction_id": "X068",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.092308,
+      "nearest_reference_id": "Test1_3065",
+      "nearest_reference_reaction": "CCc1ccc(I)cc1.Cc1ccc(N)cc1>>CCc1ccc(Nc2ccc(C)cc2)cc1"
+    },
+    {
+      "id": "X069::no_reagent",
+      "reaction_id": "X069",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.135593,
+      "nearest_reference_id": "Test1_3057",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X070::no_reagent",
+      "reaction_id": "X070",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.025974,
+      "nearest_reference_id": "Test1_3069",
+      "nearest_reference_reaction": "Clc1cccnc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2cccnc2)cc1"
+    },
+    {
+      "id": "X072::no_reagent",
+      "reaction_id": "X072",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.081081,
+      "nearest_reference_id": "Test1_3067",
+      "nearest_reference_reaction": "Brc1ccccn1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccccn2)cc1"
+    },
+    {
+      "id": "X073::no_reagent",
+      "reaction_id": "X073",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.114754,
+      "nearest_reference_id": "Test1_3057",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X074::no_reagent",
+      "reaction_id": "X074",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.046875,
+      "nearest_reference_id": "Test1_3065",
+      "nearest_reference_reaction": "CCc1ccc(I)cc1.Cc1ccc(N)cc1>>CCc1ccc(Nc2ccc(C)cc2)cc1"
+    },
+    {
+      "id": "X079::no_reagent",
+      "reaction_id": "X079",
+      "reaction_class": "C-N 결합 형성",
+      "max_tanimoto_to_reference": 0.013889,
+      "nearest_reference_id": "Test1_3069",
+      "nearest_reference_reaction": "Clc1cccnc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2cccnc2)cc1"
+    },
+    {
+      "id": "X083::no_reagent",
+      "reaction_id": "X083",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.098592,
+      "nearest_reference_id": "Test1_3057",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X101::no_reagent",
+      "reaction_id": "X101",
+      "reaction_class": "C-N 결합 형성",
+      "max_tanimoto_to_reference": 0.090909,
+      "nearest_reference_id": "Test1_3058",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Br)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X105::no_reagent",
+      "reaction_id": "X105",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.039474,
+      "nearest_reference_id": "Test1_3069",
+      "nearest_reference_reaction": "Clc1cccnc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2cccnc2)cc1"
+    },
+    {
+      "id": "X106::no_reagent",
+      "reaction_id": "X106",
+      "reaction_class": "C-N 결합 형성",
+      "max_tanimoto_to_reference": 0.034483,
+      "nearest_reference_id": "Test1_3058",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Br)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X108::no_reagent",
+      "reaction_id": "X108",
+      "reaction_class": "C-N 결합 형성",
+      "max_tanimoto_to_reference": 0.089552,
+      "nearest_reference_id": "Test1_3058",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Br)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X109::no_reagent",
+      "reaction_id": "X109",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.133333,
+      "nearest_reference_id": "Test1_3058",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Br)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X110::no_reagent",
+      "reaction_id": "X110",
+      "reaction_class": "C-N 결합 형성",
+      "max_tanimoto_to_reference": 0.038462,
+      "nearest_reference_id": "Test1_3066",
+      "nearest_reference_reaction": "Clc1ccccn1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccccn2)cc1"
+    },
+    {
+      "id": "X111::no_reagent",
+      "reaction_id": "X111",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.114754,
+      "nearest_reference_id": "Test1_3057",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X112::no_reagent",
+      "reaction_id": "X112",
+      "reaction_class": "C-N 결합 형성",
+      "max_tanimoto_to_reference": 0.025641,
+      "nearest_reference_id": "Test1_3066",
+      "nearest_reference_reaction": "Clc1ccccn1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccccn2)cc1"
+    },
+    {
+      "id": "X113::no_reagent",
+      "reaction_id": "X113",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.039474,
+      "nearest_reference_id": "Test1_3069",
+      "nearest_reference_reaction": "Clc1cccnc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2cccnc2)cc1"
+    },
+    {
+      "id": "X114::no_reagent",
+      "reaction_id": "X114",
+      "reaction_class": "C-N 결합 형성",
+      "max_tanimoto_to_reference": 0.038462,
+      "nearest_reference_id": "Test1_3066",
+      "nearest_reference_reaction": "Clc1ccccn1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccccn2)cc1"
+    },
+    {
+      "id": "X116::no_reagent",
+      "reaction_id": "X116",
+      "reaction_class": "C-N 결합 형성",
+      "max_tanimoto_to_reference": 0.092308,
+      "nearest_reference_id": "Test1_3058",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Br)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X119::no_reagent",
+      "reaction_id": "X119",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.050633,
+      "nearest_reference_id": "Test1_3069",
+      "nearest_reference_reaction": "Clc1cccnc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2cccnc2)cc1"
+    },
+    {
+      "id": "X120::no_reagent",
+      "reaction_id": "X120",
+      "reaction_class": "C-N 결합 형성",
+      "max_tanimoto_to_reference": 0.038462,
+      "nearest_reference_id": "Test1_3066",
+      "nearest_reference_reaction": "Clc1ccccn1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccccn2)cc1"
+    },
+    {
+      "id": "X121::no_reagent",
+      "reaction_id": "X121",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.109375,
+      "nearest_reference_id": "Test1_3057",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X122::no_reagent",
+      "reaction_id": "X122",
+      "reaction_class": "C-N 결합 형성",
+      "max_tanimoto_to_reference": 0.025641,
+      "nearest_reference_id": "Test1_3066",
+      "nearest_reference_reaction": "Clc1ccccn1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccccn2)cc1"
+    },
+    {
+      "id": "X123::no_reagent",
+      "reaction_id": "X123",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.125,
+      "nearest_reference_id": "Test1_3058",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Br)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X124::no_reagent",
+      "reaction_id": "X124",
+      "reaction_class": "C-N 결합 형성",
+      "max_tanimoto_to_reference": 0.038462,
+      "nearest_reference_id": "Test1_3066",
+      "nearest_reference_reaction": "Clc1ccccn1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccccn2)cc1"
+    },
+    {
+      "id": "X125::no_reagent",
+      "reaction_id": "X125",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.092308,
+      "nearest_reference_id": "Test1_3057",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X126::no_reagent",
+      "reaction_id": "X126",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.121212,
+      "nearest_reference_id": "Test1_3065",
+      "nearest_reference_reaction": "CCc1ccc(I)cc1.Cc1ccc(N)cc1>>CCc1ccc(Nc2ccc(C)cc2)cc1"
+    },
+    {
+      "id": "X127::no_reagent",
+      "reaction_id": "X127",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.106061,
+      "nearest_reference_id": "Test1_3057",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X128::no_reagent",
+      "reaction_id": "X128",
+      "reaction_class": "C-N 결합 형성",
+      "max_tanimoto_to_reference": 0.024096,
+      "nearest_reference_id": "Test1_3069",
+      "nearest_reference_reaction": "Clc1cccnc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2cccnc2)cc1"
+    },
+    {
+      "id": "X129::no_reagent",
+      "reaction_id": "X129",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.042857,
+      "nearest_reference_id": "Test1_3065",
+      "nearest_reference_reaction": "CCc1ccc(I)cc1.Cc1ccc(N)cc1>>CCc1ccc(Nc2ccc(C)cc2)cc1"
+    },
+    {
+      "id": "X132::no_reagent",
+      "reaction_id": "X132",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.119403,
+      "nearest_reference_id": "Test1_3062",
+      "nearest_reference_reaction": "COc1ccc(I)cc1.Cc1ccc(N)cc1>>COc1ccc(Nc2ccc(C)cc2)cc1"
+    },
+    {
+      "id": "X133::no_reagent",
+      "reaction_id": "X133",
+      "reaction_class": "C-N 결합 형성",
+      "max_tanimoto_to_reference": 0.024096,
+      "nearest_reference_id": "Test1_3069",
+      "nearest_reference_reaction": "Clc1cccnc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2cccnc2)cc1"
+    },
+    {
+      "id": "X134::no_reagent",
+      "reaction_id": "X134",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.125,
+      "nearest_reference_id": "Test1_3057",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X135::no_reagent",
+      "reaction_id": "X135",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.036585,
+      "nearest_reference_id": "Test1_3069",
+      "nearest_reference_reaction": "Clc1cccnc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2cccnc2)cc1"
+    },
+    {
+      "id": "X136::no_reagent",
+      "reaction_id": "X136",
+      "reaction_class": "C-N 결합 형성",
+      "max_tanimoto_to_reference": 0.028169,
+      "nearest_reference_id": "Test1_3069",
+      "nearest_reference_reaction": "Clc1cccnc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2cccnc2)cc1"
+    },
+    {
+      "id": "X138::no_reagent",
+      "reaction_id": "X138",
+      "reaction_class": "C-N 결합 형성",
+      "max_tanimoto_to_reference": 0.089552,
+      "nearest_reference_id": "Test1_3058",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Br)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X139::no_reagent",
+      "reaction_id": "X139",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.133333,
+      "nearest_reference_id": "Test1_3058",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Br)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X140::no_reagent",
+      "reaction_id": "X140",
+      "reaction_class": "C-N 결합 형성",
+      "max_tanimoto_to_reference": 0.038462,
+      "nearest_reference_id": "Test1_3066",
+      "nearest_reference_reaction": "Clc1ccccn1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccccn2)cc1"
+    },
+    {
+      "id": "X142::no_reagent",
+      "reaction_id": "X142",
+      "reaction_class": "C-N 결합 형성",
+      "max_tanimoto_to_reference": 0.092308,
+      "nearest_reference_id": "Test1_3058",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Br)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X143::no_reagent",
+      "reaction_id": "X143",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.125,
+      "nearest_reference_id": "Test1_3058",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Br)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X144::no_reagent",
+      "reaction_id": "X144",
+      "reaction_class": "C-N 결합 형성",
+      "max_tanimoto_to_reference": 0.030303,
+      "nearest_reference_id": "Test1_3057",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X145::no_reagent",
+      "reaction_id": "X145",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.050633,
+      "nearest_reference_id": "Test1_3069",
+      "nearest_reference_reaction": "Clc1cccnc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2cccnc2)cc1"
+    },
+    {
+      "id": "X146::no_reagent",
+      "reaction_id": "X146",
+      "reaction_class": "C-N 결합 형성",
+      "max_tanimoto_to_reference": 0.030303,
+      "nearest_reference_id": "Test1_3057",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X147::no_reagent",
+      "reaction_id": "X147",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.109375,
+      "nearest_reference_id": "Test1_3057",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X148::no_reagent",
+      "reaction_id": "X148",
+      "reaction_class": "C-N 결합 형성",
+      "max_tanimoto_to_reference": 0.015152,
+      "nearest_reference_id": "Test1_3057",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X151::no_reagent",
+      "reaction_id": "X151",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.109375,
+      "nearest_reference_id": "Test1_3057",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X152::no_reagent",
+      "reaction_id": "X152",
+      "reaction_class": "C-N 결합 형성",
+      "max_tanimoto_to_reference": 0.105263,
+      "nearest_reference_id": "Test1_3070",
+      "nearest_reference_reaction": "Brc1cccnc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2cccnc2)cc1"
+    },
+    {
+      "id": "X154::no_reagent",
+      "reaction_id": "X154",
+      "reaction_class": "작용기 변환",
+      "max_tanimoto_to_reference": 0.035714,
+      "nearest_reference_id": "Test1_3057",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X155::no_reagent",
+      "reaction_id": "X155",
+      "reaction_class": "C-N 결합 형성",
+      "max_tanimoto_to_reference": 0.02439,
+      "nearest_reference_id": "Test1_3069",
+      "nearest_reference_reaction": "Clc1cccnc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2cccnc2)cc1"
+    },
+    {
+      "id": "X156::no_reagent",
+      "reaction_id": "X156",
+      "reaction_class": "C-N 결합 형성",
+      "max_tanimoto_to_reference": 0.106061,
+      "nearest_reference_id": "Test1_3059",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(I)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X166::no_reagent",
+      "reaction_id": "X166",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.083333,
+      "nearest_reference_id": "Test1_3067",
+      "nearest_reference_reaction": "Brc1ccccn1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccccn2)cc1"
+    },
+    {
+      "id": "X167::no_reagent",
+      "reaction_id": "X167",
+      "reaction_class": "작용기 변환",
+      "max_tanimoto_to_reference": 0.087719,
+      "nearest_reference_id": "Test1_3058",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Br)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X168::no_reagent",
+      "reaction_id": "X168",
+      "reaction_class": "C-N 결합 형성",
+      "max_tanimoto_to_reference": 0.028169,
+      "nearest_reference_id": "Test1_3058",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Br)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X169::no_reagent",
+      "reaction_id": "X169",
+      "reaction_class": "C-N 결합 형성",
+      "max_tanimoto_to_reference": 0.032787,
+      "nearest_reference_id": "Test1_3057",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X172::no_reagent",
+      "reaction_id": "X172",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.133333,
+      "nearest_reference_id": "Test1_3065",
+      "nearest_reference_reaction": "CCc1ccc(I)cc1.Cc1ccc(N)cc1>>CCc1ccc(Nc2ccc(C)cc2)cc1"
+    },
+    {
+      "id": "X174::no_reagent",
+      "reaction_id": "X174",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.083333,
+      "nearest_reference_id": "Test1_3067",
+      "nearest_reference_reaction": "Brc1ccccn1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccccn2)cc1"
+    },
+    {
+      "id": "X175::no_reagent",
+      "reaction_id": "X175",
+      "reaction_class": "작용기 변환",
+      "max_tanimoto_to_reference": 0.089286,
+      "nearest_reference_id": "Test1_3058",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Br)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X176::no_reagent",
+      "reaction_id": "X176",
+      "reaction_class": "C-N 결합 형성",
+      "max_tanimoto_to_reference": 0.037037,
+      "nearest_reference_id": "Test1_3069",
+      "nearest_reference_reaction": "Clc1cccnc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2cccnc2)cc1"
+    },
+    {
+      "id": "X177::no_reagent",
+      "reaction_id": "X177",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.114754,
+      "nearest_reference_id": "Test1_3058",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Br)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X178::no_reagent",
+      "reaction_id": "X178",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.135593,
+      "nearest_reference_id": "Test1_3057",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X180::no_reagent",
+      "reaction_id": "X180",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.046875,
+      "nearest_reference_id": "Test1_3065",
+      "nearest_reference_reaction": "CCc1ccc(I)cc1.Cc1ccc(N)cc1>>CCc1ccc(Nc2ccc(C)cc2)cc1"
+    },
+    {
+      "id": "X181::no_reagent",
+      "reaction_id": "X181",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.114754,
+      "nearest_reference_id": "Test1_3059",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(I)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X182::no_reagent",
+      "reaction_id": "X182",
+      "reaction_class": "C-N 결합 형성",
+      "max_tanimoto_to_reference": 0.038462,
+      "nearest_reference_id": "Test1_3066",
+      "nearest_reference_reaction": "Clc1ccccn1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccccn2)cc1"
+    },
+    {
+      "id": "X183::no_reagent",
+      "reaction_id": "X183",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.1,
+      "nearest_reference_id": "Test1_3065",
+      "nearest_reference_reaction": "CCc1ccc(I)cc1.Cc1ccc(N)cc1>>CCc1ccc(Nc2ccc(C)cc2)cc1"
+    },
+    {
+      "id": "X188::no_reagent",
+      "reaction_id": "X188",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.083333,
+      "nearest_reference_id": "Test1_3067",
+      "nearest_reference_reaction": "Brc1ccccn1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccccn2)cc1"
+    },
+    {
+      "id": "X189::no_reagent",
+      "reaction_id": "X189",
+      "reaction_class": "작용기 변환",
+      "max_tanimoto_to_reference": 0.083333,
+      "nearest_reference_id": "Test1_3057",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X190::no_reagent",
+      "reaction_id": "X190",
+      "reaction_class": "C-N 결합 형성",
+      "max_tanimoto_to_reference": 0.037037,
+      "nearest_reference_id": "Test1_3069",
+      "nearest_reference_reaction": "Clc1cccnc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2cccnc2)cc1"
+    },
+    {
+      "id": "X191::no_reagent",
+      "reaction_id": "X191",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.107692,
+      "nearest_reference_id": "Test1_3059",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(I)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X192::no_reagent",
+      "reaction_id": "X192",
+      "reaction_class": "C-N 결합 형성",
+      "max_tanimoto_to_reference": 0.038462,
+      "nearest_reference_id": "Test1_3066",
+      "nearest_reference_reaction": "Clc1ccccn1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccccn2)cc1"
+    },
+    {
+      "id": "X193::no_reagent",
+      "reaction_id": "X193",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.083333,
+      "nearest_reference_id": "Test1_3067",
+      "nearest_reference_reaction": "Brc1ccccn1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccccn2)cc1"
+    },
+    {
+      "id": "X194::no_reagent",
+      "reaction_id": "X194",
+      "reaction_class": "작용기 변환",
+      "max_tanimoto_to_reference": 0.083333,
+      "nearest_reference_id": "Test1_3057",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X195::no_reagent",
+      "reaction_id": "X195",
+      "reaction_class": "C-N 결합 형성",
+      "max_tanimoto_to_reference": 0.038462,
+      "nearest_reference_id": "Test1_3066",
+      "nearest_reference_reaction": "Clc1ccccn1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccccn2)cc1"
+    },
+    {
+      "id": "X196::no_reagent",
+      "reaction_id": "X196",
+      "reaction_class": "C-N 결합 형성",
+      "max_tanimoto_to_reference": 0.032787,
+      "nearest_reference_id": "Test1_3057",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X197::no_reagent",
+      "reaction_id": "X197",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.114754,
+      "nearest_reference_id": "Test1_3059",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(I)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X198::no_reagent",
+      "reaction_id": "X198",
+      "reaction_class": "C-N 결합 형성",
+      "max_tanimoto_to_reference": 0.038462,
+      "nearest_reference_id": "Test1_3066",
+      "nearest_reference_reaction": "Clc1ccccn1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccccn2)cc1"
+    },
+    {
+      "id": "X200::no_reagent",
+      "reaction_id": "X200",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.1,
+      "nearest_reference_id": "Test1_3065",
+      "nearest_reference_reaction": "CCc1ccc(I)cc1.Cc1ccc(N)cc1>>CCc1ccc(Nc2ccc(C)cc2)cc1"
+    },
+    {
+      "id": "X202::no_reagent",
+      "reaction_id": "X202",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.133333,
+      "nearest_reference_id": "Test1_3065",
+      "nearest_reference_reaction": "CCc1ccc(I)cc1.Cc1ccc(N)cc1>>CCc1ccc(Nc2ccc(C)cc2)cc1"
+    },
+    {
+      "id": "X203::no_reagent",
+      "reaction_id": "X203",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.083333,
+      "nearest_reference_id": "Test1_3067",
+      "nearest_reference_reaction": "Brc1ccccn1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccccn2)cc1"
+    },
+    {
+      "id": "X204::no_reagent",
+      "reaction_id": "X204",
+      "reaction_class": "작용기 변환",
+      "max_tanimoto_to_reference": 0.089286,
+      "nearest_reference_id": "Test1_3058",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Br)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X205::no_reagent",
+      "reaction_id": "X205",
+      "reaction_class": "C-N 결합 형성",
+      "max_tanimoto_to_reference": 0.038462,
+      "nearest_reference_id": "Test1_3066",
+      "nearest_reference_reaction": "Clc1ccccn1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccccn2)cc1"
+    },
+    {
+      "id": "X206::no_reagent",
+      "reaction_id": "X206",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.114754,
+      "nearest_reference_id": "Test1_3058",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Br)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X207::no_reagent",
+      "reaction_id": "X207",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.125,
+      "nearest_reference_id": "Test1_3065",
+      "nearest_reference_reaction": "CCc1ccc(I)cc1.Cc1ccc(N)cc1>>CCc1ccc(Nc2ccc(C)cc2)cc1"
+    },
+    {
+      "id": "X209::no_reagent",
+      "reaction_id": "X209",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.083333,
+      "nearest_reference_id": "Test1_3067",
+      "nearest_reference_reaction": "Brc1ccccn1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccccn2)cc1"
+    },
+    {
+      "id": "X210::no_reagent",
+      "reaction_id": "X210",
+      "reaction_class": "작용기 변환",
+      "max_tanimoto_to_reference": 0.083333,
+      "nearest_reference_id": "Test1_3057",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X211::no_reagent",
+      "reaction_id": "X211",
+      "reaction_class": "C-N 결합 형성",
+      "max_tanimoto_to_reference": 0.030303,
+      "nearest_reference_id": "Test1_3057",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X212::no_reagent",
+      "reaction_id": "X212",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.044118,
+      "nearest_reference_id": "Test1_3065",
+      "nearest_reference_reaction": "CCc1ccc(I)cc1.Cc1ccc(N)cc1>>CCc1ccc(Nc2ccc(C)cc2)cc1"
+    },
+    {
+      "id": "X213::no_reagent",
+      "reaction_id": "X213",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.129032,
+      "nearest_reference_id": "Test1_3057",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X216::no_reagent",
+      "reaction_id": "X216",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.09375,
+      "nearest_reference_id": "Test1_3057",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X217::no_reagent",
+      "reaction_id": "X217",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.107692,
+      "nearest_reference_id": "Test1_3058",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Br)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X218::no_reagent",
+      "reaction_id": "X218",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.083333,
+      "nearest_reference_id": "Test1_3067",
+      "nearest_reference_reaction": "Brc1ccccn1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccccn2)cc1"
+    },
+    {
+      "id": "X219::no_reagent",
+      "reaction_id": "X219",
+      "reaction_class": "작용기 변환",
+      "max_tanimoto_to_reference": 0.083333,
+      "nearest_reference_id": "Test1_3057",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X220::no_reagent",
+      "reaction_id": "X220",
+      "reaction_class": "C-N 결합 형성",
+      "max_tanimoto_to_reference": 0.037037,
+      "nearest_reference_id": "Test1_3069",
+      "nearest_reference_reaction": "Clc1cccnc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2cccnc2)cc1"
+    },
+    {
+      "id": "X223::no_reagent",
+      "reaction_id": "X223",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.086957,
+      "nearest_reference_id": "Test1_3065",
+      "nearest_reference_reaction": "CCc1ccc(I)cc1.Cc1ccc(N)cc1>>CCc1ccc(Nc2ccc(C)cc2)cc1"
+    },
+    {
+      "id": "X224::no_reagent",
+      "reaction_id": "X224",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.115942,
+      "nearest_reference_id": "Test1_3057",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X225::no_reagent",
+      "reaction_id": "X225",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.114286,
+      "nearest_reference_id": "Test1_3065",
+      "nearest_reference_reaction": "CCc1ccc(I)cc1.Cc1ccc(N)cc1>>CCc1ccc(Nc2ccc(C)cc2)cc1"
+    },
+    {
+      "id": "X226::no_reagent",
+      "reaction_id": "X226",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.040541,
+      "nearest_reference_id": "Test1_3065",
+      "nearest_reference_reaction": "CCc1ccc(I)cc1.Cc1ccc(N)cc1>>CCc1ccc(Nc2ccc(C)cc2)cc1"
+    },
+    {
+      "id": "X227::no_reagent",
+      "reaction_id": "X227",
+      "reaction_class": "작용기 변환",
+      "max_tanimoto_to_reference": 0.012821,
+      "nearest_reference_id": "Test1_3066",
+      "nearest_reference_reaction": "Clc1ccccn1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccccn2)cc1"
+    },
+    {
+      "id": "X228::no_reagent",
+      "reaction_id": "X228",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.121212,
+      "nearest_reference_id": "Test1_3065",
+      "nearest_reference_reaction": "CCc1ccc(I)cc1.Cc1ccc(N)cc1>>CCc1ccc(Nc2ccc(C)cc2)cc1"
+    },
+    {
+      "id": "X229::no_reagent",
+      "reaction_id": "X229",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.026316,
+      "nearest_reference_id": "Test1_3059",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(I)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X230::no_reagent",
+      "reaction_id": "X230",
+      "reaction_class": "작용기 변환",
+      "max_tanimoto_to_reference": 0.014085,
+      "nearest_reference_id": "Test1_3057",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X231::no_reagent",
+      "reaction_id": "X231",
+      "reaction_class": "C-N 결합 형성",
+      "max_tanimoto_to_reference": 0.082192,
+      "nearest_reference_id": "Test1_3059",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(I)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X232::no_reagent",
+      "reaction_id": "X232",
+      "reaction_class": "작용기 변환",
+      "max_tanimoto_to_reference": 0.021277,
+      "nearest_reference_id": "Test1_3059",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(I)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X233::no_reagent",
+      "reaction_id": "X233",
+      "reaction_class": "작용기 변환",
+      "max_tanimoto_to_reference": 0.027778,
+      "nearest_reference_id": "Test1_3067",
+      "nearest_reference_reaction": "Brc1ccccn1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccccn2)cc1"
+    },
+    {
+      "id": "X234::no_reagent",
+      "reaction_id": "X234",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.114286,
+      "nearest_reference_id": "Test1_3065",
+      "nearest_reference_reaction": "CCc1ccc(I)cc1.Cc1ccc(N)cc1>>CCc1ccc(Nc2ccc(C)cc2)cc1"
+    },
+    {
+      "id": "X235::no_reagent",
+      "reaction_id": "X235",
+      "reaction_class": "C-N 결합 형성",
+      "max_tanimoto_to_reference": 0.097222,
+      "nearest_reference_id": "Test1_3059",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(I)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X236::no_reagent",
+      "reaction_id": "X236",
+      "reaction_class": "작용기 변환",
+      "max_tanimoto_to_reference": 0.04,
+      "nearest_reference_id": "Test1_3058",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Br)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X239::no_reagent",
+      "reaction_id": "X239",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.101695,
+      "nearest_reference_id": "Test1_3059",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(I)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X240::no_reagent",
+      "reaction_id": "X240",
+      "reaction_class": "작용기 변환",
+      "max_tanimoto_to_reference": 0.014085,
+      "nearest_reference_id": "Test1_3057",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X241::no_reagent",
+      "reaction_id": "X241",
+      "reaction_class": "작용기 변환",
+      "max_tanimoto_to_reference": 0.089552,
+      "nearest_reference_id": "Test1_3067",
+      "nearest_reference_reaction": "Brc1ccccn1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccccn2)cc1"
+    },
+    {
+      "id": "X242::no_reagent",
+      "reaction_id": "X242",
+      "reaction_class": "C-N 결합 형성",
+      "max_tanimoto_to_reference": 0.097222,
+      "nearest_reference_id": "Test1_3058",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Br)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X248::no_reagent",
+      "reaction_id": "X248",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.114754,
+      "nearest_reference_id": "Test1_3059",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(I)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X249::no_reagent",
+      "reaction_id": "X249",
+      "reaction_class": "기타 반응",
+      "max_tanimoto_to_reference": 0.029851,
+      "nearest_reference_id": "Test1_3057",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X250::no_reagent",
+      "reaction_id": "X250",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.116667,
+      "nearest_reference_id": "Test1_3059",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(I)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X252::no_reagent",
+      "reaction_id": "X252",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.04,
+      "nearest_reference_id": "Test1_3067",
+      "nearest_reference_reaction": "Brc1ccccn1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccccn2)cc1"
+    },
+    {
+      "id": "X253::no_reagent",
+      "reaction_id": "X253",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.084507,
+      "nearest_reference_id": "Test1_3067",
+      "nearest_reference_reaction": "Brc1ccccn1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccccn2)cc1"
+    },
+    {
+      "id": "X256::no_reagent",
+      "reaction_id": "X256",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.02439,
+      "nearest_reference_id": "Test1_3057",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X258::no_reagent",
+      "reaction_id": "X258",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.129032,
+      "nearest_reference_id": "Test1_3057",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X261::no_reagent",
+      "reaction_id": "X261",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.107692,
+      "nearest_reference_id": "Test1_3059",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(I)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X262::no_reagent",
+      "reaction_id": "X262",
+      "reaction_class": "기타 반응",
+      "max_tanimoto_to_reference": 0.030303,
+      "nearest_reference_id": "Test1_3057",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X266::no_reagent",
+      "reaction_id": "X266",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.044118,
+      "nearest_reference_id": "Test1_3065",
+      "nearest_reference_reaction": "CCc1ccc(I)cc1.Cc1ccc(N)cc1>>CCc1ccc(Nc2ccc(C)cc2)cc1"
+    },
+    {
+      "id": "X267::no_reagent",
+      "reaction_id": "X267",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.125,
+      "nearest_reference_id": "Test1_3065",
+      "nearest_reference_reaction": "CCc1ccc(I)cc1.Cc1ccc(N)cc1>>CCc1ccc(Nc2ccc(C)cc2)cc1"
+    },
+    {
+      "id": "X268::no_reagent",
+      "reaction_id": "X268",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.09375,
+      "nearest_reference_id": "Test1_3057",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X290::no_reagent",
+      "reaction_id": "X290",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.025974,
+      "nearest_reference_id": "Test1_3065",
+      "nearest_reference_reaction": "CCc1ccc(I)cc1.Cc1ccc(N)cc1>>CCc1ccc(Nc2ccc(C)cc2)cc1"
+    },
+    {
+      "id": "X291::no_reagent",
+      "reaction_id": "X291",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.025641,
+      "nearest_reference_id": "Test1_3057",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X293::no_reagent",
+      "reaction_id": "X293",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.022222,
+      "nearest_reference_id": "Test1_3070",
+      "nearest_reference_reaction": "Brc1cccnc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2cccnc2)cc1"
+    },
+    {
+      "id": "X295::no_reagent",
+      "reaction_id": "X295",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.02381,
+      "nearest_reference_id": "Test1_3057",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X297::no_reagent",
+      "reaction_id": "X297",
+      "reaction_class": "C-N 결합 형성",
+      "max_tanimoto_to_reference": 0.025,
+      "nearest_reference_id": "Test1_3069",
+      "nearest_reference_reaction": "Clc1cccnc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2cccnc2)cc1"
+    },
+    {
+      "id": "X298::no_reagent",
+      "reaction_id": "X298",
+      "reaction_class": "C-N 결합 형성",
+      "max_tanimoto_to_reference": 0.022222,
+      "nearest_reference_id": "Test1_3058",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Br)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X299::no_reagent",
+      "reaction_id": "X299",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.025974,
+      "nearest_reference_id": "Test1_3065",
+      "nearest_reference_reaction": "CCc1ccc(I)cc1.Cc1ccc(N)cc1>>CCc1ccc(Nc2ccc(C)cc2)cc1"
+    },
+    {
+      "id": "X303::no_reagent",
+      "reaction_id": "X303",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.029851,
+      "nearest_reference_id": "Test1_3066",
+      "nearest_reference_reaction": "Clc1ccccn1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccccn2)cc1"
+    },
+    {
+      "id": "X306::no_reagent",
+      "reaction_id": "X306",
+      "reaction_class": "기타 반응",
+      "max_tanimoto_to_reference": 0.115385,
+      "nearest_reference_id": "Test1_3058",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Br)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X310::no_reagent",
+      "reaction_id": "X310",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.047619,
+      "nearest_reference_id": "Test1_3065",
+      "nearest_reference_reaction": "CCc1ccc(I)cc1.Cc1ccc(N)cc1>>CCc1ccc(Nc2ccc(C)cc2)cc1"
+    },
+    {
+      "id": "X312::no_reagent",
+      "reaction_id": "X312",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.114754,
+      "nearest_reference_id": "Test1_3059",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(I)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X313::no_reagent",
+      "reaction_id": "X313",
+      "reaction_class": "기타 반응",
+      "max_tanimoto_to_reference": 0.018182,
+      "nearest_reference_id": "Test1_3058",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Br)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X314::no_reagent",
+      "reaction_id": "X314",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.114754,
+      "nearest_reference_id": "Test1_3057",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X315::no_reagent",
+      "reaction_id": "X315",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.114754,
+      "nearest_reference_id": "Test1_3058",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Br)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X316::no_reagent",
+      "reaction_id": "X316",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.026316,
+      "nearest_reference_id": "Test1_3069",
+      "nearest_reference_reaction": "Clc1cccnc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2cccnc2)cc1"
+    },
+    {
+      "id": "X317::no_reagent",
+      "reaction_id": "X317",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.133333,
+      "nearest_reference_id": "Test1_3065",
+      "nearest_reference_reaction": "CCc1ccc(I)cc1.Cc1ccc(N)cc1>>CCc1ccc(Nc2ccc(C)cc2)cc1"
+    },
+    {
+      "id": "X318::no_reagent",
+      "reaction_id": "X318",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.135593,
+      "nearest_reference_id": "Test1_3057",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X319::no_reagent",
+      "reaction_id": "X319",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.114754,
+      "nearest_reference_id": "Test1_3058",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Br)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X321::no_reagent",
+      "reaction_id": "X321",
+      "reaction_class": "C-N 결합 형성",
+      "max_tanimoto_to_reference": 0.107143,
+      "nearest_reference_id": "Test1_3058",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Br)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X322::no_reagent",
+      "reaction_id": "X322",
+      "reaction_class": "C-N 결합 형성",
+      "max_tanimoto_to_reference": 0.016129,
+      "nearest_reference_id": "Test1_3066",
+      "nearest_reference_reaction": "Clc1ccccn1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccccn2)cc1"
+    },
+    {
+      "id": "X324::no_reagent",
+      "reaction_id": "X324",
+      "reaction_class": "C-N 결합 형성",
+      "max_tanimoto_to_reference": 0.107143,
+      "nearest_reference_id": "Test1_3058",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Br)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X325::no_reagent",
+      "reaction_id": "X325",
+      "reaction_class": "C-N 결합 형성",
+      "max_tanimoto_to_reference": 0.014085,
+      "nearest_reference_id": "Test1_3069",
+      "nearest_reference_reaction": "Clc1cccnc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2cccnc2)cc1"
+    },
+    {
+      "id": "X326::no_reagent",
+      "reaction_id": "X326",
+      "reaction_class": "C-N 결합 형성",
+      "max_tanimoto_to_reference": 0.107143,
+      "nearest_reference_id": "Test1_3057",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X330::no_reagent",
+      "reaction_id": "X330",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.039474,
+      "nearest_reference_id": "Test1_3069",
+      "nearest_reference_reaction": "Clc1cccnc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2cccnc2)cc1"
+    },
+    {
+      "id": "X331::no_reagent",
+      "reaction_id": "X331",
+      "reaction_class": "기타 반응",
+      "max_tanimoto_to_reference": 0.029851,
+      "nearest_reference_id": "Test1_3057",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X340::no_reagent",
+      "reaction_id": "X340",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.107692,
+      "nearest_reference_id": "Test1_3059",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(I)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X341::no_reagent",
+      "reaction_id": "X341",
+      "reaction_class": "C-N 결합 형성",
+      "max_tanimoto_to_reference": 0.020833,
+      "nearest_reference_id": "Test1_3058",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Br)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X342::no_reagent",
+      "reaction_id": "X342",
+      "reaction_class": "작용기 변환",
+      "max_tanimoto_to_reference": 0.089286,
+      "nearest_reference_id": "Test1_3058",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Br)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X345::no_reagent",
+      "reaction_id": "X345",
+      "reaction_class": "작용기 변환",
+      "max_tanimoto_to_reference": 0.122807,
+      "nearest_reference_id": "Test1_3058",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Br)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X346::no_reagent",
+      "reaction_id": "X346",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.024691,
+      "nearest_reference_id": "Test1_3057",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X347::no_reagent",
+      "reaction_id": "X347",
+      "reaction_class": "C-N 결합 형성",
+      "max_tanimoto_to_reference": 0.030303,
+      "nearest_reference_id": "Test1_3057",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X348::no_reagent",
+      "reaction_id": "X348",
+      "reaction_class": "기타 반응",
+      "max_tanimoto_to_reference": 0.018182,
+      "nearest_reference_id": "Test1_3058",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Br)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X349::no_reagent",
+      "reaction_id": "X349",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.125,
+      "nearest_reference_id": "Test1_3058",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Br)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X350::no_reagent",
+      "reaction_id": "X350",
+      "reaction_class": "기타 반응",
+      "max_tanimoto_to_reference": 0.142857,
+      "nearest_reference_id": "Test1_3058",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Br)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X351::no_reagent",
+      "reaction_id": "X351",
+      "reaction_class": "C-N 결합 형성",
+      "max_tanimoto_to_reference": 0.160714,
+      "nearest_reference_id": "Test1_3058",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Br)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X352::no_reagent",
+      "reaction_id": "X352",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.050633,
+      "nearest_reference_id": "Test1_3069",
+      "nearest_reference_reaction": "Clc1cccnc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2cccnc2)cc1"
+    },
+    {
+      "id": "X353::no_reagent",
+      "reaction_id": "X353",
+      "reaction_class": "기타 반응",
+      "max_tanimoto_to_reference": 0.030303,
+      "nearest_reference_id": "Test1_3057",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X354::no_reagent",
+      "reaction_id": "X354",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.083333,
+      "nearest_reference_id": "Test1_3067",
+      "nearest_reference_reaction": "Brc1ccccn1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccccn2)cc1"
+    },
+    {
+      "id": "X355::no_reagent",
+      "reaction_id": "X355",
+      "reaction_class": "기타 반응",
+      "max_tanimoto_to_reference": 0.016129,
+      "nearest_reference_id": "Test1_3057",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X356::no_reagent",
+      "reaction_id": "X356",
+      "reaction_class": "C-S 결합 형성",
+      "max_tanimoto_to_reference": 0.109375,
+      "nearest_reference_id": "Test1_3057",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    },
+    {
+      "id": "X357::no_reagent",
+      "reaction_id": "X357",
+      "reaction_class": "기타 반응",
+      "max_tanimoto_to_reference": 0.015152,
+      "nearest_reference_id": "Test1_3057",
+      "nearest_reference_reaction": "FC(F)(F)c1ccc(Cl)cc1.Cc1ccc(N)cc1>>Cc1ccc(Nc2ccc(C(F)(F)F)cc2)cc1"
+    }
+  ]
+}

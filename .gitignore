@@ -1,0 +1,106 @@
+# ── 비밀 정보 ────────────────────────────────────────────────
+# API 키와 자격 증명은 절대 저장소에 넣지 않는다. 환경 변수로만 다룬다.
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+credentials.json
+secrets.*
+**/api_key*
+**/token*.json
+
+# ── 모델 가중치·학습 데이터·저장소 (용량이 크고 원본에서 받을 수 있다) ──
+# 실제 경로는 %LOCALAPPDATA%\organic_synthesis_kgy\ 아래라 저장소 밖이지만,
+# 작업 중 안으로 복사되는 일을 막는다.
+repos/
+models/
+checkpoints/
+*.onnx
+*.hdf5
+*.pkl
+*.pkl.gz
+*.pickle
+*.bin
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+*.xlsx
+data/az/
+data/uspto/
+
+# ── 실행 중 생기는 것 ────────────────────────────────────────
+logs/
+runs/
+*.log
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+
+# ── 운영체제·편집기 ──────────────────────────────────────────
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/
+
+# ── 교수님 예제 원본은 건드리지도 올리지도 않는다 ────────────
+ai_synthesis_final_project_example/
+
+# ── 외부 프로그램 실행 파일 (재배포 권한이 없다) ──────────────
+# EPI Suite 는 미국 EPA 저작물이라 저장소에 넣지 않는다. 설치 경로는
+# EPISUITE_DIR 환경 변수로 지정한다. Discovery Studio 와 MOPAC 도
+# 마찬가지로 각자 받아서 설치한다.
+*.exe
+*.dll
+*.msi
+*.bat
+*.cmd
+episuite/
+EPISUITE*/
+epi_suite/
+**/epiwin*
+**/EPIWIN*
+discovery_studio/
+BIOVIA/
+
+# ── Python 가상환경 ──────────────────────────────────────────
+venv/
+.venv/
+env/
+ENV/
+.conda/
+envs/
+*.egg-info/
+.tox/
+
+# ── 임시 파일 ────────────────────────────────────────────────
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+.cache/
+tmp/
+temp/
+scratchpad/
+
+# ── 실행 로그: 원본 전체는 빼고, 선별한 제출용만 넣는다 ───────
+# logs/ 는 위에서 이미 제외했다. 재현성 검증 근거로 고른 로그는
+# results/reproducibility_validation/*/submission_logs/ 에 사본으로
+# 두었고, 그 사본은 올린다. 아래 한 줄이 그것을 지켜 준다.
+!results/reproducibility_validation/*/submission_logs/
+!results/reproducibility_validation/*/submission_logs/**
+
+# ── 제출물은 무슨 일이 있어도 빼지 않는다 ────────────────────
+!report/*.md
+!report/*.docx
+!report/*.pdf
+!results/reproducibility_validation/**/report/*.md
+!results/reproducibility_validation/**/report/*.docx
+!results/reproducibility_validation/**/report/*.pdf
+!**/figures/*.png
+!**/figures/*.svg

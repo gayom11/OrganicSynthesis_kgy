@@ -1,0 +1,106 @@
+{
+ "phase": 9,
+ "verdict": "CONDITIONAL GO",
+ "verdict_reasons": [
+  "Discovery Studio 를 실제로 실행해 핵심 분자 3종의 구조를 읽고 MOPAC 원본과 모두 일치함을 확인했다.",
+  "반응 자리 4건의 거리와 표면적을 Discovery Studio 가 계산한 값으로 확보했다.",
+  "보고서용 3D 화면 이미지는 클라이언트 화면이 그려져 있어야 저장되므로 사용자 조작 항목으로 남겼다."
+ ],
+ "technical_implementation": "GO",
+ "report_image_goal": "CONDITIONAL GO",
+ "software": {
+  "program": "BIOVIA Discovery Studio Visualizer",
+  "version_source": {
+   "DisplayName": "BIOVIA Discovery Studio 2025 Client",
+   "DisplayVersion": "25.1.0",
+   "Publisher": "Dassault Systemes"
+  },
+  "buildinfo": "518165 20241010 2048",
+  "interface": "DiscoveryScript (Perl)"
+ },
+ "scope": {
+  "molecules": [
+   "M01",
+   "M02",
+   "M03"
+  ],
+  "reactions": [
+   "X004",
+   "X009",
+   "X019"
+  ],
+  "structure_source": "Phase 7 MOPAC PM7 최적화 구조 (재계산하지 않았다)",
+  "conformer_note": "Phase 7 이 고른 대표 입체구조 하나만 다뤘다."
+ },
+ "structure_validation": {
+  "passed": 3,
+  "total": 3,
+  "checks": [
+   "atom_count",
+   "element_composition",
+   "atom_id_equals_file_order",
+   "element_order",
+   "coordinates",
+   "bond_count",
+   "connectivity",
+   "bond_orders_nonaromatic"
+  ],
+  "coordinates_identical": true,
+  "aromaticity_finding": "Discovery Studio 는 SDF 의 Kekule 표기를 유지했고 결합을 방향족으로 다시 인식하지 않았다."
+ },
+ "accessibility": {
+  "sites_measured": 4,
+  "value_provenance": {
+   "discovery_studio_computed": [
+    "molecule_surface_area_dsv_a2",
+    "surface_volume_dsv_a3",
+    "nearest_nonbonded_heavy_a",
+    "vdw_radius_dsv_a",
+    "hybridization_dsv",
+    "bond_count_dsv",
+    "element_dsv"
+   ],
+   "derived_by_arithmetic": [
+    "heavy_atoms_within_*",
+    "nonbonded_heavy_within_*",
+    "bonded_neighbor_elements"
+   ],
+   "from_phase7_mopac": [
+    "charge_e_phase7",
+    "homo_contribution_pct_phase7",
+    "lumo_contribution_pct_phase7"
+   ]
+  },
+  "derived_note": "Discovery Studio 가 계산한 거리에서 산술로 센 값이다. Discovery Studio 가 직접 출력한 항목이 아니다."
+ },
+ "figures": {
+  "generated": [
+   "P9-F1",
+   "P9-F2"
+  ],
+  "not_generated": [
+   "P9-F3"
+  ]
+ },
+ "user_action_required": true,
+ "preserved": {
+  "phase7_verdict_unchanged": "GO",
+  "note": "Phase 1~8 의 결과를 바꾸지 않았다. 경로 순위와 수율 판정, 문헌 등급에 어떤 점수도 더하지 않았다."
+ },
+ "interpretation_limits": [
+  "표면적과 거리는 선택한 대표 입체구조 하나에서 계산한 값이다. 분자가 실제로 가질 수 있는 모든 구조를 대표하지 않는다.",
+  "표면 노출이 크다고 해서 반응이 일어난다는 근거가 되지 않는다.",
+  "접근성이 좋다고 해서 수율이 높다는 근거가 되지 않는다.",
+  "원자 사이 거리가 짧다고 해서 활성화 에너지가 낮다는 근거가 되지 않는다.",
+  "촉매가 실제로 어느 방향에서 접근하는지는 확인하지 않았다.",
+  "입체 환경은 정성적 비교이며, 반응 메커니즘을 증명하지 않는다.",
+  "Discovery Studio 가 만든 표면의 이름은 프로그램이 붙인 것을 그대로 옮겼다. 용매 접근 가능 표면(SAS)과 같다고 단정하지 않는다.",
+  "전자적 성질(전하, HOMO/LUMO)과 입체적 성질(거리, 표면)은 서로 다른 종류의 값이다."
+ ],
+ "structures_kept": [
+  "M01.sdf",
+  "M02.sdf",
+  "M03.sdf"
+ ],
+ "evidence_count": 8
+}

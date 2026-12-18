@@ -1,0 +1,35 @@
+{
+ "status": "pending_user_action",
+ "why": "Discovery Studio 의 SaveImage 는 클라이언트 화면이 실제로 그려져 있어야 파일을 만든다. 백그라운드 세션에서는 창을 앞으로 가져올 수 없어 이 조건을 만들지 못했다.",
+ "evidence_of_attempt": {
+  "script_ran_in_client": true,
+  "proof": "ds_render.pl 이 클라이언트 안에서 실행되어 대상 분자(M03), 원자 수(43), 반응 자리(6,7,12,13,14)를 정확히 기록했다.",
+  "one_image_succeeded_earlier": "사용자가 창을 띄워 둔 상태에서는 SaveImage(path,'png') 가 실제로 파일을 만들었다 (45,875 bytes).",
+  "blocked_calls": [
+   "SetForegroundWindow -> False",
+   "SendInput -> 0"
+  ]
+ },
+ "user_steps": [
+  "Discovery Studio Visualizer 창을 클릭해 앞으로 가져온다.",
+  "아래 명령을 실행한다 (작업 폴더와 스크립트는 이미 준비돼 있다).",
+  "실행 중에는 Discovery Studio 창을 계속 앞에 둔다.",
+  "끝나면 out 폴더의 PNG 를 results 폴더로 옮긴다."
+ ],
+ "prepared_files": {
+  "work_dir": "C:\\Users\\KKY\\AppData\\Local\\organic_synthesis_kgy\\ds_work",
+  "render_script": "C:\\Users\\KKY\\AppData\\Local\\organic_synthesis_kgy\\ds_work\\ds_render.pl",
+  "job_file": "C:\\Users\\KKY\\AppData\\Local\\organic_synthesis_kgy\\ds_work\\ds_render_job.json",
+  "input_structures": "C:\\Users\\KKY\\AppData\\Local\\organic_synthesis_kgy\\ds_work\\in",
+  "output_dir": "C:\\Users\\KKY\\AppData\\Local\\organic_synthesis_kgy\\ds_work\\out"
+ },
+ "command": "python skill/synthesis-report/scripts/run_ds_render.py --pid <DS 프로세스 ID> --work-dir \"C:\\Users\\KKY\\AppData\\Local\\organic_synthesis_kgy\\ds_work\" --ps-open \"<ds_open.ps1 경로>\" --ps-clear \"<ds_clear_modals.ps1 경로>\"",
+ "manual_alternative": [
+  "Discovery Studio Visualizer 에서 File > Open 으로 structures/M03.sdf 를 연다.",
+  "분자를 선택하고 View > Display Style 에서 Ball and Stick 을 고른다.",
+  "File > Save As 에서 파일 형식을 PNG 로 하여 저장한다.",
+  "M01, M02, M04, M05, M06, M07 에 대해 같은 절차를 반복한다."
+ ],
+ "blocks_phase10": false,
+ "note": "이 항목이 비어 있어도 Phase 10 통합은 진행할 수 있다. 실제 계산 결과는 모두 확보했다."
+}

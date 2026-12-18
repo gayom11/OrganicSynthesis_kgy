@@ -1,0 +1,51 @@
+{
+  "generated_at": "2026-12-15T12:31:10+00:00",
+  "dataset": {
+    "name": "ORD preprocessed (ReactionT5v2 학습용)",
+    "source_url": "https://drive.google.com/file/d/1JozA2OlByfZ-ILt5H5YrTjLJvSvD8xdL/view",
+    "source_note": "ReactionT5v2 저장소 README 의 Dataset 절이 가리키는 파일이다.",
+    "file_prefix": "all_ord_reaction_uniq_with_attr20240506_v3",
+    "columns": [
+      "id",
+      "CATALYST",
+      "REACTANT",
+      "REAGENT",
+      "SOLVENT",
+      "INTERNAL_STANDARD",
+      "NoData",
+      "PRODUCT",
+      "YIELD",
+      "TEMP"
+    ]
+  },
+  "archive": {
+    "file": "ORD.zip",
+    "bytes": 233136954,
+    "sha256": "05a999637c9e4a94673a6f8914e1b682cb7d90434fbc9678d296aa9285159c8b",
+    "local_dir": "C:/Users/KKY/AppData/Local/organic_synthesis_kgy/datasets/reactiont5_ord"
+  },
+  "splits": {
+    "train": {
+      "rows": 1819521,
+      "rows_with_yield": 548502,
+      "yield_fraction": 0.301454,
+      "unparsable_rows": 18324
+    },
+    "valid": {
+      "rows": 227439,
+      "rows_with_yield": 68492,
+      "yield_fraction": 0.301144,
+      "unparsable_rows": 2222
+    },
+    "test": {
+      "rows": 227439,
+      "rows_with_yield": 68544,
+      "yield_fraction": 0.301373,
+      "unparsable_rows": 2175
+    }
+  },
+  "total_rows": 2274399,
+  "total_rows_with_yield": 685538,
+  "split_used_for_evaluation": "test",
+  "independence_statement": "저자 학습 명령이 train 으로 학습하고 valid 로 검증하며 test 는 따로 둔다. 다만 배포된 체크포인트가 실제로 test 를 제외했는지는 모델 카드와 README 에 적혀 있지 않다. 따라서 \"확인되지 않음\"으로 표기한다."
+}

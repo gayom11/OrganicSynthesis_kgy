@@ -1,0 +1,26 @@
+$ <PYTHON_ENV:core>\python.exe <PROJECT_ROOT>\skill\synthesis-report\scripts\verify_route.py --dir <HOME>\AppData\Local\Temp\claude\s\663405288581\scratchpad\repro\acetaminophen
+
+--- stdout ---
+목표: CC(=O)Nc1ccc(O)cc1
+
+1단계 U2  정책확률 0.001500000013038516  템플릿라벨 '0.0 Unrecognized'
+   O=NOCc1ccccc1>>O=NO
+   반응물: O=NOCc1ccccc1 (C7H7NO2)
+   생성물: O=NO (HNO2)
+   생기는 결합: 없음
+   끊기는 결합: {'C-O-1.0': 1, 'C-C-1.0': 1, 'C-C-1.5': 6}
+   원자 보존: True
+
+2단계 U1  정책확률 0.0006000000284984708  템플릿라벨 '0.0 Unrecognized'
+   O=NO.CC(=O)Nc1ccc(N)cc1>>CC(=O)Nc1ccc(O)cc1
+   반응물: O=NO (HNO2), CC(=O)Nc1ccc(N)cc1 (C8H10N2O)
+   생성물: CC(=O)Nc1ccc(O)cc1 (C8H9NO2)
+   생기는 결합: {'C-O-1.0': 1}
+   끊기는 결합: {'N-O-2.0': 1, 'N-O-1.0': 1, 'C-N-1.0': 1}
+   원자 보존: True
+   앞 단계 생성물과 연결: ['O=NO']
+
+최종 생성물이 목표와 일치: True
+검증 통과: True
+
+--- stderr ---

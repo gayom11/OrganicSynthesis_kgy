@@ -1,0 +1,1011 @@
+{
+  "generated_at": "2026-12-17T11:32:57Z",
+  "route_count": 50,
+  "routes_with_full_coverage": 50,
+  "routes_with_partial_coverage": 0,
+  "mean_condition_coverage": 1.0,
+  "coverage_definition": "조건 후보를 확보한 단계 수 / 경로의 전체 단계 수.",
+  "coverage_warning": "모든 단계에 조건이 예측되었다는 사실은 합성경로 전체의 실행 가능성을 입증하지 않는다. 각 단계의 조건은 문헌으로 확인되지 않은 모델 예측값이며, 단계 사이의 호환성이나 정제·분리 문제는 검토하지 않았다.",
+  "score_aggregation_policy": "조건 점수를 곱하거나 평균하여 경로 단위 성공 확률을 만들지 않았다.",
+  "phase2_rank_policy": "Phase 2 순위는 그대로 두었다. 조건 커버리지는 보조 정보일 뿐이며 대표 경로 선정 기준을 바꾸지 않았다.",
+  "coverage_by_step_count": {
+    "1": {
+      "route_count": 18,
+      "mean_coverage": 1.0,
+      "routes_with_full_coverage": 18
+    },
+    "2": {
+      "route_count": 12,
+      "mean_coverage": 1.0,
+      "routes_with_full_coverage": 12
+    },
+    "3": {
+      "route_count": 7,
+      "mean_coverage": 1.0,
+      "routes_with_full_coverage": 7
+    },
+    "4": {
+      "route_count": 7,
+      "mean_coverage": 1.0,
+      "routes_with_full_coverage": 7
+    },
+    "5": {
+      "route_count": 6,
+      "mean_coverage": 1.0,
+      "routes_with_full_coverage": 6
+    }
+  },
+  "routes": [
+    {
+      "route_id": "R001",
+      "step_count": 1,
+      "unique_reaction_ids": [
+        "X001"
+      ],
+      "steps_with_conditions": 1,
+      "steps_inference_failed": 0,
+      "steps_without_conditions": 0,
+      "steps_requiring_review": 1,
+      "all_steps_have_condition_candidates": true,
+      "condition_coverage": 1.0,
+      "condition_coverage_numerator": 1,
+      "condition_coverage_denominator": 1,
+      "phase2_rank": 4,
+      "in_pareto_front": false,
+      "route_role": null
+    },
+    {
+      "route_id": "R002",
+      "step_count": 1,
+      "unique_reaction_ids": [
+        "X002"
+      ],
+      "steps_with_conditions": 1,
+      "steps_inference_failed": 0,
+      "steps_without_conditions": 0,
+      "steps_requiring_review": 1,
+      "all_steps_have_condition_candidates": true,
+      "condition_coverage": 1.0,
+      "condition_coverage_numerator": 1,
+      "condition_coverage_denominator": 1,
+      "phase2_rank": 6,
+      "in_pareto_front": false,
+      "route_role": null
+    },
+    {
+      "route_id": "R003",
+      "step_count": 1,
+      "unique_reaction_ids": [
+        "X003"
+      ],
+      "steps_with_conditions": 1,
+      "steps_inference_failed": 0,
+      "steps_without_conditions": 0,
+      "steps_requiring_review": 1,
+      "all_steps_have_condition_candidates": true,
+      "condition_coverage": 1.0,
+      "condition_coverage_numerator": 1,
+      "condition_coverage_denominator": 1,
+      "phase2_rank": 13,
+      "in_pareto_front": true,
+      "route_role": "alternative"
+    },
+    {
+      "route_id": "R004",
+      "step_count": 1,
+      "unique_reaction_ids": [
+        "X004"
+      ],
+      "steps_with_conditions": 1,
+      "steps_inference_failed": 0,
+      "steps_without_conditions": 0,
+      "steps_requiring_review": 1,
+      "all_steps_have_condition_candidates": true,
+      "condition_coverage": 1.0,
+      "condition_coverage_numerator": 1,
+      "condition_coverage_denominator": 1,
+      "phase2_rank": 3,
+      "in_pareto_front": false,
+      "route_role": null
+    },
+    {
+      "route_id": "R005",
+      "step_count": 1,
+      "unique_reaction_ids": [
+        "X005"
+      ],
+      "steps_with_conditions": 1,
+      "steps_inference_failed": 0,
+      "steps_without_conditions": 0,
+      "steps_requiring_review": 1,
+      "all_steps_have_condition_candidates": true,
+      "condition_coverage": 1.0,
+      "condition_coverage_numerator": 1,
+      "condition_coverage_denominator": 1,
+      "phase2_rank": 16,
+      "in_pareto_front": false,
+      "route_role": null
+    },
+    {
+      "route_id": "R006",
+      "step_count": 1,
+      "unique_reaction_ids": [
+        "X006"
+      ],
+      "steps_with_conditions": 1,
+      "steps_inference_failed": 0,
+      "steps_without_conditions": 0,
+      "steps_requiring_review": 1,
+      "all_steps_have_condition_candidates": true,
+      "condition_coverage": 1.0,
+      "condition_coverage_numerator": 1,
+      "condition_coverage_denominator": 1,
+      "phase2_rank": 26,
+      "in_pareto_front": false,
+      "route_role": null
+    },
+    {
+      "route_id": "R007",
+      "step_count": 1,
+      "unique_reaction_ids": [
+        "X007"
+      ],
+      "steps_with_conditions": 1,
+      "steps_inference_failed": 0,
+      "steps_without_conditions": 0,
+      "steps_requiring_review": 1,
+      "all_steps_have_condition_candidates": true,
+      "condition_coverage": 1.0,
+      "condition_coverage_numerator": 1,
+      "condition_coverage_denominator": 1,
+      "phase2_rank": 17,
+      "in_pareto_front": false,
+      "route_role": null
+    },
+    {
+      "route_id": "R008",
+      "step_count": 1,
+      "unique_reaction_ids": [
+        "X008"
+      ],
+      "steps_with_conditions": 1,
+      "steps_inference_failed": 0,
+      "steps_without_conditions": 0,
+      "steps_requiring_review": 1,
+      "all_steps_have_condition_candidates": true,
+      "condition_coverage": 1.0,
+      "condition_coverage_numerator": 1,
+      "condition_coverage_denominator": 1,
+      "phase2_rank": 8,
+      "in_pareto_front": false,
+      "route_role": null
+    },
+    {
+      "route_id": "R009",
+      "step_count": 1,
+      "unique_reaction_ids": [
+        "X009"
+      ],
+      "steps_with_conditions": 1,
+      "steps_inference_failed": 0,
+      "steps_without_conditions": 0,
+      "steps_requiring_review": 1,
+      "all_steps_have_condition_candidates": true,
+      "condition_coverage": 1.0,
+      "condition_coverage_numerator": 1,
+      "condition_coverage_denominator": 1,
+      "phase2_rank": 1,
+      "in_pareto_front": true,
+      "route_role": "primary"
+    },
+    {
+      "route_id": "R010",
+      "step_count": 1,
+      "unique_reaction_ids": [
+        "X010"
+      ],
+      "steps_with_conditions": 1,
+      "steps_inference_failed": 0,
+      "steps_without_conditions": 0,
+      "steps_requiring_review": 1,
+      "all_steps_have_condition_candidates": true,
+      "condition_coverage": 1.0,
+      "condition_coverage_numerator": 1,
+      "condition_coverage_denominator": 1,
+      "phase2_rank": 20,
+      "in_pareto_front": false,
+      "route_role": null
+    },
+    {
+      "route_id": "R011",
+      "step_count": 1,
+      "unique_reaction_ids": [
+        "X011"
+      ],
+      "steps_with_conditions": 1,
+      "steps_inference_failed": 0,
+      "steps_without_conditions": 0,
+      "steps_requiring_review": 1,
+      "all_steps_have_condition_candidates": true,
+      "condition_coverage": 1.0,
+      "condition_coverage_numerator": 1,
+      "condition_coverage_denominator": 1,
+      "phase2_rank": 2,
+      "in_pareto_front": false,
+      "route_role": null
+    },
+    {
+      "route_id": "R012",
+      "step_count": 1,
+      "unique_reaction_ids": [
+        "X012"
+      ],
+      "steps_with_conditions": 1,
+      "steps_inference_failed": 0,
+      "steps_without_conditions": 0,
+      "steps_requiring_review": 0,
+      "all_steps_have_condition_candidates": true,
+      "condition_coverage": 1.0,
+      "condition_coverage_numerator": 1,
+      "condition_coverage_denominator": 1,
+      "phase2_rank": 9,
+      "in_pareto_front": false,
+      "route_role": null
+    },
+    {
+      "route_id": "R013",
+      "step_count": 1,
+      "unique_reaction_ids": [
+        "X013"
+      ],
+      "steps_with_conditions": 1,
+      "steps_inference_failed": 0,
+      "steps_without_conditions": 0,
+      "steps_requiring_review": 1,
+      "all_steps_have_condition_candidates": true,
+      "condition_coverage": 1.0,
+      "condition_coverage_numerator": 1,
+      "condition_coverage_denominator": 1,
+      "phase2_rank": 18,
+      "in_pareto_front": false,
+      "route_role": null
+    },
+    {
+      "route_id": "R014",
+      "step_count": 1,
+      "unique_reaction_ids": [
+        "X014"
+      ],
+      "steps_with_conditions": 1,
+      "steps_inference_failed": 0,
+      "steps_without_conditions": 0,
+      "steps_requiring_review": 1,
+      "all_steps_have_condition_candidates": true,
+      "condition_coverage": 1.0,
+      "condition_coverage_numerator": 1,
+      "condition_coverage_denominator": 1,
+      "phase2_rank": 5,
+      "in_pareto_front": false,
+      "route_role": null
+    },
+    {
+      "route_id": "R015",
+      "step_count": 1,
+      "unique_reaction_ids": [
+        "X015"
+      ],
+      "steps_with_conditions": 1,
+      "steps_inference_failed": 0,
+      "steps_without_conditions": 0,
+      "steps_requiring_review": 1,
+      "all_steps_have_condition_candidates": true,
+      "condition_coverage": 1.0,
+      "condition_coverage_numerator": 1,
+      "condition_coverage_denominator": 1,
+      "phase2_rank": 7,
+      "in_pareto_front": false,
+      "route_role": null
+    },
+    {
+      "route_id": "R016",
+      "step_count": 1,
+      "unique_reaction_ids": [
+        "X016"
+      ],
+      "steps_with_conditions": 1,
+      "steps_inference_failed": 0,
+      "steps_without_conditions": 0,
+      "steps_requiring_review": 1,
+      "all_steps_have_condition_candidates": true,
+      "condition_coverage": 1.0,
+      "condition_coverage_numerator": 1,
+      "condition_coverage_denominator": 1,
+      "phase2_rank": 12,
+      "in_pareto_front": false,
+      "route_role": null
+    },
+    {
+      "route_id": "R017",
+      "step_count": 1,
+      "unique_reaction_ids": [
+        "X017"
+      ],
+      "steps_with_conditions": 1,
+      "steps_inference_failed": 0,
+      "steps_without_conditions": 0,
+      "steps_requiring_review": 1,
+      "all_steps_have_condition_candidates": true,
+      "condition_coverage": 1.0,
+      "condition_coverage_numerator": 1,
+      "condition_coverage_denominator": 1,
+      "phase2_rank": 21,
+      "in_pareto_front": false,
+      "route_role": null
+    },
+    {
+      "route_id": "R018",
+      "step_count": 1,
+      "unique_reaction_ids": [
+        "X018"
+      ],
+      "steps_with_conditions": 1,
+      "steps_inference_failed": 0,
+      "steps_without_conditions": 0,
+      "steps_requiring_review": 1,
+      "all_steps_have_condition_candidates": true,
+      "condition_coverage": 1.0,
+      "condition_coverage_numerator": 1,
+      "condition_coverage_denominator": 1,
+      "phase2_rank": 15,
+      "in_pareto_front": false,
+      "route_role": null
+    },
+    {
+      "route_id": "R019",
+      "step_count": 2,
+      "unique_reaction_ids": [
+        "X019",
+        "X020"
+      ],
+      "steps_with_conditions": 2,
+      "steps_inference_failed": 0,
+      "steps_without_conditions": 0,
+      "steps_requiring_review": 2,
+      "all_steps_have_condition_candidates": true,
+      "condition_coverage": 1.0,
+      "condition_coverage_numerator": 2,
+      "condition_coverage_denominator": 2,
+      "phase2_rank": 11,
+      "in_pareto_front": false,
+      "route_role": "research"
+    },
+    {
+      "route_id": "R020",
+      "step_count": 2,
+      "unique_reaction_ids": [
+        "X019",
+        "X021"
+      ],
+      "steps_with_conditions": 2,
+      "steps_inference_failed": 0,
+      "steps_without_conditions": 0,
+      "steps_requiring_review": 2,
+      "all_steps_have_condition_candidates": true,
+      "condition_coverage": 1.0,
+      "condition_coverage_numerator": 2,
+      "condition_coverage_denominator": 2,
+      "phase2_rank": 10,
+      "in_pareto_front": false,
+      "route_role": null
+    },
+    {
+      "route_id": "R021",
+      "step_count": 2,
+      "unique_reaction_ids": [
+        "X019",
+        "X022"
+      ],
+      "steps_with_conditions": 2,
+      "steps_inference_failed": 0,
+      "steps_without_conditions": 0,
+      "steps_requiring_review": 2,
+      "all_steps_have_condition_candidates": true,
+      "condition_coverage": 1.0,
+      "condition_coverage_numerator": 2,
+      "condition_coverage_denominator": 2,
+      "phase2_rank": 14,
+      "in_pareto_front": false,
+      "route_role": null
+    },
+    {
+      "route_id": "R022",
+      "step_count": 2,
+      "unique_reaction_ids": [
+        "X019",
+        "X023"
+      ],
+      "steps_with_conditions": 2,
+      "steps_inference_failed": 0,
+      "steps_without_conditions": 0,
+      "steps_requiring_review": 2,
+      "all_steps_have_condition_candidates": true,
+      "condition_coverage": 1.0,
+      "condition_coverage_numerator": 2,
+      "condition_coverage_denominator": 2,
+      "phase2_rank": 28,
+      "in_pareto_front": false,
+      "route_role": null
+    },
+    {
+      "route_id": "R023",
+      "step_count": 2,
+      "unique_reaction_ids": [
+        "X024",
+        "X025"
+      ],
+      "steps_with_conditions": 2,
+      "steps_inference_failed": 0,
+      "steps_without_conditions": 0,
+      "steps_requiring_review": 1,
+      "all_steps_have_condition_candidates": true,
+      "condition_coverage": 1.0,
+      "condition_coverage_numerator": 2,
+      "condition_coverage_denominator": 2,
+      "phase2_rank": 27,
+      "in_pareto_front": false,
+      "route_role": null
+    },
+    {
+      "route_id": "R024",
+      "step_count": 2,
+      "unique_reaction_ids": [
+        "X026",
+        "X027"
+      ],
+      "steps_with_conditions": 2,
+      "steps_inference_failed": 0,
+      "steps_without_conditions": 0,
+      "steps_requiring_review": 2,
+      "all_steps_have_condition_candidates": true,
+      "condition_coverage": 1.0,
+      "condition_coverage_numerator": 2,
+      "condition_coverage_denominator": 2,
+      "phase2_rank": 23,
+      "in_pareto_front": false,
+      "route_role": null
+    },
+    {
+      "route_id": "R025",
+      "step_count": 2,
+      "unique_reaction_ids": [
+        "X026",
+        "X028"
+      ],
+      "steps_with_conditions": 2,
+      "steps_inference_failed": 0,
+      "steps_without_conditions": 0,
+      "steps_requiring_review": 2,
+      "all_steps_have_condition_candidates": true,
+      "condition_coverage": 1.0,
+      "condition_coverage_numerator": 2,
+      "condition_coverage_denominator": 2,
+      "phase2_rank": 22,
+      "in_pareto_front": false,
+      "route_role": null
+    },
+    {
+      "route_id": "R026",
+      "step_count": 2,
+      "unique_reaction_ids": [
+        "X026",
+        "X029"
+      ],
+      "steps_with_conditions": 2,
+      "steps_inference_failed": 0,
+      "steps_without_conditions": 0,
+      "steps_requiring_review": 2,
+      "all_steps_have_condition_candidates": true,
+      "condition_coverage": 1.0,
+      "condition_coverage_numerator": 2,
+      "condition_coverage_denominator": 2,
+      "phase2_rank": 24,
+      "in_pareto_front": false,
+      "route_role": null
+    },
+    {
+      "route_id": "R027",
+      "step_count": 3,
+      "unique_reaction_ids": [
+        "X030",
+        "X031",
+        "X032"
+      ],
+      "steps_with_conditions": 3,
+      "steps_inference_failed": 0,
+      "steps_without_conditions": 0,
+      "steps_requiring_review": 3,
+      "all_steps_have_condition_candidates": true,
+      "condition_coverage": 1.0,
+      "condition_coverage_numerator": 3,
+      "condition_coverage_denominator": 3,
+      "phase2_rank": 25,
+      "in_pareto_front": false,
+      "route_role": null
+    },
+    {
+      "route_id": "R028",
+      "step_count": 3,
+      "unique_reaction_ids": [
+        "X030",
+        "X033",
+        "X032"
+      ],
+      "steps_with_conditions": 3,
+      "steps_inference_failed": 0,
+      "steps_without_conditions": 0,
+      "steps_requiring_review": 3,
+      "all_steps_have_condition_candidates": true,
+      "condition_coverage": 1.0,
+      "condition_coverage_numerator": 3,
+      "condition_coverage_denominator": 3,
+      "phase2_rank": 29,
+      "in_pareto_front": false,
+      "route_role": null
+    },
+    {
+      "route_id": "R029",
+      "step_count": 3,
+      "unique_reaction_ids": [
+        "X030",
+        "X034",
+        "X032"
+      ],
+      "steps_with_conditions": 3,
+      "steps_inference_failed": 0,
+      "steps_without_conditions": 0,
+      "steps_requiring_review": 2,
+      "all_steps_have_condition_candidates": true,
+      "condition_coverage": 1.0,
+      "condition_coverage_numerator": 3,
+      "condition_coverage_denominator": 3,
+      "phase2_rank": 29,
+      "in_pareto_front": false,
+      "route_role": null
+    },
+    {
+      "route_id": "R030",
+      "step_count": 3,
+      "unique_reaction_ids": [
+        "X026",
+        "X035",
+        "X036"
+      ],
+      "steps_with_conditions": 3,
+      "steps_inference_failed": 0,
+      "steps_without_conditions": 0,
+      "steps_requiring_review": 3,
+      "all_steps_have_condition_candidates": true,
+      "condition_coverage": 1.0,
+      "condition_coverage_numerator": 3,
+      "condition_coverage_denominator": 3,
+      "phase2_rank": 19,
+      "in_pareto_front": false,
+      "route_role": null
+    },
+    {
+      "route_id": "R031",
+      "step_count": 4,
+      "unique_reaction_ids": [
+        "X030",
+        "X037",
+        "X038",
+        "X032"
+      ],
+      "steps_with_conditions": 4,
+      "steps_inference_failed": 0,
+      "steps_without_conditions": 0,
+      "steps_requiring_review": 3,
+      "all_steps_have_condition_candidates": true,
+      "condition_coverage": 1.0,
+      "condition_coverage_numerator": 4,
+      "condition_coverage_denominator": 4,
+      "phase2_rank": 33,
+      "in_pareto_front": false,
+      "route_role": null
+    },
+    {
+      "route_id": "R032",
+      "step_count": 4,
+      "unique_reaction_ids": [
+        "X030",
+        "X039",
+        "X038",
+        "X032"
+      ],
+      "steps_with_conditions": 4,
+      "steps_inference_failed": 0,
+      "steps_without_conditions": 0,
+      "steps_requiring_review": 3,
+      "all_steps_have_condition_candidates": true,
+      "condition_coverage": 1.0,
+      "condition_coverage_numerator": 4,
+      "condition_coverage_denominator": 4,
+      "phase2_rank": 31,
+      "in_pareto_front": false,
+      "route_role": null
+    },
+    {
+      "route_id": "R033",
+      "step_count": 4,
+      "unique_reaction_ids": [
+        "X030",
+        "X040",
+        "X038",
+        "X032"
+      ],
+      "steps_with_conditions": 4,
+      "steps_inference_failed": 0,
+      "steps_without_conditions": 0,
+      "steps_requiring_review": 3,
+      "all_steps_have_condition_candidates": true,
+      "condition_coverage": 1.0,
+      "condition_coverage_numerator": 4,
+      "condition_coverage_denominator": 4,
+      "phase2_rank": 31,
+      "in_pareto_front": false,
+      "route_role": null
+    },
+    {
+      "route_id": "R034",
+      "step_count": 4,
+      "unique_reaction_ids": [
+        "X026",
+        "X041",
+        "X042",
+        "X043"
+      ],
+      "steps_with_conditions": 4,
+      "steps_inference_failed": 0,
+      "steps_without_conditions": 0,
+      "steps_requiring_review": 4,
+      "all_steps_have_condition_candidates": true,
+      "condition_coverage": 1.0,
+      "condition_coverage_numerator": 4,
+      "condition_coverage_denominator": 4,
+      "phase2_rank": 35,
+      "in_pareto_front": false,
+      "route_role": null
+    },
+    {
+      "route_id": "R035",
+      "step_count": 4,
+      "unique_reaction_ids": [
+        "X026",
+        "X044",
+        "X045",
+        "X046"
+      ],
+      "steps_with_conditions": 4,
+      "steps_inference_failed": 0,
+      "steps_without_conditions": 0,
+      "steps_requiring_review": 4,
+      "all_steps_have_condition_candidates": true,
+      "condition_coverage": 1.0,
+      "condition_coverage_numerator": 4,
+      "condition_coverage_denominator": 4,
+      "phase2_rank": 34,
+      "in_pareto_front": false,
+      "route_role": null
+    },
+    {
+      "route_id": "R036",
+      "step_count": 5,
+      "unique_reaction_ids": [
+        "X019",
+        "X047",
+        "X048",
+        "X049",
+        "X050"
+      ],
+      "steps_with_conditions": 5,
+      "steps_inference_failed": 0,
+      "steps_without_conditions": 0,
+      "steps_requiring_review": 4,
+      "all_steps_have_condition_candidates": true,
+      "condition_coverage": 1.0,
+      "condition_coverage_numerator": 5,
+      "condition_coverage_denominator": 5,
+      "phase2_rank": 40,
+      "in_pareto_front": false,
+      "route_role": null
+    },
+    {
+      "route_id": "R037",
+      "step_count": 5,
+      "unique_reaction_ids": [
+        "X026",
+        "X051",
+        "X052",
+        "X053",
+        "X054"
+      ],
+      "steps_with_conditions": 5,
+      "steps_inference_failed": 0,
+      "steps_without_conditions": 0,
+      "steps_requiring_review": 5,
+      "all_steps_have_condition_candidates": true,
+      "condition_coverage": 1.0,
+      "condition_coverage_numerator": 5,
+      "condition_coverage_denominator": 5,
+      "phase2_rank": 37,
+      "in_pareto_front": false,
+      "route_role": null
+    },
+    {
+      "route_id": "R038",
+      "step_count": 5,
+      "unique_reaction_ids": [
+        "X026",
+        "X055",
+        "X056",
+        "X057",
+        "X058"
+      ],
+      "steps_with_conditions": 5,
+      "steps_inference_failed": 0,
+      "steps_without_conditions": 0,
+      "steps_requiring_review": 5,
+      "all_steps_have_condition_candidates": true,
+      "condition_coverage": 1.0,
+      "condition_coverage_numerator": 5,
+      "condition_coverage_denominator": 5,
+      "phase2_rank": 36,
+      "in_pareto_front": false,
+      "route_role": null
+    },
+    {
+      "route_id": "R039",
+      "step_count": 5,
+      "unique_reaction_ids": [
+        "X026",
+        "X059",
+        "X060",
+        "X061",
+        "X062"
+      ],
+      "steps_with_conditions": 5,
+      "steps_inference_failed": 0,
+      "steps_without_conditions": 0,
+      "steps_requiring_review": 5,
+      "all_steps_have_condition_candidates": true,
+      "condition_coverage": 1.0,
+      "condition_coverage_numerator": 5,
+      "condition_coverage_denominator": 5,
+      "phase2_rank": 38,
+      "in_pareto_front": false,
+      "route_role": null
+    },
+    {
+      "route_id": "R040",
+      "step_count": 3,
+      "unique_reaction_ids": [
+        "X063",
+        "X064",
+        "X065"
+      ],
+      "steps_with_conditions": 3,
+      "steps_inference_failed": 0,
+      "steps_without_conditions": 0,
+      "steps_requiring_review": 3,
+      "all_steps_have_condition_candidates": true,
+      "condition_coverage": 1.0,
+      "condition_coverage_numerator": 3,
+      "condition_coverage_denominator": 3,
+      "phase2_rank": 43,
+      "in_pareto_front": false,
+      "route_role": null
+    },
+    {
+      "route_id": "R041",
+      "step_count": 4,
+      "unique_reaction_ids": [
+        "X063",
+        "X066",
+        "X067",
+        "X068"
+      ],
+      "steps_with_conditions": 4,
+      "steps_inference_failed": 0,
+      "steps_without_conditions": 0,
+      "steps_requiring_review": 3,
+      "all_steps_have_condition_candidates": true,
+      "condition_coverage": 1.0,
+      "condition_coverage_numerator": 4,
+      "condition_coverage_denominator": 4,
+      "phase2_rank": 48,
+      "in_pareto_front": false,
+      "route_role": null
+    },
+    {
+      "route_id": "R042",
+      "step_count": 4,
+      "unique_reaction_ids": [
+        "X063",
+        "X069",
+        "X067",
+        "X068"
+      ],
+      "steps_with_conditions": 4,
+      "steps_inference_failed": 0,
+      "steps_without_conditions": 0,
+      "steps_requiring_review": 3,
+      "all_steps_have_condition_candidates": true,
+      "condition_coverage": 1.0,
+      "condition_coverage_numerator": 4,
+      "condition_coverage_denominator": 4,
+      "phase2_rank": 47,
+      "in_pareto_front": false,
+      "route_role": null
+    },
+    {
+      "route_id": "R043",
+      "step_count": 5,
+      "unique_reaction_ids": [
+        "X063",
+        "X066",
+        "X067",
+        "X068",
+        "X070"
+      ],
+      "steps_with_conditions": 5,
+      "steps_inference_failed": 0,
+      "steps_without_conditions": 0,
+      "steps_requiring_review": 3,
+      "all_steps_have_condition_candidates": true,
+      "condition_coverage": 1.0,
+      "condition_coverage_numerator": 5,
+      "condition_coverage_denominator": 5,
+      "phase2_rank": 50,
+      "in_pareto_front": false,
+      "route_role": null
+    },
+    {
+      "route_id": "R044",
+      "step_count": 5,
+      "unique_reaction_ids": [
+        "X063",
+        "X069",
+        "X067",
+        "X068",
+        "X070"
+      ],
+      "steps_with_conditions": 5,
+      "steps_inference_failed": 0,
+      "steps_without_conditions": 0,
+      "steps_requiring_review": 3,
+      "all_steps_have_condition_candidates": true,
+      "condition_coverage": 1.0,
+      "condition_coverage_numerator": 5,
+      "condition_coverage_denominator": 5,
+      "phase2_rank": 49,
+      "in_pareto_front": false,
+      "route_role": null
+    },
+    {
+      "route_id": "R045",
+      "step_count": 2,
+      "unique_reaction_ids": [
+        "X063",
+        "X066"
+      ],
+      "steps_with_conditions": 2,
+      "steps_inference_failed": 0,
+      "steps_without_conditions": 0,
+      "steps_requiring_review": 2,
+      "all_steps_have_condition_candidates": true,
+      "condition_coverage": 1.0,
+      "condition_coverage_numerator": 2,
+      "condition_coverage_denominator": 2,
+      "phase2_rank": 42,
+      "in_pareto_front": false,
+      "route_role": null
+    },
+    {
+      "route_id": "R046",
+      "step_count": 2,
+      "unique_reaction_ids": [
+        "X063",
+        "X071"
+      ],
+      "steps_with_conditions": 2,
+      "steps_inference_failed": 0,
+      "steps_without_conditions": 0,
+      "steps_requiring_review": 2,
+      "all_steps_have_condition_candidates": true,
+      "condition_coverage": 1.0,
+      "condition_coverage_numerator": 2,
+      "condition_coverage_denominator": 2,
+      "phase2_rank": 44,
+      "in_pareto_front": false,
+      "route_role": null
+    },
+    {
+      "route_id": "R047",
+      "step_count": 2,
+      "unique_reaction_ids": [
+        "X063",
+        "X064"
+      ],
+      "steps_with_conditions": 2,
+      "steps_inference_failed": 0,
+      "steps_without_conditions": 0,
+      "steps_requiring_review": 2,
+      "all_steps_have_condition_candidates": true,
+      "condition_coverage": 1.0,
+      "condition_coverage_numerator": 2,
+      "condition_coverage_denominator": 2,
+      "phase2_rank": 39,
+      "in_pareto_front": false,
+      "route_role": null
+    },
+    {
+      "route_id": "R048",
+      "step_count": 2,
+      "unique_reaction_ids": [
+        "X063",
+        "X069"
+      ],
+      "steps_with_conditions": 2,
+      "steps_inference_failed": 0,
+      "steps_without_conditions": 0,
+      "steps_requiring_review": 2,
+      "all_steps_have_condition_candidates": true,
+      "condition_coverage": 1.0,
+      "condition_coverage_numerator": 2,
+      "condition_coverage_denominator": 2,
+      "phase2_rank": 41,
+      "in_pareto_front": false,
+      "route_role": null
+    },
+    {
+      "route_id": "R049",
+      "step_count": 3,
+      "unique_reaction_ids": [
+        "X063",
+        "X066",
+        "X067"
+      ],
+      "steps_with_conditions": 3,
+      "steps_inference_failed": 0,
+      "steps_without_conditions": 0,
+      "steps_requiring_review": 2,
+      "all_steps_have_condition_candidates": true,
+      "condition_coverage": 1.0,
+      "condition_coverage_numerator": 3,
+      "condition_coverage_denominator": 3,
+      "phase2_rank": 46,
+      "in_pareto_front": false,
+      "route_role": null
+    },
+    {
+      "route_id": "R050",
+      "step_count": 3,
+      "unique_reaction_ids": [
+        "X063",
+        "X069",
+        "X067"
+      ],
+      "steps_with_conditions": 3,
+      "steps_inference_failed": 0,
+      "steps_without_conditions": 0,
+      "steps_requiring_review": 2,
+      "all_steps_have_condition_candidates": true,
+      "condition_coverage": 1.0,
+      "condition_coverage_numerator": 3,
+      "condition_coverage_denominator": 3,
+      "phase2_rank": 45,
+      "in_pareto_front": false,
+      "route_role": null
+    }
+  ]
+}

@@ -1,0 +1,1316 @@
+{
+  "generated_at": "2026-12-17T11:07:57+00:00",
+  "label": "all/phase3_top1",
+  "model": {
+    "model_id": "sagawa/ReactionT5v2-yield",
+    "repository": "https://github.com/sagawatatsuya/ReactionT5v2",
+    "paper_doi": "10.1186/s13321-025-01075-4",
+    "license": "MIT",
+    "parameter_count": 200414977,
+    "loading_info": {
+      "missing_keys": [
+        "model.lm_head.weight"
+      ],
+      "unexpected_keys": []
+    },
+    "load_seconds": 2.47
+  },
+  "inference_config": {
+    "max_length": 400,
+    "padding": "max_length",
+    "truncation": true,
+    "batch_size": 16,
+    "device": "cpu",
+    "padding_note": "이 구현의 디코더 교차주의는 패딩을 마스킹하지 않는다. 출력이 max_length 에 따라 조금 달라지므로 설정값을 함께 기록한다."
+  },
+  "output_semantics": {
+    "raw_model_output": "모델이 100 을 곱한 값. 0~100 을 벗어날 수 있다.",
+    "clipped_prediction_percent": "공식 스크립트와 같이 [0,100] 으로 자른 값",
+    "yield_definition": "불명확. 학습 데이터(ORD)의 수율 정의가 isolated/assay 중 무엇인지 확인하지 못했다."
+  },
+  "count": 71,
+  "elapsed_seconds": 17.87,
+  "seconds_per_reaction": 0.2516,
+  "clipped_count": 0,
+  "truncated_count": 0,
+  "predictions": [
+    {
+      "id": "X019::phase3_top1",
+      "model_input": "REACTANT:CC(=O)Nc1ccc(O)cc1BrREAGENT:[Pd]PRODUCT:CC(=O)Nc1ccc(O)cc1",
+      "input_token_length": 40,
+      "input_truncated": false,
+      "component_status": {
+        "reactant": "ok",
+        "product": "ok",
+        "catalyst": "ok",
+        "reagent": "blank",
+        "reagent_slot_filled": true
+      },
+      "raw_model_output": 68.662621,
+      "clipped_prediction_percent": 68.662621,
+      "was_clipped": false,
+      "output_unit": "percent (0-100)",
+      "reaction_id": "X019"
+    },
+    {
+      "id": "X003::phase3_top1",
+      "model_input": "REACTANT:COc1ccc(NC(C)=O)cc1REAGENT:BrB(Br)BrPRODUCT:CC(=O)Nc1ccc(O)cc1",
+      "input_token_length": 42,
+      "input_truncated": false,
+      "component_status": {
+        "reactant": "ok",
+        "product": "ok",
+        "catalyst": "blank",
+        "reagent": "ok",
+        "reagent_slot_filled": true
+      },
+      "raw_model_output": 76.935646,
+      "clipped_prediction_percent": 76.935646,
+      "was_clipped": false,
+      "output_unit": "percent (0-100)",
+      "reaction_id": "X003"
+    },
+    {
+      "id": "X009::phase3_top1",
+      "model_input": "REACTANT:CC(=O)O.Nc1ccc(O)cc1REAGENT:CC(=O)OC(C)=OPRODUCT:CC(=O)Nc1ccc(O)cc1",
+      "input_token_length": 49,
+      "input_truncated": false,
+      "component_status": {
+        "reactant": "ok",
+        "product": "ok",
+        "catalyst": "blank",
+        "reagent": "ok",
+        "reagent_slot_filled": true
+      },
+      "raw_model_output": 78.427521,
+      "clipped_prediction_percent": 78.427521,
+      "was_clipped": false,
+      "output_unit": "percent (0-100)",
+      "reaction_id": "X009"
+    },
+    {
+      "id": "X020::phase3_top1",
+      "model_input": "REACTANT:CC(=O)OC(C)=O.Nc1ccc(O)cc1BrREAGENT: PRODUCT:CC(=O)Nc1ccc(O)cc1Br",
+      "input_token_length": 46,
+      "input_truncated": false,
+      "component_status": {
+        "reactant": "ok",
+        "product": "ok",
+        "catalyst": "blank",
+        "reagent": "blank",
+        "reagent_slot_filled": false
+      },
+      "raw_model_output": 78.192001,
+      "clipped_prediction_percent": 78.192001,
+      "was_clipped": false,
+      "output_unit": "percent (0-100)",
+      "reaction_id": "X020"
+    },
+    {
+      "id": "X063::phase3_top1",
+      "model_input": "REACTANT:CC(=O)OCc1c2ccccc2c(COC(C)=O)c2ccccc12.Nc1ccc(O)cc1REAGENT: PRODUCT:CC(=O)Nc1ccc(O)cc1",
+      "input_token_length": 63,
+      "input_truncated": false,
+      "component_status": {
+        "reactant": "ok",
+        "product": "ok",
+        "catalyst": "blank",
+        "reagent": "blank",
+        "reagent_slot_filled": false
+      },
+      "raw_model_output": 72.816612,
+      "clipped_prediction_percent": 72.816612,
+      "was_clipped": false,
+      "output_unit": "percent (0-100)",
+      "reaction_id": "X063"
+    },
+    {
+      "id": "X026::phase3_top1",
+      "model_input": "REACTANT:CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1REAGENT:[Na+].[OH-]PRODUCT:CC(=O)Nc1ccc(O)cc1",
+      "input_token_length": 57,
+      "input_truncated": false,
+      "component_status": {
+        "reactant": "ok",
+        "product": "ok",
+        "catalyst": "blank",
+        "reagent": "ok",
+        "reagent_slot_filled": true
+      },
+      "raw_model_output": 76.625,
+      "clipped_prediction_percent": 76.625,
+      "was_clipped": false,
+      "output_unit": "percent (0-100)",
+      "reaction_id": "X026"
+    },
+    {
+      "id": "X030::phase3_top1",
+      "model_input": "REACTANT:CC(=O)Nc1ccc(OC2CCCCO2)cc1REAGENT:Cc1ccc(S(=O)(=O)[O-])cc1.c1cc[nH+]cc1PRODUCT:CC(=O)Nc1ccc(O)cc1",
+      "input_token_length": 75,
+      "input_truncated": false,
+      "component_status": {
+        "reactant": "ok",
+        "product": "ok",
+        "catalyst": "blank",
+        "reagent": "ok",
+        "reagent_slot_filled": true
+      },
+      "raw_model_output": 81.549278,
+      "clipped_prediction_percent": 81.549278,
+      "was_clipped": false,
+      "output_unit": "percent (0-100)",
+      "reaction_id": "X030"
+    },
+    {
+      "id": "X032::phase3_top1",
+      "model_input": "REACTANT:C1=COCCC1.O=[N+]([O-])c1ccc(O)cc1REAGENT:Cc1ccc(S(=O)(=O)[O-])cc1.c1cc[nH+]cc1PRODUCT:O=[N+]([O-])c1ccc(OC2CCCCO2)cc1",
+      "input_token_length": 95,
+      "input_truncated": false,
+      "component_status": {
+        "reactant": "ok",
+        "product": "ok",
+        "catalyst": "blank",
+        "reagent": "ok",
+        "reagent_slot_filled": true
+      },
+      "raw_model_output": 83.129707,
+      "clipped_prediction_percent": 83.129707,
+      "was_clipped": false,
+      "output_unit": "percent (0-100)",
+      "reaction_id": "X032"
+    },
+    {
+      "id": "X067::phase3_top1",
+      "model_input": "REACTANT:CC(=O)OCc1c2ccccc2c(C=O)c2ccccc12REAGENT:[BH4-].[Na+]PRODUCT:CC(=O)OCc1c2ccccc2c(CO)c2ccccc12",
+      "input_token_length": 69,
+      "input_truncated": false,
+      "component_status": {
+        "reactant": "ok",
+        "product": "ok",
+        "catalyst": "blank",
+        "reagent": "ok",
+        "reagent_slot_filled": true
+      },
+      "raw_model_output": 79.65593,
+      "clipped_prediction_percent": 79.65593,
+      "was_clipped": false,
+      "output_unit": "percent (0-100)",
+      "reaction_id": "X067"
+    },
+    {
+      "id": "X066::phase3_top1",
+      "model_input": "REACTANT:CC(=O)OC(C)=O.CC(=O)OCc1c2ccccc2c(CO)c2ccccc12REAGENT: PRODUCT:CC(=O)OCc1c2ccccc2c(COC(C)=O)c2ccccc12",
+      "input_token_length": 74,
+      "input_truncated": false,
+      "component_status": {
+        "reactant": "ok",
+        "product": "ok",
+        "catalyst": "blank",
+        "reagent": "blank",
+        "reagent_slot_filled": false
+      },
+      "raw_model_output": 78.551888,
+      "clipped_prediction_percent": 78.551888,
+      "was_clipped": false,
+      "output_unit": "percent (0-100)",
+      "reaction_id": "X066"
+    },
+    {
+      "id": "X068::phase3_top1",
+      "model_input": "REACTANT:CC(=O)OC(C)=O.O=Cc1c2ccccc2c(CO)c2ccccc12REAGENT: PRODUCT:CC(=O)OCc1c2ccccc2c(C=O)c2ccccc12",
+      "input_token_length": 65,
+      "input_truncated": false,
+      "component_status": {
+        "reactant": "ok",
+        "product": "ok",
+        "catalyst": "blank",
+        "reagent": "blank",
+        "reagent_slot_filled": false
+      },
+      "raw_model_output": 77.162766,
+      "clipped_prediction_percent": 77.162766,
+      "was_clipped": false,
+      "output_unit": "percent (0-100)",
+      "reaction_id": "X068"
+    },
+    {
+      "id": "X069::phase3_top1",
+      "model_input": "REACTANT:CC(=O)OCc1c2ccccc2c(CO)c2ccccc12.CCOC(C)=OREAGENT: PRODUCT:CC(=O)OCc1c2ccccc2c(COC(C)=O)c2ccccc12",
+      "input_token_length": 68,
+      "input_truncated": false,
+      "component_status": {
+        "reactant": "ok",
+        "product": "ok",
+        "catalyst": "blank",
+        "reagent": "blank",
+        "reagent_slot_filled": false
+      },
+      "raw_model_output": 80.092522,
+      "clipped_prediction_percent": 80.092522,
+      "was_clipped": false,
+      "output_unit": "percent (0-100)",
+      "reaction_id": "X069"
+    },
+    {
+      "id": "X038::phase3_top1",
+      "model_input": "REACTANT:O=[N+]([O-])c1ccc(OC2CCCCO2)cc1REAGENT:[Pd]PRODUCT:Nc1ccc(OC2CCCCO2)cc1",
+      "input_token_length": 51,
+      "input_truncated": false,
+      "component_status": {
+        "reactant": "ok",
+        "product": "ok",
+        "catalyst": "ok",
+        "reagent": "blank",
+        "reagent_slot_filled": true
+      },
+      "raw_model_output": 87.690224,
+      "clipped_prediction_percent": 87.690224,
+      "was_clipped": false,
+      "output_unit": "percent (0-100)",
+      "reaction_id": "X038"
+    },
+    {
+      "id": "X064::phase3_top1",
+      "model_input": "REACTANT:CC(=O)O.CC(=O)OCc1c2ccccc2c(CBr)c2ccccc12REAGENT:CC(=O)[O-].[K+]PRODUCT:CC(=O)OCc1c2ccccc2c(COC(C)=O)c2ccccc12",
+      "input_token_length": 83,
+      "input_truncated": false,
+      "component_status": {
+        "reactant": "ok",
+        "product": "ok",
+        "catalyst": "blank",
+        "reagent": "ok",
+        "reagent_slot_filled": true
+      },
+      "raw_model_output": 80.109718,
+      "clipped_prediction_percent": 80.109718,
+      "was_clipped": false,
+      "output_unit": "percent (0-100)",
+      "reaction_id": "X064"
+    },
+    {
+      "id": "X070::phase3_top1",
+      "model_input": "REACTANT:O=Cc1c2ccccc2c(C=O)c2ccccc12REAGENT:[BH4-].[Na+]PRODUCT:O=Cc1c2ccccc2c(CO)c2ccccc12",
+      "input_token_length": 61,
+      "input_truncated": false,
+      "component_status": {
+        "reactant": "ok",
+        "product": "ok",
+        "catalyst": "blank",
+        "reagent": "ok",
+        "reagent_slot_filled": true
+      },
+      "raw_model_output": 77.721718,
+      "clipped_prediction_percent": 77.721718,
+      "was_clipped": false,
+      "output_unit": "percent (0-100)",
+      "reaction_id": "X070"
+    },
+    {
+      "id": "X001::phase3_top1",
+      "model_input": "REACTANT:CC(=O)OC(C)=O.Nc1ccc(O)cc1REAGENT: PRODUCT:CC(=O)Nc1ccc(O)cc1",
+      "input_token_length": 44,
+      "input_truncated": false,
+      "component_status": {
+        "reactant": "ok",
+        "product": "ok",
+        "catalyst": "blank",
+        "reagent": "blank",
+        "reagent_slot_filled": false
+      },
+      "raw_model_output": 77.506027,
+      "clipped_prediction_percent": 77.506027,
+      "was_clipped": false,
+      "output_unit": "percent (0-100)",
+      "reaction_id": "X001"
+    },
+    {
+      "id": "X002::phase3_top1",
+      "model_input": "REACTANT:CC(=O)OC(C)=O.O=[N+]([O-])c1ccc(O)cc1REAGENT:[Pd]PRODUCT:CC(=O)Nc1ccc(O)cc1",
+      "input_token_length": 58,
+      "input_truncated": false,
+      "component_status": {
+        "reactant": "ok",
+        "product": "ok",
+        "catalyst": "ok",
+        "reagent": "blank",
+        "reagent_slot_filled": true
+      },
+      "raw_model_output": 78.159172,
+      "clipped_prediction_percent": 78.159172,
+      "was_clipped": false,
+      "output_unit": "percent (0-100)",
+      "reaction_id": "X002"
+    },
+    {
+      "id": "X004::phase3_top1",
+      "model_input": "REACTANT:CC(=O)Cl.Nc1ccc(O)cc1REAGENT:CCN(CC)CCPRODUCT:CC(=O)Nc1ccc(O)cc1",
+      "input_token_length": 44,
+      "input_truncated": false,
+      "component_status": {
+        "reactant": "ok",
+        "product": "ok",
+        "catalyst": "blank",
+        "reagent": "ok",
+        "reagent_slot_filled": true
+      },
+      "raw_model_output": 74.144142,
+      "clipped_prediction_percent": 74.144142,
+      "was_clipped": false,
+      "output_unit": "percent (0-100)",
+      "reaction_id": "X004"
+    },
+    {
+      "id": "X005::phase3_top1",
+      "model_input": "REACTANT:CC(=O)Nc1ccc(OC(C)=O)cc1REAGENT:O=C([O-])[O-].[K+].[K+]PRODUCT:CC(=O)Nc1ccc(O)cc1",
+      "input_token_length": 67,
+      "input_truncated": false,
+      "component_status": {
+        "reactant": "ok",
+        "product": "ok",
+        "catalyst": "blank",
+        "reagent": "ok",
+        "reagent_slot_filled": true
+      },
+      "raw_model_output": 75.630096,
+      "clipped_prediction_percent": 75.630096,
+      "was_clipped": false,
+      "output_unit": "percent (0-100)",
+      "reaction_id": "X005"
+    },
+    {
+      "id": "X006::phase3_top1",
+      "model_input": "REACTANT:CC(=O)Nc1ccc(OCc2ccccc2)cc1REAGENT:[Pd]PRODUCT:CC(=O)Nc1ccc(O)cc1",
+      "input_token_length": 45,
+      "input_truncated": false,
+      "component_status": {
+        "reactant": "ok",
+        "product": "ok",
+        "catalyst": "ok",
+        "reagent": "blank",
+        "reagent_slot_filled": true
+      },
+      "raw_model_output": 75.235619,
+      "clipped_prediction_percent": 75.235619,
+      "was_clipped": false,
+      "output_unit": "percent (0-100)",
+      "reaction_id": "X006"
+    },
+    {
+      "id": "X007::phase3_top1",
+      "model_input": "REACTANT:COCOc1ccc(NC(C)=O)cc1REAGENT:ClPRODUCT:CC(=O)Nc1ccc(O)cc1",
+      "input_token_length": 37,
+      "input_truncated": false,
+      "component_status": {
+        "reactant": "ok",
+        "product": "ok",
+        "catalyst": "blank",
+        "reagent": "ok",
+        "reagent_slot_filled": true
+      },
+      "raw_model_output": 75.974022,
+      "clipped_prediction_percent": 75.974022,
+      "was_clipped": false,
+      "output_unit": "percent (0-100)",
+      "reaction_id": "X007"
+    },
+    {
+      "id": "X008::phase3_top1",
+      "model_input": "REACTANT:CC(=O)O.O=[N+]([O-])c1ccc(O)cc1REAGENT:CC(=O)OC(C)=O.[Fe]PRODUCT:CC(=O)Nc1ccc(O)cc1",
+      "input_token_length": 65,
+      "input_truncated": false,
+      "component_status": {
+        "reactant": "ok",
+        "product": "ok",
+        "catalyst": "ok",
+        "reagent": "ok",
+        "reagent_slot_filled": true
+      },
+      "raw_model_output": 69.117233,
+      "clipped_prediction_percent": 69.117233,
+      "was_clipped": false,
+      "output_unit": "percent (0-100)",
+      "reaction_id": "X008"
+    },
+    {
+      "id": "X010::phase3_top1",
+      "model_input": "REACTANT:CC(=O)Nc1ccc(OC(C)(C)C)cc1REAGENT:O=C(O)C(F)(F)FPRODUCT:CC(=O)Nc1ccc(O)cc1",
+      "input_token_length": 56,
+      "input_truncated": false,
+      "component_status": {
+        "reactant": "ok",
+        "product": "ok",
+        "catalyst": "blank",
+        "reagent": "ok",
+        "reagent_slot_filled": true
+      },
+      "raw_model_output": 75.090454,
+      "clipped_prediction_percent": 75.090454,
+      "was_clipped": false,
+      "output_unit": "percent (0-100)",
+      "reaction_id": "X010"
+    },
+    {
+      "id": "X011::phase3_top1",
+      "model_input": "REACTANT:CC(N)=O.Oc1ccc(Br)cc1REAGENT:CNCCNC.O=P([O-])([O-])[O-].[Cu][I].[K+].[K+].[K+]PRODUCT:CC(=O)Nc1ccc(O)cc1",
+      "input_token_length": 90,
+      "input_truncated": false,
+      "component_status": {
+        "reactant": "ok",
+        "product": "ok",
+        "catalyst": "ok",
+        "reagent": "ok",
+        "reagent_slot_filled": true
+      },
+      "raw_model_output": 44.052582,
+      "clipped_prediction_percent": 44.052582,
+      "was_clipped": false,
+      "output_unit": "percent (0-100)",
+      "reaction_id": "X011"
+    },
+    {
+      "id": "X012::phase3_top1",
+      "model_input": "REACTANT:CC(=O)Cl.O=[N+]([O-])c1ccc(O)cc1REAGENT:CCN(CC)CC.[Pd]PRODUCT:CC(=O)Nc1ccc(O)cc1",
+      "input_token_length": 60,
+      "input_truncated": false,
+      "component_status": {
+        "reactant": "ok",
+        "product": "ok",
+        "catalyst": "ok",
+        "reagent": "ok",
+        "reagent_slot_filled": true
+      },
+      "raw_model_output": 80.961632,
+      "clipped_prediction_percent": 80.961632,
+      "was_clipped": false,
+      "output_unit": "percent (0-100)",
+      "reaction_id": "X012"
+    },
+    {
+      "id": "X013::phase3_top1",
+      "model_input": "REACTANT:C=CCOc1ccc(NC(C)=O)cc1REAGENT:CC(C)(C#N)N=NC(C)(C)C#N.CCC[CH2][SnH]([CH2]CCC)[CH2]CCCPRODUCT:CC(=O)Nc1ccc(O)cc1",
+      "input_token_length": 88,
+      "input_truncated": false,
+      "component_status": {
+        "reactant": "ok",
+        "product": "ok",
+        "catalyst": "blank",
+        "reagent": "ok",
+        "reagent_slot_filled": true
+      },
+      "raw_model_output": 54.208595,
+      "clipped_prediction_percent": 54.208595,
+      "was_clipped": false,
+      "output_unit": "percent (0-100)",
+      "reaction_id": "X013"
+    },
+    {
+      "id": "X014::phase3_top1",
+      "model_input": "REACTANT:CC(=O)Nc1ccc(N)cc1.NC(N)=OREAGENT: PRODUCT:CC(=O)Nc1ccc(O)cc1",
+      "input_token_length": 42,
+      "input_truncated": false,
+      "component_status": {
+        "reactant": "ok",
+        "product": "ok",
+        "catalyst": "blank",
+        "reagent": "blank",
+        "reagent_slot_filled": false
+      },
+      "raw_model_output": 66.503975,
+      "clipped_prediction_percent": 66.503975,
+      "was_clipped": false,
+      "output_unit": "percent (0-100)",
+      "reaction_id": "X014"
+    },
+    {
+      "id": "X015::phase3_top1",
+      "model_input": "REACTANT:CC(=O)Nc1ccc(C=O)cc1REAGENT:[BH4-].[Na+]PRODUCT:CC(=O)Nc1ccc(O)cc1",
+      "input_token_length": 50,
+      "input_truncated": false,
+      "component_status": {
+        "reactant": "ok",
+        "product": "ok",
+        "catalyst": "blank",
+        "reagent": "ok",
+        "reagent_slot_filled": true
+      },
+      "raw_model_output": 76.758881,
+      "clipped_prediction_percent": 76.758881,
+      "was_clipped": false,
+      "output_unit": "percent (0-100)",
+      "reaction_id": "X015"
+    },
+    {
+      "id": "X016::phase3_top1",
+      "model_input": "REACTANT:CC(=O)n1ccnc1.Nc1ccc(O)cc1REAGENT: PRODUCT:CC(=O)Nc1ccc(O)cc1",
+      "input_token_length": 41,
+      "input_truncated": false,
+      "component_status": {
+        "reactant": "ok",
+        "product": "ok",
+        "catalyst": "blank",
+        "reagent": "blank",
+        "reagent_slot_filled": false
+      },
+      "raw_model_output": 55.250675,
+      "clipped_prediction_percent": 55.250675,
+      "was_clipped": false,
+      "output_unit": "percent (0-100)",
+      "reaction_id": "X016"
+    },
+    {
+      "id": "X017::phase3_top1",
+      "model_input": "REACTANT:COC(=O)Oc1ccc(NC(C)=O)cc1REAGENT:O=C([O-])[O-].[K+].[K+]PRODUCT:CC(=O)Nc1ccc(O)cc1",
+      "input_token_length": 67,
+      "input_truncated": false,
+      "component_status": {
+        "reactant": "ok",
+        "product": "ok",
+        "catalyst": "blank",
+        "reagent": "ok",
+        "reagent_slot_filled": true
+      },
+      "raw_model_output": 74.535858,
+      "clipped_prediction_percent": 74.535858,
+      "was_clipped": false,
+      "output_unit": "percent (0-100)",
+      "reaction_id": "X017"
+    },
+    {
+      "id": "X018::phase3_top1",
+      "model_input": "REACTANT:CC(=O)Nc1ccc(O)c(Br)c1REAGENT:[Pd]PRODUCT:CC(=O)Nc1ccc(O)cc1",
+      "input_token_length": 42,
+      "input_truncated": false,
+      "component_status": {
+        "reactant": "ok",
+        "product": "ok",
+        "catalyst": "ok",
+        "reagent": "blank",
+        "reagent_slot_filled": true
+      },
+      "raw_model_output": 75.228828,
+      "clipped_prediction_percent": 75.228828,
+      "was_clipped": false,
+      "output_unit": "percent (0-100)",
+      "reaction_id": "X018"
+    },
+    {
+      "id": "X021::phase3_top1",
+      "model_input": "REACTANT:CC(=O)Cl.Nc1ccc(O)cc1BrREAGENT:c1ccncc1PRODUCT:CC(=O)Nc1ccc(O)cc1Br",
+      "input_token_length": 45,
+      "input_truncated": false,
+      "component_status": {
+        "reactant": "ok",
+        "product": "ok",
+        "catalyst": "blank",
+        "reagent": "ok",
+        "reagent_slot_filled": true
+      },
+      "raw_model_output": 75.361961,
+      "clipped_prediction_percent": 75.361961,
+      "was_clipped": false,
+      "output_unit": "percent (0-100)",
+      "reaction_id": "X021"
+    },
+    {
+      "id": "X022::phase3_top1",
+      "model_input": "REACTANT:CC(=O)OC(C)=O.O=[N+]([O-])c1ccc(O)cc1BrREAGENT:[Fe]PRODUCT:CC(=O)Nc1ccc(O)cc1Br",
+      "input_token_length": 60,
+      "input_truncated": false,
+      "component_status": {
+        "reactant": "ok",
+        "product": "ok",
+        "catalyst": "ok",
+        "reagent": "blank",
+        "reagent_slot_filled": true
+      },
+      "raw_model_output": 73.613174,
+      "clipped_prediction_percent": 73.613174,
+      "was_clipped": false,
+      "output_unit": "percent (0-100)",
+      "reaction_id": "X022"
+    },
+    {
+      "id": "X023::phase3_top1",
+      "model_input": "REACTANT:COc1ccc(NC(C)=O)c(Br)c1REAGENT:BrB(Br)BrPRODUCT:CC(=O)Nc1ccc(O)cc1Br",
+      "input_token_length": 46,
+      "input_truncated": false,
+      "component_status": {
+        "reactant": "ok",
+        "product": "ok",
+        "catalyst": "blank",
+        "reagent": "ok",
+        "reagent_slot_filled": true
+      },
+      "raw_model_output": 82.637848,
+      "clipped_prediction_percent": 82.637848,
+      "was_clipped": false,
+      "output_unit": "percent (0-100)",
+      "reaction_id": "X023"
+    },
+    {
+      "id": "X024::phase3_top1",
+      "model_input": "REACTANT:CC(=O)Nc1ccc(N)cc1.O=NOREAGENT:[Pd]PRODUCT:CC(=O)Nc1ccc(O)cc1",
+      "input_token_length": 44,
+      "input_truncated": false,
+      "component_status": {
+        "reactant": "ok",
+        "product": "ok",
+        "catalyst": "ok",
+        "reagent": "blank",
+        "reagent_slot_filled": true
+      },
+      "raw_model_output": 74.914673,
+      "clipped_prediction_percent": 74.914673,
+      "was_clipped": false,
+      "output_unit": "percent (0-100)",
+      "reaction_id": "X024"
+    },
+    {
+      "id": "X025::phase3_top1",
+      "model_input": "REACTANT:O=NOCc1ccccc1REAGENT:[Pd]PRODUCT:O=NO",
+      "input_token_length": 23,
+      "input_truncated": false,
+      "component_status": {
+        "reactant": "ok",
+        "product": "ok",
+        "catalyst": "ok",
+        "reagent": "blank",
+        "reagent_slot_filled": true
+      },
+      "raw_model_output": 68.015175,
+      "clipped_prediction_percent": 68.015175,
+      "was_clipped": false,
+      "output_unit": "percent (0-100)",
+      "reaction_id": "X025"
+    },
+    {
+      "id": "X027::phase3_top1",
+      "model_input": "REACTANT:CC(=O)OC(C)=O.Nc1ccc(OC(=O)c2ccccc2)cc1REAGENT: PRODUCT:CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1",
+      "input_token_length": 64,
+      "input_truncated": false,
+      "component_status": {
+        "reactant": "ok",
+        "product": "ok",
+        "catalyst": "blank",
+        "reagent": "blank",
+        "reagent_slot_filled": false
+      },
+      "raw_model_output": 85.938797,
+      "clipped_prediction_percent": 85.938797,
+      "was_clipped": false,
+      "output_unit": "percent (0-100)",
+      "reaction_id": "X027"
+    },
+    {
+      "id": "X028::phase3_top1",
+      "model_input": "REACTANT:CC(=O)Cl.Nc1ccc(OC(=O)c2ccccc2)cc1REAGENT:CCN(CC)CCPRODUCT:CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1",
+      "input_token_length": 64,
+      "input_truncated": false,
+      "component_status": {
+        "reactant": "ok",
+        "product": "ok",
+        "catalyst": "blank",
+        "reagent": "ok",
+        "reagent_slot_filled": true
+      },
+      "raw_model_output": 84.930374,
+      "clipped_prediction_percent": 84.930374,
+      "was_clipped": false,
+      "output_unit": "percent (0-100)",
+      "reaction_id": "X028"
+    },
+    {
+      "id": "X029::phase3_top1",
+      "model_input": "REACTANT:CC(=O)OC(C)=O.O=C(Oc1ccc([N+](=O)[O-])cc1)c1ccccc1REAGENT: PRODUCT:CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1",
+      "input_token_length": 74,
+      "input_truncated": false,
+      "component_status": {
+        "reactant": "ok",
+        "product": "ok",
+        "catalyst": "blank",
+        "reagent": "blank",
+        "reagent_slot_filled": false
+      },
+      "raw_model_output": 79.336845,
+      "clipped_prediction_percent": 79.336845,
+      "was_clipped": false,
+      "output_unit": "percent (0-100)",
+      "reaction_id": "X029"
+    },
+    {
+      "id": "X031::phase3_top1",
+      "model_input": "REACTANT:CC(=O)OC(C)=O.O=[N+]([O-])c1ccc(OC2CCCCO2)cc1REAGENT:[Pd]PRODUCT:CC(=O)Nc1ccc(OC2CCCCO2)cc1",
+      "input_token_length": 68,
+      "input_truncated": false,
+      "component_status": {
+        "reactant": "ok",
+        "product": "ok",
+        "catalyst": "ok",
+        "reagent": "blank",
+        "reagent_slot_filled": true
+      },
+      "raw_model_output": 82.47802,
+      "clipped_prediction_percent": 82.47802,
+      "was_clipped": false,
+      "output_unit": "percent (0-100)",
+      "reaction_id": "X031"
+    },
+    {
+      "id": "X033::phase3_top1",
+      "model_input": "REACTANT:CC(=O)O.O=[N+]([O-])c1ccc(OC2CCCCO2)cc1REAGENT:CC(=O)OC(C)=O.[Fe]PRODUCT:CC(=O)Nc1ccc(OC2CCCCO2)cc1",
+      "input_token_length": 75,
+      "input_truncated": false,
+      "component_status": {
+        "reactant": "ok",
+        "product": "ok",
+        "catalyst": "ok",
+        "reagent": "ok",
+        "reagent_slot_filled": true
+      },
+      "raw_model_output": 78.881035,
+      "clipped_prediction_percent": 78.881035,
+      "was_clipped": false,
+      "output_unit": "percent (0-100)",
+      "reaction_id": "X033"
+    },
+    {
+      "id": "X034::phase3_top1",
+      "model_input": "REACTANT:CC(=O)Cl.O=[N+]([O-])c1ccc(OC2CCCCO2)cc1REAGENT:CCN(CC)CC.[Pd]PRODUCT:CC(=O)Nc1ccc(OC2CCCCO2)cc1",
+      "input_token_length": 70,
+      "input_truncated": false,
+      "component_status": {
+        "reactant": "ok",
+        "product": "ok",
+        "catalyst": "ok",
+        "reagent": "ok",
+        "reagent_slot_filled": true
+      },
+      "raw_model_output": 81.922577,
+      "clipped_prediction_percent": 81.922577,
+      "was_clipped": false,
+      "output_unit": "percent (0-100)",
+      "reaction_id": "X034"
+    },
+    {
+      "id": "X035::phase3_top1",
+      "model_input": "REACTANT:CC(N)=O.O=C(Oc1ccc(Br)cc1)c1ccccc1REAGENT:CNCCNC.O=P([O-])([O-])[O-].[Cu][I].[K+].[K+].[K+]PRODUCT:CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1",
+      "input_token_length": 110,
+      "input_truncated": false,
+      "component_status": {
+        "reactant": "ok",
+        "product": "ok",
+        "catalyst": "ok",
+        "reagent": "ok",
+        "reagent_slot_filled": true
+      },
+      "raw_model_output": 52.800049,
+      "clipped_prediction_percent": 52.800049,
+      "was_clipped": false,
+      "output_unit": "percent (0-100)",
+      "reaction_id": "X035"
+    },
+    {
+      "id": "X036::phase3_top1",
+      "model_input": "REACTANT:O=C(Cl)c1ccccc1.Oc1ccc(Br)cc1REAGENT:CCN(CC)CCPRODUCT:O=C(Oc1ccc(Br)cc1)c1ccccc1",
+      "input_token_length": 54,
+      "input_truncated": false,
+      "component_status": {
+        "reactant": "ok",
+        "product": "ok",
+        "catalyst": "blank",
+        "reagent": "ok",
+        "reagent_slot_filled": true
+      },
+      "raw_model_output": 88.533142,
+      "clipped_prediction_percent": 88.533142,
+      "was_clipped": false,
+      "output_unit": "percent (0-100)",
+      "reaction_id": "X036"
+    },
+    {
+      "id": "X037::phase3_top1",
+      "model_input": "REACTANT:CC(=O)OC(C)=O.Nc1ccc(OC2CCCCO2)cc1REAGENT: PRODUCT:CC(=O)Nc1ccc(OC2CCCCO2)cc1",
+      "input_token_length": 54,
+      "input_truncated": false,
+      "component_status": {
+        "reactant": "ok",
+        "product": "ok",
+        "catalyst": "blank",
+        "reagent": "blank",
+        "reagent_slot_filled": false
+      },
+      "raw_model_output": 83.70134,
+      "clipped_prediction_percent": 83.70134,
+      "was_clipped": false,
+      "output_unit": "percent (0-100)",
+      "reaction_id": "X037"
+    },
+    {
+      "id": "X039::phase3_top1",
+      "model_input": "REACTANT:CC(=O)Cl.Nc1ccc(OC2CCCCO2)cc1REAGENT:CCN(CC)CCPRODUCT:CC(=O)Nc1ccc(OC2CCCCO2)cc1",
+      "input_token_length": 54,
+      "input_truncated": false,
+      "component_status": {
+        "reactant": "ok",
+        "product": "ok",
+        "catalyst": "blank",
+        "reagent": "ok",
+        "reagent_slot_filled": true
+      },
+      "raw_model_output": 83.55616,
+      "clipped_prediction_percent": 83.55616,
+      "was_clipped": false,
+      "output_unit": "percent (0-100)",
+      "reaction_id": "X039"
+    },
+    {
+      "id": "X040::phase3_top1",
+      "model_input": "REACTANT:CC(=O)O.Nc1ccc(OC2CCCCO2)cc1REAGENT:CC(=O)OC(C)=OPRODUCT:CC(=O)Nc1ccc(OC2CCCCO2)cc1",
+      "input_token_length": 59,
+      "input_truncated": false,
+      "component_status": {
+        "reactant": "ok",
+        "product": "ok",
+        "catalyst": "blank",
+        "reagent": "ok",
+        "reagent_slot_filled": true
+      },
+      "raw_model_output": 85.761261,
+      "clipped_prediction_percent": 85.761261,
+      "was_clipped": false,
+      "output_unit": "percent (0-100)",
+      "reaction_id": "X040"
+    },
+    {
+      "id": "X041::phase3_top1",
+      "model_input": "REACTANT:CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1NREAGENT:ClPRODUCT:CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1",
+      "input_token_length": 56,
+      "input_truncated": false,
+      "component_status": {
+        "reactant": "ok",
+        "product": "ok",
+        "catalyst": "blank",
+        "reagent": "ok",
+        "reagent_slot_filled": true
+      },
+      "raw_model_output": 77.975014,
+      "clipped_prediction_percent": 77.975014,
+      "was_clipped": false,
+      "output_unit": "percent (0-100)",
+      "reaction_id": "X041"
+    },
+    {
+      "id": "X042::phase3_top1",
+      "model_input": "REACTANT:CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1[N+](=O)[O-]REAGENT:[Pd]PRODUCT:CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1N",
+      "input_token_length": 72,
+      "input_truncated": false,
+      "component_status": {
+        "reactant": "ok",
+        "product": "ok",
+        "catalyst": "ok",
+        "reagent": "blank",
+        "reagent_slot_filled": true
+      },
+      "raw_model_output": 82.743279,
+      "clipped_prediction_percent": 82.743279,
+      "was_clipped": false,
+      "output_unit": "percent (0-100)",
+      "reaction_id": "X042"
+    },
+    {
+      "id": "X043::phase3_top1",
+      "model_input": "REACTANT:CC(=O)Nc1ccc(O)cc1[N+](=O)[O-].O=C(Cl)c1ccccc1REAGENT: PRODUCT:CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1[N+](=O)[O-]",
+      "input_token_length": 82,
+      "input_truncated": false,
+      "component_status": {
+        "reactant": "ok",
+        "product": "ok",
+        "catalyst": "blank",
+        "reagent": "blank",
+        "reagent_slot_filled": false
+      },
+      "raw_model_output": 81.959839,
+      "clipped_prediction_percent": 81.959839,
+      "was_clipped": false,
+      "output_unit": "percent (0-100)",
+      "reaction_id": "X043"
+    },
+    {
+      "id": "X044::phase3_top1",
+      "model_input": "REACTANT:CC(=O)Nc1ccc(OC(=O)c2ccccc2)c(N)c1REAGENT:Cl.O=N[O-].[Na+]PRODUCT:CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1",
+      "input_token_length": 73,
+      "input_truncated": false,
+      "component_status": {
+        "reactant": "ok",
+        "product": "ok",
+        "catalyst": "blank",
+        "reagent": "ok",
+        "reagent_slot_filled": true
+      },
+      "raw_model_output": 70.739594,
+      "clipped_prediction_percent": 70.739594,
+      "was_clipped": false,
+      "output_unit": "percent (0-100)",
+      "reaction_id": "X044"
+    },
+    {
+      "id": "X045::phase3_top1",
+      "model_input": "REACTANT:CC(=O)Nc1ccc(OC(=O)c2ccccc2)c([N+](=O)[O-])c1REAGENT:[Pd]PRODUCT:CC(=O)Nc1ccc(OC(=O)c2ccccc2)c(N)c1",
+      "input_token_length": 76,
+      "input_truncated": false,
+      "component_status": {
+        "reactant": "ok",
+        "product": "ok",
+        "catalyst": "ok",
+        "reagent": "blank",
+        "reagent_slot_filled": true
+      },
+      "raw_model_output": 81.974358,
+      "clipped_prediction_percent": 81.974358,
+      "was_clipped": false,
+      "output_unit": "percent (0-100)",
+      "reaction_id": "X045"
+    },
+    {
+      "id": "X046::phase3_top1",
+      "model_input": "REACTANT:CC(=O)Nc1ccc(O)c([N+](=O)[O-])c1.O=C(Cl)c1ccccc1REAGENT:CCN(CC)CCPRODUCT:CC(=O)Nc1ccc(OC(=O)c2ccccc2)c([N+](=O)[O-])c1",
+      "input_token_length": 92,
+      "input_truncated": false,
+      "component_status": {
+        "reactant": "ok",
+        "product": "ok",
+        "catalyst": "blank",
+        "reagent": "ok",
+        "reagent_slot_filled": true
+      },
+      "raw_model_output": 82.478653,
+      "clipped_prediction_percent": 82.478653,
+      "was_clipped": false,
+      "output_unit": "percent (0-100)",
+      "reaction_id": "X046"
+    },
+    {
+      "id": "X047::phase3_top1",
+      "model_input": "REACTANT:CC(=O)Nc1ccc(OCc2ccccc2)cc1BrREAGENT:ClB(Cl)ClPRODUCT:CC(=O)Nc1ccc(O)cc1Br",
+      "input_token_length": 50,
+      "input_truncated": false,
+      "component_status": {
+        "reactant": "ok",
+        "product": "ok",
+        "catalyst": "blank",
+        "reagent": "ok",
+        "reagent_slot_filled": true
+      },
+      "raw_model_output": 80.231949,
+      "clipped_prediction_percent": 80.231949,
+      "was_clipped": false,
+      "output_unit": "percent (0-100)",
+      "reaction_id": "X047"
+    },
+    {
+      "id": "X048::phase3_top1",
+      "model_input": "REACTANT:CC(=O)Cl.Nc1ccc(OCc2ccccc2)cc1BrREAGENT:CCN(CC)CCPRODUCT:CC(=O)Nc1ccc(OCc2ccccc2)cc1Br",
+      "input_token_length": 58,
+      "input_truncated": false,
+      "component_status": {
+        "reactant": "ok",
+        "product": "ok",
+        "catalyst": "blank",
+        "reagent": "ok",
+        "reagent_slot_filled": true
+      },
+      "raw_model_output": 87.741554,
+      "clipped_prediction_percent": 87.741554,
+      "was_clipped": false,
+      "output_unit": "percent (0-100)",
+      "reaction_id": "X048"
+    },
+    {
+      "id": "X049::phase3_top1",
+      "model_input": "REACTANT:O=[N+]([O-])c1ccc(OCc2ccccc2)cc1BrREAGENT:[Cl-].[Fe].[NH4+]PRODUCT:Nc1ccc(OCc2ccccc2)cc1Br",
+      "input_token_length": 70,
+      "input_truncated": false,
+      "component_status": {
+        "reactant": "ok",
+        "product": "ok",
+        "catalyst": "ok",
+        "reagent": "ok",
+        "reagent_slot_filled": true
+      },
+      "raw_model_output": 79.459473,
+      "clipped_prediction_percent": 79.459473,
+      "was_clipped": false,
+      "output_unit": "percent (0-100)",
+      "reaction_id": "X049"
+    },
+    {
+      "id": "X050::phase3_top1",
+      "model_input": "REACTANT:O=[N+]([O-])c1ccc(F)cc1Br.OCc1ccccc1REAGENT:[H-].[Na+]PRODUCT:O=[N+]([O-])c1ccc(OCc2ccccc2)cc1Br",
+      "input_token_length": 74,
+      "input_truncated": false,
+      "component_status": {
+        "reactant": "ok",
+        "product": "ok",
+        "catalyst": "blank",
+        "reagent": "ok",
+        "reagent_slot_filled": true
+      },
+      "raw_model_output": 72.84626,
+      "clipped_prediction_percent": 72.84626,
+      "was_clipped": false,
+      "output_unit": "percent (0-100)",
+      "reaction_id": "X050"
+    },
+    {
+      "id": "X051::phase3_top1",
+      "model_input": "REACTANT:CC(=O)Nc1ccc(OC(=O)c2ccc(N)cc2)cc1REAGENT:ClPRODUCT:CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1",
+      "input_token_length": 59,
+      "input_truncated": false,
+      "component_status": {
+        "reactant": "ok",
+        "product": "ok",
+        "catalyst": "blank",
+        "reagent": "ok",
+        "reagent_slot_filled": true
+      },
+      "raw_model_output": 80.37709,
+      "clipped_prediction_percent": 80.37709,
+      "was_clipped": false,
+      "output_unit": "percent (0-100)",
+      "reaction_id": "X051"
+    },
+    {
+      "id": "X052::phase3_top1",
+      "model_input": "REACTANT:CC(=O)Nc1ccc(OC(=O)c2ccc([N+](=O)[O-])cc2)cc1REAGENT:[Pd]PRODUCT:CC(=O)Nc1ccc(OC(=O)c2ccc(N)cc2)cc1",
+      "input_token_length": 78,
+      "input_truncated": false,
+      "component_status": {
+        "reactant": "ok",
+        "product": "ok",
+        "catalyst": "ok",
+        "reagent": "blank",
+        "reagent_slot_filled": true
+      },
+      "raw_model_output": 80.838921,
+      "clipped_prediction_percent": 80.838921,
+      "was_clipped": false,
+      "output_unit": "percent (0-100)",
+      "reaction_id": "X052"
+    },
+    {
+      "id": "X053::phase3_top1",
+      "model_input": "REACTANT:CC(=O)OC(C)=O.Nc1ccc(OC(=O)c2ccc([N+](=O)[O-])cc2)cc1REAGENT: PRODUCT:CC(=O)Nc1ccc(OC(=O)c2ccc([N+](=O)[O-])cc2)cc1",
+      "input_token_length": 94,
+      "input_truncated": false,
+      "component_status": {
+        "reactant": "ok",
+        "product": "ok",
+        "catalyst": "blank",
+        "reagent": "blank",
+        "reagent_slot_filled": false
+      },
+      "raw_model_output": 83.164688,
+      "clipped_prediction_percent": 83.164688,
+      "was_clipped": false,
+      "output_unit": "percent (0-100)",
+      "reaction_id": "X053"
+    },
+    {
+      "id": "X054::phase3_top1",
+      "model_input": "REACTANT:Nc1ccc(O)cc1.O=C(O)c1ccc([N+](=O)[O-])cc1REAGENT:CCN=C=NCCCN(C)C.CN(C)c1ccncc1.ClPRODUCT:Nc1ccc(OC(=O)c2ccc([N+](=O)[O-])cc2)cc1",
+      "input_token_length": 100,
+      "input_truncated": false,
+      "component_status": {
+        "reactant": "ok",
+        "product": "ok",
+        "catalyst": "ok",
+        "reagent": "ok",
+        "reagent_slot_filled": true
+      },
+      "raw_model_output": 56.477402,
+      "clipped_prediction_percent": 56.477402,
+      "was_clipped": false,
+      "output_unit": "percent (0-100)",
+      "reaction_id": "X054"
+    },
+    {
+      "id": "X055::phase3_top1",
+      "model_input": "REACTANT:CC(=O)Nc1ccc(OC(=O)c2ccccc2N)cc1REAGENT:ClPRODUCT:CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1",
+      "input_token_length": 56,
+      "input_truncated": false,
+      "component_status": {
+        "reactant": "ok",
+        "product": "ok",
+        "catalyst": "blank",
+        "reagent": "ok",
+        "reagent_slot_filled": true
+      },
+      "raw_model_output": 79.066086,
+      "clipped_prediction_percent": 79.066086,
+      "was_clipped": false,
+      "output_unit": "percent (0-100)",
+      "reaction_id": "X055"
+    },
+    {
+      "id": "X056::phase3_top1",
+      "model_input": "REACTANT:CC(=O)Nc1ccc(OC(=O)c2ccccc2[N+](=O)[O-])cc1REAGENT:[Pd]PRODUCT:CC(=O)Nc1ccc(OC(=O)c2ccccc2N)cc1",
+      "input_token_length": 72,
+      "input_truncated": false,
+      "component_status": {
+        "reactant": "ok",
+        "product": "ok",
+        "catalyst": "ok",
+        "reagent": "blank",
+        "reagent_slot_filled": true
+      },
+      "raw_model_output": 81.971764,
+      "clipped_prediction_percent": 81.971764,
+      "was_clipped": false,
+      "output_unit": "percent (0-100)",
+      "reaction_id": "X056"
+    },
+    {
+      "id": "X057::phase3_top1",
+      "model_input": "REACTANT:CC(=O)Cl.Nc1ccc(OC(=O)c2ccccc2[N+](=O)[O-])cc1REAGENT:CCN(CC)CCPRODUCT:CC(=O)Nc1ccc(OC(=O)c2ccccc2[N+](=O)[O-])cc1",
+      "input_token_length": 88,
+      "input_truncated": false,
+      "component_status": {
+        "reactant": "ok",
+        "product": "ok",
+        "catalyst": "blank",
+        "reagent": "ok",
+        "reagent_slot_filled": true
+      },
+      "raw_model_output": 86.279213,
+      "clipped_prediction_percent": 86.279213,
+      "was_clipped": false,
+      "output_unit": "percent (0-100)",
+      "reaction_id": "X057"
+    },
+    {
+      "id": "X058::phase3_top1",
+      "model_input": "REACTANT:Nc1ccc(O)cc1.O=C(O)c1ccccc1[N+](=O)[O-]REAGENT:CCN=C=NCCCN(C)C.CN(C)c1ccncc1.ClPRODUCT:Nc1ccc(OC(=O)c2ccccc2[N+](=O)[O-])cc1",
+      "input_token_length": 94,
+      "input_truncated": false,
+      "component_status": {
+        "reactant": "ok",
+        "product": "ok",
+        "catalyst": "ok",
+        "reagent": "ok",
+        "reagent_slot_filled": true
+      },
+      "raw_model_output": 67.233765,
+      "clipped_prediction_percent": 67.233765,
+      "was_clipped": false,
+      "output_unit": "percent (0-100)",
+      "reaction_id": "X058"
+    },
+    {
+      "id": "X059::phase3_top1",
+      "model_input": "REACTANT:CC(=O)Nc1ccc(OC(=O)c2cccc(N)c2)cc1REAGENT:ClPRODUCT:CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1",
+      "input_token_length": 58,
+      "input_truncated": false,
+      "component_status": {
+        "reactant": "ok",
+        "product": "ok",
+        "catalyst": "blank",
+        "reagent": "ok",
+        "reagent_slot_filled": true
+      },
+      "raw_model_output": 80.104637,
+      "clipped_prediction_percent": 80.104637,
+      "was_clipped": false,
+      "output_unit": "percent (0-100)",
+      "reaction_id": "X059"
+    },
+    {
+      "id": "X060::phase3_top1",
+      "model_input": "REACTANT:CC(=O)Nc1ccc(OC(=O)c2cccc([N+](=O)[O-])c2)cc1REAGENT:[Pd]PRODUCT:CC(=O)Nc1ccc(OC(=O)c2cccc(N)c2)cc1",
+      "input_token_length": 76,
+      "input_truncated": false,
+      "component_status": {
+        "reactant": "ok",
+        "product": "ok",
+        "catalyst": "ok",
+        "reagent": "blank",
+        "reagent_slot_filled": true
+      },
+      "raw_model_output": 80.98941,
+      "clipped_prediction_percent": 80.98941,
+      "was_clipped": false,
+      "output_unit": "percent (0-100)",
+      "reaction_id": "X060"
+    },
+    {
+      "id": "X061::phase3_top1",
+      "model_input": "REACTANT:CC(=O)OC(C)=O.Nc1ccc(OC(=O)c2cccc([N+](=O)[O-])c2)cc1REAGENT: PRODUCT:CC(=O)Nc1ccc(OC(=O)c2cccc([N+](=O)[O-])c2)cc1",
+      "input_token_length": 92,
+      "input_truncated": false,
+      "component_status": {
+        "reactant": "ok",
+        "product": "ok",
+        "catalyst": "blank",
+        "reagent": "blank",
+        "reagent_slot_filled": false
+      },
+      "raw_model_output": 81.732193,
+      "clipped_prediction_percent": 81.732193,
+      "was_clipped": false,
+      "output_unit": "percent (0-100)",
+      "reaction_id": "X061"
+    },
+    {
+      "id": "X062::phase3_top1",
+      "model_input": "REACTANT:Nc1ccc(O)cc1.O=C(O)c1cccc([N+](=O)[O-])c1REAGENT:CCN=C=NCCCN(C)C.CN(C)c1ccncc1.ClPRODUCT:Nc1ccc(OC(=O)c2cccc([N+](=O)[O-])c2)cc1",
+      "input_token_length": 98,
+      "input_truncated": false,
+      "component_status": {
+        "reactant": "ok",
+        "product": "ok",
+        "catalyst": "ok",
+        "reagent": "ok",
+        "reagent_slot_filled": true
+      },
+      "raw_model_output": 62.349613,
+      "clipped_prediction_percent": 62.349613,
+      "was_clipped": false,
+      "output_unit": "percent (0-100)",
+      "reaction_id": "X062"
+    },
+    {
+      "id": "X065::phase3_top1",
+      "model_input": "REACTANT:BrCc1c2ccccc2c(CBr)c2ccccc12.CC(=O)OREAGENT:CC(=O)[O-].O.[K+]PRODUCT:CC(=O)OCc1c2ccccc2c(CBr)c2ccccc12",
+      "input_token_length": 75,
+      "input_truncated": false,
+      "component_status": {
+        "reactant": "ok",
+        "product": "ok",
+        "catalyst": "blank",
+        "reagent": "ok",
+        "reagent_slot_filled": true
+      },
+      "raw_model_output": 76.177773,
+      "clipped_prediction_percent": 76.177773,
+      "was_clipped": false,
+      "output_unit": "percent (0-100)",
+      "reaction_id": "X065"
+    },
+    {
+      "id": "X071::phase3_top1",
+      "model_input": "REACTANT:CC(=O)O.CC(=O)OCc1c2ccccc2c(CCl)c2ccccc12REAGENT:CC(=O)[O-].[Na+]PRODUCT:CC(=O)OCc1c2ccccc2c(COC(C)=O)c2ccccc12",
+      "input_token_length": 84,
+      "input_truncated": false,
+      "component_status": {
+        "reactant": "ok",
+        "product": "ok",
+        "catalyst": "blank",
+        "reagent": "ok",
+        "reagent_slot_filled": true
+      },
+      "raw_model_output": 79.273445,
+      "clipped_prediction_percent": 79.273445,
+      "was_clipped": false,
+      "output_unit": "percent (0-100)",
+      "reaction_id": "X071"
+    }
+  ]
+}

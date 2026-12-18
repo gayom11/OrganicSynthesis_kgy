@@ -1,0 +1,183 @@
+{
+  "generated_at": "2026-12-17T10:52:36Z",
+  "target_canonical_smiles": "CC(=O)Nc1ccc(O)cc1",
+  "primary_route": {
+    "route_id": "R009",
+    "role": "primary",
+    "original_rank": 9,
+    "original_route_id": 8,
+    "mcda_rank": 1,
+    "mcda_total_score": 0.991663,
+    "strategy_cluster_id": "C01",
+    "strategy_name": "단일 단계: C-N 결합 형성",
+    "total_reaction_count": 1,
+    "longest_linear_sequence": 1,
+    "starting_materials": [
+      {
+        "canonical_smiles": "CC(=O)O",
+        "in_stock": true
+      },
+      {
+        "canonical_smiles": "Nc1ccc(O)cc1",
+        "in_stock": true
+      }
+    ],
+    "intermediates": [],
+    "reactions": [
+      {
+        "step_id": "R009-S01",
+        "reaction_id": "X009",
+        "forward_step": 1,
+        "reaction_smiles": "CC(=O)O.Nc1ccc(O)cc1>>CC(=O)Nc1ccc(O)cc1",
+        "reaction_class": "C-N 결합 형성",
+        "named_reaction_top": null,
+        "policy_probability": 0.003100000089034438,
+        "leaving_group_signature": "O"
+      }
+    ],
+    "feasibility_status": "plausible_but_unverified",
+    "high_severity_finding_count": "0",
+    "pareto_status": "optimal",
+    "rank_stability": "매우 안정적",
+    "mc_top1_fraction": "1.0",
+    "selection_rule": "모든 조건을 충족하는 경로가 없어 종합 점수 1위를 선정했다",
+    "selection_reasons": null,
+    "selection_checks": null
+  },
+  "alternative_route": {
+    "route_id": "R003",
+    "role": "alternative",
+    "original_rank": 3,
+    "original_route_id": 2,
+    "mcda_rank": 13,
+    "mcda_total_score": 0.830215,
+    "strategy_cluster_id": "C02",
+    "strategy_name": "단일 단계: 작용기 변환",
+    "total_reaction_count": 1,
+    "longest_linear_sequence": 1,
+    "starting_materials": [
+      {
+        "canonical_smiles": "COc1ccc(NC(C)=O)cc1",
+        "in_stock": true
+      }
+    ],
+    "intermediates": [],
+    "reactions": [
+      {
+        "step_id": "R003-S01",
+        "reaction_id": "X003",
+        "forward_step": 1,
+        "reaction_smiles": "COc1ccc(NC(C)=O)cc1>>CC(=O)Nc1ccc(O)cc1",
+        "reaction_class": "작용기 변환",
+        "named_reaction_top": null,
+        "policy_probability": 0.08399999886751175,
+        "leaving_group_signature": null
+      }
+    ],
+    "feasibility_status": "plausible_but_unverified",
+    "high_severity_finding_count": "0",
+    "pareto_status": "optimal",
+    "rank_stability": "보통",
+    "mc_top1_fraction": "0.0",
+    "selection_rule": "대표 경로와 구조·전략군이 다르면서 Pareto 상태와 출발물질 대비에서 비교 가치가 가장 큰 경로. 종합 순위 2위라는 이유만으로 고르지 않았다.",
+    "selection_reasons": [
+      "어떤 목적 변수 집합에서는 Pareto 최적이다",
+      "모든 목적 변수 집합에서 Pareto 최적이다"
+    ],
+    "selection_checks": null
+  },
+  "research_route": {
+    "route_id": "R019",
+    "role": "research",
+    "original_rank": 19,
+    "original_route_id": 18,
+    "mcda_rank": 11,
+    "mcda_total_score": 0.834068,
+    "strategy_cluster_id": "C03",
+    "strategy_name": "정방향 순서: C-N 결합 형성 → 작용기 변환",
+    "total_reaction_count": 2,
+    "longest_linear_sequence": 2,
+    "starting_materials": [
+      {
+        "canonical_smiles": "CC(=O)OC(C)=O",
+        "in_stock": true
+      },
+      {
+        "canonical_smiles": "Nc1ccc(O)cc1Br",
+        "in_stock": true
+      }
+    ],
+    "intermediates": [
+      "CC(=O)Nc1ccc(O)cc1Br"
+    ],
+    "reactions": [
+      {
+        "step_id": "R019-S02",
+        "reaction_id": "X020",
+        "forward_step": 1,
+        "reaction_smiles": "CC(=O)OC(C)=O.Nc1ccc(O)cc1Br>>CC(=O)Nc1ccc(O)cc1Br",
+        "reaction_class": "C-N 결합 형성",
+        "named_reaction_top": null,
+        "policy_probability": 0.30070000886917114,
+        "leaving_group_signature": "O"
+      },
+      {
+        "step_id": "R019-S01",
+        "reaction_id": "X019",
+        "forward_step": 2,
+        "reaction_smiles": "CC(=O)Nc1ccc(O)cc1Br>>CC(=O)Nc1ccc(O)cc1",
+        "reaction_class": "작용기 변환",
+        "named_reaction_top": null,
+        "policy_probability": 0.0007999999797903001,
+        "leaving_group_signature": null
+      }
+    ],
+    "feasibility_status": "plausible_but_unverified",
+    "high_severity_finding_count": "0",
+    "pareto_status": "dominated",
+    "rank_stability": "보통",
+    "mc_top1_fraction": "0.0",
+    "selection_rule": "후속 조건·수율 모델 분석에 쓸 근거가 이미 있거나 모델의 적용 범위 한계를 설명하기에 적합한 경로",
+    "selection_reasons": [
+      "Phase 1 에서 이미 조건 예측을 실행한 반응 2개를 포함한다",
+      "대표·대안 경로와 전략군이 다르다"
+    ],
+    "selection_checks": null
+  },
+  "phase1_selected_route_id": "R019",
+  "phase1_selected_original_index": 18,
+  "selection_decisions": [
+    {
+      "role": "primary",
+      "route_id": "R009",
+      "rule": "모든 조건을 충족하는 경로가 없어 종합 점수 1위를 선정했다"
+    },
+    {
+      "role": "alternative",
+      "route_id": "R003",
+      "selection_score": 3.87,
+      "reasons": [
+        "어떤 목적 변수 집합에서는 Pareto 최적이다",
+        "모든 목적 변수 집합에서 Pareto 최적이다"
+      ],
+      "rule": "대표 경로와 구조·전략군이 다르면서 Pareto 상태와 출발물질 대비에서 비교 가치가 가장 큰 경로. 종합 순위 2위라는 이유만으로 고르지 않았다.",
+      "considered_count": 42
+    },
+    {
+      "role": "research",
+      "route_id": "R019",
+      "selection_score": 7.0,
+      "reasons": [
+        "Phase 1 에서 이미 조건 예측을 실행한 반응 2개를 포함한다",
+        "대표·대안 경로와 전략군이 다르다"
+      ],
+      "rule": "후속 조건·수율 모델 분석에 쓸 근거가 이미 있거나 모델의 적용 범위 한계를 설명하기에 적합한 경로",
+      "considered_count": 37
+    }
+  ],
+  "notices": [
+    "연구용 경로는 실제 최적 합성 경로와 다를 수 있다.",
+    "대표 경로 선정은 연구자가 정의한 가중치에 따른 결과이며 실험적 우수성을 뜻하지 않는다.",
+    "Stock 등재는 실제 구매 가능성을 뜻하지 않는다."
+  ]
+}

@@ -1,0 +1,34 @@
+[
+  {
+    "forward_step": 1,
+    "unique_reaction_id": "U2",
+    "forward_reaction_smiles": "Nc1ccccc1S.ClCCNCCCl>>Sc1ccccc1N1CCNCC1",
+    "supported_reaction_class": null,
+    "aizynth_template_label": "0.0 Unrecognized",
+    "policy_name": "uspto",
+    "policy_probability": 0.19660000503063202,
+    "template_hash": "9acbd909cbeadb2e8eabaddbc4389a50c4eb0012bbd26ee846603e340a120837",
+    "retrosynthetic_depth": 2,
+    "reactants": [
+      "Nc1ccccc1S",
+      "ClCCNCCCl"
+    ],
+    "product": "Sc1ccccc1N1CCNCC1"
+  },
+  {
+    "forward_step": 2,
+    "unique_reaction_id": "U1",
+    "forward_reaction_smiles": "Cc1ccc(N)c(C)c1.Sc1ccccc1N1CCNCC1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+    "supported_reaction_class": null,
+    "aizynth_template_label": "0.0 Unrecognized",
+    "policy_name": "uspto",
+    "policy_probability": 0.579200029373169,
+    "template_hash": "fe7b85ae4dbcd28d7d87ad7b0715aea844f346fbc2369cffc9fbc03cb30daa12",
+    "retrosynthetic_depth": 1,
+    "reactants": [
+      "Cc1ccc(N)c(C)c1",
+      "Sc1ccccc1N1CCNCC1"
+    ],
+    "product": "Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1"
+  }
+]

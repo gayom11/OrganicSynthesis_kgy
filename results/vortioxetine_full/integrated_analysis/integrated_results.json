@@ -1,0 +1,2099 @@
+{
+ "phase": 10,
+ "purpose": "Phase 1~9 의 실제 결과를 하나의 구조로 묶는다. 새 모델을 돌리거나 새 결과를 만들지 않았다.",
+ "phase_verdicts": {
+  "1": {
+   "technical_implementation": "GO",
+   "objective_achievement": "GO",
+   "verdict_source": "docs/phase1_summary.md · 본문 표기",
+   "note": null
+  },
+  "2": {
+   "technical_implementation": "not_recorded",
+   "objective_achievement": "not_recorded",
+   "verdict_source": "판정이 문서에 명시돼 있지 않다",
+   "note": "작업은 끝났으나 GO/CONDITIONAL GO 판정을 문서에 따로 적지 않은 단계다. 없는 판정을 지어내지 않는다."
+  },
+  "3": {
+   "technical_implementation": "not_recorded",
+   "objective_achievement": "not_recorded",
+   "verdict_source": "판정이 문서에 명시돼 있지 않다",
+   "note": "작업은 끝났으나 GO/CONDITIONAL GO 판정을 문서에 따로 적지 않은 단계다. 없는 판정을 지어내지 않는다."
+  },
+  "4": {
+   "technical_implementation": "GO",
+   "objective_achievement": "CONDITIONAL GO",
+   "verdict_source": "phase4_summary.json · verdict",
+   "note": null
+  },
+  "5": {
+   "technical_implementation": "CONDITIONAL GO",
+   "objective_achievement": "CONDITIONAL GO",
+   "verdict_source": "phase5_summary.json · verdict",
+   "note": null
+  },
+  "6": {
+   "technical_implementation": "GO",
+   "objective_achievement": "CONDITIONAL GO",
+   "verdict_source": "docs/phase6_summary.md · 본문 표기",
+   "note": null
+  },
+  "7": {
+   "technical_implementation": "GO",
+   "objective_achievement": "GO",
+   "verdict_source": "phase7_summary.json · verdict",
+   "note": null
+  },
+  "8": {
+   "technical_implementation": "GO",
+   "objective_achievement": "GO",
+   "verdict_source": "phase8_summary.json · verdict",
+   "note": null
+  },
+  "9": {
+   "technical_implementation": "GO",
+   "objective_achievement": "GO",
+   "verdict_source": "phase9_summary.json · verdict + technical_implementation",
+   "note": null
+  }
+ },
+ "key_reaction_selection": {
+  "reactions": [
+   "X004",
+   "X009",
+   "X019"
+  ],
+  "reason_by_reaction": {
+   "X004": "대표 경로가 쓰는 반응",
+   "X009": "다른 모델과 공통으로 나온 반응",
+   "X019": "다른 모델과 공통으로 나온 반응"
+  },
+  "candidates_considered": [
+   "X004",
+   "X005",
+   "X006",
+   "X009",
+   "X019",
+   "X020"
+  ],
+  "how": "자료에서 골랐다: 대표 경로가 쓰는 반응, 다른 모델과 공통인 반응, 문헌 근거가 있는 반응 순",
+  "note": "경로 순위를 다시 매기지 않았다. 경로 분석이 기록한 대표 경로를 그대로 쓴다."
+ },
+ "data_audit": [
+  {
+   "phase": 1,
+   "summary_json": null,
+   "summary_doc": {
+    "path": "docs/phase1_summary.md",
+    "sha256": "a64e2ae5172ebc0d06efd2eccc423f3098e18c7a2844313e46c507c24efc8334",
+    "bytes": 18510
+   },
+   "report_evidence": null,
+   "limitations_doc": null
+  },
+  {
+   "phase": 2,
+   "summary_json": {
+    "path": "C:/Users/KKY/OneDrive - 덕성여자대학교/바탕 화면/organic_synthesis_kgy/results/vortioxetine_full/route_analysis/phase2_summary.json",
+    "sha256": "f2e4e6e5118217e6311ea3e450f49f2aae1a978e6d83cbef111c82de0c927b9a",
+    "bytes": 48179
+   },
+   "summary_doc": {
+    "path": "docs/phase2_summary.md",
+    "sha256": "33a3ffa9fdf6d9051dfb1635cfb26135ff3865ca0118d71e7fce0f81cbaf7beb",
+    "bytes": 10334
+   },
+   "report_evidence": {
+    "path": "C:/Users/KKY/OneDrive - 덕성여자대학교/바탕 화면/organic_synthesis_kgy/results/vortioxetine_full/route_analysis/report_evidence.json",
+    "sha256": "b5c4824e8fdb498c731e3147006105ee4e46aa871d056d3ca8b64acf27b47bbe",
+    "bytes": 15773
+   },
+   "limitations_doc": {
+    "path": "docs/phase2_limitations.md",
+    "sha256": "e33fe0c8b43109057147035b23530f262a3f1bf45589f2cfdb284b65f6154caa"
+   }
+  },
+  {
+   "phase": 3,
+   "summary_json": {
+    "path": "C:/Users/KKY/OneDrive - 덕성여자대학교/바탕 화면/organic_synthesis_kgy/results/vortioxetine_full/condition_prediction/phase3_summary.json",
+    "sha256": "085460e7e664e6088a835afed01c0867d493c92b4d2da68e1d8d2314e5d0aec4",
+    "bytes": 5584
+   },
+   "summary_doc": {
+    "path": "docs/phase3_summary.md",
+    "sha256": "86b2ceca28f578f6a8e6c6a6fd80940757fa70fdaa2880d0f5f380f84ac46ab6",
+    "bytes": 7253
+   },
+   "report_evidence": null,
+   "limitations_doc": {
+    "path": "docs/phase3_limitations.md",
+    "sha256": "e47f4a5bb90195111b91364c19672e03864bb44442032696c64f3395e9b61487"
+   }
+  },
+  {
+   "phase": 4,
+   "summary_json": {
+    "path": "C:/Users/KKY/OneDrive - 덕성여자대학교/바탕 화면/organic_synthesis_kgy/results/vortioxetine_full/yield_prediction/phase4_summary.json",
+    "sha256": "840b265612c55a87cc78a71efced5ab398cbde41bbb3eb5bf58a560574b8e198",
+    "bytes": 3630
+   },
+   "summary_doc": {
+    "path": "docs/phase4_summary.md",
+    "sha256": "5515dc3246e1438412c5d7d676823a5839ae4aae4f80d56b8dca2985c4245408",
+    "bytes": 11501
+   },
+   "report_evidence": {
+    "path": "C:/Users/KKY/OneDrive - 덕성여자대학교/바탕 화면/organic_synthesis_kgy/results/vortioxetine_full/yield_prediction/analysis/report_evidence.json",
+    "sha256": "8328c5047cdfbc73537b2c5e31c16df05ea43ead65d78be88b87e3675a3d7cd1",
+    "bytes": 14665
+   },
+   "limitations_doc": {
+    "path": "docs/phase4_limitations.md",
+    "sha256": "7b26b23cfb43ef1141519f821f049e3f828baf06101e8fc8840ffefcf5039b3b"
+   }
+  },
+  {
+   "phase": 5,
+   "summary_json": {
+    "path": "C:/Users/KKY/OneDrive - 덕성여자대학교/바탕 화면/organic_synthesis_kgy/results/vortioxetine_full/literature_validation/phase5_summary.json",
+    "sha256": "bd1b1457dc1e3323b372cc574f22b611f48be0f03f92277da88b1343cc607189",
+    "bytes": 5486
+   },
+   "summary_doc": {
+    "path": "docs/phase5_summary.md",
+    "sha256": "7837d435f1db6558d0fb479deff219b17bb7ce805e58d97febbbc08773cebc95",
+    "bytes": 9489
+   },
+   "report_evidence": {
+    "path": "C:/Users/KKY/OneDrive - 덕성여자대학교/바탕 화면/organic_synthesis_kgy/results/vortioxetine_full/literature_validation/analysis/report_evidence.json",
+    "sha256": "c38d7888af2e1aa0afddf9233275f1ee2b2df1d288a08b1be535ee0a8b5c29be",
+    "bytes": 24366
+   },
+   "limitations_doc": {
+    "path": "docs/phase5_limitations.md",
+    "sha256": "36ecd67b0d7fe59eb897ebd717355d7deb6193f301a750199e85769ebad2731b"
+   }
+  },
+  {
+   "phase": 6,
+   "summary_json": {
+    "path": "C:/Users/KKY/OneDrive - 덕성여자대학교/바탕 화면/organic_synthesis_kgy/results/vortioxetine_full/synthex_comparison/phase6_summary.json",
+    "sha256": "0c6800f17bb600280108494a50482d0a4911d2c0b46f7987291dd6639963177a",
+    "bytes": 5278
+   },
+   "summary_doc": {
+    "path": "docs/phase6_summary.md",
+    "sha256": "c70f8585305aa266ef10edcc53e6c55692615b1084868e8e927f4c170c128b86",
+    "bytes": 8161
+   },
+   "report_evidence": {
+    "path": "C:/Users/KKY/OneDrive - 덕성여자대학교/바탕 화면/organic_synthesis_kgy/results/vortioxetine_full/synthex_comparison/report_evidence.json",
+    "sha256": "ba5b44ed04c9031628a50c10ed2fbbf147e534976379026865697d85f55f1401",
+    "bytes": 5380
+   },
+   "limitations_doc": {
+    "path": "docs/phase6_limitations.md",
+    "sha256": "8c8090fb568f7ae97ba9c02ea681f3bcdf9019eb9acec09e0c002cc28fbf7fe9"
+   }
+  },
+  {
+   "phase": 7,
+   "summary_json": {
+    "path": "C:/Users/KKY/OneDrive - 덕성여자대학교/바탕 화면/organic_synthesis_kgy/results/vortioxetine_full/quantum_chemistry/phase7_summary.json",
+    "sha256": "d26fa8cec6d881153b1963841dabbcb5c1c5ad4de323e51faaeb32c69d5d0a49",
+    "bytes": 23148
+   },
+   "summary_doc": {
+    "path": "docs/phase7_summary.md",
+    "sha256": "ab48c57c2a46259004d6fe9cf76c77487d1aafd7310687efdb938ff8473e5748",
+    "bytes": 13108
+   },
+   "report_evidence": {
+    "path": "C:/Users/KKY/OneDrive - 덕성여자대학교/바탕 화면/organic_synthesis_kgy/results/vortioxetine_full/quantum_chemistry/report_evidence.json",
+    "sha256": "65d2e066eff79c0a3d9b8779b5d781898811316d95916f7eef121352951dc132",
+    "bytes": 49417
+   },
+   "limitations_doc": {
+    "path": "docs/phase7_limitations.md",
+    "sha256": "87781ab499246dbb0b2c3ddca5ec1eb9402e7de2f4faf7e575fd69f65764920d"
+   }
+  },
+  {
+   "phase": 8,
+   "summary_json": {
+    "path": "C:/Users/KKY/OneDrive - 덕성여자대학교/바탕 화면/organic_synthesis_kgy/results/vortioxetine_full/physicochemical_properties/phase8_summary.json",
+    "sha256": "4354b11f1ed6358650460f3387fcd7f83e4e88643e696424681ed9c268135790",
+    "bytes": 8007
+   },
+   "summary_doc": {
+    "path": "docs/phase8_summary.md",
+    "sha256": "4451a2d40622960e4d107e9a070c0397c6fbe2a6d25aed07fcb0547a35b420a2",
+    "bytes": 7339
+   },
+   "report_evidence": {
+    "path": "C:/Users/KKY/OneDrive - 덕성여자대학교/바탕 화면/organic_synthesis_kgy/results/vortioxetine_full/physicochemical_properties/report_evidence.json",
+    "sha256": "bd270ca7881abb38d4cc21749f125f7a6bb5b83bf1faae1170a9ddfcf674914b",
+    "bytes": 36173
+   },
+   "limitations_doc": {
+    "path": "docs/phase8_limitations.md",
+    "sha256": "176c85adea6e4528dc818f5a0c9cc3962bbb747b474b85286a2f57b92274ae16"
+   }
+  },
+  {
+   "phase": 9,
+   "summary_json": {
+    "path": "C:/Users/KKY/OneDrive - 덕성여자대학교/바탕 화면/organic_synthesis_kgy/results/vortioxetine_full/structure_visualization/phase9_summary.json",
+    "sha256": "4524aa49a93520e7c92da13e5ecbcc78cfe29c9a8a157e89166cab13274bd24f",
+    "bytes": 5420
+   },
+   "summary_doc": {
+    "path": "docs/phase9_summary.md",
+    "sha256": "0c67bf068ad243708e061e421d1a7479a2a66fe628003b2a7670a012425c41b7",
+    "bytes": 10196
+   },
+   "report_evidence": {
+    "path": "C:/Users/KKY/OneDrive - 덕성여자대학교/바탕 화면/organic_synthesis_kgy/results/vortioxetine_full/structure_visualization/report_evidence.json",
+    "sha256": "af319f2980367a437a5f4d48ad8027328876d5600e237881a53317f09e9bd9d7",
+    "bytes": 28279
+   },
+   "limitations_doc": {
+    "path": "docs/phase9_limitations.md",
+    "sha256": "3ee98f67e1d09e3332a0cab2e61ef0ae617a30234be65aa11b5d2d57b2c43cc6"
+   }
+  }
+ ],
+ "identifiers": {
+  "counts": {
+   "route_id": 359,
+   "reaction_id": 357,
+   "molecule_id": 13,
+   "conformer_id": 24,
+   "representative_conformer_id": 13,
+   "property_prediction_id": 11,
+   "visualization_id": 10,
+   "literature_evidence_id": 11,
+   "literature_example_id": 18
+  },
+  "values": {
+   "route_id": [
+    "R001",
+    "R002",
+    "R003",
+    "R004",
+    "R005",
+    "R006",
+    "R007",
+    "R008",
+    "R009",
+    "R010",
+    "R011",
+    "R012",
+    "R013",
+    "R014",
+    "R015",
+    "R016",
+    "R017",
+    "R018",
+    "R019",
+    "R020",
+    "R021",
+    "R022",
+    "R023",
+    "R024",
+    "R025",
+    "R026",
+    "R027",
+    "R028",
+    "R029",
+    "R030",
+    "R031",
+    "R032",
+    "R033",
+    "R034",
+    "R035",
+    "R036",
+    "R037",
+    "R038",
+    "R039",
+    "R040",
+    "R041",
+    "R042",
+    "R043",
+    "R044",
+    "R045",
+    "R046",
+    "R047",
+    "R048",
+    "R049",
+    "R050",
+    "R051",
+    "R052",
+    "R053",
+    "R054",
+    "R055",
+    "R056",
+    "R057",
+    "R058",
+    "R059",
+    "R060",
+    "R061",
+    "R062",
+    "R063",
+    "R064",
+    "R065",
+    "R066",
+    "R067",
+    "R068",
+    "R069",
+    "R070",
+    "R071",
+    "R072",
+    "R073",
+    "R074",
+    "R075",
+    "R076",
+    "R077",
+    "R078",
+    "R079",
+    "R080",
+    "R081",
+    "R082",
+    "R083",
+    "R084",
+    "R085",
+    "R086",
+    "R087",
+    "R088",
+    "R089",
+    "R090",
+    "R091",
+    "R092",
+    "R093",
+    "R094",
+    "R095",
+    "R096",
+    "R097",
+    "R098",
+    "R099",
+    "R100",
+    "R101",
+    "R102",
+    "R103",
+    "R104",
+    "R105",
+    "R106",
+    "R107",
+    "R108",
+    "R109",
+    "R110",
+    "R111",
+    "R112",
+    "R113",
+    "R114",
+    "R115",
+    "R116",
+    "R117",
+    "R118",
+    "R119",
+    "R120",
+    "R121",
+    "R122",
+    "R123",
+    "R124",
+    "R125",
+    "R126",
+    "R127",
+    "R128",
+    "R129",
+    "R130",
+    "R131",
+    "R132",
+    "R133",
+    "R134",
+    "R135",
+    "R136",
+    "R137",
+    "R138",
+    "R139",
+    "R140",
+    "R141",
+    "R142",
+    "R143",
+    "R144",
+    "R145",
+    "R146",
+    "R147",
+    "R148",
+    "R149",
+    "R150",
+    "R151",
+    "R152",
+    "R153",
+    "R154",
+    "R155",
+    "R156",
+    "R157",
+    "R158",
+    "R159",
+    "R160",
+    "R161",
+    "R162",
+    "R163",
+    "R164",
+    "R165",
+    "R166",
+    "R167",
+    "R168",
+    "R169",
+    "R170",
+    "R171",
+    "R172",
+    "R173",
+    "R174",
+    "R175",
+    "R176",
+    "R177",
+    "R178",
+    "R179",
+    "R180",
+    "R181",
+    "R182",
+    "R183",
+    "R184",
+    "R185",
+    "R186",
+    "R187",
+    "R188",
+    "R189",
+    "R190",
+    "R191",
+    "R192",
+    "R193",
+    "R194",
+    "R195",
+    "R196",
+    "R197",
+    "R198",
+    "R199",
+    "R200",
+    "R201",
+    "R202",
+    "R203",
+    "R204",
+    "R205",
+    "R206",
+    "R207",
+    "R208",
+    "R209",
+    "R210",
+    "R211",
+    "R212",
+    "R213",
+    "R214",
+    "R215",
+    "R216",
+    "R217",
+    "R218",
+    "R219",
+    "R220",
+    "R221",
+    "R222",
+    "R223",
+    "R224",
+    "R225",
+    "R226",
+    "R227",
+    "R228",
+    "R229",
+    "R230",
+    "R231",
+    "R232",
+    "R233",
+    "R234",
+    "R235",
+    "R236",
+    "R237",
+    "R238",
+    "R239",
+    "R240",
+    "R241",
+    "R242",
+    "R243",
+    "R244",
+    "R245",
+    "R246",
+    "R247",
+    "R248",
+    "R249",
+    "R250",
+    "R251",
+    "R252",
+    "R253",
+    "R254",
+    "R255",
+    "R256",
+    "R257",
+    "R258",
+    "R259",
+    "R260",
+    "R261",
+    "R262",
+    "R263",
+    "R264",
+    "R265",
+    "R266",
+    "R267",
+    "R268",
+    "R269",
+    "R270",
+    "R271",
+    "R272",
+    "R273",
+    "R274",
+    "R275",
+    "R276",
+    "R277",
+    "R278",
+    "R279",
+    "R280",
+    "R281",
+    "R282",
+    "R283",
+    "R284",
+    "R285",
+    "R286",
+    "R287",
+    "R288",
+    "R289",
+    "R290",
+    "R291",
+    "R292",
+    "R293",
+    "R294",
+    "R295",
+    "R296",
+    "R297",
+    "R298",
+    "R299",
+    "R300",
+    "R301",
+    "R302",
+    "R303",
+    "R304",
+    "R305",
+    "R306",
+    "R307",
+    "R308",
+    "R309",
+    "R310",
+    "R311",
+    "R312",
+    "R313",
+    "R314",
+    "R315",
+    "R316",
+    "R317",
+    "R318",
+    "R319",
+    "R320",
+    "R321",
+    "R322",
+    "R323",
+    "R324",
+    "R325",
+    "R326",
+    "R327",
+    "R328",
+    "R329",
+    "R330",
+    "R331",
+    "R332",
+    "R333",
+    "R334",
+    "R335",
+    "R336",
+    "R337",
+    "R338",
+    "R339",
+    "R340",
+    "R341",
+    "R342",
+    "R343",
+    "R344",
+    "R345",
+    "R346",
+    "R347",
+    "R348",
+    "R349",
+    "R350",
+    "R351",
+    "R352",
+    "R353",
+    "R354",
+    "R355",
+    "R356",
+    "R357",
+    "R358",
+    "R359"
+   ],
+   "reaction_id": [
+    "X001",
+    "X002",
+    "X003",
+    "X004",
+    "X005",
+    "X006",
+    "X007",
+    "X008",
+    "X009",
+    "X010",
+    "X011",
+    "X012",
+    "X013",
+    "X014",
+    "X015",
+    "X016",
+    "X017",
+    "X018",
+    "X019",
+    "X020",
+    "X021",
+    "X022",
+    "X023",
+    "X024",
+    "X025",
+    "X026",
+    "X027",
+    "X028",
+    "X029",
+    "X030",
+    "X031",
+    "X032",
+    "X033",
+    "X034",
+    "X035",
+    "X036",
+    "X037",
+    "X038",
+    "X039",
+    "X040",
+    "X041",
+    "X042",
+    "X043",
+    "X044",
+    "X045",
+    "X046",
+    "X047",
+    "X048",
+    "X049",
+    "X050",
+    "X051",
+    "X052",
+    "X053",
+    "X054",
+    "X055",
+    "X056",
+    "X057",
+    "X058",
+    "X059",
+    "X060",
+    "X061",
+    "X062",
+    "X063",
+    "X064",
+    "X065",
+    "X066",
+    "X067",
+    "X068",
+    "X069",
+    "X070",
+    "X071",
+    "X072",
+    "X073",
+    "X074",
+    "X075",
+    "X076",
+    "X077",
+    "X078",
+    "X079",
+    "X080",
+    "X081",
+    "X082",
+    "X083",
+    "X084",
+    "X085",
+    "X086",
+    "X087",
+    "X088",
+    "X089",
+    "X090",
+    "X091",
+    "X092",
+    "X093",
+    "X094",
+    "X095",
+    "X096",
+    "X097",
+    "X098",
+    "X099",
+    "X100",
+    "X101",
+    "X102",
+    "X103",
+    "X104",
+    "X105",
+    "X106",
+    "X107",
+    "X108",
+    "X109",
+    "X110",
+    "X111",
+    "X112",
+    "X113",
+    "X114",
+    "X115",
+    "X116",
+    "X117",
+    "X118",
+    "X119",
+    "X120",
+    "X121",
+    "X122",
+    "X123",
+    "X124",
+    "X125",
+    "X126",
+    "X127",
+    "X128",
+    "X129",
+    "X130",
+    "X131",
+    "X132",
+    "X133",
+    "X134",
+    "X135",
+    "X136",
+    "X137",
+    "X138",
+    "X139",
+    "X140",
+    "X141",
+    "X142",
+    "X143",
+    "X144",
+    "X145",
+    "X146",
+    "X147",
+    "X148",
+    "X149",
+    "X150",
+    "X151",
+    "X152",
+    "X153",
+    "X154",
+    "X155",
+    "X156",
+    "X157",
+    "X158",
+    "X159",
+    "X160",
+    "X161",
+    "X162",
+    "X163",
+    "X164",
+    "X165",
+    "X166",
+    "X167",
+    "X168",
+    "X169",
+    "X170",
+    "X171",
+    "X172",
+    "X173",
+    "X174",
+    "X175",
+    "X176",
+    "X177",
+    "X178",
+    "X179",
+    "X180",
+    "X181",
+    "X182",
+    "X183",
+    "X184",
+    "X185",
+    "X186",
+    "X187",
+    "X188",
+    "X189",
+    "X190",
+    "X191",
+    "X192",
+    "X193",
+    "X194",
+    "X195",
+    "X196",
+    "X197",
+    "X198",
+    "X199",
+    "X200",
+    "X201",
+    "X202",
+    "X203",
+    "X204",
+    "X205",
+    "X206",
+    "X207",
+    "X208",
+    "X209",
+    "X210",
+    "X211",
+    "X212",
+    "X213",
+    "X214",
+    "X215",
+    "X216",
+    "X217",
+    "X218",
+    "X219",
+    "X220",
+    "X221",
+    "X222",
+    "X223",
+    "X224",
+    "X225",
+    "X226",
+    "X227",
+    "X228",
+    "X229",
+    "X230",
+    "X231",
+    "X232",
+    "X233",
+    "X234",
+    "X235",
+    "X236",
+    "X237",
+    "X238",
+    "X239",
+    "X240",
+    "X241",
+    "X242",
+    "X243",
+    "X244",
+    "X245",
+    "X246",
+    "X247",
+    "X248",
+    "X249",
+    "X250",
+    "X251",
+    "X252",
+    "X253",
+    "X254",
+    "X255",
+    "X256",
+    "X257",
+    "X258",
+    "X259",
+    "X260",
+    "X261",
+    "X262",
+    "X263",
+    "X264",
+    "X265",
+    "X266",
+    "X267",
+    "X268",
+    "X269",
+    "X270",
+    "X271",
+    "X272",
+    "X273",
+    "X274",
+    "X275",
+    "X276",
+    "X277",
+    "X278",
+    "X279",
+    "X280",
+    "X281",
+    "X282",
+    "X283",
+    "X284",
+    "X285",
+    "X286",
+    "X287",
+    "X288",
+    "X289",
+    "X290",
+    "X291",
+    "X292",
+    "X293",
+    "X294",
+    "X295",
+    "X296",
+    "X297",
+    "X298",
+    "X299",
+    "X300",
+    "X301",
+    "X302",
+    "X303",
+    "X304",
+    "X305",
+    "X306",
+    "X307",
+    "X308",
+    "X309",
+    "X310",
+    "X311",
+    "X312",
+    "X313",
+    "X314",
+    "X315",
+    "X316",
+    "X317",
+    "X318",
+    "X319",
+    "X320",
+    "X321",
+    "X322",
+    "X323",
+    "X324",
+    "X325",
+    "X326",
+    "X327",
+    "X328",
+    "X329",
+    "X330",
+    "X331",
+    "X332",
+    "X333",
+    "X334",
+    "X335",
+    "X336",
+    "X337",
+    "X338",
+    "X339",
+    "X340",
+    "X341",
+    "X342",
+    "X343",
+    "X344",
+    "X345",
+    "X346",
+    "X347",
+    "X348",
+    "X349",
+    "X350",
+    "X351",
+    "X352",
+    "X353",
+    "X354",
+    "X355",
+    "X356",
+    "X357"
+   ],
+   "molecule_id": [
+    "M01",
+    "M02",
+    "M03",
+    "M04",
+    "M05",
+    "M06",
+    "M07",
+    "M08",
+    "M09",
+    "M10",
+    "M11",
+    "M12",
+    "M13"
+   ],
+   "conformer_id": [
+    "M01_c1",
+    "M01_c2",
+    "M02_c1",
+    "M03_c1",
+    "M03_c2",
+    "M03_c3",
+    "M04_c1",
+    "M04_c2",
+    "M05_c1",
+    "M05_c2",
+    "M05_c3",
+    "M06_c1",
+    "M06_c2",
+    "M06_c3",
+    "M07_c1",
+    "M07_c2",
+    "M07_c3",
+    "M08_c1",
+    "M09_c1",
+    "M10_c1",
+    "M11_c1",
+    "M11_c2",
+    "M12_c1",
+    "M13_c1"
+   ],
+   "representative_conformer_id": [
+    "M01_c1",
+    "M02_c1",
+    "M03_c3",
+    "M04_c2",
+    "M05_c2",
+    "M06_c2",
+    "M07_c3",
+    "M08_c1",
+    "M09_c1",
+    "M10_c1",
+    "M11_c1",
+    "M12_c1",
+    "M13_c1"
+   ],
+   "property_prediction_id": [
+    "PROP-M01",
+    "PROP-M02",
+    "PROP-M03",
+    "PROP-M04",
+    "PROP-M05",
+    "PROP-M06",
+    "PROP-M07",
+    "PROP-M08",
+    "PROP-M09",
+    "PROP-M10",
+    "PROP-M11"
+   ],
+   "visualization_id": [
+    "P9-V1",
+    "P9-V2",
+    "P9-V3",
+    "P9-V4-M01",
+    "P9-V4-M02",
+    "P9-V4-M03",
+    "P9-V4-M04",
+    "P9-V4-M05",
+    "P9-V4-M06",
+    "P9-V4-M07"
+   ],
+   "literature_evidence_id": [
+    "L01",
+    "L02",
+    "L03",
+    "L04",
+    "L05",
+    "L06",
+    "L07",
+    "L08",
+    "L09",
+    "L10",
+    "L11"
+   ],
+   "literature_example_id": [
+    "L01-EX17",
+    "L01-EX19",
+    "L01-EX20",
+    "L01-EX21",
+    "L01-EX23",
+    "L01-EX24",
+    "L01-EX25",
+    "L03-EX5",
+    "L05-EX2",
+    "L05-EX6",
+    "L05-EX7",
+    "L07-CB",
+    "L07-EX1",
+    "L07-EX4",
+    "L08-DESC",
+    "L09-EX1",
+    "L09-EX3",
+    "L09-EX6"
+   ]
+  }
+ },
+ "key_reactions": [
+  {
+   "reaction_id": "X004",
+   "route_id": "R004",
+   "route_role": "대표",
+   "routes_using_this_reaction": [
+    "R004"
+   ],
+   "routes_using_count": 1,
+   "reaction_class": "C-S 결합 형성",
+   "reaction_smiles": "Brc1ccccc1N1CCNCC1.Cc1ccc(S)c(C)c1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+   "molecules": [
+    "M01",
+    "M02",
+    "M03"
+   ],
+   "condition_prediction": {
+    "model": "Parrot",
+    "status": "predicted",
+    "reused_from_earlier_run": false,
+    "condition_count_recorded": 15,
+    "condition_count_in_raw_output": 15,
+    "raw_output_source_file": "results/vortioxetine_full/condition_prediction/raw/parrot_full_chunk_001.csv",
+    "raw_output_found": true,
+    "top_candidates": [
+     {
+      "rank": "top-1",
+      "catalyst1": null,
+      "solvent1": "CN1CCCC1=O",
+      "solvent2": null,
+      "reagent1": "Cl",
+      "reagent2": null,
+      "score": -1.7756
+     },
+     {
+      "rank": "top-2",
+      "catalyst1": "c1ccc([P](c2ccccc2)(c2ccccc2)[Pd]([P](c2ccccc2)(c2ccccc2)c2ccccc2)([P](c2ccccc2)(c2ccccc2)c2ccccc2)[P](c2ccccc2)(c2ccccc2)c2ccccc2)cc1",
+      "solvent1": "CN1CCCC1=O",
+      "solvent2": null,
+      "reagent1": "Cl",
+      "reagent2": null,
+      "score": -2.8492
+     },
+     {
+      "rank": "top-3",
+      "catalyst1": null,
+      "solvent1": "CN1CCCC1=O",
+      "solvent2": null,
+      "reagent1": "[K+].[OH-]",
+      "reagent2": null,
+      "score": -3.5052
+     }
+    ],
+    "slot_note": "Parrot 은 온도를 예측하지 않는다 (설정의 use_temperature 가 false).",
+    "note": "AI 가 제안한 조건이며 실험으로 확인한 조건이 아니다. 빈 슬롯은 모델이 해당 성분을 제안하지 않았다는 뜻이고 0 이 아니다."
+   },
+   "askcos_condition": null,
+   "yield_model": {
+    "model": "ReactionT5v2-yield",
+    "rows": 2,
+    "raw_output_available": true,
+    "raw_outputs": [
+     {
+      "condition_variant": "no_reagent",
+      "model": "ReactionT5v2-yield",
+      "raw_model_output": 63.91251,
+      "applicability_status": "not_applicable",
+      "accepted_yield_percent": null,
+      "reason": "독립 평가 R2 0.362929 가 기준 0.50 에 못 미친다 / 음성 대조군에서 성립하지 않는 반응과 구분되지 않는다 / 대상 예측 분산이 평가집합의 0.58 배로 좁다"
+     },
+     {
+      "condition_variant": "phase3_top1",
+      "model": "ReactionT5v2-yield",
+      "raw_model_output": 64.256294,
+      "applicability_status": "not_applicable",
+      "accepted_yield_percent": null,
+      "reason": "독립 평가 R2 0.362929 가 기준 0.50 에 못 미친다 / 음성 대조군에서 성립하지 않는 반응과 구분되지 않는다"
+     }
+    ],
+    "accepted_yield_percent": null,
+    "accepted_count": 0,
+    "status": "not_applicable",
+    "note": "원시 출력과 채택 수율은 다른 값이다. 채택된 수율은 없다. 원시 출력을 수율로 읽지 않는다."
+   },
+   "literature": {
+    "best_structural_match_level": "C",
+    "level_meaning": "동일한 약물 또는 동일 경로를 다루지만 생성물 또는 형성 결합이 달라 대상 반응과 직접 대응하지 않는다.",
+    "level_a_count": 0,
+    "level_b_count": 0,
+    "independent_families_level_a": 0,
+    "experimental_literature_yield": null,
+    "experimental_evidence_status": "미확보 (Level A 정확 일치 사례 없음. 아래 참고 자료만 존재)",
+    "note": "문헌 실험 수율은 AI 예측 수율과 다른 종류의 값이다. 이 과제에서 실험으로 재현하지 않았다."
+   },
+   "synthex": {
+    "strategies_matched": [
+     {
+      "strategy_index": 1,
+      "strategy_text": "Palladium- or copper-catalyzed C-S cross-coupling between 2,4-dimethylbenzenethiol and 1-(2-bromophenyl)piperazine.",
+      "matched": true,
+      "used_in_route_count": 1
+     }
+    ],
+    "status": "mapped"
+   },
+   "quantum_chemistry": {
+    "thermochemistry": {
+     "status": "computed",
+     "equation": "1-(2-bromophenyl)piperazine + 2,4-dimethylbenzenethiol -> vortioxetine + HBr",
+     "delta_h_kcal_mol": -4.979,
+     "delta_h_kj_mol": -20.832,
+     "atom_balanced": true,
+     "note": "형식 반응 엔탈피다. 활성화 에너지가 아니다."
+    },
+    "reaction_site_atoms": [
+     {
+      "ambiguous_mapping": false,
+      "charge_e": -0.143612,
+      "conformer_id": "M02_c1",
+      "element": "S",
+      "homo_contribution_pct": 68.213,
+      "lumo_contribution_pct": 67.683,
+      "molecule_id": "M02",
+      "mopac_index": 6,
+      "role": "reactant"
+     },
+     {
+      "ambiguous_mapping": false,
+      "charge_e": -0.049285,
+      "conformer_id": "M01_c1",
+      "element": "C",
+      "homo_contribution_pct": 4.227,
+      "lumo_contribution_pct": 14.017,
+      "molecule_id": "M01",
+      "mopac_index": 2,
+      "role": "reactant"
+     },
+     {
+      "ambiguous_mapping": false,
+      "charge_e": 0.048615,
+      "conformer_id": "M03_c3",
+      "element": "S",
+      "homo_contribution_pct": 69.343,
+      "lumo_contribution_pct": 21.016,
+      "molecule_id": "M03",
+      "mopac_index": 6,
+      "role": "product"
+     },
+     {
+      "ambiguous_mapping": false,
+      "charge_e": -0.19655,
+      "conformer_id": "M03_c3",
+      "element": "C",
+      "homo_contribution_pct": 1.848,
+      "lumo_contribution_pct": 16.513,
+      "molecule_id": "M03",
+      "mopac_index": 7,
+      "role": "product"
+     }
+    ],
+    "note": "PM7 반준경험적 계산값이다. 활성화 에너지나 전이 상태를 계산하지 않았다."
+   },
+   "physicochemical_properties": [
+    {
+     "molecule_id": "M01",
+     "role": "reactant",
+     "bp_estimated_c": 313.16,
+     "mp_estimated_c": 106.1,
+     "log_kow_estimated": 2.4342,
+     "exp_db_matched": false
+    },
+    {
+     "molecule_id": "M02",
+     "role": "reactant",
+     "bp_estimated_c": 216.25,
+     "mp_estimated_c": 3.64,
+     "log_kow_estimated": 3.7801,
+     "exp_db_matched": false
+    },
+    {
+     "molecule_id": "M03",
+     "role": "product",
+     "bp_estimated_c": 425.93,
+     "mp_estimated_c": 174.64,
+     "log_kow_estimated": 4.9363,
+     "exp_db_matched": false
+    }
+   ],
+   "structure_visualization": [
+    {
+     "molecule_id": "M01",
+     "role": "reactant",
+     "atom_order": 2,
+     "element": "C",
+     "nearest_nonbonded_heavy_a": 2.4066,
+     "nonbonded_heavy_within_4a": 6,
+     "molecule_surface_area_a2": 193.132446289062
+    },
+    {
+     "molecule_id": "M02",
+     "role": "reactant",
+     "atom_order": 6,
+     "element": "S",
+     "nearest_nonbonded_heavy_a": 2.7321,
+     "nonbonded_heavy_within_4a": 3,
+     "molecule_surface_area_a2": 152.725540161133
+    },
+    {
+     "molecule_id": "M03",
+     "role": "product",
+     "atom_order": 6,
+     "element": "S",
+     "nearest_nonbonded_heavy_a": 2.7072,
+     "nonbonded_heavy_within_4a": 8,
+     "molecule_surface_area_a2": 281.972412109375
+    },
+    {
+     "molecule_id": "M03",
+     "role": "product",
+     "atom_order": 7,
+     "element": "C",
+     "nearest_nonbonded_heavy_a": 2.416,
+     "nonbonded_heavy_within_4a": 8,
+     "molecule_surface_area_a2": 281.972412109375
+    }
+   ]
+  },
+  {
+   "reaction_id": "X009",
+   "route_id": "R008",
+   "route_role": "문헌 검증 대상 아님",
+   "routes_using_this_reaction": [
+    "R008",
+    "R009",
+    "R010",
+    "R011",
+    "R012",
+    "R013",
+    "R014",
+    "R015",
+    "R016",
+    "R101",
+    "R102",
+    "R261",
+    "R262",
+    "R263",
+    "R306",
+    "R307"
+   ],
+   "routes_using_count": 16,
+   "reaction_class": "C-N 결합 형성",
+   "reaction_smiles": "C1CNCCN1.Cc1ccc(Sc2ccccc2Br)c(C)c1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+   "molecules": [
+    "M03",
+    "M04",
+    "M05"
+   ],
+   "condition_prediction": {
+    "model": "Parrot",
+    "status": "reused",
+    "reused_from_earlier_run": true,
+    "condition_count_recorded": 15,
+    "condition_count_in_raw_output": 15,
+    "raw_output_source_file": "results/vortioxetine/raw/parrot_raw.csv",
+    "raw_output_found": true,
+    "top_candidates": [
+     {
+      "rank": "top-1",
+      "catalyst1": null,
+      "solvent1": "O",
+      "solvent2": null,
+      "reagent1": null,
+      "reagent2": null,
+      "score": -2.2461
+     },
+     {
+      "rank": "top-2",
+      "catalyst1": null,
+      "solvent1": "c1ccncc1",
+      "solvent2": null,
+      "reagent1": null,
+      "reagent2": null,
+      "score": -2.928
+     },
+     {
+      "rank": "top-3",
+      "catalyst1": null,
+      "solvent1": "Cc1ccccc1",
+      "solvent2": null,
+      "reagent1": "c1ccc(P(c2ccccc2)c2ccc3ccccc3c2-c2c(P(c3ccccc3)c3ccccc3)ccc3ccccc23)cc1",
+      "reagent2": "O=C([O-])[O-].[Cs+].[Cs+]",
+      "score": -3.0377
+     }
+    ],
+    "slot_note": "Parrot 은 온도를 예측하지 않는다 (설정의 use_temperature 가 false).",
+    "note": "AI 가 제안한 조건이며 실험으로 확인한 조건이 아니다. 빈 슬롯은 모델이 해당 성분을 제안하지 않았다는 뜻이고 0 이 아니다."
+   },
+   "askcos_condition": {
+    "status": "real_inference",
+    "askcos_internal_id": "U1",
+    "candidate_count": 3,
+    "top": {
+     "agents": [
+      {
+       "smi_or_name": "C1CNCCN1",
+       "role": "REACTANT",
+       "amt": 2.321843147277832
+      },
+      {
+       "smi_or_name": "Cc1ccc(Sc2ccccc2Br)c(C)c1",
+       "role": "REACTANT",
+       "amt": 1.0
+      },
+      {
+       "smi_or_name": "Cc1ccccc1",
+       "amt": 14.161654472351074
+      },
+      {
+       "smi_or_name": "[Pd]",
+       "amt": 0.03131616488099098
+      },
+      {
+       "smi_or_name": "c1ccc(P(c2ccccc2)c2ccc3ccccc3c2c2c(P(c3ccccc3)c3ccccc3)ccc3ccccc32)cc1",
+       "amt": 0.05051535367965698
+      }
+     ],
+     "temperature": 327.0543359041214,
+     "score": 0.07828798462630462
+    },
+    "source_file": "results/vortioxetine/raw/askcos_raw.json"
+   },
+   "yield_model": {
+    "model": "ReactionT5v2-yield",
+    "rows": 2,
+    "raw_output_available": true,
+    "raw_outputs": [
+     {
+      "condition_variant": "no_reagent",
+      "model": "ReactionT5v2-yield",
+      "raw_model_output": 73.918221,
+      "applicability_status": "not_applicable",
+      "accepted_yield_percent": null,
+      "reason": "독립 평가 R2 0.305303 가 기준 0.50 에 못 미친다 / 음성 대조군에서 성립하지 않는 반응과 구분되지 않는다 / 대상 예측 분산이 평가집합의 0.59 배로 좁다"
+     },
+     {
+      "condition_variant": "phase3_top1",
+      "model": "ReactionT5v2-yield",
+      "raw_model_output": 73.918221,
+      "applicability_status": "not_applicable",
+      "accepted_yield_percent": null,
+      "reason": "독립 평가 R2 0.305303 가 기준 0.50 에 못 미친다 / 음성 대조군에서 성립하지 않는 반응과 구분되지 않는다"
+     }
+    ],
+    "accepted_yield_percent": null,
+    "accepted_count": 0,
+    "status": "not_applicable",
+    "note": "원시 출력과 채택 수율은 다른 값이다. 채택된 수율은 없다. 원시 출력을 수율로 읽지 않는다."
+   },
+   "literature": {
+    "best_structural_match_level": null,
+    "level_meaning": null,
+    "level_a_count": null,
+    "level_b_count": null,
+    "independent_families_level_a": null,
+    "experimental_literature_yield": null,
+    "experimental_evidence_status": null,
+    "note": "문헌 실험 수율은 AI 예측 수율과 다른 종류의 값이다. 이 과제에서 실험으로 재현하지 않았다."
+   },
+   "synthex": {
+    "strategies_matched": [
+     {
+      "strategy_index": 2,
+      "strategy_text": "Palladium-catalyzed Buchwald-Hartwig amination between piperazine and (2-bromophenyl)(2,4-dimethylphenyl)sulfane.",
+      "matched": true,
+      "used_in_route_count": 16
+     }
+    ],
+    "status": "mapped"
+   },
+   "quantum_chemistry": {
+    "thermochemistry": {
+     "status": "computed",
+     "equation": "piperazine + (2-bromophenyl)(2,4-dimethylphenyl)sulfane -> vortioxetine + HBr",
+     "delta_h_kcal_mol": -2.81,
+     "delta_h_kj_mol": -11.756,
+     "atom_balanced": true,
+     "note": "형식 반응 엔탈피다. 활성화 에너지가 아니다."
+    },
+    "reaction_site_atoms": [
+     {
+      "ambiguous_mapping": false,
+      "charge_e": -0.03025,
+      "conformer_id": "M05_c2",
+      "element": "C",
+      "homo_contribution_pct": 4.863,
+      "lumo_contribution_pct": 9.873,
+      "molecule_id": "M05",
+      "mopac_index": 12,
+      "role": "reactant"
+     },
+     {
+      "ambiguous_mapping": true,
+      "charge_e": -0.507794,
+      "conformer_id": "M04_c2",
+      "element": "N",
+      "homo_contribution_pct": 31.427,
+      "lumo_contribution_pct": 20.032,
+      "molecule_id": "M04",
+      "mopac_index": 3,
+      "role": "reactant"
+     },
+     {
+      "ambiguous_mapping": false,
+      "charge_e": 0.201304,
+      "conformer_id": "M03_c3",
+      "element": "C",
+      "homo_contribution_pct": 2.3,
+      "lumo_contribution_pct": 11.019,
+      "molecule_id": "M03",
+      "mopac_index": 12,
+      "role": "product"
+     },
+     {
+      "ambiguous_mapping": false,
+      "charge_e": -0.449062,
+      "conformer_id": "M03_c3",
+      "element": "N",
+      "homo_contribution_pct": 0.073,
+      "lumo_contribution_pct": 0.547,
+      "molecule_id": "M03",
+      "mopac_index": 13,
+      "role": "product"
+     }
+    ],
+    "note": "PM7 반준경험적 계산값이다. 활성화 에너지나 전이 상태를 계산하지 않았다."
+   },
+   "physicochemical_properties": [
+    {
+     "molecule_id": "M03",
+     "role": "product",
+     "bp_estimated_c": 425.93,
+     "mp_estimated_c": 174.64,
+     "log_kow_estimated": 4.9363,
+     "exp_db_matched": false
+    },
+    {
+     "molecule_id": "M04",
+     "role": "reactant",
+     "bp_estimated_c": 163.75,
+     "mp_estimated_c": 7.3,
+     "log_kow_estimated": -0.799,
+     "exp_db_matched": true
+    },
+    {
+     "molecule_id": "M05",
+     "role": "reactant",
+     "bp_estimated_c": 357.81,
+     "mp_estimated_c": 116.5,
+     "log_kow_estimated": 6.2751,
+     "exp_db_matched": false
+    }
+   ],
+   "structure_visualization": [
+    {
+     "molecule_id": "M03",
+     "role": "product",
+     "atom_order": 12,
+     "element": "C",
+     "nearest_nonbonded_heavy_a": 2.4205,
+     "nonbonded_heavy_within_4a": 10,
+     "molecule_surface_area_a2": 281.972412109375
+    },
+    {
+     "molecule_id": "M03",
+     "role": "product",
+     "atom_order": 13,
+     "element": "N",
+     "nearest_nonbonded_heavy_a": 2.3708,
+     "nonbonded_heavy_within_4a": 9,
+     "molecule_surface_area_a2": 281.972412109375
+    },
+    {
+     "molecule_id": "M04",
+     "role": "reactant",
+     "atom_order": 3,
+     "element": "N",
+     "nearest_nonbonded_heavy_a": 2.5264,
+     "nonbonded_heavy_within_4a": 3,
+     "molecule_surface_area_a2": 106.659820556641
+    },
+    {
+     "molecule_id": "M05",
+     "role": "reactant",
+     "atom_order": 12,
+     "element": "C",
+     "nearest_nonbonded_heavy_a": 2.4151,
+     "nonbonded_heavy_within_4a": 6,
+     "molecule_surface_area_a2": 239.702911376953
+    }
+   ]
+  },
+  {
+   "reaction_id": "X019",
+   "route_id": "R017",
+   "route_role": "대안",
+   "routes_using_this_reaction": [
+    "R017",
+    "R018",
+    "R019",
+    "R020",
+    "R021",
+    "R022",
+    "R023",
+    "R024",
+    "R025",
+    "R026",
+    "R103",
+    "R104",
+    "R105",
+    "R106",
+    "R107",
+    "R161"
+   ],
+   "routes_using_count": 16,
+   "reaction_class": "고리 형성 (C-N 2개)",
+   "reaction_smiles": "Cc1ccc(Sc2ccccc2N)c(C)c1.ClCCNCCCl>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+   "molecules": [
+    "M03",
+    "M06",
+    "M07"
+   ],
+   "condition_prediction": {
+    "model": "Parrot",
+    "status": "predicted",
+    "reused_from_earlier_run": false,
+    "condition_count_recorded": 15,
+    "condition_count_in_raw_output": 15,
+    "raw_output_source_file": "results/vortioxetine_full/condition_prediction/raw/parrot_full_chunk_001.csv",
+    "raw_output_found": true,
+    "top_candidates": [
+     {
+      "rank": "top-1",
+      "catalyst1": null,
+      "solvent1": "Clc1ccccc1",
+      "solvent2": null,
+      "reagent1": "Cl",
+      "reagent2": null,
+      "score": -0.6831
+     },
+     {
+      "rank": "top-2",
+      "catalyst1": null,
+      "solvent1": "Clc1ccccc1Cl",
+      "solvent2": null,
+      "reagent1": "Cl",
+      "reagent2": null,
+      "score": -1.6458
+     },
+     {
+      "rank": "top-3",
+      "catalyst1": null,
+      "solvent1": "Clc1ccccc1",
+      "solvent2": null,
+      "reagent1": "Br",
+      "reagent2": null,
+      "score": -2.4923
+     }
+    ],
+    "slot_note": "Parrot 은 온도를 예측하지 않는다 (설정의 use_temperature 가 false).",
+    "note": "AI 가 제안한 조건이며 실험으로 확인한 조건이 아니다. 빈 슬롯은 모델이 해당 성분을 제안하지 않았다는 뜻이고 0 이 아니다."
+   },
+   "askcos_condition": null,
+   "yield_model": {
+    "model": "ReactionT5v2-yield",
+    "rows": 2,
+    "raw_output_available": true,
+    "raw_outputs": [
+     {
+      "condition_variant": "no_reagent",
+      "model": "ReactionT5v2-yield",
+      "raw_model_output": 59.859581,
+      "applicability_status": "uncertain",
+      "accepted_yield_percent": null,
+      "reason": "해당 반응 유형의 독립 평가 표본이 19건으로 부족하다 / 독립 평가 R2 -0.174339 가 기준 0.50 에 못 미친다 / 음성 대조군에서 성립하지 않는 반응과 구분되지 않는다"
+     },
+     {
+      "condition_variant": "phase3_top1",
+      "model": "ReactionT5v2-yield",
+      "raw_model_output": 60.401917,
+      "applicability_status": "uncertain",
+      "accepted_yield_percent": null,
+      "reason": "해당 반응 유형의 독립 평가 표본이 19건으로 부족하다 / 독립 평가 R2 -0.174339 가 기준 0.50 에 못 미친다 / 음성 대조군에서 성립하지 않는 반응과 구분되지 않는다"
+     }
+    ],
+    "accepted_yield_percent": null,
+    "accepted_count": 0,
+    "status": "not_applicable",
+    "note": "원시 출력과 채택 수율은 다른 값이다. 채택된 수율은 없다. 원시 출력을 수율로 읽지 않는다."
+   },
+   "literature": {
+    "best_structural_match_level": "A",
+    "level_meaning": "생성물이 동일하고, 반응물 집합이 동일하며, 형성 결합이 동일하다.",
+    "level_a_count": 2,
+    "level_b_count": 3,
+    "independent_families_level_a": 2,
+    "experimental_literature_yield": [
+     {
+      "example_id": "L07-CB",
+      "value_percent": 50.0,
+      "yield_definition": "isolated",
+      "isolated_form": "4-chlorobenzoate salt",
+      "yield_basis": "4-클로로벤조산염 기준",
+      "patent": "US9920021B2",
+      "locator": "보티옥세틴 4-클로로벤조에이트 제조 절차 (명세서 본문)"
+     }
+    ],
+    "experimental_evidence_status": "확보 (Level A 정확 일치 + 원문 확인)",
+    "note": "문헌 실험 수율은 AI 예측 수율과 다른 종류의 값이다. 이 과제에서 실험으로 재현하지 않았다."
+   },
+   "synthex": {
+    "strategies_matched": [
+     {
+      "strategy_index": 3,
+      "strategy_text": "Piperazine ring construction via double nucleophilic displacement of bis(2-chloroethyl)amine hydrochloride with 2-((2,4-dimethylphenyl)thio)aniline.",
+      "matched": true,
+      "used_in_route_count": 16
+     }
+    ],
+    "status": "mapped"
+   },
+   "quantum_chemistry": {
+    "thermochemistry": {
+     "status": "computed",
+     "equation": "2-((2,4-dimethylphenyl)thio)aniline + bis(2-chloroethyl)amine -> vortioxetine + 2 HCl",
+     "delta_h_kcal_mol": 2.18,
+     "delta_h_kj_mol": 9.122,
+     "atom_balanced": true,
+     "note": "형식 반응 엔탈피다. 활성화 에너지가 아니다."
+    },
+    "reaction_site_atoms": [
+     {
+      "ambiguous_mapping": true,
+      "charge_e": -0.183228,
+      "conformer_id": "M07_c3",
+      "element": "C",
+      "homo_contribution_pct": 0.31,
+      "lumo_contribution_pct": 28.55,
+      "molecule_id": "M07",
+      "mopac_index": 2,
+      "role": "reactant"
+     },
+     {
+      "ambiguous_mapping": false,
+      "charge_e": -0.620855,
+      "conformer_id": "M06_c2",
+      "element": "N",
+      "homo_contribution_pct": 2.331,
+      "lumo_contribution_pct": 1.498,
+      "molecule_id": "M06",
+      "mopac_index": 13,
+      "role": "reactant"
+     },
+     {
+      "ambiguous_mapping": false,
+      "charge_e": -0.449062,
+      "conformer_id": "M03_c3",
+      "element": "N",
+      "homo_contribution_pct": 0.073,
+      "lumo_contribution_pct": 0.547,
+      "molecule_id": "M03",
+      "mopac_index": 13,
+      "role": "product"
+     },
+     {
+      "ambiguous_mapping": true,
+      "charge_e": -0.147813,
+      "conformer_id": "M03_c3",
+      "element": "C",
+      "homo_contribution_pct": 0.164,
+      "lumo_contribution_pct": 0.693,
+      "molecule_id": "M03",
+      "mopac_index": 14,
+      "role": "product"
+     }
+    ],
+    "note": "PM7 반준경험적 계산값이다. 활성화 에너지나 전이 상태를 계산하지 않았다."
+   },
+   "physicochemical_properties": [
+    {
+     "molecule_id": "M03",
+     "role": "product",
+     "bp_estimated_c": 425.93,
+     "mp_estimated_c": 174.64,
+     "log_kow_estimated": 4.9363,
+     "exp_db_matched": false
+    },
+    {
+     "molecule_id": "M06",
+     "role": "reactant",
+     "bp_estimated_c": 369.68,
+     "mp_estimated_c": 122.26,
+     "log_kow_estimated": 4.4681,
+     "exp_db_matched": false
+    },
+    {
+     "molecule_id": "M07",
+     "role": "reactant",
+     "bp_estimated_c": 190.23,
+     "mp_estimated_c": -14.2,
+     "log_kow_estimated": 0.6976,
+     "exp_db_matched": false
+    }
+   ],
+   "structure_visualization": [
+    {
+     "molecule_id": "M03",
+     "role": "product",
+     "atom_order": 13,
+     "element": "N",
+     "nearest_nonbonded_heavy_a": 2.3708,
+     "nonbonded_heavy_within_4a": 9,
+     "molecule_surface_area_a2": 281.972412109375
+    },
+    {
+     "molecule_id": "M03",
+     "role": "product",
+     "atom_order": 14,
+     "element": "C",
+     "nearest_nonbonded_heavy_a": 2.4205,
+     "nonbonded_heavy_within_4a": 9,
+     "molecule_surface_area_a2": 281.972412109375
+    },
+    {
+     "molecule_id": "M06",
+     "role": "reactant",
+     "atom_order": 13,
+     "element": "N",
+     "nearest_nonbonded_heavy_a": 2.4168,
+     "nonbonded_heavy_within_4a": 5,
+     "molecule_surface_area_a2": 232.244445800781
+    },
+    {
+     "molecule_id": "M07",
+     "role": "reactant",
+     "atom_order": 2,
+     "element": "C",
+     "nearest_nonbonded_heavy_a": 2.4878,
+     "nonbonded_heavy_within_4a": 2,
+     "molecule_surface_area_a2": 142.859725952148
+    }
+   ]
+  }
+ ],
+ "model_execution": {
+  "column_meanings": {
+   "execution_success": "프로그램이 실제로 돌아갔는가",
+   "valid_results_obtained": "쓸 수 있는 결과를 얻었는가",
+   "experimentally_verified": "실험으로 확인했는가 (이 과제에서는 전부 false)"
+  },
+  "note": "실행 성공, 유효 결과 확보, 실험 검증은 서로 다른 것이다. 셋을 하나로 합쳐 쓰지 않는다.",
+  "models": [
+   {
+    "model": "AiZynthFinder",
+    "purpose": "역합성 경로 탐색",
+    "phase": 2,
+    "official_source": "https://github.com/MolecularAI/aizynthfinder",
+    "input_format": "target SMILES",
+    "output_items": [
+     "경로",
+     "반응",
+     "점수"
+    ],
+    "execution_success": true,
+    "valid_results_obtained": true,
+    "targets": "보티옥세틴",
+    "key_findings": "고유 경로 359개, 고유 반응 357개, 전략군 59개 (탐색 중 생성 795개)",
+    "limitations": "예측 경로를 실험으로 확인하지 않았다.",
+    "evidence_files": [
+     "results/vortioxetine_full/route_analysis/phase2_summary.json"
+    ],
+    "experimentally_verified": false
+   },
+   {
+    "model": "SynthEx",
+    "purpose": "역합성 전략 비교",
+    "phase": 6,
+    "official_source": "SynthEx (Gemini API 기반)",
+    "input_format": "target SMILES",
+    "output_items": [
+     "전략",
+     "경로"
+    ],
+    "execution_success": true,
+    "valid_results_obtained": true,
+    "targets": "보티옥세틴",
+    "key_findings": "AiZynthFinder 와 전략·경로를 비교했다.",
+    "limitations": "API 503 오류로 일부만 실행했다.",
+    "evidence_files": [
+     "results/vortioxetine_full/synthex_comparison/phase6_summary.json"
+    ],
+    "experimentally_verified": false
+   },
+   {
+    "model": "ASKCOS Context Recommender",
+    "purpose": "반응 조건 참고",
+    "phase": 1,
+    "official_source": "https://gitlab.com/mlpds_mit/askcosv2/context_recommender",
+    "input_format": "reaction SMILES",
+    "output_items": [
+     "조건 후보",
+     "온도(K)",
+     "시약 역할",
+     "점수"
+    ],
+    "execution_success": true,
+    "valid_results_obtained": true,
+    "targets": "Phase 1 대상 경로 2단계 (실패 0건) + 공식 예제 1건",
+    "key_findings": "v2 FP 모델로 조건 후보를 받았다. 공식 예제에서 후보 10개를 얻었고 대상 2단계 모두 성공했다. Phase 3 의 357개 반응 전체로는 확장하지 않았다.",
+    "limitations": "온도는 켈빈이다. score 는 시약 점수의 곱이며 수율이 아니다. amt 는 단위가 정의돼 있지 않아 해석하지 않는다. 357개 반응 전체 조건은 Parrot 으로 얻었고 ASKCOS 로 교차 검증하지 않았다.",
+    "evidence_files": [
+     "results/vortioxetine/raw/askcos_status.json",
+     "results/vortioxetine/raw/askcos_raw.json"
+    ],
+    "experimentally_verified": false
+   },
+   {
+    "model": "Parrot",
+    "purpose": "반응 조건 예측",
+    "phase": 3,
+    "official_source": "Parrot 반응 조건 예측 모델",
+    "input_format": "reaction SMILES",
+    "output_items": [
+     "촉매",
+     "용매",
+     "염기",
+     "온도"
+    ],
+    "execution_success": true,
+    "valid_results_obtained": true,
+    "targets": "고유 반응 전체",
+    "key_findings": "{\"total_condition_candidates\": 5355, \"candidates_per_reaction\": 15, \"distinct_combinations\": 1432, \"reaction_type_count\": 6, \"small_sample_types\": [\"C-O 결합 형성\"]}",
+    "limitations": "AI 제안 조건이며 실험 조건이 아니다.",
+    "evidence_files": [
+     "results/vortioxetine_full/condition_prediction/phase3_summary.json"
+    ],
+    "experimentally_verified": false
+   },
+   {
+    "model": "Yield-BERT",
+    "purpose": "수율 예측 후보",
+    "phase": 4,
+    "official_source": "rxn4chemistry/yield-bert",
+    "input_format": "reaction SMILES",
+    "output_items": [
+     "수율"
+    ],
+    "execution_success": true,
+    "valid_results_obtained": false,
+    "targets": "-",
+    "key_findings": "설치와 실행은 됐으나 적용 범위 밖으로 판정됐다.",
+    "limitations": "not_applicable",
+    "evidence_files": [
+     "results/vortioxetine_full/yield_prediction/phase4_summary.json"
+    ],
+    "experimentally_verified": false
+   },
+   {
+    "model": "DRFP",
+    "purpose": "수율 예측 후보",
+    "phase": 4,
+    "official_source": "https://github.com/reymond-group/drfp",
+    "input_format": "reaction SMILES",
+    "output_items": [
+     "지문",
+     "수율"
+    ],
+    "execution_success": true,
+    "valid_results_obtained": false,
+    "targets": "-",
+    "key_findings": "설치와 실행은 됐으나 적용 범위 밖으로 판정됐다.",
+    "limitations": "not_applicable",
+    "evidence_files": [
+     "results/vortioxetine_full/yield_prediction/phase4_summary.json"
+    ],
+    "experimentally_verified": false
+   },
+   {
+    "model": "ReactionT5v2-yield",
+    "purpose": "수율 예측",
+    "phase": 4,
+    "official_source": "sagawa/ReactionT5v2-yield",
+    "input_format": "reaction SMILES",
+    "output_items": [
+     "수율"
+    ],
+    "execution_success": true,
+    "valid_results_obtained": false,
+    "targets": "대상 반응 714행",
+    "key_findings": "모델 호출 5910회, 채택된 수율 0건",
+    "limitations": "유효한 수율을 얻지 못했다. accepted_yield_percent 는 전부 null 이다.",
+    "evidence_files": [
+     "results/vortioxetine_full/yield_prediction/phase4_summary.json"
+    ],
+    "experimentally_verified": false
+   },
+   {
+    "model": "MOPAC",
+    "purpose": "반준경험적 양자화학",
+    "phase": 7,
+    "official_source": "https://github.com/openmopac/mopac",
+    "input_format": "좌표 (XYZ/내부좌표)",
+    "output_items": [
+     "생성열",
+     "HOMO",
+     "LUMO",
+     "쌍극자",
+     "부분 전하"
+    ],
+    "execution_success": true,
+    "valid_results_obtained": true,
+    "targets": "분자 13종, 입체구조 24개",
+    "key_findings": "24/24 수렴, 판정 GO",
+    "limitations": "PM7 반준경험적이며 전이 상태를 다루지 않았다.",
+    "evidence_files": [
+     "results/vortioxetine_full/quantum_chemistry/phase7_summary.json"
+    ],
+    "experimentally_verified": false
+   },
+   {
+    "model": "EPI Suite",
+    "purpose": "물리화학적 물성 추정",
+    "phase": 8,
+    "official_source": "https://www.epa.gov/tsca-screening-tools",
+    "input_format": "SMILES 배치 파일",
+    "output_items": [
+     "BP",
+     "MP",
+     "증기압",
+     "log Kow",
+     "물 용해도"
+    ],
+    "execution_success": true,
+    "valid_results_obtained": true,
+    "targets": "유기 분자 11종",
+    "key_findings": "필수 모듈 포함 4개 모듈 성공, 근거 60건",
+    "limitations": "추정값이며 측정값이 아니다. 녹는점 오차가 크다.",
+    "evidence_files": [
+     "results/vortioxetine_full/physicochemical_properties/phase8_summary.json"
+    ],
+    "experimentally_verified": false
+   },
+   {
+    "model": "Discovery Studio Visualizer",
+    "purpose": "3D 구조와 입체 환경",
+    "phase": 9,
+    "official_source": "https://discover.3ds.com/discovery-studio-visualizer-download",
+    "input_format": "SDF / MOL",
+    "output_items": [
+     "좌표",
+     "결합 길이",
+     "원자 사이 거리",
+     "분자 표면적"
+    ],
+    "execution_success": true,
+    "valid_results_obtained": true,
+    "targets": "분자 7종",
+    "key_findings": "구조 검증 7/7 통과",
+    "limitations": "보고서용 3D 화면 이미지는 사용자 조작 항목으로 남았다.",
+    "evidence_files": [
+     "results/vortioxetine_full/structure_visualization/phase9_summary.json"
+    ],
+    "experimentally_verified": false
+   }
+  ]
+ },
+ "rules": [
+  "없는 값은 null 또는 상태값으로 둔다. 0 으로 채우지 않는다.",
+  "다른 반응의 값을 가져와 빈칸을 채우지 않는다.",
+  "문서의 숫자와 원본이 다르면 원본을 따른다.",
+  "Phase 2 의 경로 순위를 바꾸지 않았다.",
+  "MOPAC 이나 물성 결과를 기존 순위에 새 점수로 더하지 않았다.",
+  "accepted_yield_percent 는 null 로 둔다."
+ ]
+}

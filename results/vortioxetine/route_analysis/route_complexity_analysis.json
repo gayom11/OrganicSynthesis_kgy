@@ -1,0 +1,1628 @@
+{
+  "generated_at": "2026-12-15T09:37:48Z",
+  "route_count": 50,
+  "environment": {
+    "python": "3.11.18",
+    "platform": "Windows",
+    "rdkit": "2024.09.6",
+    "numpy": "2.2.6",
+    "scipy": "1.14.1",
+    "networkx": "3.4.2",
+    "matplotlib": "3.9.4",
+    "pandas": "3.1.2"
+  },
+  "metric_scope": {
+    "molecule_level": [
+      "molecular_weight",
+      "heavy_atom_count",
+      "ring_count",
+      "rotatable_bond_count",
+      "fraction_csp3",
+      "tpsa",
+      "clogp",
+      "bertz_complexity",
+      "sa_score"
+    ],
+    "route_level": [
+      "total_reaction_count",
+      "longest_linear_sequence",
+      "branching_count",
+      "maximum_depth",
+      "intermediate_count",
+      "unique_starting_material_count",
+      "core_bond_forming_step_count",
+      "non_core_step_count",
+      "data_completeness_fraction"
+    ]
+  },
+  "degenerate_metrics": [
+    {
+      "metric": "branching_count",
+      "distinct_value_count": 1,
+      "values": [
+        0
+      ],
+      "note": "모든 경로에서 값이 같아 경로를 구분하지 못한다"
+    },
+    {
+      "metric": "unavailable_starting_material_count",
+      "distinct_value_count": 1,
+      "values": [
+        0
+      ],
+      "note": "모든 경로에서 값이 같아 경로를 구분하지 못한다"
+    }
+  ],
+  "notices": [
+    "전체 반응 단계 수와 LLS 는 다른 지표다. 분기 합성에서는 전체 반응 수가 많아도 LLS 가 더 짧을 수 있다.",
+    "Synthetic Accessibility Score 는 경험적 구조 복잡성 지표이며 실제 합성 성공률이나 수율이 아니다.",
+    "ZINC 재고 등재는 실제 구매 가능 여부, 실시간 재고, 가격을 뜻하지 않는다. 확인하지 않았으므로 purchasability_status 와 price_status 는 unknown 이다.",
+    "보호기 집계는 구조 motif 의 등장·소멸로 추정한 값이며 확실하지 않은 변환을 보호기 단계로 단정하지 않았다."
+  ],
+  "routes": [
+    {
+      "route_id": "R001",
+      "reaction_classes": [
+        "C-S 결합 형성"
+      ],
+      "reaction_ids": [
+        "X001"
+      ],
+      "starting_materials": [
+        {
+          "canonical_smiles": "Cc1ccc(S)c(C)c1",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "Nc1ccccc1N1CCNCC1",
+          "in_stock": true
+        }
+      ],
+      "intermediates": [],
+      "named_reactions": [
+        "다이아조늄 경유 싸이오에터화 (Sandmeyer 형)"
+      ]
+    },
+    {
+      "route_id": "R002",
+      "reaction_classes": [
+        "C-S 결합 형성"
+      ],
+      "reaction_ids": [
+        "X002"
+      ],
+      "starting_materials": [
+        {
+          "canonical_smiles": "Cc1ccc(S)c(C)c1",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "Brc1ccccc1N1CCNCC1",
+          "in_stock": true
+        }
+      ],
+      "intermediates": [],
+      "named_reactions": [
+        "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)"
+      ]
+    },
+    {
+      "route_id": "R003",
+      "reaction_classes": [
+        "C-S 결합 형성"
+      ],
+      "reaction_ids": [
+        "X003"
+      ],
+      "starting_materials": [
+        {
+          "canonical_smiles": "Cc1ccc(S)c(C)c1",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "Clc1ccccc1N1CCNCC1",
+          "in_stock": true
+        }
+      ],
+      "intermediates": [],
+      "named_reactions": [
+        "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)"
+      ]
+    },
+    {
+      "route_id": "R004",
+      "reaction_classes": [
+        "C-S 결합 형성"
+      ],
+      "reaction_ids": [
+        "X004"
+      ],
+      "starting_materials": [
+        {
+          "canonical_smiles": "Cc1ccc(S)c(C)c1",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "Fc1ccccc1N1CCNCC1",
+          "in_stock": true
+        }
+      ],
+      "intermediates": [],
+      "named_reactions": [
+        "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)"
+      ]
+    },
+    {
+      "route_id": "R005",
+      "reaction_classes": [
+        "C-N 결합 형성",
+        "C-S 결합 형성"
+      ],
+      "reaction_ids": [
+        "X005",
+        "X006"
+      ],
+      "starting_materials": [
+        {
+          "canonical_smiles": "C1CNCCN1",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "Sc1ccccc1Br",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "Cc1ccc(I)c(C)c1",
+          "in_stock": true
+        }
+      ],
+      "intermediates": [
+        "Cc1ccc(Sc2ccccc2Br)c(C)c1"
+      ],
+      "named_reactions": [
+        "Buchwald-Hartwig amination (Pd 촉매 C-N 교차결합)",
+        "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)"
+      ]
+    },
+    {
+      "route_id": "R006",
+      "reaction_classes": [
+        "C-N 결합 형성",
+        "C-S 결합 형성"
+      ],
+      "reaction_ids": [
+        "X005",
+        "X007"
+      ],
+      "starting_materials": [
+        {
+          "canonical_smiles": "C1CNCCN1",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "Cc1ccc(N)c(C)c1",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "Sc1ccccc1Br",
+          "in_stock": true
+        }
+      ],
+      "intermediates": [
+        "Cc1ccc(Sc2ccccc2Br)c(C)c1"
+      ],
+      "named_reactions": [
+        "Buchwald-Hartwig amination (Pd 촉매 C-N 교차결합)",
+        "다이아조늄 경유 싸이오에터화 (Sandmeyer 형)"
+      ]
+    },
+    {
+      "route_id": "R007",
+      "reaction_classes": [
+        "C-N 결합 형성",
+        "C-S 결합 형성"
+      ],
+      "reaction_ids": [
+        "X005",
+        "X008"
+      ],
+      "starting_materials": [
+        {
+          "canonical_smiles": "C1CNCCN1",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "Cc1ccc(Br)c(C)c1",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "Sc1ccccc1Br",
+          "in_stock": true
+        }
+      ],
+      "intermediates": [
+        "Cc1ccc(Sc2ccccc2Br)c(C)c1"
+      ],
+      "named_reactions": [
+        "Buchwald-Hartwig amination (Pd 촉매 C-N 교차결합)",
+        "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)"
+      ]
+    },
+    {
+      "route_id": "R008",
+      "reaction_classes": [
+        "C-N 결합 형성",
+        "C-S 결합 형성"
+      ],
+      "reaction_ids": [
+        "X005",
+        "X009"
+      ],
+      "starting_materials": [
+        {
+          "canonical_smiles": "C1CNCCN1",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "Cc1ccc(F)c(C)c1",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "Sc1ccccc1Br",
+          "in_stock": true
+        }
+      ],
+      "intermediates": [
+        "Cc1ccc(Sc2ccccc2Br)c(C)c1"
+      ],
+      "named_reactions": [
+        "Buchwald-Hartwig amination (Pd 촉매 C-N 교차결합)",
+        "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)"
+      ]
+    },
+    {
+      "route_id": "R009",
+      "reaction_classes": [
+        "C-N 결합 형성",
+        "C-S 결합 형성"
+      ],
+      "reaction_ids": [
+        "X005",
+        "X010"
+      ],
+      "starting_materials": [
+        {
+          "canonical_smiles": "C1CNCCN1",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "Cc1ccc(Cl)c(C)c1",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "Sc1ccccc1Br",
+          "in_stock": true
+        }
+      ],
+      "intermediates": [
+        "Cc1ccc(Sc2ccccc2Br)c(C)c1"
+      ],
+      "named_reactions": [
+        "Buchwald-Hartwig amination (Pd 촉매 C-N 교차결합)",
+        "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)"
+      ]
+    },
+    {
+      "route_id": "R010",
+      "reaction_classes": [
+        "C-N 결합 형성",
+        "C-S 결합 형성"
+      ],
+      "reaction_ids": [
+        "X005",
+        "X011"
+      ],
+      "starting_materials": [
+        {
+          "canonical_smiles": "C1CNCCN1",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "Cc1ccc(S)c(C)c1",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "Nc1ccccc1Br",
+          "in_stock": true
+        }
+      ],
+      "intermediates": [
+        "Cc1ccc(Sc2ccccc2Br)c(C)c1"
+      ],
+      "named_reactions": [
+        "Buchwald-Hartwig amination (Pd 촉매 C-N 교차결합)",
+        "다이아조늄 경유 싸이오에터화 (Sandmeyer 형)"
+      ]
+    },
+    {
+      "route_id": "R011",
+      "reaction_classes": [
+        "C-N 결합 형성",
+        "C-S 결합 형성"
+      ],
+      "reaction_ids": [
+        "X005",
+        "X012"
+      ],
+      "starting_materials": [
+        {
+          "canonical_smiles": "C1CNCCN1",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "Cc1ccc(S)c(C)c1",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "Brc1ccccc1Br",
+          "in_stock": true
+        }
+      ],
+      "intermediates": [
+        "Cc1ccc(Sc2ccccc2Br)c(C)c1"
+      ],
+      "named_reactions": [
+        "Buchwald-Hartwig amination (Pd 촉매 C-N 교차결합)",
+        "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)"
+      ]
+    },
+    {
+      "route_id": "R012",
+      "reaction_classes": [
+        "C-N 결합 형성",
+        "C-S 결합 형성"
+      ],
+      "reaction_ids": [
+        "X005",
+        "X013"
+      ],
+      "starting_materials": [
+        {
+          "canonical_smiles": "C1CNCCN1",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "Cc1ccc(S)c(C)c1",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "Fc1ccccc1Br",
+          "in_stock": true
+        }
+      ],
+      "intermediates": [
+        "Cc1ccc(Sc2ccccc2Br)c(C)c1"
+      ],
+      "named_reactions": [
+        "Buchwald-Hartwig amination (Pd 촉매 C-N 교차결합)",
+        "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)"
+      ]
+    },
+    {
+      "route_id": "R013",
+      "reaction_classes": [
+        "C-N 결합 형성",
+        "C-S 결합 형성"
+      ],
+      "reaction_ids": [
+        "X005",
+        "X014"
+      ],
+      "starting_materials": [
+        {
+          "canonical_smiles": "C1CNCCN1",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "Cc1ccc(S)c(C)c1",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "Clc1ccccc1Br",
+          "in_stock": true
+        }
+      ],
+      "intermediates": [
+        "Cc1ccc(Sc2ccccc2Br)c(C)c1"
+      ],
+      "named_reactions": [
+        "Buchwald-Hartwig amination (Pd 촉매 C-N 교차결합)",
+        "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)"
+      ]
+    },
+    {
+      "route_id": "R014",
+      "reaction_classes": [
+        "고리 형성 (C-N 2개)",
+        "C-S 결합 형성"
+      ],
+      "reaction_ids": [
+        "X015",
+        "X016"
+      ],
+      "starting_materials": [
+        {
+          "canonical_smiles": "ClCCNCCCl",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "Nc1ccccc1S",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "Cc1ccc(I)c(C)c1",
+          "in_stock": true
+        }
+      ],
+      "intermediates": [
+        "Cc1ccc(Sc2ccccc2N)c(C)c1"
+      ],
+      "named_reactions": [
+        "이중 N-알킬화에 의한 피페라진 고리 형성",
+        "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)"
+      ]
+    },
+    {
+      "route_id": "R015",
+      "reaction_classes": [
+        "고리 형성 (C-N 2개)",
+        "C-S 결합 형성"
+      ],
+      "reaction_ids": [
+        "X015",
+        "X017"
+      ],
+      "starting_materials": [
+        {
+          "canonical_smiles": "ClCCNCCCl",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "Nc1ccccc1S",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "Cc1ccc(Cl)c(C)c1",
+          "in_stock": true
+        }
+      ],
+      "intermediates": [
+        "Cc1ccc(Sc2ccccc2N)c(C)c1"
+      ],
+      "named_reactions": [
+        "이중 N-알킬화에 의한 피페라진 고리 형성",
+        "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)"
+      ]
+    },
+    {
+      "route_id": "R016",
+      "reaction_classes": [
+        "고리 형성 (C-N 2개)",
+        "C-S 결합 형성"
+      ],
+      "reaction_ids": [
+        "X015",
+        "X018"
+      ],
+      "starting_materials": [
+        {
+          "canonical_smiles": "ClCCNCCCl",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "Nc1ccccc1F",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "Cc1ccc(S)c(C)c1",
+          "in_stock": true
+        }
+      ],
+      "intermediates": [
+        "Cc1ccc(Sc2ccccc2N)c(C)c1"
+      ],
+      "named_reactions": [
+        "이중 N-알킬화에 의한 피페라진 고리 형성",
+        "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)"
+      ]
+    },
+    {
+      "route_id": "R017",
+      "reaction_classes": [
+        "고리 형성 (C-N 2개)",
+        "C-S 결합 형성"
+      ],
+      "reaction_ids": [
+        "X015",
+        "X019"
+      ],
+      "starting_materials": [
+        {
+          "canonical_smiles": "ClCCNCCCl",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "Nc1ccccc1S",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "Cc1ccc(Br)c(C)c1",
+          "in_stock": true
+        }
+      ],
+      "intermediates": [
+        "Cc1ccc(Sc2ccccc2N)c(C)c1"
+      ],
+      "named_reactions": [
+        "이중 N-알킬화에 의한 피페라진 고리 형성",
+        "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)"
+      ]
+    },
+    {
+      "route_id": "R018",
+      "reaction_classes": [
+        "고리 형성 (C-N 2개)",
+        "C-S 결합 형성"
+      ],
+      "reaction_ids": [
+        "X015",
+        "X020"
+      ],
+      "starting_materials": [
+        {
+          "canonical_smiles": "ClCCNCCCl",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "Nc1ccccc1N",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "Cc1ccc(S)c(C)c1",
+          "in_stock": true
+        }
+      ],
+      "intermediates": [
+        "Cc1ccc(Sc2ccccc2N)c(C)c1"
+      ],
+      "named_reactions": [
+        "이중 N-알킬화에 의한 피페라진 고리 형성",
+        "다이아조늄 경유 싸이오에터화 (Sandmeyer 형)"
+      ]
+    },
+    {
+      "route_id": "R019",
+      "reaction_classes": [
+        "고리 형성 (C-N 2개)",
+        "C-S 결합 형성"
+      ],
+      "reaction_ids": [
+        "X015",
+        "X021"
+      ],
+      "starting_materials": [
+        {
+          "canonical_smiles": "ClCCNCCCl",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "Cc1ccc(S)c(C)c1",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "Nc1ccccc1I",
+          "in_stock": true
+        }
+      ],
+      "intermediates": [
+        "Cc1ccc(Sc2ccccc2N)c(C)c1"
+      ],
+      "named_reactions": [
+        "이중 N-알킬화에 의한 피페라진 고리 형성",
+        "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)"
+      ]
+    },
+    {
+      "route_id": "R020",
+      "reaction_classes": [
+        "고리 형성 (C-N 2개)",
+        "C-S 결합 형성"
+      ],
+      "reaction_ids": [
+        "X015",
+        "X022"
+      ],
+      "starting_materials": [
+        {
+          "canonical_smiles": "ClCCNCCCl",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "Nc1ccccc1Cl",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "Cc1ccc(S)c(C)c1",
+          "in_stock": true
+        }
+      ],
+      "intermediates": [
+        "Cc1ccc(Sc2ccccc2N)c(C)c1"
+      ],
+      "named_reactions": [
+        "이중 N-알킬화에 의한 피페라진 고리 형성",
+        "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)"
+      ]
+    },
+    {
+      "route_id": "R021",
+      "reaction_classes": [
+        "고리 형성 (C-N 2개)",
+        "C-S 결합 형성"
+      ],
+      "reaction_ids": [
+        "X015",
+        "X023"
+      ],
+      "starting_materials": [
+        {
+          "canonical_smiles": "ClCCNCCCl",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "Cc1ccc(F)c(C)c1",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "Nc1ccccc1S",
+          "in_stock": true
+        }
+      ],
+      "intermediates": [
+        "Cc1ccc(Sc2ccccc2N)c(C)c1"
+      ],
+      "named_reactions": [
+        "이중 N-알킬화에 의한 피페라진 고리 형성",
+        "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)"
+      ]
+    },
+    {
+      "route_id": "R022",
+      "reaction_classes": [
+        "고리 형성 (C-N 2개)",
+        "C-S 결합 형성"
+      ],
+      "reaction_ids": [
+        "X015",
+        "X024"
+      ],
+      "starting_materials": [
+        {
+          "canonical_smiles": "ClCCNCCCl",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "Cc1ccc(S)c(C)c1",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "Nc1ccccc1Br",
+          "in_stock": true
+        }
+      ],
+      "intermediates": [
+        "Cc1ccc(Sc2ccccc2N)c(C)c1"
+      ],
+      "named_reactions": [
+        "이중 N-알킬화에 의한 피페라진 고리 형성",
+        "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)"
+      ]
+    },
+    {
+      "route_id": "R023",
+      "reaction_classes": [
+        "고리 형성 (C-N 2개)",
+        "C-S 결합 형성"
+      ],
+      "reaction_ids": [
+        "X015",
+        "X025"
+      ],
+      "starting_materials": [
+        {
+          "canonical_smiles": "ClCCNCCCl",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "Cc1ccc(N)c(C)c1",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "Nc1ccccc1S",
+          "in_stock": true
+        }
+      ],
+      "intermediates": [
+        "Cc1ccc(Sc2ccccc2N)c(C)c1"
+      ],
+      "named_reactions": [
+        "이중 N-알킬화에 의한 피페라진 고리 형성",
+        "다이아조늄 경유 싸이오에터화 (Sandmeyer 형)"
+      ]
+    },
+    {
+      "route_id": "R024",
+      "reaction_classes": [
+        "C-S 결합 형성",
+        "고리 형성 (C-N 2개)"
+      ],
+      "reaction_ids": [
+        "X026",
+        "X027"
+      ],
+      "starting_materials": [
+        {
+          "canonical_smiles": "Cc1ccc(S)c(C)c1",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "ClCCNCCCl",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "Nc1ccccc1I",
+          "in_stock": true
+        }
+      ],
+      "intermediates": [
+        "Ic1ccccc1N1CCNCC1"
+      ],
+      "named_reactions": [
+        "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)",
+        "이중 N-알킬화에 의한 피페라진 고리 형성"
+      ]
+    },
+    {
+      "route_id": "R025",
+      "reaction_classes": [
+        "C-S 결합 형성",
+        "C-N 결합 형성"
+      ],
+      "reaction_ids": [
+        "X026",
+        "X028"
+      ],
+      "starting_materials": [
+        {
+          "canonical_smiles": "Cc1ccc(S)c(C)c1",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "C1CNCCN1",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "Fc1ccccc1I",
+          "in_stock": true
+        }
+      ],
+      "intermediates": [
+        "Ic1ccccc1N1CCNCC1"
+      ],
+      "named_reactions": [
+        "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)",
+        "SNAr (친핵성 방향족 치환)"
+      ]
+    },
+    {
+      "route_id": "R026",
+      "reaction_classes": [
+        "C-N 결합 형성",
+        "C-S 결합 형성"
+      ],
+      "reaction_ids": [
+        "X029",
+        "X030"
+      ],
+      "starting_materials": [
+        {
+          "canonical_smiles": "C1CNCCN1",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "Cc1ccc(S)c(C)c1",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "Fc1ccccc1I",
+          "in_stock": true
+        }
+      ],
+      "intermediates": [
+        "Cc1ccc(Sc2ccccc2F)c(C)c1"
+      ],
+      "named_reactions": [
+        "SNAr (친핵성 방향족 치환)",
+        "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)"
+      ]
+    },
+    {
+      "route_id": "R027",
+      "reaction_classes": [
+        "C-N 결합 형성",
+        "C-S 결합 형성"
+      ],
+      "reaction_ids": [
+        "X029",
+        "X031"
+      ],
+      "starting_materials": [
+        {
+          "canonical_smiles": "C1CNCCN1",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "Cc1ccc(S)c(C)c1",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "Fc1ccccc1Br",
+          "in_stock": true
+        }
+      ],
+      "intermediates": [
+        "Cc1ccc(Sc2ccccc2F)c(C)c1"
+      ],
+      "named_reactions": [
+        "SNAr (친핵성 방향족 치환)",
+        "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)"
+      ]
+    },
+    {
+      "route_id": "R028",
+      "reaction_classes": [
+        "C-N 결합 형성",
+        "C-S 결합 형성"
+      ],
+      "reaction_ids": [
+        "X029",
+        "X032"
+      ],
+      "starting_materials": [
+        {
+          "canonical_smiles": "C1CNCCN1",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "Cc1ccc(F)c(C)c1",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "Fc1ccccc1S",
+          "in_stock": true
+        }
+      ],
+      "intermediates": [
+        "Cc1ccc(Sc2ccccc2F)c(C)c1"
+      ],
+      "named_reactions": [
+        "SNAr (친핵성 방향족 치환)",
+        "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)"
+      ]
+    },
+    {
+      "route_id": "R029",
+      "reaction_classes": [
+        "C-N 결합 형성",
+        "C-S 결합 형성"
+      ],
+      "reaction_ids": [
+        "X029",
+        "X033"
+      ],
+      "starting_materials": [
+        {
+          "canonical_smiles": "C1CNCCN1",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "Nc1ccccc1F",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "Cc1ccc(S)c(C)c1",
+          "in_stock": true
+        }
+      ],
+      "intermediates": [
+        "Cc1ccc(Sc2ccccc2F)c(C)c1"
+      ],
+      "named_reactions": [
+        "SNAr (친핵성 방향족 치환)",
+        "다이아조늄 경유 싸이오에터화 (Sandmeyer 형)"
+      ]
+    },
+    {
+      "route_id": "R030",
+      "reaction_classes": [
+        "C-N 결합 형성",
+        "C-S 결합 형성"
+      ],
+      "reaction_ids": [
+        "X029",
+        "X034"
+      ],
+      "starting_materials": [
+        {
+          "canonical_smiles": "C1CNCCN1",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "Fc1ccccc1S",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "Cc1ccc(Cl)c(C)c1",
+          "in_stock": true
+        }
+      ],
+      "intermediates": [
+        "Cc1ccc(Sc2ccccc2F)c(C)c1"
+      ],
+      "named_reactions": [
+        "SNAr (친핵성 방향족 치환)",
+        "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)"
+      ]
+    },
+    {
+      "route_id": "R031",
+      "reaction_classes": [
+        "C-N 결합 형성",
+        "C-S 결합 형성"
+      ],
+      "reaction_ids": [
+        "X029",
+        "X035"
+      ],
+      "starting_materials": [
+        {
+          "canonical_smiles": "C1CNCCN1",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "Fc1ccccc1S",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "Cc1ccc(I)c(C)c1",
+          "in_stock": true
+        }
+      ],
+      "intermediates": [
+        "Cc1ccc(Sc2ccccc2F)c(C)c1"
+      ],
+      "named_reactions": [
+        "SNAr (친핵성 방향족 치환)",
+        "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)"
+      ]
+    },
+    {
+      "route_id": "R032",
+      "reaction_classes": [
+        "C-N 결합 형성",
+        "C-S 결합 형성"
+      ],
+      "reaction_ids": [
+        "X029",
+        "X036"
+      ],
+      "starting_materials": [
+        {
+          "canonical_smiles": "C1CNCCN1",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "Fc1ccccc1S",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "Cc1ccc(Br)c(C)c1",
+          "in_stock": true
+        }
+      ],
+      "intermediates": [
+        "Cc1ccc(Sc2ccccc2F)c(C)c1"
+      ],
+      "named_reactions": [
+        "SNAr (친핵성 방향족 치환)",
+        "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)"
+      ]
+    },
+    {
+      "route_id": "R033",
+      "reaction_classes": [
+        "C-N 결합 형성",
+        "C-S 결합 형성"
+      ],
+      "reaction_ids": [
+        "X029",
+        "X037"
+      ],
+      "starting_materials": [
+        {
+          "canonical_smiles": "C1CNCCN1",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "Fc1ccccc1F",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "Cc1ccc(S)c(C)c1",
+          "in_stock": true
+        }
+      ],
+      "intermediates": [
+        "Cc1ccc(Sc2ccccc2F)c(C)c1"
+      ],
+      "named_reactions": [
+        "SNAr (친핵성 방향족 치환)",
+        "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)"
+      ]
+    },
+    {
+      "route_id": "R034",
+      "reaction_classes": [
+        "C-N 결합 형성",
+        "C-S 결합 형성"
+      ],
+      "reaction_ids": [
+        "X029",
+        "X038"
+      ],
+      "starting_materials": [
+        {
+          "canonical_smiles": "C1CNCCN1",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "Cc1ccc(N)c(C)c1",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "Fc1ccccc1S",
+          "in_stock": true
+        }
+      ],
+      "intermediates": [
+        "Cc1ccc(Sc2ccccc2F)c(C)c1"
+      ],
+      "named_reactions": [
+        "SNAr (친핵성 방향족 치환)",
+        "다이아조늄 경유 싸이오에터화 (Sandmeyer 형)"
+      ]
+    },
+    {
+      "route_id": "R035",
+      "reaction_classes": [
+        "C-N 결합 형성",
+        "C-S 결합 형성"
+      ],
+      "reaction_ids": [
+        "X029",
+        "X039"
+      ],
+      "starting_materials": [
+        {
+          "canonical_smiles": "C1CNCCN1",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "Fc1ccccc1Cl",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "Cc1ccc(S)c(C)c1",
+          "in_stock": true
+        }
+      ],
+      "intermediates": [
+        "Cc1ccc(Sc2ccccc2F)c(C)c1"
+      ],
+      "named_reactions": [
+        "SNAr (친핵성 방향족 치환)",
+        "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)"
+      ]
+    },
+    {
+      "route_id": "R036",
+      "reaction_classes": [
+        "C-S 결합 형성",
+        "고리 형성 (C-N 2개)"
+      ],
+      "reaction_ids": [
+        "X040",
+        "X041"
+      ],
+      "starting_materials": [
+        {
+          "canonical_smiles": "Cc1ccc(Cl)c(C)c1",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "Nc1ccccc1S",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "ClCCNCCCl",
+          "in_stock": true
+        }
+      ],
+      "intermediates": [
+        "Sc1ccccc1N1CCNCC1"
+      ],
+      "named_reactions": [
+        "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)",
+        "이중 N-알킬화에 의한 피페라진 고리 형성"
+      ]
+    },
+    {
+      "route_id": "R037",
+      "reaction_classes": [
+        "C-S 결합 형성",
+        "C-N 결합 형성"
+      ],
+      "reaction_ids": [
+        "X040",
+        "X042"
+      ],
+      "starting_materials": [
+        {
+          "canonical_smiles": "Cc1ccc(Cl)c(C)c1",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "C1CNCCN1",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "Sc1ccccc1Br",
+          "in_stock": true
+        }
+      ],
+      "intermediates": [
+        "Sc1ccccc1N1CCNCC1"
+      ],
+      "named_reactions": [
+        "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)",
+        "Buchwald-Hartwig amination (Pd 촉매 C-N 교차결합)"
+      ]
+    },
+    {
+      "route_id": "R038",
+      "reaction_classes": [
+        "C-S 결합 형성",
+        "C-N 결합 형성"
+      ],
+      "reaction_ids": [
+        "X040",
+        "X043"
+      ],
+      "starting_materials": [
+        {
+          "canonical_smiles": "Cc1ccc(Cl)c(C)c1",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "C1CNCCN1",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "Fc1ccccc1S",
+          "in_stock": true
+        }
+      ],
+      "intermediates": [
+        "Sc1ccccc1N1CCNCC1"
+      ],
+      "named_reactions": [
+        "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)",
+        "SNAr (친핵성 방향족 치환)"
+      ]
+    },
+    {
+      "route_id": "R039",
+      "reaction_classes": [
+        "고리 형성 (C-N 2개)",
+        "C-S 결합 형성"
+      ],
+      "reaction_ids": [
+        "X044",
+        "X016"
+      ],
+      "starting_materials": [
+        {
+          "canonical_smiles": "BrCCNCCBr",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "Nc1ccccc1S",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "Cc1ccc(I)c(C)c1",
+          "in_stock": true
+        }
+      ],
+      "intermediates": [
+        "Cc1ccc(Sc2ccccc2N)c(C)c1"
+      ],
+      "named_reactions": [
+        "이중 N-알킬화에 의한 피페라진 고리 형성",
+        "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)"
+      ]
+    },
+    {
+      "route_id": "R040",
+      "reaction_classes": [
+        "고리 형성 (C-N 2개)",
+        "C-S 결합 형성"
+      ],
+      "reaction_ids": [
+        "X044",
+        "X017"
+      ],
+      "starting_materials": [
+        {
+          "canonical_smiles": "BrCCNCCBr",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "Nc1ccccc1S",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "Cc1ccc(Cl)c(C)c1",
+          "in_stock": true
+        }
+      ],
+      "intermediates": [
+        "Cc1ccc(Sc2ccccc2N)c(C)c1"
+      ],
+      "named_reactions": [
+        "이중 N-알킬화에 의한 피페라진 고리 형성",
+        "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)"
+      ]
+    },
+    {
+      "route_id": "R041",
+      "reaction_classes": [
+        "고리 형성 (C-N 2개)",
+        "C-S 결합 형성"
+      ],
+      "reaction_ids": [
+        "X044",
+        "X018"
+      ],
+      "starting_materials": [
+        {
+          "canonical_smiles": "BrCCNCCBr",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "Nc1ccccc1F",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "Cc1ccc(S)c(C)c1",
+          "in_stock": true
+        }
+      ],
+      "intermediates": [
+        "Cc1ccc(Sc2ccccc2N)c(C)c1"
+      ],
+      "named_reactions": [
+        "이중 N-알킬화에 의한 피페라진 고리 형성",
+        "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)"
+      ]
+    },
+    {
+      "route_id": "R042",
+      "reaction_classes": [
+        "고리 형성 (C-N 2개)",
+        "C-S 결합 형성"
+      ],
+      "reaction_ids": [
+        "X044",
+        "X019"
+      ],
+      "starting_materials": [
+        {
+          "canonical_smiles": "BrCCNCCBr",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "Nc1ccccc1S",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "Cc1ccc(Br)c(C)c1",
+          "in_stock": true
+        }
+      ],
+      "intermediates": [
+        "Cc1ccc(Sc2ccccc2N)c(C)c1"
+      ],
+      "named_reactions": [
+        "이중 N-알킬화에 의한 피페라진 고리 형성",
+        "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)"
+      ]
+    },
+    {
+      "route_id": "R043",
+      "reaction_classes": [
+        "고리 형성 (C-N 2개)",
+        "C-S 결합 형성"
+      ],
+      "reaction_ids": [
+        "X044",
+        "X020"
+      ],
+      "starting_materials": [
+        {
+          "canonical_smiles": "BrCCNCCBr",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "Nc1ccccc1N",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "Cc1ccc(S)c(C)c1",
+          "in_stock": true
+        }
+      ],
+      "intermediates": [
+        "Cc1ccc(Sc2ccccc2N)c(C)c1"
+      ],
+      "named_reactions": [
+        "이중 N-알킬화에 의한 피페라진 고리 형성",
+        "다이아조늄 경유 싸이오에터화 (Sandmeyer 형)"
+      ]
+    },
+    {
+      "route_id": "R044",
+      "reaction_classes": [
+        "고리 형성 (C-N 2개)",
+        "C-S 결합 형성"
+      ],
+      "reaction_ids": [
+        "X044",
+        "X021"
+      ],
+      "starting_materials": [
+        {
+          "canonical_smiles": "BrCCNCCBr",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "Cc1ccc(S)c(C)c1",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "Nc1ccccc1I",
+          "in_stock": true
+        }
+      ],
+      "intermediates": [
+        "Cc1ccc(Sc2ccccc2N)c(C)c1"
+      ],
+      "named_reactions": [
+        "이중 N-알킬화에 의한 피페라진 고리 형성",
+        "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)"
+      ]
+    },
+    {
+      "route_id": "R045",
+      "reaction_classes": [
+        "고리 형성 (C-N 2개)",
+        "C-S 결합 형성"
+      ],
+      "reaction_ids": [
+        "X044",
+        "X022"
+      ],
+      "starting_materials": [
+        {
+          "canonical_smiles": "BrCCNCCBr",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "Nc1ccccc1Cl",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "Cc1ccc(S)c(C)c1",
+          "in_stock": true
+        }
+      ],
+      "intermediates": [
+        "Cc1ccc(Sc2ccccc2N)c(C)c1"
+      ],
+      "named_reactions": [
+        "이중 N-알킬화에 의한 피페라진 고리 형성",
+        "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)"
+      ]
+    },
+    {
+      "route_id": "R046",
+      "reaction_classes": [
+        "고리 형성 (C-N 2개)",
+        "C-S 결합 형성"
+      ],
+      "reaction_ids": [
+        "X044",
+        "X023"
+      ],
+      "starting_materials": [
+        {
+          "canonical_smiles": "BrCCNCCBr",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "Cc1ccc(F)c(C)c1",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "Nc1ccccc1S",
+          "in_stock": true
+        }
+      ],
+      "intermediates": [
+        "Cc1ccc(Sc2ccccc2N)c(C)c1"
+      ],
+      "named_reactions": [
+        "이중 N-알킬화에 의한 피페라진 고리 형성",
+        "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)"
+      ]
+    },
+    {
+      "route_id": "R047",
+      "reaction_classes": [
+        "고리 형성 (C-N 2개)",
+        "C-S 결합 형성"
+      ],
+      "reaction_ids": [
+        "X044",
+        "X024"
+      ],
+      "starting_materials": [
+        {
+          "canonical_smiles": "BrCCNCCBr",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "Cc1ccc(S)c(C)c1",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "Nc1ccccc1Br",
+          "in_stock": true
+        }
+      ],
+      "intermediates": [
+        "Cc1ccc(Sc2ccccc2N)c(C)c1"
+      ],
+      "named_reactions": [
+        "이중 N-알킬화에 의한 피페라진 고리 형성",
+        "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)"
+      ]
+    },
+    {
+      "route_id": "R048",
+      "reaction_classes": [
+        "고리 형성 (C-N 2개)",
+        "C-S 결합 형성"
+      ],
+      "reaction_ids": [
+        "X044",
+        "X025"
+      ],
+      "starting_materials": [
+        {
+          "canonical_smiles": "BrCCNCCBr",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "Cc1ccc(N)c(C)c1",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "Nc1ccccc1S",
+          "in_stock": true
+        }
+      ],
+      "intermediates": [
+        "Cc1ccc(Sc2ccccc2N)c(C)c1"
+      ],
+      "named_reactions": [
+        "이중 N-알킬화에 의한 피페라진 고리 형성",
+        "다이아조늄 경유 싸이오에터화 (Sandmeyer 형)"
+      ]
+    },
+    {
+      "route_id": "R049",
+      "reaction_classes": [
+        "C-N 결합 형성",
+        "C-S 결합 형성"
+      ],
+      "reaction_ids": [
+        "X045",
+        "X046"
+      ],
+      "starting_materials": [
+        {
+          "canonical_smiles": "C1CNCCN1",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "Sc1ccccc1Cl",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "Cc1ccc(I)c(C)c1",
+          "in_stock": true
+        }
+      ],
+      "intermediates": [
+        "Cc1ccc(Sc2ccccc2Cl)c(C)c1"
+      ],
+      "named_reactions": [
+        "Buchwald-Hartwig amination (Pd 촉매 C-N 교차결합)",
+        "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)"
+      ]
+    },
+    {
+      "route_id": "R050",
+      "reaction_classes": [
+        "C-N 결합 형성",
+        "C-S 결합 형성"
+      ],
+      "reaction_ids": [
+        "X045",
+        "X047"
+      ],
+      "starting_materials": [
+        {
+          "canonical_smiles": "C1CNCCN1",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "Fc1ccccc1Cl",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "Cc1ccc(S)c(C)c1",
+          "in_stock": true
+        }
+      ],
+      "intermediates": [
+        "Cc1ccc(Sc2ccccc2Cl)c(C)c1"
+      ],
+      "named_reactions": [
+        "Buchwald-Hartwig amination (Pd 촉매 C-N 교차결합)",
+        "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)"
+      ]
+    }
+  ]
+}

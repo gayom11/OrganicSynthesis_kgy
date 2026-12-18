@@ -1,0 +1,118 @@
+{
+ "required_checks": {
+  "program_executed": {
+   "passed": true,
+   "description": "EPI Suite 모듈이 실제로 실행됐다"
+  },
+  "structure_input_correct": {
+   "passed": true,
+   "description": "입력한 SMILES 가 출력에 그대로 echo 됐다"
+  },
+  "mpbpwin_ran": {
+   "passed": true,
+   "description": "MPBPWIN 모듈이 결과를 냈다"
+  },
+  "boiling_point_present": {
+   "passed": true,
+   "description": "끓는점 예측값이 출력에 있다"
+  },
+  "melting_point_present": {
+   "passed": true,
+   "description": "녹는점 예측값이 출력에 있다"
+  },
+  "output_file_saved": {
+   "passed": true,
+   "description": "결과 파일이 저장됐다"
+  },
+  "output_parsed": {
+   "passed": true,
+   "description": "저장된 출력이 실제로 파싱됐다"
+  },
+  "experimental_separated": {
+   "passed": true,
+   "description": "실험값과 예측값이 서로 다른 필드에 들어갔다"
+  },
+  "units_recorded": {
+   "passed": true,
+   "description": "값마다 단위와 조건이 기록됐다"
+  },
+  "coverage_complete": {
+   "passed": true,
+   "description": "입력한 분자가 빠짐없이 결과에 나타났다"
+  }
+ },
+ "passed": 10,
+ "total": 10,
+ "all_passed": true,
+ "pass_criterion": "프로그램 설치나 창이 떴다는 사실만으로는 통과가 아니다. 위 필수 항목 전부가 실제 출력에서 확인되어야 통과로 본다.",
+ "modules": {
+  "MPBPWIN": {
+   "status": "success",
+   "window_title": "Mpbpwin v1.44"
+  },
+  "KOWWIN": {
+   "status": "success",
+   "window_title": "KOWWIN v1.69"
+  },
+  "WSKOWWIN": {
+   "status": "success",
+   "window_title": "Wskowwin v1.43"
+  }
+ },
+ "reference_molecules": [
+  {
+   "molecule": "benzene",
+   "smiles": "c1ccccc1",
+   "formula": "C6 H6",
+   "molecular_weight": 78.11,
+   "experimental_database_match": true,
+   "experimental": {
+    "name": "BENZENE",
+    "cas_number": "000071-43-2",
+    "boiling_point_c": 80.0,
+    "melting_point_c": 5.5,
+    "log_kow": 2.13
+   },
+   "estimated": {
+    "boiling_point_c": 102.24,
+    "boiling_point_method": "Adapted Stein and Brown Method",
+    "melting_point_c": -77.92,
+    "melting_point_method": "Mean Value",
+    "log_kow": 1.993
+   },
+   "difference": {
+    "boiling_point_c": 22.24,
+    "melting_point_c": -83.42,
+    "log_kow": -0.137,
+    "note": "예측값 - 실험값. EPI Suite 내장 실험값과의 차이이며 모델의 일반적 정확도를 뜻하지 않는다."
+   }
+  },
+  {
+   "molecule": "toluene",
+   "smiles": "Cc1ccccc1",
+   "formula": "C7 H8",
+   "molecular_weight": 92.14,
+   "experimental_database_match": true,
+   "experimental": {
+    "name": "TOLUENE",
+    "cas_number": "000108-88-3",
+    "boiling_point_c": 110.6,
+    "melting_point_c": -94.9,
+    "log_kow": 2.73
+   },
+   "estimated": {
+    "boiling_point_c": 125.72,
+    "boiling_point_method": "Adapted Stein and Brown Method",
+    "melting_point_c": -59.17,
+    "melting_point_method": "Mean Value",
+    "log_kow": 2.5403
+   },
+   "difference": {
+    "boiling_point_c": 15.12,
+    "melting_point_c": 35.73,
+    "log_kow": -0.19,
+    "note": "예측값 - 실험값. EPI Suite 내장 실험값과의 차이이며 모델의 일반적 정확도를 뜻하지 않는다."
+   }
+  }
+ ]
+}

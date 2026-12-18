@@ -1,0 +1,95 @@
+{
+ "from_phase": 11,
+ "to_phase": 12,
+ "generated_on": "2026-12-16",
+ "what_phase_12_does": "Solar Pro4 가 보고서 본문을 쓴다. 코딩 에이전트는 본문을 쓰지 않는다.",
+ "start_here": {
+  "prompt": "results/vortioxetine_full/integrated_analysis/solar_pro4_report_prompt.md",
+  "prompt_lines": 358,
+  "note": "이 한 파일에 쓸 수 있는 수치, 그림, 표, 한계, 금지 사항이 모두 들어 있다. 원본 수백 개를 다시 읽지 않아도 된다."
+ },
+ "hard_rules": [
+  "본문은 Solar Pro4 가 쓴다. 다른 모델이 쓰거나 고치지 않는다. 고칠 것이 있으면 수정 지시를 전달해 다시 생성한다.",
+  "지시문 4절에 없는 수치를 본문에 쓰지 않는다.",
+  "20쪽을 넘기지 않는다. 글자 크기를 줄여 맞추지 않는다.",
+  "AI 예측 수율과 문헌 실험 수율을 한 칸에 섞지 않는다.",
+  "채택된 AI 수율은 0건이다. 원시 출력을 예측 수율로 쓰지 않는다.",
+  "모델 점수를 합성 성공 확률이나 수율로 바꾸어 쓰지 않는다.",
+  "실험으로 확인했다고 쓰지 않는다. 이 과제는 실험을 하지 않았다.",
+  "잘 된 것만 쓰지 않는다. 안 된 것도 함께 쓴다."
+ ],
+ "facts_that_must_appear": {
+  "accepted_ai_yield_count": 0,
+  "why": "수율 모델 3종을 실제로 돌렸으나 714행 전부 적용 범위 밖으로 판정되어 채택된 값이 없다. 부정적 결과이지 미완의 작업이 아니다.",
+  "models_execution_success": 10,
+  "models_valid_results": 7,
+  "models_experimentally_verified": 0,
+  "evidence_total": 239,
+  "literature_level_a_count": 1,
+  "literature_level_a_reaction": "X019",
+  "dsv_image_origin": "SaveImage 는 실패했고 사용자가 화면을 직접 캡처했다. 둘을 구분해서 쓴다."
+ },
+ "report_plan": {
+  "sections": 11,
+  "planned_pages": 19,
+  "page_limit": 20,
+  "figures": 9,
+  "tables": 5,
+  "evidence_items": 26,
+  "limitations": 9
+ },
+ "after_writing": [
+  "python skill/synthesis-report/scripts/md_to_docx.py <보고서.md> <보고서.docx>",
+  "python skill/synthesis-report/scripts/check_pages.py --docx <보고서.docx> --pdf <보고서.pdf> --limit 20",
+  "python skill/synthesis-report/scripts/check_numbers.py --report <보고서.md> --dir results/vortioxetine_full"
+ ],
+ "known_checker_false_positives": {
+  "count": 14,
+  "where": "Phase 1 / 4 / 5 문서",
+  "why": "단서가 다음 줄에 있어 검사기가 한 줄만 보고 걸러낸다. 문장 자체는 맞다.",
+  "do_not": "이 14건을 없애려고 검증 기준을 느슨하게 바꾸지 않는다."
+ },
+ "unresolved": [
+  {
+   "id": "U1",
+   "status": "resolved",
+   "blocks_report": false
+  },
+  {
+   "id": "U2",
+   "status": "blocked_by_external_service",
+   "blocks_report": false
+  },
+  {
+   "id": "U3",
+   "status": "partial_coverage",
+   "blocks_report": false
+  },
+  {
+   "id": "U4",
+   "status": "negative_result",
+   "blocks_report": false
+  },
+  {
+   "id": "U5",
+   "status": "access_failed",
+   "blocks_report": false
+  },
+  {
+   "id": "U6",
+   "status": "documentation_gap",
+   "blocks_report": false
+  }
+ ],
+ "blocking_count": 0,
+ "do_not_redo": [
+  "경로 탐색, 조건 예측, 수율 예측, 양자화학 계산, 물성 추정 — 이미 끝났고 결과가 보존되어 있다.",
+  "Discovery Studio 자동 저장 문제 재조사 — 원인 미확정으로 종결했다.",
+  "문헌 재검색 — 검증된 자료가 results/ 에 있다."
+ ],
+ "phase11_verdict": {
+  "technical_implementation": "GO",
+  "objective_achievement": "GO",
+  "basis": "SKILL.md 를 56.4% 줄이면서 규칙을 잃지 않았고(대조표로 확인), 범용 실행 코드의 물질 하드코딩이 0건이며, 자료 기반으로 바꾼 선정이 기존 기록과 일치함을 바이트 단위로 확인했고, 시험 483건이 모두 통과했다."
+ }
+}

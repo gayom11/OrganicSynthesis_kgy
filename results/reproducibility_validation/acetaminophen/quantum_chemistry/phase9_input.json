@@ -1,0 +1,756 @@
+{
+ "generated_at": "2026-12-17T12:24:46Z",
+ "target_program": "Discovery Studio Visualizer",
+ "purpose": "최적화 구조 시각화 입력",
+ "status": "prepared_not_run",
+ "calculation_conditions": {
+  "method": "PM7",
+  "mopac_version": "MOPAC version 23.2.6",
+  "environment": "gas phase (용매 모델 없음)",
+  "optimizer": "EF",
+  "keywords_example": "PM7 PRECISE XYZ EF AUX",
+  "note": "모든 구조는 같은 방법과 환경에서 계산했다."
+ },
+ "note": "Phase 9 시각화는 아직 수행하지 않았다. XYZ 는 결합 차수를 담지 못하므로 SDF 를 함께 제공한다.",
+ "molecule_count": 7,
+ "molecules": [
+  {
+   "molecule_id": "M01",
+   "name": "acetic acid",
+   "canonical_smiles": "CC(=O)O",
+   "inchikey": "QTBSBXVTEAMEQO-UHFFFAOYSA-N",
+   "representative_conformer": "M01_c1",
+   "xyz_file": "structures/export/M01.xyz",
+   "sdf_file": "structures/export/M01.sdf",
+   "atom_count": 8,
+   "connectivity_preserved": true,
+   "atom_index_note": "파일의 원자 순서는 MOPAC 입력·출력 순서와 같다. MOPAC 번호 = 파일 내 순번 = RDKit 인덱스 + 1.",
+   "partial_charges": [
+    {
+     "mopac_index": 1,
+     "element": "C",
+     "charge_e": -0.509526
+    },
+    {
+     "mopac_index": 2,
+     "element": "C",
+     "charge_e": 0.664571
+    },
+    {
+     "mopac_index": 3,
+     "element": "O",
+     "charge_e": -0.506396
+    },
+    {
+     "mopac_index": 4,
+     "element": "O",
+     "charge_e": -0.567547
+    },
+    {
+     "mopac_index": 5,
+     "element": "H",
+     "charge_e": 0.185796
+    },
+    {
+     "mopac_index": 6,
+     "element": "H",
+     "charge_e": 0.189011
+    },
+    {
+     "mopac_index": 7,
+     "element": "H",
+     "charge_e": 0.18901
+    },
+    {
+     "mopac_index": 8,
+     "element": "H",
+     "charge_e": 0.355081
+    }
+   ],
+   "charge_definition": "MOPAC NET ATOMIC CHARGE (형식 전하가 아니다)",
+   "quantum_properties": {
+    "heat_of_formation_kcal_mol": -102.19698,
+    "heat_of_formation_kj_mol": -427.59215,
+    "homo_ev": -11.305,
+    "lumo_ev": 0.876,
+    "homo_lumo_gap_ev": 12.181,
+    "dipole_total_debye": 1.992,
+    "point_group": "Cs"
+   }
+  },
+  {
+   "molecule_id": "M02",
+   "name": "4-aminophenol",
+   "canonical_smiles": "Nc1ccc(O)cc1",
+   "inchikey": "PLIKAWJENQZMHA-UHFFFAOYSA-N",
+   "representative_conformer": "M02_c1",
+   "xyz_file": "structures/export/M02.xyz",
+   "sdf_file": "structures/export/M02.sdf",
+   "atom_count": 15,
+   "connectivity_preserved": true,
+   "atom_index_note": "파일의 원자 순서는 MOPAC 입력·출력 순서와 같다. MOPAC 번호 = 파일 내 순번 = RDKit 인덱스 + 1.",
+   "partial_charges": [
+    {
+     "mopac_index": 1,
+     "element": "N",
+     "charge_e": -0.623566
+    },
+    {
+     "mopac_index": 2,
+     "element": "C",
+     "charge_e": 0.18197
+    },
+    {
+     "mopac_index": 3,
+     "element": "C",
+     "charge_e": -0.213495
+    },
+    {
+     "mopac_index": 4,
+     "element": "C",
+     "charge_e": -0.228345
+    },
+    {
+     "mopac_index": 5,
+     "element": "C",
+     "charge_e": 0.209096
+    },
+    {
+     "mopac_index": 6,
+     "element": "O",
+     "charge_e": -0.475422
+    },
+    {
+     "mopac_index": 7,
+     "element": "C",
+     "charge_e": -0.165672
+    },
+    {
+     "mopac_index": 8,
+     "element": "C",
+     "charge_e": -0.215498
+    },
+    {
+     "mopac_index": 9,
+     "element": "H",
+     "charge_e": 0.28145
+    },
+    {
+     "mopac_index": 10,
+     "element": "H",
+     "charge_e": 0.282036
+    },
+    {
+     "mopac_index": 11,
+     "element": "H",
+     "charge_e": 0.157193
+    },
+    {
+     "mopac_index": 12,
+     "element": "H",
+     "charge_e": 0.156868
+    },
+    {
+     "mopac_index": 13,
+     "element": "H",
+     "charge_e": 0.321642
+    },
+    {
+     "mopac_index": 14,
+     "element": "H",
+     "charge_e": 0.172637
+    },
+    {
+     "mopac_index": 15,
+     "element": "H",
+     "charge_e": 0.159106
+    }
+   ],
+   "charge_definition": "MOPAC NET ATOMIC CHARGE (형식 전하가 아니다)",
+   "quantum_properties": {
+    "heat_of_formation_kcal_mol": -21.56616,
+    "heat_of_formation_kj_mol": -90.2328,
+    "homo_ev": -8.213,
+    "lumo_ev": 0.031,
+    "homo_lumo_gap_ev": 8.244,
+    "dipole_total_debye": 2.3,
+    "point_group": "C1"
+   }
+  },
+  {
+   "molecule_id": "M03",
+   "name": "N-(4-hydroxyphenyl)acetamide",
+   "canonical_smiles": "CC(=O)Nc1ccc(O)cc1",
+   "inchikey": "RZVAJINKPMORJF-UHFFFAOYSA-N",
+   "representative_conformer": "M03_c1",
+   "xyz_file": "structures/export/M03.xyz",
+   "sdf_file": "structures/export/M03.sdf",
+   "atom_count": 20,
+   "connectivity_preserved": true,
+   "atom_index_note": "파일의 원자 순서는 MOPAC 입력·출력 순서와 같다. MOPAC 번호 = 파일 내 순번 = RDKit 인덱스 + 1.",
+   "partial_charges": [
+    {
+     "mopac_index": 1,
+     "element": "C",
+     "charge_e": -0.534182
+    },
+    {
+     "mopac_index": 2,
+     "element": "C",
+     "charge_e": 0.613833
+    },
+    {
+     "mopac_index": 3,
+     "element": "O",
+     "charge_e": -0.50889
+    },
+    {
+     "mopac_index": 4,
+     "element": "N",
+     "charge_e": -0.578839
+    },
+    {
+     "mopac_index": 5,
+     "element": "C",
+     "charge_e": 0.148267
+    },
+    {
+     "mopac_index": 6,
+     "element": "C",
+     "charge_e": -0.187184
+    },
+    {
+     "mopac_index": 7,
+     "element": "C",
+     "charge_e": -0.197104
+    },
+    {
+     "mopac_index": 8,
+     "element": "C",
+     "charge_e": 0.247621
+    },
+    {
+     "mopac_index": 9,
+     "element": "O",
+     "charge_e": -0.472591
+    },
+    {
+     "mopac_index": 10,
+     "element": "C",
+     "charge_e": -0.262173
+    },
+    {
+     "mopac_index": 11,
+     "element": "C",
+     "charge_e": -0.134397
+    },
+    {
+     "mopac_index": 12,
+     "element": "H",
+     "charge_e": 0.191597
+    },
+    {
+     "mopac_index": 13,
+     "element": "H",
+     "charge_e": 0.174511
+    },
+    {
+     "mopac_index": 14,
+     "element": "H",
+     "charge_e": 0.17463
+    },
+    {
+     "mopac_index": 15,
+     "element": "H",
+     "charge_e": 0.309989
+    },
+    {
+     "mopac_index": 16,
+     "element": "H",
+     "charge_e": 0.154312
+    },
+    {
+     "mopac_index": 17,
+     "element": "H",
+     "charge_e": 0.174812
+    },
+    {
+     "mopac_index": 18,
+     "element": "H",
+     "charge_e": 0.325444
+    },
+    {
+     "mopac_index": 19,
+     "element": "H",
+     "charge_e": 0.163873
+    },
+    {
+     "mopac_index": 20,
+     "element": "H",
+     "charge_e": 0.196472
+    }
+   ],
+   "charge_definition": "MOPAC NET ATOMIC CHARGE (형식 전하가 아니다)",
+   "quantum_properties": {
+    "heat_of_formation_kcal_mol": -71.06985,
+    "heat_of_formation_kj_mol": -297.35626,
+    "homo_ev": -8.54,
+    "lumo_ev": -0.062,
+    "homo_lumo_gap_ev": 8.478,
+    "dipole_total_debye": 2.827,
+    "point_group": "C1"
+   }
+  },
+  {
+   "molecule_id": "M04",
+   "name": "COc1ccc(NC(C)=O)cc1",
+   "canonical_smiles": "COc1ccc(NC(C)=O)cc1",
+   "inchikey": "XVAIDCNLVLTVFM-UHFFFAOYSA-N",
+   "representative_conformer": "M04_c1",
+   "xyz_file": "structures/export/M04.xyz",
+   "sdf_file": "structures/export/M04.sdf",
+   "atom_count": 23,
+   "connectivity_preserved": true,
+   "atom_index_note": "파일의 원자 순서는 MOPAC 입력·출력 순서와 같다. MOPAC 번호 = 파일 내 순번 = RDKit 인덱스 + 1.",
+   "partial_charges": [
+    {
+     "mopac_index": 1,
+     "element": "C",
+     "charge_e": -0.203921
+    },
+    {
+     "mopac_index": 2,
+     "element": "O",
+     "charge_e": -0.31164
+    },
+    {
+     "mopac_index": 3,
+     "element": "C",
+     "charge_e": 0.20766
+    },
+    {
+     "mopac_index": 4,
+     "element": "C",
+     "charge_e": -0.250606
+    },
+    {
+     "mopac_index": 5,
+     "element": "C",
+     "charge_e": -0.188653
+    },
+    {
+     "mopac_index": 6,
+     "element": "C",
+     "charge_e": 0.149306
+    },
+    {
+     "mopac_index": 7,
+     "element": "N",
+     "charge_e": -0.578045
+    },
+    {
+     "mopac_index": 8,
+     "element": "C",
+     "charge_e": 0.613954
+    },
+    {
+     "mopac_index": 9,
+     "element": "C",
+     "charge_e": -0.535013
+    },
+    {
+     "mopac_index": 10,
+     "element": "O",
+     "charge_e": -0.507789
+    },
+    {
+     "mopac_index": 11,
+     "element": "C",
+     "charge_e": -0.139515
+    },
+    {
+     "mopac_index": 12,
+     "element": "C",
+     "charge_e": -0.205699
+    },
+    {
+     "mopac_index": 13,
+     "element": "H",
+     "charge_e": 0.133235
+    },
+    {
+     "mopac_index": 14,
+     "element": "H",
+     "charge_e": 0.151811
+    },
+    {
+     "mopac_index": 15,
+     "element": "H",
+     "charge_e": 0.132065
+    },
+    {
+     "mopac_index": 16,
+     "element": "H",
+     "charge_e": 0.160687
+    },
+    {
+     "mopac_index": 17,
+     "element": "H",
+     "charge_e": 0.1512
+    },
+    {
+     "mopac_index": 18,
+     "element": "H",
+     "charge_e": 0.308738
+    },
+    {
+     "mopac_index": 19,
+     "element": "H",
+     "charge_e": 0.173799
+    },
+    {
+     "mopac_index": 20,
+     "element": "H",
+     "charge_e": 0.173755
+    },
+    {
+     "mopac_index": 21,
+     "element": "H",
+     "charge_e": 0.19093
+    },
+    {
+     "mopac_index": 22,
+     "element": "H",
+     "charge_e": 0.198112
+    },
+    {
+     "mopac_index": 23,
+     "element": "H",
+     "charge_e": 0.17563
+    }
+   ],
+   "charge_definition": "MOPAC NET ATOMIC CHARGE (형식 전하가 아니다)",
+   "quantum_properties": {
+    "heat_of_formation_kcal_mol": -65.7088,
+    "heat_of_formation_kj_mol": -274.92561,
+    "homo_ev": -8.369,
+    "lumo_ev": 0.092,
+    "homo_lumo_gap_ev": 8.461,
+    "dipole_total_debye": 4.676,
+    "point_group": "C1"
+   }
+  },
+  {
+   "molecule_id": "M05",
+   "name": "acetyl acetate",
+   "canonical_smiles": "CC(=O)OC(C)=O",
+   "inchikey": "WFDIJRYMOXRFFG-UHFFFAOYSA-N",
+   "representative_conformer": "M05_c1",
+   "xyz_file": "structures/export/M05.xyz",
+   "sdf_file": "structures/export/M05.sdf",
+   "atom_count": 13,
+   "connectivity_preserved": true,
+   "atom_index_note": "파일의 원자 순서는 MOPAC 입력·출력 순서와 같다. MOPAC 번호 = 파일 내 순번 = RDKit 인덱스 + 1.",
+   "partial_charges": [
+    {
+     "mopac_index": 1,
+     "element": "C",
+     "charge_e": -0.512024
+    },
+    {
+     "mopac_index": 2,
+     "element": "C",
+     "charge_e": 0.646409
+    },
+    {
+     "mopac_index": 3,
+     "element": "O",
+     "charge_e": -0.419456
+    },
+    {
+     "mopac_index": 4,
+     "element": "O",
+     "charge_e": -0.549735
+    },
+    {
+     "mopac_index": 5,
+     "element": "C",
+     "charge_e": 0.646409
+    },
+    {
+     "mopac_index": 6,
+     "element": "C",
+     "charge_e": -0.512025
+    },
+    {
+     "mopac_index": 7,
+     "element": "O",
+     "charge_e": -0.419455
+    },
+    {
+     "mopac_index": 8,
+     "element": "H",
+     "charge_e": 0.18662
+    },
+    {
+     "mopac_index": 9,
+     "element": "H",
+     "charge_e": 0.186698
+    },
+    {
+     "mopac_index": 10,
+     "element": "H",
+     "charge_e": 0.186619
+    },
+    {
+     "mopac_index": 11,
+     "element": "H",
+     "charge_e": 0.186619
+    },
+    {
+     "mopac_index": 12,
+     "element": "H",
+     "charge_e": 0.186698
+    },
+    {
+     "mopac_index": 13,
+     "element": "H",
+     "charge_e": 0.186623
+    }
+   ],
+   "charge_definition": "MOPAC NET ATOMIC CHARGE (형식 전하가 아니다)",
+   "quantum_properties": {
+    "heat_of_formation_kcal_mol": -139.90112,
+    "heat_of_formation_kj_mol": -585.34629,
+    "homo_ev": -10.732,
+    "lumo_ev": 0.534,
+    "homo_lumo_gap_ev": 11.266,
+    "dipole_total_debye": 4.853,
+    "point_group": "C2v"
+   }
+  },
+  {
+   "molecule_id": "M06",
+   "name": "4-amino-3-bromophenol",
+   "canonical_smiles": "Nc1ccc(O)cc1Br",
+   "inchikey": "JIRZAMLWKLMYLD-UHFFFAOYSA-N",
+   "representative_conformer": "M06_c1",
+   "xyz_file": "structures/export/M06.xyz",
+   "sdf_file": "structures/export/M06.sdf",
+   "atom_count": 15,
+   "connectivity_preserved": true,
+   "atom_index_note": "파일의 원자 순서는 MOPAC 입력·출력 순서와 같다. MOPAC 번호 = 파일 내 순번 = RDKit 인덱스 + 1.",
+   "partial_charges": [
+    {
+     "mopac_index": 1,
+     "element": "N",
+     "charge_e": -0.612476
+    },
+    {
+     "mopac_index": 2,
+     "element": "C",
+     "charge_e": 0.190139
+    },
+    {
+     "mopac_index": 3,
+     "element": "C",
+     "charge_e": -0.211813
+    },
+    {
+     "mopac_index": 4,
+     "element": "C",
+     "charge_e": -0.216359
+    },
+    {
+     "mopac_index": 5,
+     "element": "C",
+     "charge_e": 0.209259
+    },
+    {
+     "mopac_index": 6,
+     "element": "O",
+     "charge_e": -0.464043
+    },
+    {
+     "mopac_index": 7,
+     "element": "C",
+     "charge_e": -0.17049
+    },
+    {
+     "mopac_index": 8,
+     "element": "C",
+     "charge_e": -0.100623
+    },
+    {
+     "mopac_index": 9,
+     "element": "Br",
+     "charge_e": -0.048102
+    },
+    {
+     "mopac_index": 10,
+     "element": "H",
+     "charge_e": 0.297444
+    },
+    {
+     "mopac_index": 11,
+     "element": "H",
+     "charge_e": 0.289056
+    },
+    {
+     "mopac_index": 12,
+     "element": "H",
+     "charge_e": 0.162653
+    },
+    {
+     "mopac_index": 13,
+     "element": "H",
+     "charge_e": 0.161728
+    },
+    {
+     "mopac_index": 14,
+     "element": "H",
+     "charge_e": 0.323446
+    },
+    {
+     "mopac_index": 15,
+     "element": "H",
+     "charge_e": 0.190182
+    }
+   ],
+   "charge_definition": "MOPAC NET ATOMIC CHARGE (형식 전하가 아니다)",
+   "quantum_properties": {
+    "heat_of_formation_kcal_mol": -17.56997,
+    "heat_of_formation_kj_mol": -73.51276,
+    "homo_ev": -8.385,
+    "lumo_ev": -0.35,
+    "homo_lumo_gap_ev": 8.035,
+    "dipole_total_debye": 3.27,
+    "point_group": "C1"
+   }
+  },
+  {
+   "molecule_id": "M07",
+   "name": "N-(2-bromo-4-hydroxyphenyl)acetamide",
+   "canonical_smiles": "CC(=O)Nc1ccc(O)cc1Br",
+   "inchikey": "UWFVPIONPFBCMV-UHFFFAOYSA-N",
+   "representative_conformer": "M07_c1",
+   "xyz_file": "structures/export/M07.xyz",
+   "sdf_file": "structures/export/M07.sdf",
+   "atom_count": 20,
+   "connectivity_preserved": true,
+   "atom_index_note": "파일의 원자 순서는 MOPAC 입력·출력 순서와 같다. MOPAC 번호 = 파일 내 순번 = RDKit 인덱스 + 1.",
+   "partial_charges": [
+    {
+     "mopac_index": 1,
+     "element": "C",
+     "charge_e": -0.531379
+    },
+    {
+     "mopac_index": 2,
+     "element": "C",
+     "charge_e": 0.615474
+    },
+    {
+     "mopac_index": 3,
+     "element": "O",
+     "charge_e": -0.505615
+    },
+    {
+     "mopac_index": 4,
+     "element": "N",
+     "charge_e": -0.582313
+    },
+    {
+     "mopac_index": 5,
+     "element": "C",
+     "charge_e": 0.129857
+    },
+    {
+     "mopac_index": 6,
+     "element": "C",
+     "charge_e": -0.102026
+    },
+    {
+     "mopac_index": 7,
+     "element": "C",
+     "charge_e": -0.26911
+    },
+    {
+     "mopac_index": 8,
+     "element": "C",
+     "charge_e": 0.266712
+    },
+    {
+     "mopac_index": 9,
+     "element": "O",
+     "charge_e": -0.460022
+    },
+    {
+     "mopac_index": 10,
+     "element": "C",
+     "charge_e": -0.219346
+    },
+    {
+     "mopac_index": 11,
+     "element": "C",
+     "charge_e": -0.045923
+    },
+    {
+     "mopac_index": 12,
+     "element": "Br",
+     "charge_e": -0.045928
+    },
+    {
+     "mopac_index": 13,
+     "element": "H",
+     "charge_e": 0.191133
+    },
+    {
+     "mopac_index": 14,
+     "element": "H",
+     "charge_e": 0.175641
+    },
+    {
+     "mopac_index": 15,
+     "element": "H",
+     "charge_e": 0.17869
+    },
+    {
+     "mopac_index": 16,
+     "element": "H",
+     "charge_e": 0.320668
+    },
+    {
+     "mopac_index": 17,
+     "element": "H",
+     "charge_e": 0.191841
+    },
+    {
+     "mopac_index": 18,
+     "element": "H",
+     "charge_e": 0.169656
+    },
+    {
+     "mopac_index": 19,
+     "element": "H",
+     "charge_e": 0.328422
+    },
+    {
+     "mopac_index": 20,
+     "element": "H",
+     "charge_e": 0.193566
+    }
+   ],
+   "charge_definition": "MOPAC NET ATOMIC CHARGE (형식 전하가 아니다)",
+   "quantum_properties": {
+    "heat_of_formation_kcal_mol": -67.21774,
+    "heat_of_formation_kj_mol": -281.23902,
+    "homo_ev": -8.845,
+    "lumo_ev": -0.447,
+    "homo_lumo_gap_ev": 8.398,
+    "dipole_total_debye": 2.226,
+    "point_group": "C1"
+   }
+  }
+ ]
+}

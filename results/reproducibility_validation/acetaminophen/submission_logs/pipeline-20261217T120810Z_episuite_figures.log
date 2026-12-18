@@ -1,0 +1,8 @@
+$ <PYTHON_ENV:core>\python.exe <PROJECT_ROOT>\skill\synthesis-report\scripts\make_property_figures.py --registry results\reproducibility_validation\acetaminophen\physicochemical_properties\property_registry.json --comparison results\reproducibility_validation\acetaminophen\physicochemical_properties\property_comparison.json --out-dir results\reproducibility_validation\acetaminophen\physicochemical_properties\figures
+
+--- stdout ---
+그림 2개 생성 / 0개 생략
+  P8-F1 분자별 끓는점·녹는점 예측값과 실험값 -> fig1_bp_mp_comparison.png, fig1_bp_mp_comparison.svg
+  P8-F2 실험값이 확인된 분자에서의 예측 오차 -> fig2_prediction_error.png, fig2_prediction_error.svg
+
+--- stderr ---

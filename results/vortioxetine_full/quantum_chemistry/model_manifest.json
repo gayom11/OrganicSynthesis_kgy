@@ -1,0 +1,54 @@
+{
+ "generated_at": "2026-12-15T15:17:05Z",
+ "model_name": "MOPAC",
+ "model_type": "semiempirical quantum chemistry program",
+ "installed_version": "MOPAC version 23.2.6",
+ "package_version": "23.2.6",
+ "package_build": "h3ee3bf4_0",
+ "method_used": "PM7",
+ "method_note": "PM7 은 반경험적(semiempirical) 방법이다. DFT 나 ab initio 가 아니다. 매개변수화된 NDDO 근사를 쓰며 정확도와 해석 범위가 다르다.",
+ "official_sources": {
+  "homepage": "https://openmopac.net/",
+  "repository": "https://github.com/openmopac/mopac",
+  "latest_release_checked": "v23.2.6",
+  "release_check_note": "공식 GitHub 릴리스 페이지에서 확인한 최신 안정 버전이 v23.2.6 이고 설치된 버전과 일치한다. 버전 번호를 가정하지 않고 실제 설치본에서 --version 으로 확인했다."
+ },
+ "distribution_channel": {
+  "channel": "conda-forge",
+  "package_filename": "mopac-23.2.6-h3ee3bf4_0.conda",
+  "download_url": "https://conda.anaconda.org/conda-forge/win-64/mopac-23.2.6-h3ee3bf4_0.conda",
+  "package_sha256": "e8b685132dca8068914b2380287ccfc0d9b76c61940b0d54132dc8e1d3332fcc",
+  "package_size_bytes": 2204613,
+  "why": "공식 소스 빌드 대신 conda-forge 사전 빌드 패키지를 썼다. Windows 에서 Fortran 컴파일러 없이 공식 릴리스와 같은 버전을 재현 가능하게 설치할 수 있다."
+ },
+ "license": {
+  "declared_in_package": "Apache-2.0",
+  "verified_from": "conda-meta/mopac-23.2.6-h3ee3bf4_0.json 및 공식 GitHub 저장소",
+  "note": "Apache-2.0 이다. v23.1.0 부터 LGPL 에서 Apache-2.0 으로 바뀌었다. envs/mopac/Library/COPYING.txt 는 MOPAC 의 라이선스가 아니라 같은 환경에 설치된 의존 패키지의 BSD-3-Clause 사본이므로 혼동하면 안 된다."
+ },
+ "activation_key_required": false,
+ "activation_key_note": "오픈소스 MOPAC 은 상용 활성화 키가 필요 없다. 공식 홈페이지와 GitHub 저장소 어디에도 오픈소스 배포본용 키 요구가 없다. 실제로 키 없이 모든 계산이 정상 실행됐다.",
+ "executable": {
+  "path": "C:/Users/KKY/AppData/Local/micromamba/envs/mopac\\Library\\bin\\mopac.exe",
+  "sha256": "c78703591620d1af742a421bbfba18d7f8721b879bcb718fbde0195852535aea",
+  "other_binaries": [
+   "mopac-makpol.exe",
+   "mopac-param.exe"
+  ],
+  "path_note": "conda-forge 는 실행 파일을 envs/<name>/Library/bin 에 둔다. Scripts 폴더가 아니다."
+ },
+ "environment": {
+  "manager": "micromamba",
+  "env_name": "mopac",
+  "env_prefix": "C:/Users/KKY/AppData/Local/micromamba/envs/mopac",
+  "isolation_note": "기존 환경(core, aizynth, parrot, synthex 등)을 건드리지 않고 새 환경에 설치했다."
+ },
+ "platform": {
+  "system": "Windows",
+  "release": "10",
+  "version": "10.0.26300",
+  "machine": "AMD64"
+ },
+ "reinstall_command": "micromamba create -y -n mopac -c conda-forge mopac=23.2.6",
+ "binary_commit_policy": "바이너리를 저장소에 커밋하지 않는다. 위 재설치 명령과 패키지 sha256 으로 동일 환경을 재현한다."
+}

@@ -1,0 +1,253 @@
+{
+ "generated_at": "2026-12-15T15:37:42Z",
+ "source": "results/vortioxetine_full/route_analysis/reaction_registry.json",
+ "selected_reactions": [
+  "X004",
+  "X009",
+  "X019"
+ ],
+ "handoff_list": "results/vortioxetine_full/route_analysis/phase7_9_molecule_list.json",
+ "tier_counts": {
+  "tier1": 7,
+  "tier2": 4,
+  "tier3": 2
+ },
+ "selection_rule": "Tier 1 — 지정한 반응의 실제 유기 반응물과 생성물. 중복 구조는 한 번만 계산한다. 촉매·용매·시약은 단독 전자구조 분석 대상이 아니므로 넣지 않는다. Tier 2 — 이전 단계가 Phase 7~9 대상으로 이미 지정한 분자. Tier 3 — 반응식 균형용 부산물, 엔탈피 계산 전용.",
+ "deduplicated": true,
+ "molecule_count": 13,
+ "molecules": [
+  {
+   "molecule_id": "M01",
+   "smiles": "Brc1ccccc1N1CCNCC1",
+   "inchikey": "JVTRURBMYILQDA-UHFFFAOYSA-N",
+   "formula": "C10H13BrN2",
+   "heavy_atoms": 13,
+   "formal_charge": 0,
+   "reactions": [
+    "X004"
+   ],
+   "roles": [
+    "reactant"
+   ],
+   "tier": 1,
+   "role": "reactant",
+   "selection_reason": "반응 X004 의 reactant. 기존 reaction registry 의 canonical SMILES 를 그대로 썼다.",
+   "name": "1-(2-bromophenyl)piperazine"
+  },
+  {
+   "molecule_id": "M02",
+   "smiles": "Cc1ccc(S)c(C)c1",
+   "inchikey": "AMNLXDDJGGTIPL-UHFFFAOYSA-N",
+   "formula": "C8H10S",
+   "heavy_atoms": 9,
+   "formal_charge": 0,
+   "reactions": [
+    "X004"
+   ],
+   "roles": [
+    "reactant"
+   ],
+   "tier": 1,
+   "role": "reactant",
+   "selection_reason": "반응 X004 의 reactant. 기존 reaction registry 의 canonical SMILES 를 그대로 썼다.",
+   "name": "2,4-dimethylbenzenethiol"
+  },
+  {
+   "molecule_id": "M03",
+   "smiles": "Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+   "inchikey": "YQNWZWMKLDQSAC-UHFFFAOYSA-N",
+   "formula": "C18H22N2S",
+   "heavy_atoms": 21,
+   "formal_charge": 0,
+   "reactions": [
+    "X004",
+    "X009",
+    "X019"
+   ],
+   "roles": [
+    "product"
+   ],
+   "tier": 1,
+   "role": "product",
+   "selection_reason": "반응 X004, X009, X019 의 product. 기존 reaction registry 의 canonical SMILES 를 그대로 썼다.",
+   "name": "vortioxetine (free base)"
+  },
+  {
+   "molecule_id": "M04",
+   "smiles": "C1CNCCN1",
+   "inchikey": "GLUUGHFHXGJENI-UHFFFAOYSA-N",
+   "formula": "C4H10N2",
+   "heavy_atoms": 6,
+   "formal_charge": 0,
+   "reactions": [
+    "X009"
+   ],
+   "roles": [
+    "reactant"
+   ],
+   "tier": 1,
+   "role": "reactant",
+   "selection_reason": "반응 X009 의 reactant. 기존 reaction registry 의 canonical SMILES 를 그대로 썼다.",
+   "name": "piperazine"
+  },
+  {
+   "molecule_id": "M05",
+   "smiles": "Cc1ccc(Sc2ccccc2Br)c(C)c1",
+   "inchikey": "FGTISJUBEGSYIP-UHFFFAOYSA-N",
+   "formula": "C14H13BrS",
+   "heavy_atoms": 16,
+   "formal_charge": 0,
+   "reactions": [
+    "X009"
+   ],
+   "roles": [
+    "reactant"
+   ],
+   "tier": 1,
+   "role": "reactant",
+   "selection_reason": "반응 X009 의 reactant. 기존 reaction registry 의 canonical SMILES 를 그대로 썼다.",
+   "name": "(2-bromophenyl)(2,4-dimethylphenyl)sulfane"
+  },
+  {
+   "molecule_id": "M06",
+   "smiles": "Cc1ccc(Sc2ccccc2N)c(C)c1",
+   "inchikey": "BJHMYQKFVFJZDC-UHFFFAOYSA-N",
+   "formula": "C14H15NS",
+   "heavy_atoms": 16,
+   "formal_charge": 0,
+   "reactions": [
+    "X019"
+   ],
+   "roles": [
+    "reactant"
+   ],
+   "tier": 1,
+   "role": "reactant",
+   "selection_reason": "반응 X019 의 reactant. 기존 reaction registry 의 canonical SMILES 를 그대로 썼다.",
+   "name": "2-((2,4-dimethylphenyl)thio)aniline"
+  },
+  {
+   "molecule_id": "M07",
+   "smiles": "ClCCNCCCl",
+   "inchikey": "TXFLGZOGNOOEFZ-UHFFFAOYSA-N",
+   "formula": "C4H9Cl2N",
+   "heavy_atoms": 7,
+   "formal_charge": 0,
+   "reactions": [
+    "X019"
+   ],
+   "roles": [
+    "reactant"
+   ],
+   "tier": 1,
+   "role": "reactant",
+   "selection_reason": "반응 X019 의 reactant. 기존 reaction registry 의 canonical SMILES 를 그대로 썼다.",
+   "name": "bis(2-chloroethyl)amine"
+  },
+  {
+   "molecule_id": "M08",
+   "smiles": "Nc1ccccc1I",
+   "inchikey": "UBPDKIDWEADHPP-UHFFFAOYSA-N",
+   "formula": "C6H6IN",
+   "heavy_atoms": 8,
+   "formal_charge": 0,
+   "reactions": [],
+   "roles": [
+    "선정 경로 R017 의 출발물질"
+   ],
+   "tier": 2,
+   "handoff_source": "results/vortioxetine_full/route_analysis/phase7_9_molecule_list.json",
+   "handoff_role": "선정 경로 R017 의 출발물질",
+   "role": "선정 경로 R017 의 출발물질",
+   "selection_reason": "이전 단계가 Phase 7~9 분석 대상으로 지정해 둔 분자다 (선정 경로 R017 의 출발물질). 새로 범위를 넓힌 것이 아니라 기존 인계 목록을 완결한 것이다.",
+   "name": "2-iodoaniline"
+  },
+  {
+   "molecule_id": "M09",
+   "smiles": "Cc1ccc(N)c(C)c1",
+   "inchikey": "CZZZABOKJQXEBO-UHFFFAOYSA-N",
+   "formula": "C8H11N",
+   "heavy_atoms": 9,
+   "formal_charge": 0,
+   "reactions": [],
+   "roles": [
+    "선정 경로 R005 의 출발물질"
+   ],
+   "tier": 2,
+   "handoff_source": "results/vortioxetine_full/route_analysis/phase7_9_molecule_list.json",
+   "handoff_role": "선정 경로 R005 의 출발물질",
+   "role": "선정 경로 R005 의 출발물질",
+   "selection_reason": "이전 단계가 Phase 7~9 분석 대상으로 지정해 둔 분자다 (선정 경로 R005 의 출발물질). 새로 범위를 넓힌 것이 아니라 기존 인계 목록을 완결한 것이다.",
+   "name": "2,4-dimethylaniline"
+  },
+  {
+   "molecule_id": "M10",
+   "smiles": "Nc1ccccc1S",
+   "inchikey": "VRVRGVPWCUEOGV-UHFFFAOYSA-N",
+   "formula": "C6H7NS",
+   "heavy_atoms": 8,
+   "formal_charge": 0,
+   "reactions": [],
+   "roles": [
+    "선정 경로 R005 의 출발물질"
+   ],
+   "tier": 2,
+   "handoff_source": "results/vortioxetine_full/route_analysis/phase7_9_molecule_list.json",
+   "handoff_role": "선정 경로 R005 의 출발물질",
+   "role": "선정 경로 R005 의 출발물질",
+   "selection_reason": "이전 단계가 Phase 7~9 분석 대상으로 지정해 둔 분자다 (선정 경로 R005 의 출발물질). 새로 범위를 넓힌 것이 아니라 기존 인계 목록을 완결한 것이다.",
+   "name": "2-aminobenzenethiol"
+  },
+  {
+   "molecule_id": "M11",
+   "smiles": "Sc1ccccc1N1CCNCC1",
+   "inchikey": "WCHSYALJKNUPHT-UHFFFAOYSA-N",
+   "formula": "C10H14N2S",
+   "heavy_atoms": 13,
+   "formal_charge": 0,
+   "reactions": [],
+   "roles": [
+    "선정 경로 R005 의 중간체"
+   ],
+   "tier": 2,
+   "handoff_source": "results/vortioxetine_full/route_analysis/phase7_9_molecule_list.json",
+   "handoff_role": "선정 경로 R005 의 중간체",
+   "role": "선정 경로 R005 의 중간체",
+   "selection_reason": "이전 단계가 Phase 7~9 분석 대상으로 지정해 둔 분자다 (선정 경로 R005 의 중간체). 새로 범위를 넓힌 것이 아니라 기존 인계 목록을 완결한 것이다.",
+   "name": "2-(piperazin-1-yl)benzenethiol"
+  },
+  {
+   "molecule_id": "M12",
+   "smiles": "Br",
+   "inchikey": "CPELXLSAUQHCOX-UHFFFAOYSA-N",
+   "formula": "HBr",
+   "heavy_atoms": 1,
+   "formal_charge": 0,
+   "reactions": [],
+   "roles": [
+    "byproduct"
+   ],
+   "tier": 3,
+   "role": "byproduct",
+   "selection_reason": "반응식의 원자 균형을 맞추기 위한 부산물이다. 단독 전자구조 비교 대상이 아니라 반응 엔탈피 계산에만 쓴다.",
+   "name": "hydrogen bromide"
+  },
+  {
+   "molecule_id": "M13",
+   "smiles": "Cl",
+   "inchikey": "VEXZGXHMUGYJMC-UHFFFAOYSA-N",
+   "formula": "HCl",
+   "heavy_atoms": 1,
+   "formal_charge": 0,
+   "reactions": [],
+   "roles": [
+    "byproduct"
+   ],
+   "tier": 3,
+   "role": "byproduct",
+   "selection_reason": "반응식의 원자 균형을 맞추기 위한 부산물이다. 단독 전자구조 비교 대상이 아니라 반응 엔탈피 계산에만 쓴다.",
+   "name": "hydrogen chloride"
+  }
+ ],
+ "name_source": "사람이 붙인 관용명이다. 표·그림 라벨로만 쓴다."
+}

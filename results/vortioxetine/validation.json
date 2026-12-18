@@ -1,0 +1,81 @@
+{
+  "checked_at": "2026-12-14T15:32:41+00:00",
+  "input": {
+    "name": "vortioxetine",
+    "name_ko": "보티옥세틴",
+    "smiles": "CC1=CC(=C(C=C1)SC2=CC=CC=C2N3CCNCC3)C",
+    "pubchem_cid": "9966051",
+    "cas": "508233-74-7",
+    "expected_form": "free_base"
+  },
+  "errors": [],
+  "warnings": [],
+  "rdkit_parsed": true,
+  "rdkit_version": "2024.09.6",
+  "structure": {
+    "canonical_smiles": "Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+    "molecular_formula": "C18H22N2S",
+    "molecular_weight": 298.455,
+    "exact_mass": 298.1504,
+    "inchikey": "YQNWZWMKLDQSAC-UHFFFAOYSA-N",
+    "heavy_atom_count": 21,
+    "ring_count": 3,
+    "aromatic_ring_count": 2,
+    "hbd": 1,
+    "hba": 3,
+    "tpsa": 15.27,
+    "clogp": 3.8642,
+    "net_formal_charge": 0,
+    "defined_stereocenter_count": 0,
+    "undefined_stereocenter_count": 0
+  },
+  "input_smiles_equals_canonical": false,
+  "salt_form": {
+    "fragment_count": 1,
+    "is_single_component": true,
+    "fragments": [
+      {
+        "smiles": "Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+        "formula": "C18H22N2S",
+        "molecular_weight": 298.455
+      }
+    ],
+    "form": "single_component",
+    "parent_candidate_smiles": "Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1"
+  },
+  "expected_form_match": true,
+  "pubchem": {
+    "status": "queried",
+    "endpoint": "https://pubchem.ncbi.nlm.nih.gov/rest/pug",
+    "checks": [
+      {
+        "source": "pubchem_name_lookup",
+        "status": "compared",
+        "cid": 9966051,
+        "pubchem_formula": "C18H22N2S",
+        "pubchem_inchikey": "YQNWZWMKLDQSAC-UHFFFAOYSA-N",
+        "pubchem_molecular_weight": "298.4",
+        "queried_properties": "MolecularFormula,MolecularWeight,InChIKey,SMILES,ConnectivitySMILES",
+        "formula_match": true,
+        "inchikey_match": true,
+        "inchikey_skeleton_match": true,
+        "molecular_weight_delta": 0.055
+      },
+      {
+        "source": "pubchem_cid_lookup",
+        "status": "compared",
+        "cid": 9966051,
+        "pubchem_formula": "C18H22N2S",
+        "pubchem_inchikey": "YQNWZWMKLDQSAC-UHFFFAOYSA-N",
+        "pubchem_molecular_weight": "298.4",
+        "queried_properties": "MolecularFormula,MolecularWeight,InChIKey,SMILES,ConnectivitySMILES",
+        "formula_match": true,
+        "inchikey_match": true,
+        "inchikey_skeleton_match": true,
+        "molecular_weight_delta": 0.055
+      }
+    ]
+  },
+  "name_structure_match": true,
+  "valid": true
+}

@@ -1,0 +1,9 @@
+$ <PYTHON_ENV:core>\python.exe <PROJECT_ROOT>\skill\synthesis-report\scripts\build_phase9_package.py --dir results\reproducibility_validation\acetaminophen\structure_visualization --qc-dir results\reproducibility_validation\acetaminophen\quantum_chemistry --ds-root C:/Program Files/BIOVIA/Discovery Studio 2025 --work-dir <ORGSYN_DATA>\ds_work
+
+--- stdout ---
+
+--- stderr ---
+  File "<PROJECT_ROOT>\skill\synthesis-report\scripts\build_phase9_package.py", line 248
+    source_file=rel_source("structure_visualization/")
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?

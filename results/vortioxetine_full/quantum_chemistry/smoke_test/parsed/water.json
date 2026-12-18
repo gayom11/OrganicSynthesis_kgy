@@ -1,0 +1,59 @@
+{
+ "name": "water",
+ "smiles": "O",
+ "wall_seconds": 0.062,
+ "exit_code": 0,
+ "status": "success",
+ "reason": "SCF 와 geometry 가 모두 수렴하고 정상 종료했다 (기준 'GEOMETRY OPTIMISED USING EIGENVECTOR FOLLOWING (EF)', gradient norm 0.00599)",
+ "convergence_criterion": "GEOMETRY OPTIMISED USING EIGENVECTOR FOLLOWING (EF)",
+ "gradient_norm": 0.00599,
+ "heat_of_formation_kcal_mol": -57.79986,
+ "heat_of_formation_kj_mol": -241.83461,
+ "homo_ev": -12.115,
+ "lumo_ev": 4.049,
+ "homo_lumo_gap_ev": 16.164,
+ "homo_lumo_basis": "점유수로 확정했다 (MO 4 = HOMO, MO 5 = LUMO, 점유수 2.00 / 0.00)",
+ "dipole_total_debye": 2.129,
+ "atom_count": 3,
+ "charge_sum": 0.0,
+ "charge_sum_ok": true,
+ "point_group": "C2v",
+ "output_files": [
+  "water.arc",
+  "water.aux",
+  "water.mop",
+  "water.out"
+ ],
+ "experimental_comparison": {
+  "experimental_hof_kcal_mol": -57.8,
+  "experimental_dipole_debye": 1.85,
+  "reference": "NIST WebBook 기체상 표준 생성열",
+  "hof_difference_kcal_mol": 0.0,
+  "note": "참고 비교값이다. PM7 은 이 분자들을 학습 집합에 포함하므로 일치가 일반적인 예측 정확도를 뜻하지 않는다. smoke test 합격 여부는 실험값과의 일치가 아니라 필수 항목 추출 성공으로 판정한다."
+ },
+ "checks": {
+  "input_created": true,
+  "process_executed": true,
+  "normal_exit": true,
+  "scf_converged": true,
+  "geometry_converged": true,
+  "heat_of_formation": true,
+  "homo_lumo": true,
+  "dipole": true,
+  "atomic_charges": true,
+  "optimized_coordinates": true
+ },
+ "checks_labels": {
+  "input_created": "입력 파일 생성",
+  "process_executed": "실제 프로세스 실행",
+  "normal_exit": "정상 종료",
+  "scf_converged": "SCF 수렴",
+  "geometry_converged": "geometry 수렴",
+  "heat_of_formation": "생성열 추출",
+  "homo_lumo": "HOMO/LUMO 추출",
+  "dipole": "쌍극자 모멘트 추출",
+  "atomic_charges": "원자 전하 추출",
+  "optimized_coordinates": "최적화 좌표 추출"
+ },
+ "passed": true
+}

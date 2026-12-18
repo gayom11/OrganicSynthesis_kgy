@@ -1,0 +1,19 @@
+{
+ "generated": [
+  {
+   "figure": "fig1 전략 대조",
+   "file": "fig1_strategy_mapping.png"
+  },
+  {
+   "figure": "fig3 경로 판정",
+   "file": "fig3_route_relation.png"
+  }
+ ],
+ "skipped": [
+  {
+   "figure": "fig2 반응 유형 분포",
+   "reason": "ValueError: SynthEx 쪽 단계가 1개뿐이라 분포로 제시하지 않는다 (최소 3개 필요). 1~2개를 비율로 그리면 치우침을 과장한다."
+  }
+ ],
+ "policy": "존재하지 않는 결과에 대한 그림은 만들지 않는다 (§13)."
+}

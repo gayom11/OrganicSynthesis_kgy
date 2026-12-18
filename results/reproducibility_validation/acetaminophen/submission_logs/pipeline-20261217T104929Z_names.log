@@ -1,0 +1,26 @@
+$ <PYTHON_ENV:core>\python.exe <PROJECT_ROOT>\skill\synthesis-report\scripts\resolve_names.py --dir results\reproducibility_validation\acetaminophen
+
+--- stdout ---
+CC(=O)OC(C)=O                                 CID 7918       acetyl acetate
+Nc1ccc(O)cc1Br                                CID 15713940   4-amino-3-bromophenol
+CC(=O)Nc1ccc(O)cc1Br                          CID 20317573   N-(2-bromo-4-hydroxyphenyl)acetamide
+CC(=O)Nc1ccc(O)cc1                            CID 1983       N-(4-hydroxyphenyl)acetamide
+Nc1ccc(O)cc1                                  CID 403        4-aminophenol
+O                                             CID 962        oxidane
+ClCCl                                         CID 6344       dichloromethane
+C1CCOC1                                       CID 8028       oxolane
+c1ccncc1                                      CID 1049       pyridine
+CN(C)c1ccncc1                                 CID 14284      N,N-dimethylpyridin-4-amine
+CCN(CC)CC                                     CID 8471       N,N-diethylethanamine
+CO                                            CID 887        methanol
+CC(=O)O                                       CID 176        acetic acid
+[Pd]                                          CID 23938      palladium
+CCO                                           CID 702        ethanol
+[H][H]                                        CID 783        molecular hydrogen
+[Li]CCCC                                      CID None       TimeoutError: The read operation timed out
+CCOC(C)=O                                     CID 8857       ethyl acetate
+
+저장: results\reproducibility_validation\acetaminophen\raw\name_lookup.json
+조회 성공 17 / 18
+
+--- stderr ---

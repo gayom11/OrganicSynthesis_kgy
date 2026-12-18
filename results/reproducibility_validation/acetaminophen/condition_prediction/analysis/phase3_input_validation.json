@@ -1,0 +1,2731 @@
+{
+  "generated_at": "2026-12-17T11:32:57Z",
+  "source_file": "route_analysis/phase3_reaction_list.json",
+  "reaction_count": 71,
+  "declared_reaction_count": 71,
+  "count_matches_source": true,
+  "status_counts": {
+    "reusable": 2,
+    "valid_for_model": 69
+  },
+  "reusable_count": 2,
+  "to_infer_count": 69,
+  "blocked_count": 0,
+  "declared_reuse_count": 2,
+  "declared_to_run_count": 69,
+  "reuse_count_matches_declaration": true,
+  "to_run_count_matches_declaration": true,
+  "count_identity_expression": "71 (고유 반응) = 2 (재사용) + 69 (신규 추론 대상) + 0 (입력 차단)",
+  "count_identity_holds": true,
+  "phase1_inference": {
+    "model_name": "Parrot",
+    "repository": "https://github.com/wangxr0526/Parrot",
+    "checkpoint": "outputs/Parrot_train_in_USPTO_Condition_enhance",
+    "config": "configs/config_inference_use_uspto.yaml",
+    "device": "cpu",
+    "use_temperature": false
+  },
+  "phase1_compatibility_checks": {
+    "checkpoint": {
+      "expected": "outputs/Parrot_train_in_USPTO_Condition_enhance",
+      "found": "outputs/Parrot_train_in_USPTO_Condition_enhance",
+      "match": true
+    },
+    "config": {
+      "expected": "configs/config_inference_use_uspto.yaml",
+      "found": "configs/config_inference_use_uspto.yaml",
+      "match": true
+    },
+    "device": {
+      "expected": "cpu",
+      "found": "cpu",
+      "match": true
+    },
+    "use_temperature": {
+      "expected": false,
+      "found": false,
+      "match": true
+    },
+    "returncode_zero": {
+      "expected": 0,
+      "found": 0,
+      "match": true
+    }
+  },
+  "phase1_compatible": true,
+  "normalization_note": "모델 입력용 SMILES 는 원자 매핑을 지우고 성분을 정규 SMILES 로 바꾼 뒤 반응물 순서를 정렬한 값이다. 반응 방향은 바꾸지 않았다. 원본은 original_reaction_smiles 에 그대로 있다.",
+  "unique_model_input_count": 71,
+  "reactions": [
+    {
+      "reaction_id": "X019",
+      "reuse_key": "CC(=O)Nc1ccc(O)cc1Br>>CC(=O)Nc1ccc(O)cc1",
+      "original_reaction_smiles": "CC(=O)Nc1ccc(O)cc1Br>>CC(=O)Nc1ccc(O)cc1",
+      "model_input_smiles": "CC(=O)Nc1ccc(O)cc1Br>>CC(=O)Nc1ccc(O)cc1",
+      "input_changed_by_normalization": false,
+      "reaction_class": "작용기 변환",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "classification_confidence": null,
+      "leaving_group": null,
+      "atom_mapping_available": true,
+      "associated_route_ids": [
+        "R019",
+        "R020",
+        "R021",
+        "R022",
+        "R036"
+      ],
+      "used_in_route_count": 5,
+      "used_in_selected_route": true,
+      "in_primary_route": false,
+      "in_pareto_route": false,
+      "priority_rank": 8,
+      "reactant_count": 1,
+      "review_aspects": "",
+      "reuse": {
+        "list_flag_says_exists": true,
+        "phase1_output_rows_found": 15,
+        "inference_run_succeeded": true,
+        "inference_config_compatible": true,
+        "reuse_key_matches_real_output": true,
+        "list_flag_disagrees_with_output": false,
+        "eligible": true
+      },
+      "input_status": "reusable",
+      "input_status_reason": "Phase 1 에서 같은 반응을 같은 체크포인트·설정으로 추론한 결과가 있다"
+    },
+    {
+      "reaction_id": "X003",
+      "reuse_key": "COc1ccc(NC(C)=O)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "original_reaction_smiles": "COc1ccc(NC(C)=O)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "model_input_smiles": "COc1ccc(NC(C)=O)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "input_changed_by_normalization": false,
+      "reaction_class": "작용기 변환",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "classification_confidence": null,
+      "leaving_group": null,
+      "atom_mapping_available": true,
+      "associated_route_ids": [
+        "R003"
+      ],
+      "used_in_route_count": 1,
+      "used_in_selected_route": true,
+      "in_primary_route": false,
+      "in_pareto_route": true,
+      "priority_rank": 2,
+      "reactant_count": 1,
+      "review_aspects": "",
+      "reuse": {
+        "list_flag_says_exists": false,
+        "phase1_output_rows_found": 0,
+        "inference_run_succeeded": true,
+        "inference_config_compatible": true,
+        "reuse_key_matches_real_output": false,
+        "list_flag_disagrees_with_output": false,
+        "eligible": false,
+        "not_eligible_reasons": [
+          "이 반응에 대한 실제 조건 예측 출력이 없다"
+        ]
+      },
+      "input_status": "valid_for_model",
+      "input_status_reason": "원본을 그대로 모델에 넣을 수 있다"
+    },
+    {
+      "reaction_id": "X009",
+      "reuse_key": "CC(=O)O.Nc1ccc(O)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "original_reaction_smiles": "CC(=O)O.Nc1ccc(O)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "model_input_smiles": "CC(=O)O.Nc1ccc(O)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "input_changed_by_normalization": false,
+      "reaction_class": "C-N 결합 형성",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "classification_confidence": null,
+      "leaving_group": "O",
+      "atom_mapping_available": true,
+      "associated_route_ids": [
+        "R009"
+      ],
+      "used_in_route_count": 1,
+      "used_in_selected_route": true,
+      "in_primary_route": true,
+      "in_pareto_route": true,
+      "priority_rank": 1,
+      "reactant_count": 2,
+      "review_aspects": "",
+      "reuse": {
+        "list_flag_says_exists": false,
+        "phase1_output_rows_found": 0,
+        "inference_run_succeeded": true,
+        "inference_config_compatible": true,
+        "reuse_key_matches_real_output": false,
+        "list_flag_disagrees_with_output": false,
+        "eligible": false,
+        "not_eligible_reasons": [
+          "이 반응에 대한 실제 조건 예측 출력이 없다"
+        ]
+      },
+      "input_status": "valid_for_model",
+      "input_status_reason": "원본을 그대로 모델에 넣을 수 있다"
+    },
+    {
+      "reaction_id": "X020",
+      "reuse_key": "CC(=O)OC(C)=O.Nc1ccc(O)cc1Br>>CC(=O)Nc1ccc(O)cc1Br",
+      "original_reaction_smiles": "CC(=O)OC(C)=O.Nc1ccc(O)cc1Br>>CC(=O)Nc1ccc(O)cc1Br",
+      "model_input_smiles": "CC(=O)OC(C)=O.Nc1ccc(O)cc1Br>>CC(=O)Nc1ccc(O)cc1Br",
+      "input_changed_by_normalization": false,
+      "reaction_class": "C-N 결합 형성",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "classification_confidence": null,
+      "leaving_group": "O",
+      "atom_mapping_available": true,
+      "associated_route_ids": [
+        "R019"
+      ],
+      "used_in_route_count": 1,
+      "used_in_selected_route": true,
+      "in_primary_route": false,
+      "in_pareto_route": false,
+      "priority_rank": 31,
+      "reactant_count": 2,
+      "review_aspects": "",
+      "reuse": {
+        "list_flag_says_exists": true,
+        "phase1_output_rows_found": 15,
+        "inference_run_succeeded": true,
+        "inference_config_compatible": true,
+        "reuse_key_matches_real_output": true,
+        "list_flag_disagrees_with_output": false,
+        "eligible": true
+      },
+      "input_status": "reusable",
+      "input_status_reason": "Phase 1 에서 같은 반응을 같은 체크포인트·설정으로 추론한 결과가 있다"
+    },
+    {
+      "reaction_id": "X063",
+      "reuse_key": "CC(=O)OCc1c2ccccc2c(COC(C)=O)c2ccccc12.Nc1ccc(O)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "original_reaction_smiles": "CC(=O)OCc1c2ccccc2c(COC(C)=O)c2ccccc12.Nc1ccc(O)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "model_input_smiles": "CC(=O)OCc1c2ccccc2c(COC(C)=O)c2ccccc12.Nc1ccc(O)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "input_changed_by_normalization": false,
+      "reaction_class": "C-N 결합 형성",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "classification_confidence": null,
+      "leaving_group": "O",
+      "atom_mapping_available": true,
+      "associated_route_ids": [
+        "R040",
+        "R041",
+        "R042",
+        "R043",
+        "R044",
+        "R045",
+        "R046",
+        "R047",
+        "R048",
+        "R049",
+        "R050"
+      ],
+      "used_in_route_count": 11,
+      "used_in_selected_route": false,
+      "in_primary_route": false,
+      "in_pareto_route": false,
+      "priority_rank": 3,
+      "reactant_count": 2,
+      "review_aspects": "템플릿 선례 부족",
+      "reuse": {
+        "list_flag_says_exists": false,
+        "phase1_output_rows_found": 0,
+        "inference_run_succeeded": true,
+        "inference_config_compatible": true,
+        "reuse_key_matches_real_output": false,
+        "list_flag_disagrees_with_output": false,
+        "eligible": false,
+        "not_eligible_reasons": [
+          "이 반응에 대한 실제 조건 예측 출력이 없다"
+        ]
+      },
+      "input_status": "valid_for_model",
+      "input_status_reason": "원본을 그대로 모델에 넣을 수 있다"
+    },
+    {
+      "reaction_id": "X026",
+      "reuse_key": "CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "original_reaction_smiles": "CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "model_input_smiles": "CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "input_changed_by_normalization": false,
+      "reaction_class": "작용기 변환",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "classification_confidence": null,
+      "leaving_group": null,
+      "atom_mapping_available": true,
+      "associated_route_ids": [
+        "R024",
+        "R025",
+        "R026",
+        "R030",
+        "R034",
+        "R035",
+        "R037",
+        "R038",
+        "R039"
+      ],
+      "used_in_route_count": 9,
+      "used_in_selected_route": false,
+      "in_primary_route": false,
+      "in_pareto_route": false,
+      "priority_rank": 4,
+      "reactant_count": 1,
+      "review_aspects": "",
+      "reuse": {
+        "list_flag_says_exists": false,
+        "phase1_output_rows_found": 0,
+        "inference_run_succeeded": true,
+        "inference_config_compatible": true,
+        "reuse_key_matches_real_output": false,
+        "list_flag_disagrees_with_output": false,
+        "eligible": false,
+        "not_eligible_reasons": [
+          "이 반응에 대한 실제 조건 예측 출력이 없다"
+        ]
+      },
+      "input_status": "valid_for_model",
+      "input_status_reason": "원본을 그대로 모델에 넣을 수 있다"
+    },
+    {
+      "reaction_id": "X030",
+      "reuse_key": "CC(=O)Nc1ccc(OC2CCCCO2)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "original_reaction_smiles": "CC(=O)Nc1ccc(OC2CCCCO2)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "model_input_smiles": "CC(=O)Nc1ccc(OC2CCCCO2)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "input_changed_by_normalization": false,
+      "reaction_class": "작용기 변환",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "classification_confidence": null,
+      "leaving_group": null,
+      "atom_mapping_available": true,
+      "associated_route_ids": [
+        "R027",
+        "R028",
+        "R029",
+        "R031",
+        "R032",
+        "R033"
+      ],
+      "used_in_route_count": 6,
+      "used_in_selected_route": false,
+      "in_primary_route": false,
+      "in_pareto_route": false,
+      "priority_rank": 5,
+      "reactant_count": 1,
+      "review_aspects": "",
+      "reuse": {
+        "list_flag_says_exists": false,
+        "phase1_output_rows_found": 0,
+        "inference_run_succeeded": true,
+        "inference_config_compatible": true,
+        "reuse_key_matches_real_output": false,
+        "list_flag_disagrees_with_output": false,
+        "eligible": false,
+        "not_eligible_reasons": [
+          "이 반응에 대한 실제 조건 예측 출력이 없다"
+        ]
+      },
+      "input_status": "valid_for_model",
+      "input_status_reason": "원본을 그대로 모델에 넣을 수 있다"
+    },
+    {
+      "reaction_id": "X032",
+      "reuse_key": "C1=COCCC1.O=[N+]([O-])c1ccc(O)cc1>>O=[N+]([O-])c1ccc(OC2CCCCO2)cc1",
+      "original_reaction_smiles": "C1=COCCC1.O=[N+]([O-])c1ccc(O)cc1>>O=[N+]([O-])c1ccc(OC2CCCCO2)cc1",
+      "model_input_smiles": "C1=COCCC1.O=[N+]([O-])c1ccc(O)cc1>>O=[N+]([O-])c1ccc(OC2CCCCO2)cc1",
+      "input_changed_by_normalization": false,
+      "reaction_class": "C-O 결합 형성",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "classification_confidence": null,
+      "leaving_group": "-",
+      "atom_mapping_available": true,
+      "associated_route_ids": [
+        "R027",
+        "R028",
+        "R029",
+        "R031",
+        "R032",
+        "R033"
+      ],
+      "used_in_route_count": 6,
+      "used_in_selected_route": false,
+      "in_primary_route": false,
+      "in_pareto_route": false,
+      "priority_rank": 6,
+      "reactant_count": 2,
+      "review_aspects": "",
+      "reuse": {
+        "list_flag_says_exists": false,
+        "phase1_output_rows_found": 0,
+        "inference_run_succeeded": true,
+        "inference_config_compatible": true,
+        "reuse_key_matches_real_output": false,
+        "list_flag_disagrees_with_output": false,
+        "eligible": false,
+        "not_eligible_reasons": [
+          "이 반응에 대한 실제 조건 예측 출력이 없다"
+        ]
+      },
+      "input_status": "valid_for_model",
+      "input_status_reason": "원본을 그대로 모델에 넣을 수 있다"
+    },
+    {
+      "reaction_id": "X067",
+      "reuse_key": "CC(=O)OCc1c2ccccc2c(C=O)c2ccccc12>>CC(=O)OCc1c2ccccc2c(CO)c2ccccc12",
+      "original_reaction_smiles": "CC(=O)OCc1c2ccccc2c(C=O)c2ccccc12>>CC(=O)OCc1c2ccccc2c(CO)c2ccccc12",
+      "model_input_smiles": "CC(=O)OCc1c2ccccc2c(C=O)c2ccccc12>>CC(=O)OCc1c2ccccc2c(CO)c2ccccc12",
+      "input_changed_by_normalization": false,
+      "reaction_class": "작용기 변환",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "classification_confidence": null,
+      "leaving_group": "-",
+      "atom_mapping_available": true,
+      "associated_route_ids": [
+        "R041",
+        "R042",
+        "R043",
+        "R044",
+        "R049",
+        "R050"
+      ],
+      "used_in_route_count": 6,
+      "used_in_selected_route": false,
+      "in_primary_route": false,
+      "in_pareto_route": false,
+      "priority_rank": 7,
+      "reactant_count": 1,
+      "review_aspects": "",
+      "reuse": {
+        "list_flag_says_exists": false,
+        "phase1_output_rows_found": 0,
+        "inference_run_succeeded": true,
+        "inference_config_compatible": true,
+        "reuse_key_matches_real_output": false,
+        "list_flag_disagrees_with_output": false,
+        "eligible": false,
+        "not_eligible_reasons": [
+          "이 반응에 대한 실제 조건 예측 출력이 없다"
+        ]
+      },
+      "input_status": "valid_for_model",
+      "input_status_reason": "원본을 그대로 모델에 넣을 수 있다"
+    },
+    {
+      "reaction_id": "X066",
+      "reuse_key": "CC(=O)OC(C)=O.CC(=O)OCc1c2ccccc2c(CO)c2ccccc12>>CC(=O)OCc1c2ccccc2c(COC(C)=O)c2ccccc12",
+      "original_reaction_smiles": "CC(=O)OC(C)=O.CC(=O)OCc1c2ccccc2c(CO)c2ccccc12>>CC(=O)OCc1c2ccccc2c(COC(C)=O)c2ccccc12",
+      "model_input_smiles": "CC(=O)OC(C)=O.CC(=O)OCc1c2ccccc2c(CO)c2ccccc12>>CC(=O)OCc1c2ccccc2c(COC(C)=O)c2ccccc12",
+      "input_changed_by_normalization": false,
+      "reaction_class": "C-O 결합 형성",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "classification_confidence": null,
+      "leaving_group": "O",
+      "atom_mapping_available": true,
+      "associated_route_ids": [
+        "R041",
+        "R043",
+        "R045",
+        "R049"
+      ],
+      "used_in_route_count": 4,
+      "used_in_selected_route": false,
+      "in_primary_route": false,
+      "in_pareto_route": false,
+      "priority_rank": 9,
+      "reactant_count": 2,
+      "review_aspects": "",
+      "reuse": {
+        "list_flag_says_exists": false,
+        "phase1_output_rows_found": 0,
+        "inference_run_succeeded": true,
+        "inference_config_compatible": true,
+        "reuse_key_matches_real_output": false,
+        "list_flag_disagrees_with_output": false,
+        "eligible": false,
+        "not_eligible_reasons": [
+          "이 반응에 대한 실제 조건 예측 출력이 없다"
+        ]
+      },
+      "input_status": "valid_for_model",
+      "input_status_reason": "원본을 그대로 모델에 넣을 수 있다"
+    },
+    {
+      "reaction_id": "X068",
+      "reuse_key": "CC(=O)OC(C)=O.O=Cc1c2ccccc2c(CO)c2ccccc12>>CC(=O)OCc1c2ccccc2c(C=O)c2ccccc12",
+      "original_reaction_smiles": "CC(=O)OC(C)=O.O=Cc1c2ccccc2c(CO)c2ccccc12>>CC(=O)OCc1c2ccccc2c(C=O)c2ccccc12",
+      "model_input_smiles": "CC(=O)OC(C)=O.O=Cc1c2ccccc2c(CO)c2ccccc12>>CC(=O)OCc1c2ccccc2c(C=O)c2ccccc12",
+      "input_changed_by_normalization": false,
+      "reaction_class": "C-O 결합 형성",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "classification_confidence": null,
+      "leaving_group": "O",
+      "atom_mapping_available": true,
+      "associated_route_ids": [
+        "R041",
+        "R042",
+        "R043",
+        "R044"
+      ],
+      "used_in_route_count": 4,
+      "used_in_selected_route": false,
+      "in_primary_route": false,
+      "in_pareto_route": false,
+      "priority_rank": 10,
+      "reactant_count": 2,
+      "review_aspects": "",
+      "reuse": {
+        "list_flag_says_exists": false,
+        "phase1_output_rows_found": 0,
+        "inference_run_succeeded": true,
+        "inference_config_compatible": true,
+        "reuse_key_matches_real_output": false,
+        "list_flag_disagrees_with_output": false,
+        "eligible": false,
+        "not_eligible_reasons": [
+          "이 반응에 대한 실제 조건 예측 출력이 없다"
+        ]
+      },
+      "input_status": "valid_for_model",
+      "input_status_reason": "원본을 그대로 모델에 넣을 수 있다"
+    },
+    {
+      "reaction_id": "X069",
+      "reuse_key": "CC(=O)OCc1c2ccccc2c(CO)c2ccccc12.CCOC(C)=O>>CC(=O)OCc1c2ccccc2c(COC(C)=O)c2ccccc12",
+      "original_reaction_smiles": "CC(=O)OCc1c2ccccc2c(CO)c2ccccc12.CCOC(C)=O>>CC(=O)OCc1c2ccccc2c(COC(C)=O)c2ccccc12",
+      "model_input_smiles": "CC(=O)OCc1c2ccccc2c(CO)c2ccccc12.CCOC(C)=O>>CC(=O)OCc1c2ccccc2c(COC(C)=O)c2ccccc12",
+      "input_changed_by_normalization": false,
+      "reaction_class": "C-O 결합 형성",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "classification_confidence": null,
+      "leaving_group": "O",
+      "atom_mapping_available": true,
+      "associated_route_ids": [
+        "R042",
+        "R044",
+        "R048",
+        "R050"
+      ],
+      "used_in_route_count": 4,
+      "used_in_selected_route": false,
+      "in_primary_route": false,
+      "in_pareto_route": false,
+      "priority_rank": 11,
+      "reactant_count": 2,
+      "review_aspects": "",
+      "reuse": {
+        "list_flag_says_exists": false,
+        "phase1_output_rows_found": 0,
+        "inference_run_succeeded": true,
+        "inference_config_compatible": true,
+        "reuse_key_matches_real_output": false,
+        "list_flag_disagrees_with_output": false,
+        "eligible": false,
+        "not_eligible_reasons": [
+          "이 반응에 대한 실제 조건 예측 출력이 없다"
+        ]
+      },
+      "input_status": "valid_for_model",
+      "input_status_reason": "원본을 그대로 모델에 넣을 수 있다"
+    },
+    {
+      "reaction_id": "X038",
+      "reuse_key": "O=[N+]([O-])c1ccc(OC2CCCCO2)cc1>>Nc1ccc(OC2CCCCO2)cc1",
+      "original_reaction_smiles": "O=[N+]([O-])c1ccc(OC2CCCCO2)cc1>>Nc1ccc(OC2CCCCO2)cc1",
+      "model_input_smiles": "O=[N+]([O-])c1ccc(OC2CCCCO2)cc1>>Nc1ccc(OC2CCCCO2)cc1",
+      "input_changed_by_normalization": false,
+      "reaction_class": "작용기 변환",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "classification_confidence": null,
+      "leaving_group": null,
+      "atom_mapping_available": true,
+      "associated_route_ids": [
+        "R031",
+        "R032",
+        "R033"
+      ],
+      "used_in_route_count": 3,
+      "used_in_selected_route": false,
+      "in_primary_route": false,
+      "in_pareto_route": false,
+      "priority_rank": 12,
+      "reactant_count": 1,
+      "review_aspects": "",
+      "reuse": {
+        "list_flag_says_exists": false,
+        "phase1_output_rows_found": 0,
+        "inference_run_succeeded": true,
+        "inference_config_compatible": true,
+        "reuse_key_matches_real_output": false,
+        "list_flag_disagrees_with_output": false,
+        "eligible": false,
+        "not_eligible_reasons": [
+          "이 반응에 대한 실제 조건 예측 출력이 없다"
+        ]
+      },
+      "input_status": "valid_for_model",
+      "input_status_reason": "원본을 그대로 모델에 넣을 수 있다"
+    },
+    {
+      "reaction_id": "X064",
+      "reuse_key": "CC(=O)O.CC(=O)OCc1c2ccccc2c(CBr)c2ccccc12>>CC(=O)OCc1c2ccccc2c(COC(C)=O)c2ccccc12",
+      "original_reaction_smiles": "CC(=O)O.CC(=O)OCc1c2ccccc2c(CBr)c2ccccc12>>CC(=O)OCc1c2ccccc2c(COC(C)=O)c2ccccc12",
+      "model_input_smiles": "CC(=O)O.CC(=O)OCc1c2ccccc2c(CBr)c2ccccc12>>CC(=O)OCc1c2ccccc2c(COC(C)=O)c2ccccc12",
+      "input_changed_by_normalization": false,
+      "reaction_class": "C-O 결합 형성",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "classification_confidence": null,
+      "leaving_group": "Br",
+      "atom_mapping_available": true,
+      "associated_route_ids": [
+        "R040",
+        "R047"
+      ],
+      "used_in_route_count": 2,
+      "used_in_selected_route": false,
+      "in_primary_route": false,
+      "in_pareto_route": false,
+      "priority_rank": 13,
+      "reactant_count": 2,
+      "review_aspects": "",
+      "reuse": {
+        "list_flag_says_exists": false,
+        "phase1_output_rows_found": 0,
+        "inference_run_succeeded": true,
+        "inference_config_compatible": true,
+        "reuse_key_matches_real_output": false,
+        "list_flag_disagrees_with_output": false,
+        "eligible": false,
+        "not_eligible_reasons": [
+          "이 반응에 대한 실제 조건 예측 출력이 없다"
+        ]
+      },
+      "input_status": "valid_for_model",
+      "input_status_reason": "원본을 그대로 모델에 넣을 수 있다"
+    },
+    {
+      "reaction_id": "X070",
+      "reuse_key": "O=Cc1c2ccccc2c(C=O)c2ccccc12>>O=Cc1c2ccccc2c(CO)c2ccccc12",
+      "original_reaction_smiles": "O=Cc1c2ccccc2c(C=O)c2ccccc12>>O=Cc1c2ccccc2c(CO)c2ccccc12",
+      "model_input_smiles": "O=Cc1c2ccccc2c(C=O)c2ccccc12>>O=Cc1c2ccccc2c(CO)c2ccccc12",
+      "input_changed_by_normalization": false,
+      "reaction_class": "작용기 변환",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "classification_confidence": null,
+      "leaving_group": "-",
+      "atom_mapping_available": true,
+      "associated_route_ids": [
+        "R043",
+        "R044"
+      ],
+      "used_in_route_count": 2,
+      "used_in_selected_route": false,
+      "in_primary_route": false,
+      "in_pareto_route": false,
+      "priority_rank": 14,
+      "reactant_count": 1,
+      "review_aspects": "",
+      "reuse": {
+        "list_flag_says_exists": false,
+        "phase1_output_rows_found": 0,
+        "inference_run_succeeded": true,
+        "inference_config_compatible": true,
+        "reuse_key_matches_real_output": false,
+        "list_flag_disagrees_with_output": false,
+        "eligible": false,
+        "not_eligible_reasons": [
+          "이 반응에 대한 실제 조건 예측 출력이 없다"
+        ]
+      },
+      "input_status": "valid_for_model",
+      "input_status_reason": "원본을 그대로 모델에 넣을 수 있다"
+    },
+    {
+      "reaction_id": "X001",
+      "reuse_key": "CC(=O)OC(C)=O.Nc1ccc(O)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "original_reaction_smiles": "CC(=O)OC(C)=O.Nc1ccc(O)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "model_input_smiles": "CC(=O)OC(C)=O.Nc1ccc(O)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "input_changed_by_normalization": false,
+      "reaction_class": "C-N 결합 형성",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "classification_confidence": null,
+      "leaving_group": "O",
+      "atom_mapping_available": true,
+      "associated_route_ids": [
+        "R001"
+      ],
+      "used_in_route_count": 1,
+      "used_in_selected_route": false,
+      "in_primary_route": false,
+      "in_pareto_route": false,
+      "priority_rank": 15,
+      "reactant_count": 2,
+      "review_aspects": "",
+      "reuse": {
+        "list_flag_says_exists": false,
+        "phase1_output_rows_found": 0,
+        "inference_run_succeeded": true,
+        "inference_config_compatible": true,
+        "reuse_key_matches_real_output": false,
+        "list_flag_disagrees_with_output": false,
+        "eligible": false,
+        "not_eligible_reasons": [
+          "이 반응에 대한 실제 조건 예측 출력이 없다"
+        ]
+      },
+      "input_status": "valid_for_model",
+      "input_status_reason": "원본을 그대로 모델에 넣을 수 있다"
+    },
+    {
+      "reaction_id": "X002",
+      "reuse_key": "CC(=O)OC(C)=O.O=[N+]([O-])c1ccc(O)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "original_reaction_smiles": "CC(=O)OC(C)=O.O=[N+]([O-])c1ccc(O)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "model_input_smiles": "CC(=O)OC(C)=O.O=[N+]([O-])c1ccc(O)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "input_changed_by_normalization": false,
+      "reaction_class": "C-N 결합 형성",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "classification_confidence": null,
+      "leaving_group": "O,O",
+      "atom_mapping_available": true,
+      "associated_route_ids": [
+        "R002"
+      ],
+      "used_in_route_count": 1,
+      "used_in_selected_route": false,
+      "in_primary_route": false,
+      "in_pareto_route": false,
+      "priority_rank": 16,
+      "reactant_count": 2,
+      "review_aspects": "",
+      "reuse": {
+        "list_flag_says_exists": false,
+        "phase1_output_rows_found": 0,
+        "inference_run_succeeded": true,
+        "inference_config_compatible": true,
+        "reuse_key_matches_real_output": false,
+        "list_flag_disagrees_with_output": false,
+        "eligible": false,
+        "not_eligible_reasons": [
+          "이 반응에 대한 실제 조건 예측 출력이 없다"
+        ]
+      },
+      "input_status": "valid_for_model",
+      "input_status_reason": "원본을 그대로 모델에 넣을 수 있다"
+    },
+    {
+      "reaction_id": "X004",
+      "reuse_key": "CC(=O)Cl.Nc1ccc(O)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "original_reaction_smiles": "CC(=O)Cl.Nc1ccc(O)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "model_input_smiles": "CC(=O)Cl.Nc1ccc(O)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "input_changed_by_normalization": false,
+      "reaction_class": "C-N 결합 형성",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "classification_confidence": null,
+      "leaving_group": "Cl",
+      "atom_mapping_available": true,
+      "associated_route_ids": [
+        "R004"
+      ],
+      "used_in_route_count": 1,
+      "used_in_selected_route": false,
+      "in_primary_route": false,
+      "in_pareto_route": false,
+      "priority_rank": 17,
+      "reactant_count": 2,
+      "review_aspects": "",
+      "reuse": {
+        "list_flag_says_exists": false,
+        "phase1_output_rows_found": 0,
+        "inference_run_succeeded": true,
+        "inference_config_compatible": true,
+        "reuse_key_matches_real_output": false,
+        "list_flag_disagrees_with_output": false,
+        "eligible": false,
+        "not_eligible_reasons": [
+          "이 반응에 대한 실제 조건 예측 출력이 없다"
+        ]
+      },
+      "input_status": "valid_for_model",
+      "input_status_reason": "원본을 그대로 모델에 넣을 수 있다"
+    },
+    {
+      "reaction_id": "X005",
+      "reuse_key": "CC(=O)Nc1ccc(OC(C)=O)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "original_reaction_smiles": "CC(=O)Nc1ccc(OC(C)=O)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "model_input_smiles": "CC(=O)Nc1ccc(OC(C)=O)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "input_changed_by_normalization": false,
+      "reaction_class": "작용기 변환",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "classification_confidence": null,
+      "leaving_group": null,
+      "atom_mapping_available": true,
+      "associated_route_ids": [
+        "R005"
+      ],
+      "used_in_route_count": 1,
+      "used_in_selected_route": false,
+      "in_primary_route": false,
+      "in_pareto_route": false,
+      "priority_rank": 18,
+      "reactant_count": 1,
+      "review_aspects": "",
+      "reuse": {
+        "list_flag_says_exists": false,
+        "phase1_output_rows_found": 0,
+        "inference_run_succeeded": true,
+        "inference_config_compatible": true,
+        "reuse_key_matches_real_output": false,
+        "list_flag_disagrees_with_output": false,
+        "eligible": false,
+        "not_eligible_reasons": [
+          "이 반응에 대한 실제 조건 예측 출력이 없다"
+        ]
+      },
+      "input_status": "valid_for_model",
+      "input_status_reason": "원본을 그대로 모델에 넣을 수 있다"
+    },
+    {
+      "reaction_id": "X006",
+      "reuse_key": "CC(=O)Nc1ccc(OCc2ccccc2)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "original_reaction_smiles": "CC(=O)Nc1ccc(OCc2ccccc2)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "model_input_smiles": "CC(=O)Nc1ccc(OCc2ccccc2)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "input_changed_by_normalization": false,
+      "reaction_class": "작용기 변환",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "classification_confidence": null,
+      "leaving_group": null,
+      "atom_mapping_available": true,
+      "associated_route_ids": [
+        "R006"
+      ],
+      "used_in_route_count": 1,
+      "used_in_selected_route": false,
+      "in_primary_route": false,
+      "in_pareto_route": false,
+      "priority_rank": 19,
+      "reactant_count": 1,
+      "review_aspects": "",
+      "reuse": {
+        "list_flag_says_exists": false,
+        "phase1_output_rows_found": 0,
+        "inference_run_succeeded": true,
+        "inference_config_compatible": true,
+        "reuse_key_matches_real_output": false,
+        "list_flag_disagrees_with_output": false,
+        "eligible": false,
+        "not_eligible_reasons": [
+          "이 반응에 대한 실제 조건 예측 출력이 없다"
+        ]
+      },
+      "input_status": "valid_for_model",
+      "input_status_reason": "원본을 그대로 모델에 넣을 수 있다"
+    },
+    {
+      "reaction_id": "X007",
+      "reuse_key": "COCOc1ccc(NC(C)=O)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "original_reaction_smiles": "COCOc1ccc(NC(C)=O)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "model_input_smiles": "COCOc1ccc(NC(C)=O)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "input_changed_by_normalization": false,
+      "reaction_class": "작용기 변환",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "classification_confidence": null,
+      "leaving_group": null,
+      "atom_mapping_available": true,
+      "associated_route_ids": [
+        "R007"
+      ],
+      "used_in_route_count": 1,
+      "used_in_selected_route": false,
+      "in_primary_route": false,
+      "in_pareto_route": false,
+      "priority_rank": 20,
+      "reactant_count": 1,
+      "review_aspects": "",
+      "reuse": {
+        "list_flag_says_exists": false,
+        "phase1_output_rows_found": 0,
+        "inference_run_succeeded": true,
+        "inference_config_compatible": true,
+        "reuse_key_matches_real_output": false,
+        "list_flag_disagrees_with_output": false,
+        "eligible": false,
+        "not_eligible_reasons": [
+          "이 반응에 대한 실제 조건 예측 출력이 없다"
+        ]
+      },
+      "input_status": "valid_for_model",
+      "input_status_reason": "원본을 그대로 모델에 넣을 수 있다"
+    },
+    {
+      "reaction_id": "X008",
+      "reuse_key": "CC(=O)O.O=[N+]([O-])c1ccc(O)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "original_reaction_smiles": "CC(=O)O.O=[N+]([O-])c1ccc(O)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "model_input_smiles": "CC(=O)O.O=[N+]([O-])c1ccc(O)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "input_changed_by_normalization": false,
+      "reaction_class": "C-N 결합 형성",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "classification_confidence": null,
+      "leaving_group": "O,O",
+      "atom_mapping_available": true,
+      "associated_route_ids": [
+        "R008"
+      ],
+      "used_in_route_count": 1,
+      "used_in_selected_route": false,
+      "in_primary_route": false,
+      "in_pareto_route": false,
+      "priority_rank": 21,
+      "reactant_count": 2,
+      "review_aspects": "템플릿 선례 부족",
+      "reuse": {
+        "list_flag_says_exists": false,
+        "phase1_output_rows_found": 0,
+        "inference_run_succeeded": true,
+        "inference_config_compatible": true,
+        "reuse_key_matches_real_output": false,
+        "list_flag_disagrees_with_output": false,
+        "eligible": false,
+        "not_eligible_reasons": [
+          "이 반응에 대한 실제 조건 예측 출력이 없다"
+        ]
+      },
+      "input_status": "valid_for_model",
+      "input_status_reason": "원본을 그대로 모델에 넣을 수 있다"
+    },
+    {
+      "reaction_id": "X010",
+      "reuse_key": "CC(=O)Nc1ccc(OC(C)(C)C)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "original_reaction_smiles": "CC(=O)Nc1ccc(OC(C)(C)C)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "model_input_smiles": "CC(=O)Nc1ccc(OC(C)(C)C)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "input_changed_by_normalization": false,
+      "reaction_class": "작용기 변환",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "classification_confidence": null,
+      "leaving_group": null,
+      "atom_mapping_available": true,
+      "associated_route_ids": [
+        "R010"
+      ],
+      "used_in_route_count": 1,
+      "used_in_selected_route": false,
+      "in_primary_route": false,
+      "in_pareto_route": false,
+      "priority_rank": 22,
+      "reactant_count": 1,
+      "review_aspects": "",
+      "reuse": {
+        "list_flag_says_exists": false,
+        "phase1_output_rows_found": 0,
+        "inference_run_succeeded": true,
+        "inference_config_compatible": true,
+        "reuse_key_matches_real_output": false,
+        "list_flag_disagrees_with_output": false,
+        "eligible": false,
+        "not_eligible_reasons": [
+          "이 반응에 대한 실제 조건 예측 출력이 없다"
+        ]
+      },
+      "input_status": "valid_for_model",
+      "input_status_reason": "원본을 그대로 모델에 넣을 수 있다"
+    },
+    {
+      "reaction_id": "X011",
+      "reuse_key": "CC(N)=O.Oc1ccc(Br)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "original_reaction_smiles": "CC(N)=O.Oc1ccc(Br)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "model_input_smiles": "CC(N)=O.Oc1ccc(Br)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "input_changed_by_normalization": false,
+      "reaction_class": "C-N 결합 형성",
+      "named_reaction_candidate": "Buchwald-Hartwig amination (Pd 촉매 C-N 교차결합)",
+      "named_reaction_is_candidate_only": true,
+      "classification_confidence": null,
+      "leaving_group": "Br",
+      "atom_mapping_available": true,
+      "associated_route_ids": [
+        "R011"
+      ],
+      "used_in_route_count": 1,
+      "used_in_selected_route": false,
+      "in_primary_route": false,
+      "in_pareto_route": false,
+      "priority_rank": 23,
+      "reactant_count": 2,
+      "review_aspects": "",
+      "reuse": {
+        "list_flag_says_exists": false,
+        "phase1_output_rows_found": 0,
+        "inference_run_succeeded": true,
+        "inference_config_compatible": true,
+        "reuse_key_matches_real_output": false,
+        "list_flag_disagrees_with_output": false,
+        "eligible": false,
+        "not_eligible_reasons": [
+          "이 반응에 대한 실제 조건 예측 출력이 없다"
+        ]
+      },
+      "input_status": "valid_for_model",
+      "input_status_reason": "원본을 그대로 모델에 넣을 수 있다"
+    },
+    {
+      "reaction_id": "X012",
+      "reuse_key": "CC(=O)Cl.O=[N+]([O-])c1ccc(O)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "original_reaction_smiles": "CC(=O)Cl.O=[N+]([O-])c1ccc(O)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "model_input_smiles": "CC(=O)Cl.O=[N+]([O-])c1ccc(O)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "input_changed_by_normalization": false,
+      "reaction_class": "C-N 결합 형성",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "classification_confidence": null,
+      "leaving_group": "Cl,O",
+      "atom_mapping_available": true,
+      "associated_route_ids": [
+        "R012"
+      ],
+      "used_in_route_count": 1,
+      "used_in_selected_route": false,
+      "in_primary_route": false,
+      "in_pareto_route": false,
+      "priority_rank": 24,
+      "reactant_count": 2,
+      "review_aspects": "템플릿 선례 부족",
+      "reuse": {
+        "list_flag_says_exists": false,
+        "phase1_output_rows_found": 0,
+        "inference_run_succeeded": true,
+        "inference_config_compatible": true,
+        "reuse_key_matches_real_output": false,
+        "list_flag_disagrees_with_output": false,
+        "eligible": false,
+        "not_eligible_reasons": [
+          "이 반응에 대한 실제 조건 예측 출력이 없다"
+        ]
+      },
+      "input_status": "valid_for_model",
+      "input_status_reason": "원본을 그대로 모델에 넣을 수 있다"
+    },
+    {
+      "reaction_id": "X013",
+      "reuse_key": "C=CCOc1ccc(NC(C)=O)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "original_reaction_smiles": "C=CCOc1ccc(NC(C)=O)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "model_input_smiles": "C=CCOc1ccc(NC(C)=O)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "input_changed_by_normalization": false,
+      "reaction_class": "작용기 변환",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "classification_confidence": null,
+      "leaving_group": null,
+      "atom_mapping_available": true,
+      "associated_route_ids": [
+        "R013"
+      ],
+      "used_in_route_count": 1,
+      "used_in_selected_route": false,
+      "in_primary_route": false,
+      "in_pareto_route": false,
+      "priority_rank": 25,
+      "reactant_count": 1,
+      "review_aspects": "",
+      "reuse": {
+        "list_flag_says_exists": false,
+        "phase1_output_rows_found": 0,
+        "inference_run_succeeded": true,
+        "inference_config_compatible": true,
+        "reuse_key_matches_real_output": false,
+        "list_flag_disagrees_with_output": false,
+        "eligible": false,
+        "not_eligible_reasons": [
+          "이 반응에 대한 실제 조건 예측 출력이 없다"
+        ]
+      },
+      "input_status": "valid_for_model",
+      "input_status_reason": "원본을 그대로 모델에 넣을 수 있다"
+    },
+    {
+      "reaction_id": "X014",
+      "reuse_key": "CC(=O)Nc1ccc(N)cc1.NC(N)=O>>CC(=O)Nc1ccc(O)cc1",
+      "original_reaction_smiles": "CC(=O)Nc1ccc(N)cc1.NC(N)=O>>CC(=O)Nc1ccc(O)cc1",
+      "model_input_smiles": "CC(=O)Nc1ccc(N)cc1.NC(N)=O>>CC(=O)Nc1ccc(O)cc1",
+      "input_changed_by_normalization": false,
+      "reaction_class": "C-O 결합 형성",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "classification_confidence": null,
+      "leaving_group": "C,N",
+      "atom_mapping_available": true,
+      "associated_route_ids": [
+        "R014"
+      ],
+      "used_in_route_count": 1,
+      "used_in_selected_route": false,
+      "in_primary_route": false,
+      "in_pareto_route": false,
+      "priority_rank": 26,
+      "reactant_count": 2,
+      "review_aspects": "",
+      "reuse": {
+        "list_flag_says_exists": false,
+        "phase1_output_rows_found": 0,
+        "inference_run_succeeded": true,
+        "inference_config_compatible": true,
+        "reuse_key_matches_real_output": false,
+        "list_flag_disagrees_with_output": false,
+        "eligible": false,
+        "not_eligible_reasons": [
+          "이 반응에 대한 실제 조건 예측 출력이 없다"
+        ]
+      },
+      "input_status": "valid_for_model",
+      "input_status_reason": "원본을 그대로 모델에 넣을 수 있다"
+    },
+    {
+      "reaction_id": "X015",
+      "reuse_key": "CC(=O)Nc1ccc(C=O)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "original_reaction_smiles": "CC(=O)Nc1ccc(C=O)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "model_input_smiles": "CC(=O)Nc1ccc(C=O)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "input_changed_by_normalization": false,
+      "reaction_class": "C-O 결합 형성",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "classification_confidence": null,
+      "leaving_group": "C,C",
+      "atom_mapping_available": true,
+      "associated_route_ids": [
+        "R015"
+      ],
+      "used_in_route_count": 1,
+      "used_in_selected_route": false,
+      "in_primary_route": false,
+      "in_pareto_route": false,
+      "priority_rank": 27,
+      "reactant_count": 1,
+      "review_aspects": "",
+      "reuse": {
+        "list_flag_says_exists": false,
+        "phase1_output_rows_found": 0,
+        "inference_run_succeeded": true,
+        "inference_config_compatible": true,
+        "reuse_key_matches_real_output": false,
+        "list_flag_disagrees_with_output": false,
+        "eligible": false,
+        "not_eligible_reasons": [
+          "이 반응에 대한 실제 조건 예측 출력이 없다"
+        ]
+      },
+      "input_status": "valid_for_model",
+      "input_status_reason": "원본을 그대로 모델에 넣을 수 있다"
+    },
+    {
+      "reaction_id": "X016",
+      "reuse_key": "CC(=O)n1ccnc1.Nc1ccc(O)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "original_reaction_smiles": "CC(=O)n1ccnc1.Nc1ccc(O)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "model_input_smiles": "CC(=O)n1ccnc1.Nc1ccc(O)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "input_changed_by_normalization": false,
+      "reaction_class": "C-N 결합 형성",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "classification_confidence": null,
+      "leaving_group": "N",
+      "atom_mapping_available": true,
+      "associated_route_ids": [
+        "R016"
+      ],
+      "used_in_route_count": 1,
+      "used_in_selected_route": false,
+      "in_primary_route": false,
+      "in_pareto_route": false,
+      "priority_rank": 28,
+      "reactant_count": 2,
+      "review_aspects": "템플릿 선례 부족",
+      "reuse": {
+        "list_flag_says_exists": false,
+        "phase1_output_rows_found": 0,
+        "inference_run_succeeded": true,
+        "inference_config_compatible": true,
+        "reuse_key_matches_real_output": false,
+        "list_flag_disagrees_with_output": false,
+        "eligible": false,
+        "not_eligible_reasons": [
+          "이 반응에 대한 실제 조건 예측 출력이 없다"
+        ]
+      },
+      "input_status": "valid_for_model",
+      "input_status_reason": "원본을 그대로 모델에 넣을 수 있다"
+    },
+    {
+      "reaction_id": "X017",
+      "reuse_key": "COC(=O)Oc1ccc(NC(C)=O)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "original_reaction_smiles": "COC(=O)Oc1ccc(NC(C)=O)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "model_input_smiles": "COC(=O)Oc1ccc(NC(C)=O)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "input_changed_by_normalization": false,
+      "reaction_class": "작용기 변환",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "classification_confidence": null,
+      "leaving_group": null,
+      "atom_mapping_available": true,
+      "associated_route_ids": [
+        "R017"
+      ],
+      "used_in_route_count": 1,
+      "used_in_selected_route": false,
+      "in_primary_route": false,
+      "in_pareto_route": false,
+      "priority_rank": 29,
+      "reactant_count": 1,
+      "review_aspects": "",
+      "reuse": {
+        "list_flag_says_exists": false,
+        "phase1_output_rows_found": 0,
+        "inference_run_succeeded": true,
+        "inference_config_compatible": true,
+        "reuse_key_matches_real_output": false,
+        "list_flag_disagrees_with_output": false,
+        "eligible": false,
+        "not_eligible_reasons": [
+          "이 반응에 대한 실제 조건 예측 출력이 없다"
+        ]
+      },
+      "input_status": "valid_for_model",
+      "input_status_reason": "원본을 그대로 모델에 넣을 수 있다"
+    },
+    {
+      "reaction_id": "X018",
+      "reuse_key": "CC(=O)Nc1ccc(O)c(Br)c1>>CC(=O)Nc1ccc(O)cc1",
+      "original_reaction_smiles": "CC(=O)Nc1ccc(O)c(Br)c1>>CC(=O)Nc1ccc(O)cc1",
+      "model_input_smiles": "CC(=O)Nc1ccc(O)c(Br)c1>>CC(=O)Nc1ccc(O)cc1",
+      "input_changed_by_normalization": false,
+      "reaction_class": "작용기 변환",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "classification_confidence": null,
+      "leaving_group": null,
+      "atom_mapping_available": true,
+      "associated_route_ids": [
+        "R018"
+      ],
+      "used_in_route_count": 1,
+      "used_in_selected_route": false,
+      "in_primary_route": false,
+      "in_pareto_route": false,
+      "priority_rank": 30,
+      "reactant_count": 1,
+      "review_aspects": "",
+      "reuse": {
+        "list_flag_says_exists": false,
+        "phase1_output_rows_found": 0,
+        "inference_run_succeeded": true,
+        "inference_config_compatible": true,
+        "reuse_key_matches_real_output": false,
+        "list_flag_disagrees_with_output": false,
+        "eligible": false,
+        "not_eligible_reasons": [
+          "이 반응에 대한 실제 조건 예측 출력이 없다"
+        ]
+      },
+      "input_status": "valid_for_model",
+      "input_status_reason": "원본을 그대로 모델에 넣을 수 있다"
+    },
+    {
+      "reaction_id": "X021",
+      "reuse_key": "CC(=O)Cl.Nc1ccc(O)cc1Br>>CC(=O)Nc1ccc(O)cc1Br",
+      "original_reaction_smiles": "CC(=O)Cl.Nc1ccc(O)cc1Br>>CC(=O)Nc1ccc(O)cc1Br",
+      "model_input_smiles": "CC(=O)Cl.Nc1ccc(O)cc1Br>>CC(=O)Nc1ccc(O)cc1Br",
+      "input_changed_by_normalization": false,
+      "reaction_class": "C-N 결합 형성",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "classification_confidence": null,
+      "leaving_group": "Cl",
+      "atom_mapping_available": true,
+      "associated_route_ids": [
+        "R020"
+      ],
+      "used_in_route_count": 1,
+      "used_in_selected_route": false,
+      "in_primary_route": false,
+      "in_pareto_route": false,
+      "priority_rank": 32,
+      "reactant_count": 2,
+      "review_aspects": "",
+      "reuse": {
+        "list_flag_says_exists": false,
+        "phase1_output_rows_found": 0,
+        "inference_run_succeeded": true,
+        "inference_config_compatible": true,
+        "reuse_key_matches_real_output": false,
+        "list_flag_disagrees_with_output": false,
+        "eligible": false,
+        "not_eligible_reasons": [
+          "이 반응에 대한 실제 조건 예측 출력이 없다"
+        ]
+      },
+      "input_status": "valid_for_model",
+      "input_status_reason": "원본을 그대로 모델에 넣을 수 있다"
+    },
+    {
+      "reaction_id": "X022",
+      "reuse_key": "CC(=O)OC(C)=O.O=[N+]([O-])c1ccc(O)cc1Br>>CC(=O)Nc1ccc(O)cc1Br",
+      "original_reaction_smiles": "CC(=O)OC(C)=O.O=[N+]([O-])c1ccc(O)cc1Br>>CC(=O)Nc1ccc(O)cc1Br",
+      "model_input_smiles": "CC(=O)OC(C)=O.O=[N+]([O-])c1ccc(O)cc1Br>>CC(=O)Nc1ccc(O)cc1Br",
+      "input_changed_by_normalization": false,
+      "reaction_class": "C-N 결합 형성",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "classification_confidence": null,
+      "leaving_group": "O,O",
+      "atom_mapping_available": true,
+      "associated_route_ids": [
+        "R021"
+      ],
+      "used_in_route_count": 1,
+      "used_in_selected_route": false,
+      "in_primary_route": false,
+      "in_pareto_route": false,
+      "priority_rank": 33,
+      "reactant_count": 2,
+      "review_aspects": "",
+      "reuse": {
+        "list_flag_says_exists": false,
+        "phase1_output_rows_found": 0,
+        "inference_run_succeeded": true,
+        "inference_config_compatible": true,
+        "reuse_key_matches_real_output": false,
+        "list_flag_disagrees_with_output": false,
+        "eligible": false,
+        "not_eligible_reasons": [
+          "이 반응에 대한 실제 조건 예측 출력이 없다"
+        ]
+      },
+      "input_status": "valid_for_model",
+      "input_status_reason": "원본을 그대로 모델에 넣을 수 있다"
+    },
+    {
+      "reaction_id": "X023",
+      "reuse_key": "COc1ccc(NC(C)=O)c(Br)c1>>CC(=O)Nc1ccc(O)cc1Br",
+      "original_reaction_smiles": "COc1ccc(NC(C)=O)c(Br)c1>>CC(=O)Nc1ccc(O)cc1Br",
+      "model_input_smiles": "COc1ccc(NC(C)=O)c(Br)c1>>CC(=O)Nc1ccc(O)cc1Br",
+      "input_changed_by_normalization": false,
+      "reaction_class": "작용기 변환",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "classification_confidence": null,
+      "leaving_group": null,
+      "atom_mapping_available": true,
+      "associated_route_ids": [
+        "R022"
+      ],
+      "used_in_route_count": 1,
+      "used_in_selected_route": false,
+      "in_primary_route": false,
+      "in_pareto_route": false,
+      "priority_rank": 34,
+      "reactant_count": 1,
+      "review_aspects": "",
+      "reuse": {
+        "list_flag_says_exists": false,
+        "phase1_output_rows_found": 0,
+        "inference_run_succeeded": true,
+        "inference_config_compatible": true,
+        "reuse_key_matches_real_output": false,
+        "list_flag_disagrees_with_output": false,
+        "eligible": false,
+        "not_eligible_reasons": [
+          "이 반응에 대한 실제 조건 예측 출력이 없다"
+        ]
+      },
+      "input_status": "valid_for_model",
+      "input_status_reason": "원본을 그대로 모델에 넣을 수 있다"
+    },
+    {
+      "reaction_id": "X024",
+      "reuse_key": "CC(=O)Nc1ccc(N)cc1.O=NO>>CC(=O)Nc1ccc(O)cc1",
+      "original_reaction_smiles": "CC(=O)Nc1ccc(N)cc1.O=NO>>CC(=O)Nc1ccc(O)cc1",
+      "model_input_smiles": "CC(=O)Nc1ccc(N)cc1.O=NO>>CC(=O)Nc1ccc(O)cc1",
+      "input_changed_by_normalization": false,
+      "reaction_class": "C-O 결합 형성",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "classification_confidence": null,
+      "leaving_group": "N,N",
+      "atom_mapping_available": true,
+      "associated_route_ids": [
+        "R023"
+      ],
+      "used_in_route_count": 1,
+      "used_in_selected_route": false,
+      "in_primary_route": false,
+      "in_pareto_route": false,
+      "priority_rank": 35,
+      "reactant_count": 2,
+      "review_aspects": "",
+      "reuse": {
+        "list_flag_says_exists": false,
+        "phase1_output_rows_found": 0,
+        "inference_run_succeeded": true,
+        "inference_config_compatible": true,
+        "reuse_key_matches_real_output": false,
+        "list_flag_disagrees_with_output": false,
+        "eligible": false,
+        "not_eligible_reasons": [
+          "이 반응에 대한 실제 조건 예측 출력이 없다"
+        ]
+      },
+      "input_status": "valid_for_model",
+      "input_status_reason": "원본을 그대로 모델에 넣을 수 있다"
+    },
+    {
+      "reaction_id": "X025",
+      "reuse_key": "O=NOCc1ccccc1>>O=NO",
+      "original_reaction_smiles": "O=NOCc1ccccc1>>O=NO",
+      "model_input_smiles": "O=NOCc1ccccc1>>O=NO",
+      "input_changed_by_normalization": false,
+      "reaction_class": "작용기 변환",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "classification_confidence": null,
+      "leaving_group": null,
+      "atom_mapping_available": true,
+      "associated_route_ids": [
+        "R023"
+      ],
+      "used_in_route_count": 1,
+      "used_in_selected_route": false,
+      "in_primary_route": false,
+      "in_pareto_route": false,
+      "priority_rank": 36,
+      "reactant_count": 1,
+      "review_aspects": "템플릿 선례 부족",
+      "reuse": {
+        "list_flag_says_exists": false,
+        "phase1_output_rows_found": 0,
+        "inference_run_succeeded": true,
+        "inference_config_compatible": true,
+        "reuse_key_matches_real_output": false,
+        "list_flag_disagrees_with_output": false,
+        "eligible": false,
+        "not_eligible_reasons": [
+          "이 반응에 대한 실제 조건 예측 출력이 없다"
+        ]
+      },
+      "input_status": "valid_for_model",
+      "input_status_reason": "원본을 그대로 모델에 넣을 수 있다"
+    },
+    {
+      "reaction_id": "X027",
+      "reuse_key": "CC(=O)OC(C)=O.Nc1ccc(OC(=O)c2ccccc2)cc1>>CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1",
+      "original_reaction_smiles": "CC(=O)OC(C)=O.Nc1ccc(OC(=O)c2ccccc2)cc1>>CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1",
+      "model_input_smiles": "CC(=O)OC(C)=O.Nc1ccc(OC(=O)c2ccccc2)cc1>>CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1",
+      "input_changed_by_normalization": false,
+      "reaction_class": "C-N 결합 형성",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "classification_confidence": null,
+      "leaving_group": "O",
+      "atom_mapping_available": true,
+      "associated_route_ids": [
+        "R024"
+      ],
+      "used_in_route_count": 1,
+      "used_in_selected_route": false,
+      "in_primary_route": false,
+      "in_pareto_route": false,
+      "priority_rank": 37,
+      "reactant_count": 2,
+      "review_aspects": "",
+      "reuse": {
+        "list_flag_says_exists": false,
+        "phase1_output_rows_found": 0,
+        "inference_run_succeeded": true,
+        "inference_config_compatible": true,
+        "reuse_key_matches_real_output": false,
+        "list_flag_disagrees_with_output": false,
+        "eligible": false,
+        "not_eligible_reasons": [
+          "이 반응에 대한 실제 조건 예측 출력이 없다"
+        ]
+      },
+      "input_status": "valid_for_model",
+      "input_status_reason": "원본을 그대로 모델에 넣을 수 있다"
+    },
+    {
+      "reaction_id": "X028",
+      "reuse_key": "CC(=O)Cl.Nc1ccc(OC(=O)c2ccccc2)cc1>>CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1",
+      "original_reaction_smiles": "CC(=O)Cl.Nc1ccc(OC(=O)c2ccccc2)cc1>>CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1",
+      "model_input_smiles": "CC(=O)Cl.Nc1ccc(OC(=O)c2ccccc2)cc1>>CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1",
+      "input_changed_by_normalization": false,
+      "reaction_class": "C-N 결합 형성",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "classification_confidence": null,
+      "leaving_group": "Cl",
+      "atom_mapping_available": true,
+      "associated_route_ids": [
+        "R025"
+      ],
+      "used_in_route_count": 1,
+      "used_in_selected_route": false,
+      "in_primary_route": false,
+      "in_pareto_route": false,
+      "priority_rank": 38,
+      "reactant_count": 2,
+      "review_aspects": "",
+      "reuse": {
+        "list_flag_says_exists": false,
+        "phase1_output_rows_found": 0,
+        "inference_run_succeeded": true,
+        "inference_config_compatible": true,
+        "reuse_key_matches_real_output": false,
+        "list_flag_disagrees_with_output": false,
+        "eligible": false,
+        "not_eligible_reasons": [
+          "이 반응에 대한 실제 조건 예측 출력이 없다"
+        ]
+      },
+      "input_status": "valid_for_model",
+      "input_status_reason": "원본을 그대로 모델에 넣을 수 있다"
+    },
+    {
+      "reaction_id": "X029",
+      "reuse_key": "CC(=O)OC(C)=O.O=C(Oc1ccc([N+](=O)[O-])cc1)c1ccccc1>>CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1",
+      "original_reaction_smiles": "CC(=O)OC(C)=O.O=C(Oc1ccc([N+](=O)[O-])cc1)c1ccccc1>>CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1",
+      "model_input_smiles": "CC(=O)OC(C)=O.O=C(Oc1ccc([N+](=O)[O-])cc1)c1ccccc1>>CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1",
+      "input_changed_by_normalization": false,
+      "reaction_class": "C-N 결합 형성",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "classification_confidence": null,
+      "leaving_group": "O,O",
+      "atom_mapping_available": true,
+      "associated_route_ids": [
+        "R026"
+      ],
+      "used_in_route_count": 1,
+      "used_in_selected_route": false,
+      "in_primary_route": false,
+      "in_pareto_route": false,
+      "priority_rank": 39,
+      "reactant_count": 2,
+      "review_aspects": "",
+      "reuse": {
+        "list_flag_says_exists": false,
+        "phase1_output_rows_found": 0,
+        "inference_run_succeeded": true,
+        "inference_config_compatible": true,
+        "reuse_key_matches_real_output": false,
+        "list_flag_disagrees_with_output": false,
+        "eligible": false,
+        "not_eligible_reasons": [
+          "이 반응에 대한 실제 조건 예측 출력이 없다"
+        ]
+      },
+      "input_status": "valid_for_model",
+      "input_status_reason": "원본을 그대로 모델에 넣을 수 있다"
+    },
+    {
+      "reaction_id": "X031",
+      "reuse_key": "CC(=O)OC(C)=O.O=[N+]([O-])c1ccc(OC2CCCCO2)cc1>>CC(=O)Nc1ccc(OC2CCCCO2)cc1",
+      "original_reaction_smiles": "CC(=O)OC(C)=O.O=[N+]([O-])c1ccc(OC2CCCCO2)cc1>>CC(=O)Nc1ccc(OC2CCCCO2)cc1",
+      "model_input_smiles": "CC(=O)OC(C)=O.O=[N+]([O-])c1ccc(OC2CCCCO2)cc1>>CC(=O)Nc1ccc(OC2CCCCO2)cc1",
+      "input_changed_by_normalization": false,
+      "reaction_class": "C-N 결합 형성",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "classification_confidence": null,
+      "leaving_group": "O,O",
+      "atom_mapping_available": true,
+      "associated_route_ids": [
+        "R027"
+      ],
+      "used_in_route_count": 1,
+      "used_in_selected_route": false,
+      "in_primary_route": false,
+      "in_pareto_route": false,
+      "priority_rank": 40,
+      "reactant_count": 2,
+      "review_aspects": "",
+      "reuse": {
+        "list_flag_says_exists": false,
+        "phase1_output_rows_found": 0,
+        "inference_run_succeeded": true,
+        "inference_config_compatible": true,
+        "reuse_key_matches_real_output": false,
+        "list_flag_disagrees_with_output": false,
+        "eligible": false,
+        "not_eligible_reasons": [
+          "이 반응에 대한 실제 조건 예측 출력이 없다"
+        ]
+      },
+      "input_status": "valid_for_model",
+      "input_status_reason": "원본을 그대로 모델에 넣을 수 있다"
+    },
+    {
+      "reaction_id": "X033",
+      "reuse_key": "CC(=O)O.O=[N+]([O-])c1ccc(OC2CCCCO2)cc1>>CC(=O)Nc1ccc(OC2CCCCO2)cc1",
+      "original_reaction_smiles": "CC(=O)O.O=[N+]([O-])c1ccc(OC2CCCCO2)cc1>>CC(=O)Nc1ccc(OC2CCCCO2)cc1",
+      "model_input_smiles": "CC(=O)O.O=[N+]([O-])c1ccc(OC2CCCCO2)cc1>>CC(=O)Nc1ccc(OC2CCCCO2)cc1",
+      "input_changed_by_normalization": false,
+      "reaction_class": "C-N 결합 형성",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "classification_confidence": null,
+      "leaving_group": "O,O",
+      "atom_mapping_available": true,
+      "associated_route_ids": [
+        "R028"
+      ],
+      "used_in_route_count": 1,
+      "used_in_selected_route": false,
+      "in_primary_route": false,
+      "in_pareto_route": false,
+      "priority_rank": 41,
+      "reactant_count": 2,
+      "review_aspects": "템플릿 선례 부족",
+      "reuse": {
+        "list_flag_says_exists": false,
+        "phase1_output_rows_found": 0,
+        "inference_run_succeeded": true,
+        "inference_config_compatible": true,
+        "reuse_key_matches_real_output": false,
+        "list_flag_disagrees_with_output": false,
+        "eligible": false,
+        "not_eligible_reasons": [
+          "이 반응에 대한 실제 조건 예측 출력이 없다"
+        ]
+      },
+      "input_status": "valid_for_model",
+      "input_status_reason": "원본을 그대로 모델에 넣을 수 있다"
+    },
+    {
+      "reaction_id": "X034",
+      "reuse_key": "CC(=O)Cl.O=[N+]([O-])c1ccc(OC2CCCCO2)cc1>>CC(=O)Nc1ccc(OC2CCCCO2)cc1",
+      "original_reaction_smiles": "CC(=O)Cl.O=[N+]([O-])c1ccc(OC2CCCCO2)cc1>>CC(=O)Nc1ccc(OC2CCCCO2)cc1",
+      "model_input_smiles": "CC(=O)Cl.O=[N+]([O-])c1ccc(OC2CCCCO2)cc1>>CC(=O)Nc1ccc(OC2CCCCO2)cc1",
+      "input_changed_by_normalization": false,
+      "reaction_class": "C-N 결합 형성",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "classification_confidence": null,
+      "leaving_group": "Cl,O",
+      "atom_mapping_available": true,
+      "associated_route_ids": [
+        "R029"
+      ],
+      "used_in_route_count": 1,
+      "used_in_selected_route": false,
+      "in_primary_route": false,
+      "in_pareto_route": false,
+      "priority_rank": 42,
+      "reactant_count": 2,
+      "review_aspects": "템플릿 선례 부족",
+      "reuse": {
+        "list_flag_says_exists": false,
+        "phase1_output_rows_found": 0,
+        "inference_run_succeeded": true,
+        "inference_config_compatible": true,
+        "reuse_key_matches_real_output": false,
+        "list_flag_disagrees_with_output": false,
+        "eligible": false,
+        "not_eligible_reasons": [
+          "이 반응에 대한 실제 조건 예측 출력이 없다"
+        ]
+      },
+      "input_status": "valid_for_model",
+      "input_status_reason": "원본을 그대로 모델에 넣을 수 있다"
+    },
+    {
+      "reaction_id": "X035",
+      "reuse_key": "CC(N)=O.O=C(Oc1ccc(Br)cc1)c1ccccc1>>CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1",
+      "original_reaction_smiles": "CC(N)=O.O=C(Oc1ccc(Br)cc1)c1ccccc1>>CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1",
+      "model_input_smiles": "CC(N)=O.O=C(Oc1ccc(Br)cc1)c1ccccc1>>CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1",
+      "input_changed_by_normalization": false,
+      "reaction_class": "C-N 결합 형성",
+      "named_reaction_candidate": "Buchwald-Hartwig amination (Pd 촉매 C-N 교차결합)",
+      "named_reaction_is_candidate_only": true,
+      "classification_confidence": null,
+      "leaving_group": "Br",
+      "atom_mapping_available": true,
+      "associated_route_ids": [
+        "R030"
+      ],
+      "used_in_route_count": 1,
+      "used_in_selected_route": false,
+      "in_primary_route": false,
+      "in_pareto_route": false,
+      "priority_rank": 43,
+      "reactant_count": 2,
+      "review_aspects": "",
+      "reuse": {
+        "list_flag_says_exists": false,
+        "phase1_output_rows_found": 0,
+        "inference_run_succeeded": true,
+        "inference_config_compatible": true,
+        "reuse_key_matches_real_output": false,
+        "list_flag_disagrees_with_output": false,
+        "eligible": false,
+        "not_eligible_reasons": [
+          "이 반응에 대한 실제 조건 예측 출력이 없다"
+        ]
+      },
+      "input_status": "valid_for_model",
+      "input_status_reason": "원본을 그대로 모델에 넣을 수 있다"
+    },
+    {
+      "reaction_id": "X036",
+      "reuse_key": "O=C(Cl)c1ccccc1.Oc1ccc(Br)cc1>>O=C(Oc1ccc(Br)cc1)c1ccccc1",
+      "original_reaction_smiles": "O=C(Cl)c1ccccc1.Oc1ccc(Br)cc1>>O=C(Oc1ccc(Br)cc1)c1ccccc1",
+      "model_input_smiles": "O=C(Cl)c1ccccc1.Oc1ccc(Br)cc1>>O=C(Oc1ccc(Br)cc1)c1ccccc1",
+      "input_changed_by_normalization": false,
+      "reaction_class": "C-O 결합 형성",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "classification_confidence": null,
+      "leaving_group": "Cl",
+      "atom_mapping_available": true,
+      "associated_route_ids": [
+        "R030"
+      ],
+      "used_in_route_count": 1,
+      "used_in_selected_route": false,
+      "in_primary_route": false,
+      "in_pareto_route": false,
+      "priority_rank": 44,
+      "reactant_count": 2,
+      "review_aspects": "",
+      "reuse": {
+        "list_flag_says_exists": false,
+        "phase1_output_rows_found": 0,
+        "inference_run_succeeded": true,
+        "inference_config_compatible": true,
+        "reuse_key_matches_real_output": false,
+        "list_flag_disagrees_with_output": false,
+        "eligible": false,
+        "not_eligible_reasons": [
+          "이 반응에 대한 실제 조건 예측 출력이 없다"
+        ]
+      },
+      "input_status": "valid_for_model",
+      "input_status_reason": "원본을 그대로 모델에 넣을 수 있다"
+    },
+    {
+      "reaction_id": "X037",
+      "reuse_key": "CC(=O)OC(C)=O.Nc1ccc(OC2CCCCO2)cc1>>CC(=O)Nc1ccc(OC2CCCCO2)cc1",
+      "original_reaction_smiles": "CC(=O)OC(C)=O.Nc1ccc(OC2CCCCO2)cc1>>CC(=O)Nc1ccc(OC2CCCCO2)cc1",
+      "model_input_smiles": "CC(=O)OC(C)=O.Nc1ccc(OC2CCCCO2)cc1>>CC(=O)Nc1ccc(OC2CCCCO2)cc1",
+      "input_changed_by_normalization": false,
+      "reaction_class": "C-N 결합 형성",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "classification_confidence": null,
+      "leaving_group": "O",
+      "atom_mapping_available": true,
+      "associated_route_ids": [
+        "R031"
+      ],
+      "used_in_route_count": 1,
+      "used_in_selected_route": false,
+      "in_primary_route": false,
+      "in_pareto_route": false,
+      "priority_rank": 45,
+      "reactant_count": 2,
+      "review_aspects": "",
+      "reuse": {
+        "list_flag_says_exists": false,
+        "phase1_output_rows_found": 0,
+        "inference_run_succeeded": true,
+        "inference_config_compatible": true,
+        "reuse_key_matches_real_output": false,
+        "list_flag_disagrees_with_output": false,
+        "eligible": false,
+        "not_eligible_reasons": [
+          "이 반응에 대한 실제 조건 예측 출력이 없다"
+        ]
+      },
+      "input_status": "valid_for_model",
+      "input_status_reason": "원본을 그대로 모델에 넣을 수 있다"
+    },
+    {
+      "reaction_id": "X039",
+      "reuse_key": "CC(=O)Cl.Nc1ccc(OC2CCCCO2)cc1>>CC(=O)Nc1ccc(OC2CCCCO2)cc1",
+      "original_reaction_smiles": "CC(=O)Cl.Nc1ccc(OC2CCCCO2)cc1>>CC(=O)Nc1ccc(OC2CCCCO2)cc1",
+      "model_input_smiles": "CC(=O)Cl.Nc1ccc(OC2CCCCO2)cc1>>CC(=O)Nc1ccc(OC2CCCCO2)cc1",
+      "input_changed_by_normalization": false,
+      "reaction_class": "C-N 결합 형성",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "classification_confidence": null,
+      "leaving_group": "Cl",
+      "atom_mapping_available": true,
+      "associated_route_ids": [
+        "R032"
+      ],
+      "used_in_route_count": 1,
+      "used_in_selected_route": false,
+      "in_primary_route": false,
+      "in_pareto_route": false,
+      "priority_rank": 46,
+      "reactant_count": 2,
+      "review_aspects": "",
+      "reuse": {
+        "list_flag_says_exists": false,
+        "phase1_output_rows_found": 0,
+        "inference_run_succeeded": true,
+        "inference_config_compatible": true,
+        "reuse_key_matches_real_output": false,
+        "list_flag_disagrees_with_output": false,
+        "eligible": false,
+        "not_eligible_reasons": [
+          "이 반응에 대한 실제 조건 예측 출력이 없다"
+        ]
+      },
+      "input_status": "valid_for_model",
+      "input_status_reason": "원본을 그대로 모델에 넣을 수 있다"
+    },
+    {
+      "reaction_id": "X040",
+      "reuse_key": "CC(=O)O.Nc1ccc(OC2CCCCO2)cc1>>CC(=O)Nc1ccc(OC2CCCCO2)cc1",
+      "original_reaction_smiles": "CC(=O)O.Nc1ccc(OC2CCCCO2)cc1>>CC(=O)Nc1ccc(OC2CCCCO2)cc1",
+      "model_input_smiles": "CC(=O)O.Nc1ccc(OC2CCCCO2)cc1>>CC(=O)Nc1ccc(OC2CCCCO2)cc1",
+      "input_changed_by_normalization": false,
+      "reaction_class": "C-N 결합 형성",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "classification_confidence": null,
+      "leaving_group": "O",
+      "atom_mapping_available": true,
+      "associated_route_ids": [
+        "R033"
+      ],
+      "used_in_route_count": 1,
+      "used_in_selected_route": false,
+      "in_primary_route": false,
+      "in_pareto_route": false,
+      "priority_rank": 47,
+      "reactant_count": 2,
+      "review_aspects": "",
+      "reuse": {
+        "list_flag_says_exists": false,
+        "phase1_output_rows_found": 0,
+        "inference_run_succeeded": true,
+        "inference_config_compatible": true,
+        "reuse_key_matches_real_output": false,
+        "list_flag_disagrees_with_output": false,
+        "eligible": false,
+        "not_eligible_reasons": [
+          "이 반응에 대한 실제 조건 예측 출력이 없다"
+        ]
+      },
+      "input_status": "valid_for_model",
+      "input_status_reason": "원본을 그대로 모델에 넣을 수 있다"
+    },
+    {
+      "reaction_id": "X041",
+      "reuse_key": "CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1N>>CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1",
+      "original_reaction_smiles": "CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1N>>CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1",
+      "model_input_smiles": "CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1N>>CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1",
+      "input_changed_by_normalization": false,
+      "reaction_class": "작용기 변환",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "classification_confidence": null,
+      "leaving_group": null,
+      "atom_mapping_available": true,
+      "associated_route_ids": [
+        "R034"
+      ],
+      "used_in_route_count": 1,
+      "used_in_selected_route": false,
+      "in_primary_route": false,
+      "in_pareto_route": false,
+      "priority_rank": 48,
+      "reactant_count": 1,
+      "review_aspects": "",
+      "reuse": {
+        "list_flag_says_exists": false,
+        "phase1_output_rows_found": 0,
+        "inference_run_succeeded": true,
+        "inference_config_compatible": true,
+        "reuse_key_matches_real_output": false,
+        "list_flag_disagrees_with_output": false,
+        "eligible": false,
+        "not_eligible_reasons": [
+          "이 반응에 대한 실제 조건 예측 출력이 없다"
+        ]
+      },
+      "input_status": "valid_for_model",
+      "input_status_reason": "원본을 그대로 모델에 넣을 수 있다"
+    },
+    {
+      "reaction_id": "X042",
+      "reuse_key": "CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1[N+](=O)[O-]>>CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1N",
+      "original_reaction_smiles": "CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1[N+](=O)[O-]>>CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1N",
+      "model_input_smiles": "CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1[N+](=O)[O-]>>CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1N",
+      "input_changed_by_normalization": false,
+      "reaction_class": "작용기 변환",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "classification_confidence": null,
+      "leaving_group": null,
+      "atom_mapping_available": true,
+      "associated_route_ids": [
+        "R034"
+      ],
+      "used_in_route_count": 1,
+      "used_in_selected_route": false,
+      "in_primary_route": false,
+      "in_pareto_route": false,
+      "priority_rank": 49,
+      "reactant_count": 1,
+      "review_aspects": "",
+      "reuse": {
+        "list_flag_says_exists": false,
+        "phase1_output_rows_found": 0,
+        "inference_run_succeeded": true,
+        "inference_config_compatible": true,
+        "reuse_key_matches_real_output": false,
+        "list_flag_disagrees_with_output": false,
+        "eligible": false,
+        "not_eligible_reasons": [
+          "이 반응에 대한 실제 조건 예측 출력이 없다"
+        ]
+      },
+      "input_status": "valid_for_model",
+      "input_status_reason": "원본을 그대로 모델에 넣을 수 있다"
+    },
+    {
+      "reaction_id": "X043",
+      "reuse_key": "CC(=O)Nc1ccc(O)cc1[N+](=O)[O-].O=C(Cl)c1ccccc1>>CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1[N+](=O)[O-]",
+      "original_reaction_smiles": "CC(=O)Nc1ccc(O)cc1[N+](=O)[O-].O=C(Cl)c1ccccc1>>CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1[N+](=O)[O-]",
+      "model_input_smiles": "CC(=O)Nc1ccc(O)cc1[N+](=O)[O-].O=C(Cl)c1ccccc1>>CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1[N+](=O)[O-]",
+      "input_changed_by_normalization": false,
+      "reaction_class": "C-O 결합 형성",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "classification_confidence": null,
+      "leaving_group": "Cl",
+      "atom_mapping_available": true,
+      "associated_route_ids": [
+        "R034"
+      ],
+      "used_in_route_count": 1,
+      "used_in_selected_route": false,
+      "in_primary_route": false,
+      "in_pareto_route": false,
+      "priority_rank": 50,
+      "reactant_count": 2,
+      "review_aspects": "",
+      "reuse": {
+        "list_flag_says_exists": false,
+        "phase1_output_rows_found": 0,
+        "inference_run_succeeded": true,
+        "inference_config_compatible": true,
+        "reuse_key_matches_real_output": false,
+        "list_flag_disagrees_with_output": false,
+        "eligible": false,
+        "not_eligible_reasons": [
+          "이 반응에 대한 실제 조건 예측 출력이 없다"
+        ]
+      },
+      "input_status": "valid_for_model",
+      "input_status_reason": "원본을 그대로 모델에 넣을 수 있다"
+    },
+    {
+      "reaction_id": "X044",
+      "reuse_key": "CC(=O)Nc1ccc(OC(=O)c2ccccc2)c(N)c1>>CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1",
+      "original_reaction_smiles": "CC(=O)Nc1ccc(OC(=O)c2ccccc2)c(N)c1>>CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1",
+      "model_input_smiles": "CC(=O)Nc1ccc(OC(=O)c2ccccc2)c(N)c1>>CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1",
+      "input_changed_by_normalization": false,
+      "reaction_class": "작용기 변환",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "classification_confidence": null,
+      "leaving_group": null,
+      "atom_mapping_available": true,
+      "associated_route_ids": [
+        "R035"
+      ],
+      "used_in_route_count": 1,
+      "used_in_selected_route": false,
+      "in_primary_route": false,
+      "in_pareto_route": false,
+      "priority_rank": 51,
+      "reactant_count": 1,
+      "review_aspects": "",
+      "reuse": {
+        "list_flag_says_exists": false,
+        "phase1_output_rows_found": 0,
+        "inference_run_succeeded": true,
+        "inference_config_compatible": true,
+        "reuse_key_matches_real_output": false,
+        "list_flag_disagrees_with_output": false,
+        "eligible": false,
+        "not_eligible_reasons": [
+          "이 반응에 대한 실제 조건 예측 출력이 없다"
+        ]
+      },
+      "input_status": "valid_for_model",
+      "input_status_reason": "원본을 그대로 모델에 넣을 수 있다"
+    },
+    {
+      "reaction_id": "X045",
+      "reuse_key": "CC(=O)Nc1ccc(OC(=O)c2ccccc2)c([N+](=O)[O-])c1>>CC(=O)Nc1ccc(OC(=O)c2ccccc2)c(N)c1",
+      "original_reaction_smiles": "CC(=O)Nc1ccc(OC(=O)c2ccccc2)c([N+](=O)[O-])c1>>CC(=O)Nc1ccc(OC(=O)c2ccccc2)c(N)c1",
+      "model_input_smiles": "CC(=O)Nc1ccc(OC(=O)c2ccccc2)c([N+](=O)[O-])c1>>CC(=O)Nc1ccc(OC(=O)c2ccccc2)c(N)c1",
+      "input_changed_by_normalization": false,
+      "reaction_class": "작용기 변환",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "classification_confidence": null,
+      "leaving_group": null,
+      "atom_mapping_available": true,
+      "associated_route_ids": [
+        "R035"
+      ],
+      "used_in_route_count": 1,
+      "used_in_selected_route": false,
+      "in_primary_route": false,
+      "in_pareto_route": false,
+      "priority_rank": 52,
+      "reactant_count": 1,
+      "review_aspects": "",
+      "reuse": {
+        "list_flag_says_exists": false,
+        "phase1_output_rows_found": 0,
+        "inference_run_succeeded": true,
+        "inference_config_compatible": true,
+        "reuse_key_matches_real_output": false,
+        "list_flag_disagrees_with_output": false,
+        "eligible": false,
+        "not_eligible_reasons": [
+          "이 반응에 대한 실제 조건 예측 출력이 없다"
+        ]
+      },
+      "input_status": "valid_for_model",
+      "input_status_reason": "원본을 그대로 모델에 넣을 수 있다"
+    },
+    {
+      "reaction_id": "X046",
+      "reuse_key": "CC(=O)Nc1ccc(O)c([N+](=O)[O-])c1.O=C(Cl)c1ccccc1>>CC(=O)Nc1ccc(OC(=O)c2ccccc2)c([N+](=O)[O-])c1",
+      "original_reaction_smiles": "CC(=O)Nc1ccc(O)c([N+](=O)[O-])c1.O=C(Cl)c1ccccc1>>CC(=O)Nc1ccc(OC(=O)c2ccccc2)c([N+](=O)[O-])c1",
+      "model_input_smiles": "CC(=O)Nc1ccc(O)c([N+](=O)[O-])c1.O=C(Cl)c1ccccc1>>CC(=O)Nc1ccc(OC(=O)c2ccccc2)c([N+](=O)[O-])c1",
+      "input_changed_by_normalization": false,
+      "reaction_class": "C-O 결합 형성",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "classification_confidence": null,
+      "leaving_group": "Cl",
+      "atom_mapping_available": true,
+      "associated_route_ids": [
+        "R035"
+      ],
+      "used_in_route_count": 1,
+      "used_in_selected_route": false,
+      "in_primary_route": false,
+      "in_pareto_route": false,
+      "priority_rank": 53,
+      "reactant_count": 2,
+      "review_aspects": "",
+      "reuse": {
+        "list_flag_says_exists": false,
+        "phase1_output_rows_found": 0,
+        "inference_run_succeeded": true,
+        "inference_config_compatible": true,
+        "reuse_key_matches_real_output": false,
+        "list_flag_disagrees_with_output": false,
+        "eligible": false,
+        "not_eligible_reasons": [
+          "이 반응에 대한 실제 조건 예측 출력이 없다"
+        ]
+      },
+      "input_status": "valid_for_model",
+      "input_status_reason": "원본을 그대로 모델에 넣을 수 있다"
+    },
+    {
+      "reaction_id": "X047",
+      "reuse_key": "CC(=O)Nc1ccc(OCc2ccccc2)cc1Br>>CC(=O)Nc1ccc(O)cc1Br",
+      "original_reaction_smiles": "CC(=O)Nc1ccc(OCc2ccccc2)cc1Br>>CC(=O)Nc1ccc(O)cc1Br",
+      "model_input_smiles": "CC(=O)Nc1ccc(OCc2ccccc2)cc1Br>>CC(=O)Nc1ccc(O)cc1Br",
+      "input_changed_by_normalization": false,
+      "reaction_class": "작용기 변환",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "classification_confidence": null,
+      "leaving_group": null,
+      "atom_mapping_available": true,
+      "associated_route_ids": [
+        "R036"
+      ],
+      "used_in_route_count": 1,
+      "used_in_selected_route": false,
+      "in_primary_route": false,
+      "in_pareto_route": false,
+      "priority_rank": 54,
+      "reactant_count": 1,
+      "review_aspects": "",
+      "reuse": {
+        "list_flag_says_exists": false,
+        "phase1_output_rows_found": 0,
+        "inference_run_succeeded": true,
+        "inference_config_compatible": true,
+        "reuse_key_matches_real_output": false,
+        "list_flag_disagrees_with_output": false,
+        "eligible": false,
+        "not_eligible_reasons": [
+          "이 반응에 대한 실제 조건 예측 출력이 없다"
+        ]
+      },
+      "input_status": "valid_for_model",
+      "input_status_reason": "원본을 그대로 모델에 넣을 수 있다"
+    },
+    {
+      "reaction_id": "X048",
+      "reuse_key": "CC(=O)Cl.Nc1ccc(OCc2ccccc2)cc1Br>>CC(=O)Nc1ccc(OCc2ccccc2)cc1Br",
+      "original_reaction_smiles": "CC(=O)Cl.Nc1ccc(OCc2ccccc2)cc1Br>>CC(=O)Nc1ccc(OCc2ccccc2)cc1Br",
+      "model_input_smiles": "CC(=O)Cl.Nc1ccc(OCc2ccccc2)cc1Br>>CC(=O)Nc1ccc(OCc2ccccc2)cc1Br",
+      "input_changed_by_normalization": false,
+      "reaction_class": "C-N 결합 형성",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "classification_confidence": null,
+      "leaving_group": "Cl",
+      "atom_mapping_available": true,
+      "associated_route_ids": [
+        "R036"
+      ],
+      "used_in_route_count": 1,
+      "used_in_selected_route": false,
+      "in_primary_route": false,
+      "in_pareto_route": false,
+      "priority_rank": 55,
+      "reactant_count": 2,
+      "review_aspects": "",
+      "reuse": {
+        "list_flag_says_exists": false,
+        "phase1_output_rows_found": 0,
+        "inference_run_succeeded": true,
+        "inference_config_compatible": true,
+        "reuse_key_matches_real_output": false,
+        "list_flag_disagrees_with_output": false,
+        "eligible": false,
+        "not_eligible_reasons": [
+          "이 반응에 대한 실제 조건 예측 출력이 없다"
+        ]
+      },
+      "input_status": "valid_for_model",
+      "input_status_reason": "원본을 그대로 모델에 넣을 수 있다"
+    },
+    {
+      "reaction_id": "X049",
+      "reuse_key": "O=[N+]([O-])c1ccc(OCc2ccccc2)cc1Br>>Nc1ccc(OCc2ccccc2)cc1Br",
+      "original_reaction_smiles": "O=[N+]([O-])c1ccc(OCc2ccccc2)cc1Br>>Nc1ccc(OCc2ccccc2)cc1Br",
+      "model_input_smiles": "O=[N+]([O-])c1ccc(OCc2ccccc2)cc1Br>>Nc1ccc(OCc2ccccc2)cc1Br",
+      "input_changed_by_normalization": false,
+      "reaction_class": "작용기 변환",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "classification_confidence": null,
+      "leaving_group": null,
+      "atom_mapping_available": true,
+      "associated_route_ids": [
+        "R036"
+      ],
+      "used_in_route_count": 1,
+      "used_in_selected_route": false,
+      "in_primary_route": false,
+      "in_pareto_route": false,
+      "priority_rank": 56,
+      "reactant_count": 1,
+      "review_aspects": "",
+      "reuse": {
+        "list_flag_says_exists": false,
+        "phase1_output_rows_found": 0,
+        "inference_run_succeeded": true,
+        "inference_config_compatible": true,
+        "reuse_key_matches_real_output": false,
+        "list_flag_disagrees_with_output": false,
+        "eligible": false,
+        "not_eligible_reasons": [
+          "이 반응에 대한 실제 조건 예측 출력이 없다"
+        ]
+      },
+      "input_status": "valid_for_model",
+      "input_status_reason": "원본을 그대로 모델에 넣을 수 있다"
+    },
+    {
+      "reaction_id": "X050",
+      "reuse_key": "O=[N+]([O-])c1ccc(F)cc1Br.OCc1ccccc1>>O=[N+]([O-])c1ccc(OCc2ccccc2)cc1Br",
+      "original_reaction_smiles": "O=[N+]([O-])c1ccc(F)cc1Br.OCc1ccccc1>>O=[N+]([O-])c1ccc(OCc2ccccc2)cc1Br",
+      "model_input_smiles": "O=[N+]([O-])c1ccc(F)cc1Br.OCc1ccccc1>>O=[N+]([O-])c1ccc(OCc2ccccc2)cc1Br",
+      "input_changed_by_normalization": false,
+      "reaction_class": "C-O 결합 형성",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "classification_confidence": null,
+      "leaving_group": "F",
+      "atom_mapping_available": true,
+      "associated_route_ids": [
+        "R036"
+      ],
+      "used_in_route_count": 1,
+      "used_in_selected_route": false,
+      "in_primary_route": false,
+      "in_pareto_route": false,
+      "priority_rank": 57,
+      "reactant_count": 2,
+      "review_aspects": "",
+      "reuse": {
+        "list_flag_says_exists": false,
+        "phase1_output_rows_found": 0,
+        "inference_run_succeeded": true,
+        "inference_config_compatible": true,
+        "reuse_key_matches_real_output": false,
+        "list_flag_disagrees_with_output": false,
+        "eligible": false,
+        "not_eligible_reasons": [
+          "이 반응에 대한 실제 조건 예측 출력이 없다"
+        ]
+      },
+      "input_status": "valid_for_model",
+      "input_status_reason": "원본을 그대로 모델에 넣을 수 있다"
+    },
+    {
+      "reaction_id": "X051",
+      "reuse_key": "CC(=O)Nc1ccc(OC(=O)c2ccc(N)cc2)cc1>>CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1",
+      "original_reaction_smiles": "CC(=O)Nc1ccc(OC(=O)c2ccc(N)cc2)cc1>>CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1",
+      "model_input_smiles": "CC(=O)Nc1ccc(OC(=O)c2ccc(N)cc2)cc1>>CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1",
+      "input_changed_by_normalization": false,
+      "reaction_class": "작용기 변환",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "classification_confidence": null,
+      "leaving_group": null,
+      "atom_mapping_available": true,
+      "associated_route_ids": [
+        "R037"
+      ],
+      "used_in_route_count": 1,
+      "used_in_selected_route": false,
+      "in_primary_route": false,
+      "in_pareto_route": false,
+      "priority_rank": 58,
+      "reactant_count": 1,
+      "review_aspects": "",
+      "reuse": {
+        "list_flag_says_exists": false,
+        "phase1_output_rows_found": 0,
+        "inference_run_succeeded": true,
+        "inference_config_compatible": true,
+        "reuse_key_matches_real_output": false,
+        "list_flag_disagrees_with_output": false,
+        "eligible": false,
+        "not_eligible_reasons": [
+          "이 반응에 대한 실제 조건 예측 출력이 없다"
+        ]
+      },
+      "input_status": "valid_for_model",
+      "input_status_reason": "원본을 그대로 모델에 넣을 수 있다"
+    },
+    {
+      "reaction_id": "X052",
+      "reuse_key": "CC(=O)Nc1ccc(OC(=O)c2ccc([N+](=O)[O-])cc2)cc1>>CC(=O)Nc1ccc(OC(=O)c2ccc(N)cc2)cc1",
+      "original_reaction_smiles": "CC(=O)Nc1ccc(OC(=O)c2ccc([N+](=O)[O-])cc2)cc1>>CC(=O)Nc1ccc(OC(=O)c2ccc(N)cc2)cc1",
+      "model_input_smiles": "CC(=O)Nc1ccc(OC(=O)c2ccc([N+](=O)[O-])cc2)cc1>>CC(=O)Nc1ccc(OC(=O)c2ccc(N)cc2)cc1",
+      "input_changed_by_normalization": false,
+      "reaction_class": "작용기 변환",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "classification_confidence": null,
+      "leaving_group": null,
+      "atom_mapping_available": true,
+      "associated_route_ids": [
+        "R037"
+      ],
+      "used_in_route_count": 1,
+      "used_in_selected_route": false,
+      "in_primary_route": false,
+      "in_pareto_route": false,
+      "priority_rank": 59,
+      "reactant_count": 1,
+      "review_aspects": "",
+      "reuse": {
+        "list_flag_says_exists": false,
+        "phase1_output_rows_found": 0,
+        "inference_run_succeeded": true,
+        "inference_config_compatible": true,
+        "reuse_key_matches_real_output": false,
+        "list_flag_disagrees_with_output": false,
+        "eligible": false,
+        "not_eligible_reasons": [
+          "이 반응에 대한 실제 조건 예측 출력이 없다"
+        ]
+      },
+      "input_status": "valid_for_model",
+      "input_status_reason": "원본을 그대로 모델에 넣을 수 있다"
+    },
+    {
+      "reaction_id": "X053",
+      "reuse_key": "CC(=O)OC(C)=O.Nc1ccc(OC(=O)c2ccc([N+](=O)[O-])cc2)cc1>>CC(=O)Nc1ccc(OC(=O)c2ccc([N+](=O)[O-])cc2)cc1",
+      "original_reaction_smiles": "CC(=O)OC(C)=O.Nc1ccc(OC(=O)c2ccc([N+](=O)[O-])cc2)cc1>>CC(=O)Nc1ccc(OC(=O)c2ccc([N+](=O)[O-])cc2)cc1",
+      "model_input_smiles": "CC(=O)OC(C)=O.Nc1ccc(OC(=O)c2ccc([N+](=O)[O-])cc2)cc1>>CC(=O)Nc1ccc(OC(=O)c2ccc([N+](=O)[O-])cc2)cc1",
+      "input_changed_by_normalization": false,
+      "reaction_class": "C-N 결합 형성",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "classification_confidence": null,
+      "leaving_group": "O",
+      "atom_mapping_available": true,
+      "associated_route_ids": [
+        "R037"
+      ],
+      "used_in_route_count": 1,
+      "used_in_selected_route": false,
+      "in_primary_route": false,
+      "in_pareto_route": false,
+      "priority_rank": 60,
+      "reactant_count": 2,
+      "review_aspects": "",
+      "reuse": {
+        "list_flag_says_exists": false,
+        "phase1_output_rows_found": 0,
+        "inference_run_succeeded": true,
+        "inference_config_compatible": true,
+        "reuse_key_matches_real_output": false,
+        "list_flag_disagrees_with_output": false,
+        "eligible": false,
+        "not_eligible_reasons": [
+          "이 반응에 대한 실제 조건 예측 출력이 없다"
+        ]
+      },
+      "input_status": "valid_for_model",
+      "input_status_reason": "원본을 그대로 모델에 넣을 수 있다"
+    },
+    {
+      "reaction_id": "X054",
+      "reuse_key": "Nc1ccc(O)cc1.O=C(O)c1ccc([N+](=O)[O-])cc1>>Nc1ccc(OC(=O)c2ccc([N+](=O)[O-])cc2)cc1",
+      "original_reaction_smiles": "Nc1ccc(O)cc1.O=C(O)c1ccc([N+](=O)[O-])cc1>>Nc1ccc(OC(=O)c2ccc([N+](=O)[O-])cc2)cc1",
+      "model_input_smiles": "Nc1ccc(O)cc1.O=C(O)c1ccc([N+](=O)[O-])cc1>>Nc1ccc(OC(=O)c2ccc([N+](=O)[O-])cc2)cc1",
+      "input_changed_by_normalization": false,
+      "reaction_class": "C-O 결합 형성",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "classification_confidence": null,
+      "leaving_group": "O",
+      "atom_mapping_available": true,
+      "associated_route_ids": [
+        "R037"
+      ],
+      "used_in_route_count": 1,
+      "used_in_selected_route": false,
+      "in_primary_route": false,
+      "in_pareto_route": false,
+      "priority_rank": 61,
+      "reactant_count": 2,
+      "review_aspects": "",
+      "reuse": {
+        "list_flag_says_exists": false,
+        "phase1_output_rows_found": 0,
+        "inference_run_succeeded": true,
+        "inference_config_compatible": true,
+        "reuse_key_matches_real_output": false,
+        "list_flag_disagrees_with_output": false,
+        "eligible": false,
+        "not_eligible_reasons": [
+          "이 반응에 대한 실제 조건 예측 출력이 없다"
+        ]
+      },
+      "input_status": "valid_for_model",
+      "input_status_reason": "원본을 그대로 모델에 넣을 수 있다"
+    },
+    {
+      "reaction_id": "X055",
+      "reuse_key": "CC(=O)Nc1ccc(OC(=O)c2ccccc2N)cc1>>CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1",
+      "original_reaction_smiles": "CC(=O)Nc1ccc(OC(=O)c2ccccc2N)cc1>>CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1",
+      "model_input_smiles": "CC(=O)Nc1ccc(OC(=O)c2ccccc2N)cc1>>CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1",
+      "input_changed_by_normalization": false,
+      "reaction_class": "작용기 변환",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "classification_confidence": null,
+      "leaving_group": null,
+      "atom_mapping_available": true,
+      "associated_route_ids": [
+        "R038"
+      ],
+      "used_in_route_count": 1,
+      "used_in_selected_route": false,
+      "in_primary_route": false,
+      "in_pareto_route": false,
+      "priority_rank": 62,
+      "reactant_count": 1,
+      "review_aspects": "",
+      "reuse": {
+        "list_flag_says_exists": false,
+        "phase1_output_rows_found": 0,
+        "inference_run_succeeded": true,
+        "inference_config_compatible": true,
+        "reuse_key_matches_real_output": false,
+        "list_flag_disagrees_with_output": false,
+        "eligible": false,
+        "not_eligible_reasons": [
+          "이 반응에 대한 실제 조건 예측 출력이 없다"
+        ]
+      },
+      "input_status": "valid_for_model",
+      "input_status_reason": "원본을 그대로 모델에 넣을 수 있다"
+    },
+    {
+      "reaction_id": "X056",
+      "reuse_key": "CC(=O)Nc1ccc(OC(=O)c2ccccc2[N+](=O)[O-])cc1>>CC(=O)Nc1ccc(OC(=O)c2ccccc2N)cc1",
+      "original_reaction_smiles": "CC(=O)Nc1ccc(OC(=O)c2ccccc2[N+](=O)[O-])cc1>>CC(=O)Nc1ccc(OC(=O)c2ccccc2N)cc1",
+      "model_input_smiles": "CC(=O)Nc1ccc(OC(=O)c2ccccc2[N+](=O)[O-])cc1>>CC(=O)Nc1ccc(OC(=O)c2ccccc2N)cc1",
+      "input_changed_by_normalization": false,
+      "reaction_class": "작용기 변환",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "classification_confidence": null,
+      "leaving_group": null,
+      "atom_mapping_available": true,
+      "associated_route_ids": [
+        "R038"
+      ],
+      "used_in_route_count": 1,
+      "used_in_selected_route": false,
+      "in_primary_route": false,
+      "in_pareto_route": false,
+      "priority_rank": 63,
+      "reactant_count": 1,
+      "review_aspects": "",
+      "reuse": {
+        "list_flag_says_exists": false,
+        "phase1_output_rows_found": 0,
+        "inference_run_succeeded": true,
+        "inference_config_compatible": true,
+        "reuse_key_matches_real_output": false,
+        "list_flag_disagrees_with_output": false,
+        "eligible": false,
+        "not_eligible_reasons": [
+          "이 반응에 대한 실제 조건 예측 출력이 없다"
+        ]
+      },
+      "input_status": "valid_for_model",
+      "input_status_reason": "원본을 그대로 모델에 넣을 수 있다"
+    },
+    {
+      "reaction_id": "X057",
+      "reuse_key": "CC(=O)Cl.Nc1ccc(OC(=O)c2ccccc2[N+](=O)[O-])cc1>>CC(=O)Nc1ccc(OC(=O)c2ccccc2[N+](=O)[O-])cc1",
+      "original_reaction_smiles": "CC(=O)Cl.Nc1ccc(OC(=O)c2ccccc2[N+](=O)[O-])cc1>>CC(=O)Nc1ccc(OC(=O)c2ccccc2[N+](=O)[O-])cc1",
+      "model_input_smiles": "CC(=O)Cl.Nc1ccc(OC(=O)c2ccccc2[N+](=O)[O-])cc1>>CC(=O)Nc1ccc(OC(=O)c2ccccc2[N+](=O)[O-])cc1",
+      "input_changed_by_normalization": false,
+      "reaction_class": "C-N 결합 형성",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "classification_confidence": null,
+      "leaving_group": "Cl",
+      "atom_mapping_available": true,
+      "associated_route_ids": [
+        "R038"
+      ],
+      "used_in_route_count": 1,
+      "used_in_selected_route": false,
+      "in_primary_route": false,
+      "in_pareto_route": false,
+      "priority_rank": 64,
+      "reactant_count": 2,
+      "review_aspects": "",
+      "reuse": {
+        "list_flag_says_exists": false,
+        "phase1_output_rows_found": 0,
+        "inference_run_succeeded": true,
+        "inference_config_compatible": true,
+        "reuse_key_matches_real_output": false,
+        "list_flag_disagrees_with_output": false,
+        "eligible": false,
+        "not_eligible_reasons": [
+          "이 반응에 대한 실제 조건 예측 출력이 없다"
+        ]
+      },
+      "input_status": "valid_for_model",
+      "input_status_reason": "원본을 그대로 모델에 넣을 수 있다"
+    },
+    {
+      "reaction_id": "X058",
+      "reuse_key": "Nc1ccc(O)cc1.O=C(O)c1ccccc1[N+](=O)[O-]>>Nc1ccc(OC(=O)c2ccccc2[N+](=O)[O-])cc1",
+      "original_reaction_smiles": "Nc1ccc(O)cc1.O=C(O)c1ccccc1[N+](=O)[O-]>>Nc1ccc(OC(=O)c2ccccc2[N+](=O)[O-])cc1",
+      "model_input_smiles": "Nc1ccc(O)cc1.O=C(O)c1ccccc1[N+](=O)[O-]>>Nc1ccc(OC(=O)c2ccccc2[N+](=O)[O-])cc1",
+      "input_changed_by_normalization": false,
+      "reaction_class": "C-O 결합 형성",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "classification_confidence": null,
+      "leaving_group": "O",
+      "atom_mapping_available": true,
+      "associated_route_ids": [
+        "R038"
+      ],
+      "used_in_route_count": 1,
+      "used_in_selected_route": false,
+      "in_primary_route": false,
+      "in_pareto_route": false,
+      "priority_rank": 65,
+      "reactant_count": 2,
+      "review_aspects": "",
+      "reuse": {
+        "list_flag_says_exists": false,
+        "phase1_output_rows_found": 0,
+        "inference_run_succeeded": true,
+        "inference_config_compatible": true,
+        "reuse_key_matches_real_output": false,
+        "list_flag_disagrees_with_output": false,
+        "eligible": false,
+        "not_eligible_reasons": [
+          "이 반응에 대한 실제 조건 예측 출력이 없다"
+        ]
+      },
+      "input_status": "valid_for_model",
+      "input_status_reason": "원본을 그대로 모델에 넣을 수 있다"
+    },
+    {
+      "reaction_id": "X059",
+      "reuse_key": "CC(=O)Nc1ccc(OC(=O)c2cccc(N)c2)cc1>>CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1",
+      "original_reaction_smiles": "CC(=O)Nc1ccc(OC(=O)c2cccc(N)c2)cc1>>CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1",
+      "model_input_smiles": "CC(=O)Nc1ccc(OC(=O)c2cccc(N)c2)cc1>>CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1",
+      "input_changed_by_normalization": false,
+      "reaction_class": "작용기 변환",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "classification_confidence": null,
+      "leaving_group": null,
+      "atom_mapping_available": true,
+      "associated_route_ids": [
+        "R039"
+      ],
+      "used_in_route_count": 1,
+      "used_in_selected_route": false,
+      "in_primary_route": false,
+      "in_pareto_route": false,
+      "priority_rank": 66,
+      "reactant_count": 1,
+      "review_aspects": "",
+      "reuse": {
+        "list_flag_says_exists": false,
+        "phase1_output_rows_found": 0,
+        "inference_run_succeeded": true,
+        "inference_config_compatible": true,
+        "reuse_key_matches_real_output": false,
+        "list_flag_disagrees_with_output": false,
+        "eligible": false,
+        "not_eligible_reasons": [
+          "이 반응에 대한 실제 조건 예측 출력이 없다"
+        ]
+      },
+      "input_status": "valid_for_model",
+      "input_status_reason": "원본을 그대로 모델에 넣을 수 있다"
+    },
+    {
+      "reaction_id": "X060",
+      "reuse_key": "CC(=O)Nc1ccc(OC(=O)c2cccc([N+](=O)[O-])c2)cc1>>CC(=O)Nc1ccc(OC(=O)c2cccc(N)c2)cc1",
+      "original_reaction_smiles": "CC(=O)Nc1ccc(OC(=O)c2cccc([N+](=O)[O-])c2)cc1>>CC(=O)Nc1ccc(OC(=O)c2cccc(N)c2)cc1",
+      "model_input_smiles": "CC(=O)Nc1ccc(OC(=O)c2cccc([N+](=O)[O-])c2)cc1>>CC(=O)Nc1ccc(OC(=O)c2cccc(N)c2)cc1",
+      "input_changed_by_normalization": false,
+      "reaction_class": "작용기 변환",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "classification_confidence": null,
+      "leaving_group": null,
+      "atom_mapping_available": true,
+      "associated_route_ids": [
+        "R039"
+      ],
+      "used_in_route_count": 1,
+      "used_in_selected_route": false,
+      "in_primary_route": false,
+      "in_pareto_route": false,
+      "priority_rank": 67,
+      "reactant_count": 1,
+      "review_aspects": "",
+      "reuse": {
+        "list_flag_says_exists": false,
+        "phase1_output_rows_found": 0,
+        "inference_run_succeeded": true,
+        "inference_config_compatible": true,
+        "reuse_key_matches_real_output": false,
+        "list_flag_disagrees_with_output": false,
+        "eligible": false,
+        "not_eligible_reasons": [
+          "이 반응에 대한 실제 조건 예측 출력이 없다"
+        ]
+      },
+      "input_status": "valid_for_model",
+      "input_status_reason": "원본을 그대로 모델에 넣을 수 있다"
+    },
+    {
+      "reaction_id": "X061",
+      "reuse_key": "CC(=O)OC(C)=O.Nc1ccc(OC(=O)c2cccc([N+](=O)[O-])c2)cc1>>CC(=O)Nc1ccc(OC(=O)c2cccc([N+](=O)[O-])c2)cc1",
+      "original_reaction_smiles": "CC(=O)OC(C)=O.Nc1ccc(OC(=O)c2cccc([N+](=O)[O-])c2)cc1>>CC(=O)Nc1ccc(OC(=O)c2cccc([N+](=O)[O-])c2)cc1",
+      "model_input_smiles": "CC(=O)OC(C)=O.Nc1ccc(OC(=O)c2cccc([N+](=O)[O-])c2)cc1>>CC(=O)Nc1ccc(OC(=O)c2cccc([N+](=O)[O-])c2)cc1",
+      "input_changed_by_normalization": false,
+      "reaction_class": "C-N 결합 형성",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "classification_confidence": null,
+      "leaving_group": "O",
+      "atom_mapping_available": true,
+      "associated_route_ids": [
+        "R039"
+      ],
+      "used_in_route_count": 1,
+      "used_in_selected_route": false,
+      "in_primary_route": false,
+      "in_pareto_route": false,
+      "priority_rank": 68,
+      "reactant_count": 2,
+      "review_aspects": "",
+      "reuse": {
+        "list_flag_says_exists": false,
+        "phase1_output_rows_found": 0,
+        "inference_run_succeeded": true,
+        "inference_config_compatible": true,
+        "reuse_key_matches_real_output": false,
+        "list_flag_disagrees_with_output": false,
+        "eligible": false,
+        "not_eligible_reasons": [
+          "이 반응에 대한 실제 조건 예측 출력이 없다"
+        ]
+      },
+      "input_status": "valid_for_model",
+      "input_status_reason": "원본을 그대로 모델에 넣을 수 있다"
+    },
+    {
+      "reaction_id": "X062",
+      "reuse_key": "Nc1ccc(O)cc1.O=C(O)c1cccc([N+](=O)[O-])c1>>Nc1ccc(OC(=O)c2cccc([N+](=O)[O-])c2)cc1",
+      "original_reaction_smiles": "Nc1ccc(O)cc1.O=C(O)c1cccc([N+](=O)[O-])c1>>Nc1ccc(OC(=O)c2cccc([N+](=O)[O-])c2)cc1",
+      "model_input_smiles": "Nc1ccc(O)cc1.O=C(O)c1cccc([N+](=O)[O-])c1>>Nc1ccc(OC(=O)c2cccc([N+](=O)[O-])c2)cc1",
+      "input_changed_by_normalization": false,
+      "reaction_class": "C-O 결합 형성",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "classification_confidence": null,
+      "leaving_group": "O",
+      "atom_mapping_available": true,
+      "associated_route_ids": [
+        "R039"
+      ],
+      "used_in_route_count": 1,
+      "used_in_selected_route": false,
+      "in_primary_route": false,
+      "in_pareto_route": false,
+      "priority_rank": 69,
+      "reactant_count": 2,
+      "review_aspects": "",
+      "reuse": {
+        "list_flag_says_exists": false,
+        "phase1_output_rows_found": 0,
+        "inference_run_succeeded": true,
+        "inference_config_compatible": true,
+        "reuse_key_matches_real_output": false,
+        "list_flag_disagrees_with_output": false,
+        "eligible": false,
+        "not_eligible_reasons": [
+          "이 반응에 대한 실제 조건 예측 출력이 없다"
+        ]
+      },
+      "input_status": "valid_for_model",
+      "input_status_reason": "원본을 그대로 모델에 넣을 수 있다"
+    },
+    {
+      "reaction_id": "X065",
+      "reuse_key": "BrCc1c2ccccc2c(CBr)c2ccccc12.CC(=O)O>>CC(=O)OCc1c2ccccc2c(CBr)c2ccccc12",
+      "original_reaction_smiles": "BrCc1c2ccccc2c(CBr)c2ccccc12.CC(=O)O>>CC(=O)OCc1c2ccccc2c(CBr)c2ccccc12",
+      "model_input_smiles": "BrCc1c2ccccc2c(CBr)c2ccccc12.CC(=O)O>>CC(=O)OCc1c2ccccc2c(CBr)c2ccccc12",
+      "input_changed_by_normalization": false,
+      "reaction_class": "C-O 결합 형성",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "classification_confidence": null,
+      "leaving_group": "Br",
+      "atom_mapping_available": true,
+      "associated_route_ids": [
+        "R040"
+      ],
+      "used_in_route_count": 1,
+      "used_in_selected_route": false,
+      "in_primary_route": false,
+      "in_pareto_route": false,
+      "priority_rank": 70,
+      "reactant_count": 2,
+      "review_aspects": "",
+      "reuse": {
+        "list_flag_says_exists": false,
+        "phase1_output_rows_found": 0,
+        "inference_run_succeeded": true,
+        "inference_config_compatible": true,
+        "reuse_key_matches_real_output": false,
+        "list_flag_disagrees_with_output": false,
+        "eligible": false,
+        "not_eligible_reasons": [
+          "이 반응에 대한 실제 조건 예측 출력이 없다"
+        ]
+      },
+      "input_status": "valid_for_model",
+      "input_status_reason": "원본을 그대로 모델에 넣을 수 있다"
+    },
+    {
+      "reaction_id": "X071",
+      "reuse_key": "CC(=O)O.CC(=O)OCc1c2ccccc2c(CCl)c2ccccc12>>CC(=O)OCc1c2ccccc2c(COC(C)=O)c2ccccc12",
+      "original_reaction_smiles": "CC(=O)O.CC(=O)OCc1c2ccccc2c(CCl)c2ccccc12>>CC(=O)OCc1c2ccccc2c(COC(C)=O)c2ccccc12",
+      "model_input_smiles": "CC(=O)O.CC(=O)OCc1c2ccccc2c(CCl)c2ccccc12>>CC(=O)OCc1c2ccccc2c(COC(C)=O)c2ccccc12",
+      "input_changed_by_normalization": false,
+      "reaction_class": "C-O 결합 형성",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "classification_confidence": null,
+      "leaving_group": "Cl",
+      "atom_mapping_available": true,
+      "associated_route_ids": [
+        "R046"
+      ],
+      "used_in_route_count": 1,
+      "used_in_selected_route": false,
+      "in_primary_route": false,
+      "in_pareto_route": false,
+      "priority_rank": 71,
+      "reactant_count": 2,
+      "review_aspects": "템플릿 선례 부족",
+      "reuse": {
+        "list_flag_says_exists": false,
+        "phase1_output_rows_found": 0,
+        "inference_run_succeeded": true,
+        "inference_config_compatible": true,
+        "reuse_key_matches_real_output": false,
+        "list_flag_disagrees_with_output": false,
+        "eligible": false,
+        "not_eligible_reasons": [
+          "이 반응에 대한 실제 조건 예측 출력이 없다"
+        ]
+      },
+      "input_status": "valid_for_model",
+      "input_status_reason": "원본을 그대로 모델에 넣을 수 있다"
+    }
+  ]
+}

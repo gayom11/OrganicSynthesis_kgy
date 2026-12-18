@@ -1,0 +1,103 @@
+{
+  "criteria": {
+    "MIN_EVAL_N": 100,
+    "MIN_R2": 0.5,
+    "SPREAD_RATIO_MIN": 0.7,
+    "note": "기준은 판정 전에 정했고 이후 바꾸지 않았다."
+  },
+  "evaluation_sets": {
+    "ord_test_general": {
+      "status": "measured",
+      "label": "ORD test 분할 무작위 표본",
+      "n": 1000,
+      "contamination_check": "확인되지 않음 (저자 test 분할)",
+      "independent_validation": true,
+      "r2": 0.329849,
+      "pearson_r": 0.574973,
+      "mae_percentage_points": 17.8061,
+      "rmse_percentage_points": 21.8133,
+      "prediction_sd": 14.6793,
+      "true_sd": 26.6595,
+      "prediction_mean": 63.3491,
+      "true_mean": 63.02,
+      "variance_compression_ratio": 0.5506
+    },
+    "ord_test_aryl_cs": {
+      "status": "measured",
+      "label": "ORD test 분할 아릴 C-S 결합 형성 후보",
+      "n": 1172,
+      "contamination_check": "확인되지 않음 (저자 test 분할)",
+      "independent_validation": true,
+      "r2": 0.362929,
+      "pearson_r": 0.606589,
+      "mae_percentage_points": 16.766,
+      "rmse_percentage_points": 20.8105,
+      "prediction_sd": 14.4866,
+      "true_sd": 26.084,
+      "prediction_mean": 61.8611,
+      "true_mean": 63.1382,
+      "variance_compression_ratio": 0.5554
+    },
+    "ord_test_n_aryl_pz": {
+      "status": "measured",
+      "label": "ORD test 분할 N-아릴피페라진 형성 후보",
+      "n": 946,
+      "contamination_check": "확인되지 않음 (저자 test 분할)",
+      "independent_validation": true,
+      "r2": 0.305303,
+      "pearson_r": 0.554378,
+      "mae_percentage_points": 17.5562,
+      "rmse_percentage_points": 21.6949,
+      "prediction_sd": 14.3079,
+      "true_sd": 26.0429,
+      "prediction_mean": 57.5061,
+      "true_mean": 58.6723,
+      "variance_compression_ratio": 0.5494
+    },
+    "ord_test_pz_ring": {
+      "status": "measured",
+      "label": "ORD test 분할 피페라진 고리 형성 후보",
+      "n": 19,
+      "contamination_check": "확인되지 않음 (저자 test 분할)",
+      "independent_validation": true,
+      "r2": -0.174339,
+      "pearson_r": 0.386132,
+      "mae_percentage_points": 23.0121,
+      "rmse_percentage_points": 25.0995,
+      "prediction_sd": 8.5461,
+      "true_sd": 23.7963,
+      "prediction_mean": 52.6838,
+      "true_mean": 39.5263,
+      "variance_compression_ratio": 0.3591
+    },
+    "bh_test1_heldout": {
+      "status": "not_run",
+      "label": "Dreher-Doyle BH Test1 held-out"
+    },
+    "bh_random400": {
+      "status": "not_run",
+      "label": "Dreher-Doyle BH 무작위 400건"
+    }
+  },
+  "negative_control": {
+    "status": "not_run"
+  },
+  "target_prediction_summary": {
+    "no_reagent": {
+      "target_prediction_sd": 6.1654,
+      "target_prediction_mean": 77.1683
+    },
+    "phase3_top1": {
+      "target_prediction_sd": 8.506,
+      "target_prediction_mean": 76.6514
+    }
+  },
+  "class_to_eval_mapping": {
+    "C-S 결합 형성": "ord_test_aryl_cs",
+    "고리 형성 (C-N 2개)": "ord_test_pz_ring",
+    "C-N 결합 형성": "ord_test_n_aryl_pz",
+    "작용기 변환": "ord_test_general",
+    "기타 반응": "ord_test_general",
+    "C-O 결합 형성": "ord_test_general"
+  }
+}

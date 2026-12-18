@@ -1,0 +1,14 @@
+$ <PYTHON_ENV:core>\python.exe <PROJECT_ROOT>\skill\synthesis-report\scripts\build_phase8_package.py --dir results\reproducibility_validation\acetaminophen\physicochemical_properties --target-molecule CC(=O)Nc1ccc(O)cc1
+
+--- stdout ---
+판정: GO
+  - EPI Suite 를 실제 실행했고 smoke test 를 통과했으며, 대상 분자 전부의 BP 와 MP 를 확보했다.
+  - 원본 출력을 보존했고 단위·조건을 검증했다.
+분자 7종 / 모듈 성공 3개 / 증거 40건
+주요 발견:
+  * 끓는점 오차는 -86.9 ~ +4.4 °C 인 반면 녹는점 오차는 -133.9 ~ -22.1 °C 로 훨씬 크다. 같은 프로그램 안에서도 물성에 따라 신뢰도가 다르다.
+  * log Kow 오차는 -0.19 ~ +0.26 로 작다. 단편 기여법이 이 분자군에 잘 맞는다.
+  * 녹는점 추정의 두 내부 방법이 60 °C 넘게 어긋난 분자가 5종이다 (M02, M03, M04, M06, M07). MPBPWIN 은 이때 단순 평균 대신 가중값을 쓴다.
+  * M03 는 BP 340.65 °C, MP 119.92 °C, log Kow 0.27, 물 용해도 3.04E+04 mg/L 로 끓는점이 높고 물에 잘 녹지 않는 지용성 고체로 예측된다.
+
+--- stderr ---

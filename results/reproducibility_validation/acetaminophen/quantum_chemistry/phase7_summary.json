@@ -1,0 +1,418 @@
+{
+ "generated_at": "2026-12-17T12:24:46Z",
+ "phase": 7,
+ "title": "MOPAC 반경험적 양자화학 계산",
+ "verdict": "GO",
+ "verdict_reasons": [
+  "MOPAC 설치·검증, smoke test, 목표 분자와 핵심 반응 분자 계산, 값 추출과 수렴 확인, 그림, 인계 준비가 모두 완료됐다."
+ ],
+ "mopac": {
+  "version": null,
+  "source": null,
+  "download_url": null,
+  "license": null,
+  "activation_key_required": null,
+  "method": "PM7",
+  "method_note": null,
+  "environment": "gas phase (용매 모델 없음)",
+  "optimizer": "EF",
+  "optimizer_reason": "EF 를 명시했다. 지정하지 않으면 MOPAC 이 분자 크기에 따라 EF 와 BFGS 를 자동 선택해, 큰 분자만 Herbert's test 로 더 느슨하게(gradient 약 0.18) 끝났다. EF 로 통일하니 같은 기준에서 gradient 약 0.044 로 수렴했고 heat of formation 차이는 0.005 kcal/mol 이었다."
+ },
+ "platform": {
+  "system": "Windows",
+  "release": "10",
+  "machine": "AMD64",
+  "python": "3.11.18"
+ },
+ "smoke_test": {
+  "molecules": 3,
+  "passed": 3,
+  "all_passed": true,
+  "required_checks": 10,
+  "pass_criterion": "필수 항목 10개를 모두 실제 출력에서 확인한 경우에만 통과로 본다. 실행 파일 존재나 종료 코드 0 만으로 통과를 선언하지 않는다.",
+  "details": [
+   {
+    "name": "water",
+    "status": "success",
+    "heat_of_formation_kcal_mol": -57.79986,
+    "experimental_hof_kcal_mol": -57.8,
+    "difference_kcal_mol": 0.0,
+    "passed": true
+   },
+   {
+    "name": "methane",
+    "status": "success",
+    "heat_of_formation_kcal_mol": -14.40441,
+    "experimental_hof_kcal_mol": -17.8,
+    "difference_kcal_mol": 3.396,
+    "passed": true
+   },
+   {
+    "name": "benzene",
+    "status": "success",
+    "heat_of_formation_kcal_mol": 22.95541,
+    "experimental_hof_kcal_mol": 19.82,
+    "difference_kcal_mol": 3.135,
+    "passed": true
+   }
+  ]
+ },
+ "selection": {
+  "molecule_count": 7,
+  "tier_counts": {
+   "tier1": 7,
+   "tier2": 0,
+   "tier3": 0
+  },
+  "selected_reactions": [
+   "X009",
+   "X003",
+   "X020",
+   "X019"
+  ],
+  "rule": "Tier 1 — 지정한 반응의 실제 유기 반응물과 생성물. 중복 구조는 한 번만 계산한다. 촉매·용매·시약은 단독 전자구조 분석 대상이 아니므로 넣지 않는다. Tier 2 — 이전 단계가 Phase 7~9 대상으로 이미 지정한 분자. Tier 3 — 반응식 균형용 부산물, 엔탈피 계산 전용.",
+  "deduplicated": true,
+  "scope_note": "357개 반응의 모든 분자를 계산하지 않았다. 핵심 반응 3개의 반응물·생성물과 이전 단계가 지정한 분자, 그리고 반응식 균형용 부산물만 계산했다."
+ },
+ "calculations": {
+  "total": 7,
+  "success": 7,
+  "failed": 0,
+  "status_counts": {
+   "success": 7
+  },
+  "converged": 7,
+  "geometry_validated": 7,
+  "geometry_validation_note": "최적화 전후 원자 수, 원소 조성, 원자 순서, 거리 기반 결합 연결성을 비교했다. 진동수 계산은 하지 않았으므로 local minimum 임이 완전히 검증된 것은 아니다."
+ },
+ "representative_results": [
+  {
+   "molecule_id": "M01",
+   "name": "acetic acid",
+   "conformer_id": "M01_c1",
+   "tier": 1,
+   "reactions": [
+    "X009"
+   ],
+   "heat_of_formation_kcal_mol": -102.19698,
+   "heat_of_formation_kj_mol": -427.59215,
+   "homo_ev": -11.305,
+   "lumo_ev": 0.876,
+   "homo_lumo_gap_ev": 12.181,
+   "dipole_total_debye": 1.992,
+   "point_group": "Cs",
+   "gradient_norm": 0.04592,
+   "convergence_status": "success",
+   "convergence_criterion": "GEOMETRY OPTIMISED USING EIGENVECTOR FOLLOWING (EF)"
+  },
+  {
+   "molecule_id": "M02",
+   "name": "4-aminophenol",
+   "conformer_id": "M02_c1",
+   "tier": 1,
+   "reactions": [
+    "X009"
+   ],
+   "heat_of_formation_kcal_mol": -21.56616,
+   "heat_of_formation_kj_mol": -90.2328,
+   "homo_ev": -8.213,
+   "lumo_ev": 0.031,
+   "homo_lumo_gap_ev": 8.244,
+   "dipole_total_debye": 2.3,
+   "point_group": "C1",
+   "gradient_norm": 0.02907,
+   "convergence_status": "success",
+   "convergence_criterion": "GEOMETRY OPTIMISED USING EIGENVECTOR FOLLOWING (EF)"
+  },
+  {
+   "molecule_id": "M03",
+   "name": "N-(4-hydroxyphenyl)acetamide",
+   "conformer_id": "M03_c1",
+   "tier": 1,
+   "reactions": [
+    "X009",
+    "X003",
+    "X019"
+   ],
+   "heat_of_formation_kcal_mol": -71.06985,
+   "heat_of_formation_kj_mol": -297.35626,
+   "homo_ev": -8.54,
+   "lumo_ev": -0.062,
+   "homo_lumo_gap_ev": 8.478,
+   "dipole_total_debye": 2.827,
+   "point_group": "C1",
+   "gradient_norm": 0.01717,
+   "convergence_status": "success",
+   "convergence_criterion": "GEOMETRY OPTIMISED USING EIGENVECTOR FOLLOWING (EF)"
+  },
+  {
+   "molecule_id": "M04",
+   "name": "COc1ccc(NC(C)=O)cc1",
+   "conformer_id": "M04_c1",
+   "tier": 1,
+   "reactions": [
+    "X003"
+   ],
+   "heat_of_formation_kcal_mol": -65.7088,
+   "heat_of_formation_kj_mol": -274.92561,
+   "homo_ev": -8.369,
+   "lumo_ev": 0.092,
+   "homo_lumo_gap_ev": 8.461,
+   "dipole_total_debye": 4.676,
+   "point_group": "C1",
+   "gradient_norm": 0.02775,
+   "convergence_status": "success",
+   "convergence_criterion": "GEOMETRY OPTIMISED USING EIGENVECTOR FOLLOWING (EF)"
+  },
+  {
+   "molecule_id": "M05",
+   "name": "acetyl acetate",
+   "conformer_id": "M05_c1",
+   "tier": 1,
+   "reactions": [
+    "X020"
+   ],
+   "heat_of_formation_kcal_mol": -139.90112,
+   "heat_of_formation_kj_mol": -585.34629,
+   "homo_ev": -10.732,
+   "lumo_ev": 0.534,
+   "homo_lumo_gap_ev": 11.266,
+   "dipole_total_debye": 4.853,
+   "point_group": "C2v",
+   "gradient_norm": 0.02111,
+   "convergence_status": "success",
+   "convergence_criterion": "GEOMETRY OPTIMISED USING EIGENVECTOR FOLLOWING (EF)"
+  },
+  {
+   "molecule_id": "M06",
+   "name": "4-amino-3-bromophenol",
+   "conformer_id": "M06_c1",
+   "tier": 1,
+   "reactions": [
+    "X020"
+   ],
+   "heat_of_formation_kcal_mol": -17.56997,
+   "heat_of_formation_kj_mol": -73.51276,
+   "homo_ev": -8.385,
+   "lumo_ev": -0.35,
+   "homo_lumo_gap_ev": 8.035,
+   "dipole_total_debye": 3.27,
+   "point_group": "C1",
+   "gradient_norm": 0.0356,
+   "convergence_status": "success",
+   "convergence_criterion": "GEOMETRY OPTIMISED USING EIGENVECTOR FOLLOWING (EF)"
+  },
+  {
+   "molecule_id": "M07",
+   "name": "N-(2-bromo-4-hydroxyphenyl)acetamide",
+   "conformer_id": "M07_c1",
+   "tier": 1,
+   "reactions": [
+    "X020",
+    "X019"
+   ],
+   "heat_of_formation_kcal_mol": -67.21774,
+   "heat_of_formation_kj_mol": -281.23902,
+   "homo_ev": -8.845,
+   "lumo_ev": -0.447,
+   "homo_lumo_gap_ev": 8.398,
+   "dipole_total_debye": 2.226,
+   "point_group": "C1",
+   "gradient_norm": 0.04567,
+   "convergence_status": "success",
+   "convergence_criterion": "GEOMETRY OPTIMISED USING EIGENVECTOR FOLLOWING (EF)"
+  }
+ ],
+ "target_molecule": {
+  "molecule_id": "M03",
+  "name": "N-(4-hydroxyphenyl)acetamide",
+  "conformer_id": "M03_c1",
+  "tier": 1,
+  "reactions": [
+   "X009",
+   "X003",
+   "X019"
+  ],
+  "heat_of_formation_kcal_mol": -71.06985,
+  "heat_of_formation_kj_mol": -297.35626,
+  "homo_ev": -8.54,
+  "lumo_ev": -0.062,
+  "homo_lumo_gap_ev": 8.478,
+  "dipole_total_debye": 2.827,
+  "point_group": "C1",
+  "gradient_norm": 0.01717,
+  "convergence_status": "success",
+  "convergence_criterion": "GEOMETRY OPTIMISED USING EIGENVECTOR FOLLOWING (EF)"
+ },
+ "reaction_site_analysis": {
+  "reactions": [
+   "X003",
+   "X009",
+   "X019",
+   "X020"
+  ],
+  "site_rows": 8,
+  "charge_definition": "MOPAC 출력의 NET ATOMIC CHARGES 를 그대로 썼다. 형식 전하가 아니다.",
+  "sites": [
+   {
+    "reaction_id": "X009",
+    "role": "reactant",
+    "molecule_id": "M01",
+    "element": "C",
+    "atom_map_number": 2,
+    "mopac_index": 2,
+    "charge_e": 0.664571,
+    "homo_contribution_pct": 1.19,
+    "lumo_contribution_pct": 66.197,
+    "ambiguous_mapping": false
+   },
+   {
+    "reaction_id": "X009",
+    "role": "reactant",
+    "molecule_id": "M02",
+    "element": "N",
+    "atom_map_number": 4,
+    "mopac_index": 1,
+    "charge_e": -0.623566,
+    "homo_contribution_pct": 26.175,
+    "lumo_contribution_pct": 0.007,
+    "ambiguous_mapping": false
+   },
+   {
+    "reaction_id": "X009",
+    "role": "product",
+    "molecule_id": "M03",
+    "element": "C",
+    "atom_map_number": 2,
+    "mopac_index": 2,
+    "charge_e": 0.613833,
+    "homo_contribution_pct": 1.114,
+    "lumo_contribution_pct": 1.962,
+    "ambiguous_mapping": false
+   },
+   {
+    "reaction_id": "X009",
+    "role": "product",
+    "molecule_id": "M03",
+    "element": "N",
+    "atom_map_number": 4,
+    "mopac_index": 4,
+    "charge_e": -0.578839,
+    "homo_contribution_pct": 19.202,
+    "lumo_contribution_pct": 0.04,
+    "ambiguous_mapping": false
+   },
+   {
+    "reaction_id": "X020",
+    "role": "reactant",
+    "molecule_id": "M05",
+    "element": "C",
+    "atom_map_number": 2,
+    "mopac_index": 2,
+    "charge_e": 0.646409,
+    "homo_contribution_pct": 1.114,
+    "lumo_contribution_pct": 33.608,
+    "ambiguous_mapping": true
+   },
+   {
+    "reaction_id": "X020",
+    "role": "reactant",
+    "molecule_id": "M06",
+    "element": "N",
+    "atom_map_number": 4,
+    "mopac_index": 1,
+    "charge_e": -0.612476,
+    "homo_contribution_pct": 26.906,
+    "lumo_contribution_pct": 0.113,
+    "ambiguous_mapping": false
+   },
+   {
+    "reaction_id": "X020",
+    "role": "product",
+    "molecule_id": "M07",
+    "element": "C",
+    "atom_map_number": 2,
+    "mopac_index": 2,
+    "charge_e": 0.615474,
+    "homo_contribution_pct": 1.059,
+    "lumo_contribution_pct": 1.2,
+    "ambiguous_mapping": false
+   },
+   {
+    "reaction_id": "X020",
+    "role": "product",
+    "molecule_id": "M07",
+    "element": "N",
+    "atom_map_number": 4,
+    "mopac_index": 4,
+    "charge_e": -0.582313,
+    "homo_contribution_pct": 19.983,
+    "lumo_contribution_pct": 0.136,
+    "ambiguous_mapping": false
+   }
+  ]
+ },
+ "reaction_thermochemistry": [
+  {
+   "reaction_id": "X009",
+   "status": "skipped",
+   "reason": "균형 잡힌 반응식을 정의하지 않았다"
+  },
+  {
+   "reaction_id": "X003",
+   "status": "skipped",
+   "reason": "균형 잡힌 반응식을 정의하지 않았다"
+  },
+  {
+   "reaction_id": "X020",
+   "status": "skipped",
+   "reason": "균형 잡힌 반응식을 정의하지 않았다"
+  },
+  {
+   "reaction_id": "X019",
+   "status": "skipped",
+   "reason": "균형 잡힌 반응식을 정의하지 않았다"
+  }
+ ],
+ "figures": {
+  "generated": [
+   "fig2_orbital_diagram",
+   "fig3_reaction_site_charges"
+  ],
+  "skipped": [
+   {
+    "figure": "fig1_optimized_structure",
+    "reason": "대상 분자의 대표 conformer 가 없다"
+   },
+   {
+    "figure": "fig4_orbital_atom_contribution",
+    "reason": "대표 conformer 가 없다"
+   }
+  ],
+  "report_candidates": [
+   "fig2_orbital_diagram",
+   "fig3_reaction_site_charges"
+  ],
+  "isosurface_note": "HOMO/LUMO 공간 isosurface 는 그리지 않았다. fig4 는 궤도 계수에서 얻은 원자별 기여도이지 공간 분포 그림이 아니다. 원자 전하 색칠 그림을 isosurface 로 제시하지 않는다."
+ },
+ "handoff": {
+  "phase8_input": "phase8_input.json",
+  "phase9_input": "phase9_input.json",
+  "export_dir": "structures/export/",
+  "note": "Phase 8, 9 분석은 아직 수행하지 않았다."
+ },
+ "key_findings": [],
+ "interpretation_limits": [
+  "HOMO/LUMO 에너지는 정성적인 전자 주개·받개 지표다. 실제 이온화 에너지, 전자 친화도, 광학 여기 에너지와 같지 않다.",
+  "HOMO-LUMO gap 은 활성화 에너지가 아니다. gap 이 작다고 반응이 빠르거나 수율이 높다는 뜻이 아니다.",
+  "단일 분자의 전자구조 계산은 촉매 반응 메커니즘을 증명하지 않는다. 전이상태와 활성화 장벽은 계산하지 않았다.",
+  "PM7 은 반경험적 방법이다. DFT 나 ab initio 수준의 정확도를 주장하지 않는다.",
+  "진동수 계산을 하지 않았으므로 최적화 구조가 local minimum 임이 완전히 검증된 것은 아니며, 전역 최저 에너지 구조라고 단정할 수 없다.",
+  "모든 계산은 기체상이다. 실제 반응 용매 효과는 반영되어 있지 않다.",
+  "부분 전하는 MOPAC 출력의 net atomic charge 정의를 따른다. 형식 전하와 다르고, 전하 정의에 따라 값이 달라진다."
+ ],
+ "preserved": {
+  "phase1_to_6": "변경하지 않았다",
+  "ranking_note": "양자화학 결과를 기존 경로 순위 점수로 추가하지 않았다. Phase 2 MCDA, Phase 4 수율 적용 가능성, Phase 5 문헌 등급을 바꾸지 않았다."
+ }
+}

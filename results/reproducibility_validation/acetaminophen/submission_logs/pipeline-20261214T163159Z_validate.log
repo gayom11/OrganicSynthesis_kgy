@@ -1,0 +1,12 @@
+$ <PYTHON_ENV:core>\python.exe <PROJECT_ROOT>\skill\synthesis-report\scripts\validate_input.py --name acetaminophen --smiles CC(=O)Nc1ccc(O)cc1 --out <HOME>\AppData\Local\Temp\claude\s\663405288581\scratchpad\repro\acetaminophen --name-ko 아세트아미노펜
+
+--- stdout ---
+이름: acetaminophen (아세트아미노펜)
+입력 SMILES    : CC(=O)Nc1ccc(O)cc1
+canonical SMILES: CC(=O)Nc1ccc(O)cc1
+분자식 C8H9NO2, 분자량 151.16, InChIKey RZVAJINKPMORJF-UHFFFAOYSA-N
+조각 1개 (single_component)
+PubChem pubchem_name_lookup: CID 1983, 분자식 일치 True, InChIKey 일치 True (골격 True)
+판정: 유효
+
+--- stderr ---

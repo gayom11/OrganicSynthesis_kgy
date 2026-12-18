@@ -1,0 +1,675 @@
+{
+  "target": {
+    "name": "vortioxetine",
+    "name_ko": "보티옥세틴",
+    "smiles": "CC1=CC(=C(C=C1)SC2=CC=CC=C2N3CCNCC3)C"
+  },
+  "route": {
+    "target_smiles": "CC1=CC(=C(C=C1)SC2=CC=CC=C2N3CCNCC3)C",
+    "target_in_original_stock": false,
+    "search": {
+      "aizynthfinder_version": "4.4.1",
+      "policy": [
+        "uspto"
+      ],
+      "iterations": 500,
+      "time_limit_s": 300,
+      "max_transforms": 5,
+      "seed": 42,
+      "elapsed_seconds": 15.3796,
+      "routes_generated": 803,
+      "routes_solved": 362,
+      "routes_exported": 50,
+      "stock_solved_multistep_routes": 46,
+      "stock_sources": [
+        "zinc"
+      ],
+      "catalog_entries": 0,
+      "catalog_supplement_used": false,
+      "selected_route_index": 4,
+      "route_selection_criterion": "재고에서 완성되고 단계 수가 2 이상인 경로 중 점수가 가장 높은 것",
+      "graph_validation_pass": true
+    },
+    "score_notice": "경로 점수와 정책 확률은 수율이나 합성 성공 확률이 아니다.",
+    "steps": [
+      {
+        "forward_step": 1,
+        "id": "U2",
+        "reaction_smiles": "Sc1ccccc1Br.Cc1ccc(I)c(C)c1>>Cc1ccc(Sc2ccccc2Br)c(C)c1",
+        "reaction_class": "aryl_thioether_c_s_coupling",
+        "reaction_class_ko": "아릴 싸이오에터 형성(C–S 교차 짝지음)",
+        "reaction_class_basis": "verify_route.py 의 형식적 결합 변화 계산 결과로 사람이 확인해 붙였다. AiZynthFinder 템플릿 라벨은 '0.0 Unrecognized' 다.",
+        "reactants": [
+          {
+            "smiles": "Sc1ccccc1Br",
+            "name_ko": "2-브로모벤젠싸이올",
+            "stock": "zinc"
+          },
+          {
+            "smiles": "Cc1ccc(I)c(C)c1",
+            "name_ko": "1-아이오도-2,4-다이메틸벤젠",
+            "stock": "zinc"
+          }
+        ],
+        "products": [
+          {
+            "smiles": "Cc1ccc(Sc2ccccc2Br)c(C)c1",
+            "name_ko": "1-[(2-브로모페닐)설파닐]-2,4-다이메틸벤젠"
+          }
+        ],
+        "policy_name": "uspto",
+        "policy_probability": 0.9335,
+        "template_label": "0.0 Unrecognized",
+        "retrosynthetic_depth": 2
+      },
+      {
+        "forward_step": 2,
+        "id": "U1",
+        "reaction_smiles": "C1CNCCN1.Cc1ccc(Sc2ccccc2Br)c(C)c1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+        "reaction_class": "buchwald_hartwig_c_n_amination",
+        "reaction_class_ko": "Buchwald–Hartwig C–N 아릴 아민화",
+        "reaction_class_basis": "verify_route.py 의 형식적 결합 변화 계산 결과로 사람이 확인해 붙였다. AiZynthFinder 템플릿 라벨은 '0.0 Unrecognized' 다.",
+        "reactants": [
+          {
+            "smiles": "C1CNCCN1",
+            "name_ko": "피페라진",
+            "stock": "zinc"
+          },
+          {
+            "smiles": "Cc1ccc(Sc2ccccc2Br)c(C)c1",
+            "name_ko": "1-[(2-브로모페닐)설파닐]-2,4-다이메틸벤젠",
+            "stock": "앞 단계 생성물"
+          }
+        ],
+        "products": [
+          {
+            "smiles": "Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+            "name_ko": "보티옥세틴"
+          }
+        ],
+        "policy_name": "uspto",
+        "policy_probability": 0.0932,
+        "template_label": "0.0 Unrecognized",
+        "retrosynthetic_depth": 1
+      }
+    ],
+    "plain_run": {
+      "policy": [
+        "uspto"
+      ],
+      "stock": [
+        "zinc"
+      ],
+      "iterations": 180,
+      "time_limit_s": 60,
+      "top_score": 0.9976,
+      "top_route_steps": 1,
+      "top_route_precursors": [
+        {
+          "smiles": "Cc1ccc(S)c(C)c1",
+          "name_ko": "2,4-다이메틸벤젠싸이올"
+        },
+        {
+          "smiles": "Nc1ccccc1N1CCNCC1",
+          "name_ko": "2-(피페라진-1-일)아닐린"
+        }
+      ],
+      "routes_generated": 310,
+      "routes_solved": 144,
+      "multistep_solved_routes": 46,
+      "maximum_solved_depth": 3
+    }
+  },
+  "route_validation": {
+    "all_checks_passed": true,
+    "problems": [],
+    "final_product_matches_target": true,
+    "unparsed_smiles": [],
+    "not_verified": [
+      "반응 조건에서의 실제 진행 여부",
+      "위치선택성과 입체선택성",
+      "수율",
+      "AiZynthFinder 템플릿 라벨의 화학적 정확성",
+      "재고 기록의 실제 구매 가능성"
+    ]
+  },
+  "conditions": {
+    "models": {
+      "askcos": {
+        "status": "success",
+        "endpoint": "http://localhost:9901/api/v2/condition/FP",
+        "model": "v2 FP",
+        "steps_with_real_inference": 2,
+        "temperature_unit_in_raw": "kelvin"
+      },
+      "parrot": {
+        "status": "success",
+        "checkpoint": "outputs/Parrot_train_in_USPTO_Condition_enhance",
+        "config": "configs/config_inference_use_uspto.yaml",
+        "predicts_temperature": false,
+        "reactions_with_output": 2
+      }
+    },
+    "per_step": {
+      "U2": {
+        "askcos": [
+          {
+            "rank": 1,
+            "components": [
+              {
+                "smiles": "Cc1ccccc1",
+                "name_ko": "톨루엔"
+              },
+              {
+                "smiles": "[Pd]",
+                "name_ko": "팔라듐"
+              },
+              {
+                "smiles": "CC(C)(C)O[Na]",
+                "name_ko": "소듐 tert-뷰톡사이드"
+              },
+              {
+                "smiles": "c1ccc(P(c2ccccc2)c2ccc3ccccc3c2c2c(P(c3ccccc3)c3ccccc3)ccc3ccccc32)cc1",
+                "name_ko": "2,2'-비스(다이페닐포스피노)-1,1'-바이나프틸(BINAP)"
+              }
+            ],
+            "temperature_K": 303.87,
+            "temperature_C": 30.72,
+            "score": 0.07501,
+            "review_flags": []
+          },
+          {
+            "rank": 2,
+            "components": [
+              {
+                "smiles": "Cc1ccccc1",
+                "name_ko": "톨루엔"
+              },
+              {
+                "smiles": "[Pd]",
+                "name_ko": "팔라듐"
+              },
+              {
+                "smiles": "O=C(O[Cs])O[Cs]",
+                "name_ko": "탄산 세슘"
+              },
+              {
+                "smiles": "c1ccc(P(c2ccccc2)c2ccc3ccccc3c2c2c(P(c3ccccc3)c3ccccc3)ccc3ccccc32)cc1",
+                "name_ko": "2,2'-비스(다이페닐포스피노)-1,1'-바이나프틸(BINAP)"
+              }
+            ],
+            "temperature_K": 310.84,
+            "temperature_C": 37.69,
+            "score": 0.00336,
+            "review_flags": []
+          },
+          {
+            "rank": 3,
+            "components": [
+              {
+                "smiles": "Cc1ccccc1",
+                "name_ko": "톨루엔"
+              },
+              {
+                "smiles": "CC(C)(C)O[Na]",
+                "name_ko": "소듐 tert-뷰톡사이드"
+              },
+              {
+                "smiles": "c1ccc(P(c2ccccc2)c2ccc3ccccc3c2c2c(P(c3ccccc3)c3ccccc3)ccc3ccccc32)cc1",
+                "name_ko": "2,2'-비스(다이페닐포스피노)-1,1'-바이나프틸(BINAP)"
+              }
+            ],
+            "temperature_K": 301.25,
+            "temperature_C": 28.1,
+            "score": 0.00329,
+            "review_flags": []
+          }
+        ],
+        "parrot": [
+          {
+            "rank": 1,
+            "slots": {
+              "catalyst1": {
+                "smiles": "[Cu]",
+                "name_ko": "구리"
+              },
+              "solvent1": {
+                "smiles": "CN(C)C=O",
+                "name_ko": "N,N-다이메틸폼아마이드(DMF)"
+              },
+              "reagent1": {
+                "smiles": "[K+].[OH-]",
+                "name_ko": "수산화 포타슘"
+              }
+            },
+            "score": -2.6892
+          },
+          {
+            "rank": 2,
+            "slots": {
+              "catalyst1": {
+                "smiles": "[Cu]",
+                "name_ko": "구리"
+              },
+              "solvent1": {
+                "smiles": "CO",
+                "name_ko": "메탄올"
+              },
+              "reagent1": {
+                "smiles": "[K+].[OH-]",
+                "name_ko": "수산화 포타슘"
+              }
+            },
+            "score": -3.0974
+          },
+          {
+            "rank": 3,
+            "slots": {
+              "catalyst1": {
+                "smiles": "[Cu]",
+                "name_ko": "구리"
+              },
+              "reagent1": {
+                "smiles": "[K+].[OH-]",
+                "name_ko": "수산화 포타슘"
+              }
+            },
+            "score": -3.2028
+          }
+        ],
+        "top1_common_components": []
+      },
+      "U1": {
+        "askcos": [
+          {
+            "rank": 1,
+            "components": [
+              {
+                "smiles": "Cc1ccccc1",
+                "name_ko": "톨루엔"
+              },
+              {
+                "smiles": "[Pd]",
+                "name_ko": "팔라듐"
+              },
+              {
+                "smiles": "c1ccc(P(c2ccccc2)c2ccc3ccccc3c2c2c(P(c3ccccc3)c3ccccc3)ccc3ccccc32)cc1",
+                "name_ko": "2,2'-비스(다이페닐포스피노)-1,1'-바이나프틸(BINAP)"
+              }
+            ],
+            "temperature_K": 327.05,
+            "temperature_C": 53.9,
+            "score": 0.07829,
+            "review_flags": []
+          },
+          {
+            "rank": 2,
+            "components": [
+              {
+                "smiles": "Cc1ccccc1",
+                "name_ko": "톨루엔"
+              },
+              {
+                "smiles": "CC(=O)[O-].CC(=O)[O-].[Pd+2]",
+                "name_ko": "아세트산 팔라듐(II)"
+              },
+              {
+                "smiles": "c1ccc(P(c2ccccc2)c2ccc3ccccc3c2c2c(P(c3ccccc3)c3ccccc3)ccc3ccccc32)cc1",
+                "name_ko": "2,2'-비스(다이페닐포스피노)-1,1'-바이나프틸(BINAP)"
+              }
+            ],
+            "temperature_K": 338.24,
+            "temperature_C": 65.09,
+            "score": 0.05025,
+            "review_flags": []
+          },
+          {
+            "rank": 3,
+            "components": [
+              {
+                "smiles": "Cc1ccccc1",
+                "name_ko": "톨루엔"
+              },
+              {
+                "smiles": "[Pd]",
+                "name_ko": "팔라듐"
+              },
+              {
+                "smiles": "CC(C)(C)O[Na]",
+                "name_ko": "소듐 tert-뷰톡사이드"
+              },
+              {
+                "smiles": "c1ccc(P(c2ccccc2)c2ccc3ccccc3c2c2c(P(c3ccccc3)c3ccccc3)ccc3ccccc32)cc1",
+                "name_ko": "2,2'-비스(다이페닐포스피노)-1,1'-바이나프틸(BINAP)"
+              }
+            ],
+            "temperature_K": 320.49,
+            "temperature_C": 47.34,
+            "score": 0.03766,
+            "review_flags": []
+          }
+        ],
+        "parrot": [
+          {
+            "rank": 1,
+            "slots": {
+              "solvent1": {
+                "smiles": "O",
+                "name_ko": "물"
+              }
+            },
+            "score": -2.2461
+          },
+          {
+            "rank": 2,
+            "slots": {
+              "solvent1": {
+                "smiles": "c1ccncc1",
+                "name_ko": "피리딘"
+              }
+            },
+            "score": -2.928
+          },
+          {
+            "rank": 3,
+            "slots": {
+              "solvent1": {
+                "smiles": "Cc1ccccc1",
+                "name_ko": "톨루엔"
+              },
+              "reagent1": {
+                "smiles": "c1ccc(P(c2ccccc2)c2ccc3ccccc3c2-c2c(P(c3ccccc3)c3ccccc3)ccc3ccccc23)cc1",
+                "name_ko": "2,2'-비스(다이페닐포스피노)-1,1'-바이나프틸(BINAP)"
+              },
+              "reagent2": {
+                "smiles": "O=C([O-])[O-].[Cs+].[Cs+]",
+                "name_ko": "탄산 세슘"
+              }
+            },
+            "score": -3.0377
+          }
+        ],
+        "top1_common_components": []
+      }
+    }
+  },
+  "yields": {
+    "per_step": {
+      "U2": {
+        "forward_step": 1,
+        "yieldbert_raw_percent": 70.24,
+        "yieldbert_status": "success",
+        "yieldbert_reaction_type_in_domain": false,
+        "yieldbert_input_schema_match": false,
+        "yieldbert_max_similarity": 0.13559322033898305,
+        "yieldbert_reason": "형식적 결합 변화가 C–N 커플링이 아니다. 체크포인트의 학습 반응 유형과 다르다. 학습 데이터의 아민은 4-메틸아닐린 하나뿐인데 이 단계의 아민 성분이 다르다. 학습 입력에 반드시 들어가는 팔라듐 촉매·리간드·염기·첨가제가 입력에 없다.",
+        "drfp_raw_percent": 39.42,
+        "drfp_status": "success",
+        "drfp_tree_std_pp": 29.81,
+        "drfp_max_similarity": 0.08695652335882187,
+        "drfp_reason": "AZ 모델은 반응물·용매·염기를 모두 담은 반응 SMILES로 학습했다. 이 단계의 입력은 전구체와 생성물뿐이라 학습 입력 구성과 다르다. 따라서 숫자는 분포 밖 진단값이며 수율 추정값이 아니다. 학습 데이터와의 최대 Tanimoto 유사도는 0.0870다.",
+        "applicable": {
+          "yieldbert": false,
+          "drfp": false
+        },
+        "reported_yield_percent": null,
+        "reported_by_model": null
+      },
+      "U1": {
+        "forward_step": 2,
+        "yieldbert_raw_percent": 65.5,
+        "yieldbert_status": "success",
+        "yieldbert_reaction_type_in_domain": true,
+        "yieldbert_input_schema_match": false,
+        "yieldbert_max_similarity": 0.10852713178294573,
+        "yieldbert_reason": "형식적 결합 변화는 아릴 할로젠화물의 C–할로젠 절단과 C–N 생성으로, 체크포인트가 학습한 Buchwald–Hartwig 커플링과 같은 결합 변화다. 학습 데이터의 아민은 4-메틸아닐린 하나뿐인데 이 단계의 아민 성분이 다르다. 학습 입력에 반드시 들어가는 팔라듐 촉매·리간드·염기·첨가제가 입력에 없다.",
+        "drfp_raw_percent": 28.4,
+        "drfp_status": "success",
+        "drfp_tree_std_pp": 28.77,
+        "drfp_max_similarity": 0.1702127605676651,
+        "drfp_reason": "AZ 모델은 반응물·용매·염기를 모두 담은 반응 SMILES로 학습했다. 이 단계의 입력은 전구체와 생성물뿐이라 학습 입력 구성과 다르다. 따라서 숫자는 분포 밖 진단값이며 수율 추정값이 아니다. 학습 데이터와의 최대 Tanimoto 유사도는 0.1702다.",
+        "applicable": {
+          "yieldbert": false,
+          "drfp": false
+        },
+        "reported_yield_percent": null,
+        "reported_by_model": null
+      }
+    },
+    "checks": {
+      "yieldbert": {
+        "status": "success",
+        "model": "Yield-BERT (rxn_yields) Buchwald-Hartwig FullCV_01 checkpoint-1730-epoch-10",
+        "checkpoint": "trained_models/buchwald_hartwig/FullCV_01_split_2768/checkpoint-1730-epoch-10",
+        "training_reaction_class": "Buchwald-Hartwig coupling",
+        "training_input_schema": "아릴 할로젠화물 . 4-메틸아닐린 . 팔라듐 촉매 . 리간드 . 염기 . 첨가제 >> 생성물",
+        "held_out_samples": 1188,
+        "held_out_mae_pp": 4.25,
+        "held_out_rmse_pp": 6.28,
+        "held_out_r2": 0.9481,
+        "train_samples": 2767,
+        "in_domain_controls": [
+          {
+            "label": "A",
+            "true_percent": 38.07,
+            "predicted_percent": 46.22,
+            "abs_error_pp": 8.15
+          },
+          {
+            "label": "B",
+            "true_percent": 14.82,
+            "predicted_percent": 11.78,
+            "abs_error_pp": 3.03
+          },
+          {
+            "label": "C",
+            "true_percent": 12.16,
+            "predicted_percent": 9.04,
+            "abs_error_pp": 3.12
+          }
+        ],
+        "rank_flips": [],
+        "applicable_route_step_count": 0
+      },
+      "drfp_random_forest": {
+        "status": "success",
+        "dataset": "reymond-group/drfp 에 포함된 AstraZeneca ELN 수율 데이터",
+        "train_plus_validation_samples": 577,
+        "test_samples": 225,
+        "fingerprint_bits": 2048,
+        "random_forest_trees": 1000,
+        "mae_pp": 20.8,
+        "rmse_pp": 25.64,
+        "r2": 0.2315,
+        "mean_baseline_mae_pp": 26.36,
+        "training_input_schema": "reactant_smiles . solvent_smiles . base_smiles >> product_smiles",
+        "dataset_audit": {
+          "source_rows": 750,
+          "unique_reaction_smiles": 551,
+          "duplicate_rows": 199,
+          "reaction_smiles_overlap_train_test": 58,
+          "test_rows_whose_reaction_appears_in_train": 74,
+          "repeated_reaction_mean_std_pp": 11.54,
+          "repeated_reaction_max_range_pp": 84.63
+        }
+      }
+    },
+    "reported_yield_available": false,
+    "ranking_permitted": false,
+    "total_route_yield_computed": false,
+    "total_route_yield_note": "단계별 수율이 검증되지 않아 전체 경로 수율을 계산하지 않았다."
+  },
+  "models": {
+    "generated_at": "2026-12-14T16:37:32+00:00",
+    "device": "cpu",
+    "status_vocabulary": {
+      "execution": [
+        "success",
+        "partial",
+        "failed",
+        "not_run"
+      ],
+      "applicability": [
+        "applicable",
+        "uncertain",
+        "not_applicable",
+        "not_evaluated"
+      ]
+    },
+    "aizynthfinder": {
+      "role": "합성 경로",
+      "repository": "https://github.com/MolecularAI/aizynthfinder",
+      "version": "4.4.1",
+      "rdkit": "2023.9.6",
+      "onnxruntime": "1.19.2",
+      "python": "3.11.18",
+      "checkpoint": [
+        "uspto_model.onnx",
+        "uspto_templates.csv.gz",
+        "zinc_stock.hdf5"
+      ],
+      "checkpoint_source": "aizynthfinder download_public_data (Zenodo 7797465 / 7341155, figshare 23086469)",
+      "checkpoint_sha256": {
+        "uspto_model.onnx": "bd0a3cb74cd7068de474c8fb789a00a66bc42c75636d66510ccac585ebe928f8",
+        "uspto_templates.csv.gz": "a4f1945e90cfa195538320833d68aed38f14e2fcc2f8afb5d958bc920edcafbe",
+        "zinc_stock.hdf5": "99d39a6f807c3e815487500bafc2b4a9dc66a31af189e3b1776874fb0d4a188d"
+      },
+      "training_data": "USPTO 반응 템플릿",
+      "command": "skill/synthesis-report/scripts/run_aizynthfinder.py --smiles CC1=CC(=C(C=C1)SC2=CC=CC=C2N3CCNCC3)C --name vortioxetine --out results/vortioxetine --plain-iterations 180 --plain-time-limit 60 --iterations 500 --time-limit 300 --max-transforms 5 --max-routes 50 --seed 42",
+      "run_id": "aizynth-20261214T154353Z",
+      "seed": 42,
+      "execution_status": "success",
+      "applicability_status": "applicable",
+      "executed": true
+    },
+    "synthex": {
+      "role": "합성 경로",
+      "repository": "https://github.com/schwallergroup/synthex/tree/submission",
+      "commit": "e4ff392ef0e9bdd58799922444901d6e76e5e6fd",
+      "branch": "submission",
+      "requires_external_llm": true,
+      "external_llm": "Google Gemini (google-genai)",
+      "installation_check": "success",
+      "installation_check_meaning": "설치와 파이프라인 동작만 확인한다. 응답은 저장소가 들고 있는 모의 응답이라 어떤 목표 물질의 예측도 아니다.",
+      "run_id": "synthex-20261214T161629Z",
+      "execution_status": "not_run",
+      "applicability_status": "not_evaluated",
+      "executed": false,
+      "not_run_reason": "SynthEx 의 전략·경로 생성 단계는 Google Gemini API 를 부른다. 환경에 GEMINI_API_KEY 또는 GOOGLE_API_KEY 가 없어 새 목표 물질의 경로를 만들 수 없다. 저장소의 오프라인 데모 응답은 모의 응답이므로 목표 물질의 예측으로 쓰지 않는다."
+    },
+    "askcos_context_recommender": {
+      "role": "합성 조건",
+      "repository": "https://gitlab.com/mlpds_mit/askcosv2/context_recommender",
+      "commit": "d3422bf7681d6dd62abec214ac2ddbb319d6031f",
+      "model": "v2 FP",
+      "endpoint": "http://localhost:9901/api/v2/condition/FP",
+      "request_fields": [
+        "smiles",
+        "reagents",
+        "n_conditions"
+      ],
+      "temperature_unit": "kelvin",
+      "official_test_status": "ok",
+      "run_id": "askcos-20261214T155829Z",
+      "execution_status": "success",
+      "applicability_status": "applicable",
+      "executed": true
+    },
+    "parrot": {
+      "role": "합성 조건",
+      "repository": "https://github.com/wangxr0526/Parrot",
+      "commit": "0fb2325567e21011589641544e32427c8244e2a9",
+      "checkpoint": "outputs/Parrot_train_in_USPTO_Condition_enhance",
+      "config": "configs/config_inference_use_uspto.yaml",
+      "predicts_temperature": false,
+      "run_id": "parrot-20261214T161940Z",
+      "command": "C:\\Users\\KKY\\AppData\\Local/micromamba/envs/parrot39/python.exe C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy\\skill\\synthesis-report\\scripts\\parrot_windows_adapter.py --config_path configs/config_inference_use_uspto.yaml --input_path test_files/_run_parrot-20261214T161940Z/input.txt --output_path test_files/_run_parrot-20261214T161940Z/output.csv --num_workers 1 --inference_batch_size 1 --gpu -1 --repo C:\\Users\\KKY\\AppData\\Local\\organic_synthesis_kgy\\repos\\Parrot",
+      "windows_adaptation": "inference.py 는 저장소를 작업 폴더로 두고 상대 경로를 쓰도록 만들어져 있다. 입출력을 저장소 안 ASCII 경로에 두고 끝난 뒤 결과 폴더로 복사한다. 예방 조치이며 모델 동작과는 무관하다.",
+      "execution_status": "success",
+      "applicability_status": "applicable",
+      "executed": true
+    },
+    "yield_bert": {
+      "role": "산출율",
+      "repository": "https://github.com/rxn4chemistry/rxn_yields",
+      "commit": "d9e6b87ce1b881978490d68bfc00021e3b48127a",
+      "checkpoint": "trained_models/buchwald_hartwig/FullCV_01_split_2768/checkpoint-1730-epoch-10",
+      "checkpoint_sha256": {
+        "config.json": "2e6349a3db30283ec707fbc2b1f6359c04a35530cff2fea38f3b56d48648b777",
+        "pytorch_model.bin": "3e03bdaaff4b50c38bcdba966447562ebc6db71e747391afaeaa1f58320b4210",
+        "vocab.txt": "99e9ad4949844c56205ed51dc62edaecb69787d63c6c74d607116c93eb2a5738"
+      },
+      "training_data": "data/Buchwald-Hartwig/Dreher_and_Doyle_input_data.xlsx",
+      "training_data_sha256": "d7f318abfbb42eaadca482b1e9aa54540eeed60e0089b6a0eb4e75366c31ee2e",
+      "training_reaction_class": "Buchwald-Hartwig coupling",
+      "training_input_schema": "아릴 할로젠화물 . 4-메틸아닐린 . 팔라듐 촉매 . 리간드 . 염기 . 첨가제 >> 생성물",
+      "held_out_evaluation": {
+        "sheet": "FullCV_01",
+        "split_index": 2768,
+        "train_samples": 2767,
+        "heldout_samples": 1188,
+        "train_mean_percent": 32.70961316731369,
+        "train_std_percent": 27.162499161167496,
+        "mae_percentage_points": 4.251022137034291,
+        "rmse_percentage_points": 6.280794938726231,
+        "r2": 0.9480965130605192,
+        "overlap_with_training": 0,
+        "overlap_check": "학습은 iloc[:2767], 평가는 iloc[2767:] 로 행이 겹치지 않는다"
+      },
+      "run_id": "yieldbert-20261214T154812Z",
+      "seed": 42,
+      "versions": {
+        "python": "3.11.18",
+        "platform": "Windows-10-10.0.26300-SP0",
+        "torch": "2.5.1+cpu",
+        "transformers": "4.46.3",
+        "rdkit": "2026.09.3"
+      },
+      "execution_status": "success",
+      "applicability_status": "not_applicable",
+      "applicable_route_step_count": 0,
+      "executed": true
+    },
+    "drfp": {
+      "role": "산출율",
+      "repository": "https://github.com/reymond-group/drfp",
+      "commit": "f3b713446a3c869d56d1f40ae4884e5ade796c83",
+      "note": "DRFP 는 반응 지문 생성 도구이며 수율은 함께 학습시킨 랜덤 포레스트가 낸다.",
+      "dataset": "reymond-group/drfp 에 포함된 AstraZeneca ELN 수율 데이터",
+      "dataset_sha256": "478a89e504dabe78cc4bc862a1efddb38b47d9bc51fb2f0b5ad342ba02552e50",
+      "encoding": {
+        "n_folded_length": 2048,
+        "radius": 3,
+        "rings": true,
+        "include_hydrogens": true
+      },
+      "regressor": {
+        "trees": 1000,
+        "random_state": 42
+      },
+      "training_input_schema": "reactant_smiles . solvent_smiles . base_smiles >> product_smiles",
+      "held_out_control": {
+        "samples": 225,
+        "mae_percentage_points": 20.804731441654567,
+        "rmse_percentage_points": 25.63743640745975,
+        "r2": 0.23152238299185635
+      },
+      "run_id": "drfp-20261214T155037Z",
+      "versions": {
+        "python": "3.11.18",
+        "platform": "Windows-10-10.0.26300-SP0",
+        "drfp": "0.3.7",
+        "scikit_learn": "1.9.1",
+        "numpy": "2.4.6"
+      },
+      "execution_status": "success",
+      "applicability_status": "not_applicable",
+      "applicable_route_step_count": 0,
+      "executed": true
+    }
+  },
+  "names_missing": [],
+  "names_file_present": true,
+  "korean_name_missing": [],
+  "reaction_classes_missing": []
+}

@@ -1,0 +1,264 @@
+{
+ "required_checks": {
+  "program_executed": {
+   "passed": true,
+   "description": "EPI Suite 모듈이 실제로 실행됐다"
+  },
+  "structure_input_correct": {
+   "passed": true,
+   "description": "입력한 SMILES 가 출력에 그대로 echo 됐다"
+  },
+  "mpbpwin_ran": {
+   "passed": true,
+   "description": "MPBPWIN 모듈이 결과를 냈다"
+  },
+  "boiling_point_present": {
+   "passed": true,
+   "description": "끓는점 예측값이 출력에 있다"
+  },
+  "melting_point_present": {
+   "passed": true,
+   "description": "녹는점 예측값이 출력에 있다"
+  },
+  "output_file_saved": {
+   "passed": true,
+   "description": "결과 파일이 저장됐다"
+  },
+  "output_parsed": {
+   "passed": true,
+   "description": "저장된 출력이 실제로 파싱됐다"
+  },
+  "experimental_separated": {
+   "passed": true,
+   "description": "실험값과 예측값이 서로 다른 필드에 들어갔다"
+  },
+  "units_recorded": {
+   "passed": true,
+   "description": "값마다 단위와 조건이 기록됐다"
+  },
+  "coverage_complete": {
+   "passed": true,
+   "description": "입력한 분자가 빠짐없이 결과에 나타났다"
+  }
+ },
+ "passed": 10,
+ "total": 10,
+ "all_passed": true,
+ "pass_criterion": "프로그램 설치나 창이 떴다는 사실만으로는 통과가 아니다. 위 필수 항목 전부가 실제 출력에서 확인되어야 통과로 본다.",
+ "modules": {
+  "MPBPWIN": {
+   "status": "success",
+   "window_title": "Mpbpwin v1.44"
+  },
+  "KOWWIN": {
+   "status": "success",
+   "window_title": "KOWWIN v1.69"
+  },
+  "WSKOWWIN": {
+   "status": "success",
+   "window_title": "Wskowwin v1.43"
+  }
+ },
+ "reference_molecules": [
+  {
+   "molecule": "M01",
+   "smiles": "CC(=O)O",
+   "formula": "C2 H4 O2",
+   "molecular_weight": 60.05,
+   "experimental_database_match": true,
+   "experimental": {
+    "name": "ACETIC ACID",
+    "cas_number": "000064-19-7",
+    "boiling_point_c": 117.9,
+    "melting_point_c": 16.635,
+    "log_kow": -0.17
+   },
+   "estimated": {
+    "boiling_point_c": 122.3,
+    "boiling_point_method": "Adapted Stein and Brown Method",
+    "melting_point_c": -21.26,
+    "melting_point_method": "Mean Value",
+    "log_kow": 0.0868
+   },
+   "difference": {
+    "boiling_point_c": 4.4,
+    "melting_point_c": -37.9,
+    "log_kow": 0.257,
+    "note": "예측값 - 실험값. EPI Suite 내장 실험값과의 차이이며 모델의 일반적 정확도를 뜻하지 않는다."
+   }
+  },
+  {
+   "molecule": "M02",
+   "smiles": "Nc1ccc(O)cc1",
+   "formula": "C6 H7 N1 O1",
+   "molecular_weight": 109.13,
+   "experimental_database_match": true,
+   "experimental": {
+    "name": "PHENOL, 4-AMINO-",
+    "cas_number": "000123-30-8",
+    "boiling_point_c": 284.0,
+    "melting_point_c": 187.5,
+    "log_kow": 0.04
+   },
+   "estimated": {
+    "boiling_point_c": 241.84,
+    "boiling_point_method": "Adapted Stein and Brown Method",
+    "melting_point_c": 53.57,
+    "melting_point_method": "Weighted Value",
+    "log_kow": 0.2448
+   },
+   "difference": {
+    "boiling_point_c": -42.16,
+    "melting_point_c": -133.93,
+    "log_kow": 0.205,
+    "note": "예측값 - 실험값. EPI Suite 내장 실험값과의 차이이며 모델의 일반적 정확도를 뜻하지 않는다."
+   }
+  },
+  {
+   "molecule": "M03",
+   "smiles": "CC(=O)Nc1ccc(O)cc1",
+   "formula": "C8 H9 N1 O2",
+   "molecular_weight": 151.17,
+   "experimental_database_match": true,
+   "experimental": {
+    "name": "ACETAMIDE, N-(4-HYDROXYPHENYL)",
+    "cas_number": "000103-90-2",
+    "boiling_point_c": null,
+    "melting_point_c": 170.0,
+    "log_kow": 0.46
+   },
+   "estimated": {
+    "boiling_point_c": 340.65,
+    "boiling_point_method": "Adapted Stein and Brown Method",
+    "melting_point_c": 119.92,
+    "melting_point_method": "Weighted Value",
+    "log_kow": 0.2685
+   },
+   "difference": {
+    "boiling_point_c": null,
+    "melting_point_c": -50.08,
+    "log_kow": -0.192,
+    "note": "예측값 - 실험값. EPI Suite 내장 실험값과의 차이이며 모델의 일반적 정확도를 뜻하지 않는다."
+   }
+  },
+  {
+   "molecule": "M04",
+   "smiles": "COc1ccc(NC(=O)(C))cc1",
+   "formula": "C9 H11 N1 O2",
+   "molecular_weight": 165.19,
+   "experimental_database_match": true,
+   "experimental": {
+    "name": "P-METHOXYACETANILIDE",
+    "cas_number": "000051-66-1",
+    "boiling_point_c": 335.0,
+    "melting_point_c": 131.0,
+    "log_kow": 1.03
+   },
+   "estimated": {
+    "boiling_point_c": 328.74,
+    "boiling_point_method": "Adapted Stein and Brown Method",
+    "melting_point_c": 106.95,
+    "melting_point_method": "Weighted Value",
+    "log_kow": 1.1806
+   },
+   "difference": {
+    "boiling_point_c": -6.26,
+    "melting_point_c": -24.05,
+    "log_kow": 0.151,
+    "note": "예측값 - 실험값. EPI Suite 내장 실험값과의 차이이며 모델의 일반적 정확도를 뜻하지 않는다."
+   }
+  },
+  {
+   "molecule": "M05",
+   "smiles": "CC(=O)OC(=O)(C)",
+   "formula": "C4 H6 O3",
+   "molecular_weight": 102.09,
+   "experimental_database_match": true,
+   "experimental": {
+    "name": "ACETIC ANHYDRIDE",
+    "cas_number": "000108-24-7",
+    "boiling_point_c": 139.5,
+    "melting_point_c": -73.0,
+    "log_kow": null
+   },
+   "estimated": {
+    "boiling_point_c": 52.62,
+    "boiling_point_method": "Adapted Stein and Brown Method",
+    "melting_point_c": -95.1,
+    "melting_point_method": "Mean Value",
+    "log_kow": -0.5774
+   },
+   "difference": {
+    "boiling_point_c": -86.88,
+    "melting_point_c": -22.1,
+    "log_kow": null,
+    "note": "예측값 - 실험값. EPI Suite 내장 실험값과의 차이이며 모델의 일반적 정확도를 뜻하지 않는다."
+   }
+  },
+  {
+   "molecule": "M06",
+   "smiles": "Nc1ccc(O)cc1Br",
+   "formula": "C6 H6 Br1 N1 O1",
+   "molecular_weight": 188.02,
+   "experimental_database_match": false,
+   "experimental": {
+    "name": null,
+    "cas_number": null,
+    "boiling_point_c": null,
+    "melting_point_c": null,
+    "log_kow": null
+   },
+   "estimated": {
+    "boiling_point_c": 286.06,
+    "boiling_point_method": "Adapted Stein and Brown Method",
+    "melting_point_c": 84.51,
+    "melting_point_method": "Weighted Value",
+    "log_kow": 1.1348
+   },
+   "difference": {
+    "boiling_point_c": null,
+    "melting_point_c": null,
+    "log_kow": null,
+    "note": "예측값 - 실험값. EPI Suite 내장 실험값과의 차이이며 모델의 일반적 정확도를 뜻하지 않는다."
+   }
+  },
+  {
+   "molecule": "M07",
+   "smiles": "CC(=O)Nc1ccc(O)cc1Br",
+   "formula": "C8 H8 Br1 N1 O2",
+   "molecular_weight": 230.06,
+   "experimental_database_match": false,
+   "experimental": {
+    "name": null,
+    "cas_number": null,
+    "boiling_point_c": null,
+    "melting_point_c": null,
+    "log_kow": null
+   },
+   "estimated": {
+    "boiling_point_c": 371.48,
+    "boiling_point_method": "Adapted Stein and Brown Method",
+    "melting_point_c": 148.78,
+    "melting_point_method": "Weighted Value",
+    "log_kow": 0.5951
+   },
+   "difference": {
+    "boiling_point_c": null,
+    "melting_point_c": null,
+    "log_kow": null,
+    "note": "예측값 - 실험값. EPI Suite 내장 실험값과의 차이이며 모델의 일반적 정확도를 뜻하지 않는다."
+   }
+  }
+ ],
+ "smiles_rewritten_by_episuite": {
+  "M04": {
+   "input": "COc1ccc(NC(C)=O)cc1",
+   "episuite_echo": "COc1ccc(NC(=O)(C))cc1"
+  },
+  "M05": {
+   "input": "CC(=O)OC(C)=O",
+   "episuite_echo": "CC(=O)OC(=O)(C)"
+  }
+ },
+ "smiles_rewrite_note": "EPI Suite 가 SMILES 를 제 표기로 다시 썼다. 구조가 같은지 확인했고 같았다. 분자를 바꾼 것이 아니다."
+}

@@ -1,0 +1,126 @@
+
+Experimental Database Structure Match:
+  Name     :  BENZENE
+  CAS Num  :  000071-43-2
+  Exp MP (deg C):  5.5 
+  Exp BP (deg C):  80.0 
+  Exp VP (mm Hg):  9.48E+01 
+         (Pa   ):  1.26E+004
+  Exp VP (deg C):  25 
+  Exp VP ref    :  DAUBERT,TE & DANNER,RP (1989) 
+ 
+SMILES : c1ccccc1
+CHEM   : benzene
+MOL FOR: C6 H6 
+MOL WT : 78.11
+------------------------ SUMMARY MPBPWIN v1.44 --------------------
+
+
+Boiling Point:  102.24 deg C (Adapted Stein and Brown Method)
+
+Melting Point: -101.88 deg C (Adapted Joback Method)
+Melting Point:  -53.97 deg C (Gold and Ogle Method)
+Mean Melt Pt :  -77.92 deg C (Joback; Gold,Ogle Methods)
+  Selected MP:  -77.92 deg C (Mean Value)
+
+Vapor Pressure Estimations (25 deg C):
+  (Using BP: 80.00 deg C (exp database))
+  (MP not used for liquids)
+    VP:  90 mm Hg (Antoine Method)
+      :  1.2E+004 Pa  (Antoine Method)
+    VP:  84.4 mm Hg (Modified Grain Method)
+      :  1.13E+004 Pa  (Modified Grain Method)
+    VP:  101 mm Hg (Mackay Method)
+      :  1.35E+004 Pa  (Mackay Method)
+  Selected VP:  87.2 mm Hg (Mean of Antoine & Grain methods)
+             :  1.16E+004 Pa  (Mean of Antoine & Grain methods)
+
+
+
+-------+-----+--------------------+----------+---------
+ TYPE  | NUM |  BOIL DESCRIPTION  |  COEFF   |  VALUE  
+-------+-----+--------------------+----------+---------
+ Group |  6  |  CH (aromatic)     |   28.53  |  171.18
+   *   |     |  Equation Constant |          |  198.18
+=============+====================+==========+=========
+RESULT-uncorr|  BOILING POINT in deg Kelvin  |  369.36
+RESULT- corr |  BOILING POINT in deg Kelvin  |  375.40
+             |  BOILING POINT in deg C       |  102.24
+-------------------------------------------------------
+
+-------+-----+--------------------+----------+---------
+ TYPE  | NUM |  MELT DESCRIPTION  |  COEFF   |  VALUE  
+-------+-----+--------------------+----------+---------
+ Group |  6  |  CH (aromatic)     |    8.13  |   48.78
+   *   |     |  Equation Constant |          |  122.50
+=============+====================+==========+=========
+   RESULT    |  MELTING POINT in deg Kelvin  |  171.28
+             |  MELTING POINT in deg C       | -101.88
+-------------------------------------------------------
+
+
+
+Experimental Database Structure Match:
+  Name     :  TOLUENE
+  CAS Num  :  000108-88-3
+  Exp MP (deg C):  -94.9 
+  Exp BP (deg C):  110.6 
+  Exp VP (mm Hg):  2.84E+01 
+         (Pa   ):  3.79E+003
+  Exp VP (deg C):  25 
+  Exp VP ref    :  DAUBERT,TE & DANNER,RP (1985) 
+ 
+SMILES : Cc1ccccc1
+CHEM   : toluene
+MOL FOR: C7 H8 
+MOL WT : 92.14
+------------------------ SUMMARY MPBPWIN v1.44 --------------------
+
+
+Boiling Point:  125.72 deg C (Adapted Stein and Brown Method)
+
+Melting Point:  -78.09 deg C (Adapted Joback Method)
+Melting Point:  -40.26 deg C (Gold and Ogle Method)
+Mean Melt Pt :  -59.17 deg C (Joback; Gold,Ogle Methods)
+  Selected MP:  -59.17 deg C (Mean Value)
+
+Vapor Pressure Estimations (25 deg C):
+  (Using BP: 110.60 deg C (exp database))
+  (MP not used for liquids)
+    VP:  25.1 mm Hg (Antoine Method)
+      :  3.34E+003 Pa  (Antoine Method)
+    VP:  22.3 mm Hg (Modified Grain Method)
+      :  2.97E+003 Pa  (Modified Grain Method)
+    VP:  29.2 mm Hg (Mackay Method)
+      :  3.89E+003 Pa  (Mackay Method)
+  Selected VP:  23.7 mm Hg (Mean of Antoine & Grain methods)
+             :  3.16E+003 Pa  (Mean of Antoine & Grain methods)
+
+
+
+-------+-----+--------------------+----------+---------
+ TYPE  | NUM |  BOIL DESCRIPTION  |  COEFF   |  VALUE  
+-------+-----+--------------------+----------+---------
+ Group |  1  |  -CH3              |   21.98  |   21.98
+ Group |  5  |  CH (aromatic)     |   28.53  |  142.65
+ Group |  1  |  -C (aromatic)     |   30.76  |   30.76
+   *   |     |  Equation Constant |          |  198.18
+=============+====================+==========+=========
+RESULT-uncorr|  BOILING POINT in deg Kelvin  |  393.57
+RESULT- corr |  BOILING POINT in deg Kelvin  |  398.88
+             |  BOILING POINT in deg C       |  125.72
+-------------------------------------------------------
+
+-------+-----+--------------------+----------+---------
+ TYPE  | NUM |  MELT DESCRIPTION  |  COEFF   |  VALUE  
+-------+-----+--------------------+----------+---------
+ Group |  1  |  -CH3              |   -5.10  |   -5.10
+ Group |  5  |  CH (aromatic)     |    8.13  |   40.65
+ Group |  1  |  -C (aromatic)     |   37.02  |   37.02
+   *   |     |  Equation Constant |          |  122.50
+=============+====================+==========+=========
+   RESULT    |  MELTING POINT in deg Kelvin  |  195.07
+             |  MELTING POINT in deg C       |  -78.09
+-------------------------------------------------------
+
+

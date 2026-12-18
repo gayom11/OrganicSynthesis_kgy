@@ -1,0 +1,10 @@
+$ <PYTHON_ENV:core>\python.exe <PROJECT_ROOT>\skill\synthesis-report\scripts\run_ds_analysis.py --ds-root C:/Program Files/BIOVIA/Discovery Studio 2025 --qc-dir results\reproducibility_validation\acetaminophen\quantum_chemistry --work-dir <ORGSYN_DATA>\ds_work --out-dir results\reproducibility_validation\acetaminophen\structure_visualization --script <PROJECT_ROOT>\skill\synthesis-report\scripts\ds_analysis.pl
+
+--- stdout ---
+대상 분자 3종: M01, M02, M03
+Discovery Studio 스크립트 실행 중...
+결과 파일이 없다. 값을 만들어 내지 않는다.
+Can't open perl script "<PROJECT_ROOT>\skill\synthesis-report\scripts\ds_analysis.pl": No such file or directory
+
+
+--- stderr ---

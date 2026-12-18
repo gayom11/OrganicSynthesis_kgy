@@ -1,0 +1,27 @@
+# 단계별로 쓰는 Python 환경. 모델들이 요구하는 판이 충돌해 한 환경에 모을 수 없다.
+# 값을 비워 두면 run_pipeline.py 가 MAMBA_ROOT_PREFIX 아래에서 환경 이름으로 찾는다.
+pythons:
+  core: ""
+  drfp: ""
+  aizynth: ""
+  yieldbert: ""
+  parrot39: ""
+
+# 기본 한도. 늘리면 더 많은 경로를 보지만 결과가 크게 달라지지는 않았다.
+aizynthfinder:
+  plain_iterations: 180
+  plain_time_limit_s: 60
+  main_iterations: 500
+  main_time_limit_s: 300
+  min_steps: 2
+  seed: 42
+
+conditions:
+  n_conditions: 3
+  parrot_beam_size: 15
+
+report:
+  # 비워 둔다. 물질마다 <출력 폴더>/figures 에 그린다. 예전에는 여기에
+  # report/figures 가 적혀 있었는데, 그러면 물질이 바뀔 때 앞 물질의
+  # 그림을 덮어쓰고 제출용 report/ 폴더를 건드린다.
+  figures_dir: ""

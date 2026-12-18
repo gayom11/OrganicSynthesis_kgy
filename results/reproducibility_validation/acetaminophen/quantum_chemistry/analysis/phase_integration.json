@@ -1,0 +1,297 @@
+{
+ "generated_at": "2026-12-17T12:24:45Z",
+ "principle": "기존 Phase 2~6 판정을 바꾸지 않는다. 양자화학 결과를 경로 순위 점수로 추가하지 않는다.",
+ "reactions": {
+  "X009": {
+   "AiZynthFinder 결과": {
+    "reaction_id": "X009",
+    "reaction_class": "C-N 결합 형성",
+    "reaction_smiles": "CC(=O)O.Nc1ccc(O)cc1>>CC(=O)Nc1ccc(O)cc1",
+    "policy_probability": 0.003100000089034438,
+    "policy_name": "uspto",
+    "template_library_occurrence": 5693,
+    "occurrence_route_count": 1,
+    "occurrence_step_count": 1,
+    "named_reaction_top": null,
+    "note": "policy probability 는 템플릿 선택 확률이며 실제 합성 성공 확률이 아니다."
+   },
+   "SynthEx 전략": {
+    "status": "not_matched",
+    "note": "SynthEx 전략이 이 반응으로 해석되지 않았다"
+   },
+   "SynthEx 구조화된 경로": {
+    "status": "not_generated",
+    "note": "SynthEx 경로 생성 단계에서 이 전략의 구조화된 경로가 만들어지지 않았다. Phase 6 기록 참조."
+   },
+   "문헌 근거": {
+    "status": "not_targeted",
+    "note": "Phase 5 문헌 검증 대상 반응에 포함되지 않았다. 문헌 근거가 없다는 뜻이 아니라 검증을 수행하지 않았다는 뜻이다."
+   },
+   "양자화학 계산 대상": [
+    {
+     "molecule_id": "M01",
+     "name": "acetic acid",
+     "role": "reactant"
+    },
+    {
+     "molecule_id": "M02",
+     "name": "4-aminophenol",
+     "role": "reactant"
+    },
+    {
+     "molecule_id": "M03",
+     "name": "N-(4-hydroxyphenyl)acetamide",
+     "role": "product"
+    }
+   ],
+   "주요 전자구조 특성": [
+    {
+     "molecule_id": "M01",
+     "name": "acetic acid",
+     "role": "reactant",
+     "heat_of_formation_kcal_mol": -102.19698,
+     "homo_ev": -11.305,
+     "lumo_ev": 0.876,
+     "homo_lumo_gap_ev": 12.181,
+     "dipole_total_debye": 1.992
+    },
+    {
+     "molecule_id": "M02",
+     "name": "4-aminophenol",
+     "role": "reactant",
+     "heat_of_formation_kcal_mol": -21.56616,
+     "homo_ev": -8.213,
+     "lumo_ev": 0.031,
+     "homo_lumo_gap_ev": 8.244,
+     "dipole_total_debye": 2.3
+    },
+    {
+     "molecule_id": "M03",
+     "name": "N-(4-hydroxyphenyl)acetamide",
+     "role": "product",
+     "heat_of_formation_kcal_mol": -71.06985,
+     "homo_ev": -8.54,
+     "lumo_ev": -0.062,
+     "homo_lumo_gap_ev": 8.478,
+     "dipole_total_debye": 2.827
+    }
+   ],
+   "반응 자리 요약": [
+    "C-N"
+   ],
+   "해석 한계": "양자화학 결과는 기존 경로 순위에 점수로 더해지지 않는다. Phase 2 MCDA 가중치, Phase 4 수율 모델 적용 가능성 판정, Phase 5 문헌 근거 등급은 그대로 유지된다."
+  },
+  "X003": {
+   "AiZynthFinder 결과": {
+    "reaction_id": "X003",
+    "reaction_class": "작용기 변환",
+    "reaction_smiles": "COc1ccc(NC(C)=O)cc1>>CC(=O)Nc1ccc(O)cc1",
+    "policy_probability": 0.08399999886751175,
+    "policy_name": "uspto",
+    "template_library_occurrence": 13100,
+    "occurrence_route_count": 1,
+    "occurrence_step_count": 1,
+    "named_reaction_top": null,
+    "note": "policy probability 는 템플릿 선택 확률이며 실제 합성 성공 확률이 아니다."
+   },
+   "SynthEx 전략": {
+    "status": "not_matched",
+    "note": "SynthEx 전략이 이 반응으로 해석되지 않았다"
+   },
+   "SynthEx 구조화된 경로": {
+    "status": "not_generated",
+    "note": "SynthEx 경로 생성 단계에서 이 전략의 구조화된 경로가 만들어지지 않았다. Phase 6 기록 참조."
+   },
+   "문헌 근거": {
+    "status": "not_targeted",
+    "note": "Phase 5 문헌 검증 대상 반응에 포함되지 않았다. 문헌 근거가 없다는 뜻이 아니라 검증을 수행하지 않았다는 뜻이다."
+   },
+   "양자화학 계산 대상": [
+    {
+     "molecule_id": "M03",
+     "name": "N-(4-hydroxyphenyl)acetamide",
+     "role": "product"
+    },
+    {
+     "molecule_id": "M04",
+     "name": "COc1ccc(NC(C)=O)cc1",
+     "role": "reactant"
+    }
+   ],
+   "주요 전자구조 특성": [
+    {
+     "molecule_id": "M03",
+     "name": "N-(4-hydroxyphenyl)acetamide",
+     "role": "product",
+     "heat_of_formation_kcal_mol": -71.06985,
+     "homo_ev": -8.54,
+     "lumo_ev": -0.062,
+     "homo_lumo_gap_ev": 8.478,
+     "dipole_total_debye": 2.827
+    },
+    {
+     "molecule_id": "M04",
+     "name": "COc1ccc(NC(C)=O)cc1",
+     "role": "reactant",
+     "heat_of_formation_kcal_mol": -65.7088,
+     "homo_ev": -8.369,
+     "lumo_ev": 0.092,
+     "homo_lumo_gap_ev": 8.461,
+     "dipole_total_debye": 4.676
+    }
+   ],
+   "반응 자리 요약": [],
+   "해석 한계": "양자화학 결과는 기존 경로 순위에 점수로 더해지지 않는다. Phase 2 MCDA 가중치, Phase 4 수율 모델 적용 가능성 판정, Phase 5 문헌 근거 등급은 그대로 유지된다."
+  },
+  "X020": {
+   "AiZynthFinder 결과": {
+    "reaction_id": "X020",
+    "reaction_class": "C-N 결합 형성",
+    "reaction_smiles": "CC(=O)OC(C)=O.Nc1ccc(O)cc1Br>>CC(=O)Nc1ccc(O)cc1Br",
+    "policy_probability": 0.30070000886917114,
+    "policy_name": "uspto",
+    "template_library_occurrence": 1706,
+    "occurrence_route_count": 1,
+    "occurrence_step_count": 1,
+    "named_reaction_top": null,
+    "note": "policy probability 는 템플릿 선택 확률이며 실제 합성 성공 확률이 아니다."
+   },
+   "SynthEx 전략": {
+    "status": "not_matched",
+    "note": "SynthEx 전략이 이 반응으로 해석되지 않았다"
+   },
+   "SynthEx 구조화된 경로": {
+    "status": "not_generated",
+    "note": "SynthEx 경로 생성 단계에서 이 전략의 구조화된 경로가 만들어지지 않았다. Phase 6 기록 참조."
+   },
+   "문헌 근거": {
+    "status": "not_targeted",
+    "note": "Phase 5 문헌 검증 대상 반응에 포함되지 않았다. 문헌 근거가 없다는 뜻이 아니라 검증을 수행하지 않았다는 뜻이다."
+   },
+   "양자화학 계산 대상": [
+    {
+     "molecule_id": "M05",
+     "name": "acetyl acetate",
+     "role": "reactant"
+    },
+    {
+     "molecule_id": "M06",
+     "name": "4-amino-3-bromophenol",
+     "role": "reactant"
+    },
+    {
+     "molecule_id": "M07",
+     "name": "N-(2-bromo-4-hydroxyphenyl)acetamide",
+     "role": "product/reactant"
+    }
+   ],
+   "주요 전자구조 특성": [
+    {
+     "molecule_id": "M05",
+     "name": "acetyl acetate",
+     "role": "reactant",
+     "heat_of_formation_kcal_mol": -139.90112,
+     "homo_ev": -10.732,
+     "lumo_ev": 0.534,
+     "homo_lumo_gap_ev": 11.266,
+     "dipole_total_debye": 4.853
+    },
+    {
+     "molecule_id": "M06",
+     "name": "4-amino-3-bromophenol",
+     "role": "reactant",
+     "heat_of_formation_kcal_mol": -17.56997,
+     "homo_ev": -8.385,
+     "lumo_ev": -0.35,
+     "homo_lumo_gap_ev": 8.035,
+     "dipole_total_debye": 3.27
+    },
+    {
+     "molecule_id": "M07",
+     "name": "N-(2-bromo-4-hydroxyphenyl)acetamide",
+     "role": "product/reactant",
+     "heat_of_formation_kcal_mol": -67.21774,
+     "homo_ev": -8.845,
+     "lumo_ev": -0.447,
+     "homo_lumo_gap_ev": 8.398,
+     "dipole_total_debye": 2.226
+    }
+   ],
+   "반응 자리 요약": [
+    "C-N"
+   ],
+   "해석 한계": "양자화학 결과는 기존 경로 순위에 점수로 더해지지 않는다. Phase 2 MCDA 가중치, Phase 4 수율 모델 적용 가능성 판정, Phase 5 문헌 근거 등급은 그대로 유지된다."
+  },
+  "X019": {
+   "AiZynthFinder 결과": {
+    "reaction_id": "X019",
+    "reaction_class": "작용기 변환",
+    "reaction_smiles": "CC(=O)Nc1ccc(O)cc1Br>>CC(=O)Nc1ccc(O)cc1",
+    "policy_probability": 0.0007999999797903001,
+    "policy_name": "uspto",
+    "template_library_occurrence": 433,
+    "occurrence_route_count": 5,
+    "occurrence_step_count": 5,
+    "named_reaction_top": null,
+    "note": "policy probability 는 템플릿 선택 확률이며 실제 합성 성공 확률이 아니다."
+   },
+   "SynthEx 전략": {
+    "status": "not_matched",
+    "note": "SynthEx 전략이 이 반응으로 해석되지 않았다"
+   },
+   "SynthEx 구조화된 경로": {
+    "status": "not_generated",
+    "note": "SynthEx 경로 생성 단계에서 이 전략의 구조화된 경로가 만들어지지 않았다. Phase 6 기록 참조."
+   },
+   "문헌 근거": {
+    "status": "not_targeted",
+    "note": "Phase 5 문헌 검증 대상 반응에 포함되지 않았다. 문헌 근거가 없다는 뜻이 아니라 검증을 수행하지 않았다는 뜻이다."
+   },
+   "양자화학 계산 대상": [
+    {
+     "molecule_id": "M03",
+     "name": "N-(4-hydroxyphenyl)acetamide",
+     "role": "product"
+    },
+    {
+     "molecule_id": "M07",
+     "name": "N-(2-bromo-4-hydroxyphenyl)acetamide",
+     "role": "product/reactant"
+    }
+   ],
+   "주요 전자구조 특성": [
+    {
+     "molecule_id": "M03",
+     "name": "N-(4-hydroxyphenyl)acetamide",
+     "role": "product",
+     "heat_of_formation_kcal_mol": -71.06985,
+     "homo_ev": -8.54,
+     "lumo_ev": -0.062,
+     "homo_lumo_gap_ev": 8.478,
+     "dipole_total_debye": 2.827
+    },
+    {
+     "molecule_id": "M07",
+     "name": "N-(2-bromo-4-hydroxyphenyl)acetamide",
+     "role": "product/reactant",
+     "heat_of_formation_kcal_mol": -67.21774,
+     "homo_ev": -8.845,
+     "lumo_ev": -0.447,
+     "homo_lumo_gap_ev": 8.398,
+     "dipole_total_debye": 2.226
+    }
+   ],
+   "반응 자리 요약": [],
+   "해석 한계": "양자화학 결과는 기존 경로 순위에 점수로 더해지지 않는다. Phase 2 MCDA 가중치, Phase 4 수율 모델 적용 가능성 판정, Phase 5 문헌 근거 등급은 그대로 유지된다."
+  }
+ },
+ "interpretation_limits": [
+  "HOMO/LUMO 에너지는 정성적인 전자 주개·받개 지표다. 실제 이온화 에너지, 전자 친화도, 광학 여기 에너지와 같지 않다.",
+  "HOMO-LUMO gap 은 활성화 에너지가 아니다. gap 이 작다고 반응이 빠르거나 수율이 높다는 뜻이 아니다.",
+  "단일 분자의 전자구조 계산은 촉매 반응 메커니즘을 증명하지 않는다. 전이상태와 활성화 장벽은 계산하지 않았다.",
+  "PM7 은 반경험적 방법이다. DFT 나 ab initio 수준의 정확도를 주장하지 않는다.",
+  "진동수 계산을 하지 않았으므로 최적화 구조가 local minimum 임이 완전히 검증된 것은 아니며, 전역 최저 에너지 구조라고 단정할 수 없다.",
+  "모든 계산은 기체상이다. 실제 반응 용매 효과는 반영되어 있지 않다.",
+  "부분 전하는 MOPAC 출력의 net atomic charge 정의를 따른다. 형식 전하와 다르고, 전하 정의에 따라 값이 달라진다."
+ ]
+}

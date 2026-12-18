@@ -1,0 +1,291 @@
+{
+  "generated_at": "2026-12-17T10:52:33Z",
+  "strict_validation": false,
+  "original_route_count": 50,
+  "excluded_by_validation_count": 0,
+  "exact_duplicate_count": 0,
+  "unique_route_count": 50,
+  "count_identity_holds": true,
+  "count_identity_expression": "50 (원본) = 50 (고유) + 0 (완전 중복) + 0 (검증 사유 제외)",
+  "duplicate_type_counts": {
+    "representative": 50
+  },
+  "level1_identical_serialization_count": 0,
+  "distinct_structural_signature_count": 50,
+  "distinct_signature_with_template_count": 50,
+  "level3_strategy_group_count": 16,
+  "level3_groups": [
+    {
+      "reaction_class_multiset": "C-N 결합 형성",
+      "forward_class_order": "C-N 결합 형성",
+      "route_count": 8,
+      "route_ids": [
+        "R001",
+        "R002",
+        "R004",
+        "R008",
+        "R009",
+        "R011",
+        "R012",
+        "R016"
+      ]
+    },
+    {
+      "reaction_class_multiset": "작용기 변환",
+      "forward_class_order": "작용기 변환",
+      "route_count": 8,
+      "route_ids": [
+        "R003",
+        "R005",
+        "R006",
+        "R007",
+        "R010",
+        "R013",
+        "R017",
+        "R018"
+      ]
+    },
+    {
+      "reaction_class_multiset": "C-N 결합 형성|작용기 변환",
+      "forward_class_order": "C-N 결합 형성|작용기 변환",
+      "route_count": 6,
+      "route_ids": [
+        "R019",
+        "R020",
+        "R021",
+        "R024",
+        "R025",
+        "R026"
+      ]
+    },
+    {
+      "reaction_class_multiset": "C-N 결합 형성|C-O 결합 형성|작용기 변환",
+      "forward_class_order": "C-O 결합 형성|C-N 결합 형성|작용기 변환",
+      "route_count": 4,
+      "route_ids": [
+        "R027",
+        "R028",
+        "R029",
+        "R030"
+      ]
+    },
+    {
+      "reaction_class_multiset": "C-N 결합 형성|C-O 결합 형성",
+      "forward_class_order": "C-O 결합 형성|C-N 결합 형성",
+      "route_count": 4,
+      "route_ids": [
+        "R045",
+        "R046",
+        "R047",
+        "R048"
+      ]
+    },
+    {
+      "reaction_class_multiset": "C-N 결합 형성|C-O 결합 형성|작용기 변환|작용기 변환",
+      "forward_class_order": "C-O 결합 형성|작용기 변환|C-N 결합 형성|작용기 변환",
+      "route_count": 3,
+      "route_ids": [
+        "R031",
+        "R032",
+        "R033"
+      ]
+    },
+    {
+      "reaction_class_multiset": "C-N 결합 형성|C-O 결합 형성|작용기 변환|작용기 변환|작용기 변환",
+      "forward_class_order": "C-O 결합 형성|C-N 결합 형성|작용기 변환|작용기 변환|작용기 변환",
+      "route_count": 3,
+      "route_ids": [
+        "R037",
+        "R038",
+        "R039"
+      ]
+    },
+    {
+      "reaction_class_multiset": "C-O 결합 형성",
+      "forward_class_order": "C-O 결합 형성",
+      "route_count": 2,
+      "route_ids": [
+        "R014",
+        "R015"
+      ]
+    },
+    {
+      "reaction_class_multiset": "C-O 결합 형성|작용기 변환|작용기 변환|작용기 변환",
+      "forward_class_order": "C-O 결합 형성|작용기 변환|작용기 변환|작용기 변환",
+      "route_count": 2,
+      "route_ids": [
+        "R034",
+        "R035"
+      ]
+    },
+    {
+      "reaction_class_multiset": "C-N 결합 형성|C-O 결합 형성|C-O 결합 형성|작용기 변환",
+      "forward_class_order": "C-O 결합 형성|작용기 변환|C-O 결합 형성|C-N 결합 형성",
+      "route_count": 2,
+      "route_ids": [
+        "R041",
+        "R042"
+      ]
+    },
+    {
+      "reaction_class_multiset": "C-N 결합 형성|C-O 결합 형성|C-O 결합 형성|작용기 변환|작용기 변환",
+      "forward_class_order": "작용기 변환|C-O 결합 형성|작용기 변환|C-O 결합 형성|C-N 결합 형성",
+      "route_count": 2,
+      "route_ids": [
+        "R043",
+        "R044"
+      ]
+    },
+    {
+      "reaction_class_multiset": "C-N 결합 형성|C-O 결합 형성|작용기 변환",
+      "forward_class_order": "작용기 변환|C-O 결합 형성|C-N 결합 형성",
+      "route_count": 2,
+      "route_ids": [
+        "R049",
+        "R050"
+      ]
+    },
+    {
+      "reaction_class_multiset": "작용기 변환|작용기 변환",
+      "forward_class_order": "작용기 변환|작용기 변환",
+      "route_count": 1,
+      "route_ids": [
+        "R022"
+      ]
+    },
+    {
+      "reaction_class_multiset": "C-O 결합 형성|작용기 변환",
+      "forward_class_order": "작용기 변환|C-O 결합 형성",
+      "route_count": 1,
+      "route_ids": [
+        "R023"
+      ]
+    },
+    {
+      "reaction_class_multiset": "C-N 결합 형성|C-O 결합 형성|작용기 변환|작용기 변환|작용기 변환",
+      "forward_class_order": "C-O 결합 형성|작용기 변환|C-N 결합 형성|작용기 변환|작용기 변환",
+      "route_count": 1,
+      "route_ids": [
+        "R036"
+      ]
+    },
+    {
+      "reaction_class_multiset": "C-N 결합 형성|C-O 결합 형성|C-O 결합 형성",
+      "forward_class_order": "C-O 결합 형성|C-O 결합 형성|C-N 결합 형성",
+      "route_count": 1,
+      "route_ids": [
+        "R040"
+      ]
+    }
+  ],
+  "shared_intermediate_count": 9,
+  "shared_intermediates": [
+    {
+      "intermediate_smiles": "CC(=O)OCc1c2ccccc2c(COC(C)=O)c2ccccc12",
+      "route_count": 11,
+      "route_ids": [
+        "R040",
+        "R041",
+        "R042",
+        "R043",
+        "R044",
+        "R045",
+        "R046",
+        "R047",
+        "R048",
+        "R049",
+        "R050"
+      ]
+    },
+    {
+      "intermediate_smiles": "CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1",
+      "route_count": 9,
+      "route_ids": [
+        "R024",
+        "R025",
+        "R026",
+        "R030",
+        "R034",
+        "R035",
+        "R037",
+        "R038",
+        "R039"
+      ]
+    },
+    {
+      "intermediate_smiles": "CC(=O)Nc1ccc(OC2CCCCO2)cc1",
+      "route_count": 6,
+      "route_ids": [
+        "R027",
+        "R028",
+        "R029",
+        "R031",
+        "R032",
+        "R033"
+      ]
+    },
+    {
+      "intermediate_smiles": "O=[N+]([O-])c1ccc(OC2CCCCO2)cc1",
+      "route_count": 6,
+      "route_ids": [
+        "R027",
+        "R028",
+        "R029",
+        "R031",
+        "R032",
+        "R033"
+      ]
+    },
+    {
+      "intermediate_smiles": "CC(=O)OCc1c2ccccc2c(CO)c2ccccc12",
+      "route_count": 6,
+      "route_ids": [
+        "R041",
+        "R042",
+        "R043",
+        "R044",
+        "R049",
+        "R050"
+      ]
+    },
+    {
+      "intermediate_smiles": "CC(=O)Nc1ccc(O)cc1Br",
+      "route_count": 5,
+      "route_ids": [
+        "R019",
+        "R020",
+        "R021",
+        "R022",
+        "R036"
+      ]
+    },
+    {
+      "intermediate_smiles": "CC(=O)OCc1c2ccccc2c(C=O)c2ccccc12",
+      "route_count": 4,
+      "route_ids": [
+        "R041",
+        "R042",
+        "R043",
+        "R044"
+      ]
+    },
+    {
+      "intermediate_smiles": "Nc1ccc(OC2CCCCO2)cc1",
+      "route_count": 3,
+      "route_ids": [
+        "R031",
+        "R032",
+        "R033"
+      ]
+    },
+    {
+      "intermediate_smiles": "O=Cc1c2ccccc2c(CO)c2ccccc12",
+      "route_count": 2,
+      "route_ids": [
+        "R043",
+        "R044"
+      ]
+    }
+  ],
+  "method_notice": "중복 판정은 입체화학을 보존한 canonical SMILES 와 그래프 topology 로 한다. 문자열 유사성만으로 제거하지 않는다. 서로 다른 입체이성질체·protonation state·염/free base·위치이성질체는 같은 구조로 취급하지 않는다."
+}

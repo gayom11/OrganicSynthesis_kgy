@@ -1,0 +1,41 @@
+$ <PYTHON_ENV:core>\python.exe <PROJECT_ROOT>\skill\synthesis-report\scripts\run_phase6.py --target CC(=O)Nc1ccc(O)cc1 --target-id acetaminophen --out-dir results\reproducibility_validation\acetaminophen\synthex_comparison --repo <ORGSYN_DATA>\repos\synthex
+
+--- stdout ---
+SynthEx 실행: target=acetaminophen model=None
+  건너뜀: fig1 전략 대조 — 전략 매핑 결과가 없다
+  건너뜀: fig2 반응 유형 분포 — SynthEx 쪽 구조적 반응 단계가 없어 분포를 그릴 수 없다
+  건너뜀: fig3 경로 판정 — SynthEx 경로가 생성되지 않아 그릴 대상이 없다
+
+[1/3 SynthEx 실행] <PYTHON_ENV:core>\python.exe <PROJECT_ROOT>\skill\synthesis-report\scripts\run_synthex.py --target ...
+[1/3 SynthEx 실행] 종료코드 1
+
+추론 상태: None
+
+[2/3 교차 비교] 건너뜀 — 추론이 완료되지 않아 비교할 경로가 없다.
+          기존 AiZynthFinder 결과는 그대로 쓸 수 있다.
+
+[3/3 그림] <PYTHON_ENV:core>\python.exe <PROJECT_ROOT>\skill\synthesis-report\scripts\make_phase6_figures.py --dir ...
+[3/3 그림] 종료코드 0
+
+Phase 6 파이프라인 종료. 추론 상태=None
+
+--- stderr ---
+Traceback (most recent call last):
+  File "<PROJECT_ROOT>\skill\synthesis-report\scripts\run_synthex.py", line 311, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "<PROJECT_ROOT>\skill\synthesis-report\scripts\run_synthex.py", line 307, in main
+    return run(a)
+           ^^^^^^
+  File "<PROJECT_ROOT>\skill\synthesis-report\scripts\run_synthex.py", line 190, in run
+    proc = subprocess.run(cmd, cwd=str(repo), capture_output=True, text=True,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<PYTHON_ENV:core>\Lib\subprocess.py", line 548, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<PYTHON_ENV:core>\Lib\subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "<PYTHON_ENV:core>\Lib\subprocess.py", line 1538, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [WinError 2] 지정된 파일을 찾을 수 없습니다

@@ -1,0 +1,190 @@
+{
+  "generated_at": "2026-12-15T09:37:48Z",
+  "strict_validation": false,
+  "original_route_count": 50,
+  "excluded_by_validation_count": 0,
+  "exact_duplicate_count": 0,
+  "unique_route_count": 50,
+  "count_identity_holds": true,
+  "count_identity_expression": "50 (원본) = 50 (고유) + 0 (완전 중복) + 0 (검증 사유 제외)",
+  "duplicate_type_counts": {
+    "representative": 50
+  },
+  "level1_identical_serialization_count": 0,
+  "distinct_structural_signature_count": 50,
+  "distinct_signature_with_template_count": 50,
+  "level3_strategy_group_count": 5,
+  "level3_groups": [
+    {
+      "reaction_class_multiset": "C-N 결합 형성|C-S 결합 형성",
+      "forward_class_order": "C-S 결합 형성|C-N 결합 형성",
+      "route_count": 21,
+      "route_ids": [
+        "R005",
+        "R006",
+        "R007",
+        "R008",
+        "R009",
+        "R010",
+        "R011",
+        "R012",
+        "R013",
+        "R026",
+        "R027",
+        "R028",
+        "R029",
+        "R030",
+        "R031",
+        "R032",
+        "R033",
+        "R034",
+        "R035",
+        "R049",
+        "R050"
+      ]
+    },
+    {
+      "reaction_class_multiset": "C-S 결합 형성|고리 형성 (C-N 2개)",
+      "forward_class_order": "C-S 결합 형성|고리 형성 (C-N 2개)",
+      "route_count": 20,
+      "route_ids": [
+        "R014",
+        "R015",
+        "R016",
+        "R017",
+        "R018",
+        "R019",
+        "R020",
+        "R021",
+        "R022",
+        "R023",
+        "R039",
+        "R040",
+        "R041",
+        "R042",
+        "R043",
+        "R044",
+        "R045",
+        "R046",
+        "R047",
+        "R048"
+      ]
+    },
+    {
+      "reaction_class_multiset": "C-S 결합 형성",
+      "forward_class_order": "C-S 결합 형성",
+      "route_count": 4,
+      "route_ids": [
+        "R001",
+        "R002",
+        "R003",
+        "R004"
+      ]
+    },
+    {
+      "reaction_class_multiset": "C-N 결합 형성|C-S 결합 형성",
+      "forward_class_order": "C-N 결합 형성|C-S 결합 형성",
+      "route_count": 3,
+      "route_ids": [
+        "R025",
+        "R037",
+        "R038"
+      ]
+    },
+    {
+      "reaction_class_multiset": "C-S 결합 형성|고리 형성 (C-N 2개)",
+      "forward_class_order": "고리 형성 (C-N 2개)|C-S 결합 형성",
+      "route_count": 2,
+      "route_ids": [
+        "R024",
+        "R036"
+      ]
+    }
+  ],
+  "shared_intermediate_count": 6,
+  "shared_intermediates": [
+    {
+      "intermediate_smiles": "Cc1ccc(Sc2ccccc2N)c(C)c1",
+      "route_count": 20,
+      "route_ids": [
+        "R014",
+        "R015",
+        "R016",
+        "R017",
+        "R018",
+        "R019",
+        "R020",
+        "R021",
+        "R022",
+        "R023",
+        "R039",
+        "R040",
+        "R041",
+        "R042",
+        "R043",
+        "R044",
+        "R045",
+        "R046",
+        "R047",
+        "R048"
+      ]
+    },
+    {
+      "intermediate_smiles": "Cc1ccc(Sc2ccccc2F)c(C)c1",
+      "route_count": 10,
+      "route_ids": [
+        "R026",
+        "R027",
+        "R028",
+        "R029",
+        "R030",
+        "R031",
+        "R032",
+        "R033",
+        "R034",
+        "R035"
+      ]
+    },
+    {
+      "intermediate_smiles": "Cc1ccc(Sc2ccccc2Br)c(C)c1",
+      "route_count": 9,
+      "route_ids": [
+        "R005",
+        "R006",
+        "R007",
+        "R008",
+        "R009",
+        "R010",
+        "R011",
+        "R012",
+        "R013"
+      ]
+    },
+    {
+      "intermediate_smiles": "Sc1ccccc1N1CCNCC1",
+      "route_count": 3,
+      "route_ids": [
+        "R036",
+        "R037",
+        "R038"
+      ]
+    },
+    {
+      "intermediate_smiles": "Ic1ccccc1N1CCNCC1",
+      "route_count": 2,
+      "route_ids": [
+        "R024",
+        "R025"
+      ]
+    },
+    {
+      "intermediate_smiles": "Cc1ccc(Sc2ccccc2Cl)c(C)c1",
+      "route_count": 2,
+      "route_ids": [
+        "R049",
+        "R050"
+      ]
+    }
+  ],
+  "method_notice": "중복 판정은 입체화학을 보존한 canonical SMILES 와 그래프 topology 로 한다. 문자열 유사성만으로 제거하지 않는다. 서로 다른 입체이성질체·protonation state·염/free base·위치이성질체는 같은 구조로 취급하지 않는다."
+}

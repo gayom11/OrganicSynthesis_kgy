@@ -1,0 +1,302 @@
+{
+  "generated_at": "2026-12-15T09:36:01Z",
+  "analysis_performed": true,
+  "route_count": 359,
+  "objective_selection_log": [
+    {
+      "variable": "total_reaction_count",
+      "used": true,
+      "direction": "minimize",
+      "description": "반응 단계 수",
+      "reason": "독립적인 목적 변수로 채택"
+    },
+    {
+      "variable": "longest_linear_sequence",
+      "used": false,
+      "reason": "`total_reaction_count` 와 Spearman rho=0.960 로 거의 같은 정보를 담아 기본 목적 집합에서는 중복 사용하지 않았다. 대신 이 변수를 맞바꾼 대안 목적 집합을 따로 평가했다."
+    },
+    {
+      "variable": "largest_sm_heavy_atom_fraction_of_target",
+      "used": true,
+      "direction": "minimize",
+      "description": "가장 큰 출발물질이 목표 분자에서 차지하는 비율 (출발물질 복잡성)",
+      "reason": "독립적인 목적 변수로 채택"
+    },
+    {
+      "variable": "sm_sa_score_max",
+      "used": true,
+      "direction": "minimize",
+      "description": "출발물질 합성 접근성 점수 최대값",
+      "reason": "독립적인 목적 변수로 채택"
+    },
+    {
+      "variable": "severity_weighted_findings_per_step",
+      "used": true,
+      "direction": "minimize",
+      "description": "단계당 검토 요인 심각도 가중 합 (낮을수록 타당성 근거가 깨끗하다)",
+      "reason": "독립적인 목적 변수로 채택"
+    },
+    {
+      "variable": "non_core_step_count",
+      "used": false,
+      "reason": "`total_reaction_count` 와 Spearman rho=0.928 로 거의 같은 정보를 담아 기본 목적 집합에서는 중복 사용하지 않았다. 대신 이 변수를 맞바꾼 대안 목적 집합을 따로 평가했다."
+    }
+  ],
+  "objectives_used": [
+    {
+      "variable": "total_reaction_count",
+      "direction": "minimize",
+      "description": "반응 단계 수"
+    },
+    {
+      "variable": "largest_sm_heavy_atom_fraction_of_target",
+      "direction": "minimize",
+      "description": "가장 큰 출발물질이 목표 분자에서 차지하는 비율 (출발물질 복잡성)"
+    },
+    {
+      "variable": "sm_sa_score_max",
+      "direction": "minimize",
+      "description": "출발물질 합성 접근성 점수 최대값"
+    },
+    {
+      "variable": "severity_weighted_findings_per_step",
+      "direction": "minimize",
+      "description": "단계당 검토 요인 심각도 가중 합 (낮을수록 타당성 근거가 깨끗하다)"
+    }
+  ],
+  "redundancy_threshold": 0.9,
+  "pareto_front_size": 24,
+  "pareto_front_route_ids": [
+    "R004",
+    "R008",
+    "R010",
+    "R014",
+    "R017",
+    "R020",
+    "R022",
+    "R025",
+    "R061",
+    "R064",
+    "R066",
+    "R069",
+    "R074",
+    "R098",
+    "R129",
+    "R145",
+    "R151",
+    "R169",
+    "R216",
+    "R217",
+    "R222",
+    "R223",
+    "R348",
+    "R352"
+  ],
+  "collinear_objective_pairs": [
+    {
+      "variable": "longest_linear_sequence",
+      "collinear_with": "total_reaction_count",
+      "spearman_rho": 0.9603
+    },
+    {
+      "variable": "non_core_step_count",
+      "collinear_with": "total_reaction_count",
+      "spearman_rho": 0.928
+    }
+  ],
+  "alternative_objective_sets": [
+    {
+      "swapped_in": "longest_linear_sequence",
+      "swapped_out": "total_reaction_count",
+      "spearman_rho": 0.9603,
+      "objectives": [
+        "largest_sm_heavy_atom_fraction_of_target",
+        "sm_sa_score_max",
+        "severity_weighted_findings_per_step",
+        "longest_linear_sequence"
+      ],
+      "pareto_front_size": 26,
+      "pareto_front_route_ids": [
+        "R004",
+        "R008",
+        "R010",
+        "R014",
+        "R017",
+        "R020",
+        "R022",
+        "R025",
+        "R061",
+        "R064",
+        "R066",
+        "R069",
+        "R074",
+        "R098",
+        "R129",
+        "R145",
+        "R151",
+        "R169",
+        "R216",
+        "R217",
+        "R222",
+        "R223",
+        "R257",
+        "R259",
+        "R348",
+        "R352"
+      ],
+      "note": "`total_reaction_count` 대신 `longest_linear_sequence` 를 목적 변수로 썼을 때의 front"
+    },
+    {
+      "swapped_in": "non_core_step_count",
+      "swapped_out": "total_reaction_count",
+      "spearman_rho": 0.928,
+      "objectives": [
+        "largest_sm_heavy_atom_fraction_of_target",
+        "sm_sa_score_max",
+        "severity_weighted_findings_per_step",
+        "non_core_step_count"
+      ],
+      "pareto_front_size": 22,
+      "pareto_front_route_ids": [
+        "R004",
+        "R008",
+        "R010",
+        "R014",
+        "R017",
+        "R020",
+        "R022",
+        "R025",
+        "R061",
+        "R064",
+        "R066",
+        "R069",
+        "R074",
+        "R107",
+        "R129",
+        "R145",
+        "R151",
+        "R169",
+        "R216",
+        "R217",
+        "R348",
+        "R352"
+      ],
+      "note": "`total_reaction_count` 대신 `non_core_step_count` 를 목적 변수로 썼을 때의 front"
+    }
+  ],
+  "pareto_front_union_across_objective_sets": [
+    "R004",
+    "R008",
+    "R010",
+    "R014",
+    "R017",
+    "R020",
+    "R022",
+    "R025",
+    "R061",
+    "R064",
+    "R066",
+    "R069",
+    "R074",
+    "R098",
+    "R107",
+    "R129",
+    "R145",
+    "R151",
+    "R169",
+    "R216",
+    "R217",
+    "R222",
+    "R223",
+    "R257",
+    "R259",
+    "R348",
+    "R352"
+  ],
+  "pareto_front_robust_across_objective_sets": [
+    "R004",
+    "R008",
+    "R010",
+    "R014",
+    "R017",
+    "R020",
+    "R022",
+    "R025",
+    "R061",
+    "R064",
+    "R066",
+    "R069",
+    "R074",
+    "R129",
+    "R145",
+    "R151",
+    "R169",
+    "R216",
+    "R217",
+    "R348",
+    "R352"
+  ],
+  "questions": {
+    "shortest_routes": [
+      "R001",
+      "R002",
+      "R003",
+      "R004"
+    ],
+    "shortest_route_is_pareto_optimal": false,
+    "shortest_route_also_best_elsewhere": {
+      "R001": {
+        "total_reaction_count": 1.0,
+        "largest_sm_heavy_atom_fraction_of_target": 0.619,
+        "sm_sa_score_max": 2.1493,
+        "severity_weighted_findings_per_step": 4.0
+      },
+      "R002": {
+        "total_reaction_count": 1.0,
+        "largest_sm_heavy_atom_fraction_of_target": 0.619,
+        "sm_sa_score_max": 2.1493,
+        "severity_weighted_findings_per_step": 5.0
+      },
+      "R003": {
+        "total_reaction_count": 1.0,
+        "largest_sm_heavy_atom_fraction_of_target": 0.619,
+        "sm_sa_score_max": 2.1493,
+        "severity_weighted_findings_per_step": 6.0
+      },
+      "R004": {
+        "total_reaction_count": 1.0,
+        "largest_sm_heavy_atom_fraction_of_target": 0.619,
+        "sm_sa_score_max": 2.1493,
+        "severity_weighted_findings_per_step": 3.0
+      }
+    },
+    "mcda_top1_route": "R004",
+    "mcda_top1_is_pareto_optimal": true,
+    "longer_but_better_on_other_objectives": [
+      "R008",
+      "R010",
+      "R014",
+      "R017",
+      "R020",
+      "R022",
+      "R025",
+      "R061",
+      "R064",
+      "R066",
+      "R069",
+      "R074",
+      "R151",
+      "R169",
+      "R216",
+      "R217",
+      "R222",
+      "R223",
+      "R352"
+    ]
+  },
+  "notices": [
+    "Pareto front 는 쓰인 목적 변수에 의존한다. 목적 변수를 바꾸면 front 도 달라진다.",
+    "지배 관계는 비교 가능한 목적 변수가 모두 갖춰진 경로끼리만 판정했다.",
+    "Pareto 최적은 '다른 경로에 모든 면에서 밀리지 않는다'는 뜻이며 실험적 우수성을 뜻하지 않는다."
+  ]
+}

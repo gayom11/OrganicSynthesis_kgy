@@ -1,0 +1,2930 @@
+{
+  "generated_at": "2026-12-15T09:37:47Z",
+  "unique_reaction_count": 47,
+  "total_step_count": 96,
+  "reaction_class_distribution": {
+    "C-S 결합 형성": 37,
+    "C-N 결합 형성": 6,
+    "고리 형성 (C-N 2개)": 4
+  },
+  "classification_confidence_distribution": {
+    "high": 47
+  },
+  "named_reaction_candidate_distribution": {
+    "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)": 30,
+    "다이아조늄 경유 싸이오에터화 (Sandmeyer 형)": 7,
+    "이중 N-알킬화에 의한 피페라진 고리 형성": 4,
+    "Buchwald-Hartwig amination (Pd 촉매 C-N 교차결합)": 3,
+    "SNAr (친핵성 방향족 치환)": 3
+  },
+  "protecting_group_action_distribution": {
+    "none": 47
+  },
+  "notice": "구체적 반응명은 근거가 맞는 후보이며 실험으로 확인된 반응이 아니다. 결합 변화는 AiZynthFinder 가 제공한 원자 매핑에 근거한다.",
+  "reactions": [
+    {
+      "reaction_id": "X001",
+      "reaction_smiles": "Cc1ccc(S)c(C)c1.Nc1ccccc1N1CCNCC1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+      "canonical_reactants": [
+        "Cc1ccc(S)c(C)c1",
+        "Nc1ccccc1N1CCNCC1"
+      ],
+      "canonical_product": "Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+      "template_identifier": "fe7b85ae4dbcd28d7d87ad7b0715aea844f346fbc2369cffc9fbc03cb30daa12",
+      "reaction_template": "[c:2]:[c;H0;D3;+0:1](:[c:3])-[S;H0;D2;+0:4]-[c:5]>>N-[c;H0;D3;+0:1](:[c:2]):[c:3].[SH;D1;+0:4]-[c:5]",
+      "template_library_occurrence": 25,
+      "policy_probability": 0.579200029373169,
+      "policy_name": "uspto",
+      "model_classification": "0.0 Unrecognized",
+      "model_classification_note": "AiZynthFinder 의 반응 분류기가 유형을 인식하지 못했다",
+      "reaction_class": "C-S 결합 형성",
+      "classification_confidence": "high",
+      "classification_evidence": "형성 결합 C-S / 절단 결합 없음 (원자 매핑 기반)",
+      "classification_basis": "atom_mapped_bond_change",
+      "aromatic_reaction_center": true,
+      "formed_bond_types": [
+        "C-S"
+      ],
+      "broken_bond_types": [],
+      "bond_change_signature": "form:C-S|break:-",
+      "leaving_group_signature": "N",
+      "reaction_center_atoms": [
+        6,
+        7
+      ],
+      "atom_mapping_status": "available",
+      "atom_mapping_note": null,
+      "protecting_group_action": "none",
+      "protecting_group_introduced": [],
+      "protecting_group_removed": [],
+      "protecting_group_confidence": "medium",
+      "protecting_group_note": null,
+      "protecting_group_target_motif_note": null,
+      "motifs_present_in_target": [],
+      "named_reaction_candidates": [
+        {
+          "name": "다이아조늄 경유 싸이오에터화 (Sandmeyer 형)",
+          "confidence": "low",
+          "evidence": "C-S 결합이 형성되면서 방향족 탄소의 질소 치환기가 사라진다. 전구체가 아릴 아민이므로 다이아조화가 선행되어야 한다.",
+          "caveat": "템플릿 한 단계가 실제로는 다이아조화와 싸이올화 두 조작을 합친 것이다. 단계 수가 실제보다 적게 보일 수 있다."
+        }
+      ],
+      "named_reaction_top": "다이아조늄 경유 싸이오에터화 (Sandmeyer 형)",
+      "named_reaction_confidence": "low",
+      "occurrence_step_count": 1,
+      "occurrence_step_ids": [
+        "R001-S01"
+      ],
+      "occurrence_route_ids": [
+        "R001"
+      ],
+      "occurrence_route_count": 1
+    },
+    {
+      "reaction_id": "X002",
+      "reaction_smiles": "Brc1ccccc1N1CCNCC1.Cc1ccc(S)c(C)c1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+      "canonical_reactants": [
+        "Brc1ccccc1N1CCNCC1",
+        "Cc1ccc(S)c(C)c1"
+      ],
+      "canonical_product": "Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+      "template_identifier": "705faca034686d947ef5777cf295d785e67bb71f025bb4a05b740f6a546becff",
+      "reaction_template": "[c:2]:[c;H0;D3;+0:1](:[c:3])-[S;H0;D2;+0:4]-[c:5]>>Br-[c;H0;D3;+0:1](:[c:2]):[c:3].[SH;D1;+0:4]-[c:5]",
+      "template_library_occurrence": 204,
+      "policy_probability": 0.0005000000237487257,
+      "policy_name": "uspto",
+      "model_classification": "0.0 Unrecognized",
+      "model_classification_note": "AiZynthFinder 의 반응 분류기가 유형을 인식하지 못했다",
+      "reaction_class": "C-S 결합 형성",
+      "classification_confidence": "high",
+      "classification_evidence": "형성 결합 C-S / 절단 결합 없음 (원자 매핑 기반)",
+      "classification_basis": "atom_mapped_bond_change",
+      "aromatic_reaction_center": true,
+      "formed_bond_types": [
+        "C-S"
+      ],
+      "broken_bond_types": [],
+      "bond_change_signature": "form:C-S|break:-",
+      "leaving_group_signature": "Br",
+      "reaction_center_atoms": [
+        6,
+        7
+      ],
+      "atom_mapping_status": "available",
+      "atom_mapping_note": null,
+      "protecting_group_action": "none",
+      "protecting_group_introduced": [],
+      "protecting_group_removed": [],
+      "protecting_group_confidence": "medium",
+      "protecting_group_note": null,
+      "protecting_group_target_motif_note": null,
+      "motifs_present_in_target": [],
+      "named_reaction_candidates": [
+        {
+          "name": "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)",
+          "confidence": "medium",
+          "evidence": "방향족 반응 중심에서 C-S 결합 형성; 아릴 할라이드(이탈기 Br) + 싸이올",
+          "caveat": "Pd/Ni 촉매 C-S 결합이나 염기 조건의 SNAr 로도 같은 결합을 만들 수 있다. 템플릿에 촉매 정보가 없다."
+        }
+      ],
+      "named_reaction_top": "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)",
+      "named_reaction_confidence": "medium",
+      "occurrence_step_count": 1,
+      "occurrence_step_ids": [
+        "R002-S01"
+      ],
+      "occurrence_route_ids": [
+        "R002"
+      ],
+      "occurrence_route_count": 1
+    },
+    {
+      "reaction_id": "X003",
+      "reaction_smiles": "Cc1ccc(S)c(C)c1.Clc1ccccc1N1CCNCC1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+      "canonical_reactants": [
+        "Cc1ccc(S)c(C)c1",
+        "Clc1ccccc1N1CCNCC1"
+      ],
+      "canonical_product": "Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+      "template_identifier": "18321a94e09882eb844fbec897931c56a45a9ba740fb1d09afc9202b95aa980d",
+      "reaction_template": "[c:2]:[c;H0;D3;+0:1](:[c:3])-[S;H0;D2;+0:4]-[c:5]>>Cl-[c;H0;D3;+0:1](:[c:2]):[c:3].[SH;D1;+0:4]-[c:5]",
+      "template_library_occurrence": 275,
+      "policy_probability": 0.008700000122189522,
+      "policy_name": "uspto",
+      "model_classification": "0.0 Unrecognized",
+      "model_classification_note": "AiZynthFinder 의 반응 분류기가 유형을 인식하지 못했다",
+      "reaction_class": "C-S 결합 형성",
+      "classification_confidence": "high",
+      "classification_evidence": "형성 결합 C-S / 절단 결합 없음 (원자 매핑 기반)",
+      "classification_basis": "atom_mapped_bond_change",
+      "aromatic_reaction_center": true,
+      "formed_bond_types": [
+        "C-S"
+      ],
+      "broken_bond_types": [],
+      "bond_change_signature": "form:C-S|break:-",
+      "leaving_group_signature": "Cl",
+      "reaction_center_atoms": [
+        6,
+        7
+      ],
+      "atom_mapping_status": "available",
+      "atom_mapping_note": null,
+      "protecting_group_action": "none",
+      "protecting_group_introduced": [],
+      "protecting_group_removed": [],
+      "protecting_group_confidence": "medium",
+      "protecting_group_note": null,
+      "protecting_group_target_motif_note": null,
+      "motifs_present_in_target": [],
+      "named_reaction_candidates": [
+        {
+          "name": "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)",
+          "confidence": "medium",
+          "evidence": "방향족 반응 중심에서 C-S 결합 형성; 아릴 할라이드(이탈기 Cl) + 싸이올",
+          "caveat": "Pd/Ni 촉매 C-S 결합이나 염기 조건의 SNAr 로도 같은 결합을 만들 수 있다. 템플릿에 촉매 정보가 없다."
+        }
+      ],
+      "named_reaction_top": "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)",
+      "named_reaction_confidence": "medium",
+      "occurrence_step_count": 1,
+      "occurrence_step_ids": [
+        "R003-S01"
+      ],
+      "occurrence_route_ids": [
+        "R003"
+      ],
+      "occurrence_route_count": 1
+    },
+    {
+      "reaction_id": "X004",
+      "reaction_smiles": "Cc1ccc(S)c(C)c1.Fc1ccccc1N1CCNCC1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+      "canonical_reactants": [
+        "Cc1ccc(S)c(C)c1",
+        "Fc1ccccc1N1CCNCC1"
+      ],
+      "canonical_product": "Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+      "template_identifier": "31a57d4a7a8ab1aa8dd69d30f10f7dccd5c7776c796d1d8446e1d280f2dcc7ce",
+      "reaction_template": "[c:2]:[c;H0;D3;+0:1](:[c:3])-[S;H0;D2;+0:4]-[c:5]>>F-[c;H0;D3;+0:1](:[c:2]):[c:3].[SH;D1;+0:4]-[c:5]",
+      "template_library_occurrence": 358,
+      "policy_probability": 0.0026000000070780516,
+      "policy_name": "uspto",
+      "model_classification": "0.0 Unrecognized",
+      "model_classification_note": "AiZynthFinder 의 반응 분류기가 유형을 인식하지 못했다",
+      "reaction_class": "C-S 결합 형성",
+      "classification_confidence": "high",
+      "classification_evidence": "형성 결합 C-S / 절단 결합 없음 (원자 매핑 기반)",
+      "classification_basis": "atom_mapped_bond_change",
+      "aromatic_reaction_center": true,
+      "formed_bond_types": [
+        "C-S"
+      ],
+      "broken_bond_types": [],
+      "bond_change_signature": "form:C-S|break:-",
+      "leaving_group_signature": "F",
+      "reaction_center_atoms": [
+        6,
+        7
+      ],
+      "atom_mapping_status": "available",
+      "atom_mapping_note": null,
+      "protecting_group_action": "none",
+      "protecting_group_introduced": [],
+      "protecting_group_removed": [],
+      "protecting_group_confidence": "medium",
+      "protecting_group_note": null,
+      "protecting_group_target_motif_note": null,
+      "motifs_present_in_target": [],
+      "named_reaction_candidates": [
+        {
+          "name": "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)",
+          "confidence": "medium",
+          "evidence": "방향족 반응 중심에서 C-S 결합 형성; 아릴 할라이드(이탈기 F) + 싸이올",
+          "caveat": "Pd/Ni 촉매 C-S 결합이나 염기 조건의 SNAr 로도 같은 결합을 만들 수 있다. 템플릿에 촉매 정보가 없다."
+        },
+        {
+          "name": "SNAr 에 의한 싸이오에터 형성",
+          "confidence": "low",
+          "evidence": "방향족 반응 중심에서 C-S 결합 형성; 아릴 할라이드(이탈기 F) + 싸이올; 강한 전자끌개 미확인",
+          "caveat": "싸이올레이트는 친핵성이 커서 활성화가 약해도 반응할 수 있으나 확정할 수 없다."
+        }
+      ],
+      "named_reaction_top": "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)",
+      "named_reaction_confidence": "medium",
+      "occurrence_step_count": 1,
+      "occurrence_step_ids": [
+        "R004-S01"
+      ],
+      "occurrence_route_ids": [
+        "R004"
+      ],
+      "occurrence_route_count": 1
+    },
+    {
+      "reaction_id": "X005",
+      "reaction_smiles": "C1CNCCN1.Cc1ccc(Sc2ccccc2Br)c(C)c1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+      "canonical_reactants": [
+        "C1CNCCN1",
+        "Cc1ccc(Sc2ccccc2Br)c(C)c1"
+      ],
+      "canonical_product": "Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+      "template_identifier": "49f31ca31dd097e43d87899a3976cdfcec8d77ac8f69c7b16a07a0d183b5f742",
+      "reaction_template": "[C:4]-[N;H0;D3;+0:5](-[C:6])-[c;H0;D3;+0:1](:[c:2]):[c:3]>>Br-[c;H0;D3;+0:1](:[c:2]):[c:3].[C:4]-[NH;D2;+0:5]-[C:6]",
+      "template_library_occurrence": 3171,
+      "policy_probability": 0.09319999814033508,
+      "policy_name": "uspto",
+      "model_classification": "0.0 Unrecognized",
+      "model_classification_note": "AiZynthFinder 의 반응 분류기가 유형을 인식하지 못했다",
+      "reaction_class": "C-N 결합 형성",
+      "classification_confidence": "high",
+      "classification_evidence": "형성 결합 C-N / 절단 결합 없음 (원자 매핑 기반)",
+      "classification_basis": "atom_mapped_bond_change",
+      "aromatic_reaction_center": true,
+      "formed_bond_types": [
+        "C-N"
+      ],
+      "broken_bond_types": [],
+      "bond_change_signature": "form:C-N|break:-",
+      "leaving_group_signature": "Br",
+      "reaction_center_atoms": [
+        12,
+        13
+      ],
+      "atom_mapping_status": "available",
+      "atom_mapping_note": null,
+      "protecting_group_action": "none",
+      "protecting_group_introduced": [],
+      "protecting_group_removed": [],
+      "protecting_group_confidence": "medium",
+      "protecting_group_note": null,
+      "protecting_group_target_motif_note": null,
+      "motifs_present_in_target": [],
+      "named_reaction_candidates": [
+        {
+          "name": "Buchwald-Hartwig amination (Pd 촉매 C-N 교차결합)",
+          "confidence": "medium",
+          "evidence": "방향족 반응 중심에서 C-N 결합 형성; 친전자체는 아릴 할라이드(이탈기 Br); 친핵체는 고리형 2차 아민",
+          "caveat": "템플릿은 결합 변화만 규정하며 촉매·리간드·염기를 포함하지 않는다. 같은 결합을 Ullmann 형 Cu 촉매 반응이나 활성화된 고리에서의 SNAr 로도 만들 수 있으므로 단정할 수 없다."
+        },
+        {
+          "name": "Ullmann 형 Cu 촉매 C-N 결합 형성",
+          "confidence": "low",
+          "evidence": "방향족 반응 중심에서 C-N 결합 형성; 친전자체는 아릴 할라이드(이탈기 Br); 친핵체는 고리형 2차 아민",
+          "caveat": "조건 예측 결과 없이는 Pd 계와 구분할 수 없다."
+        }
+      ],
+      "named_reaction_top": "Buchwald-Hartwig amination (Pd 촉매 C-N 교차결합)",
+      "named_reaction_confidence": "medium",
+      "occurrence_step_count": 9,
+      "occurrence_step_ids": [
+        "R005-S01",
+        "R006-S01",
+        "R007-S01",
+        "R008-S01",
+        "R009-S01",
+        "R010-S01",
+        "R011-S01",
+        "R012-S01",
+        "R013-S01"
+      ],
+      "occurrence_route_ids": [
+        "R005",
+        "R006",
+        "R007",
+        "R008",
+        "R009",
+        "R010",
+        "R011",
+        "R012",
+        "R013"
+      ],
+      "occurrence_route_count": 9
+    },
+    {
+      "reaction_id": "X006",
+      "reaction_smiles": "Cc1ccc(I)c(C)c1.Sc1ccccc1Br>>Cc1ccc(Sc2ccccc2Br)c(C)c1",
+      "canonical_reactants": [
+        "Cc1ccc(I)c(C)c1",
+        "Sc1ccccc1Br"
+      ],
+      "canonical_product": "Cc1ccc(Sc2ccccc2Br)c(C)c1",
+      "template_identifier": "4e428eb82ed0428290615289f9a214e559d9b6fb4b4728e3e977da6ce952f992",
+      "reaction_template": "[c:5]-[S;H0;D2;+0:4]-[c;H0;D3;+0:1](:[c:2]):[c:3]>>I-[c;H0;D3;+0:1](:[c:2]):[c:3].[SH;D1;+0:4]-[c:5]",
+      "template_library_occurrence": 290,
+      "policy_probability": 0.9334999918937683,
+      "policy_name": "uspto",
+      "model_classification": "0.0 Unrecognized",
+      "model_classification_note": "AiZynthFinder 의 반응 분류기가 유형을 인식하지 못했다",
+      "reaction_class": "C-S 결합 형성",
+      "classification_confidence": "high",
+      "classification_evidence": "형성 결합 C-S / 절단 결합 없음 (원자 매핑 기반)",
+      "classification_basis": "atom_mapped_bond_change",
+      "aromatic_reaction_center": true,
+      "formed_bond_types": [
+        "C-S"
+      ],
+      "broken_bond_types": [],
+      "bond_change_signature": "form:C-S|break:-",
+      "leaving_group_signature": "I",
+      "reaction_center_atoms": [
+        5,
+        6
+      ],
+      "atom_mapping_status": "available",
+      "atom_mapping_note": null,
+      "protecting_group_action": "none",
+      "protecting_group_introduced": [],
+      "protecting_group_removed": [],
+      "protecting_group_confidence": "medium",
+      "protecting_group_note": null,
+      "protecting_group_target_motif_note": null,
+      "motifs_present_in_target": [],
+      "named_reaction_candidates": [
+        {
+          "name": "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)",
+          "confidence": "medium",
+          "evidence": "방향족 반응 중심에서 C-S 결합 형성; 아릴 할라이드(이탈기 I) + 싸이올",
+          "caveat": "Pd/Ni 촉매 C-S 결합이나 염기 조건의 SNAr 로도 같은 결합을 만들 수 있다. 템플릿에 촉매 정보가 없다."
+        }
+      ],
+      "named_reaction_top": "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)",
+      "named_reaction_confidence": "medium",
+      "occurrence_step_count": 1,
+      "occurrence_step_ids": [
+        "R005-S02"
+      ],
+      "occurrence_route_ids": [
+        "R005"
+      ],
+      "occurrence_route_count": 1
+    },
+    {
+      "reaction_id": "X007",
+      "reaction_smiles": "Cc1ccc(N)c(C)c1.Sc1ccccc1Br>>Cc1ccc(Sc2ccccc2Br)c(C)c1",
+      "canonical_reactants": [
+        "Cc1ccc(N)c(C)c1",
+        "Sc1ccccc1Br"
+      ],
+      "canonical_product": "Cc1ccc(Sc2ccccc2Br)c(C)c1",
+      "template_identifier": "fe7b85ae4dbcd28d7d87ad7b0715aea844f346fbc2369cffc9fbc03cb30daa12",
+      "reaction_template": "[c:2]:[c;H0;D3;+0:1](:[c:3])-[S;H0;D2;+0:4]-[c:5]>>N-[c;H0;D3;+0:1](:[c:2]):[c:3].[SH;D1;+0:4]-[c:5]",
+      "template_library_occurrence": 25,
+      "policy_probability": 0.025699999183416367,
+      "policy_name": "uspto",
+      "model_classification": "0.0 Unrecognized",
+      "model_classification_note": "AiZynthFinder 의 반응 분류기가 유형을 인식하지 못했다",
+      "reaction_class": "C-S 결합 형성",
+      "classification_confidence": "high",
+      "classification_evidence": "형성 결합 C-S / 절단 결합 없음 (원자 매핑 기반)",
+      "classification_basis": "atom_mapped_bond_change",
+      "aromatic_reaction_center": true,
+      "formed_bond_types": [
+        "C-S"
+      ],
+      "broken_bond_types": [],
+      "bond_change_signature": "form:C-S|break:-",
+      "leaving_group_signature": "N",
+      "reaction_center_atoms": [
+        5,
+        6
+      ],
+      "atom_mapping_status": "available",
+      "atom_mapping_note": null,
+      "protecting_group_action": "none",
+      "protecting_group_introduced": [],
+      "protecting_group_removed": [],
+      "protecting_group_confidence": "medium",
+      "protecting_group_note": null,
+      "protecting_group_target_motif_note": null,
+      "motifs_present_in_target": [],
+      "named_reaction_candidates": [
+        {
+          "name": "다이아조늄 경유 싸이오에터화 (Sandmeyer 형)",
+          "confidence": "low",
+          "evidence": "C-S 결합이 형성되면서 방향족 탄소의 질소 치환기가 사라진다. 전구체가 아릴 아민이므로 다이아조화가 선행되어야 한다.",
+          "caveat": "템플릿 한 단계가 실제로는 다이아조화와 싸이올화 두 조작을 합친 것이다. 단계 수가 실제보다 적게 보일 수 있다."
+        }
+      ],
+      "named_reaction_top": "다이아조늄 경유 싸이오에터화 (Sandmeyer 형)",
+      "named_reaction_confidence": "low",
+      "occurrence_step_count": 1,
+      "occurrence_step_ids": [
+        "R006-S02"
+      ],
+      "occurrence_route_ids": [
+        "R006"
+      ],
+      "occurrence_route_count": 1
+    },
+    {
+      "reaction_id": "X008",
+      "reaction_smiles": "Cc1ccc(Br)c(C)c1.Sc1ccccc1Br>>Cc1ccc(Sc2ccccc2Br)c(C)c1",
+      "canonical_reactants": [
+        "Cc1ccc(Br)c(C)c1",
+        "Sc1ccccc1Br"
+      ],
+      "canonical_product": "Cc1ccc(Sc2ccccc2Br)c(C)c1",
+      "template_identifier": "705faca034686d947ef5777cf295d785e67bb71f025bb4a05b740f6a546becff",
+      "reaction_template": "[c:2]:[c;H0;D3;+0:1](:[c:3])-[S;H0;D2;+0:4]-[c:5]>>Br-[c;H0;D3;+0:1](:[c:2]):[c:3].[SH;D1;+0:4]-[c:5]",
+      "template_library_occurrence": 204,
+      "policy_probability": 0.006300000008195639,
+      "policy_name": "uspto",
+      "model_classification": "0.0 Unrecognized",
+      "model_classification_note": "AiZynthFinder 의 반응 분류기가 유형을 인식하지 못했다",
+      "reaction_class": "C-S 결합 형성",
+      "classification_confidence": "high",
+      "classification_evidence": "형성 결합 C-S / 절단 결합 없음 (원자 매핑 기반)",
+      "classification_basis": "atom_mapped_bond_change",
+      "aromatic_reaction_center": true,
+      "formed_bond_types": [
+        "C-S"
+      ],
+      "broken_bond_types": [],
+      "bond_change_signature": "form:C-S|break:-",
+      "leaving_group_signature": "Br",
+      "reaction_center_atoms": [
+        5,
+        6
+      ],
+      "atom_mapping_status": "available",
+      "atom_mapping_note": null,
+      "protecting_group_action": "none",
+      "protecting_group_introduced": [],
+      "protecting_group_removed": [],
+      "protecting_group_confidence": "medium",
+      "protecting_group_note": null,
+      "protecting_group_target_motif_note": null,
+      "motifs_present_in_target": [],
+      "named_reaction_candidates": [
+        {
+          "name": "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)",
+          "confidence": "medium",
+          "evidence": "방향족 반응 중심에서 C-S 결합 형성; 아릴 할라이드(이탈기 Br) + 싸이올",
+          "caveat": "Pd/Ni 촉매 C-S 결합이나 염기 조건의 SNAr 로도 같은 결합을 만들 수 있다. 템플릿에 촉매 정보가 없다."
+        }
+      ],
+      "named_reaction_top": "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)",
+      "named_reaction_confidence": "medium",
+      "occurrence_step_count": 1,
+      "occurrence_step_ids": [
+        "R007-S02"
+      ],
+      "occurrence_route_ids": [
+        "R007"
+      ],
+      "occurrence_route_count": 1
+    },
+    {
+      "reaction_id": "X009",
+      "reaction_smiles": "Cc1ccc(F)c(C)c1.Sc1ccccc1Br>>Cc1ccc(Sc2ccccc2Br)c(C)c1",
+      "canonical_reactants": [
+        "Cc1ccc(F)c(C)c1",
+        "Sc1ccccc1Br"
+      ],
+      "canonical_product": "Cc1ccc(Sc2ccccc2Br)c(C)c1",
+      "template_identifier": "31a57d4a7a8ab1aa8dd69d30f10f7dccd5c7776c796d1d8446e1d280f2dcc7ce",
+      "reaction_template": "[c:2]:[c;H0;D3;+0:1](:[c:3])-[S;H0;D2;+0:4]-[c:5]>>F-[c;H0;D3;+0:1](:[c:2]):[c:3].[SH;D1;+0:4]-[c:5]",
+      "template_library_occurrence": 358,
+      "policy_probability": 0.0052999998442828655,
+      "policy_name": "uspto",
+      "model_classification": "0.0 Unrecognized",
+      "model_classification_note": "AiZynthFinder 의 반응 분류기가 유형을 인식하지 못했다",
+      "reaction_class": "C-S 결합 형성",
+      "classification_confidence": "high",
+      "classification_evidence": "형성 결합 C-S / 절단 결합 없음 (원자 매핑 기반)",
+      "classification_basis": "atom_mapped_bond_change",
+      "aromatic_reaction_center": true,
+      "formed_bond_types": [
+        "C-S"
+      ],
+      "broken_bond_types": [],
+      "bond_change_signature": "form:C-S|break:-",
+      "leaving_group_signature": "F",
+      "reaction_center_atoms": [
+        5,
+        6
+      ],
+      "atom_mapping_status": "available",
+      "atom_mapping_note": null,
+      "protecting_group_action": "none",
+      "protecting_group_introduced": [],
+      "protecting_group_removed": [],
+      "protecting_group_confidence": "medium",
+      "protecting_group_note": null,
+      "protecting_group_target_motif_note": null,
+      "motifs_present_in_target": [],
+      "named_reaction_candidates": [
+        {
+          "name": "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)",
+          "confidence": "medium",
+          "evidence": "방향족 반응 중심에서 C-S 결합 형성; 아릴 할라이드(이탈기 F) + 싸이올",
+          "caveat": "Pd/Ni 촉매 C-S 결합이나 염기 조건의 SNAr 로도 같은 결합을 만들 수 있다. 템플릿에 촉매 정보가 없다."
+        },
+        {
+          "name": "SNAr 에 의한 싸이오에터 형성",
+          "confidence": "low",
+          "evidence": "방향족 반응 중심에서 C-S 결합 형성; 아릴 할라이드(이탈기 F) + 싸이올; 강한 전자끌개 미확인",
+          "caveat": "싸이올레이트는 친핵성이 커서 활성화가 약해도 반응할 수 있으나 확정할 수 없다."
+        }
+      ],
+      "named_reaction_top": "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)",
+      "named_reaction_confidence": "medium",
+      "occurrence_step_count": 1,
+      "occurrence_step_ids": [
+        "R008-S02"
+      ],
+      "occurrence_route_ids": [
+        "R008"
+      ],
+      "occurrence_route_count": 1
+    },
+    {
+      "reaction_id": "X010",
+      "reaction_smiles": "Cc1ccc(Cl)c(C)c1.Sc1ccccc1Br>>Cc1ccc(Sc2ccccc2Br)c(C)c1",
+      "canonical_reactants": [
+        "Cc1ccc(Cl)c(C)c1",
+        "Sc1ccccc1Br"
+      ],
+      "canonical_product": "Cc1ccc(Sc2ccccc2Br)c(C)c1",
+      "template_identifier": "18321a94e09882eb844fbec897931c56a45a9ba740fb1d09afc9202b95aa980d",
+      "reaction_template": "[c:2]:[c;H0;D3;+0:1](:[c:3])-[S;H0;D2;+0:4]-[c:5]>>Cl-[c;H0;D3;+0:1](:[c:2]):[c:3].[SH;D1;+0:4]-[c:5]",
+      "template_library_occurrence": 275,
+      "policy_probability": 0.002400000113993883,
+      "policy_name": "uspto",
+      "model_classification": "0.0 Unrecognized",
+      "model_classification_note": "AiZynthFinder 의 반응 분류기가 유형을 인식하지 못했다",
+      "reaction_class": "C-S 결합 형성",
+      "classification_confidence": "high",
+      "classification_evidence": "형성 결합 C-S / 절단 결합 없음 (원자 매핑 기반)",
+      "classification_basis": "atom_mapped_bond_change",
+      "aromatic_reaction_center": true,
+      "formed_bond_types": [
+        "C-S"
+      ],
+      "broken_bond_types": [],
+      "bond_change_signature": "form:C-S|break:-",
+      "leaving_group_signature": "Cl",
+      "reaction_center_atoms": [
+        5,
+        6
+      ],
+      "atom_mapping_status": "available",
+      "atom_mapping_note": null,
+      "protecting_group_action": "none",
+      "protecting_group_introduced": [],
+      "protecting_group_removed": [],
+      "protecting_group_confidence": "medium",
+      "protecting_group_note": null,
+      "protecting_group_target_motif_note": null,
+      "motifs_present_in_target": [],
+      "named_reaction_candidates": [
+        {
+          "name": "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)",
+          "confidence": "medium",
+          "evidence": "방향족 반응 중심에서 C-S 결합 형성; 아릴 할라이드(이탈기 Cl) + 싸이올",
+          "caveat": "Pd/Ni 촉매 C-S 결합이나 염기 조건의 SNAr 로도 같은 결합을 만들 수 있다. 템플릿에 촉매 정보가 없다."
+        }
+      ],
+      "named_reaction_top": "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)",
+      "named_reaction_confidence": "medium",
+      "occurrence_step_count": 1,
+      "occurrence_step_ids": [
+        "R009-S02"
+      ],
+      "occurrence_route_ids": [
+        "R009"
+      ],
+      "occurrence_route_count": 1
+    },
+    {
+      "reaction_id": "X011",
+      "reaction_smiles": "Cc1ccc(S)c(C)c1.Nc1ccccc1Br>>Cc1ccc(Sc2ccccc2Br)c(C)c1",
+      "canonical_reactants": [
+        "Cc1ccc(S)c(C)c1",
+        "Nc1ccccc1Br"
+      ],
+      "canonical_product": "Cc1ccc(Sc2ccccc2Br)c(C)c1",
+      "template_identifier": "fe7b85ae4dbcd28d7d87ad7b0715aea844f346fbc2369cffc9fbc03cb30daa12",
+      "reaction_template": "[c:2]:[c;H0;D3;+0:1](:[c:3])-[S;H0;D2;+0:4]-[c:5]>>N-[c;H0;D3;+0:1](:[c:2]):[c:3].[SH;D1;+0:4]-[c:5]",
+      "template_library_occurrence": 25,
+      "policy_probability": 0.025699999183416367,
+      "policy_name": "uspto",
+      "model_classification": "0.0 Unrecognized",
+      "model_classification_note": "AiZynthFinder 의 반응 분류기가 유형을 인식하지 못했다",
+      "reaction_class": "C-S 결합 형성",
+      "classification_confidence": "high",
+      "classification_evidence": "형성 결합 C-S / 절단 결합 없음 (원자 매핑 기반)",
+      "classification_basis": "atom_mapped_bond_change",
+      "aromatic_reaction_center": true,
+      "formed_bond_types": [
+        "C-S"
+      ],
+      "broken_bond_types": [],
+      "bond_change_signature": "form:C-S|break:-",
+      "leaving_group_signature": "N",
+      "reaction_center_atoms": [
+        6,
+        7
+      ],
+      "atom_mapping_status": "available",
+      "atom_mapping_note": null,
+      "protecting_group_action": "none",
+      "protecting_group_introduced": [],
+      "protecting_group_removed": [],
+      "protecting_group_confidence": "medium",
+      "protecting_group_note": null,
+      "protecting_group_target_motif_note": null,
+      "motifs_present_in_target": [],
+      "named_reaction_candidates": [
+        {
+          "name": "다이아조늄 경유 싸이오에터화 (Sandmeyer 형)",
+          "confidence": "low",
+          "evidence": "C-S 결합이 형성되면서 방향족 탄소의 질소 치환기가 사라진다. 전구체가 아릴 아민이므로 다이아조화가 선행되어야 한다.",
+          "caveat": "템플릿 한 단계가 실제로는 다이아조화와 싸이올화 두 조작을 합친 것이다. 단계 수가 실제보다 적게 보일 수 있다."
+        }
+      ],
+      "named_reaction_top": "다이아조늄 경유 싸이오에터화 (Sandmeyer 형)",
+      "named_reaction_confidence": "low",
+      "occurrence_step_count": 1,
+      "occurrence_step_ids": [
+        "R010-S02"
+      ],
+      "occurrence_route_ids": [
+        "R010"
+      ],
+      "occurrence_route_count": 1
+    },
+    {
+      "reaction_id": "X012",
+      "reaction_smiles": "Brc1ccccc1Br.Cc1ccc(S)c(C)c1>>Cc1ccc(Sc2ccccc2Br)c(C)c1",
+      "canonical_reactants": [
+        "Brc1ccccc1Br",
+        "Cc1ccc(S)c(C)c1"
+      ],
+      "canonical_product": "Cc1ccc(Sc2ccccc2Br)c(C)c1",
+      "template_identifier": "705faca034686d947ef5777cf295d785e67bb71f025bb4a05b740f6a546becff",
+      "reaction_template": "[c:2]:[c;H0;D3;+0:1](:[c:3])-[S;H0;D2;+0:4]-[c:5]>>Br-[c;H0;D3;+0:1](:[c:2]):[c:3].[SH;D1;+0:4]-[c:5]",
+      "template_library_occurrence": 204,
+      "policy_probability": 0.006300000008195639,
+      "policy_name": "uspto",
+      "model_classification": "0.0 Unrecognized",
+      "model_classification_note": "AiZynthFinder 의 반응 분류기가 유형을 인식하지 못했다",
+      "reaction_class": "C-S 결합 형성",
+      "classification_confidence": "high",
+      "classification_evidence": "형성 결합 C-S / 절단 결합 없음 (원자 매핑 기반)",
+      "classification_basis": "atom_mapped_bond_change",
+      "aromatic_reaction_center": true,
+      "formed_bond_types": [
+        "C-S"
+      ],
+      "broken_bond_types": [],
+      "bond_change_signature": "form:C-S|break:-",
+      "leaving_group_signature": "Br",
+      "reaction_center_atoms": [
+        6,
+        7
+      ],
+      "atom_mapping_status": "available",
+      "atom_mapping_note": null,
+      "protecting_group_action": "none",
+      "protecting_group_introduced": [],
+      "protecting_group_removed": [],
+      "protecting_group_confidence": "medium",
+      "protecting_group_note": null,
+      "protecting_group_target_motif_note": null,
+      "motifs_present_in_target": [],
+      "named_reaction_candidates": [
+        {
+          "name": "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)",
+          "confidence": "medium",
+          "evidence": "방향족 반응 중심에서 C-S 결합 형성; 아릴 할라이드(이탈기 Br) + 싸이올",
+          "caveat": "Pd/Ni 촉매 C-S 결합이나 염기 조건의 SNAr 로도 같은 결합을 만들 수 있다. 템플릿에 촉매 정보가 없다."
+        }
+      ],
+      "named_reaction_top": "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)",
+      "named_reaction_confidence": "medium",
+      "occurrence_step_count": 1,
+      "occurrence_step_ids": [
+        "R011-S02"
+      ],
+      "occurrence_route_ids": [
+        "R011"
+      ],
+      "occurrence_route_count": 1
+    },
+    {
+      "reaction_id": "X013",
+      "reaction_smiles": "Cc1ccc(S)c(C)c1.Fc1ccccc1Br>>Cc1ccc(Sc2ccccc2Br)c(C)c1",
+      "canonical_reactants": [
+        "Cc1ccc(S)c(C)c1",
+        "Fc1ccccc1Br"
+      ],
+      "canonical_product": "Cc1ccc(Sc2ccccc2Br)c(C)c1",
+      "template_identifier": "31a57d4a7a8ab1aa8dd69d30f10f7dccd5c7776c796d1d8446e1d280f2dcc7ce",
+      "reaction_template": "[c:2]:[c;H0;D3;+0:1](:[c:3])-[S;H0;D2;+0:4]-[c:5]>>F-[c;H0;D3;+0:1](:[c:2]):[c:3].[SH;D1;+0:4]-[c:5]",
+      "template_library_occurrence": 358,
+      "policy_probability": 0.0052999998442828655,
+      "policy_name": "uspto",
+      "model_classification": "0.0 Unrecognized",
+      "model_classification_note": "AiZynthFinder 의 반응 분류기가 유형을 인식하지 못했다",
+      "reaction_class": "C-S 결합 형성",
+      "classification_confidence": "high",
+      "classification_evidence": "형성 결합 C-S / 절단 결합 없음 (원자 매핑 기반)",
+      "classification_basis": "atom_mapped_bond_change",
+      "aromatic_reaction_center": true,
+      "formed_bond_types": [
+        "C-S"
+      ],
+      "broken_bond_types": [],
+      "bond_change_signature": "form:C-S|break:-",
+      "leaving_group_signature": "F",
+      "reaction_center_atoms": [
+        6,
+        7
+      ],
+      "atom_mapping_status": "available",
+      "atom_mapping_note": null,
+      "protecting_group_action": "none",
+      "protecting_group_introduced": [],
+      "protecting_group_removed": [],
+      "protecting_group_confidence": "medium",
+      "protecting_group_note": null,
+      "protecting_group_target_motif_note": null,
+      "motifs_present_in_target": [],
+      "named_reaction_candidates": [
+        {
+          "name": "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)",
+          "confidence": "medium",
+          "evidence": "방향족 반응 중심에서 C-S 결합 형성; 아릴 할라이드(이탈기 F) + 싸이올",
+          "caveat": "Pd/Ni 촉매 C-S 결합이나 염기 조건의 SNAr 로도 같은 결합을 만들 수 있다. 템플릿에 촉매 정보가 없다."
+        },
+        {
+          "name": "SNAr 에 의한 싸이오에터 형성",
+          "confidence": "low",
+          "evidence": "방향족 반응 중심에서 C-S 결합 형성; 아릴 할라이드(이탈기 F) + 싸이올; 강한 전자끌개 미확인",
+          "caveat": "싸이올레이트는 친핵성이 커서 활성화가 약해도 반응할 수 있으나 확정할 수 없다."
+        }
+      ],
+      "named_reaction_top": "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)",
+      "named_reaction_confidence": "medium",
+      "occurrence_step_count": 1,
+      "occurrence_step_ids": [
+        "R012-S02"
+      ],
+      "occurrence_route_ids": [
+        "R012"
+      ],
+      "occurrence_route_count": 1
+    },
+    {
+      "reaction_id": "X014",
+      "reaction_smiles": "Cc1ccc(S)c(C)c1.Clc1ccccc1Br>>Cc1ccc(Sc2ccccc2Br)c(C)c1",
+      "canonical_reactants": [
+        "Cc1ccc(S)c(C)c1",
+        "Clc1ccccc1Br"
+      ],
+      "canonical_product": "Cc1ccc(Sc2ccccc2Br)c(C)c1",
+      "template_identifier": "18321a94e09882eb844fbec897931c56a45a9ba740fb1d09afc9202b95aa980d",
+      "reaction_template": "[c:2]:[c;H0;D3;+0:1](:[c:3])-[S;H0;D2;+0:4]-[c:5]>>Cl-[c;H0;D3;+0:1](:[c:2]):[c:3].[SH;D1;+0:4]-[c:5]",
+      "template_library_occurrence": 275,
+      "policy_probability": 0.002400000113993883,
+      "policy_name": "uspto",
+      "model_classification": "0.0 Unrecognized",
+      "model_classification_note": "AiZynthFinder 의 반응 분류기가 유형을 인식하지 못했다",
+      "reaction_class": "C-S 결합 형성",
+      "classification_confidence": "high",
+      "classification_evidence": "형성 결합 C-S / 절단 결합 없음 (원자 매핑 기반)",
+      "classification_basis": "atom_mapped_bond_change",
+      "aromatic_reaction_center": true,
+      "formed_bond_types": [
+        "C-S"
+      ],
+      "broken_bond_types": [],
+      "bond_change_signature": "form:C-S|break:-",
+      "leaving_group_signature": "Cl",
+      "reaction_center_atoms": [
+        6,
+        7
+      ],
+      "atom_mapping_status": "available",
+      "atom_mapping_note": null,
+      "protecting_group_action": "none",
+      "protecting_group_introduced": [],
+      "protecting_group_removed": [],
+      "protecting_group_confidence": "medium",
+      "protecting_group_note": null,
+      "protecting_group_target_motif_note": null,
+      "motifs_present_in_target": [],
+      "named_reaction_candidates": [
+        {
+          "name": "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)",
+          "confidence": "medium",
+          "evidence": "방향족 반응 중심에서 C-S 결합 형성; 아릴 할라이드(이탈기 Cl) + 싸이올",
+          "caveat": "Pd/Ni 촉매 C-S 결합이나 염기 조건의 SNAr 로도 같은 결합을 만들 수 있다. 템플릿에 촉매 정보가 없다."
+        }
+      ],
+      "named_reaction_top": "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)",
+      "named_reaction_confidence": "medium",
+      "occurrence_step_count": 1,
+      "occurrence_step_ids": [
+        "R013-S02"
+      ],
+      "occurrence_route_ids": [
+        "R013"
+      ],
+      "occurrence_route_count": 1
+    },
+    {
+      "reaction_id": "X015",
+      "reaction_smiles": "Cc1ccc(Sc2ccccc2N)c(C)c1.ClCCNCCCl>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+      "canonical_reactants": [
+        "Cc1ccc(Sc2ccccc2N)c(C)c1",
+        "ClCCNCCCl"
+      ],
+      "canonical_product": "Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+      "template_identifier": "9acbd909cbeadb2e8eabaddbc4389a50c4eb0012bbd26ee846603e340a120837",
+      "reaction_template": "[CH2;D2;+0:2]1-[CH2;D2;+0:1]-[N;H0;D3;+0:6]-[CH2;D2;+0:5]-[CH2;D2;+0:4]-[NH;D2;+0:3]-1>>Cl-[CH2;D2;+0:1]-[CH2;D2;+0:2]-[NH;D2;+0:3]-[CH2;D2;+0:4]-[CH2;D2;+0:5]-Cl.[NH2;D1;+0:6]",
+      "template_library_occurrence": 215,
+      "policy_probability": 0.08619999885559082,
+      "policy_name": "uspto",
+      "model_classification": "0.0 Unrecognized",
+      "model_classification_note": "AiZynthFinder 의 반응 분류기가 유형을 인식하지 못했다",
+      "reaction_class": "고리 형성 (C-N 2개)",
+      "classification_confidence": "high",
+      "classification_evidence": "형성 결합 C-N,C-N / 절단 결합 없음 (원자 매핑 기반)",
+      "classification_basis": "atom_mapped_bond_change",
+      "aromatic_reaction_center": false,
+      "formed_bond_types": [
+        "C-N",
+        "C-N"
+      ],
+      "broken_bond_types": [],
+      "bond_change_signature": "form:C-N,C-N|break:-",
+      "leaving_group_signature": "Cl,Cl",
+      "reaction_center_atoms": [
+        13,
+        14,
+        18
+      ],
+      "atom_mapping_status": "available",
+      "atom_mapping_note": null,
+      "protecting_group_action": "none",
+      "protecting_group_introduced": [],
+      "protecting_group_removed": [],
+      "protecting_group_confidence": "medium",
+      "protecting_group_note": null,
+      "protecting_group_target_motif_note": null,
+      "motifs_present_in_target": [],
+      "named_reaction_candidates": [
+        {
+          "name": "이중 N-알킬화에 의한 피페라진 고리 형성",
+          "confidence": "medium",
+          "evidence": "C-N 결합 2개가 동시에 형성되며 친전자체는 알킬 다이할라이드(이탈기 Cl,Cl); 친핵체는 아릴 아민",
+          "caveat": "분자간 과알킬화와 올리고머화가 경쟁한다. 고리화 수율은 보통 희석 조건과 염기에 민감하다. 이 단계를 수율 관점에서 검증하려면 실험 근거가 필요하다."
+        }
+      ],
+      "named_reaction_top": "이중 N-알킬화에 의한 피페라진 고리 형성",
+      "named_reaction_confidence": "medium",
+      "occurrence_step_count": 10,
+      "occurrence_step_ids": [
+        "R014-S01",
+        "R015-S01",
+        "R016-S01",
+        "R017-S01",
+        "R018-S01",
+        "R019-S01",
+        "R020-S01",
+        "R021-S01",
+        "R022-S01",
+        "R023-S01"
+      ],
+      "occurrence_route_ids": [
+        "R014",
+        "R015",
+        "R016",
+        "R017",
+        "R018",
+        "R019",
+        "R020",
+        "R021",
+        "R022",
+        "R023"
+      ],
+      "occurrence_route_count": 10
+    },
+    {
+      "reaction_id": "X016",
+      "reaction_smiles": "Cc1ccc(I)c(C)c1.Nc1ccccc1S>>Cc1ccc(Sc2ccccc2N)c(C)c1",
+      "canonical_reactants": [
+        "Cc1ccc(I)c(C)c1",
+        "Nc1ccccc1S"
+      ],
+      "canonical_product": "Cc1ccc(Sc2ccccc2N)c(C)c1",
+      "template_identifier": "4e428eb82ed0428290615289f9a214e559d9b6fb4b4728e3e977da6ce952f992",
+      "reaction_template": "[c:5]-[S;H0;D2;+0:4]-[c;H0;D3;+0:1](:[c:2]):[c:3]>>I-[c;H0;D3;+0:1](:[c:2]):[c:3].[SH;D1;+0:4]-[c:5]",
+      "template_library_occurrence": 290,
+      "policy_probability": 0.1606999933719635,
+      "policy_name": "uspto",
+      "model_classification": "0.0 Unrecognized",
+      "model_classification_note": "AiZynthFinder 의 반응 분류기가 유형을 인식하지 못했다",
+      "reaction_class": "C-S 결합 형성",
+      "classification_confidence": "high",
+      "classification_evidence": "형성 결합 C-S / 절단 결합 없음 (원자 매핑 기반)",
+      "classification_basis": "atom_mapped_bond_change",
+      "aromatic_reaction_center": true,
+      "formed_bond_types": [
+        "C-S"
+      ],
+      "broken_bond_types": [],
+      "bond_change_signature": "form:C-S|break:-",
+      "leaving_group_signature": "I",
+      "reaction_center_atoms": [
+        5,
+        6
+      ],
+      "atom_mapping_status": "available",
+      "atom_mapping_note": null,
+      "protecting_group_action": "none",
+      "protecting_group_introduced": [],
+      "protecting_group_removed": [],
+      "protecting_group_confidence": "medium",
+      "protecting_group_note": null,
+      "protecting_group_target_motif_note": null,
+      "motifs_present_in_target": [],
+      "named_reaction_candidates": [
+        {
+          "name": "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)",
+          "confidence": "medium",
+          "evidence": "방향족 반응 중심에서 C-S 결합 형성; 아릴 할라이드(이탈기 I) + 싸이올",
+          "caveat": "Pd/Ni 촉매 C-S 결합이나 염기 조건의 SNAr 로도 같은 결합을 만들 수 있다. 템플릿에 촉매 정보가 없다."
+        }
+      ],
+      "named_reaction_top": "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)",
+      "named_reaction_confidence": "medium",
+      "occurrence_step_count": 2,
+      "occurrence_step_ids": [
+        "R014-S02",
+        "R039-S02"
+      ],
+      "occurrence_route_ids": [
+        "R014",
+        "R039"
+      ],
+      "occurrence_route_count": 2
+    },
+    {
+      "reaction_id": "X017",
+      "reaction_smiles": "Cc1ccc(Cl)c(C)c1.Nc1ccccc1S>>Cc1ccc(Sc2ccccc2N)c(C)c1",
+      "canonical_reactants": [
+        "Cc1ccc(Cl)c(C)c1",
+        "Nc1ccccc1S"
+      ],
+      "canonical_product": "Cc1ccc(Sc2ccccc2N)c(C)c1",
+      "template_identifier": "18321a94e09882eb844fbec897931c56a45a9ba740fb1d09afc9202b95aa980d",
+      "reaction_template": "[c:2]:[c;H0;D3;+0:1](:[c:3])-[S;H0;D2;+0:4]-[c:5]>>Cl-[c;H0;D3;+0:1](:[c:2]):[c:3].[SH;D1;+0:4]-[c:5]",
+      "template_library_occurrence": 275,
+      "policy_probability": 0.06480000168085098,
+      "policy_name": "uspto",
+      "model_classification": "0.0 Unrecognized",
+      "model_classification_note": "AiZynthFinder 의 반응 분류기가 유형을 인식하지 못했다",
+      "reaction_class": "C-S 결합 형성",
+      "classification_confidence": "high",
+      "classification_evidence": "형성 결합 C-S / 절단 결합 없음 (원자 매핑 기반)",
+      "classification_basis": "atom_mapped_bond_change",
+      "aromatic_reaction_center": true,
+      "formed_bond_types": [
+        "C-S"
+      ],
+      "broken_bond_types": [],
+      "bond_change_signature": "form:C-S|break:-",
+      "leaving_group_signature": "Cl",
+      "reaction_center_atoms": [
+        5,
+        6
+      ],
+      "atom_mapping_status": "available",
+      "atom_mapping_note": null,
+      "protecting_group_action": "none",
+      "protecting_group_introduced": [],
+      "protecting_group_removed": [],
+      "protecting_group_confidence": "medium",
+      "protecting_group_note": null,
+      "protecting_group_target_motif_note": null,
+      "motifs_present_in_target": [],
+      "named_reaction_candidates": [
+        {
+          "name": "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)",
+          "confidence": "medium",
+          "evidence": "방향족 반응 중심에서 C-S 결합 형성; 아릴 할라이드(이탈기 Cl) + 싸이올",
+          "caveat": "Pd/Ni 촉매 C-S 결합이나 염기 조건의 SNAr 로도 같은 결합을 만들 수 있다. 템플릿에 촉매 정보가 없다."
+        }
+      ],
+      "named_reaction_top": "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)",
+      "named_reaction_confidence": "medium",
+      "occurrence_step_count": 2,
+      "occurrence_step_ids": [
+        "R015-S02",
+        "R040-S02"
+      ],
+      "occurrence_route_ids": [
+        "R015",
+        "R040"
+      ],
+      "occurrence_route_count": 2
+    },
+    {
+      "reaction_id": "X018",
+      "reaction_smiles": "Cc1ccc(S)c(C)c1.Nc1ccccc1F>>Cc1ccc(Sc2ccccc2N)c(C)c1",
+      "canonical_reactants": [
+        "Cc1ccc(S)c(C)c1",
+        "Nc1ccccc1F"
+      ],
+      "canonical_product": "Cc1ccc(Sc2ccccc2N)c(C)c1",
+      "template_identifier": "31a57d4a7a8ab1aa8dd69d30f10f7dccd5c7776c796d1d8446e1d280f2dcc7ce",
+      "reaction_template": "[c:2]:[c;H0;D3;+0:1](:[c:3])-[S;H0;D2;+0:4]-[c:5]>>F-[c;H0;D3;+0:1](:[c:2]):[c:3].[SH;D1;+0:4]-[c:5]",
+      "template_library_occurrence": 358,
+      "policy_probability": 0.03739999979734421,
+      "policy_name": "uspto",
+      "model_classification": "0.0 Unrecognized",
+      "model_classification_note": "AiZynthFinder 의 반응 분류기가 유형을 인식하지 못했다",
+      "reaction_class": "C-S 결합 형성",
+      "classification_confidence": "high",
+      "classification_evidence": "형성 결합 C-S / 절단 결합 없음 (원자 매핑 기반)",
+      "classification_basis": "atom_mapped_bond_change",
+      "aromatic_reaction_center": true,
+      "formed_bond_types": [
+        "C-S"
+      ],
+      "broken_bond_types": [],
+      "bond_change_signature": "form:C-S|break:-",
+      "leaving_group_signature": "F",
+      "reaction_center_atoms": [
+        6,
+        7
+      ],
+      "atom_mapping_status": "available",
+      "atom_mapping_note": null,
+      "protecting_group_action": "none",
+      "protecting_group_introduced": [],
+      "protecting_group_removed": [],
+      "protecting_group_confidence": "medium",
+      "protecting_group_note": null,
+      "protecting_group_target_motif_note": null,
+      "motifs_present_in_target": [],
+      "named_reaction_candidates": [
+        {
+          "name": "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)",
+          "confidence": "medium",
+          "evidence": "방향족 반응 중심에서 C-S 결합 형성; 아릴 할라이드(이탈기 F) + 싸이올",
+          "caveat": "Pd/Ni 촉매 C-S 결합이나 염기 조건의 SNAr 로도 같은 결합을 만들 수 있다. 템플릿에 촉매 정보가 없다."
+        },
+        {
+          "name": "SNAr 에 의한 싸이오에터 형성",
+          "confidence": "low",
+          "evidence": "방향족 반응 중심에서 C-S 결합 형성; 아릴 할라이드(이탈기 F) + 싸이올; 강한 전자끌개 미확인",
+          "caveat": "싸이올레이트는 친핵성이 커서 활성화가 약해도 반응할 수 있으나 확정할 수 없다."
+        }
+      ],
+      "named_reaction_top": "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)",
+      "named_reaction_confidence": "medium",
+      "occurrence_step_count": 2,
+      "occurrence_step_ids": [
+        "R016-S02",
+        "R041-S02"
+      ],
+      "occurrence_route_ids": [
+        "R016",
+        "R041"
+      ],
+      "occurrence_route_count": 2
+    },
+    {
+      "reaction_id": "X019",
+      "reaction_smiles": "Cc1ccc(Br)c(C)c1.Nc1ccccc1S>>Cc1ccc(Sc2ccccc2N)c(C)c1",
+      "canonical_reactants": [
+        "Cc1ccc(Br)c(C)c1",
+        "Nc1ccccc1S"
+      ],
+      "canonical_product": "Cc1ccc(Sc2ccccc2N)c(C)c1",
+      "template_identifier": "705faca034686d947ef5777cf295d785e67bb71f025bb4a05b740f6a546becff",
+      "reaction_template": "[c:2]:[c;H0;D3;+0:1](:[c:3])-[S;H0;D2;+0:4]-[c:5]>>Br-[c;H0;D3;+0:1](:[c:2]):[c:3].[SH;D1;+0:4]-[c:5]",
+      "template_library_occurrence": 204,
+      "policy_probability": 0.014299999922513962,
+      "policy_name": "uspto",
+      "model_classification": "0.0 Unrecognized",
+      "model_classification_note": "AiZynthFinder 의 반응 분류기가 유형을 인식하지 못했다",
+      "reaction_class": "C-S 결합 형성",
+      "classification_confidence": "high",
+      "classification_evidence": "형성 결합 C-S / 절단 결합 없음 (원자 매핑 기반)",
+      "classification_basis": "atom_mapped_bond_change",
+      "aromatic_reaction_center": true,
+      "formed_bond_types": [
+        "C-S"
+      ],
+      "broken_bond_types": [],
+      "bond_change_signature": "form:C-S|break:-",
+      "leaving_group_signature": "Br",
+      "reaction_center_atoms": [
+        5,
+        6
+      ],
+      "atom_mapping_status": "available",
+      "atom_mapping_note": null,
+      "protecting_group_action": "none",
+      "protecting_group_introduced": [],
+      "protecting_group_removed": [],
+      "protecting_group_confidence": "medium",
+      "protecting_group_note": null,
+      "protecting_group_target_motif_note": null,
+      "motifs_present_in_target": [],
+      "named_reaction_candidates": [
+        {
+          "name": "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)",
+          "confidence": "medium",
+          "evidence": "방향족 반응 중심에서 C-S 결합 형성; 아릴 할라이드(이탈기 Br) + 싸이올",
+          "caveat": "Pd/Ni 촉매 C-S 결합이나 염기 조건의 SNAr 로도 같은 결합을 만들 수 있다. 템플릿에 촉매 정보가 없다."
+        }
+      ],
+      "named_reaction_top": "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)",
+      "named_reaction_confidence": "medium",
+      "occurrence_step_count": 2,
+      "occurrence_step_ids": [
+        "R017-S02",
+        "R042-S02"
+      ],
+      "occurrence_route_ids": [
+        "R017",
+        "R042"
+      ],
+      "occurrence_route_count": 2
+    },
+    {
+      "reaction_id": "X020",
+      "reaction_smiles": "Cc1ccc(S)c(C)c1.Nc1ccccc1N>>Cc1ccc(Sc2ccccc2N)c(C)c1",
+      "canonical_reactants": [
+        "Cc1ccc(S)c(C)c1",
+        "Nc1ccccc1N"
+      ],
+      "canonical_product": "Cc1ccc(Sc2ccccc2N)c(C)c1",
+      "template_identifier": "fe7b85ae4dbcd28d7d87ad7b0715aea844f346fbc2369cffc9fbc03cb30daa12",
+      "reaction_template": "[c:2]:[c;H0;D3;+0:1](:[c:3])-[S;H0;D2;+0:4]-[c:5]>>N-[c;H0;D3;+0:1](:[c:2]):[c:3].[SH;D1;+0:4]-[c:5]",
+      "template_library_occurrence": 25,
+      "policy_probability": 0.008299999870359898,
+      "policy_name": "uspto",
+      "model_classification": "0.0 Unrecognized",
+      "model_classification_note": "AiZynthFinder 의 반응 분류기가 유형을 인식하지 못했다",
+      "reaction_class": "C-S 결합 형성",
+      "classification_confidence": "high",
+      "classification_evidence": "형성 결합 C-S / 절단 결합 없음 (원자 매핑 기반)",
+      "classification_basis": "atom_mapped_bond_change",
+      "aromatic_reaction_center": true,
+      "formed_bond_types": [
+        "C-S"
+      ],
+      "broken_bond_types": [],
+      "bond_change_signature": "form:C-S|break:-",
+      "leaving_group_signature": "N",
+      "reaction_center_atoms": [
+        6,
+        7
+      ],
+      "atom_mapping_status": "available",
+      "atom_mapping_note": null,
+      "protecting_group_action": "none",
+      "protecting_group_introduced": [],
+      "protecting_group_removed": [],
+      "protecting_group_confidence": "medium",
+      "protecting_group_note": null,
+      "protecting_group_target_motif_note": null,
+      "motifs_present_in_target": [],
+      "named_reaction_candidates": [
+        {
+          "name": "다이아조늄 경유 싸이오에터화 (Sandmeyer 형)",
+          "confidence": "low",
+          "evidence": "C-S 결합이 형성되면서 방향족 탄소의 질소 치환기가 사라진다. 전구체가 아릴 아민이므로 다이아조화가 선행되어야 한다.",
+          "caveat": "템플릿 한 단계가 실제로는 다이아조화와 싸이올화 두 조작을 합친 것이다. 단계 수가 실제보다 적게 보일 수 있다."
+        }
+      ],
+      "named_reaction_top": "다이아조늄 경유 싸이오에터화 (Sandmeyer 형)",
+      "named_reaction_confidence": "low",
+      "occurrence_step_count": 2,
+      "occurrence_step_ids": [
+        "R018-S02",
+        "R043-S02"
+      ],
+      "occurrence_route_ids": [
+        "R018",
+        "R043"
+      ],
+      "occurrence_route_count": 2
+    },
+    {
+      "reaction_id": "X021",
+      "reaction_smiles": "Cc1ccc(S)c(C)c1.Nc1ccccc1I>>Cc1ccc(Sc2ccccc2N)c(C)c1",
+      "canonical_reactants": [
+        "Cc1ccc(S)c(C)c1",
+        "Nc1ccccc1I"
+      ],
+      "canonical_product": "Cc1ccc(Sc2ccccc2N)c(C)c1",
+      "template_identifier": "4e428eb82ed0428290615289f9a214e559d9b6fb4b4728e3e977da6ce952f992",
+      "reaction_template": "[c:5]-[S;H0;D2;+0:4]-[c;H0;D3;+0:1](:[c:2]):[c:3]>>I-[c;H0;D3;+0:1](:[c:2]):[c:3].[SH;D1;+0:4]-[c:5]",
+      "template_library_occurrence": 290,
+      "policy_probability": 0.1606999933719635,
+      "policy_name": "uspto",
+      "model_classification": "0.0 Unrecognized",
+      "model_classification_note": "AiZynthFinder 의 반응 분류기가 유형을 인식하지 못했다",
+      "reaction_class": "C-S 결합 형성",
+      "classification_confidence": "high",
+      "classification_evidence": "형성 결합 C-S / 절단 결합 없음 (원자 매핑 기반)",
+      "classification_basis": "atom_mapped_bond_change",
+      "aromatic_reaction_center": true,
+      "formed_bond_types": [
+        "C-S"
+      ],
+      "broken_bond_types": [],
+      "bond_change_signature": "form:C-S|break:-",
+      "leaving_group_signature": "I",
+      "reaction_center_atoms": [
+        6,
+        7
+      ],
+      "atom_mapping_status": "available",
+      "atom_mapping_note": null,
+      "protecting_group_action": "none",
+      "protecting_group_introduced": [],
+      "protecting_group_removed": [],
+      "protecting_group_confidence": "medium",
+      "protecting_group_note": null,
+      "protecting_group_target_motif_note": null,
+      "motifs_present_in_target": [],
+      "named_reaction_candidates": [
+        {
+          "name": "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)",
+          "confidence": "medium",
+          "evidence": "방향족 반응 중심에서 C-S 결합 형성; 아릴 할라이드(이탈기 I) + 싸이올",
+          "caveat": "Pd/Ni 촉매 C-S 결합이나 염기 조건의 SNAr 로도 같은 결합을 만들 수 있다. 템플릿에 촉매 정보가 없다."
+        }
+      ],
+      "named_reaction_top": "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)",
+      "named_reaction_confidence": "medium",
+      "occurrence_step_count": 2,
+      "occurrence_step_ids": [
+        "R019-S02",
+        "R044-S02"
+      ],
+      "occurrence_route_ids": [
+        "R019",
+        "R044"
+      ],
+      "occurrence_route_count": 2
+    },
+    {
+      "reaction_id": "X022",
+      "reaction_smiles": "Cc1ccc(S)c(C)c1.Nc1ccccc1Cl>>Cc1ccc(Sc2ccccc2N)c(C)c1",
+      "canonical_reactants": [
+        "Cc1ccc(S)c(C)c1",
+        "Nc1ccccc1Cl"
+      ],
+      "canonical_product": "Cc1ccc(Sc2ccccc2N)c(C)c1",
+      "template_identifier": "18321a94e09882eb844fbec897931c56a45a9ba740fb1d09afc9202b95aa980d",
+      "reaction_template": "[c:2]:[c;H0;D3;+0:1](:[c:3])-[S;H0;D2;+0:4]-[c:5]>>Cl-[c;H0;D3;+0:1](:[c:2]):[c:3].[SH;D1;+0:4]-[c:5]",
+      "template_library_occurrence": 275,
+      "policy_probability": 0.06480000168085098,
+      "policy_name": "uspto",
+      "model_classification": "0.0 Unrecognized",
+      "model_classification_note": "AiZynthFinder 의 반응 분류기가 유형을 인식하지 못했다",
+      "reaction_class": "C-S 결합 형성",
+      "classification_confidence": "high",
+      "classification_evidence": "형성 결합 C-S / 절단 결합 없음 (원자 매핑 기반)",
+      "classification_basis": "atom_mapped_bond_change",
+      "aromatic_reaction_center": true,
+      "formed_bond_types": [
+        "C-S"
+      ],
+      "broken_bond_types": [],
+      "bond_change_signature": "form:C-S|break:-",
+      "leaving_group_signature": "Cl",
+      "reaction_center_atoms": [
+        6,
+        7
+      ],
+      "atom_mapping_status": "available",
+      "atom_mapping_note": null,
+      "protecting_group_action": "none",
+      "protecting_group_introduced": [],
+      "protecting_group_removed": [],
+      "protecting_group_confidence": "medium",
+      "protecting_group_note": null,
+      "protecting_group_target_motif_note": null,
+      "motifs_present_in_target": [],
+      "named_reaction_candidates": [
+        {
+          "name": "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)",
+          "confidence": "medium",
+          "evidence": "방향족 반응 중심에서 C-S 결합 형성; 아릴 할라이드(이탈기 Cl) + 싸이올",
+          "caveat": "Pd/Ni 촉매 C-S 결합이나 염기 조건의 SNAr 로도 같은 결합을 만들 수 있다. 템플릿에 촉매 정보가 없다."
+        }
+      ],
+      "named_reaction_top": "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)",
+      "named_reaction_confidence": "medium",
+      "occurrence_step_count": 2,
+      "occurrence_step_ids": [
+        "R020-S02",
+        "R045-S02"
+      ],
+      "occurrence_route_ids": [
+        "R020",
+        "R045"
+      ],
+      "occurrence_route_count": 2
+    },
+    {
+      "reaction_id": "X023",
+      "reaction_smiles": "Cc1ccc(F)c(C)c1.Nc1ccccc1S>>Cc1ccc(Sc2ccccc2N)c(C)c1",
+      "canonical_reactants": [
+        "Cc1ccc(F)c(C)c1",
+        "Nc1ccccc1S"
+      ],
+      "canonical_product": "Cc1ccc(Sc2ccccc2N)c(C)c1",
+      "template_identifier": "31a57d4a7a8ab1aa8dd69d30f10f7dccd5c7776c796d1d8446e1d280f2dcc7ce",
+      "reaction_template": "[c:2]:[c;H0;D3;+0:1](:[c:3])-[S;H0;D2;+0:4]-[c:5]>>F-[c;H0;D3;+0:1](:[c:2]):[c:3].[SH;D1;+0:4]-[c:5]",
+      "template_library_occurrence": 358,
+      "policy_probability": 0.03739999979734421,
+      "policy_name": "uspto",
+      "model_classification": "0.0 Unrecognized",
+      "model_classification_note": "AiZynthFinder 의 반응 분류기가 유형을 인식하지 못했다",
+      "reaction_class": "C-S 결합 형성",
+      "classification_confidence": "high",
+      "classification_evidence": "형성 결합 C-S / 절단 결합 없음 (원자 매핑 기반)",
+      "classification_basis": "atom_mapped_bond_change",
+      "aromatic_reaction_center": true,
+      "formed_bond_types": [
+        "C-S"
+      ],
+      "broken_bond_types": [],
+      "bond_change_signature": "form:C-S|break:-",
+      "leaving_group_signature": "F",
+      "reaction_center_atoms": [
+        5,
+        6
+      ],
+      "atom_mapping_status": "available",
+      "atom_mapping_note": null,
+      "protecting_group_action": "none",
+      "protecting_group_introduced": [],
+      "protecting_group_removed": [],
+      "protecting_group_confidence": "medium",
+      "protecting_group_note": null,
+      "protecting_group_target_motif_note": null,
+      "motifs_present_in_target": [],
+      "named_reaction_candidates": [
+        {
+          "name": "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)",
+          "confidence": "medium",
+          "evidence": "방향족 반응 중심에서 C-S 결합 형성; 아릴 할라이드(이탈기 F) + 싸이올",
+          "caveat": "Pd/Ni 촉매 C-S 결합이나 염기 조건의 SNAr 로도 같은 결합을 만들 수 있다. 템플릿에 촉매 정보가 없다."
+        },
+        {
+          "name": "SNAr 에 의한 싸이오에터 형성",
+          "confidence": "low",
+          "evidence": "방향족 반응 중심에서 C-S 결합 형성; 아릴 할라이드(이탈기 F) + 싸이올; 강한 전자끌개 미확인",
+          "caveat": "싸이올레이트는 친핵성이 커서 활성화가 약해도 반응할 수 있으나 확정할 수 없다."
+        }
+      ],
+      "named_reaction_top": "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)",
+      "named_reaction_confidence": "medium",
+      "occurrence_step_count": 2,
+      "occurrence_step_ids": [
+        "R021-S02",
+        "R046-S02"
+      ],
+      "occurrence_route_ids": [
+        "R021",
+        "R046"
+      ],
+      "occurrence_route_count": 2
+    },
+    {
+      "reaction_id": "X024",
+      "reaction_smiles": "Cc1ccc(S)c(C)c1.Nc1ccccc1Br>>Cc1ccc(Sc2ccccc2N)c(C)c1",
+      "canonical_reactants": [
+        "Cc1ccc(S)c(C)c1",
+        "Nc1ccccc1Br"
+      ],
+      "canonical_product": "Cc1ccc(Sc2ccccc2N)c(C)c1",
+      "template_identifier": "705faca034686d947ef5777cf295d785e67bb71f025bb4a05b740f6a546becff",
+      "reaction_template": "[c:2]:[c;H0;D3;+0:1](:[c:3])-[S;H0;D2;+0:4]-[c:5]>>Br-[c;H0;D3;+0:1](:[c:2]):[c:3].[SH;D1;+0:4]-[c:5]",
+      "template_library_occurrence": 204,
+      "policy_probability": 0.014299999922513962,
+      "policy_name": "uspto",
+      "model_classification": "0.0 Unrecognized",
+      "model_classification_note": "AiZynthFinder 의 반응 분류기가 유형을 인식하지 못했다",
+      "reaction_class": "C-S 결합 형성",
+      "classification_confidence": "high",
+      "classification_evidence": "형성 결합 C-S / 절단 결합 없음 (원자 매핑 기반)",
+      "classification_basis": "atom_mapped_bond_change",
+      "aromatic_reaction_center": true,
+      "formed_bond_types": [
+        "C-S"
+      ],
+      "broken_bond_types": [],
+      "bond_change_signature": "form:C-S|break:-",
+      "leaving_group_signature": "Br",
+      "reaction_center_atoms": [
+        6,
+        7
+      ],
+      "atom_mapping_status": "available",
+      "atom_mapping_note": null,
+      "protecting_group_action": "none",
+      "protecting_group_introduced": [],
+      "protecting_group_removed": [],
+      "protecting_group_confidence": "medium",
+      "protecting_group_note": null,
+      "protecting_group_target_motif_note": null,
+      "motifs_present_in_target": [],
+      "named_reaction_candidates": [
+        {
+          "name": "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)",
+          "confidence": "medium",
+          "evidence": "방향족 반응 중심에서 C-S 결합 형성; 아릴 할라이드(이탈기 Br) + 싸이올",
+          "caveat": "Pd/Ni 촉매 C-S 결합이나 염기 조건의 SNAr 로도 같은 결합을 만들 수 있다. 템플릿에 촉매 정보가 없다."
+        }
+      ],
+      "named_reaction_top": "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)",
+      "named_reaction_confidence": "medium",
+      "occurrence_step_count": 2,
+      "occurrence_step_ids": [
+        "R022-S02",
+        "R047-S02"
+      ],
+      "occurrence_route_ids": [
+        "R022",
+        "R047"
+      ],
+      "occurrence_route_count": 2
+    },
+    {
+      "reaction_id": "X025",
+      "reaction_smiles": "Cc1ccc(N)c(C)c1.Nc1ccccc1S>>Cc1ccc(Sc2ccccc2N)c(C)c1",
+      "canonical_reactants": [
+        "Cc1ccc(N)c(C)c1",
+        "Nc1ccccc1S"
+      ],
+      "canonical_product": "Cc1ccc(Sc2ccccc2N)c(C)c1",
+      "template_identifier": "fe7b85ae4dbcd28d7d87ad7b0715aea844f346fbc2369cffc9fbc03cb30daa12",
+      "reaction_template": "[c:2]:[c;H0;D3;+0:1](:[c:3])-[S;H0;D2;+0:4]-[c:5]>>N-[c;H0;D3;+0:1](:[c:2]):[c:3].[SH;D1;+0:4]-[c:5]",
+      "template_library_occurrence": 25,
+      "policy_probability": 0.008299999870359898,
+      "policy_name": "uspto",
+      "model_classification": "0.0 Unrecognized",
+      "model_classification_note": "AiZynthFinder 의 반응 분류기가 유형을 인식하지 못했다",
+      "reaction_class": "C-S 결합 형성",
+      "classification_confidence": "high",
+      "classification_evidence": "형성 결합 C-S / 절단 결합 없음 (원자 매핑 기반)",
+      "classification_basis": "atom_mapped_bond_change",
+      "aromatic_reaction_center": true,
+      "formed_bond_types": [
+        "C-S"
+      ],
+      "broken_bond_types": [],
+      "bond_change_signature": "form:C-S|break:-",
+      "leaving_group_signature": "N",
+      "reaction_center_atoms": [
+        5,
+        6
+      ],
+      "atom_mapping_status": "available",
+      "atom_mapping_note": null,
+      "protecting_group_action": "none",
+      "protecting_group_introduced": [],
+      "protecting_group_removed": [],
+      "protecting_group_confidence": "medium",
+      "protecting_group_note": null,
+      "protecting_group_target_motif_note": null,
+      "motifs_present_in_target": [],
+      "named_reaction_candidates": [
+        {
+          "name": "다이아조늄 경유 싸이오에터화 (Sandmeyer 형)",
+          "confidence": "low",
+          "evidence": "C-S 결합이 형성되면서 방향족 탄소의 질소 치환기가 사라진다. 전구체가 아릴 아민이므로 다이아조화가 선행되어야 한다.",
+          "caveat": "템플릿 한 단계가 실제로는 다이아조화와 싸이올화 두 조작을 합친 것이다. 단계 수가 실제보다 적게 보일 수 있다."
+        }
+      ],
+      "named_reaction_top": "다이아조늄 경유 싸이오에터화 (Sandmeyer 형)",
+      "named_reaction_confidence": "low",
+      "occurrence_step_count": 2,
+      "occurrence_step_ids": [
+        "R023-S02",
+        "R048-S02"
+      ],
+      "occurrence_route_ids": [
+        "R023",
+        "R048"
+      ],
+      "occurrence_route_count": 2
+    },
+    {
+      "reaction_id": "X026",
+      "reaction_smiles": "Cc1ccc(S)c(C)c1.Ic1ccccc1N1CCNCC1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+      "canonical_reactants": [
+        "Cc1ccc(S)c(C)c1",
+        "Ic1ccccc1N1CCNCC1"
+      ],
+      "canonical_product": "Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+      "template_identifier": "4e428eb82ed0428290615289f9a214e559d9b6fb4b4728e3e977da6ce952f992",
+      "reaction_template": "[c:5]-[S;H0;D2;+0:4]-[c;H0;D3;+0:1](:[c:2]):[c:3]>>I-[c;H0;D3;+0:1](:[c:2]):[c:3].[SH;D1;+0:4]-[c:5]",
+      "template_library_occurrence": 290,
+      "policy_probability": 0.0632999986410141,
+      "policy_name": "uspto",
+      "model_classification": "0.0 Unrecognized",
+      "model_classification_note": "AiZynthFinder 의 반응 분류기가 유형을 인식하지 못했다",
+      "reaction_class": "C-S 결합 형성",
+      "classification_confidence": "high",
+      "classification_evidence": "형성 결합 C-S / 절단 결합 없음 (원자 매핑 기반)",
+      "classification_basis": "atom_mapped_bond_change",
+      "aromatic_reaction_center": true,
+      "formed_bond_types": [
+        "C-S"
+      ],
+      "broken_bond_types": [],
+      "bond_change_signature": "form:C-S|break:-",
+      "leaving_group_signature": "I",
+      "reaction_center_atoms": [
+        6,
+        7
+      ],
+      "atom_mapping_status": "available",
+      "atom_mapping_note": null,
+      "protecting_group_action": "none",
+      "protecting_group_introduced": [],
+      "protecting_group_removed": [],
+      "protecting_group_confidence": "medium",
+      "protecting_group_note": null,
+      "protecting_group_target_motif_note": null,
+      "motifs_present_in_target": [],
+      "named_reaction_candidates": [
+        {
+          "name": "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)",
+          "confidence": "medium",
+          "evidence": "방향족 반응 중심에서 C-S 결합 형성; 아릴 할라이드(이탈기 I) + 싸이올",
+          "caveat": "Pd/Ni 촉매 C-S 결합이나 염기 조건의 SNAr 로도 같은 결합을 만들 수 있다. 템플릿에 촉매 정보가 없다."
+        }
+      ],
+      "named_reaction_top": "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)",
+      "named_reaction_confidence": "medium",
+      "occurrence_step_count": 2,
+      "occurrence_step_ids": [
+        "R024-S01",
+        "R025-S01"
+      ],
+      "occurrence_route_ids": [
+        "R024",
+        "R025"
+      ],
+      "occurrence_route_count": 2
+    },
+    {
+      "reaction_id": "X027",
+      "reaction_smiles": "ClCCNCCCl.Nc1ccccc1I>>Ic1ccccc1N1CCNCC1",
+      "canonical_reactants": [
+        "ClCCNCCCl",
+        "Nc1ccccc1I"
+      ],
+      "canonical_product": "Ic1ccccc1N1CCNCC1",
+      "template_identifier": "9acbd909cbeadb2e8eabaddbc4389a50c4eb0012bbd26ee846603e340a120837",
+      "reaction_template": "[CH2;D2;+0:2]1-[CH2;D2;+0:1]-[N;H0;D3;+0:6]-[CH2;D2;+0:5]-[CH2;D2;+0:4]-[NH;D2;+0:3]-1>>Cl-[CH2;D2;+0:1]-[CH2;D2;+0:2]-[NH;D2;+0:3]-[CH2;D2;+0:4]-[CH2;D2;+0:5]-Cl.[NH2;D1;+0:6]",
+      "template_library_occurrence": 215,
+      "policy_probability": 0.2590999901294708,
+      "policy_name": "uspto",
+      "model_classification": "0.0 Unrecognized",
+      "model_classification_note": "AiZynthFinder 의 반응 분류기가 유형을 인식하지 못했다",
+      "reaction_class": "고리 형성 (C-N 2개)",
+      "classification_confidence": "high",
+      "classification_evidence": "형성 결합 C-N,C-N / 절단 결합 없음 (원자 매핑 기반)",
+      "classification_basis": "atom_mapped_bond_change",
+      "aromatic_reaction_center": false,
+      "formed_bond_types": [
+        "C-N",
+        "C-N"
+      ],
+      "broken_bond_types": [],
+      "bond_change_signature": "form:C-N,C-N|break:-",
+      "leaving_group_signature": "Cl,Cl",
+      "reaction_center_atoms": [
+        13,
+        14,
+        18
+      ],
+      "atom_mapping_status": "available",
+      "atom_mapping_note": null,
+      "protecting_group_action": "none",
+      "protecting_group_introduced": [],
+      "protecting_group_removed": [],
+      "protecting_group_confidence": "medium",
+      "protecting_group_note": null,
+      "protecting_group_target_motif_note": null,
+      "motifs_present_in_target": [],
+      "named_reaction_candidates": [
+        {
+          "name": "이중 N-알킬화에 의한 피페라진 고리 형성",
+          "confidence": "medium",
+          "evidence": "C-N 결합 2개가 동시에 형성되며 친전자체는 알킬 다이할라이드(이탈기 Cl,Cl); 친핵체는 아릴 아민",
+          "caveat": "분자간 과알킬화와 올리고머화가 경쟁한다. 고리화 수율은 보통 희석 조건과 염기에 민감하다. 이 단계를 수율 관점에서 검증하려면 실험 근거가 필요하다."
+        }
+      ],
+      "named_reaction_top": "이중 N-알킬화에 의한 피페라진 고리 형성",
+      "named_reaction_confidence": "medium",
+      "occurrence_step_count": 1,
+      "occurrence_step_ids": [
+        "R024-S02"
+      ],
+      "occurrence_route_ids": [
+        "R024"
+      ],
+      "occurrence_route_count": 1
+    },
+    {
+      "reaction_id": "X028",
+      "reaction_smiles": "C1CNCCN1.Fc1ccccc1I>>Ic1ccccc1N1CCNCC1",
+      "canonical_reactants": [
+        "C1CNCCN1",
+        "Fc1ccccc1I"
+      ],
+      "canonical_product": "Ic1ccccc1N1CCNCC1",
+      "template_identifier": "1fac7487b0551c528bb394c17f7f21f3acf15e4fe0c29ea1c46f930e48de1055",
+      "reaction_template": "[C:4]-[N;H0;D3;+0:5](-[C:6])-[c;H0;D3;+0:1](:[c:2]):[c:3]>>F-[c;H0;D3;+0:1](:[c:2]):[c:3].[C:4]-[NH;D2;+0:5]-[C:6]",
+      "template_library_occurrence": 3981,
+      "policy_probability": 0.04690000042319298,
+      "policy_name": "uspto",
+      "model_classification": "0.0 Unrecognized",
+      "model_classification_note": "AiZynthFinder 의 반응 분류기가 유형을 인식하지 못했다",
+      "reaction_class": "C-N 결합 형성",
+      "classification_confidence": "high",
+      "classification_evidence": "형성 결합 C-N / 절단 결합 없음 (원자 매핑 기반)",
+      "classification_basis": "atom_mapped_bond_change",
+      "aromatic_reaction_center": true,
+      "formed_bond_types": [
+        "C-N"
+      ],
+      "broken_bond_types": [],
+      "bond_change_signature": "form:C-N|break:-",
+      "leaving_group_signature": "F",
+      "reaction_center_atoms": [
+        12,
+        13
+      ],
+      "atom_mapping_status": "available",
+      "atom_mapping_note": null,
+      "protecting_group_action": "none",
+      "protecting_group_introduced": [],
+      "protecting_group_removed": [],
+      "protecting_group_confidence": "medium",
+      "protecting_group_note": null,
+      "protecting_group_target_motif_note": null,
+      "motifs_present_in_target": [],
+      "named_reaction_candidates": [
+        {
+          "name": "SNAr (친핵성 방향족 치환)",
+          "confidence": "low",
+          "evidence": "방향족 반응 중심에서 C-N 결합 형성; 친전자체는 아릴 할라이드(이탈기 F); 친핵체는 고리형 2차 아민; 고리에서 강한 전자끌개를 확인하지 못함",
+          "caveat": "아릴 플루오라이드의 SNAr 는 보통 강한 전자끌개가 필요하다. 활성화기가 없으면 가혹한 조건이나 금속 촉매가 필요하다."
+        }
+      ],
+      "named_reaction_top": "SNAr (친핵성 방향족 치환)",
+      "named_reaction_confidence": "low",
+      "occurrence_step_count": 1,
+      "occurrence_step_ids": [
+        "R025-S02"
+      ],
+      "occurrence_route_ids": [
+        "R025"
+      ],
+      "occurrence_route_count": 1
+    },
+    {
+      "reaction_id": "X029",
+      "reaction_smiles": "C1CNCCN1.Cc1ccc(Sc2ccccc2F)c(C)c1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+      "canonical_reactants": [
+        "C1CNCCN1",
+        "Cc1ccc(Sc2ccccc2F)c(C)c1"
+      ],
+      "canonical_product": "Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+      "template_identifier": "1fac7487b0551c528bb394c17f7f21f3acf15e4fe0c29ea1c46f930e48de1055",
+      "reaction_template": "[C:4]-[N;H0;D3;+0:5](-[C:6])-[c;H0;D3;+0:1](:[c:2]):[c:3]>>F-[c;H0;D3;+0:1](:[c:2]):[c:3].[C:4]-[NH;D2;+0:5]-[C:6]",
+      "template_library_occurrence": 3981,
+      "policy_probability": 0.010300000198185444,
+      "policy_name": "uspto",
+      "model_classification": "0.0 Unrecognized",
+      "model_classification_note": "AiZynthFinder 의 반응 분류기가 유형을 인식하지 못했다",
+      "reaction_class": "C-N 결합 형성",
+      "classification_confidence": "high",
+      "classification_evidence": "형성 결합 C-N / 절단 결합 없음 (원자 매핑 기반)",
+      "classification_basis": "atom_mapped_bond_change",
+      "aromatic_reaction_center": true,
+      "formed_bond_types": [
+        "C-N"
+      ],
+      "broken_bond_types": [],
+      "bond_change_signature": "form:C-N|break:-",
+      "leaving_group_signature": "F",
+      "reaction_center_atoms": [
+        12,
+        13
+      ],
+      "atom_mapping_status": "available",
+      "atom_mapping_note": null,
+      "protecting_group_action": "none",
+      "protecting_group_introduced": [],
+      "protecting_group_removed": [],
+      "protecting_group_confidence": "medium",
+      "protecting_group_note": null,
+      "protecting_group_target_motif_note": null,
+      "motifs_present_in_target": [],
+      "named_reaction_candidates": [
+        {
+          "name": "SNAr (친핵성 방향족 치환)",
+          "confidence": "low",
+          "evidence": "방향족 반응 중심에서 C-N 결합 형성; 친전자체는 아릴 할라이드(이탈기 F); 친핵체는 고리형 2차 아민; 고리에서 강한 전자끌개를 확인하지 못함",
+          "caveat": "아릴 플루오라이드의 SNAr 는 보통 강한 전자끌개가 필요하다. 활성화기가 없으면 가혹한 조건이나 금속 촉매가 필요하다."
+        }
+      ],
+      "named_reaction_top": "SNAr (친핵성 방향족 치환)",
+      "named_reaction_confidence": "low",
+      "occurrence_step_count": 10,
+      "occurrence_step_ids": [
+        "R026-S01",
+        "R027-S01",
+        "R028-S01",
+        "R029-S01",
+        "R030-S01",
+        "R031-S01",
+        "R032-S01",
+        "R033-S01",
+        "R034-S01",
+        "R035-S01"
+      ],
+      "occurrence_route_ids": [
+        "R026",
+        "R027",
+        "R028",
+        "R029",
+        "R030",
+        "R031",
+        "R032",
+        "R033",
+        "R034",
+        "R035"
+      ],
+      "occurrence_route_count": 10
+    },
+    {
+      "reaction_id": "X030",
+      "reaction_smiles": "Cc1ccc(S)c(C)c1.Fc1ccccc1I>>Cc1ccc(Sc2ccccc2F)c(C)c1",
+      "canonical_reactants": [
+        "Cc1ccc(S)c(C)c1",
+        "Fc1ccccc1I"
+      ],
+      "canonical_product": "Cc1ccc(Sc2ccccc2F)c(C)c1",
+      "template_identifier": "4e428eb82ed0428290615289f9a214e559d9b6fb4b4728e3e977da6ce952f992",
+      "reaction_template": "[c:5]-[S;H0;D2;+0:4]-[c;H0;D3;+0:1](:[c:2]):[c:3]>>I-[c;H0;D3;+0:1](:[c:2]):[c:3].[SH;D1;+0:4]-[c:5]",
+      "template_library_occurrence": 290,
+      "policy_probability": 0.7965999841690063,
+      "policy_name": "uspto",
+      "model_classification": "0.0 Unrecognized",
+      "model_classification_note": "AiZynthFinder 의 반응 분류기가 유형을 인식하지 못했다",
+      "reaction_class": "C-S 결합 형성",
+      "classification_confidence": "high",
+      "classification_evidence": "형성 결합 C-S / 절단 결합 없음 (원자 매핑 기반)",
+      "classification_basis": "atom_mapped_bond_change",
+      "aromatic_reaction_center": true,
+      "formed_bond_types": [
+        "C-S"
+      ],
+      "broken_bond_types": [],
+      "bond_change_signature": "form:C-S|break:-",
+      "leaving_group_signature": "I",
+      "reaction_center_atoms": [
+        6,
+        7
+      ],
+      "atom_mapping_status": "available",
+      "atom_mapping_note": null,
+      "protecting_group_action": "none",
+      "protecting_group_introduced": [],
+      "protecting_group_removed": [],
+      "protecting_group_confidence": "medium",
+      "protecting_group_note": null,
+      "protecting_group_target_motif_note": null,
+      "motifs_present_in_target": [],
+      "named_reaction_candidates": [
+        {
+          "name": "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)",
+          "confidence": "medium",
+          "evidence": "방향족 반응 중심에서 C-S 결합 형성; 아릴 할라이드(이탈기 I) + 싸이올",
+          "caveat": "Pd/Ni 촉매 C-S 결합이나 염기 조건의 SNAr 로도 같은 결합을 만들 수 있다. 템플릿에 촉매 정보가 없다."
+        }
+      ],
+      "named_reaction_top": "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)",
+      "named_reaction_confidence": "medium",
+      "occurrence_step_count": 1,
+      "occurrence_step_ids": [
+        "R026-S02"
+      ],
+      "occurrence_route_ids": [
+        "R026"
+      ],
+      "occurrence_route_count": 1
+    },
+    {
+      "reaction_id": "X031",
+      "reaction_smiles": "Cc1ccc(S)c(C)c1.Fc1ccccc1Br>>Cc1ccc(Sc2ccccc2F)c(C)c1",
+      "canonical_reactants": [
+        "Cc1ccc(S)c(C)c1",
+        "Fc1ccccc1Br"
+      ],
+      "canonical_product": "Cc1ccc(Sc2ccccc2F)c(C)c1",
+      "template_identifier": "705faca034686d947ef5777cf295d785e67bb71f025bb4a05b740f6a546becff",
+      "reaction_template": "[c:2]:[c;H0;D3;+0:1](:[c:3])-[S;H0;D2;+0:4]-[c:5]>>Br-[c;H0;D3;+0:1](:[c:2]):[c:3].[SH;D1;+0:4]-[c:5]",
+      "template_library_occurrence": 204,
+      "policy_probability": 0.04490000009536743,
+      "policy_name": "uspto",
+      "model_classification": "0.0 Unrecognized",
+      "model_classification_note": "AiZynthFinder 의 반응 분류기가 유형을 인식하지 못했다",
+      "reaction_class": "C-S 결합 형성",
+      "classification_confidence": "high",
+      "classification_evidence": "형성 결합 C-S / 절단 결합 없음 (원자 매핑 기반)",
+      "classification_basis": "atom_mapped_bond_change",
+      "aromatic_reaction_center": true,
+      "formed_bond_types": [
+        "C-S"
+      ],
+      "broken_bond_types": [],
+      "bond_change_signature": "form:C-S|break:-",
+      "leaving_group_signature": "Br",
+      "reaction_center_atoms": [
+        6,
+        7
+      ],
+      "atom_mapping_status": "available",
+      "atom_mapping_note": null,
+      "protecting_group_action": "none",
+      "protecting_group_introduced": [],
+      "protecting_group_removed": [],
+      "protecting_group_confidence": "medium",
+      "protecting_group_note": null,
+      "protecting_group_target_motif_note": null,
+      "motifs_present_in_target": [],
+      "named_reaction_candidates": [
+        {
+          "name": "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)",
+          "confidence": "medium",
+          "evidence": "방향족 반응 중심에서 C-S 결합 형성; 아릴 할라이드(이탈기 Br) + 싸이올",
+          "caveat": "Pd/Ni 촉매 C-S 결합이나 염기 조건의 SNAr 로도 같은 결합을 만들 수 있다. 템플릿에 촉매 정보가 없다."
+        }
+      ],
+      "named_reaction_top": "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)",
+      "named_reaction_confidence": "medium",
+      "occurrence_step_count": 1,
+      "occurrence_step_ids": [
+        "R027-S02"
+      ],
+      "occurrence_route_ids": [
+        "R027"
+      ],
+      "occurrence_route_count": 1
+    },
+    {
+      "reaction_id": "X032",
+      "reaction_smiles": "Cc1ccc(F)c(C)c1.Fc1ccccc1S>>Cc1ccc(Sc2ccccc2F)c(C)c1",
+      "canonical_reactants": [
+        "Cc1ccc(F)c(C)c1",
+        "Fc1ccccc1S"
+      ],
+      "canonical_product": "Cc1ccc(Sc2ccccc2F)c(C)c1",
+      "template_identifier": "31a57d4a7a8ab1aa8dd69d30f10f7dccd5c7776c796d1d8446e1d280f2dcc7ce",
+      "reaction_template": "[c:2]:[c;H0;D3;+0:1](:[c:3])-[S;H0;D2;+0:4]-[c:5]>>F-[c;H0;D3;+0:1](:[c:2]):[c:3].[SH;D1;+0:4]-[c:5]",
+      "template_library_occurrence": 358,
+      "policy_probability": 0.041200000792741776,
+      "policy_name": "uspto",
+      "model_classification": "0.0 Unrecognized",
+      "model_classification_note": "AiZynthFinder 의 반응 분류기가 유형을 인식하지 못했다",
+      "reaction_class": "C-S 결합 형성",
+      "classification_confidence": "high",
+      "classification_evidence": "형성 결합 C-S / 절단 결합 없음 (원자 매핑 기반)",
+      "classification_basis": "atom_mapped_bond_change",
+      "aromatic_reaction_center": true,
+      "formed_bond_types": [
+        "C-S"
+      ],
+      "broken_bond_types": [],
+      "bond_change_signature": "form:C-S|break:-",
+      "leaving_group_signature": "F",
+      "reaction_center_atoms": [
+        5,
+        6
+      ],
+      "atom_mapping_status": "available",
+      "atom_mapping_note": null,
+      "protecting_group_action": "none",
+      "protecting_group_introduced": [],
+      "protecting_group_removed": [],
+      "protecting_group_confidence": "medium",
+      "protecting_group_note": null,
+      "protecting_group_target_motif_note": null,
+      "motifs_present_in_target": [],
+      "named_reaction_candidates": [
+        {
+          "name": "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)",
+          "confidence": "medium",
+          "evidence": "방향족 반응 중심에서 C-S 결합 형성; 아릴 할라이드(이탈기 F) + 싸이올",
+          "caveat": "Pd/Ni 촉매 C-S 결합이나 염기 조건의 SNAr 로도 같은 결합을 만들 수 있다. 템플릿에 촉매 정보가 없다."
+        },
+        {
+          "name": "SNAr 에 의한 싸이오에터 형성",
+          "confidence": "low",
+          "evidence": "방향족 반응 중심에서 C-S 결합 형성; 아릴 할라이드(이탈기 F) + 싸이올; 강한 전자끌개 미확인",
+          "caveat": "싸이올레이트는 친핵성이 커서 활성화가 약해도 반응할 수 있으나 확정할 수 없다."
+        }
+      ],
+      "named_reaction_top": "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)",
+      "named_reaction_confidence": "medium",
+      "occurrence_step_count": 1,
+      "occurrence_step_ids": [
+        "R028-S02"
+      ],
+      "occurrence_route_ids": [
+        "R028"
+      ],
+      "occurrence_route_count": 1
+    },
+    {
+      "reaction_id": "X033",
+      "reaction_smiles": "Cc1ccc(S)c(C)c1.Nc1ccccc1F>>Cc1ccc(Sc2ccccc2F)c(C)c1",
+      "canonical_reactants": [
+        "Cc1ccc(S)c(C)c1",
+        "Nc1ccccc1F"
+      ],
+      "canonical_product": "Cc1ccc(Sc2ccccc2F)c(C)c1",
+      "template_identifier": "fe7b85ae4dbcd28d7d87ad7b0715aea844f346fbc2369cffc9fbc03cb30daa12",
+      "reaction_template": "[c:2]:[c;H0;D3;+0:1](:[c:3])-[S;H0;D2;+0:4]-[c:5]>>N-[c;H0;D3;+0:1](:[c:2]):[c:3].[SH;D1;+0:4]-[c:5]",
+      "template_library_occurrence": 25,
+      "policy_probability": 0.021900000050663948,
+      "policy_name": "uspto",
+      "model_classification": "0.0 Unrecognized",
+      "model_classification_note": "AiZynthFinder 의 반응 분류기가 유형을 인식하지 못했다",
+      "reaction_class": "C-S 결합 형성",
+      "classification_confidence": "high",
+      "classification_evidence": "형성 결합 C-S / 절단 결합 없음 (원자 매핑 기반)",
+      "classification_basis": "atom_mapped_bond_change",
+      "aromatic_reaction_center": true,
+      "formed_bond_types": [
+        "C-S"
+      ],
+      "broken_bond_types": [],
+      "bond_change_signature": "form:C-S|break:-",
+      "leaving_group_signature": "N",
+      "reaction_center_atoms": [
+        6,
+        7
+      ],
+      "atom_mapping_status": "available",
+      "atom_mapping_note": null,
+      "protecting_group_action": "none",
+      "protecting_group_introduced": [],
+      "protecting_group_removed": [],
+      "protecting_group_confidence": "medium",
+      "protecting_group_note": null,
+      "protecting_group_target_motif_note": null,
+      "motifs_present_in_target": [],
+      "named_reaction_candidates": [
+        {
+          "name": "다이아조늄 경유 싸이오에터화 (Sandmeyer 형)",
+          "confidence": "low",
+          "evidence": "C-S 결합이 형성되면서 방향족 탄소의 질소 치환기가 사라진다. 전구체가 아릴 아민이므로 다이아조화가 선행되어야 한다.",
+          "caveat": "템플릿 한 단계가 실제로는 다이아조화와 싸이올화 두 조작을 합친 것이다. 단계 수가 실제보다 적게 보일 수 있다."
+        }
+      ],
+      "named_reaction_top": "다이아조늄 경유 싸이오에터화 (Sandmeyer 형)",
+      "named_reaction_confidence": "low",
+      "occurrence_step_count": 1,
+      "occurrence_step_ids": [
+        "R029-S02"
+      ],
+      "occurrence_route_ids": [
+        "R029"
+      ],
+      "occurrence_route_count": 1
+    },
+    {
+      "reaction_id": "X034",
+      "reaction_smiles": "Cc1ccc(Cl)c(C)c1.Fc1ccccc1S>>Cc1ccc(Sc2ccccc2F)c(C)c1",
+      "canonical_reactants": [
+        "Cc1ccc(Cl)c(C)c1",
+        "Fc1ccccc1S"
+      ],
+      "canonical_product": "Cc1ccc(Sc2ccccc2F)c(C)c1",
+      "template_identifier": "18321a94e09882eb844fbec897931c56a45a9ba740fb1d09afc9202b95aa980d",
+      "reaction_template": "[c:2]:[c;H0;D3;+0:1](:[c:3])-[S;H0;D2;+0:4]-[c:5]>>Cl-[c;H0;D3;+0:1](:[c:2]):[c:3].[SH;D1;+0:4]-[c:5]",
+      "template_library_occurrence": 275,
+      "policy_probability": 0.006899999920278788,
+      "policy_name": "uspto",
+      "model_classification": "0.0 Unrecognized",
+      "model_classification_note": "AiZynthFinder 의 반응 분류기가 유형을 인식하지 못했다",
+      "reaction_class": "C-S 결합 형성",
+      "classification_confidence": "high",
+      "classification_evidence": "형성 결합 C-S / 절단 결합 없음 (원자 매핑 기반)",
+      "classification_basis": "atom_mapped_bond_change",
+      "aromatic_reaction_center": true,
+      "formed_bond_types": [
+        "C-S"
+      ],
+      "broken_bond_types": [],
+      "bond_change_signature": "form:C-S|break:-",
+      "leaving_group_signature": "Cl",
+      "reaction_center_atoms": [
+        5,
+        6
+      ],
+      "atom_mapping_status": "available",
+      "atom_mapping_note": null,
+      "protecting_group_action": "none",
+      "protecting_group_introduced": [],
+      "protecting_group_removed": [],
+      "protecting_group_confidence": "medium",
+      "protecting_group_note": null,
+      "protecting_group_target_motif_note": null,
+      "motifs_present_in_target": [],
+      "named_reaction_candidates": [
+        {
+          "name": "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)",
+          "confidence": "medium",
+          "evidence": "방향족 반응 중심에서 C-S 결합 형성; 아릴 할라이드(이탈기 Cl) + 싸이올",
+          "caveat": "Pd/Ni 촉매 C-S 결합이나 염기 조건의 SNAr 로도 같은 결합을 만들 수 있다. 템플릿에 촉매 정보가 없다."
+        }
+      ],
+      "named_reaction_top": "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)",
+      "named_reaction_confidence": "medium",
+      "occurrence_step_count": 1,
+      "occurrence_step_ids": [
+        "R030-S02"
+      ],
+      "occurrence_route_ids": [
+        "R030"
+      ],
+      "occurrence_route_count": 1
+    },
+    {
+      "reaction_id": "X035",
+      "reaction_smiles": "Cc1ccc(I)c(C)c1.Fc1ccccc1S>>Cc1ccc(Sc2ccccc2F)c(C)c1",
+      "canonical_reactants": [
+        "Cc1ccc(I)c(C)c1",
+        "Fc1ccccc1S"
+      ],
+      "canonical_product": "Cc1ccc(Sc2ccccc2F)c(C)c1",
+      "template_identifier": "4e428eb82ed0428290615289f9a214e559d9b6fb4b4728e3e977da6ce952f992",
+      "reaction_template": "[c:5]-[S;H0;D2;+0:4]-[c;H0;D3;+0:1](:[c:2]):[c:3]>>I-[c;H0;D3;+0:1](:[c:2]):[c:3].[SH;D1;+0:4]-[c:5]",
+      "template_library_occurrence": 290,
+      "policy_probability": 0.7965999841690063,
+      "policy_name": "uspto",
+      "model_classification": "0.0 Unrecognized",
+      "model_classification_note": "AiZynthFinder 의 반응 분류기가 유형을 인식하지 못했다",
+      "reaction_class": "C-S 결합 형성",
+      "classification_confidence": "high",
+      "classification_evidence": "형성 결합 C-S / 절단 결합 없음 (원자 매핑 기반)",
+      "classification_basis": "atom_mapped_bond_change",
+      "aromatic_reaction_center": true,
+      "formed_bond_types": [
+        "C-S"
+      ],
+      "broken_bond_types": [],
+      "bond_change_signature": "form:C-S|break:-",
+      "leaving_group_signature": "I",
+      "reaction_center_atoms": [
+        5,
+        6
+      ],
+      "atom_mapping_status": "available",
+      "atom_mapping_note": null,
+      "protecting_group_action": "none",
+      "protecting_group_introduced": [],
+      "protecting_group_removed": [],
+      "protecting_group_confidence": "medium",
+      "protecting_group_note": null,
+      "protecting_group_target_motif_note": null,
+      "motifs_present_in_target": [],
+      "named_reaction_candidates": [
+        {
+          "name": "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)",
+          "confidence": "medium",
+          "evidence": "방향족 반응 중심에서 C-S 결합 형성; 아릴 할라이드(이탈기 I) + 싸이올",
+          "caveat": "Pd/Ni 촉매 C-S 결합이나 염기 조건의 SNAr 로도 같은 결합을 만들 수 있다. 템플릿에 촉매 정보가 없다."
+        }
+      ],
+      "named_reaction_top": "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)",
+      "named_reaction_confidence": "medium",
+      "occurrence_step_count": 1,
+      "occurrence_step_ids": [
+        "R031-S02"
+      ],
+      "occurrence_route_ids": [
+        "R031"
+      ],
+      "occurrence_route_count": 1
+    },
+    {
+      "reaction_id": "X036",
+      "reaction_smiles": "Cc1ccc(Br)c(C)c1.Fc1ccccc1S>>Cc1ccc(Sc2ccccc2F)c(C)c1",
+      "canonical_reactants": [
+        "Cc1ccc(Br)c(C)c1",
+        "Fc1ccccc1S"
+      ],
+      "canonical_product": "Cc1ccc(Sc2ccccc2F)c(C)c1",
+      "template_identifier": "705faca034686d947ef5777cf295d785e67bb71f025bb4a05b740f6a546becff",
+      "reaction_template": "[c:2]:[c;H0;D3;+0:1](:[c:3])-[S;H0;D2;+0:4]-[c:5]>>Br-[c;H0;D3;+0:1](:[c:2]):[c:3].[SH;D1;+0:4]-[c:5]",
+      "template_library_occurrence": 204,
+      "policy_probability": 0.04490000009536743,
+      "policy_name": "uspto",
+      "model_classification": "0.0 Unrecognized",
+      "model_classification_note": "AiZynthFinder 의 반응 분류기가 유형을 인식하지 못했다",
+      "reaction_class": "C-S 결합 형성",
+      "classification_confidence": "high",
+      "classification_evidence": "형성 결합 C-S / 절단 결합 없음 (원자 매핑 기반)",
+      "classification_basis": "atom_mapped_bond_change",
+      "aromatic_reaction_center": true,
+      "formed_bond_types": [
+        "C-S"
+      ],
+      "broken_bond_types": [],
+      "bond_change_signature": "form:C-S|break:-",
+      "leaving_group_signature": "Br",
+      "reaction_center_atoms": [
+        5,
+        6
+      ],
+      "atom_mapping_status": "available",
+      "atom_mapping_note": null,
+      "protecting_group_action": "none",
+      "protecting_group_introduced": [],
+      "protecting_group_removed": [],
+      "protecting_group_confidence": "medium",
+      "protecting_group_note": null,
+      "protecting_group_target_motif_note": null,
+      "motifs_present_in_target": [],
+      "named_reaction_candidates": [
+        {
+          "name": "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)",
+          "confidence": "medium",
+          "evidence": "방향족 반응 중심에서 C-S 결합 형성; 아릴 할라이드(이탈기 Br) + 싸이올",
+          "caveat": "Pd/Ni 촉매 C-S 결합이나 염기 조건의 SNAr 로도 같은 결합을 만들 수 있다. 템플릿에 촉매 정보가 없다."
+        }
+      ],
+      "named_reaction_top": "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)",
+      "named_reaction_confidence": "medium",
+      "occurrence_step_count": 1,
+      "occurrence_step_ids": [
+        "R032-S02"
+      ],
+      "occurrence_route_ids": [
+        "R032"
+      ],
+      "occurrence_route_count": 1
+    },
+    {
+      "reaction_id": "X037",
+      "reaction_smiles": "Cc1ccc(S)c(C)c1.Fc1ccccc1F>>Cc1ccc(Sc2ccccc2F)c(C)c1",
+      "canonical_reactants": [
+        "Cc1ccc(S)c(C)c1",
+        "Fc1ccccc1F"
+      ],
+      "canonical_product": "Cc1ccc(Sc2ccccc2F)c(C)c1",
+      "template_identifier": "31a57d4a7a8ab1aa8dd69d30f10f7dccd5c7776c796d1d8446e1d280f2dcc7ce",
+      "reaction_template": "[c:2]:[c;H0;D3;+0:1](:[c:3])-[S;H0;D2;+0:4]-[c:5]>>F-[c;H0;D3;+0:1](:[c:2]):[c:3].[SH;D1;+0:4]-[c:5]",
+      "template_library_occurrence": 358,
+      "policy_probability": 0.041200000792741776,
+      "policy_name": "uspto",
+      "model_classification": "0.0 Unrecognized",
+      "model_classification_note": "AiZynthFinder 의 반응 분류기가 유형을 인식하지 못했다",
+      "reaction_class": "C-S 결합 형성",
+      "classification_confidence": "high",
+      "classification_evidence": "형성 결합 C-S / 절단 결합 없음 (원자 매핑 기반)",
+      "classification_basis": "atom_mapped_bond_change",
+      "aromatic_reaction_center": true,
+      "formed_bond_types": [
+        "C-S"
+      ],
+      "broken_bond_types": [],
+      "bond_change_signature": "form:C-S|break:-",
+      "leaving_group_signature": "F",
+      "reaction_center_atoms": [
+        6,
+        7
+      ],
+      "atom_mapping_status": "available",
+      "atom_mapping_note": null,
+      "protecting_group_action": "none",
+      "protecting_group_introduced": [],
+      "protecting_group_removed": [],
+      "protecting_group_confidence": "medium",
+      "protecting_group_note": null,
+      "protecting_group_target_motif_note": null,
+      "motifs_present_in_target": [],
+      "named_reaction_candidates": [
+        {
+          "name": "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)",
+          "confidence": "medium",
+          "evidence": "방향족 반응 중심에서 C-S 결합 형성; 아릴 할라이드(이탈기 F) + 싸이올",
+          "caveat": "Pd/Ni 촉매 C-S 결합이나 염기 조건의 SNAr 로도 같은 결합을 만들 수 있다. 템플릿에 촉매 정보가 없다."
+        },
+        {
+          "name": "SNAr 에 의한 싸이오에터 형성",
+          "confidence": "low",
+          "evidence": "방향족 반응 중심에서 C-S 결합 형성; 아릴 할라이드(이탈기 F) + 싸이올; 강한 전자끌개 미확인",
+          "caveat": "싸이올레이트는 친핵성이 커서 활성화가 약해도 반응할 수 있으나 확정할 수 없다."
+        }
+      ],
+      "named_reaction_top": "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)",
+      "named_reaction_confidence": "medium",
+      "occurrence_step_count": 1,
+      "occurrence_step_ids": [
+        "R033-S02"
+      ],
+      "occurrence_route_ids": [
+        "R033"
+      ],
+      "occurrence_route_count": 1
+    },
+    {
+      "reaction_id": "X038",
+      "reaction_smiles": "Cc1ccc(N)c(C)c1.Fc1ccccc1S>>Cc1ccc(Sc2ccccc2F)c(C)c1",
+      "canonical_reactants": [
+        "Cc1ccc(N)c(C)c1",
+        "Fc1ccccc1S"
+      ],
+      "canonical_product": "Cc1ccc(Sc2ccccc2F)c(C)c1",
+      "template_identifier": "fe7b85ae4dbcd28d7d87ad7b0715aea844f346fbc2369cffc9fbc03cb30daa12",
+      "reaction_template": "[c:2]:[c;H0;D3;+0:1](:[c:3])-[S;H0;D2;+0:4]-[c:5]>>N-[c;H0;D3;+0:1](:[c:2]):[c:3].[SH;D1;+0:4]-[c:5]",
+      "template_library_occurrence": 25,
+      "policy_probability": 0.021900000050663948,
+      "policy_name": "uspto",
+      "model_classification": "0.0 Unrecognized",
+      "model_classification_note": "AiZynthFinder 의 반응 분류기가 유형을 인식하지 못했다",
+      "reaction_class": "C-S 결합 형성",
+      "classification_confidence": "high",
+      "classification_evidence": "형성 결합 C-S / 절단 결합 없음 (원자 매핑 기반)",
+      "classification_basis": "atom_mapped_bond_change",
+      "aromatic_reaction_center": true,
+      "formed_bond_types": [
+        "C-S"
+      ],
+      "broken_bond_types": [],
+      "bond_change_signature": "form:C-S|break:-",
+      "leaving_group_signature": "N",
+      "reaction_center_atoms": [
+        5,
+        6
+      ],
+      "atom_mapping_status": "available",
+      "atom_mapping_note": null,
+      "protecting_group_action": "none",
+      "protecting_group_introduced": [],
+      "protecting_group_removed": [],
+      "protecting_group_confidence": "medium",
+      "protecting_group_note": null,
+      "protecting_group_target_motif_note": null,
+      "motifs_present_in_target": [],
+      "named_reaction_candidates": [
+        {
+          "name": "다이아조늄 경유 싸이오에터화 (Sandmeyer 형)",
+          "confidence": "low",
+          "evidence": "C-S 결합이 형성되면서 방향족 탄소의 질소 치환기가 사라진다. 전구체가 아릴 아민이므로 다이아조화가 선행되어야 한다.",
+          "caveat": "템플릿 한 단계가 실제로는 다이아조화와 싸이올화 두 조작을 합친 것이다. 단계 수가 실제보다 적게 보일 수 있다."
+        }
+      ],
+      "named_reaction_top": "다이아조늄 경유 싸이오에터화 (Sandmeyer 형)",
+      "named_reaction_confidence": "low",
+      "occurrence_step_count": 1,
+      "occurrence_step_ids": [
+        "R034-S02"
+      ],
+      "occurrence_route_ids": [
+        "R034"
+      ],
+      "occurrence_route_count": 1
+    },
+    {
+      "reaction_id": "X039",
+      "reaction_smiles": "Cc1ccc(S)c(C)c1.Fc1ccccc1Cl>>Cc1ccc(Sc2ccccc2F)c(C)c1",
+      "canonical_reactants": [
+        "Cc1ccc(S)c(C)c1",
+        "Fc1ccccc1Cl"
+      ],
+      "canonical_product": "Cc1ccc(Sc2ccccc2F)c(C)c1",
+      "template_identifier": "18321a94e09882eb844fbec897931c56a45a9ba740fb1d09afc9202b95aa980d",
+      "reaction_template": "[c:2]:[c;H0;D3;+0:1](:[c:3])-[S;H0;D2;+0:4]-[c:5]>>Cl-[c;H0;D3;+0:1](:[c:2]):[c:3].[SH;D1;+0:4]-[c:5]",
+      "template_library_occurrence": 275,
+      "policy_probability": 0.006899999920278788,
+      "policy_name": "uspto",
+      "model_classification": "0.0 Unrecognized",
+      "model_classification_note": "AiZynthFinder 의 반응 분류기가 유형을 인식하지 못했다",
+      "reaction_class": "C-S 결합 형성",
+      "classification_confidence": "high",
+      "classification_evidence": "형성 결합 C-S / 절단 결합 없음 (원자 매핑 기반)",
+      "classification_basis": "atom_mapped_bond_change",
+      "aromatic_reaction_center": true,
+      "formed_bond_types": [
+        "C-S"
+      ],
+      "broken_bond_types": [],
+      "bond_change_signature": "form:C-S|break:-",
+      "leaving_group_signature": "Cl",
+      "reaction_center_atoms": [
+        6,
+        7
+      ],
+      "atom_mapping_status": "available",
+      "atom_mapping_note": null,
+      "protecting_group_action": "none",
+      "protecting_group_introduced": [],
+      "protecting_group_removed": [],
+      "protecting_group_confidence": "medium",
+      "protecting_group_note": null,
+      "protecting_group_target_motif_note": null,
+      "motifs_present_in_target": [],
+      "named_reaction_candidates": [
+        {
+          "name": "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)",
+          "confidence": "medium",
+          "evidence": "방향족 반응 중심에서 C-S 결합 형성; 아릴 할라이드(이탈기 Cl) + 싸이올",
+          "caveat": "Pd/Ni 촉매 C-S 결합이나 염기 조건의 SNAr 로도 같은 결합을 만들 수 있다. 템플릿에 촉매 정보가 없다."
+        }
+      ],
+      "named_reaction_top": "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)",
+      "named_reaction_confidence": "medium",
+      "occurrence_step_count": 1,
+      "occurrence_step_ids": [
+        "R035-S02"
+      ],
+      "occurrence_route_ids": [
+        "R035"
+      ],
+      "occurrence_route_count": 1
+    },
+    {
+      "reaction_id": "X040",
+      "reaction_smiles": "Cc1ccc(Cl)c(C)c1.Sc1ccccc1N1CCNCC1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+      "canonical_reactants": [
+        "Cc1ccc(Cl)c(C)c1",
+        "Sc1ccccc1N1CCNCC1"
+      ],
+      "canonical_product": "Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+      "template_identifier": "18321a94e09882eb844fbec897931c56a45a9ba740fb1d09afc9202b95aa980d",
+      "reaction_template": "[c:2]:[c;H0;D3;+0:1](:[c:3])-[S;H0;D2;+0:4]-[c:5]>>Cl-[c;H0;D3;+0:1](:[c:2]):[c:3].[SH;D1;+0:4]-[c:5]",
+      "template_library_occurrence": 275,
+      "policy_probability": 0.008700000122189522,
+      "policy_name": "uspto",
+      "model_classification": "0.0 Unrecognized",
+      "model_classification_note": "AiZynthFinder 의 반응 분류기가 유형을 인식하지 못했다",
+      "reaction_class": "C-S 결합 형성",
+      "classification_confidence": "high",
+      "classification_evidence": "형성 결합 C-S / 절단 결합 없음 (원자 매핑 기반)",
+      "classification_basis": "atom_mapped_bond_change",
+      "aromatic_reaction_center": true,
+      "formed_bond_types": [
+        "C-S"
+      ],
+      "broken_bond_types": [],
+      "bond_change_signature": "form:C-S|break:-",
+      "leaving_group_signature": "Cl",
+      "reaction_center_atoms": [
+        5,
+        6
+      ],
+      "atom_mapping_status": "available",
+      "atom_mapping_note": null,
+      "protecting_group_action": "none",
+      "protecting_group_introduced": [],
+      "protecting_group_removed": [],
+      "protecting_group_confidence": "medium",
+      "protecting_group_note": null,
+      "protecting_group_target_motif_note": null,
+      "motifs_present_in_target": [],
+      "named_reaction_candidates": [
+        {
+          "name": "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)",
+          "confidence": "medium",
+          "evidence": "방향족 반응 중심에서 C-S 결합 형성; 아릴 할라이드(이탈기 Cl) + 싸이올",
+          "caveat": "Pd/Ni 촉매 C-S 결합이나 염기 조건의 SNAr 로도 같은 결합을 만들 수 있다. 템플릿에 촉매 정보가 없다."
+        }
+      ],
+      "named_reaction_top": "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)",
+      "named_reaction_confidence": "medium",
+      "occurrence_step_count": 3,
+      "occurrence_step_ids": [
+        "R036-S01",
+        "R037-S01",
+        "R038-S01"
+      ],
+      "occurrence_route_ids": [
+        "R036",
+        "R037",
+        "R038"
+      ],
+      "occurrence_route_count": 3
+    },
+    {
+      "reaction_id": "X041",
+      "reaction_smiles": "ClCCNCCCl.Nc1ccccc1S>>Sc1ccccc1N1CCNCC1",
+      "canonical_reactants": [
+        "ClCCNCCCl",
+        "Nc1ccccc1S"
+      ],
+      "canonical_product": "Sc1ccccc1N1CCNCC1",
+      "template_identifier": "9acbd909cbeadb2e8eabaddbc4389a50c4eb0012bbd26ee846603e340a120837",
+      "reaction_template": "[CH2;D2;+0:2]1-[CH2;D2;+0:1]-[N;H0;D3;+0:6]-[CH2;D2;+0:5]-[CH2;D2;+0:4]-[NH;D2;+0:3]-1>>Cl-[CH2;D2;+0:1]-[CH2;D2;+0:2]-[NH;D2;+0:3]-[CH2;D2;+0:4]-[CH2;D2;+0:5]-Cl.[NH2;D1;+0:6]",
+      "template_library_occurrence": 215,
+      "policy_probability": 0.19660000503063202,
+      "policy_name": "uspto",
+      "model_classification": "0.0 Unrecognized",
+      "model_classification_note": "AiZynthFinder 의 반응 분류기가 유형을 인식하지 못했다",
+      "reaction_class": "고리 형성 (C-N 2개)",
+      "classification_confidence": "high",
+      "classification_evidence": "형성 결합 C-N,C-N / 절단 결합 없음 (원자 매핑 기반)",
+      "classification_basis": "atom_mapped_bond_change",
+      "aromatic_reaction_center": false,
+      "formed_bond_types": [
+        "C-N",
+        "C-N"
+      ],
+      "broken_bond_types": [],
+      "bond_change_signature": "form:C-N,C-N|break:-",
+      "leaving_group_signature": "Cl,Cl",
+      "reaction_center_atoms": [
+        13,
+        14,
+        18
+      ],
+      "atom_mapping_status": "available",
+      "atom_mapping_note": null,
+      "protecting_group_action": "none",
+      "protecting_group_introduced": [],
+      "protecting_group_removed": [],
+      "protecting_group_confidence": "medium",
+      "protecting_group_note": null,
+      "protecting_group_target_motif_note": null,
+      "motifs_present_in_target": [],
+      "named_reaction_candidates": [
+        {
+          "name": "이중 N-알킬화에 의한 피페라진 고리 형성",
+          "confidence": "medium",
+          "evidence": "C-N 결합 2개가 동시에 형성되며 친전자체는 알킬 다이할라이드(이탈기 Cl,Cl); 친핵체는 아릴 아민",
+          "caveat": "분자간 과알킬화와 올리고머화가 경쟁한다. 고리화 수율은 보통 희석 조건과 염기에 민감하다. 이 단계를 수율 관점에서 검증하려면 실험 근거가 필요하다."
+        }
+      ],
+      "named_reaction_top": "이중 N-알킬화에 의한 피페라진 고리 형성",
+      "named_reaction_confidence": "medium",
+      "occurrence_step_count": 1,
+      "occurrence_step_ids": [
+        "R036-S02"
+      ],
+      "occurrence_route_ids": [
+        "R036"
+      ],
+      "occurrence_route_count": 1
+    },
+    {
+      "reaction_id": "X042",
+      "reaction_smiles": "C1CNCCN1.Sc1ccccc1Br>>Sc1ccccc1N1CCNCC1",
+      "canonical_reactants": [
+        "C1CNCCN1",
+        "Sc1ccccc1Br"
+      ],
+      "canonical_product": "Sc1ccccc1N1CCNCC1",
+      "template_identifier": "49f31ca31dd097e43d87899a3976cdfcec8d77ac8f69c7b16a07a0d183b5f742",
+      "reaction_template": "[C:4]-[N;H0;D3;+0:5](-[C:6])-[c;H0;D3;+0:1](:[c:2]):[c:3]>>Br-[c;H0;D3;+0:1](:[c:2]):[c:3].[C:4]-[NH;D2;+0:5]-[C:6]",
+      "template_library_occurrence": 3171,
+      "policy_probability": 0.024399999529123306,
+      "policy_name": "uspto",
+      "model_classification": "0.0 Unrecognized",
+      "model_classification_note": "AiZynthFinder 의 반응 분류기가 유형을 인식하지 못했다",
+      "reaction_class": "C-N 결합 형성",
+      "classification_confidence": "high",
+      "classification_evidence": "형성 결합 C-N / 절단 결합 없음 (원자 매핑 기반)",
+      "classification_basis": "atom_mapped_bond_change",
+      "aromatic_reaction_center": true,
+      "formed_bond_types": [
+        "C-N"
+      ],
+      "broken_bond_types": [],
+      "bond_change_signature": "form:C-N|break:-",
+      "leaving_group_signature": "Br",
+      "reaction_center_atoms": [
+        12,
+        13
+      ],
+      "atom_mapping_status": "available",
+      "atom_mapping_note": null,
+      "protecting_group_action": "none",
+      "protecting_group_introduced": [],
+      "protecting_group_removed": [],
+      "protecting_group_confidence": "medium",
+      "protecting_group_note": null,
+      "protecting_group_target_motif_note": null,
+      "motifs_present_in_target": [],
+      "named_reaction_candidates": [
+        {
+          "name": "Buchwald-Hartwig amination (Pd 촉매 C-N 교차결합)",
+          "confidence": "medium",
+          "evidence": "방향족 반응 중심에서 C-N 결합 형성; 친전자체는 아릴 할라이드(이탈기 Br); 친핵체는 고리형 2차 아민",
+          "caveat": "템플릿은 결합 변화만 규정하며 촉매·리간드·염기를 포함하지 않는다. 같은 결합을 Ullmann 형 Cu 촉매 반응이나 활성화된 고리에서의 SNAr 로도 만들 수 있으므로 단정할 수 없다."
+        },
+        {
+          "name": "Ullmann 형 Cu 촉매 C-N 결합 형성",
+          "confidence": "low",
+          "evidence": "방향족 반응 중심에서 C-N 결합 형성; 친전자체는 아릴 할라이드(이탈기 Br); 친핵체는 고리형 2차 아민",
+          "caveat": "조건 예측 결과 없이는 Pd 계와 구분할 수 없다."
+        }
+      ],
+      "named_reaction_top": "Buchwald-Hartwig amination (Pd 촉매 C-N 교차결합)",
+      "named_reaction_confidence": "medium",
+      "occurrence_step_count": 1,
+      "occurrence_step_ids": [
+        "R037-S02"
+      ],
+      "occurrence_route_ids": [
+        "R037"
+      ],
+      "occurrence_route_count": 1
+    },
+    {
+      "reaction_id": "X043",
+      "reaction_smiles": "C1CNCCN1.Fc1ccccc1S>>Sc1ccccc1N1CCNCC1",
+      "canonical_reactants": [
+        "C1CNCCN1",
+        "Fc1ccccc1S"
+      ],
+      "canonical_product": "Sc1ccccc1N1CCNCC1",
+      "template_identifier": "1fac7487b0551c528bb394c17f7f21f3acf15e4fe0c29ea1c46f930e48de1055",
+      "reaction_template": "[C:4]-[N;H0;D3;+0:5](-[C:6])-[c;H0;D3;+0:1](:[c:2]):[c:3]>>F-[c;H0;D3;+0:1](:[c:2]):[c:3].[C:4]-[NH;D2;+0:5]-[C:6]",
+      "template_library_occurrence": 3981,
+      "policy_probability": 0.01119999960064888,
+      "policy_name": "uspto",
+      "model_classification": "0.0 Unrecognized",
+      "model_classification_note": "AiZynthFinder 의 반응 분류기가 유형을 인식하지 못했다",
+      "reaction_class": "C-N 결합 형성",
+      "classification_confidence": "high",
+      "classification_evidence": "형성 결합 C-N / 절단 결합 없음 (원자 매핑 기반)",
+      "classification_basis": "atom_mapped_bond_change",
+      "aromatic_reaction_center": true,
+      "formed_bond_types": [
+        "C-N"
+      ],
+      "broken_bond_types": [],
+      "bond_change_signature": "form:C-N|break:-",
+      "leaving_group_signature": "F",
+      "reaction_center_atoms": [
+        12,
+        13
+      ],
+      "atom_mapping_status": "available",
+      "atom_mapping_note": null,
+      "protecting_group_action": "none",
+      "protecting_group_introduced": [],
+      "protecting_group_removed": [],
+      "protecting_group_confidence": "medium",
+      "protecting_group_note": null,
+      "protecting_group_target_motif_note": null,
+      "motifs_present_in_target": [],
+      "named_reaction_candidates": [
+        {
+          "name": "SNAr (친핵성 방향족 치환)",
+          "confidence": "low",
+          "evidence": "방향족 반응 중심에서 C-N 결합 형성; 친전자체는 아릴 할라이드(이탈기 F); 친핵체는 고리형 2차 아민; 고리에서 강한 전자끌개를 확인하지 못함",
+          "caveat": "아릴 플루오라이드의 SNAr 는 보통 강한 전자끌개가 필요하다. 활성화기가 없으면 가혹한 조건이나 금속 촉매가 필요하다."
+        }
+      ],
+      "named_reaction_top": "SNAr (친핵성 방향족 치환)",
+      "named_reaction_confidence": "low",
+      "occurrence_step_count": 1,
+      "occurrence_step_ids": [
+        "R038-S02"
+      ],
+      "occurrence_route_ids": [
+        "R038"
+      ],
+      "occurrence_route_count": 1
+    },
+    {
+      "reaction_id": "X044",
+      "reaction_smiles": "BrCCNCCBr.Cc1ccc(Sc2ccccc2N)c(C)c1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+      "canonical_reactants": [
+        "BrCCNCCBr",
+        "Cc1ccc(Sc2ccccc2N)c(C)c1"
+      ],
+      "canonical_product": "Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+      "template_identifier": "b725be822e636a49abaa33338a7ea2fed7e5edd1bb332c2813f7dd30c0d39939",
+      "reaction_template": "[CH2;D2;+0:1]1-[CH2;D2;+0:2]-[NH;D2;+0:3]-[CH2;D2;+0:4]-[CH2;D2;+0:5]-[N;H0;D3;+0:6]-1>>Br-[CH2;D2;+0:1]-[CH2;D2;+0:2]-[NH;D2;+0:3]-[CH2;D2;+0:4]-[CH2;D2;+0:5]-Br.[NH2;D1;+0:6]",
+      "template_library_occurrence": 12,
+      "policy_probability": 0.00559999980032444,
+      "policy_name": "uspto",
+      "model_classification": "0.0 Unrecognized",
+      "model_classification_note": "AiZynthFinder 의 반응 분류기가 유형을 인식하지 못했다",
+      "reaction_class": "고리 형성 (C-N 2개)",
+      "classification_confidence": "high",
+      "classification_evidence": "형성 결합 C-N,C-N / 절단 결합 없음 (원자 매핑 기반)",
+      "classification_basis": "atom_mapped_bond_change",
+      "aromatic_reaction_center": false,
+      "formed_bond_types": [
+        "C-N",
+        "C-N"
+      ],
+      "broken_bond_types": [],
+      "bond_change_signature": "form:C-N,C-N|break:-",
+      "leaving_group_signature": "Br,Br",
+      "reaction_center_atoms": [
+        13,
+        14,
+        18
+      ],
+      "atom_mapping_status": "available",
+      "atom_mapping_note": null,
+      "protecting_group_action": "none",
+      "protecting_group_introduced": [],
+      "protecting_group_removed": [],
+      "protecting_group_confidence": "medium",
+      "protecting_group_note": null,
+      "protecting_group_target_motif_note": null,
+      "motifs_present_in_target": [],
+      "named_reaction_candidates": [
+        {
+          "name": "이중 N-알킬화에 의한 피페라진 고리 형성",
+          "confidence": "medium",
+          "evidence": "C-N 결합 2개가 동시에 형성되며 친전자체는 알킬 다이할라이드(이탈기 Br,Br); 친핵체는 아릴 아민",
+          "caveat": "분자간 과알킬화와 올리고머화가 경쟁한다. 고리화 수율은 보통 희석 조건과 염기에 민감하다. 이 단계를 수율 관점에서 검증하려면 실험 근거가 필요하다."
+        }
+      ],
+      "named_reaction_top": "이중 N-알킬화에 의한 피페라진 고리 형성",
+      "named_reaction_confidence": "medium",
+      "occurrence_step_count": 10,
+      "occurrence_step_ids": [
+        "R039-S01",
+        "R040-S01",
+        "R041-S01",
+        "R042-S01",
+        "R043-S01",
+        "R044-S01",
+        "R045-S01",
+        "R046-S01",
+        "R047-S01",
+        "R048-S01"
+      ],
+      "occurrence_route_ids": [
+        "R039",
+        "R040",
+        "R041",
+        "R042",
+        "R043",
+        "R044",
+        "R045",
+        "R046",
+        "R047",
+        "R048"
+      ],
+      "occurrence_route_count": 10
+    },
+    {
+      "reaction_id": "X045",
+      "reaction_smiles": "C1CNCCN1.Cc1ccc(Sc2ccccc2Cl)c(C)c1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+      "canonical_reactants": [
+        "C1CNCCN1",
+        "Cc1ccc(Sc2ccccc2Cl)c(C)c1"
+      ],
+      "canonical_product": "Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+      "template_identifier": "1f38c73dd1efbc6bf016cb942ae5b215f30229cf64fe95882f5ea6326e5ce2a5",
+      "reaction_template": "[C:4]-[N;H0;D3;+0:5](-[C:6])-[c;H0;D3;+0:1](:[c:2]):[c:3]>>Cl-[c;H0;D3;+0:1](:[c:2]):[c:3].[C:4]-[NH;D2;+0:5]-[C:6]",
+      "template_library_occurrence": 990,
+      "policy_probability": 0.004100000020116568,
+      "policy_name": "uspto",
+      "model_classification": "0.0 Unrecognized",
+      "model_classification_note": "AiZynthFinder 의 반응 분류기가 유형을 인식하지 못했다",
+      "reaction_class": "C-N 결합 형성",
+      "classification_confidence": "high",
+      "classification_evidence": "형성 결합 C-N / 절단 결합 없음 (원자 매핑 기반)",
+      "classification_basis": "atom_mapped_bond_change",
+      "aromatic_reaction_center": true,
+      "formed_bond_types": [
+        "C-N"
+      ],
+      "broken_bond_types": [],
+      "bond_change_signature": "form:C-N|break:-",
+      "leaving_group_signature": "Cl",
+      "reaction_center_atoms": [
+        12,
+        13
+      ],
+      "atom_mapping_status": "available",
+      "atom_mapping_note": null,
+      "protecting_group_action": "none",
+      "protecting_group_introduced": [],
+      "protecting_group_removed": [],
+      "protecting_group_confidence": "medium",
+      "protecting_group_note": null,
+      "protecting_group_target_motif_note": null,
+      "motifs_present_in_target": [],
+      "named_reaction_candidates": [
+        {
+          "name": "Buchwald-Hartwig amination (Pd 촉매 C-N 교차결합)",
+          "confidence": "medium",
+          "evidence": "방향족 반응 중심에서 C-N 결합 형성; 친전자체는 아릴 할라이드(이탈기 Cl); 친핵체는 고리형 2차 아민",
+          "caveat": "템플릿은 결합 변화만 규정하며 촉매·리간드·염기를 포함하지 않는다. 같은 결합을 Ullmann 형 Cu 촉매 반응이나 활성화된 고리에서의 SNAr 로도 만들 수 있으므로 단정할 수 없다."
+        },
+        {
+          "name": "Ullmann 형 Cu 촉매 C-N 결합 형성",
+          "confidence": "low",
+          "evidence": "방향족 반응 중심에서 C-N 결합 형성; 친전자체는 아릴 할라이드(이탈기 Cl); 친핵체는 고리형 2차 아민",
+          "caveat": "조건 예측 결과 없이는 Pd 계와 구분할 수 없다."
+        },
+        {
+          "name": "SNAr (친핵성 방향족 치환)",
+          "confidence": "low",
+          "evidence": "방향족 반응 중심에서 C-N 결합 형성; 친전자체는 아릴 할라이드(이탈기 Cl); 친핵체는 고리형 2차 아민",
+          "caveat": "아릴 클로라이드는 활성화되지 않으면 SNAr 반응성이 낮다."
+        }
+      ],
+      "named_reaction_top": "Buchwald-Hartwig amination (Pd 촉매 C-N 교차결합)",
+      "named_reaction_confidence": "medium",
+      "occurrence_step_count": 2,
+      "occurrence_step_ids": [
+        "R049-S01",
+        "R050-S01"
+      ],
+      "occurrence_route_ids": [
+        "R049",
+        "R050"
+      ],
+      "occurrence_route_count": 2
+    },
+    {
+      "reaction_id": "X046",
+      "reaction_smiles": "Cc1ccc(I)c(C)c1.Sc1ccccc1Cl>>Cc1ccc(Sc2ccccc2Cl)c(C)c1",
+      "canonical_reactants": [
+        "Cc1ccc(I)c(C)c1",
+        "Sc1ccccc1Cl"
+      ],
+      "canonical_product": "Cc1ccc(Sc2ccccc2Cl)c(C)c1",
+      "template_identifier": "4e428eb82ed0428290615289f9a214e559d9b6fb4b4728e3e977da6ce952f992",
+      "reaction_template": "[c:5]-[S;H0;D2;+0:4]-[c;H0;D3;+0:1](:[c:2]):[c:3]>>I-[c;H0;D3;+0:1](:[c:2]):[c:3].[SH;D1;+0:4]-[c:5]",
+      "template_library_occurrence": 290,
+      "policy_probability": 0.7694000005722046,
+      "policy_name": "uspto",
+      "model_classification": "0.0 Unrecognized",
+      "model_classification_note": "AiZynthFinder 의 반응 분류기가 유형을 인식하지 못했다",
+      "reaction_class": "C-S 결합 형성",
+      "classification_confidence": "high",
+      "classification_evidence": "형성 결합 C-S / 절단 결합 없음 (원자 매핑 기반)",
+      "classification_basis": "atom_mapped_bond_change",
+      "aromatic_reaction_center": true,
+      "formed_bond_types": [
+        "C-S"
+      ],
+      "broken_bond_types": [],
+      "bond_change_signature": "form:C-S|break:-",
+      "leaving_group_signature": "I",
+      "reaction_center_atoms": [
+        5,
+        6
+      ],
+      "atom_mapping_status": "available",
+      "atom_mapping_note": null,
+      "protecting_group_action": "none",
+      "protecting_group_introduced": [],
+      "protecting_group_removed": [],
+      "protecting_group_confidence": "medium",
+      "protecting_group_note": null,
+      "protecting_group_target_motif_note": null,
+      "motifs_present_in_target": [],
+      "named_reaction_candidates": [
+        {
+          "name": "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)",
+          "confidence": "medium",
+          "evidence": "방향족 반응 중심에서 C-S 결합 형성; 아릴 할라이드(이탈기 I) + 싸이올",
+          "caveat": "Pd/Ni 촉매 C-S 결합이나 염기 조건의 SNAr 로도 같은 결합을 만들 수 있다. 템플릿에 촉매 정보가 없다."
+        }
+      ],
+      "named_reaction_top": "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)",
+      "named_reaction_confidence": "medium",
+      "occurrence_step_count": 1,
+      "occurrence_step_ids": [
+        "R049-S02"
+      ],
+      "occurrence_route_ids": [
+        "R049"
+      ],
+      "occurrence_route_count": 1
+    },
+    {
+      "reaction_id": "X047",
+      "reaction_smiles": "Cc1ccc(S)c(C)c1.Fc1ccccc1Cl>>Cc1ccc(Sc2ccccc2Cl)c(C)c1",
+      "canonical_reactants": [
+        "Cc1ccc(S)c(C)c1",
+        "Fc1ccccc1Cl"
+      ],
+      "canonical_product": "Cc1ccc(Sc2ccccc2Cl)c(C)c1",
+      "template_identifier": "31a57d4a7a8ab1aa8dd69d30f10f7dccd5c7776c796d1d8446e1d280f2dcc7ce",
+      "reaction_template": "[c:2]:[c;H0;D3;+0:1](:[c:3])-[S;H0;D2;+0:4]-[c:5]>>F-[c;H0;D3;+0:1](:[c:2]):[c:3].[SH;D1;+0:4]-[c:5]",
+      "template_library_occurrence": 358,
+      "policy_probability": 0.05380000174045563,
+      "policy_name": "uspto",
+      "model_classification": "0.0 Unrecognized",
+      "model_classification_note": "AiZynthFinder 의 반응 분류기가 유형을 인식하지 못했다",
+      "reaction_class": "C-S 결합 형성",
+      "classification_confidence": "high",
+      "classification_evidence": "형성 결합 C-S / 절단 결합 없음 (원자 매핑 기반)",
+      "classification_basis": "atom_mapped_bond_change",
+      "aromatic_reaction_center": true,
+      "formed_bond_types": [
+        "C-S"
+      ],
+      "broken_bond_types": [],
+      "bond_change_signature": "form:C-S|break:-",
+      "leaving_group_signature": "F",
+      "reaction_center_atoms": [
+        6,
+        7
+      ],
+      "atom_mapping_status": "available",
+      "atom_mapping_note": null,
+      "protecting_group_action": "none",
+      "protecting_group_introduced": [],
+      "protecting_group_removed": [],
+      "protecting_group_confidence": "medium",
+      "protecting_group_note": null,
+      "protecting_group_target_motif_note": null,
+      "motifs_present_in_target": [],
+      "named_reaction_candidates": [
+        {
+          "name": "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)",
+          "confidence": "medium",
+          "evidence": "방향족 반응 중심에서 C-S 결합 형성; 아릴 할라이드(이탈기 F) + 싸이올",
+          "caveat": "Pd/Ni 촉매 C-S 결합이나 염기 조건의 SNAr 로도 같은 결합을 만들 수 있다. 템플릿에 촉매 정보가 없다."
+        },
+        {
+          "name": "SNAr 에 의한 싸이오에터 형성",
+          "confidence": "low",
+          "evidence": "방향족 반응 중심에서 C-S 결합 형성; 아릴 할라이드(이탈기 F) + 싸이올; 강한 전자끌개 미확인",
+          "caveat": "싸이올레이트는 친핵성이 커서 활성화가 약해도 반응할 수 있으나 확정할 수 없다."
+        }
+      ],
+      "named_reaction_top": "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)",
+      "named_reaction_confidence": "medium",
+      "occurrence_step_count": 1,
+      "occurrence_step_ids": [
+        "R050-S02"
+      ],
+      "occurrence_route_ids": [
+        "R050"
+      ],
+      "occurrence_route_count": 1
+    }
+  ]
+}

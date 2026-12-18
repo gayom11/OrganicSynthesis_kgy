@@ -1,0 +1,636 @@
+{
+  "generated_at": "2026-12-15T09:37:53Z",
+  "phase": "Phase 2 — 경로 분류·중복 제거·다기준 평가·대표 경로 선정",
+  "target_molecule": {
+    "name": "vortioxetine",
+    "canonical_smiles": "Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+    "inchikey": "YQNWZWMKLDQSAC-UHFFFAOYSA-N",
+    "source_file": "route_analysis/unique_routes.json"
+  },
+  "route_counts": {
+    "mcts_routes_explored": 803,
+    "mcts_solved_routes": 362,
+    "routes_exported_by_model": 50,
+    "input_route_count": 50,
+    "solved_route_count": 50,
+    "stock_solved_multistep_route_count": 46,
+    "validated_route_count": 50,
+    "exact_duplicate_count": 0,
+    "unique_route_count": 50,
+    "excluded_route_count": 0,
+    "evaluated_route_count": 50,
+    "count_identity_expression": "50 (원본) = 50 (고유) + 0 (완전 중복) + 0 (검증 사유 제외)",
+    "count_identity_holds": true,
+    "definitions": {
+      "mcts_routes_explored": "MCTS 탐색 중 만들어진 전체 경로 수",
+      "routes_exported_by_model": "모델이 파일로 내보낸 경로 수 (상한 설정에 걸린다)",
+      "input_route_count": "Phase 2 분석에 입력된 경로 수",
+      "stock_solved_multistep_route_count": "내보낸 경로 중 재고에서 해결되고 2단계 이상인 경로 수",
+      "unique_route_count": "구조적 완전 중복을 뺀 고유 경로 수"
+    }
+  },
+  "strategy_cluster_count": 5,
+  "strategy_clusters": [
+    {
+      "cluster_id": "C01",
+      "strategy_name": "C-S 먼저 — 티오에터 연결 후 피페라진 도입",
+      "route_count": 21,
+      "forward_class_sequence": [
+        "C-S 결합 형성",
+        "C-N 결합 형성"
+      ]
+    },
+    {
+      "cluster_id": "C02",
+      "strategy_name": "C-S 먼저 — 티오에터 연결 후 피페라진 고리 구축",
+      "route_count": 20,
+      "forward_class_sequence": [
+        "C-S 결합 형성",
+        "고리 형성 (C-N 2개)"
+      ]
+    },
+    {
+      "cluster_id": "C03",
+      "strategy_name": "1단계 — 고도로 관능화된 출발물질 직접 결합",
+      "route_count": 4,
+      "forward_class_sequence": [
+        "C-S 결합 형성"
+      ]
+    },
+    {
+      "cluster_id": "C04",
+      "strategy_name": "C-N 먼저 — 피페라진 도입 후 티오에터 연결",
+      "route_count": 3,
+      "forward_class_sequence": [
+        "C-N 결합 형성",
+        "C-S 결합 형성"
+      ]
+    },
+    {
+      "cluster_id": "C05",
+      "strategy_name": "피페라진 고리 구축 먼저 — 이후 티오에터 연결",
+      "route_count": 2,
+      "forward_class_sequence": [
+        "고리 형성 (C-N 2개)",
+        "C-S 결합 형성"
+      ]
+    }
+  ],
+  "unique_reaction_count": 47,
+  "total_step_count": 96,
+  "reaction_class_distribution": {
+    "C-S 결합 형성": 37,
+    "C-N 결합 형성": 6,
+    "고리 형성 (C-N 2개)": 4
+  },
+  "named_reaction_candidate_distribution": {
+    "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)": 30,
+    "다이아조늄 경유 싸이오에터화 (Sandmeyer 형)": 7,
+    "이중 N-알킬화에 의한 피페라진 고리 형성": 4,
+    "Buchwald-Hartwig amination (Pd 촉매 C-N 교차결합)": 3,
+    "SNAr (친핵성 방향족 치환)": 3
+  },
+  "protecting_group_action_distribution": {
+    "none": 47
+  },
+  "atom_mapping_available_count": 47,
+  "route_length_statistics": {
+    "total_reaction_count": {
+      "min": 1,
+      "max": 2,
+      "mean": 1.92,
+      "distribution": {
+        "1단계": 4,
+        "2단계": 46
+      }
+    },
+    "longest_linear_sequence": {
+      "min": 1,
+      "max": 2,
+      "mean": 1.92,
+      "distribution": {
+        "1단계": 4,
+        "2단계": 46
+      }
+    },
+    "all_routes_linear": true,
+    "note": "전체 반응 단계 수와 LLS 는 다른 지표다. 이 데이터에서 두 값이 같은 것은 모든 경로가 선형이기 때문이다."
+  },
+  "clustering": {
+    "performed": true,
+    "cluster_count": 5,
+    "linkage_method": "average",
+    "threshold": 0.6,
+    "threshold_source": "auto_max_strategy_agreement",
+    "agreement_with_strategy_classification": 0.9951
+  },
+  "chemical_review": {
+    "status_counts": {
+      "requires_review": 47
+    },
+    "review_aspect_counts": {
+      "촉매 피독 가능성": 33,
+      "후속 반응과의 양립 가능성": 16,
+      "이탈기 반응성": 9,
+      "템플릿 선례 부족": 8,
+      "이탈기 적합성": 8,
+      "단계 수 과소 표시": 7,
+      "위치선택성 / 과반응": 6,
+      "중간체 안정성 / 경쟁 반응": 4,
+      "SNAr 활성화 부족": 3
+    },
+    "supported_status_assigned": false,
+    "note": "실험 근거나 문헌 검증을 하지 않았으므로 supported 상태를 부여하지 않았다."
+  },
+  "selected_primary_route": {
+    "route_id": "R002",
+    "original_rank": 2,
+    "mcda_rank": 1,
+    "mcda_total_score": 0.833333,
+    "strategy_cluster_id": "C03",
+    "strategy_name": "1단계 — 고도로 관능화된 출발물질 직접 결합",
+    "total_reaction_count": 1,
+    "longest_linear_sequence": 1,
+    "starting_materials": [
+      "Cc1ccc(S)c(C)c1",
+      "Brc1ccccc1N1CCNCC1"
+    ],
+    "reactions": [
+      {
+        "forward_step": 1,
+        "reaction_id": "X002",
+        "reaction_smiles": "Brc1ccccc1N1CCNCC1.Cc1ccc(S)c(C)c1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+        "reaction_class": "C-S 결합 형성",
+        "named_reaction_top": "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)"
+      }
+    ],
+    "pareto_status": "optimal",
+    "rank_stability": "매우 안정적",
+    "selection_rule": "모든 조건을 충족하는 경로가 없어 종합 점수 1위를 선정했다"
+  },
+  "selected_alternative_route": {
+    "route_id": "R014",
+    "original_rank": 14,
+    "mcda_rank": 5,
+    "mcda_total_score": 0.43077,
+    "strategy_cluster_id": "C02",
+    "strategy_name": "C-S 먼저 — 티오에터 연결 후 피페라진 고리 구축",
+    "total_reaction_count": 2,
+    "longest_linear_sequence": 2,
+    "starting_materials": [
+      "ClCCNCCCl",
+      "Nc1ccccc1S",
+      "Cc1ccc(I)c(C)c1"
+    ],
+    "reactions": [
+      {
+        "forward_step": 1,
+        "reaction_id": "X016",
+        "reaction_smiles": "Cc1ccc(I)c(C)c1.Nc1ccccc1S>>Cc1ccc(Sc2ccccc2N)c(C)c1",
+        "reaction_class": "C-S 결합 형성",
+        "named_reaction_top": "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)"
+      },
+      {
+        "forward_step": 2,
+        "reaction_id": "X015",
+        "reaction_smiles": "Cc1ccc(Sc2ccccc2N)c(C)c1.ClCCNCCCl>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+        "reaction_class": "고리 형성 (C-N 2개)",
+        "named_reaction_top": "이중 N-알킬화에 의한 피페라진 고리 형성"
+      }
+    ],
+    "pareto_status": "optimal_in_alternative_objective_set",
+    "rank_stability": "매우 안정적",
+    "selection_rule": "대표 경로와 구조·전략군이 다르면서 Pareto 상태와 출발물질 대비에서 비교 가치가 가장 큰 경로. 종합 순위 2위라는 이유만으로 고르지 않았다."
+  },
+  "selected_research_route": {
+    "route_id": "R005",
+    "original_rank": 5,
+    "mcda_rank": 12,
+    "mcda_total_score": 0.399042,
+    "strategy_cluster_id": "C01",
+    "strategy_name": "C-S 먼저 — 티오에터 연결 후 피페라진 도입",
+    "total_reaction_count": 2,
+    "longest_linear_sequence": 2,
+    "starting_materials": [
+      "C1CNCCN1",
+      "Sc1ccccc1Br",
+      "Cc1ccc(I)c(C)c1"
+    ],
+    "reactions": [
+      {
+        "forward_step": 1,
+        "reaction_id": "X006",
+        "reaction_smiles": "Cc1ccc(I)c(C)c1.Sc1ccccc1Br>>Cc1ccc(Sc2ccccc2Br)c(C)c1",
+        "reaction_class": "C-S 결합 형성",
+        "named_reaction_top": "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)"
+      },
+      {
+        "forward_step": 2,
+        "reaction_id": "X005",
+        "reaction_smiles": "C1CNCCN1.Cc1ccc(Sc2ccccc2Br)c(C)c1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+        "reaction_class": "C-N 결합 형성",
+        "named_reaction_top": "Buchwald-Hartwig amination (Pd 촉매 C-N 교차결합)"
+      }
+    ],
+    "pareto_status": "optimal_in_alternative_objective_set",
+    "rank_stability": "안정적",
+    "selection_rule": "후속 조건·수율 모델 분석에 쓸 근거가 이미 있거나 모델의 적용 범위 한계를 설명하기에 적합한 경로"
+  },
+  "ranking_methodology": {
+    "weight_notice": "이 가중치는 실험적으로 검증된 최적 가중치가 아니라 프로젝트 목적에 따라 연구자가 정의한 분석 기준이다.",
+    "criteria": [
+      {
+        "name": "반응 단계 수 및 LLS",
+        "weight": 0.25
+      },
+      {
+        "name": "출발물질의 복잡성과 Stock 근거",
+        "weight": 0.2
+      },
+      {
+        "name": "반응 분류 근거 및 화학적 타당성",
+        "weight": 0.25
+      },
+      {
+        "name": "합성 전략 및 불필요한 변환 최소화",
+        "weight": 0.15
+      },
+      {
+        "name": "AiZynthFinder 원본 경로 점수",
+        "weight": 0.1
+      },
+      {
+        "name": "데이터 완전성 및 검증 가능성",
+        "weight": 0.05
+      }
+    ],
+    "weight_sum": 1.0,
+    "normalization": "지표별 min-max 정규화 후 방향에 따라 반전. 기준 점수는 그 기준에 속한 지표 점수의 단순 평균. 종합 점수는 계산 가능한 기준만 가중 평균한 뒤 유효 가중치 합으로 나눈다.",
+    "missing_value_policy": [
+      "결측 지표에 0점이나 최대 점수를 주지 않는다",
+      "결측 지표는 해당 기준의 평균에서 빼고 남은 지표로 계산한다",
+      "기준 전체가 결측이면 그 기준을 빼고 유효 가중치를 다시 정규화한다",
+      "정규화 분모가 0이 되는(모든 경로가 같은 값인) 지표는 순위에 기여하지 않는다",
+      "보수적 결측 처리(결측에 최저점 부여) 결과를 함께 계산해 비교한다"
+    ],
+    "non_contributing_metrics": [
+      "available_sm_fraction",
+      "high_confidence_class_fraction",
+      "atom_mapped_fraction",
+      "core_step_fraction",
+      "protecting_group_step_count",
+      "repeated_reaction_class_step_count",
+      "data_completeness_fraction"
+    ],
+    "effective_weight_sum_used": [
+      0.8
+    ],
+    "criterion_redundancy_high": [
+      {
+        "criterion_a": "route_length",
+        "criterion_b": "model_score",
+        "spearman_rho": 1.0,
+        "p_value": 0.0,
+        "pair_count": 50,
+        "interpretation": "정보가 크게 겹친다"
+      }
+    ],
+    "length_confound_correction": "검토 요인 총합은 단계 수가 많을수록 자연히 커지므로 경로 길이 정보가 타당성 기준에 섞인다. 이를 줄이려고 단계당 값(per_step)을 같은 기준에 함께 넣었다. 특정 경로를 유리하게 만들려는 조정이 아니라 기준 사이의 정보 혼입을 줄이기 위한 것이다."
+  },
+  "sensitivity_analysis": {
+    "scenario_count": 5,
+    "monte_carlo_sample_count": 2000,
+    "random_seed": 42,
+    "scenario_top1_routes": {
+      "balanced": "R002",
+      "efficiency": "R002",
+      "feasibility": "R002",
+      "starting_material": "R002",
+      "redundancy_corrected": "R002"
+    },
+    "distinct_scenario_top1_count": 1,
+    "top1_frequency": {
+      "R002": {
+        "count": 2000,
+        "fraction": 1.0
+      }
+    },
+    "rank_correlations_vs_baseline": [
+      {
+        "scenario": "efficiency",
+        "label": "합성 효율 중심",
+        "spearman_rho_vs_baseline": 0.9911,
+        "spearman_p": 9.780668115276134e-44,
+        "kendall_tau_vs_baseline": 0.9523,
+        "kendall_p": 5.607671536081168e-21,
+        "top1_route": "R002"
+      },
+      {
+        "scenario": "feasibility",
+        "label": "타당성 중심",
+        "spearman_rho_vs_baseline": 0.9884,
+        "spearman_p": 5.582219203660528e-41,
+        "kendall_tau_vs_baseline": 0.9455,
+        "kendall_p": 1.0599274745239833e-20,
+        "top1_route": "R002"
+      },
+      {
+        "scenario": "starting_material",
+        "label": "출발물질 중심",
+        "spearman_rho_vs_baseline": 0.9034,
+        "spearman_p": 2.812538670770436e-19,
+        "kendall_tau_vs_baseline": 0.7853,
+        "kendall_p": 9.212257612037874e-15,
+        "top1_route": "R002"
+      },
+      {
+        "scenario": "redundancy_corrected",
+        "label": "중복 보정형",
+        "spearman_rho_vs_baseline": 0.9992,
+        "spearman_p": 3.7370916377412373e-69,
+        "kendall_tau_vs_baseline": 0.9932,
+        "kendall_p": 1.1194694710914713e-22,
+        "top1_route": "R002"
+      }
+    ],
+    "stability_distribution": {
+      "보통": 22,
+      "매우 안정적": 11,
+      "안정적": 11,
+      "불안정": 6
+    },
+    "note": "Top-1 선정 빈도는 실제 합성 성공 확률이 아니다."
+  },
+  "pareto_analysis": {
+    "performed": true,
+    "objectives_used": [
+      {
+        "variable": "total_reaction_count",
+        "direction": "minimize",
+        "description": "반응 단계 수"
+      },
+      {
+        "variable": "sm_sa_score_max",
+        "direction": "minimize",
+        "description": "출발물질 합성 접근성 점수 최대값"
+      },
+      {
+        "variable": "severity_weighted_findings_per_step",
+        "direction": "minimize",
+        "description": "단계당 검토 요인 심각도 가중 합 (낮을수록 타당성 근거가 깨끗하다)"
+      }
+    ],
+    "pareto_front_size": 1,
+    "pareto_front_route_ids": [
+      "R002"
+    ],
+    "collinear_objective_pairs": [
+      {
+        "variable": "longest_linear_sequence",
+        "collinear_with": "total_reaction_count",
+        "spearman_rho": 1.0
+      },
+      {
+        "variable": "largest_sm_heavy_atom_fraction_of_target",
+        "collinear_with": "total_reaction_count",
+        "spearman_rho": -1.0
+      }
+    ],
+    "alternative_objective_sets": [
+      {
+        "swapped_in": "longest_linear_sequence",
+        "swapped_out": "total_reaction_count",
+        "spearman_rho": 1.0,
+        "objectives": [
+          "sm_sa_score_max",
+          "severity_weighted_findings_per_step",
+          "longest_linear_sequence"
+        ],
+        "pareto_front_size": 1,
+        "pareto_front_route_ids": [
+          "R002"
+        ],
+        "note": "`total_reaction_count` 대신 `longest_linear_sequence` 를 목적 변수로 썼을 때의 front"
+      },
+      {
+        "swapped_in": "largest_sm_heavy_atom_fraction_of_target",
+        "swapped_out": "total_reaction_count",
+        "spearman_rho": -1.0,
+        "objectives": [
+          "sm_sa_score_max",
+          "severity_weighted_findings_per_step",
+          "largest_sm_heavy_atom_fraction_of_target"
+        ],
+        "pareto_front_size": 8,
+        "pareto_front_route_ids": [
+          "R002",
+          "R005",
+          "R007",
+          "R011",
+          "R014",
+          "R017",
+          "R019",
+          "R022"
+        ],
+        "note": "`total_reaction_count` 대신 `largest_sm_heavy_atom_fraction_of_target` 를 목적 변수로 썼을 때의 front"
+      }
+    ],
+    "robust_across_objective_sets": [
+      "R002"
+    ]
+  },
+  "yield_domain_screening": {
+    "status_counts": {
+      "likely_out_of_domain": 47
+    },
+    "candidate_count": 0,
+    "candidate_reaction_ids": [],
+    "model_domain": {
+      "yield_bert_model": "Yield-BERT (rxn_yields) Buchwald-Hartwig FullCV_01 checkpoint-1730-epoch-10",
+      "yield_bert_checkpoint": "trained_models/buchwald_hartwig/FullCV_01_split_2768/checkpoint-1730-epoch-10",
+      "training_data": "data/Buchwald-Hartwig/Dreher_and_Doyle_input_data.xlsx",
+      "training_data_sha256": "d7f318abfbb42eaadca482b1e9aa54540eeed60e0089b6a0eb4e75366c31ee2e",
+      "training_reaction_class": "Buchwald-Hartwig coupling",
+      "training_input_schema": "아릴 할로젠화물 . 4-메틸아닐린 . 팔라듐 촉매 . 리간드 . 염기 . 첨가제 >> 생성물",
+      "training_amine_is_fixed": "Cc1ccc(N)cc1",
+      "held_out_evaluation": {
+        "sheet": "FullCV_01",
+        "split_index": 2768,
+        "train_samples": 2767,
+        "heldout_samples": 1188,
+        "train_mean_percent": 32.70961316731369,
+        "train_std_percent": 27.162499161167496,
+        "mae_percentage_points": 4.251022137034291,
+        "rmse_percentage_points": 6.280794938726231,
+        "r2": 0.9480965130605192,
+        "overlap_with_training": 0,
+        "overlap_check": "학습은 iloc[:2767], 평가는 iloc[2767:] 로 행이 겹치지 않는다"
+      },
+      "drfp_dataset": "reymond-group/drfp 에 포함된 AstraZeneca ELN 수율 데이터",
+      "drfp_regressor": {
+        "trees": 1000,
+        "random_state": 42
+      },
+      "drfp_training_input_schema": "reactant_smiles . solvent_smiles . base_smiles >> product_smiles",
+      "held_out_performance_provenance": "Phase 1 에서 공개 체크포인트를 받아 이 프로젝트가 직접 계산한 값이다. 학습 2767행 / 평가 1188행으로 나누었고 겹침은 0 이다. 논문에 적힌 수치를 옮겨 적은 것이 아니다."
+    },
+    "training_substrate_scope": {
+      "aryl_halide_count": 15,
+      "row_count": 3955,
+      "source_file": "Dreher_and_Doyle_input_data.xlsx",
+      "source_sha256": "d7f318abfbb42eaadca482b1e9aa54540eeed60e0089b6a0eb4e75366c31ee2e"
+    },
+    "predicted_yields_produced": false,
+    "note": "이 단계에서 수율을 예측하지 않았다. 후속 검증 후보만 선별했다."
+  },
+  "phase1_route_comparison": {
+    "phase1_route_id": "R005",
+    "phase1_original_index": 4,
+    "phase2_primary_route_id": "R002",
+    "same_as_phase1": false,
+    "phase1_route_mcda_rank": 12,
+    "phase1_route_new_role": "research"
+  },
+  "key_findings": [
+    "모델이 내보낸 경로 50개 가운데 구조적 완전 중복은 0개였다. 서로 다른 합성 경로 50개가 분석에 들어갔다.",
+    "Phase 1 이 보고한 46 은 전체 생성 경로 수가 아니라 내보낸 50개 가운데 재고에서 해결되고 2단계 이상인 경로 수였다. MCTS 는 경로 803개를 탐색했고 그중 362개가 해결되었다.",
+    "고유 반응 47종 전부 원자 매핑이 있어 결합 변화를 근거로 분류했다. AiZynthFinder 자체 반응 분류기는 모든 반응을 'Unrecognized' 로 두었다.",
+    "합성 전략은 5개 군으로 나뉘었다. 반응 유형 기반 분류와 유사도 기반 계층 군집화가 99.5% 일치했다.",
+    "보호기 도입·제거 단계는 고유 반응 47종 가운데 한 건도 없었다.",
+    "AiZynthFinder 원본 경로 점수는 서로 다른 값이 2개뿐이고 단계 수와 Spearman rho=1.00 으로 완전히 겹쳤다. 이 점수는 독립적인 평가 정보를 거의 더하지 못한다.",
+    "평가 기준 6개 가운데 2개(합성 전략, 데이터 완전성)는 모든 경로에서 값이 같아 순위에 기여하지 못했다. 실제로 쓰인 유효 가중치 합은 [0.8] 이다.",
+    "수율 모델 적용 가능성은 고유 반응 47종 모두 likely_out_of_domain 이었다. 수율 예측값은 만들지 않았다."
+  ],
+  "limitations": [
+    "모델이 내보낸 경로는 50개로 상한에 걸렸다. MCTS 가 해결한 362개 전체를 분석한 것이 아니다.",
+    "모든 경로가 선형이라 LLS 와 전체 단계 수가 같고, 분기 관련 지표는 경로를 구분하지 못한다.",
+    "ZINC 재고 등재는 실제 구매 가능 여부·가격·재고를 뜻하지 않는다. 확인하지 않았다.",
+    "어느 경로도 실험으로 검증되지 않았다. 타당성 상태에 supported 는 없다.",
+    "구체적 반응명은 구조적 근거가 맞는 후보이며 확정된 반응이 아니다.",
+    "조건 예측은 Phase 1 에서 실행한 반응 2종에만 연결했다. 새 경로의 조건 추론은 Phase 3 에서 한다.",
+    "가중치는 연구자가 정의한 분석 기준이며 실험적으로 검증된 값이 아니다."
+  ],
+  "figure_references": {
+    "figure_01": {
+      "file": "route_analysis/figures/fig01_target_molecule.png",
+      "title": "목표 분자 2D 구조",
+      "priority": "high"
+    },
+    "figure_02": {
+      "file": "route_analysis/figures/fig02_route_analysis_workflow.png",
+      "title": "경로 분석 처리 흐름",
+      "priority": "high"
+    },
+    "figure_03": {
+      "file": "route_analysis/figures/fig03_route_filtering_summary.png",
+      "title": "경로 선별 집계",
+      "priority": "high"
+    },
+    "figure_04": {
+      "file": "route_analysis/figures/fig04_route_length_distribution.png",
+      "title": "경로 길이 분포",
+      "priority": "high"
+    },
+    "figure_05": {
+      "file": "route_analysis/figures/fig05_strategy_distribution.png",
+      "title": "합성 전략군별 경로 수",
+      "priority": "high"
+    },
+    "figure_06": {
+      "file": "route_analysis/figures/fig06_reaction_class_distribution.png",
+      "title": "반응 유형 분포 (고유 반응 수와 출현 횟수를 구분)",
+      "priority": "high"
+    },
+    "figure_07": {
+      "file": "route_analysis/figures/fig07_common_intermediate_network.png",
+      "title": "공통 중간체와 경로의 연결 관계",
+      "priority": "medium"
+    },
+    "figure_08": {
+      "file": "route_analysis/figures/fig08_route_similarity_heatmap.png",
+      "title": "경로 유사도 행렬",
+      "priority": "medium"
+    },
+    "figure_09": {
+      "file": "route_analysis/figures/fig09_hierarchical_clustering.png",
+      "title": "경로 계층적 군집화 dendrogram",
+      "priority": "medium"
+    },
+    "figure_10": {
+      "file": "route_analysis/figures/fig10_route_ranking.png",
+      "title": "상위 경로의 종합 평가 점수",
+      "priority": "high"
+    },
+    "figure_11": {
+      "file": "route_analysis/figures/fig11_criteria_breakdown.png",
+      "title": "상위 경로의 평가 기준별 점수",
+      "priority": "medium"
+    },
+    "figure_12": {
+      "file": "route_analysis/figures/fig12_ranking_sensitivity.png",
+      "title": "시나리오별 순위 변화",
+      "priority": "high"
+    },
+    "figure_12b": {
+      "file": "route_analysis/figures/fig12b_top_k_frequency.png",
+      "title": "가중치 표본에서의 Top-k 포함 빈도",
+      "priority": "medium"
+    },
+    "figure_13": {
+      "file": "route_analysis/figures/fig13_pareto_front.png",
+      "title": "Pareto front (다목적 경로 비교)",
+      "priority": "high"
+    },
+    "figure_14": {
+      "file": "route_analysis/figures/fig14_primary_route.png",
+      "title": "Figure 14. 대표 경로 (정방향 합성)",
+      "priority": "high"
+    },
+    "figure_15": {
+      "file": "route_analysis/figures/fig15_alternative_route.png",
+      "title": "Figure 15. 대안 경로 (정방향 합성)",
+      "priority": "high"
+    },
+    "figure_16": {
+      "file": "route_analysis/figures/fig16_research_route.png",
+      "title": "Figure 16. 연구용 경로 (정방향 합성)",
+      "priority": "high"
+    },
+    "figure_17": {
+      "file": "route_analysis/figures/fig17_representative_route_comparison.png",
+      "title": "선정 경로의 핵심 합성 전략 비교",
+      "priority": "high"
+    }
+  },
+  "data_provenance": {
+    "aizynth_run_id": "aizynth-20261214T154353Z",
+    "routes_file": "raw/aizynth_routes_all.json",
+    "routes_file_sha256": "8ebb4f794267e936c2ff7401dbe21882079d29d6a07a56e81929fadef083fa70",
+    "summary_file": "raw/aizynth_summary.json",
+    "summary_file_sha256": "dfbaf3ead22fee64dcbfc1f3811b15fe07eee0f76c60be7a21a812016b2735df",
+    "expansion_policy": [
+      "uspto"
+    ],
+    "stock": [
+      "zinc"
+    ],
+    "seed": 42,
+    "limits": {
+      "max_transforms": 5,
+      "iteration_limit": 500,
+      "time_limit": 300,
+      "return_first": false
+    },
+    "catalog_supplement_used": false,
+    "environment": {
+      "python": "3.11.18",
+      "platform": "Windows",
+      "rdkit": "2024.09.6",
+      "numpy": "2.2.6",
+      "scipy": "1.14.1",
+      "networkx": "3.4.2",
+      "matplotlib": "3.9.4",
+      "pandas": "3.1.2"
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+ "generated_at": "2026-12-15T15:52:21Z",
+ "random_seed": 12648430,
+ "mopac_version": "MOPAC version 23.2.6",
+ "reinstall_command": "micromamba create -y -n mopac -c conda-forge mopac=23.2.6",
+ "package_sha256": "e8b685132dca8068914b2380287ccfc0d9b76c61940b0d54132dc8e1d3332fcc",
+ "pipeline": [
+  "select_quantum_molecules.py",
+  "prepare_mopac_structures.py",
+  "run_mopac.py",
+  "parse_mopac_outputs.py",
+  "build_phase_links.py",
+  "analyze_quantum_properties.py",
+  "make_quantum_figures.py",
+  "export_structures.py",
+  "build_phase7_package.py"
+ ],
+ "byte_identity_note": "MOPAC 출력에는 실행 시각과 계산 시간이 들어가므로 재실행 결과가 바이트 단위로 같지는 않다. 수치 재현성과 후처리 재현성을 따로 확인한다.",
+ "file_hashes": {
+  "model_manifest.json": "20fecd076e7aef27aaff18214f932a43d074c7428c85d09e8e9beffc23603db0",
+  "installation_log.json": "e5939b4485642efc975eba8deff3ca5b5278dadfaa9c2b3f36e61732dca22fa1",
+  "smoke_test_results.json": "455b5d082f6c1153ee1417e12c69bfe54c019f01a5bb2e5602e5e24d3a1167a1",
+  "molecule_registry.json": "12a4e04f782252e5984222e65f99ad91e0f367744a54afe763b9ca104e31867c",
+  "molecule_selection_summary.json": "3c5f3aea673b8a7569aead308d14b86ce276c72bbe0a47bc9bb8b4ff6185f854",
+  "calculation_manifest.json": "cd9a805c119bceee2bed988a865ba542174f7a7828d866e048f446218a9491f5",
+  "calculation_status.csv": "a5b277bd1950d7a906d03931537f92d11e3e3dc4dc236ece0f77aaac2cd3dd05",
+  "conformer_selection.csv": "dea7b24544fb56c402b4ce647e96cb573b8d8b1b79d33df809cd781e92a0ec8c",
+  "phase7_summary.json": "d26fa8cec6d881153b1963841dabbcb5c1c5ad4de323e51faaeb32c69d5d0a49",
+  "report_evidence.json": "65d2e066eff79c0a3d9b8779b5d781898811316d95916f7eef121352951dc132",
+  "phase8_input.json": "e05051043743f3566e032904206abc28432a3bd6f59870bfa41a2a4ecb3f8537",
+  "phase9_input.json": "d6dc4d864b2b9f4979d1f978c8e2793c401236615b78d897a2e0287c9b592c28",
+  "analysis/quantum_properties.csv": "c7df51c8955c992a1b5b71bcbb41a0f8f7bdef3a72b03affc0175d9820780894",
+  "analysis/atomic_charges.csv": "5ba619b6b6238b7edc10842fbfeec7d09349033e1facd92bfb5ba5fe64453699",
+  "analysis/orbital_energies.csv": "fa4cdab841ffa6d829abe254dd417960af56ded8a4b900326e6d2255c160c5d1",
+  "analysis/convergence_summary.csv": "76ca2b78bbebd79651228000e80bd56a76fdc0706256a93bdc551d675c8a7137",
+  "analysis/conformer_comparison.csv": "b549e0faa4f8b164ea3b076607a6df11c2bcbceedde8e7416ee302d598134021",
+  "analysis/atom_index_mapping.csv": "6563c179b2282989ee0247b94c8b2c79e10d120b7315b8ad7ca7554e648412fc",
+  "analysis/reaction_site_charge_analysis.csv": "63e3c3d8c8c3637da54d49a6bc1badfe48821bdd548a1ba2069b3dd2d6d50c89"
+ }
+}

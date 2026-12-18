@@ -1,0 +1,209 @@
+{
+  "note": "raw_model_outputs/ 에 저장된 실제 모델 출력 파일의 목록이다. 원본은 각 파일에 그대로 있다.",
+  "files": {
+    "reactiont5_all_no_reagent.json": {
+      "label": "all/no_reagent",
+      "count": 71,
+      "model": "sagawa/ReactionT5v2-yield",
+      "elapsed_seconds": 17.77,
+      "has_evaluation": false,
+      "evaluation": null,
+      "inference_config": {
+        "max_length": 400,
+        "padding": "max_length",
+        "truncation": true,
+        "batch_size": 16,
+        "device": "cpu",
+        "padding_note": "이 구현의 디코더 교차주의는 패딩을 마스킹하지 않는다. 출력이 max_length 에 따라 조금 달라지므로 설정값을 함께 기록한다."
+      }
+    },
+    "reactiont5_all_phase3_top1.json": {
+      "label": "all/phase3_top1",
+      "count": 71,
+      "model": "sagawa/ReactionT5v2-yield",
+      "elapsed_seconds": 17.87,
+      "has_evaluation": false,
+      "evaluation": null,
+      "inference_config": {
+        "max_length": 400,
+        "padding": "max_length",
+        "truncation": true,
+        "batch_size": 16,
+        "device": "cpu",
+        "padding_note": "이 구현의 디코더 교차주의는 패딩을 마스킹하지 않는다. 출력이 max_length 에 따라 조금 달라지므로 설정값을 함께 기록한다."
+      }
+    },
+    "reactiont5_ord_test_aryl_cs.json": {
+      "label": "ORD test / aryl_cs",
+      "count": 1172,
+      "model": "sagawa/ReactionT5v2-yield",
+      "elapsed_seconds": 296.46,
+      "has_evaluation": true,
+      "evaluation": {
+        "n": 1172,
+        "mae_percentage_points": 16.766,
+        "rmse_percentage_points": 20.8105,
+        "r2": 0.362929,
+        "pearson_r": 0.606589,
+        "pred_mean": 61.8611,
+        "true_mean": 63.1382,
+        "pred_sd": 14.4866,
+        "true_sd": 26.084,
+        "unit_note": "오차는 0~100 퍼센트 기준의 퍼센트포인트다."
+      },
+      "inference_config": {
+        "max_length": 400,
+        "padding": "max_length",
+        "truncation": true,
+        "batch_size": 16,
+        "device": "cpu",
+        "padding_note": "이 구현의 디코더 교차주의는 패딩을 마스킹하지 않는다. 출력이 max_length 에 따라 조금 달라지므로 설정값을 함께 기록한다."
+      }
+    },
+    "reactiont5_ord_test_general.json": {
+      "label": "ORD test / general",
+      "count": 1000,
+      "model": "sagawa/ReactionT5v2-yield",
+      "elapsed_seconds": 251.89,
+      "has_evaluation": true,
+      "evaluation": {
+        "n": 1000,
+        "mae_percentage_points": 17.8061,
+        "rmse_percentage_points": 21.8133,
+        "r2": 0.329849,
+        "pearson_r": 0.574973,
+        "pred_mean": 63.3491,
+        "true_mean": 63.02,
+        "pred_sd": 14.6793,
+        "true_sd": 26.6595,
+        "unit_note": "오차는 0~100 퍼센트 기준의 퍼센트포인트다."
+      },
+      "inference_config": {
+        "max_length": 400,
+        "padding": "max_length",
+        "truncation": true,
+        "batch_size": 16,
+        "device": "cpu",
+        "padding_note": "이 구현의 디코더 교차주의는 패딩을 마스킹하지 않는다. 출력이 max_length 에 따라 조금 달라지므로 설정값을 함께 기록한다."
+      }
+    },
+    "reactiont5_ord_test_n_aryl_pz.json": {
+      "label": "ORD test / n_aryl_pz",
+      "count": 946,
+      "model": "sagawa/ReactionT5v2-yield",
+      "elapsed_seconds": 239.19,
+      "has_evaluation": true,
+      "evaluation": {
+        "n": 946,
+        "mae_percentage_points": 17.5562,
+        "rmse_percentage_points": 21.6949,
+        "r2": 0.305303,
+        "pearson_r": 0.554378,
+        "pred_mean": 57.5061,
+        "true_mean": 58.6723,
+        "pred_sd": 14.3079,
+        "true_sd": 26.0429,
+        "unit_note": "오차는 0~100 퍼센트 기준의 퍼센트포인트다."
+      },
+      "inference_config": {
+        "max_length": 400,
+        "padding": "max_length",
+        "truncation": true,
+        "batch_size": 16,
+        "device": "cpu",
+        "padding_note": "이 구현의 디코더 교차주의는 패딩을 마스킹하지 않는다. 출력이 max_length 에 따라 조금 달라지므로 설정값을 함께 기록한다."
+      }
+    },
+    "reactiont5_ord_test_pz_ring.json": {
+      "label": "ORD test / pz_ring",
+      "count": 19,
+      "model": "sagawa/ReactionT5v2-yield",
+      "elapsed_seconds": 4.86,
+      "has_evaluation": true,
+      "evaluation": {
+        "n": 19,
+        "mae_percentage_points": 23.0121,
+        "rmse_percentage_points": 25.0995,
+        "r2": -0.174339,
+        "pearson_r": 0.386132,
+        "pred_mean": 52.6838,
+        "true_mean": 39.5263,
+        "pred_sd": 8.5461,
+        "true_sd": 23.7963,
+        "unit_note": "오차는 0~100 퍼센트 기준의 퍼센트포인트다."
+      },
+      "inference_config": {
+        "max_length": 400,
+        "padding": "max_length",
+        "truncation": true,
+        "batch_size": 16,
+        "device": "cpu",
+        "padding_note": "이 구현의 디코더 교차주의는 패딩을 마스킹하지 않는다. 출력이 max_length 에 따라 조금 달라지므로 설정값을 함께 기록한다."
+      }
+    },
+    "reactiont5_tier1_no_reagent.json": {
+      "label": "tier1/no_reagent",
+      "count": 4,
+      "model": "sagawa/ReactionT5v2-yield",
+      "elapsed_seconds": 1.04,
+      "has_evaluation": false,
+      "evaluation": null,
+      "inference_config": {
+        "max_length": 400,
+        "padding": "max_length",
+        "truncation": true,
+        "batch_size": 16,
+        "device": "cpu",
+        "padding_note": "이 구현의 디코더 교차주의는 패딩을 마스킹하지 않는다. 출력이 max_length 에 따라 조금 달라지므로 설정값을 함께 기록한다."
+      }
+    },
+    "reactiont5_tier1_phase3_top1.json": {
+      "label": "tier1/phase3_top1",
+      "count": 4,
+      "model": "sagawa/ReactionT5v2-yield",
+      "elapsed_seconds": 1.03,
+      "has_evaluation": false,
+      "evaluation": null,
+      "inference_config": {
+        "max_length": 400,
+        "padding": "max_length",
+        "truncation": true,
+        "batch_size": 16,
+        "device": "cpu",
+        "padding_note": "이 구현의 디코더 교차주의는 패딩을 마스킹하지 않는다. 출력이 max_length 에 따라 조금 달라지므로 설정값을 함께 기록한다."
+      }
+    },
+    "reactiont5_tier2_no_reagent.json": {
+      "label": "tier2/no_reagent",
+      "count": 8,
+      "model": "sagawa/ReactionT5v2-yield",
+      "elapsed_seconds": 2.05,
+      "has_evaluation": false,
+      "evaluation": null,
+      "inference_config": {
+        "max_length": 400,
+        "padding": "max_length",
+        "truncation": true,
+        "batch_size": 16,
+        "device": "cpu",
+        "padding_note": "이 구현의 디코더 교차주의는 패딩을 마스킹하지 않는다. 출력이 max_length 에 따라 조금 달라지므로 설정값을 함께 기록한다."
+      }
+    },
+    "reactiont5_tier2_phase3_top1.json": {
+      "label": "tier2/phase3_top1",
+      "count": 8,
+      "model": "sagawa/ReactionT5v2-yield",
+      "elapsed_seconds": 2.06,
+      "has_evaluation": false,
+      "evaluation": null,
+      "inference_config": {
+        "max_length": 400,
+        "padding": "max_length",
+        "truncation": true,
+        "batch_size": 16,
+        "device": "cpu",
+        "padding_note": "이 구현의 디코더 교차주의는 패딩을 마스킹하지 않는다. 출력이 max_length 에 따라 조금 달라지므로 설정값을 함께 기록한다."
+      }
+    }
+  }
+}

@@ -1,0 +1,226 @@
+{
+ "verified_at": "2026-12-15T13:29:48Z",
+ "user_agent": "organic-synthesis-kgy-coursework/1.0 (academic literature verification)",
+ "privacy_note": "외부 요청에 사용자 이메일 등 개인정보를 포함하지 않았다. 일반 클라이언트명만 보냈다.",
+ "reproducibility_note": "이 파일은 실시간 네트워크 호출 결과다. 시간이 지나면 응답이 달라질 수 있다. 저장된 근거(literature_evidence.json) 기반 분석의 재현성과는 별개로 본다 (§20).",
+ "identifier_checks": [
+  {
+   "evidence_id": "L01",
+   "identifier": "WO2007144005A1",
+   "source_type": "patent",
+   "expected_title": "1-[2-(2,4-dimethylphenylsulfanyl)-phenyl]piperazine as a compound with combined serotonin reuptake, 5-HT3 and 5-HT1A activity for the treatment of cognitive impairment",
+   "source_url": "https://patents.google.com/patent/WO2007144005A1/en",
+   "check_method": "Google Patents 페이지",
+   "http_status": 200,
+   "exists": true,
+   "page_title": "WO2007144005A1 - 1- [2- (2, 4-dimethylphenylsulfanyl) -phenyl] piperazine as a compound with combined serotonin reuptake, 5-ht3 and 5-ht1a activity for the treatment of cognitive impairment - Google Patents",
+   "identifier_on_page": true,
+   "title_words_on_page": 11,
+   "title_word_total": 11
+  },
+  {
+   "evidence_id": "L02",
+   "identifier": "WO2013102573A1",
+   "source_type": "patent",
+   "expected_title": "Process for the manufacture of 1-[2-(2,4-dimethyl-phenylsulfanyl)-phenyl]-piperazine",
+   "source_url": "https://patents.google.com/patent/WO2013102573A1/en",
+   "check_method": "Google Patents 페이지",
+   "http_status": 200,
+   "exists": true,
+   "page_title": "WO2013102573A1 - Process for the manufacture of 1-[2-(2,4-dimethyl-phenylsulfanyl)-phenyl]-piperazine - Google Patents",
+   "identifier_on_page": true,
+   "title_words_on_page": 6,
+   "title_word_total": 6
+  },
+  {
+   "evidence_id": "L03",
+   "identifier": "EP3023417B1",
+   "source_type": "patent",
+   "expected_title": "Process for the preparation of an antidepressant and the intermediates thereof",
+   "source_url": "https://patents.google.com/patent/EP3023417B1/en",
+   "check_method": "Google Patents 페이지",
+   "http_status": 200,
+   "exists": true,
+   "page_title": "EP3023417B1 - Process for the preparation of an antidepressant and the intermediates thereof - Google Patents",
+   "identifier_on_page": true,
+   "title_words_on_page": 5,
+   "title_word_total": 5
+  },
+  {
+   "evidence_id": "L04",
+   "identifier": "EP2894154A1",
+   "source_type": "patent",
+   "expected_title": "Synthesis of vortioxetine via (2-(piperazine-1-yl)phenyl)aniline intermediates",
+   "source_url": "https://patents.google.com/patent/EP2894154A1/en",
+   "check_method": "Google Patents 페이지",
+   "http_status": 200,
+   "exists": true,
+   "page_title": "EP2894154A1 - Synthesis of vortioxetine via (2-(piperazine-1-yl)phenyl)aniline intermediates - Google Patents",
+   "identifier_on_page": true,
+   "title_words_on_page": 6,
+   "title_word_total": 6
+  },
+  {
+   "evidence_id": "L05",
+   "identifier": "EP2930171A1",
+   "source_type": "patent",
+   "expected_title": "Synthesis of vortioxetine via (2,4-dimethylphenyl)(2-iodophenyl)sulfane intermediate",
+   "source_url": "https://patents.google.com/patent/EP2930171A1/en",
+   "check_method": "Google Patents 페이지",
+   "http_status": 200,
+   "exists": true,
+   "page_title": "EP2930171A1 - Synthesis of vortioxetine via (2,4-dimethylphenyl)(2-iodophenyl)sulfane intermediate - Google Patents",
+   "identifier_on_page": true,
+   "title_words_on_page": 6,
+   "title_word_total": 6
+  },
+  {
+   "evidence_id": "L06",
+   "identifier": "US9493409B2",
+   "source_type": "patent",
+   "expected_title": "Process for the synthesis of 1-(2-((2,4-dimethylphenyl)thio)phenyl)piperazine",
+   "source_url": "https://patents.google.com/patent/US9493409B2/en",
+   "check_method": "Google Patents 페이지",
+   "http_status": 200,
+   "exists": true,
+   "page_title": "US9493409B2 - Process for the synthesis of 1-(2-((2,4-dimethylphenyl)thio)phenyl)piperazine - Google Patents",
+   "identifier_on_page": true,
+   "title_words_on_page": 5,
+   "title_word_total": 5
+  },
+  {
+   "evidence_id": "L07",
+   "identifier": "US9920021B2",
+   "source_type": "patent",
+   "expected_title": "Method of preparing vortioxetine",
+   "source_url": "https://patents.google.com/patent/US9920021B2/en",
+   "check_method": "Google Patents 페이지",
+   "http_status": 200,
+   "exists": true,
+   "page_title": "US9920021B2 - Method of preparing vortioxetine - Google Patents",
+   "identifier_on_page": true,
+   "title_words_on_page": 3,
+   "title_word_total": 3
+  },
+  {
+   "evidence_id": "L08",
+   "identifier": "US10428033B2",
+   "source_type": "patent",
+   "expected_title": "Process for the preparation of vortioxetine and salts thereof",
+   "source_url": "https://patents.google.com/patent/US10428033B2/en",
+   "check_method": "Google Patents 페이지",
+   "http_status": 200,
+   "exists": true,
+   "page_title": "US10428033B2 - Process for the preparation of vortioxetine and salts thereof - Google Patents",
+   "identifier_on_page": true,
+   "title_words_on_page": 5,
+   "title_word_total": 5
+  },
+  {
+   "evidence_id": "L09",
+   "identifier": "US12281088B2",
+   "source_type": "patent",
+   "expected_title": "Process for the synthesis of vortioxetine",
+   "source_url": "https://patents.google.com/patent/US12281088B2/en",
+   "check_method": "Google Patents 페이지",
+   "http_status": 200,
+   "exists": true,
+   "page_title": "US12281088B2 - Process for the synthesis of vortioxetine - Google Patents",
+   "identifier_on_page": true,
+   "title_words_on_page": 3,
+   "title_word_total": 3
+  },
+  {
+   "evidence_id": "L10",
+   "identifier": "10.1021/jm101459g",
+   "source_type": "journal_article",
+   "expected_title": "Discovery of 1-[2-(2,4-Dimethylphenylsulfanyl)phenyl]piperazine (Lu AA21004): A Novel Multimodal Compound for the Treatment of Major Depressive Disorder",
+   "source_url": "https://doi.org/10.1021/jm101459g",
+   "check_method": "Crossref REST API",
+   "http_status": 200,
+   "exists": true,
+   "registered_title": "Discovery of 1-[2-(2,4-Dimethylphenylsulfanyl)phenyl]piperazine (Lu AA21004): A Novel Multimodal Compound for the Treatment of Major Depressive Disorder",
+   "container": "Journal of Medicinal Chemistry",
+   "volume": "54",
+   "issue": "9",
+   "page": "3206-3221",
+   "year": 2011,
+   "title_matches_record": true
+  },
+  {
+   "evidence_id": "L11",
+   "identifier": "10.1039/D3RA06391G",
+   "source_type": "review_article",
+   "expected_title": "Synthesis of anti-depressant molecules via metal-catalyzed reactions: a review",
+   "source_url": "https://doi.org/10.1039/D3RA06391G",
+   "check_method": "Crossref REST API",
+   "http_status": 200,
+   "exists": true,
+   "registered_title": "Synthesis of anti-depressant molecules via metal-catalyzed reactions: a review",
+   "container": "RSC Advances",
+   "volume": "14",
+   "issue": "10",
+   "page": "6948-6971",
+   "year": 2024,
+   "title_matches_record": true
+  }
+ ],
+ "existence_confirmed": 11,
+ "existence_unconfirmed": [],
+ "fabricated_identifier_count": 0,
+ "patent_family_dedup": {
+  "families": {
+   "FAM-LUNDBECK-2006 (PCT/DK2007/050075; 31개국 패밀리)": [
+    "L01"
+   ],
+   "FAM-LUNDBECK-2012 (PCT/EP2012/076377; EP2800746, US9133144 등)": [
+    "L02"
+   ],
+   "FAM-DIPHARMA-2014 (EP3023417A1/B1; US9550743B2 등)": [
+    "L03"
+   ],
+   "FAM-LEK-2014A (EP14151147.7; WO2015107057A1; CN106103419A)": [
+    "L04"
+   ],
+   "FAM-LEK-2014B (EP14163774.4; WO2015155153A1; CN106458943B)": [
+    "L05"
+   ],
+   "FAM-LEK-2013 (EP13162296.1; WO2014161976A1; EP2981520; CN105283442)": [
+    "L06"
+   ],
+   "FAM-ZENTIVA-2014 (PCT/CZ2015/000071; WO2016004908A1; US20170204074A1)": [
+    "L07"
+   ],
+   "FAM-PIRAMAL-2017 (US15/896,193; US20180230116A1)": [
+    "L08"
+   ],
+   "FAM-FUDE-2020 (PCT/CN2021/070481; WO2022052391A1; US20220251055A1)": [
+    "L09"
+   ]
+  },
+  "duplicate_families": {},
+  "independent_family_count": 9,
+  "statement": "같은 패밀리의 여러 국가 문헌을 각각 독립 근거로 세지 않았다 (§5). 현재 중복 패밀리는 0개다."
+ },
+ "same_applicant_different_family": {
+  "H. Lundbeck A/S": [
+   "L01",
+   "L02"
+  ],
+  "Lek Pharmaceuticals d.d.": [
+   "L04",
+   "L05",
+   "L06"
+  ]
+ },
+ "same_applicant_note": "출원인이 같아도 우선일과 청구 공정이 다르면 별개 출원이다. 다만 완전히 독립적인 관찰로 보기는 어려우므로 함께 기록한다 (§14).",
+ "training_data_overlap": {
+  "method": "Phase 4 에서 수행한 ORD 학습 데이터 전수 감사 결과를 재사용한다. 동일 감사를 반복하지 않는다 (§14).",
+  "phase4_source": "results/vortioxetine_full/yield_prediction/analysis/dataset_audit.json",
+  "target_reactions_found_in_training": "X189 1종만 (test 분할, 1행, 수율 라벨 없음). 대상 5종(X004, X019, X020, X005, X006)은 어느 분할에서도 발견되지 않았다.",
+  "literature_example_overlap": "unknown",
+  "literature_example_overlap_reason": "문헌 실험 예시가 ORD 에 수록되었는지는 확인하지 않았다. ORD 는 주로 USPTO 반응을 수록하며 본 조사 대상은 EP/WO/US 특허와 학술지이므로 일부 중복 가능성을 배제할 수 없다. 확인할 수 없으므로 unknown 으로 기록한다 (§14).",
+  "is_independent_external_validation": false,
+  "independence_verdict": "아니다. (1) Level A 정확 일치 사례가 1건뿐이고, (2) 그 1건조차 염 형태와 반응 조건이 모델 입력과 다르며, (3) 문헌 예시의 학습 데이터 중복 여부가 unknown 이다. 따라서 이 문헌 비교를 모델의 독립적 외부 검증이라고 부르지 않는다 (§14)."
+ }
+}

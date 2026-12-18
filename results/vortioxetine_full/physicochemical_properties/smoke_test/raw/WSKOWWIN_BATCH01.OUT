@@ -1,0 +1,68 @@
+
+
+          Water Sol: 2000 mg/L
+
+Experimental Water Solubility Database Match:
+  Name     :  BENZENE
+  CAS Num  :  000071-43-2
+  Exp WSol :  1790 mg/L (25 deg C)
+  Exp Ref  :  MAY,WE ET AL. (1983) 
+ 
+SMILES : c1ccccc1
+CHEM   : benzene
+MOL FOR: C6 H6 
+MOL WT : 78.11
+---------------------------------- WSKOW v1.43 Results ------------------------
+Log Kow  (estimated)  :  1.99 
+Log Kow (experimental):  2.13 
+    Cas No: 000071-43-2
+    Name  : BENZENE
+    Refer : HANSCH,C ET AL. (1995)
+Log Kow used by Water solubility estimates:  2.13
+
+Equation Used to Make Water Sol estimate:
+   Log S (mol/L) = 0.796 - 0.854 log Kow - 0.00728 MW + Correction
+       (used when Melting Point NOT available)
+
+      Correction(s):         Value
+      --------------------   -----
+       No Applicable Correction Factors
+
+   Log Water Solubility  (in moles/L) :  -1.592
+   Water Solubility at 25 deg C (mg/L):  2000
+
+
+
+
+          Water Sol: 573.1 mg/L
+
+Experimental Water Solubility Database Match:
+  Name     :  TOLUENE
+  CAS Num  :  000108-88-3
+  Exp WSol :  526 mg/L (25 deg C)
+  Exp Ref  :  SANEMASA,I ET AL. (1982) 
+ 
+SMILES : Cc1ccccc1
+CHEM   : toluene
+MOL FOR: C7 H8 
+MOL WT : 92.14
+---------------------------------- WSKOW v1.43 Results ------------------------
+Log Kow  (estimated)  :  2.54 
+Log Kow (experimental):  2.73 
+    Cas No: 000108-88-3
+    Name  : TOLUENE
+    Refer : HANSCH,C ET AL. (1995)
+Log Kow used by Water solubility estimates:  2.73
+
+Equation Used to Make Water Sol estimate:
+   Log S (mol/L) = 0.796 - 0.854 log Kow - 0.00728 MW + Correction
+       (used when Melting Point NOT available)
+
+      Correction(s):         Value
+      --------------------   -----
+       No Applicable Correction Factors
+
+   Log Water Solubility  (in moles/L) :  -2.206
+   Water Solubility at 25 deg C (mg/L):  573.1
+
+

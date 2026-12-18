@@ -1,0 +1,889 @@
+{
+ "phase": 10,
+ "purpose": "Phase 1~9 의 실제 결과를 하나의 구조로 묶는다. 새 모델을 돌리거나 새 결과를 만들지 않았다.",
+ "phase_verdicts": {
+  "1": {
+   "technical_implementation": "GO",
+   "objective_achievement": "GO",
+   "verdict_source": "docs/phase1_summary.md · 본문 표기",
+   "note": null
+  },
+  "2": {
+   "technical_implementation": "not_recorded",
+   "objective_achievement": "not_recorded",
+   "verdict_source": "판정이 문서에 명시돼 있지 않다",
+   "note": "작업은 끝났으나 GO/CONDITIONAL GO 판정을 문서에 따로 적지 않은 단계다. 없는 판정을 지어내지 않는다."
+  },
+  "3": {
+   "technical_implementation": "not_recorded",
+   "objective_achievement": "not_recorded",
+   "verdict_source": "판정이 문서에 명시돼 있지 않다",
+   "note": "작업은 끝났으나 GO/CONDITIONAL GO 판정을 문서에 따로 적지 않은 단계다. 없는 판정을 지어내지 않는다."
+  },
+  "4": {
+   "technical_implementation": "GO",
+   "objective_achievement": "CONDITIONAL GO",
+   "verdict_source": "phase4_summary.json · verdict",
+   "note": null
+  },
+  "5": {
+   "technical_implementation": "not_recorded",
+   "objective_achievement": "not_recorded",
+   "verdict_source": "판정이 문서에 명시돼 있지 않다",
+   "note": "작업은 끝났으나 GO/CONDITIONAL GO 판정을 문서에 따로 적지 않은 단계다. 없는 판정을 지어내지 않는다."
+  },
+  "6": {
+   "technical_implementation": "GO",
+   "objective_achievement": "CONDITIONAL GO",
+   "verdict_source": "docs/phase6_summary.md · 본문 표기",
+   "note": null
+  },
+  "7": {
+   "technical_implementation": "GO",
+   "objective_achievement": "GO",
+   "verdict_source": "phase7_summary.json · verdict",
+   "note": null
+  },
+  "8": {
+   "technical_implementation": "GO",
+   "objective_achievement": "GO",
+   "verdict_source": "phase8_summary.json · verdict",
+   "note": null
+  },
+  "9": {
+   "technical_implementation": "GO",
+   "objective_achievement": "CONDITIONAL GO",
+   "verdict_source": "phase9_summary.json · verdict + technical_implementation",
+   "note": null
+  }
+ },
+ "key_reaction_selection": {
+  "reactions": [
+   "X009"
+  ],
+  "reason_by_reaction": {
+   "X009": "대표 경로가 쓰는 반응"
+  },
+  "candidates_considered": [
+   "X009"
+  ],
+  "how": "자료에서 골랐다: 대표 경로가 쓰는 반응, 다른 모델과 공통인 반응, 문헌 근거가 있는 반응 순",
+  "note": "경로 순위를 다시 매기지 않았다. 경로 분석이 기록한 대표 경로를 그대로 쓴다."
+ },
+ "data_audit": [
+  {
+   "phase": 1,
+   "summary_json": null,
+   "summary_doc": {
+    "path": "docs/phase1_summary.md",
+    "sha256": "a64e2ae5172ebc0d06efd2eccc423f3098e18c7a2844313e46c507c24efc8334",
+    "bytes": 18510
+   },
+   "report_evidence": null,
+   "limitations_doc": null
+  },
+  {
+   "phase": 2,
+   "summary_json": {
+    "path": "C:/Users/KKY/OneDrive - 덕성여자대학교/바탕 화면/organic_synthesis_kgy/results/reproducibility_validation/acetaminophen/route_analysis/phase2_summary.json",
+    "sha256": "e86ec8a45127f82a65158b50658f6cefe618c000e10ba54dc98dac3cdb637100",
+    "bytes": 47258
+   },
+   "summary_doc": {
+    "path": "docs/phase2_summary.md",
+    "sha256": "33a3ffa9fdf6d9051dfb1635cfb26135ff3865ca0118d71e7fce0f81cbaf7beb",
+    "bytes": 10334
+   },
+   "report_evidence": {
+    "path": "C:/Users/KKY/OneDrive - 덕성여자대학교/바탕 화면/organic_synthesis_kgy/results/reproducibility_validation/acetaminophen/route_analysis/report_evidence.json",
+    "sha256": "46f662b08f0cf96794041c3799dd812cde0479be6afbba8ec4ef37dd04b090bd",
+    "bytes": 4087
+   },
+   "limitations_doc": {
+    "path": "docs/phase2_limitations.md",
+    "sha256": "e33fe0c8b43109057147035b23530f262a3f1bf45589f2cfdb284b65f6154caa"
+   }
+  },
+  {
+   "phase": 3,
+   "summary_json": {
+    "path": "C:/Users/KKY/OneDrive - 덕성여자대학교/바탕 화면/organic_synthesis_kgy/results/reproducibility_validation/acetaminophen/condition_prediction/phase3_summary.json",
+    "sha256": "b8681b36b6cc56ccc08e03e3141ed9e9be5b145019375a4de74d4e77325d420d",
+    "bytes": 5788
+   },
+   "summary_doc": {
+    "path": "docs/phase3_summary.md",
+    "sha256": "86b2ceca28f578f6a8e6c6a6fd80940757fa70fdaa2880d0f5f380f84ac46ab6",
+    "bytes": 7253
+   },
+   "report_evidence": null,
+   "limitations_doc": {
+    "path": "docs/phase3_limitations.md",
+    "sha256": "e47f4a5bb90195111b91364c19672e03864bb44442032696c64f3395e9b61487"
+   }
+  },
+  {
+   "phase": 4,
+   "summary_json": {
+    "path": "C:/Users/KKY/OneDrive - 덕성여자대학교/바탕 화면/organic_synthesis_kgy/results/reproducibility_validation/acetaminophen/yield_prediction/phase4_summary.json",
+    "sha256": "3ea74071786fdc0520d4c8cd1bff5b682ffb7fde4f9989892611e456156259d8",
+    "bytes": 3382
+   },
+   "summary_doc": {
+    "path": "docs/phase4_summary.md",
+    "sha256": "5515dc3246e1438412c5d7d676823a5839ae4aae4f80d56b8dca2985c4245408",
+    "bytes": 11501
+   },
+   "report_evidence": {
+    "path": "C:/Users/KKY/OneDrive - 덕성여자대학교/바탕 화면/organic_synthesis_kgy/results/reproducibility_validation/acetaminophen/yield_prediction/analysis/report_evidence.json",
+    "sha256": "71c69407321baa22aff73096788df77c2b314df9c924baffa117d314d5e97b9a",
+    "bytes": 13563
+   },
+   "limitations_doc": {
+    "path": "docs/phase4_limitations.md",
+    "sha256": "7b26b23cfb43ef1141519f821f049e3f828baf06101e8fc8840ffefcf5039b3b"
+   }
+  },
+  {
+   "phase": 5,
+   "summary_json": {
+    "path": "C:/Users/KKY/OneDrive - 덕성여자대학교/바탕 화면/organic_synthesis_kgy/results/reproducibility_validation/acetaminophen/literature_validation/phase5_summary.json",
+    "status": "missing"
+   },
+   "summary_doc": {
+    "path": "docs/phase5_summary.md",
+    "sha256": "7837d435f1db6558d0fb479deff219b17bb7ce805e58d97febbbc08773cebc95",
+    "bytes": 9489
+   },
+   "report_evidence": {
+    "path": "C:/Users/KKY/OneDrive - 덕성여자대학교/바탕 화면/organic_synthesis_kgy/results/reproducibility_validation/acetaminophen/literature_validation/analysis/report_evidence.json",
+    "status": "missing"
+   },
+   "limitations_doc": {
+    "path": "docs/phase5_limitations.md",
+    "sha256": "36ecd67b0d7fe59eb897ebd717355d7deb6193f301a750199e85769ebad2731b"
+   }
+  },
+  {
+   "phase": 6,
+   "summary_json": {
+    "path": "C:/Users/KKY/OneDrive - 덕성여자대학교/바탕 화면/organic_synthesis_kgy/results/reproducibility_validation/acetaminophen/synthex_comparison/phase6_summary.json",
+    "status": "missing"
+   },
+   "summary_doc": {
+    "path": "docs/phase6_summary.md",
+    "sha256": "c70f8585305aa266ef10edcc53e6c55692615b1084868e8e927f4c170c128b86",
+    "bytes": 8161
+   },
+   "report_evidence": {
+    "path": "C:/Users/KKY/OneDrive - 덕성여자대학교/바탕 화면/organic_synthesis_kgy/results/reproducibility_validation/acetaminophen/synthex_comparison/report_evidence.json",
+    "status": "missing"
+   },
+   "limitations_doc": {
+    "path": "docs/phase6_limitations.md",
+    "sha256": "8c8090fb568f7ae97ba9c02ea681f3bcdf9019eb9acec09e0c002cc28fbf7fe9"
+   }
+  },
+  {
+   "phase": 7,
+   "summary_json": {
+    "path": "C:/Users/KKY/OneDrive - 덕성여자대학교/바탕 화면/organic_synthesis_kgy/results/reproducibility_validation/acetaminophen/quantum_chemistry/phase7_summary.json",
+    "sha256": "b78416404820df8f83b87d5a1bb6d5b530480cddfea702081cf54e28a5b3e860",
+    "bytes": 12927
+   },
+   "summary_doc": {
+    "path": "docs/phase7_summary.md",
+    "sha256": "ab48c57c2a46259004d6fe9cf76c77487d1aafd7310687efdb938ff8473e5748",
+    "bytes": 13108
+   },
+   "report_evidence": {
+    "path": "C:/Users/KKY/OneDrive - 덕성여자대학교/바탕 화면/organic_synthesis_kgy/results/reproducibility_validation/acetaminophen/quantum_chemistry/report_evidence.json",
+    "sha256": "1ecb2892201c9750f3312d6e34ec35c5fa9c5ad96e2431b98099c6a1c50b48f1",
+    "bytes": 25969
+   },
+   "limitations_doc": {
+    "path": "docs/phase7_limitations.md",
+    "sha256": "87781ab499246dbb0b2c3ddca5ec1eb9402e7de2f4faf7e575fd69f65764920d"
+   }
+  },
+  {
+   "phase": 8,
+   "summary_json": {
+    "path": "C:/Users/KKY/OneDrive - 덕성여자대학교/바탕 화면/organic_synthesis_kgy/results/reproducibility_validation/acetaminophen/physicochemical_properties/phase8_summary.json",
+    "sha256": "0d863a454b93b65cdd60283e09fca9617c930c93b80683ca9dc333f293988e9e",
+    "bytes": 7795
+   },
+   "summary_doc": {
+    "path": "docs/phase8_summary.md",
+    "sha256": "4451a2d40622960e4d107e9a070c0397c6fbe2a6d25aed07fcb0547a35b420a2",
+    "bytes": 7339
+   },
+   "report_evidence": {
+    "path": "C:/Users/KKY/OneDrive - 덕성여자대학교/바탕 화면/organic_synthesis_kgy/results/reproducibility_validation/acetaminophen/physicochemical_properties/report_evidence.json",
+    "sha256": "f071781d99a73514e891310c89b6c3aed670c8c02fe75777f965c316a4189bf4",
+    "bytes": 24581
+   },
+   "limitations_doc": {
+    "path": "docs/phase8_limitations.md",
+    "sha256": "176c85adea6e4528dc818f5a0c9cc3962bbb747b474b85286a2f57b92274ae16"
+   }
+  },
+  {
+   "phase": 9,
+   "summary_json": {
+    "path": "C:/Users/KKY/OneDrive - 덕성여자대학교/바탕 화면/organic_synthesis_kgy/results/reproducibility_validation/acetaminophen/structure_visualization/phase9_summary.json",
+    "sha256": "4bd4777479610e8c3630156aec5bc294787763672d1fec83f901dbd22aec3c51",
+    "bytes": 3732
+   },
+   "summary_doc": {
+    "path": "docs/phase9_summary.md",
+    "sha256": "0c67bf068ad243708e061e421d1a7479a2a66fe628003b2a7670a012425c41b7",
+    "bytes": 10196
+   },
+   "report_evidence": {
+    "path": "C:/Users/KKY/OneDrive - 덕성여자대학교/바탕 화면/organic_synthesis_kgy/results/reproducibility_validation/acetaminophen/structure_visualization/report_evidence.json",
+    "sha256": "e7534f6d5dd8b41ee0e30c595a4abec3ef740b2e3b2fb3e39cebbe6968ffb578",
+    "bytes": 10883
+   },
+   "limitations_doc": {
+    "path": "docs/phase9_limitations.md",
+    "sha256": "3ee98f67e1d09e3332a0cab2e61ef0ae617a30234be65aa11b5d2d57b2c43cc6"
+   }
+  }
+ ],
+ "identifiers": {
+  "counts": {
+   "route_id": 50,
+   "reaction_id": 71,
+   "molecule_id": 7,
+   "conformer_id": 7,
+   "representative_conformer_id": 7,
+   "property_prediction_id": 7,
+   "visualization_id": 4,
+   "literature_evidence_id": 0,
+   "literature_example_id": 0
+  },
+  "values": {
+   "route_id": [
+    "R001",
+    "R002",
+    "R003",
+    "R004",
+    "R005",
+    "R006",
+    "R007",
+    "R008",
+    "R009",
+    "R010",
+    "R011",
+    "R012",
+    "R013",
+    "R014",
+    "R015",
+    "R016",
+    "R017",
+    "R018",
+    "R019",
+    "R020",
+    "R021",
+    "R022",
+    "R023",
+    "R024",
+    "R025",
+    "R026",
+    "R027",
+    "R028",
+    "R029",
+    "R030",
+    "R031",
+    "R032",
+    "R033",
+    "R034",
+    "R035",
+    "R036",
+    "R037",
+    "R038",
+    "R039",
+    "R040",
+    "R041",
+    "R042",
+    "R043",
+    "R044",
+    "R045",
+    "R046",
+    "R047",
+    "R048",
+    "R049",
+    "R050"
+   ],
+   "reaction_id": [
+    "X001",
+    "X002",
+    "X003",
+    "X004",
+    "X005",
+    "X006",
+    "X007",
+    "X008",
+    "X009",
+    "X010",
+    "X011",
+    "X012",
+    "X013",
+    "X014",
+    "X015",
+    "X016",
+    "X017",
+    "X018",
+    "X019",
+    "X020",
+    "X021",
+    "X022",
+    "X023",
+    "X024",
+    "X025",
+    "X026",
+    "X027",
+    "X028",
+    "X029",
+    "X030",
+    "X031",
+    "X032",
+    "X033",
+    "X034",
+    "X035",
+    "X036",
+    "X037",
+    "X038",
+    "X039",
+    "X040",
+    "X041",
+    "X042",
+    "X043",
+    "X044",
+    "X045",
+    "X046",
+    "X047",
+    "X048",
+    "X049",
+    "X050",
+    "X051",
+    "X052",
+    "X053",
+    "X054",
+    "X055",
+    "X056",
+    "X057",
+    "X058",
+    "X059",
+    "X060",
+    "X061",
+    "X062",
+    "X063",
+    "X064",
+    "X065",
+    "X066",
+    "X067",
+    "X068",
+    "X069",
+    "X070",
+    "X071"
+   ],
+   "molecule_id": [
+    "M01",
+    "M02",
+    "M03",
+    "M04",
+    "M05",
+    "M06",
+    "M07"
+   ],
+   "conformer_id": [
+    "M01_c1",
+    "M02_c1",
+    "M03_c1",
+    "M04_c1",
+    "M05_c1",
+    "M06_c1",
+    "M07_c1"
+   ],
+   "representative_conformer_id": [
+    "M01_c1",
+    "M02_c1",
+    "M03_c1",
+    "M04_c1",
+    "M05_c1",
+    "M06_c1",
+    "M07_c1"
+   ],
+   "property_prediction_id": [
+    "PROP-M01",
+    "PROP-M02",
+    "PROP-M03",
+    "PROP-M04",
+    "PROP-M05",
+    "PROP-M06",
+    "PROP-M07"
+   ],
+   "visualization_id": [
+    "P9-V1",
+    "P9-V2",
+    "P9-V3",
+    "P9-V4"
+   ],
+   "literature_evidence_id": [],
+   "literature_example_id": []
+  }
+ },
+ "key_reactions": [
+  {
+   "reaction_id": "X009",
+   "route_id": "R009",
+   "route_role": "문헌 검증 대상 아님",
+   "routes_using_this_reaction": [
+    "R009"
+   ],
+   "routes_using_count": 1,
+   "reaction_class": "C-N 결합 형성",
+   "reaction_smiles": "CC(=O)O.Nc1ccc(O)cc1>>CC(=O)Nc1ccc(O)cc1",
+   "molecules": [
+    "M01",
+    "M02",
+    "M03"
+   ],
+   "condition_prediction": {
+    "model": "Parrot",
+    "status": "predicted",
+    "reused_from_earlier_run": false,
+    "condition_count_recorded": 15,
+    "condition_count_in_raw_output": 15,
+    "raw_output_source_file": "results/reproducibility_validation/acetaminophen/condition_prediction/raw/parrot_full_chunk_001.csv",
+    "raw_output_found": true,
+    "top_candidates": [
+     {
+      "rank": "top-1",
+      "catalyst1": null,
+      "solvent1": "CC(=O)O",
+      "solvent2": null,
+      "reagent1": "CC(=O)OC(C)=O",
+      "reagent2": null,
+      "score": -0.2393
+     },
+     {
+      "rank": "top-2",
+      "catalyst1": null,
+      "solvent1": "CC(=O)OC(C)=O",
+      "solvent2": null,
+      "reagent1": null,
+      "reagent2": null,
+      "score": -3.2357
+     },
+     {
+      "rank": "top-3",
+      "catalyst1": null,
+      "solvent1": "O",
+      "solvent2": null,
+      "reagent1": "CC(=O)OC(C)=O",
+      "reagent2": null,
+      "score": -3.5454
+     }
+    ],
+    "slot_note": "Parrot 은 온도를 예측하지 않는다 (설정의 use_temperature 가 false).",
+    "note": "AI 가 제안한 조건이며 실험으로 확인한 조건이 아니다. 빈 슬롯은 모델이 해당 성분을 제안하지 않았다는 뜻이고 0 이 아니다."
+   },
+   "askcos_condition": null,
+   "yield_model": {
+    "model": "ReactionT5v2-yield",
+    "rows": 2,
+    "raw_output_available": true,
+    "raw_outputs": [
+     {
+      "condition_variant": "no_reagent",
+      "model": "ReactionT5v2-yield",
+      "raw_model_output": 72.182007,
+      "applicability_status": "not_applicable",
+      "accepted_yield_percent": null,
+      "reason": "독립 평가 R2 0.305303 가 기준 0.50 에 못 미친다 / 음성 대조군에서 성립하지 않는 반응과 구분되지 않는다 / 대상 예측 분산이 평가집합의 0.43 배로 좁다"
+     },
+     {
+      "condition_variant": "phase3_top1",
+      "model": "ReactionT5v2-yield",
+      "raw_model_output": 78.427521,
+      "applicability_status": "not_applicable",
+      "accepted_yield_percent": null,
+      "reason": "독립 평가 R2 0.305303 가 기준 0.50 에 못 미친다 / 음성 대조군에서 성립하지 않는 반응과 구분되지 않는다 / 대상 예측 분산이 평가집합의 0.59 배로 좁다"
+     }
+    ],
+    "accepted_yield_percent": null,
+    "accepted_count": 0,
+    "status": "not_applicable",
+    "note": "원시 출력과 채택 수율은 다른 값이다. 채택된 수율은 없다. 원시 출력을 수율로 읽지 않는다."
+   },
+   "literature": {
+    "best_structural_match_level": null,
+    "level_meaning": null,
+    "level_a_count": null,
+    "level_b_count": null,
+    "independent_families_level_a": null,
+    "experimental_literature_yield": null,
+    "experimental_evidence_status": null,
+    "note": "문헌 실험 수율은 AI 예측 수율과 다른 종류의 값이다. 이 과제에서 실험으로 재현하지 않았다."
+   },
+   "synthex": {
+    "strategies_matched": [],
+    "status": "not_mapped"
+   },
+   "quantum_chemistry": {
+    "thermochemistry": {
+     "status": "skipped",
+     "equation": null,
+     "delta_h_kcal_mol": null,
+     "delta_h_kj_mol": null,
+     "atom_balanced": null,
+     "note": "형식 반응 엔탈피다. 활성화 에너지가 아니다."
+    },
+    "reaction_site_atoms": [
+     {
+      "ambiguous_mapping": false,
+      "charge_e": 0.664571,
+      "conformer_id": "M01_c1",
+      "element": "C",
+      "homo_contribution_pct": 1.19,
+      "lumo_contribution_pct": 66.197,
+      "molecule_id": "M01",
+      "mopac_index": 2,
+      "role": "reactant"
+     },
+     {
+      "ambiguous_mapping": false,
+      "charge_e": -0.623566,
+      "conformer_id": "M02_c1",
+      "element": "N",
+      "homo_contribution_pct": 26.175,
+      "lumo_contribution_pct": 0.007,
+      "molecule_id": "M02",
+      "mopac_index": 1,
+      "role": "reactant"
+     },
+     {
+      "ambiguous_mapping": false,
+      "charge_e": 0.613833,
+      "conformer_id": "M03_c1",
+      "element": "C",
+      "homo_contribution_pct": 1.114,
+      "lumo_contribution_pct": 1.962,
+      "molecule_id": "M03",
+      "mopac_index": 2,
+      "role": "product"
+     },
+     {
+      "ambiguous_mapping": false,
+      "charge_e": -0.578839,
+      "conformer_id": "M03_c1",
+      "element": "N",
+      "homo_contribution_pct": 19.202,
+      "lumo_contribution_pct": 0.04,
+      "molecule_id": "M03",
+      "mopac_index": 4,
+      "role": "product"
+     }
+    ],
+    "note": "PM7 반준경험적 계산값이다. 활성화 에너지나 전이 상태를 계산하지 않았다."
+   },
+   "physicochemical_properties": [
+    {
+     "molecule_id": "M01",
+     "role": "reactant",
+     "bp_estimated_c": 122.3,
+     "mp_estimated_c": -21.26,
+     "log_kow_estimated": 0.0868,
+     "exp_db_matched": true
+    },
+    {
+     "molecule_id": "M02",
+     "role": "reactant",
+     "bp_estimated_c": 241.84,
+     "mp_estimated_c": 53.57,
+     "log_kow_estimated": 0.2448,
+     "exp_db_matched": true
+    },
+    {
+     "molecule_id": "M03",
+     "role": "product",
+     "bp_estimated_c": 340.65,
+     "mp_estimated_c": 119.92,
+     "log_kow_estimated": 0.2685,
+     "exp_db_matched": true
+    }
+   ],
+   "structure_visualization": [
+    {
+     "molecule_id": "M01",
+     "role": "reactant",
+     "atom_order": 2,
+     "element": "C",
+     "nearest_nonbonded_heavy_a": null,
+     "nonbonded_heavy_within_4a": 0,
+     "molecule_surface_area_a2": 76.0008926391602
+    },
+    {
+     "molecule_id": "M02",
+     "role": "reactant",
+     "atom_order": 1,
+     "element": "N",
+     "nearest_nonbonded_heavy_a": 2.4256,
+     "nonbonded_heavy_within_4a": 4,
+     "molecule_surface_area_a2": 121.762657165527
+    },
+    {
+     "molecule_id": "M03",
+     "role": "product",
+     "atom_order": 2,
+     "element": "C",
+     "nearest_nonbonded_heavy_a": 2.5057,
+     "nonbonded_heavy_within_4a": 3,
+     "molecule_surface_area_a2": 159.808959960938
+    },
+    {
+     "molecule_id": "M03",
+     "role": "product",
+     "atom_order": 4,
+     "element": "N",
+     "nearest_nonbonded_heavy_a": 2.3369,
+     "nonbonded_heavy_within_4a": 6,
+     "molecule_surface_area_a2": 159.808959960938
+    }
+   ]
+  }
+ ],
+ "model_execution": {
+  "column_meanings": {
+   "execution_success": "프로그램이 실제로 돌아갔는가",
+   "valid_results_obtained": "쓸 수 있는 결과를 얻었는가",
+   "experimentally_verified": "실험으로 확인했는가 (이 과제에서는 전부 false)"
+  },
+  "note": "실행 성공, 유효 결과 확보, 실험 검증은 서로 다른 것이다. 셋을 하나로 합쳐 쓰지 않는다.",
+  "models": [
+   {
+    "model": "AiZynthFinder",
+    "purpose": "역합성 경로 탐색",
+    "phase": 2,
+    "official_source": "https://github.com/MolecularAI/aizynthfinder",
+    "input_format": "target SMILES",
+    "output_items": [
+     "경로",
+     "반응",
+     "점수"
+    ],
+    "execution_success": true,
+    "valid_results_obtained": true,
+    "targets": "아세트아미노펜",
+    "key_findings": "고유 경로 50개, 고유 반응 71개, 전략군 16개 (탐색 중 생성 221개)",
+    "limitations": "예측 경로를 실험으로 확인하지 않았다.",
+    "evidence_files": [
+     "results/reproducibility_validation/acetaminophen/route_analysis/phase2_summary.json"
+    ],
+    "experimentally_verified": false
+   },
+   {
+    "model": "SynthEx",
+    "purpose": "역합성 전략 비교",
+    "phase": 6,
+    "official_source": "SynthEx (Gemini API 기반)",
+    "input_format": "target SMILES",
+    "output_items": [
+     "전략",
+     "경로"
+    ],
+    "execution_success": false,
+    "valid_results_obtained": false,
+    "targets": "아세트아미노펜",
+    "key_findings": "AiZynthFinder 와 전략·경로를 비교했다.",
+    "limitations": "API 503 오류로 일부만 실행했다.",
+    "evidence_files": [
+     "results/reproducibility_validation/acetaminophen/synthex_comparison/phase6_summary.json"
+    ],
+    "experimentally_verified": false
+   },
+   {
+    "model": "ASKCOS Context Recommender",
+    "purpose": "반응 조건 참고",
+    "phase": 1,
+    "official_source": "https://gitlab.com/mlpds_mit/askcosv2/context_recommender",
+    "input_format": "reaction SMILES",
+    "output_items": [
+     "조건 후보",
+     "온도(K)",
+     "시약 역할",
+     "점수"
+    ],
+    "execution_success": true,
+    "valid_results_obtained": true,
+    "targets": "Phase 1 대상 경로 2단계 (실패 0건) + 공식 예제 1건",
+    "key_findings": "v2 FP 모델로 조건 후보를 받았다. 공식 예제에서 후보 10개를 얻었고 대상 2단계 모두 성공했다. Phase 3 의 357개 반응 전체로는 확장하지 않았다.",
+    "limitations": "온도는 켈빈이다. score 는 시약 점수의 곱이며 수율이 아니다. amt 는 단위가 정의돼 있지 않아 해석하지 않는다. 357개 반응 전체 조건은 Parrot 으로 얻었고 ASKCOS 로 교차 검증하지 않았다.",
+    "evidence_files": [
+     "results/reproducibility_validation/acetaminophen/raw/askcos_status.json",
+     "results/reproducibility_validation/acetaminophen/raw/askcos_raw.json"
+    ],
+    "experimentally_verified": false
+   },
+   {
+    "model": "Parrot",
+    "purpose": "반응 조건 예측",
+    "phase": 3,
+    "official_source": "Parrot 반응 조건 예측 모델",
+    "input_format": "reaction SMILES",
+    "output_items": [
+     "촉매",
+     "용매",
+     "염기",
+     "온도"
+    ],
+    "execution_success": true,
+    "valid_results_obtained": true,
+    "targets": "고유 반응 전체",
+    "key_findings": "{\"total_condition_candidates\": 1065, \"candidates_per_reaction\": 15, \"distinct_combinations\": 395, \"reaction_type_count\": 3, \"small_sample_types\": []}",
+    "limitations": "AI 제안 조건이며 실험 조건이 아니다.",
+    "evidence_files": [
+     "results/reproducibility_validation/acetaminophen/condition_prediction/phase3_summary.json"
+    ],
+    "experimentally_verified": false
+   },
+   {
+    "model": "Yield-BERT",
+    "purpose": "수율 예측 후보",
+    "phase": 4,
+    "official_source": "rxn4chemistry/yield-bert",
+    "input_format": "reaction SMILES",
+    "output_items": [
+     "수율"
+    ],
+    "execution_success": true,
+    "valid_results_obtained": false,
+    "targets": "-",
+    "key_findings": "설치와 실행은 됐으나 적용 범위 밖으로 판정됐다.",
+    "limitations": "not_applicable",
+    "evidence_files": [
+     "results/reproducibility_validation/acetaminophen/yield_prediction/phase4_summary.json"
+    ],
+    "experimentally_verified": false
+   },
+   {
+    "model": "DRFP",
+    "purpose": "수율 예측 후보",
+    "phase": 4,
+    "official_source": "https://github.com/reymond-group/drfp",
+    "input_format": "reaction SMILES",
+    "output_items": [
+     "지문",
+     "수율"
+    ],
+    "execution_success": true,
+    "valid_results_obtained": false,
+    "targets": "-",
+    "key_findings": "설치와 실행은 됐으나 적용 범위 밖으로 판정됐다.",
+    "limitations": "not_applicable",
+    "evidence_files": [
+     "results/reproducibility_validation/acetaminophen/yield_prediction/phase4_summary.json"
+    ],
+    "experimentally_verified": false
+   },
+   {
+    "model": "ReactionT5v2-yield",
+    "purpose": "수율 예측",
+    "phase": 4,
+    "official_source": "sagawa/ReactionT5v2-yield",
+    "input_format": "reaction SMILES",
+    "output_items": [
+     "수율"
+    ],
+    "execution_success": true,
+    "valid_results_obtained": false,
+    "targets": "대상 반응 142행",
+    "key_findings": "모델 호출 3303회, 채택된 수율 0건",
+    "limitations": "유효한 수율을 얻지 못했다. accepted_yield_percent 는 전부 null 이다.",
+    "evidence_files": [
+     "results/reproducibility_validation/acetaminophen/yield_prediction/phase4_summary.json"
+    ],
+    "experimentally_verified": false
+   },
+   {
+    "model": "MOPAC",
+    "purpose": "반준경험적 양자화학",
+    "phase": 7,
+    "official_source": "https://github.com/openmopac/mopac",
+    "input_format": "좌표 (XYZ/내부좌표)",
+    "output_items": [
+     "생성열",
+     "HOMO",
+     "LUMO",
+     "쌍극자",
+     "부분 전하"
+    ],
+    "execution_success": true,
+    "valid_results_obtained": true,
+    "targets": "분자 13종, 입체구조 24개",
+    "key_findings": "24/24 수렴, 판정 GO",
+    "limitations": "PM7 반준경험적이며 전이 상태를 다루지 않았다.",
+    "evidence_files": [
+     "results/reproducibility_validation/acetaminophen/quantum_chemistry/phase7_summary.json"
+    ],
+    "experimentally_verified": false
+   },
+   {
+    "model": "EPI Suite",
+    "purpose": "물리화학적 물성 추정",
+    "phase": 8,
+    "official_source": "https://www.epa.gov/tsca-screening-tools",
+    "input_format": "SMILES 배치 파일",
+    "output_items": [
+     "BP",
+     "MP",
+     "증기압",
+     "log Kow",
+     "물 용해도"
+    ],
+    "execution_success": true,
+    "valid_results_obtained": true,
+    "targets": "유기 분자 7종",
+    "key_findings": "필수 모듈 포함 4개 모듈 성공, 근거 40건",
+    "limitations": "추정값이며 측정값이 아니다. 녹는점 오차가 크다.",
+    "evidence_files": [
+     "results/reproducibility_validation/acetaminophen/physicochemical_properties/phase8_summary.json"
+    ],
+    "experimentally_verified": false
+   },
+   {
+    "model": "Discovery Studio Visualizer",
+    "purpose": "3D 구조와 입체 환경",
+    "phase": 9,
+    "official_source": "https://discover.3ds.com/discovery-studio-visualizer-download",
+    "input_format": "SDF / MOL",
+    "output_items": [
+     "좌표",
+     "결합 길이",
+     "원자 사이 거리",
+     "분자 표면적"
+    ],
+    "execution_success": true,
+    "valid_results_obtained": true,
+    "targets": "분자 3종",
+    "key_findings": "구조 검증 3/3 통과",
+    "limitations": "보고서용 3D 화면 이미지는 사용자 조작 항목으로 남았다.",
+    "evidence_files": [
+     "results/reproducibility_validation/acetaminophen/structure_visualization/phase9_summary.json"
+    ],
+    "experimentally_verified": false
+   }
+  ]
+ },
+ "rules": [
+  "없는 값은 null 또는 상태값으로 둔다. 0 으로 채우지 않는다.",
+  "다른 반응의 값을 가져와 빈칸을 채우지 않는다.",
+  "문서의 숫자와 원본이 다르면 원본을 따른다.",
+  "Phase 2 의 경로 순위를 바꾸지 않았다.",
+  "MOPAC 이나 물성 결과를 기존 순위에 새 점수로 더하지 않았다.",
+  "accepted_yield_percent 는 null 로 둔다."
+ ]
+}

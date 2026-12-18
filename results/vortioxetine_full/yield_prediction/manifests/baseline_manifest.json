@@ -1,0 +1,54 @@
+{
+  "generated_at": "2026-12-15T12:24:18+00:00",
+  "purpose": "Phase 4 작업 전후로 Phase 1~3 결과와 교수님 예제가 그대로인지 확인한다 (§2, §25.12).",
+  "baseline_source": "yield_prediction/baseline_hashes.json (Phase 4 시작 시 기록)",
+  "total_files": 252,
+  "unchanged": 252,
+  "changed": 0,
+  "missing": 0,
+  "integrity_holds": true,
+  "groups": {
+    "phase1_raw": {
+      "count": 19,
+      "unchanged": 19,
+      "changed": 0,
+      "missing": 0,
+      "changed_files": []
+    },
+    "phase2_50_analysis": {
+      "count": 61,
+      "unchanged": 61,
+      "changed": 0,
+      "missing": 0,
+      "changed_files": []
+    },
+    "phase2_full_raw": {
+      "count": 13,
+      "unchanged": 13,
+      "changed": 0,
+      "missing": 0,
+      "changed_files": []
+    },
+    "phase2_full_analysis": {
+      "count": 62,
+      "unchanged": 62,
+      "changed": 0,
+      "missing": 0,
+      "changed_files": []
+    },
+    "phase3_condition_prediction": {
+      "count": 66,
+      "unchanged": 66,
+      "changed": 0,
+      "missing": 0,
+      "changed_files": []
+    },
+    "professor_example": {
+      "count": 31,
+      "unchanged": 31,
+      "changed": 0,
+      "missing": 0,
+      "changed_files": []
+    }
+  }
+}

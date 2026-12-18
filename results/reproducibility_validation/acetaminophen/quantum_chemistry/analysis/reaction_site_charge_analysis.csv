@@ -1,0 +1,9 @@
+﻿ambiguous_mapping,atom_map_number,charge_definition,charge_e,conformer_id,element,element_check,homo_contribution_pct,is_reaction_center,lumo_contribution_pct,molecule_id,mopac_index,name,rdkit_index,reaction_id,role
+False,2,"MOPAC NET ATOMIC CHARGE (Coulson/Mulliken 계열, 출력 정의 그대로)",0.664571,M01_c1,C,True,1.19,True,66.197,M01,2,acetic acid,1,X009,reactant
+False,4,"MOPAC NET ATOMIC CHARGE (Coulson/Mulliken 계열, 출력 정의 그대로)",-0.623566,M02_c1,N,True,26.175,True,0.007,M02,1,4-aminophenol,0,X009,reactant
+False,2,"MOPAC NET ATOMIC CHARGE (Coulson/Mulliken 계열, 출력 정의 그대로)",0.613833,M03_c1,C,True,1.114,True,1.962,M03,2,N-(4-hydroxyphenyl)acetamide,1,X009,product
+False,4,"MOPAC NET ATOMIC CHARGE (Coulson/Mulliken 계열, 출력 정의 그대로)",-0.578839,M03_c1,N,True,19.202,True,0.04,M03,4,N-(4-hydroxyphenyl)acetamide,3,X009,product
+True,2,"MOPAC NET ATOMIC CHARGE (Coulson/Mulliken 계열, 출력 정의 그대로)",0.646409,M05_c1,C,True,1.114,True,33.608,M05,2,acetyl acetate,1,X020,reactant
+False,4,"MOPAC NET ATOMIC CHARGE (Coulson/Mulliken 계열, 출력 정의 그대로)",-0.612476,M06_c1,N,True,26.906,True,0.113,M06,1,4-amino-3-bromophenol,0,X020,reactant
+False,2,"MOPAC NET ATOMIC CHARGE (Coulson/Mulliken 계열, 출력 정의 그대로)",0.615474,M07_c1,C,True,1.059,True,1.2,M07,2,N-(2-bromo-4-hydroxyphenyl)acetamide,1,X020,product
+False,4,"MOPAC NET ATOMIC CHARGE (Coulson/Mulliken 계열, 출력 정의 그대로)",-0.582313,M07_c1,N,True,19.983,True,0.136,M07,4,N-(2-bromo-4-hydroxyphenyl)acetamide,3,X020,product

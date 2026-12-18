@@ -1,0 +1,52 @@
+{
+ "purpose": "모델·프로그램의 공식 출처 URL. 기존 결과 파일(model_execution_manifest.json)의 official_source 중 일부는 URL 이 아니라 설명 문구여서 README 의 링크가 깨졌다. 기존 결과는 Phase 15 에서 고치지 않기로 했으므로, 여기에 URL 을 따로 적고 README 생성기가 이쪽을 먼저 본다.",
+ "how_verified": "실제로 설치할 때 쓴 출처에서 확인했다. git 저장소는 `git remote get-url origin`, PyPI 패키지는 설치 메타데이터의 Home-page, HuggingFace 모델은 로컬 캐시 폴더 이름과 리비전 해시로 확인했다. 기억이나 짐작으로 적은 URL 은 없다.",
+ "verified_at": "2026-12-18",
+ "sources": {
+  "AiZynthFinder": {
+   "url": "https://github.com/MolecularAI/aizynthfinder",
+   "verified_by": "기존 결과 파일에 이미 URL 로 적혀 있었다"
+  },
+  "SynthEx": {
+   "url": "https://github.com/schwallergroup/synthex",
+   "verified_by": "git remote get-url origin (repos/synthex)",
+   "note": "추론은 Gemini API 를 거친다. 저장소는 그 호출을 감싸는 코드다."
+  },
+  "ASKCOS Context Recommender": {
+   "url": "https://gitlab.com/mlpds_mit/askcosv2/context_recommender",
+   "verified_by": "git remote get-url origin (repos/context_recommender)"
+  },
+  "Parrot": {
+   "url": "https://github.com/wangxr0526/Parrot",
+   "verified_by": "git remote get-url origin (repos/Parrot)"
+  },
+  "Yield-BERT": {
+   "url": "https://github.com/rxn4chemistry/rxn_yields",
+   "verified_by": "git remote get-url origin (repos/rxn_yields)",
+   "note": "반응 지문은 같은 팀의 rxnfp 0.1.0 (https://github.com/rxn4chemistry/rxnfp) 을 쓴다."
+  },
+  "DRFP": {
+   "url": "https://github.com/reymond-group/drfp",
+   "verified_by": "git remote get-url origin (repos/drfp), PyPI drfp 0.3.7 의 Documentation URL 과 일치"
+  },
+  "ReactionT5v2-yield": {
+   "url": "https://huggingface.co/sagawa/ReactionT5v2-yield",
+   "verified_by": "HuggingFace 로컬 캐시 폴더 models--sagawa--ReactionT5v2-yield",
+   "revision": "f0658bfd360bceaaf560f11b850781c50221fe0b"
+  },
+  "MOPAC": {
+   "url": "https://github.com/openmopac/mopac",
+   "verified_by": "기존 결과 파일에 이미 URL 로 적혀 있었다"
+  },
+  "EPI Suite": {
+   "url": "https://www.epa.gov/tsca-screening-tools",
+   "verified_by": "기존 결과 파일에 이미 URL 로 적혀 있었다",
+   "note": "미국 EPA 저작물. 실행 파일은 저장소에 넣지 않는다."
+  },
+  "Discovery Studio Visualizer": {
+   "url": "https://discover.3ds.com/discovery-studio-visualizer-download",
+   "verified_by": "기존 결과 파일에 이미 URL 로 적혀 있었다",
+   "note": "BIOVIA 상용 제품의 무료 뷰어. 설치본은 저장소에 넣지 않는다."
+  }
+ }
+}

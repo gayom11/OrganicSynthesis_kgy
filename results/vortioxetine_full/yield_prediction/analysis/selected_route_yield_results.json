@@ -1,0 +1,102 @@
+{
+  "note": "model_output_percent 는 모델 출력 수치이고 유효한 수율이 아니다. accepted_yield_percent 가 null 이면 이 반응의 수율을 예측하지 못했다는 뜻이다.",
+  "routes": {
+    "R004": {
+      "role": "primary_route",
+      "reaction_ids": [
+        "X004"
+      ],
+      "steps": [
+        {
+          "reaction_id": "X004",
+          "reaction_class": "C-S 결합 형성",
+          "forward_reaction_smiles": "Brc1ccccc1N1CCNCC1.Cc1ccc(S)c(C)c1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+          "model_output_percent_no_conditions": 63.91251,
+          "model_output_percent_phase3_conditions": 64.256294,
+          "applicability_status": "not_applicable",
+          "accepted_yield_percent": null,
+          "expected_absolute_error_percentage_points": 16.766,
+          "evidence_eval_set": "ord_test_aryl_cs",
+          "evidence_r2": 0.362929,
+          "rejection_reason": "독립 평가 R2 0.362929 가 기준 0.50 에 못 미친다 / 음성 대조군에서 성립하지 않는 반응과 구분되지 않는다 / 대상 예측 분산이 평가집합의 0.58 배로 좁다"
+        }
+      ],
+      "overall_yield_percent": null,
+      "overall_yield_note": "단계 수율이 하나도 유효하지 않아 전체 수율을 내지 않는다."
+    },
+    "R017": {
+      "role": "alternative_route",
+      "reaction_ids": [
+        "X019",
+        "X020"
+      ],
+      "steps": [
+        {
+          "reaction_id": "X019",
+          "reaction_class": "고리 형성 (C-N 2개)",
+          "forward_reaction_smiles": "Cc1ccc(Sc2ccccc2N)c(C)c1.ClCCNCCCl>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+          "model_output_percent_no_conditions": 59.859581,
+          "model_output_percent_phase3_conditions": 60.401917,
+          "applicability_status": "uncertain",
+          "accepted_yield_percent": null,
+          "expected_absolute_error_percentage_points": 23.0121,
+          "evidence_eval_set": "ord_test_pz_ring",
+          "evidence_r2": -0.174339,
+          "rejection_reason": "해당 반응 유형의 독립 평가 표본이 19건으로 부족하다 / 독립 평가 R2 -0.174339 가 기준 0.50 에 못 미친다 / 음성 대조군에서 성립하지 않는 반응과 구분되지 않는다"
+        },
+        {
+          "reaction_id": "X020",
+          "reaction_class": "C-S 결합 형성",
+          "forward_reaction_smiles": "Cc1ccc(S)c(C)c1.Nc1ccccc1I>>Cc1ccc(Sc2ccccc2N)c(C)c1",
+          "model_output_percent_no_conditions": 65.932587,
+          "model_output_percent_phase3_conditions": 62.053692,
+          "applicability_status": "not_applicable",
+          "accepted_yield_percent": null,
+          "expected_absolute_error_percentage_points": 16.766,
+          "evidence_eval_set": "ord_test_aryl_cs",
+          "evidence_r2": 0.362929,
+          "rejection_reason": "독립 평가 R2 0.362929 가 기준 0.50 에 못 미친다 / 음성 대조군에서 성립하지 않는 반응과 구분되지 않는다 / 대상 예측 분산이 평가집합의 0.58 배로 좁다"
+        }
+      ],
+      "overall_yield_percent": null,
+      "overall_yield_note": "단계 수율이 하나도 유효하지 않아 전체 수율을 내지 않는다."
+    },
+    "R005": {
+      "role": "research_route",
+      "reaction_ids": [
+        "X005",
+        "X006"
+      ],
+      "steps": [
+        {
+          "reaction_id": "X005",
+          "reaction_class": "C-S 결합 형성",
+          "forward_reaction_smiles": "Cc1ccc(N)c(C)c1.Sc1ccccc1N1CCNCC1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+          "model_output_percent_no_conditions": 67.020638,
+          "model_output_percent_phase3_conditions": 63.977146,
+          "applicability_status": "not_applicable",
+          "accepted_yield_percent": null,
+          "expected_absolute_error_percentage_points": 16.766,
+          "evidence_eval_set": "ord_test_aryl_cs",
+          "evidence_r2": 0.362929,
+          "rejection_reason": "독립 평가 R2 0.362929 가 기준 0.50 에 못 미친다 / 음성 대조군에서 성립하지 않는 반응과 구분되지 않는다 / 대상 예측 분산이 평가집합의 0.58 배로 좁다"
+        },
+        {
+          "reaction_id": "X006",
+          "reaction_class": "고리 형성 (C-N 2개)",
+          "forward_reaction_smiles": "ClCCNCCCl.Nc1ccccc1S>>Sc1ccccc1N1CCNCC1",
+          "model_output_percent_no_conditions": 53.82378,
+          "model_output_percent_phase3_conditions": 59.376587,
+          "applicability_status": "uncertain",
+          "accepted_yield_percent": null,
+          "expected_absolute_error_percentage_points": 23.0121,
+          "evidence_eval_set": "ord_test_pz_ring",
+          "evidence_r2": -0.174339,
+          "rejection_reason": "해당 반응 유형의 독립 평가 표본이 19건으로 부족하다 / 독립 평가 R2 -0.174339 가 기준 0.50 에 못 미친다 / 음성 대조군에서 성립하지 않는 반응과 구분되지 않는다"
+        }
+      ],
+      "overall_yield_percent": null,
+      "overall_yield_note": "단계 수율이 하나도 유효하지 않아 전체 수율을 내지 않는다."
+    }
+  }
+}

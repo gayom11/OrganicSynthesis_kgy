@@ -1,0 +1,4898 @@
+{
+  "label": "main",
+  "target_smiles": "Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+  "target_in_selected_stock_before_search": false,
+  "exclude_target_from_stock": true,
+  "selected_expansion_policy": [
+    "uspto"
+  ],
+  "selected_stock": [
+    "zinc"
+  ],
+  "limits": {
+    "max_transforms": 5,
+    "iteration_limit": 500,
+    "time_limit": 300,
+    "return_first": false
+  },
+  "seed": 42,
+  "elapsed_seconds": 14.4237,
+  "statistics": {
+    "target": "Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+    "search_time": 14.42271900177002,
+    "first_solution_time": 0.4402656555175781,
+    "first_solution_iteration": 1,
+    "number_of_nodes": 1478,
+    "max_transforms": 5,
+    "max_children": 41,
+    "number_of_routes": 795,
+    "number_of_solved_routes": 359,
+    "top_score": 0.9976287063411217,
+    "is_solved": true,
+    "number_of_steps": 1,
+    "number_of_precursors": 2,
+    "number_of_precursors_in_stock": 2,
+    "precursors_in_stock": "Cc1ccc(S)c(C)c1, Clc1ccccc1N1CCNCC1",
+    "precursors_not_in_stock": "",
+    "precursors_availability": "zinc;zinc",
+    "policy_used_counts": {
+      "uspto": 1477
+    },
+    "profiling": {
+      "expansion_calls": 761,
+      "reactants_generations": 5588,
+      "iterations": 500
+    }
+  },
+  "solved_leaf_node_count": 359,
+  "leaf_node_count": 795,
+  "model_route_collection_count": 359,
+  "route_count_exported": 359,
+  "export_limit": null,
+  "export_truncated": false,
+  "route_count_notice": "solved_leaf_node_count 는 MCTS 말단 노드 수이고 경로 수가 아니다. model_route_collection_count 는 모델이 자체 중복 제거 후 모아 준 경로 수다. route_count_exported 는 실제로 저장한 경로 수다. 세 값은 서로 다른 뜻이므로 바꿔 쓰지 않는다.",
+  "routes": [
+    {
+      "index": 0,
+      "score": 0.9976287063411217,
+      "number_of_steps": 1,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "Cc1ccc(S)c(C)c1",
+        "Clc1ccccc1N1CCNCC1"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 1,
+      "score": 0.9976287063411217,
+      "number_of_steps": 1,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "Cc1ccc(S)c(C)c1",
+        "Fc1ccccc1N1CCNCC1"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 2,
+      "score": 0.9976287063411217,
+      "number_of_steps": 1,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "Cc1ccc(S)c(C)c1",
+        "Nc1ccccc1N1CCNCC1"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 3,
+      "score": 0.9976287063411217,
+      "number_of_steps": 1,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "Cc1ccc(S)c(C)c1",
+        "Brc1ccccc1N1CCNCC1"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 4,
+      "score": 0.994039853898894,
+      "number_of_steps": 2,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "Cc1ccc(N)c(C)c1",
+        "Nc1ccccc1S",
+        "ClCCNCCCl"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 5,
+      "score": 0.994039853898894,
+      "number_of_steps": 2,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "Cc1ccc(N)c(C)c1",
+        "C1CNCCN1",
+        "Sc1ccccc1Br"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 6,
+      "score": 0.994039853898894,
+      "number_of_steps": 2,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "Cc1ccc(N)c(C)c1",
+        "C1CNCCN1",
+        "Fc1ccccc1S"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 7,
+      "score": 0.994039853898894,
+      "number_of_steps": 2,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "C1CNCCN1",
+        "Sc1ccccc1Br",
+        "Cc1ccc(I)c(C)c1"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 8,
+      "score": 0.994039853898894,
+      "number_of_steps": 2,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "C1CNCCN1",
+        "Cc1ccc(S)c(C)c1",
+        "Nc1ccccc1Br"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 9,
+      "score": 0.994039853898894,
+      "number_of_steps": 2,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "C1CNCCN1",
+        "Cc1ccc(Br)c(C)c1",
+        "Sc1ccccc1Br"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 10,
+      "score": 0.994039853898894,
+      "number_of_steps": 2,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "C1CNCCN1",
+        "Cc1ccc(S)c(C)c1",
+        "Fc1ccccc1Br"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 11,
+      "score": 0.994039853898894,
+      "number_of_steps": 2,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "C1CNCCN1",
+        "Cc1ccc(S)c(C)c1",
+        "Clc1ccccc1Br"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 12,
+      "score": 0.994039853898894,
+      "number_of_steps": 2,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "C1CNCCN1",
+        "Cc1ccc(N)c(C)c1",
+        "Sc1ccccc1Br"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 13,
+      "score": 0.994039853898894,
+      "number_of_steps": 2,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "C1CNCCN1",
+        "Cc1ccc(S)c(C)c1",
+        "Brc1ccccc1Br"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 14,
+      "score": 0.994039853898894,
+      "number_of_steps": 2,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "C1CNCCN1",
+        "Cc1ccc(F)c(C)c1",
+        "Sc1ccccc1Br"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 15,
+      "score": 0.994039853898894,
+      "number_of_steps": 2,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "C1CNCCN1",
+        "Cc1ccc(Cl)c(C)c1",
+        "Sc1ccccc1Br"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 16,
+      "score": 0.994039853898894,
+      "number_of_steps": 2,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "ClCCNCCCl",
+        "Cc1ccc(S)c(C)c1",
+        "Nc1ccccc1I"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 17,
+      "score": 0.994039853898894,
+      "number_of_steps": 2,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "ClCCNCCCl",
+        "Nc1ccccc1Cl",
+        "Cc1ccc(S)c(C)c1"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 18,
+      "score": 0.994039853898894,
+      "number_of_steps": 2,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "ClCCNCCCl",
+        "Nc1ccccc1F",
+        "Cc1ccc(S)c(C)c1"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 19,
+      "score": 0.994039853898894,
+      "number_of_steps": 2,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "ClCCNCCCl",
+        "Nc1ccccc1S",
+        "Cc1ccc(Br)c(C)c1"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 20,
+      "score": 0.994039853898894,
+      "number_of_steps": 2,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "ClCCNCCCl",
+        "Cc1ccc(N)c(C)c1",
+        "Nc1ccccc1S"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 21,
+      "score": 0.994039853898894,
+      "number_of_steps": 2,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "ClCCNCCCl",
+        "Nc1ccccc1S",
+        "Cc1ccc(I)c(C)c1"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 22,
+      "score": 0.994039853898894,
+      "number_of_steps": 2,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "ClCCNCCCl",
+        "Nc1ccccc1S",
+        "Cc1ccc(Cl)c(C)c1"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 23,
+      "score": 0.994039853898894,
+      "number_of_steps": 2,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "ClCCNCCCl",
+        "Cc1ccc(F)c(C)c1",
+        "Nc1ccccc1S"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 24,
+      "score": 0.994039853898894,
+      "number_of_steps": 2,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "ClCCNCCCl",
+        "Cc1ccc(S)c(C)c1",
+        "Nc1ccccc1Br"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 25,
+      "score": 0.994039853898894,
+      "number_of_steps": 2,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "ClCCNCCCl",
+        "Nc1ccccc1N",
+        "Cc1ccc(S)c(C)c1"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 26,
+      "score": 0.994039853898894,
+      "number_of_steps": 2,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "Nc1ccccc1S",
+        "ClCCNCCCl",
+        "Cc1ccc(I)c(C)c1"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 27,
+      "score": 0.994039853898894,
+      "number_of_steps": 2,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "C1CNCCN1",
+        "Sc1ccccc1Br",
+        "Cc1ccc(I)c(C)c1"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 28,
+      "score": 0.994039853898894,
+      "number_of_steps": 2,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "C1CNCCN1",
+        "Fc1ccccc1S",
+        "Cc1ccc(I)c(C)c1"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 29,
+      "score": 0.994039853898894,
+      "number_of_steps": 2,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "C1CNCCN1",
+        "Cc1ccc(S)c(C)c1",
+        "Fc1ccccc1I"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 30,
+      "score": 0.994039853898894,
+      "number_of_steps": 2,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "C1CNCCN1",
+        "Fc1ccccc1S",
+        "Cc1ccc(Br)c(C)c1"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 31,
+      "score": 0.994039853898894,
+      "number_of_steps": 2,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "C1CNCCN1",
+        "Fc1ccccc1F",
+        "Cc1ccc(S)c(C)c1"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 32,
+      "score": 0.994039853898894,
+      "number_of_steps": 2,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "C1CNCCN1",
+        "Cc1ccc(N)c(C)c1",
+        "Fc1ccccc1S"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 33,
+      "score": 0.994039853898894,
+      "number_of_steps": 2,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "C1CNCCN1",
+        "Fc1ccccc1Cl",
+        "Cc1ccc(S)c(C)c1"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 34,
+      "score": 0.994039853898894,
+      "number_of_steps": 2,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "C1CNCCN1",
+        "Fc1ccccc1S",
+        "Cc1ccc(I)c(C)c1"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 35,
+      "score": 0.994039853898894,
+      "number_of_steps": 2,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "C1CNCCN1",
+        "Cc1ccc(S)c(C)c1",
+        "Fc1ccccc1Br"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 36,
+      "score": 0.994039853898894,
+      "number_of_steps": 2,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "C1CNCCN1",
+        "Cc1ccc(F)c(C)c1",
+        "Fc1ccccc1S"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 37,
+      "score": 0.994039853898894,
+      "number_of_steps": 2,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "C1CNCCN1",
+        "Nc1ccccc1F",
+        "Cc1ccc(S)c(C)c1"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 38,
+      "score": 0.994039853898894,
+      "number_of_steps": 2,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "C1CNCCN1",
+        "Fc1ccccc1S",
+        "Cc1ccc(Cl)c(C)c1"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 39,
+      "score": 0.994039853898894,
+      "number_of_steps": 2,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "BrCCNCCBr",
+        "Cc1ccc(S)c(C)c1",
+        "Nc1ccccc1I"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 40,
+      "score": 0.994039853898894,
+      "number_of_steps": 2,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "BrCCNCCBr",
+        "Nc1ccccc1Cl",
+        "Cc1ccc(S)c(C)c1"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 41,
+      "score": 0.994039853898894,
+      "number_of_steps": 2,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "BrCCNCCBr",
+        "Nc1ccccc1F",
+        "Cc1ccc(S)c(C)c1"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 42,
+      "score": 0.994039853898894,
+      "number_of_steps": 2,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "BrCCNCCBr",
+        "Nc1ccccc1S",
+        "Cc1ccc(Br)c(C)c1"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 43,
+      "score": 0.994039853898894,
+      "number_of_steps": 2,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "BrCCNCCBr",
+        "Cc1ccc(N)c(C)c1",
+        "Nc1ccccc1S"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 44,
+      "score": 0.994039853898894,
+      "number_of_steps": 2,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "BrCCNCCBr",
+        "Nc1ccccc1S",
+        "Cc1ccc(I)c(C)c1"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 45,
+      "score": 0.994039853898894,
+      "number_of_steps": 2,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "BrCCNCCBr",
+        "Nc1ccccc1S",
+        "Cc1ccc(Cl)c(C)c1"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 46,
+      "score": 0.994039853898894,
+      "number_of_steps": 2,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "BrCCNCCBr",
+        "Cc1ccc(F)c(C)c1",
+        "Nc1ccccc1S"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 47,
+      "score": 0.994039853898894,
+      "number_of_steps": 2,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "BrCCNCCBr",
+        "Cc1ccc(S)c(C)c1",
+        "Nc1ccccc1Br"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 48,
+      "score": 0.994039853898894,
+      "number_of_steps": 2,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "BrCCNCCBr",
+        "Nc1ccccc1N",
+        "Cc1ccc(S)c(C)c1"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 49,
+      "score": 0.994039853898894,
+      "number_of_steps": 2,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "C1CNCCN1",
+        "Sc1ccccc1Cl",
+        "Cc1ccc(I)c(C)c1"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 50,
+      "score": 0.994039853898894,
+      "number_of_steps": 2,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "C1CNCCN1",
+        "Cc1ccc(F)c(C)c1",
+        "Sc1ccccc1Cl"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 51,
+      "score": 0.994039853898894,
+      "number_of_steps": 2,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "C1CNCCN1",
+        "Cc1ccc(Cl)c(C)c1",
+        "Sc1ccccc1Cl"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 52,
+      "score": 0.994039853898894,
+      "number_of_steps": 2,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "C1CNCCN1",
+        "Nc1ccccc1Cl",
+        "Cc1ccc(S)c(C)c1"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 53,
+      "score": 0.994039853898894,
+      "number_of_steps": 2,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "C1CNCCN1",
+        "Cc1ccc(S)c(C)c1",
+        "Clc1ccccc1Br"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 54,
+      "score": 0.994039853898894,
+      "number_of_steps": 2,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "C1CNCCN1",
+        "Cc1ccc(S)c(C)c1",
+        "Clc1ccccc1I"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 55,
+      "score": 0.994039853898894,
+      "number_of_steps": 2,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "C1CNCCN1",
+        "Fc1ccccc1Cl",
+        "Cc1ccc(S)c(C)c1"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 56,
+      "score": 0.994039853898894,
+      "number_of_steps": 2,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "C1CNCCN1",
+        "Cc1ccc(S)c(C)c1",
+        "Clc1ccccc1Cl"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 57,
+      "score": 0.994039853898894,
+      "number_of_steps": 2,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "C1CNCCN1",
+        "Cc1ccc(N)c(C)c1",
+        "Sc1ccccc1Cl"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 58,
+      "score": 0.994039853898894,
+      "number_of_steps": 2,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "C1CNCCN1",
+        "Sc1ccccc1Cl",
+        "Cc1ccc(Br)c(C)c1"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 59,
+      "score": 0.994039853898894,
+      "number_of_steps": 2,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "Cc1ccc(S)c(C)c1",
+        "Nc1ccccc1N1CCNC(=O)C1"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 60,
+      "score": 0.994039853898894,
+      "number_of_steps": 2,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "C1CNCCN1",
+        "Sc1ccccc1",
+        "Cc1ccc(I)c(C)c1"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 61,
+      "score": 0.994039853898894,
+      "number_of_steps": 2,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "C1CNCCN1",
+        "Sc1ccccc1",
+        "Cc1ccc(N)c(C)c1"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 62,
+      "score": 0.994039853898894,
+      "number_of_steps": 2,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "C1CNCCN1",
+        "Clc1ccccc1",
+        "Cc1ccc(S)c(C)c1"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 63,
+      "score": 0.994039853898894,
+      "number_of_steps": 2,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "C1CNCCN1",
+        "Cc1ccc(S)c(C)c1",
+        "Brc1ccccc1"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 64,
+      "score": 0.994039853898894,
+      "number_of_steps": 2,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "C1CNCCN1",
+        "Fc1ccccc1",
+        "Cc1ccc(S)c(C)c1"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 65,
+      "score": 0.994039853898894,
+      "number_of_steps": 2,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "C1CNCCN1",
+        "Cc1ccc(S)c(C)c1",
+        "Ic1ccccc1"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 66,
+      "score": 0.994039853898894,
+      "number_of_steps": 2,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "C1CNCCN1",
+        "Nc1ccccc1",
+        "Cc1ccc(S)c(C)c1"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 67,
+      "score": 0.994039853898894,
+      "number_of_steps": 2,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "C1CNCCN1",
+        "Sc1ccccc1",
+        "Cc1ccc(Cl)c(C)c1"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 68,
+      "score": 0.994039853898894,
+      "number_of_steps": 2,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "C1CNCCN1",
+        "Sc1ccccc1",
+        "Cc1ccc(Br)c(C)c1"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 69,
+      "score": 0.994039853898894,
+      "number_of_steps": 2,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "C1CNCCN1",
+        "Sc1ccccc1",
+        "Cc1ccc(F)c(C)c1"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 70,
+      "score": 0.994039853898894,
+      "number_of_steps": 2,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "C1CNCCN1",
+        "Cc1ccc(N)c(C)c1",
+        "Sc1ccccc1I"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 71,
+      "score": 0.994039853898894,
+      "number_of_steps": 2,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "C1CNCCN1",
+        "Cc1ccc(Cl)c(C)c1",
+        "Sc1ccccc1I"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 72,
+      "score": 0.994039853898894,
+      "number_of_steps": 2,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "C1CNCCN1",
+        "Cc1ccc(S)c(C)c1",
+        "Fc1ccccc1I"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 73,
+      "score": 0.994039853898894,
+      "number_of_steps": 2,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "C1CNCCN1",
+        "Cc1ccc(I)c(C)c1",
+        "Sc1ccccc1I"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 74,
+      "score": 0.994039853898894,
+      "number_of_steps": 2,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "C1CNCCN1",
+        "Cc1ccc(S)c(C)c1",
+        "Nc1ccccc1I"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 75,
+      "score": 0.994039853898894,
+      "number_of_steps": 2,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "C1CNCCN1",
+        "Cc1ccc(S)c(C)c1",
+        "Clc1ccccc1I"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 76,
+      "score": 0.994039853898894,
+      "number_of_steps": 2,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "C1CNCCN1",
+        "Cc1ccc(F)c(C)c1",
+        "Sc1ccccc1I"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 77,
+      "score": 0.994039853898894,
+      "number_of_steps": 2,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "Cc1ccc(Br)c(C)c1",
+        "Nc1ccccc1S",
+        "ClCCNCCCl"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 78,
+      "score": 0.994039853898894,
+      "number_of_steps": 2,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "Cc1ccc(Br)c(C)c1",
+        "C1CNCCN1",
+        "Sc1ccccc1Br"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 79,
+      "score": 0.994039853898894,
+      "number_of_steps": 2,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "Cc1ccc(Br)c(C)c1",
+        "C1CNCCN1",
+        "Fc1ccccc1S"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 80,
+      "score": 0.994039853898894,
+      "number_of_steps": 2,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "CC(C)(C)OC(=O)N1CCNCC1",
+        "Sc1ccccc1Br",
+        "Cc1ccc(I)c(C)c1"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 81,
+      "score": 0.994039853898894,
+      "number_of_steps": 2,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "CC(C)(C)OC(=O)N1CCNCC1",
+        "Cc1ccc(S)c(C)c1",
+        "Nc1ccccc1Br"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 82,
+      "score": 0.994039853898894,
+      "number_of_steps": 2,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "CC(C)(C)OC(=O)N1CCNCC1",
+        "Cc1ccc(Br)c(C)c1",
+        "Sc1ccccc1Br"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 83,
+      "score": 0.994039853898894,
+      "number_of_steps": 2,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "CC(C)(C)OC(=O)N1CCNCC1",
+        "Cc1ccc(S)c(C)c1",
+        "Fc1ccccc1Br"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 84,
+      "score": 0.994039853898894,
+      "number_of_steps": 2,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "CC(C)(C)OC(=O)N1CCNCC1",
+        "Cc1ccc(S)c(C)c1",
+        "Clc1ccccc1Br"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 85,
+      "score": 0.994039853898894,
+      "number_of_steps": 2,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "CC(C)(C)OC(=O)N1CCNCC1",
+        "Cc1ccc(N)c(C)c1",
+        "Sc1ccccc1Br"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 86,
+      "score": 0.994039853898894,
+      "number_of_steps": 2,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "CC(C)(C)OC(=O)N1CCNCC1",
+        "Cc1ccc(S)c(C)c1",
+        "Brc1ccccc1Br"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 87,
+      "score": 0.994039853898894,
+      "number_of_steps": 2,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "CC(C)(C)OC(=O)N1CCNCC1",
+        "Cc1ccc(F)c(C)c1",
+        "Sc1ccccc1Br"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 88,
+      "score": 0.994039853898894,
+      "number_of_steps": 2,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "CC(C)(C)OC(=O)N1CCNCC1",
+        "Cc1ccc(Cl)c(C)c1",
+        "Sc1ccccc1Br"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 89,
+      "score": 0.994039853898894,
+      "number_of_steps": 2,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "Cc1ccc(S)c(C)c1",
+        "ClCCNCCCl",
+        "Nc1ccccc1I"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 90,
+      "score": 0.994039853898894,
+      "number_of_steps": 2,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "Cc1ccc(S)c(C)c1",
+        "C1CNCCN1",
+        "Fc1ccccc1I"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 91,
+      "score": 0.994039853898894,
+      "number_of_steps": 2,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "Cc1ccc(Cl)c(C)c1",
+        "Nc1ccccc1S",
+        "ClCCNCCCl"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 92,
+      "score": 0.994039853898894,
+      "number_of_steps": 2,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "Cc1ccc(Cl)c(C)c1",
+        "C1CNCCN1",
+        "Sc1ccccc1Br"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 93,
+      "score": 0.994039853898894,
+      "number_of_steps": 2,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "Cc1ccc(Cl)c(C)c1",
+        "C1CNCCN1",
+        "Fc1ccccc1S"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 94,
+      "score": 0.994039853898894,
+      "number_of_steps": 2,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "Cc1ccc(F)c(C)c1",
+        "Nc1ccccc1S",
+        "ClCCNCCCl"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 95,
+      "score": 0.994039853898894,
+      "number_of_steps": 2,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "Cc1ccc(F)c(C)c1",
+        "C1CNCCN1",
+        "Sc1ccccc1Br"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 96,
+      "score": 0.994039853898894,
+      "number_of_steps": 2,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "Cc1ccc(F)c(C)c1",
+        "C1CNCCN1",
+        "Fc1ccccc1S"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 97,
+      "score": 0.994039853898894,
+      "number_of_steps": 2,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "Cc1ccc(S)c(C)c1",
+        "O=C1CNCCN1c1ccccc1Cl"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 98,
+      "score": 0.9865529289315002,
+      "number_of_steps": 3,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "Cc1ccc(N)c(C)c1",
+        "Nc1ccccc1S",
+        "ClCCN(CCCl)Cc1ccccc1"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 99,
+      "score": 0.9865529289315002,
+      "number_of_steps": 3,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "Cc1ccc(N)c(C)c1",
+        "O=C1CNCCN1",
+        "Fc1ccccc1S"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 100,
+      "score": 0.9865529289315002,
+      "number_of_steps": 3,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "C1CNCCN1",
+        "O=C1CCC(=O)N1Br",
+        "Sc1ccccc1",
+        "Cc1ccc(I)c(C)c1"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 101,
+      "score": 0.9865529289315002,
+      "number_of_steps": 3,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "C1CNCCN1",
+        "O=C1CCC(=O)N1Br",
+        "Cc1ccc(S)c(C)c1",
+        "Ic1ccccc1"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 102,
+      "score": 0.9865529289315002,
+      "number_of_steps": 3,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "ClCCNCCCl",
+        "Cc1ccc(Cl)c(C)c1",
+        "O=[N+]([O-])c1ccccc1S"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 103,
+      "score": 0.9865529289315002,
+      "number_of_steps": 3,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "ClCCNCCCl",
+        "Cc1ccc(S)c(C)c1",
+        "O=[N+]([O-])c1ccccc1Cl"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 104,
+      "score": 0.9865529289315002,
+      "number_of_steps": 3,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "ClCCNCCCl",
+        "CC(C)(C)OC(=O)Nc1ccccc1S",
+        "Cc1ccc(I)c(C)c1"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 105,
+      "score": 0.9865529289315002,
+      "number_of_steps": 3,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "ClCCNCCCl",
+        "CC(=O)Nc1ccccc1S",
+        "Cc1ccc(I)c(C)c1"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 106,
+      "score": 0.9865529289315002,
+      "number_of_steps": 3,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "ClCCNCCCl",
+        "[N-]=[N+]=NP(=O)(c1ccccc1)c1ccccc1",
+        "Cc1ccc(S)c(C)c1",
+        "O=C(O)c1ccccc1Br"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 107,
+      "score": 0.9865529289315002,
+      "number_of_steps": 3,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "Nc1ccccc1S",
+        "ClCCN(CCCl)Cc1ccccc1",
+        "Cc1ccc(I)c(C)c1"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 108,
+      "score": 0.9865529289315002,
+      "number_of_steps": 3,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "O=C1CNCCN1",
+        "Fc1ccccc1S",
+        "Cc1ccc(I)c(C)c1"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 109,
+      "score": 0.9865529289315002,
+      "number_of_steps": 3,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "Cc1ccc(S)c(C)c1",
+        "Nc1ccccc1I",
+        "ClCCN(CCCl)Cc1ccccc1"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 110,
+      "score": 0.9865529289315002,
+      "number_of_steps": 3,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "c1ccc(CN2CCNCC2)cc1",
+        "Sc1ccccc1Br",
+        "Cc1ccc(I)c(C)c1"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 111,
+      "score": 0.9865529289315002,
+      "number_of_steps": 3,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "Cc1ccc(F)c(C)c1",
+        "Nc1ccccc1S",
+        "ClCCN(CCCl)Cc1ccccc1"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 112,
+      "score": 0.9865529289315002,
+      "number_of_steps": 3,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "Cc1ccc(I)c(C)c1",
+        "Nc1ccccc1S",
+        "ClCCN(CCCl)Cc1ccccc1"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 113,
+      "score": 0.9865529289315002,
+      "number_of_steps": 3,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "Cc1ccc(N)c(C)c1",
+        "Nc1ccccc1S",
+        "ClCCN(CCCl)Cc1ccccc1"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 114,
+      "score": 0.9865529289315002,
+      "number_of_steps": 3,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "Cc1ccc(S)c(C)c1",
+        "Fc1ccccc1F",
+        "c1ccc(CN2CCNCC2)cc1"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 115,
+      "score": 0.9865529289315002,
+      "number_of_steps": 3,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "CCOC(=O)N1CCNCC1",
+        "Sc1ccccc1Br",
+        "Cc1ccc(I)c(C)c1"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 116,
+      "score": 0.9865529289315002,
+      "number_of_steps": 3,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "Cc1ccc(S)c(C)c1",
+        "CCOC(=O)Cl",
+        "Brc1ccccc1N1CCNCC1"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 117,
+      "score": 0.9865529289315002,
+      "number_of_steps": 3,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "Cc1ccc(S)c(C)c1",
+        "CCOC(=O)Cl",
+        "Clc1ccccc1N1CCNCC1"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 118,
+      "score": 0.9865529289315002,
+      "number_of_steps": 3,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "Cc1ccc(S)c(C)c1",
+        "CCOC(=O)Cl",
+        "Fc1ccccc1N1CCNCC1"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 119,
+      "score": 0.9865529289315002,
+      "number_of_steps": 3,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "BrCCNCCBr",
+        "Cc1ccc(Cl)c(C)c1",
+        "O=[N+]([O-])c1ccccc1S"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 120,
+      "score": 0.9865529289315002,
+      "number_of_steps": 3,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "BrCCNCCBr",
+        "Cc1ccc(S)c(C)c1",
+        "O=[N+]([O-])c1ccccc1Cl"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 121,
+      "score": 0.9865529289315002,
+      "number_of_steps": 3,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "BrCCNCCBr",
+        "CC(C)(C)OC(=O)Nc1ccccc1S",
+        "Cc1ccc(I)c(C)c1"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 122,
+      "score": 0.9865529289315002,
+      "number_of_steps": 3,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "BrCCNCCBr",
+        "CC(=O)Nc1ccccc1S",
+        "Cc1ccc(I)c(C)c1"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 123,
+      "score": 0.9865529289315002,
+      "number_of_steps": 3,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "BrCCNCCBr",
+        "[N-]=[N+]=NP(=O)(c1ccccc1)c1ccccc1",
+        "Cc1ccc(S)c(C)c1",
+        "O=C(O)c1ccccc1Br"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 124,
+      "score": 0.9865529289315002,
+      "number_of_steps": 3,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "O=CN1CCNCC1",
+        "Sc1ccccc1Br",
+        "Cc1ccc(I)c(C)c1"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 125,
+      "score": 0.9865529289315002,
+      "number_of_steps": 3,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "O=C(OCc1ccccc1)N1CCNCC1",
+        "Sc1ccccc1Br",
+        "Cc1ccc(I)c(C)c1"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 126,
+      "score": 0.9865529289315002,
+      "number_of_steps": 3,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "Cc1ccc(S)c(C)c1",
+        "O=C(Cl)OCc1ccccc1",
+        "Fc1ccccc1N1CCNCC1"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 127,
+      "score": 0.9865529289315002,
+      "number_of_steps": 3,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "Cc1ccc(S)c(C)c1",
+        "O=C(Cl)OCc1ccccc1",
+        "Clc1ccccc1N1CCNCC1"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 128,
+      "score": 0.9865529289315002,
+      "number_of_steps": 3,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "Cc1ccc(S)c(C)c1",
+        "O=C(Cl)OCc1ccccc1",
+        "Brc1ccccc1N1CCNCC1"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 129,
+      "score": 0.9865529289315002,
+      "number_of_steps": 3,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "Cc1ccc(N)c(C)c1",
+        "O=C1CNCCN1",
+        "Fc1ccccc1S"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 130,
+      "score": 0.9865529289315002,
+      "number_of_steps": 3,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "O=C1CNCCN1",
+        "Fc1ccccc1S",
+        "Cc1ccc(I)c(C)c1"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 131,
+      "score": 0.9865529289315002,
+      "number_of_steps": 3,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "Cc1ccc(S)c(C)c1",
+        "O=C1CNCCN1",
+        "Fc1ccccc1Cl"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 132,
+      "score": 0.9865529289315002,
+      "number_of_steps": 3,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "Cc1ccc(F)c(C)c1",
+        "O=C1CNCCN1",
+        "Fc1ccccc1S"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 133,
+      "score": 0.9865529289315002,
+      "number_of_steps": 3,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "O=C1CNCCN1",
+        "Sc1ccccc1Br",
+        "Cc1ccc(I)c(C)c1"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 134,
+      "score": 0.9865529289315002,
+      "number_of_steps": 3,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "O=C1CNCCN1",
+        "Fc1ccccc1S",
+        "Cc1ccc(I)c(C)c1"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 135,
+      "score": 0.9865529289315002,
+      "number_of_steps": 3,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "O=C1CNCCN1",
+        "Cc1ccc(S)c(C)c1",
+        "Fc1ccccc1I"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 136,
+      "score": 0.9865529289315002,
+      "number_of_steps": 3,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "Cc1ccc(S)c(C)c1",
+        "O=C1CNCCN1",
+        "Fc1ccccc1I"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 137,
+      "score": 0.9865529289315002,
+      "number_of_steps": 3,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "Cc1ccc(Cl)c(C)c1",
+        "O=C1CNCCN1",
+        "Fc1ccccc1S"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 138,
+      "score": 0.9865529289315002,
+      "number_of_steps": 3,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "Cc1ccc(S)c(C)c1",
+        "O=C1CNCCN1",
+        "Fc1ccccc1F"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 139,
+      "score": 0.9865529289315002,
+      "number_of_steps": 3,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "CCCCOC(=O)N1CCNCC1",
+        "Sc1ccccc1Br",
+        "Cc1ccc(I)c(C)c1"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 140,
+      "score": 0.9865529289315002,
+      "number_of_steps": 3,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "Cc1ccc(S)c(C)c1",
+        "CCCCOC(=O)Cl",
+        "Brc1ccccc1N1CCNCC1"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 141,
+      "score": 0.9865529289315002,
+      "number_of_steps": 3,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "Cc1ccc(Br)c(C)c1",
+        "Nc1ccccc1S",
+        "ClCCN(CCCl)Cc1ccccc1"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 142,
+      "score": 0.9865529289315002,
+      "number_of_steps": 3,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "Cc1ccc(Br)c(C)c1",
+        "O=C1CNCCN1",
+        "Fc1ccccc1S"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 143,
+      "score": 0.9865529289315002,
+      "number_of_steps": 3,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "O=C(c1ccccc1)N1CCNCC1",
+        "Sc1ccccc1Br",
+        "Cc1ccc(I)c(C)c1"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 144,
+      "score": 0.9865529289315002,
+      "number_of_steps": 3,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "Cc1ccc(S)c(C)c1",
+        "O=C(Cl)c1ccccc1",
+        "Brc1ccccc1N1CCNCC1"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 145,
+      "score": 0.9865529289315002,
+      "number_of_steps": 3,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "Cc1ccc(S)c(C)c1",
+        "O=C(Cl)c1ccccc1",
+        "Fc1ccccc1N1CCNCC1"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 146,
+      "score": 0.9865529289315002,
+      "number_of_steps": 3,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "Cc1ccc(S)c(C)c1",
+        "O=C(Cl)c1ccccc1",
+        "Clc1ccccc1N1CCNCC1"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 147,
+      "score": 0.9865529289315002,
+      "number_of_steps": 3,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "CC(C)(C)OC(=O)N1CCNCC1",
+        "O=C1CCC(=O)N1Br",
+        "Sc1ccccc1",
+        "Cc1ccc(I)c(C)c1"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 148,
+      "score": 0.9865529289315002,
+      "number_of_steps": 3,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "CC(C)(C)OC(=O)N1CCNCC1",
+        "O=C1CCC(=O)N1Br",
+        "Cc1ccc(S)c(C)c1",
+        "Ic1ccccc1"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 149,
+      "score": 0.9865529289315002,
+      "number_of_steps": 3,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "O=C(O)N1CCNCC1",
+        "Sc1ccccc1Br",
+        "Cc1ccc(I)c(C)c1"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 150,
+      "score": 0.9865529289315002,
+      "number_of_steps": 3,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "Cc1ccc(S)c(C)c1",
+        "O=C(O)N1CCNCC1",
+        "Clc1ccccc1Br"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 151,
+      "score": 0.9865529289315002,
+      "number_of_steps": 3,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "Cc1ccc(S)c(C)c1",
+        "Nc1ccccc1I",
+        "ClCCN(CCCl)Cc1ccccc1"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 152,
+      "score": 0.9865529289315002,
+      "number_of_steps": 3,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "Cc1ccc(S)c(C)c1",
+        "O=CN1CCNCC1",
+        "Fc1ccccc1I"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 153,
+      "score": 0.9865529289315002,
+      "number_of_steps": 3,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "Cc1ccc(Cl)c(C)c1",
+        "Nc1ccccc1S",
+        "ClCCN(CCCl)Cc1ccccc1"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 154,
+      "score": 0.9865529289315002,
+      "number_of_steps": 3,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "Cc1ccc(Cl)c(C)c1",
+        "O=C1CNCCN1",
+        "Fc1ccccc1S"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 155,
+      "score": 0.9865529289315002,
+      "number_of_steps": 3,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "Cc1ccc(F)c(C)c1",
+        "Nc1ccccc1S",
+        "ClCCN(CCCl)Cc1ccccc1"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 156,
+      "score": 0.9865529289315002,
+      "number_of_steps": 3,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "Cc1ccc(F)c(C)c1",
+        "O=C1CNCCN1",
+        "Fc1ccccc1S"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 157,
+      "score": 0.9865529289315002,
+      "number_of_steps": 3,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "O=C1CNCCN1",
+        "Cc1ccc(I)c(C)c1",
+        "Sc1ccccc1I"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 158,
+      "score": 0.975,
+      "number_of_steps": 4,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "Cc1ccc(N)c(C)c1",
+        "CCOC(=O)Cl",
+        "Nc1ccccc1S",
+        "CN(CCCl)CCCl"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 159,
+      "score": 0.975,
+      "number_of_steps": 4,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "Cc1ccc(N)c(C)c1",
+        "CC(C)(C)OC(=O)N1CCNC(=O)C1",
+        "Sc1ccccc1I"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 160,
+      "score": 0.975,
+      "number_of_steps": 4,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "ClCCNCCCl",
+        "Cc1ccc(S)c(C)c1",
+        "CC(C)(C)OC(=O)OC(=O)OC(C)(C)C",
+        "Nc1ccccc1I"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 161,
+      "score": 0.975,
+      "number_of_steps": 4,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "CCOC(=O)Cl",
+        "Nc1ccccc1S",
+        "CN(CCCl)CCCl",
+        "Cc1ccc(I)c(C)c1"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 162,
+      "score": 0.975,
+      "number_of_steps": 4,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "CC(C)(C)OC(=O)N1CCNC(=O)C1",
+        "Sc1ccccc1I",
+        "Cc1ccc(I)c(C)c1"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 163,
+      "score": 0.975,
+      "number_of_steps": 4,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "Cc1ccc(Cl)c(C)c1",
+        "O=[N+]([O-])c1ccccc1S",
+        "ClCCN(CCCl)Cc1ccccc1"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 164,
+      "score": 0.975,
+      "number_of_steps": 4,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "Cc1ccc(S)c(C)c1",
+        "O=[N+]([O-])c1ccccc1Cl",
+        "ClCCN(CCCl)Cc1ccccc1"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 165,
+      "score": 0.975,
+      "number_of_steps": 4,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "Cc1ccc(S)c(C)c1",
+        "O=[N+]([O-])c1ccccc1F",
+        "c1ccc(CN2CCNCC2)cc1"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 166,
+      "score": 0.975,
+      "number_of_steps": 4,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "CCOC(=O)Cl",
+        "Cc1ccc(S)c(C)c1",
+        "CN(CCCl)CCCl",
+        "Nc1ccccc1I"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 167,
+      "score": 0.975,
+      "number_of_steps": 4,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "Cc1ccc(I)c(C)c1",
+        "CCOC(=O)Cl",
+        "Nc1ccccc1S",
+        "ClCCNCCCl"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 168,
+      "score": 0.975,
+      "number_of_steps": 4,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "Cc1ccc(S)c(C)c1",
+        "O=[N+]([O-])c1ccccc1F",
+        "CCOC(=O)N1CCNCC1"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 169,
+      "score": 0.975,
+      "number_of_steps": 4,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "Cc1ccc(Br)c(C)c1",
+        "CCOC(=O)Cl",
+        "Nc1ccccc1S",
+        "ClCCNCCCl"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 170,
+      "score": 0.975,
+      "number_of_steps": 4,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "Cc1ccc(Cl)c(C)c1",
+        "CCOC(=O)Cl",
+        "Nc1ccccc1S",
+        "ClCCNCCCl"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 171,
+      "score": 0.975,
+      "number_of_steps": 4,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "CCOC(=O)Cl",
+        "Cc1ccc(I)c(C)c1",
+        "Nc1ccccc1S",
+        "ClCCN(CCCl)Cc1ccccc1"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 172,
+      "score": 0.975,
+      "number_of_steps": 4,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "Cc1ccc(F)c(C)c1",
+        "CCOC(=O)Cl",
+        "Nc1ccccc1S",
+        "ClCCNCCCl"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 173,
+      "score": 0.975,
+      "number_of_steps": 4,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "Cc1ccc(S)c(C)c1",
+        "CCOC(=O)Cl",
+        "ClCCNCCCl",
+        "Nc1ccccc1I"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 174,
+      "score": 0.975,
+      "number_of_steps": 4,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "Cc1ccc(N)c(C)c1",
+        "CCOC(=O)Cl",
+        "Nc1ccccc1S",
+        "ClCCNCCCl"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 175,
+      "score": 0.975,
+      "number_of_steps": 4,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "BrCCNCCBr",
+        "Cc1ccc(S)c(C)c1",
+        "CC(C)(C)OC(=O)OC(=O)OC(C)(C)C",
+        "Nc1ccccc1I"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 176,
+      "score": 0.975,
+      "number_of_steps": 4,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "C1CNCCN1",
+        "O=C(Cl)Cl",
+        "Cc1ccc(S)c(C)c1",
+        "Oc1ccccc1I"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 177,
+      "score": 0.975,
+      "number_of_steps": 4,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "C1CNCCN1",
+        "O=C(Cl)Cl",
+        "Oc1ccccc1S",
+        "Cc1ccc(I)c(C)c1"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 178,
+      "score": 0.975,
+      "number_of_steps": 4,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "Cc1ccc(S)c(C)c1",
+        "O=CN1CCNCC1",
+        "O=[N+]([O-])c1ccccc1F"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 179,
+      "score": 0.975,
+      "number_of_steps": 4,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "Cc1ccc(S)c(C)c1",
+        "O=C(Cl)OCc1ccccc1",
+        "ClCCNCCCl",
+        "Nc1ccccc1I"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 180,
+      "score": 0.975,
+      "number_of_steps": 4,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "Cc1ccc(S)c(C)c1",
+        "O=C(Cl)OCc1ccccc1",
+        "O=[N+]([O-])c1ccccc1N1CCNCC1"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 181,
+      "score": 0.975,
+      "number_of_steps": 4,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "CCCCOC(=O)Cl",
+        "Cc1ccc(S)c(C)c1",
+        "CN(CCCl)CCCl",
+        "Nc1ccccc1I"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 182,
+      "score": 0.975,
+      "number_of_steps": 4,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "Cc1ccc(S)c(C)c1",
+        "CCCCOC(=O)Cl",
+        "ClCCNCCCl",
+        "Nc1ccccc1I"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 183,
+      "score": 0.975,
+      "number_of_steps": 4,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "Cc1ccc(Cl)c(C)c1",
+        "O=[N+]([O-])c1ccccc1S",
+        "CCCCOC(=O)N(CCCl)CCCl"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 184,
+      "score": 0.975,
+      "number_of_steps": 4,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "Cc1ccc(S)c(C)c1",
+        "O=[N+]([O-])c1ccccc1Cl",
+        "CCCCOC(=O)N(CCCl)CCCl"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 185,
+      "score": 0.975,
+      "number_of_steps": 4,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "Cc1ccc(N)c(C)c1",
+        "CCCCOC(=O)Cl",
+        "Nc1ccccc1S",
+        "ClCCNCCCl"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 186,
+      "score": 0.975,
+      "number_of_steps": 4,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "Cc1ccc(I)c(C)c1",
+        "CCCCOC(=O)Cl",
+        "Nc1ccccc1S",
+        "ClCCNCCCl"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 187,
+      "score": 0.975,
+      "number_of_steps": 4,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "Cc1ccc(S)c(C)c1",
+        "CCCCOC(=O)Cl",
+        "O=[N+]([O-])c1ccccc1N1CCNCC1"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 188,
+      "score": 0.975,
+      "number_of_steps": 4,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "Cc1ccc(Br)c(C)c1",
+        "CCCCOC(=O)Cl",
+        "Nc1ccccc1S",
+        "ClCCNCCCl"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 189,
+      "score": 0.975,
+      "number_of_steps": 4,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "Cc1ccc(Br)c(C)c1",
+        "CCOC(=O)Cl",
+        "Nc1ccccc1S",
+        "CN(CCCl)CCCl"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 190,
+      "score": 0.975,
+      "number_of_steps": 4,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "Cc1ccc(Br)c(C)c1",
+        "CC(C)(C)OC(=O)N1CCNC(=O)C1",
+        "Sc1ccccc1I"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 191,
+      "score": 0.975,
+      "number_of_steps": 4,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "Cc1ccc(I)c(C)c1",
+        "O=C(Cl)c1ccccc1",
+        "Nc1ccccc1S",
+        "ClCCNCCCl"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 192,
+      "score": 0.975,
+      "number_of_steps": 4,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "Cc1ccc(S)c(C)c1",
+        "O=C(Cl)c1ccccc1",
+        "O=[N+]([O-])c1ccccc1N1CCNCC1"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 193,
+      "score": 0.975,
+      "number_of_steps": 4,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "Cc1ccc(F)c(C)c1",
+        "O=C(Cl)c1ccccc1",
+        "Nc1ccccc1S",
+        "ClCCNCCCl"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 194,
+      "score": 0.975,
+      "number_of_steps": 4,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "Cc1ccc(Cl)c(C)c1",
+        "O=C(Cl)c1ccccc1",
+        "Nc1ccccc1S",
+        "ClCCNCCCl"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 195,
+      "score": 0.975,
+      "number_of_steps": 4,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "Cc1ccc(S)c(C)c1",
+        "O=C(Cl)c1ccccc1",
+        "ClCCNCCCl",
+        "Nc1ccccc1I"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 196,
+      "score": 0.975,
+      "number_of_steps": 4,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "Cc1ccc(N)c(C)c1",
+        "O=C(Cl)c1ccccc1",
+        "Nc1ccccc1S",
+        "ClCCNCCCl"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 197,
+      "score": 0.975,
+      "number_of_steps": 4,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "Cc1ccc(Br)c(C)c1",
+        "O=C(Cl)c1ccccc1",
+        "Nc1ccccc1S",
+        "ClCCNCCCl"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 198,
+      "score": 0.975,
+      "number_of_steps": 4,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "Cc1ccc(S)c(C)c1",
+        "O=C(O)N1CCNCC1",
+        "O=[N+]([O-])c1ccccc1F"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 199,
+      "score": 0.975,
+      "number_of_steps": 4,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "Cc1ccc(S)c(C)c1",
+        "O=C(Cl)OCc1ccccc1",
+        "Nc1ccccc1I",
+        "ClCCN(CCCl)Cc1ccccc1"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 200,
+      "score": 0.975,
+      "number_of_steps": 4,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "Cc1ccc(Cl)c(C)c1",
+        "CCOC(=O)Cl",
+        "Nc1ccccc1S",
+        "CN(CCCl)CCCl"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 201,
+      "score": 0.975,
+      "number_of_steps": 4,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "Cc1ccc(Cl)c(C)c1",
+        "CC(C)(C)OC(=O)N1CCNC(=O)C1",
+        "Sc1ccccc1I"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 202,
+      "score": 0.975,
+      "number_of_steps": 4,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "Cc1ccc(F)c(C)c1",
+        "CCOC(=O)Cl",
+        "Nc1ccccc1S",
+        "CN(CCCl)CCCl"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 203,
+      "score": 0.975,
+      "number_of_steps": 4,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "Cc1ccc(F)c(C)c1",
+        "CC(C)(C)OC(=O)N1CCNC(=O)C1",
+        "Sc1ccccc1I"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 204,
+      "score": 0.975,
+      "number_of_steps": 4,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "Cc1ccc(N)c(C)c1",
+        "CC(C)(C)OC(=O)N1CCNC(=O)C1",
+        "Sc1ccccc1I"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 205,
+      "score": 0.975,
+      "number_of_steps": 4,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "Cc1ccc(Cl)c(C)c1",
+        "CC(C)(C)OC(=O)N1CCNC(=O)C1",
+        "Sc1ccccc1I"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 206,
+      "score": 0.975,
+      "number_of_steps": 4,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "CC(C)(C)OC(=O)N1CCNC(=O)C1",
+        "Sc1ccccc1I",
+        "Cc1ccc(I)c(C)c1"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 207,
+      "score": 0.975,
+      "number_of_steps": 4,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "Cc1ccc(F)c(C)c1",
+        "CC(C)(C)OC(=O)N1CCNC(=O)C1",
+        "Sc1ccccc1I"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 208,
+      "score": 0.975,
+      "number_of_steps": 4,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "Cc1ccc(I)c(C)c1",
+        "CC(C)(C)OC(=O)N1CCNC(=O)C1",
+        "Sc1ccccc1I"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 209,
+      "score": 0.975,
+      "number_of_steps": 4,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "Cc1ccc(S)c(C)c1",
+        "CC(C)(C)OC(=O)N1CCNC(=O)C1",
+        "Fc1ccccc1I"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 210,
+      "score": 0.975,
+      "number_of_steps": 4,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "Cc1ccc(I)c(C)c1",
+        "O=C1CN(Cc2ccccc2)CCN1",
+        "Sc1ccccc1I"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 211,
+      "score": 0.9634470710684997,
+      "number_of_steps": 5,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "Cc1ccc(S)c(C)c1",
+        "O=C(Cl)c1ccccc1",
+        "ClCCNCCCl",
+        "Nc1ccccc1I"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 212,
+      "score": 0.9634470710684997,
+      "number_of_steps": 5,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "NCCO",
+        "O=C(Cl)CCl",
+        "Cc1ccc(Cl)c(C)c1",
+        "O=[N+]([O-])c1ccccc1S"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 213,
+      "score": 0.9634470710684997,
+      "number_of_steps": 5,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "NCCO",
+        "O=C(Cl)CCl",
+        "Cc1ccc(S)c(C)c1",
+        "O=[N+]([O-])c1ccccc1Cl"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 214,
+      "score": 0.9634470710684997,
+      "number_of_steps": 5,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "Cc1ccc(S)c(C)c1",
+        "CC(C)(C)OC(=O)N1CCNC(=O)C1",
+        "O=[N+]([O-])c1ccccc1Br"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 215,
+      "score": 0.8051137377351664,
+      "number_of_steps": 7,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "Cc1ccc(S)c(C)c1",
+        "O=[N+]([O-])c1ccccc1Cl",
+        "O=S(Cl)Cl",
+        "OCCNCCCl",
+        "Cc1ccccc1",
+        "O=S(=O)(O)Cl"
+      ],
+      "leaves_not_in_stock": [
+        "O=S(=O)(O)Cl"
+      ]
+    },
+    {
+      "index": 216,
+      "score": 0.8051137377351664,
+      "number_of_steps": 7,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "Cc1ccc(Cl)c(C)c1",
+        "O=[N+]([O-])c1ccccc1S",
+        "O=S(Cl)Cl",
+        "OCCNCCCl",
+        "Cc1ccccc1",
+        "O=S(=O)(O)Cl"
+      ],
+      "leaves_not_in_stock": [
+        "O=S(=O)(O)Cl"
+      ]
+    },
+    {
+      "index": 217,
+      "score": 0.785,
+      "number_of_steps": 5,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "Cc1ccc(S)c(C)c1",
+        "Cc1ccccc1",
+        "O=S(=O)(O)Cl",
+        "ClCCNCCCl",
+        "Nc1ccccc1I"
+      ],
+      "leaves_not_in_stock": [
+        "O=S(=O)(O)Cl"
+      ]
+    },
+    {
+      "index": 218,
+      "score": 0.785,
+      "number_of_steps": 5,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "Cc1ccc(I)c(C)c1",
+        "Cc1ccccc1",
+        "O=S(=O)(O)Cl",
+        "Nc1ccccc1S",
+        "ClCCNCCCl"
+      ],
+      "leaves_not_in_stock": [
+        "O=S(=O)(O)Cl"
+      ]
+    },
+    {
+      "index": 219,
+      "score": 0.785,
+      "number_of_steps": 5,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "Cc1ccc(F)c(C)c1",
+        "Cc1ccccc1",
+        "O=S(=O)(O)Cl",
+        "Nc1ccccc1S",
+        "ClCCNCCCl"
+      ],
+      "leaves_not_in_stock": [
+        "O=S(=O)(O)Cl"
+      ]
+    },
+    {
+      "index": 220,
+      "score": 0.785,
+      "number_of_steps": 5,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "Cc1ccc(N)c(C)c1",
+        "Cc1ccccc1",
+        "O=S(=O)(O)Cl",
+        "Nc1ccccc1S",
+        "ClCCNCCCl"
+      ],
+      "leaves_not_in_stock": [
+        "O=S(=O)(O)Cl"
+      ]
+    },
+    {
+      "index": 221,
+      "score": 0.785,
+      "number_of_steps": 6,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "Cc1ccc(S)c(C)c1",
+        "O=[N+]([O-])c1ccccc1Cl",
+        "O=S(Cl)Cl",
+        "OCCNCCCl",
+        "Cc1ccc(S(=O)(=O)Cl)cc1"
+      ],
+      "leaves_not_in_stock": [
+        "Cc1ccc(S(=O)(=O)Cl)cc1"
+      ]
+    },
+    {
+      "index": 222,
+      "score": 0.785,
+      "number_of_steps": 6,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "Cc1ccc(Cl)c(C)c1",
+        "O=[N+]([O-])c1ccccc1S",
+        "O=S(Cl)Cl",
+        "OCCNCCCl",
+        "Cc1ccc(S(=O)(=O)Cl)cc1"
+      ],
+      "leaves_not_in_stock": [
+        "Cc1ccc(S(=O)(=O)Cl)cc1"
+      ]
+    },
+    {
+      "index": 223,
+      "score": 0.785,
+      "number_of_steps": 5,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "CCOC(=O)Cl",
+        "Nc1ccccc1S",
+        "CN(CCCl)CCCl",
+        "Cc1ccc(O)c(C)c1",
+        "O=S(=O)(OS(=O)(=O)C(F)(F)F)C(F)(F)F"
+      ],
+      "leaves_not_in_stock": [
+        "O=S(=O)(OS(=O)(=O)C(F)(F)F)C(F)(F)F"
+      ]
+    },
+    {
+      "index": 224,
+      "score": 0.785,
+      "number_of_steps": 5,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "Cc1ccc(O)c(C)c1",
+        "O=S(=O)(OS(=O)(=O)C(F)(F)F)C(F)(F)F",
+        "O=C(Cl)c1ccccc1",
+        "Nc1ccccc1S",
+        "ClCCNCCCl"
+      ],
+      "leaves_not_in_stock": [
+        "O=S(=O)(OS(=O)(=O)C(F)(F)F)C(F)(F)F"
+      ]
+    },
+    {
+      "index": 225,
+      "score": 0.785,
+      "number_of_steps": 5,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "Cc1ccc(Cl)c(C)c1",
+        "Nc1ccccc1S",
+        "ClCCNCCCl",
+        "O=S(=O)(O)Cl",
+        "O=[N+]([O-])c1ccccc1"
+      ],
+      "leaves_not_in_stock": [
+        "O=S(=O)(O)Cl"
+      ]
+    },
+    {
+      "index": 226,
+      "score": 0.785,
+      "number_of_steps": 5,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "Cc1ccc(S)c(C)c1",
+        "O=S(=O)(O)Cl",
+        "O=[N+]([O-])c1ccccc1",
+        "ClCCNCCCl",
+        "Nc1ccccc1I"
+      ],
+      "leaves_not_in_stock": [
+        "O=S(=O)(O)Cl"
+      ]
+    },
+    {
+      "index": 227,
+      "score": 0.785,
+      "number_of_steps": 5,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "Fc1ccccc1S",
+        "Cc1ccc(I)c(C)c1",
+        "C1CNCCN1",
+        "O=S(=O)(O)Cl",
+        "O=[N+]([O-])c1ccccc1"
+      ],
+      "leaves_not_in_stock": [
+        "O=S(=O)(O)Cl"
+      ]
+    },
+    {
+      "index": 228,
+      "score": 0.785,
+      "number_of_steps": 5,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "Cc1ccc(S)c(C)c1",
+        "Clc1ccccc1I",
+        "C1CNCCN1",
+        "O=S(=O)(O)Cl",
+        "O=[N+]([O-])c1ccccc1"
+      ],
+      "leaves_not_in_stock": [
+        "O=S(=O)(O)Cl"
+      ]
+    },
+    {
+      "index": 229,
+      "score": 0.785,
+      "number_of_steps": 5,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "Cc1ccc(F)c(C)c1",
+        "Nc1ccccc1S",
+        "ClCCNCCCl",
+        "O=S(=O)(O)Cl",
+        "O=[N+]([O-])c1ccccc1"
+      ],
+      "leaves_not_in_stock": [
+        "O=S(=O)(O)Cl"
+      ]
+    },
+    {
+      "index": 230,
+      "score": 0.785,
+      "number_of_steps": 5,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "Cc1ccc(I)c(C)c1",
+        "Nc1ccccc1S",
+        "ClCCNCCCl",
+        "O=S(=O)(O)Cl",
+        "O=[N+]([O-])c1ccccc1"
+      ],
+      "leaves_not_in_stock": [
+        "O=S(=O)(O)Cl"
+      ]
+    },
+    {
+      "index": 231,
+      "score": 0.785,
+      "number_of_steps": 5,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "Cc1ccc(N)c(C)c1",
+        "Nc1ccccc1S",
+        "ClCCNCCCl",
+        "O=S(=O)(O)Cl",
+        "O=[N+]([O-])c1ccccc1"
+      ],
+      "leaves_not_in_stock": [
+        "O=S(=O)(O)Cl"
+      ]
+    },
+    {
+      "index": 232,
+      "score": 0.7734470710684997,
+      "number_of_steps": 5,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "Cc1ccc(N)c(C)c1",
+        "NCc1ccccc1",
+        "O=S(Cl)Cl",
+        "O=S(Cl)Cl",
+        "OCCN(CCO)c1ccccc1S"
+      ],
+      "leaves_not_in_stock": [
+        "OCCN(CCO)c1ccccc1S"
+      ]
+    },
+    {
+      "index": 233,
+      "score": 0.7734470710684997,
+      "number_of_steps": 5,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "Cc1ccc(N)c(C)c1",
+        "Cc1ccc(S(N)(=O)=O)cc1",
+        "O=S(Cl)Cl",
+        "O=S(Cl)Cl",
+        "OCCN(CCO)c1ccccc1S"
+      ],
+      "leaves_not_in_stock": [
+        "OCCN(CCO)c1ccccc1S"
+      ]
+    },
+    {
+      "index": 234,
+      "score": 0.7734470710684997,
+      "number_of_steps": 5,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "Cc1ccc(N)c(C)c1",
+        "Fc1ccccc1S",
+        "C1CNCCN1",
+        "O=S(=O)(O)Cl",
+        "O=[N+]([O-])c1ccccc1"
+      ],
+      "leaves_not_in_stock": [
+        "O=S(=O)(O)Cl"
+      ]
+    },
+    {
+      "index": 235,
+      "score": 0.7734470710684997,
+      "number_of_steps": 5,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "NCc1ccccc1",
+        "O=S(Cl)Cl",
+        "O=S(Cl)Cl",
+        "OCCN(CCO)c1ccccc1S",
+        "Cc1ccc(I)c(C)c1"
+      ],
+      "leaves_not_in_stock": [
+        "OCCN(CCO)c1ccccc1S"
+      ]
+    },
+    {
+      "index": 236,
+      "score": 0.7734470710684997,
+      "number_of_steps": 5,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "Nc1ccccc1S",
+        "O=S(Cl)Cl",
+        "OCCNCCCl",
+        "Cc1ccc(S(=O)(=O)Cl)cc1",
+        "Cc1ccc(I)c(C)c1"
+      ],
+      "leaves_not_in_stock": [
+        "Cc1ccc(S(=O)(=O)Cl)cc1"
+      ]
+    },
+    {
+      "index": 237,
+      "score": 0.7734470710684997,
+      "number_of_steps": 5,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "Fc1ccccc1S",
+        "C1CNCCN1",
+        "O=S(=O)(O)Cl",
+        "O=[N+]([O-])c1ccccc1",
+        "Cc1ccc(I)c(C)c1"
+      ],
+      "leaves_not_in_stock": [
+        "O=S(=O)(O)Cl"
+      ]
+    },
+    {
+      "index": 238,
+      "score": 0.7734470710684997,
+      "number_of_steps": 5,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "Cc1ccc(S)c(C)c1",
+        "NCc1ccccc1",
+        "O=S(Cl)Cl",
+        "O=S(Cl)Cl",
+        "OCCN(CCO)c1ccccc1I"
+      ],
+      "leaves_not_in_stock": [
+        "OCCN(CCO)c1ccccc1I"
+      ]
+    },
+    {
+      "index": 239,
+      "score": 0.7734470710684997,
+      "number_of_steps": 5,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "Cc1ccc(F)c(C)c1",
+        "NCc1ccccc1",
+        "O=S(Cl)Cl",
+        "O=S(Cl)Cl",
+        "OCCN(CCO)c1ccccc1S"
+      ],
+      "leaves_not_in_stock": [
+        "OCCN(CCO)c1ccccc1S"
+      ]
+    },
+    {
+      "index": 240,
+      "score": 0.7734470710684997,
+      "number_of_steps": 5,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "NCc1ccccc1",
+        "Cc1ccc(I)c(C)c1",
+        "O=S(Cl)Cl",
+        "O=S(Cl)Cl",
+        "OCCN(CCO)c1ccccc1S"
+      ],
+      "leaves_not_in_stock": [
+        "OCCN(CCO)c1ccccc1S"
+      ]
+    },
+    {
+      "index": 241,
+      "score": 0.7734470710684997,
+      "number_of_steps": 5,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "NCc1ccccc1",
+        "Cc1ccc(S)c(C)c1",
+        "O=S(Cl)Cl",
+        "O=S(Cl)Cl",
+        "OCCN(CCO)c1ccccc1I"
+      ],
+      "leaves_not_in_stock": [
+        "OCCN(CCO)c1ccccc1I"
+      ]
+    },
+    {
+      "index": 242,
+      "score": 0.7734470710684997,
+      "number_of_steps": 5,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "Cc1ccc(N)c(C)c1",
+        "NCc1ccccc1",
+        "O=S(Cl)Cl",
+        "O=S(Cl)Cl",
+        "OCCN(CCO)c1ccccc1S"
+      ],
+      "leaves_not_in_stock": [
+        "OCCN(CCO)c1ccccc1S"
+      ]
+    },
+    {
+      "index": 243,
+      "score": 0.7734470710684997,
+      "number_of_steps": 5,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "Cc1ccc(S(N)(=O)=O)cc1",
+        "Cc1ccc(S)c(C)c1",
+        "O=S(Cl)Cl",
+        "O=S(Cl)Cl",
+        "OCCN(CCO)c1ccccc1I"
+      ],
+      "leaves_not_in_stock": [
+        "OCCN(CCO)c1ccccc1I"
+      ]
+    },
+    {
+      "index": 244,
+      "score": 0.7734470710684997,
+      "number_of_steps": 5,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "CCCCOC(N)=O",
+        "Cc1ccc(I)c(C)c1",
+        "O=S(Cl)Cl",
+        "O=S(Cl)Cl",
+        "OCCN(CCO)c1ccccc1S"
+      ],
+      "leaves_not_in_stock": [
+        "OCCN(CCO)c1ccccc1S"
+      ]
+    },
+    {
+      "index": 245,
+      "score": 0.7734470710684997,
+      "number_of_steps": 5,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "CCCCOC(N)=O",
+        "Cc1ccc(S)c(C)c1",
+        "O=S(Cl)Cl",
+        "O=S(Cl)Cl",
+        "OCCN(CCO)c1ccccc1I"
+      ],
+      "leaves_not_in_stock": [
+        "OCCN(CCO)c1ccccc1I"
+      ]
+    },
+    {
+      "index": 246,
+      "score": 0.7734470710684997,
+      "number_of_steps": 5,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "Cc1ccc(Br)c(C)c1",
+        "Nc1ccccc1S",
+        "O=S(Cl)Cl",
+        "OCCNCCCl",
+        "Cc1ccc(S(=O)(=O)Cl)cc1"
+      ],
+      "leaves_not_in_stock": [
+        "Cc1ccc(S(=O)(=O)Cl)cc1"
+      ]
+    },
+    {
+      "index": 247,
+      "score": 0.7734470710684997,
+      "number_of_steps": 5,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "Cc1ccc(Br)c(C)c1",
+        "Fc1ccccc1S",
+        "C1CNCCN1",
+        "O=S(=O)(O)Cl",
+        "O=[N+]([O-])c1ccccc1"
+      ],
+      "leaves_not_in_stock": [
+        "O=S(=O)(O)Cl"
+      ]
+    },
+    {
+      "index": 248,
+      "score": 0.7734470710684997,
+      "number_of_steps": 5,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "NC(=O)O",
+        "Cc1ccc(S)c(C)c1",
+        "O=S(Cl)Cl",
+        "O=S(Cl)Cl",
+        "OCCN(CCO)c1ccccc1I"
+      ],
+      "leaves_not_in_stock": [
+        "OCCN(CCO)c1ccccc1I"
+      ]
+    },
+    {
+      "index": 249,
+      "score": 0.7734470710684997,
+      "number_of_steps": 5,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "Cc1ccc(S)c(C)c1",
+        "NCc1ccccc1",
+        "O=S(Cl)Cl",
+        "O=S(Cl)Cl",
+        "OCCN(CCO)c1ccccc1I"
+      ],
+      "leaves_not_in_stock": [
+        "OCCN(CCO)c1ccccc1I"
+      ]
+    },
+    {
+      "index": 250,
+      "score": 0.7734470710684997,
+      "number_of_steps": 5,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "Cc1ccc(S)c(C)c1",
+        "O=C(Cl)OCc1ccccc1",
+        "NCc1ccccc1",
+        "O=S(Cl)Cl",
+        "OCCN(CCCl)c1ccccc1I"
+      ],
+      "leaves_not_in_stock": [
+        "OCCN(CCCl)c1ccccc1I"
+      ]
+    },
+    {
+      "index": 251,
+      "score": 0.7734470710684997,
+      "number_of_steps": 5,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "Cc1ccc(Cl)c(C)c1",
+        "Nc1ccccc1S",
+        "O=S(Cl)Cl",
+        "OCCNCCCl",
+        "Cc1ccc(S(=O)(=O)Cl)cc1"
+      ],
+      "leaves_not_in_stock": [
+        "Cc1ccc(S(=O)(=O)Cl)cc1"
+      ]
+    },
+    {
+      "index": 252,
+      "score": 0.7734470710684997,
+      "number_of_steps": 5,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "Cc1ccc(Cl)c(C)c1",
+        "Fc1ccccc1S",
+        "C1CNCCN1",
+        "O=S(=O)(O)Cl",
+        "O=[N+]([O-])c1ccccc1"
+      ],
+      "leaves_not_in_stock": [
+        "O=S(=O)(O)Cl"
+      ]
+    },
+    {
+      "index": 253,
+      "score": 0.7734470710684997,
+      "number_of_steps": 5,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "Cc1ccc(F)c(C)c1",
+        "NCc1ccccc1",
+        "O=S(Cl)Cl",
+        "O=S(Cl)Cl",
+        "OCCN(CCO)c1ccccc1S"
+      ],
+      "leaves_not_in_stock": [
+        "OCCN(CCO)c1ccccc1S"
+      ]
+    },
+    {
+      "index": 254,
+      "score": 0.7734470710684997,
+      "number_of_steps": 5,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "Cc1ccc(F)c(C)c1",
+        "Nc1ccccc1S",
+        "O=S(Cl)Cl",
+        "OCCNCCCl",
+        "Cc1ccc(S(=O)(=O)Cl)cc1"
+      ],
+      "leaves_not_in_stock": [
+        "Cc1ccc(S(=O)(=O)Cl)cc1"
+      ]
+    },
+    {
+      "index": 255,
+      "score": 0.7734470710684997,
+      "number_of_steps": 5,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "Cc1ccc(F)c(C)c1",
+        "Fc1ccccc1S",
+        "C1CNCCN1",
+        "O=S(=O)(O)Cl",
+        "O=[N+]([O-])c1ccccc1"
+      ],
+      "leaves_not_in_stock": [
+        "O=S(=O)(O)Cl"
+      ]
+    },
+    {
+      "index": 256,
+      "score": 0.756539853898894,
+      "number_of_steps": 3,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "Nc1ccccc1S",
+        "ClCCNCCCl",
+        "Cc1ccc(O)c(C)c1",
+        "O=S(=O)(OS(=O)(=O)C(F)(F)F)C(F)(F)F"
+      ],
+      "leaves_not_in_stock": [
+        "O=S(=O)(OS(=O)(=O)C(F)(F)F)C(F)(F)F"
+      ]
+    },
+    {
+      "index": 257,
+      "score": 0.756539853898894,
+      "number_of_steps": 3,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "Nc1ccccc1S",
+        "ClCCNCCCl",
+        "Cc1ccc(O)c(C)c1",
+        "O=S(=O)(N(c1ccccc1)S(=O)(=O)C(F)(F)F)C(F)(F)F"
+      ],
+      "leaves_not_in_stock": [
+        "O=S(=O)(N(c1ccccc1)S(=O)(=O)C(F)(F)F)C(F)(F)F"
+      ]
+    },
+    {
+      "index": 258,
+      "score": 0.756539853898894,
+      "number_of_steps": 3,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "C1CNCCN1",
+        "Sc1ccccc1Br",
+        "Cc1ccc(O)c(C)c1",
+        "O=S(=O)(OS(=O)(=O)C(F)(F)F)C(F)(F)F"
+      ],
+      "leaves_not_in_stock": [
+        "O=S(=O)(OS(=O)(=O)C(F)(F)F)C(F)(F)F"
+      ]
+    },
+    {
+      "index": 259,
+      "score": 0.756539853898894,
+      "number_of_steps": 3,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "C1CNCCN1",
+        "Fc1ccccc1S",
+        "Cc1ccc(O)c(C)c1",
+        "O=S(=O)(OS(=O)(=O)C(F)(F)F)C(F)(F)F"
+      ],
+      "leaves_not_in_stock": [
+        "O=S(=O)(OS(=O)(=O)C(F)(F)F)C(F)(F)F"
+      ]
+    },
+    {
+      "index": 260,
+      "score": 0.7490529289315001,
+      "number_of_steps": 3,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "C1CNCCN1",
+        "BrBr",
+        "Sc1ccccc1",
+        "Cc1ccc(I)c(C)c1"
+      ],
+      "leaves_not_in_stock": [
+        "BrBr"
+      ]
+    },
+    {
+      "index": 261,
+      "score": 0.7490529289315001,
+      "number_of_steps": 3,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "C1CNCCN1",
+        "BrBr",
+        "Cc1ccc(S)c(C)c1",
+        "Ic1ccccc1"
+      ],
+      "leaves_not_in_stock": [
+        "BrBr"
+      ]
+    },
+    {
+      "index": 262,
+      "score": 0.7490529289315001,
+      "number_of_steps": 3,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "C1CNCCN1",
+        "Cc1ccc(S)c(C)c1",
+        "I",
+        "Nc1ccccc1Br"
+      ],
+      "leaves_not_in_stock": [
+        "I"
+      ]
+    },
+    {
+      "index": 263,
+      "score": 0.7490529289315001,
+      "number_of_steps": 3,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "C1CNCCN1",
+        "Fc1ccccc1S",
+        "Cc1ccc(O)c(C)c1",
+        "O=S(=O)(OS(=O)(=O)C(F)(F)F)C(F)(F)F"
+      ],
+      "leaves_not_in_stock": [
+        "O=S(=O)(OS(=O)(=O)C(F)(F)F)C(F)(F)F"
+      ]
+    },
+    {
+      "index": 264,
+      "score": 0.7490529289315001,
+      "number_of_steps": 3,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "C1CNCCN1",
+        "Cc1ccc(S)c(C)c1",
+        "Oc1ccccc1F",
+        "O=S(=O)(OS(=O)(=O)C(F)(F)F)C(F)(F)F"
+      ],
+      "leaves_not_in_stock": [
+        "O=S(=O)(OS(=O)(=O)C(F)(F)F)C(F)(F)F"
+      ]
+    },
+    {
+      "index": 265,
+      "score": 0.7490529289315001,
+      "number_of_steps": 3,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "C1CNCCN1",
+        "Cc1ccc(S)c(C)c1",
+        "Oc1ccccc1Cl",
+        "O=S(=O)(OS(=O)(=O)C(F)(F)F)C(F)(F)F"
+      ],
+      "leaves_not_in_stock": [
+        "O=S(=O)(OS(=O)(=O)C(F)(F)F)C(F)(F)F"
+      ]
+    },
+    {
+      "index": 266,
+      "score": 0.7490529289315001,
+      "number_of_steps": 4,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "O=C1CNCCN1",
+        "Fc1ccccc1S",
+        "Cc1ccc(O)c(C)c1",
+        "O=S(=O)(OS(=O)(=O)C(F)(F)F)C(F)(F)F"
+      ],
+      "leaves_not_in_stock": [
+        "O=S(=O)(OS(=O)(=O)C(F)(F)F)C(F)(F)F"
+      ]
+    },
+    {
+      "index": 267,
+      "score": 0.7490529289315001,
+      "number_of_steps": 4,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "C1CNCCN1",
+        "N#CBr",
+        "Fc1ccccc1S",
+        "Cc1ccc(I)c(C)c1"
+      ],
+      "leaves_not_in_stock": [
+        "N#CBr"
+      ]
+    },
+    {
+      "index": 268,
+      "score": 0.7490529289315001,
+      "number_of_steps": 3,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "C1CNCCN1",
+        "Sc1ccccc1",
+        "Cc1ccc(O)c(C)c1",
+        "O=S(=O)(OS(=O)(=O)C(F)(F)F)C(F)(F)F"
+      ],
+      "leaves_not_in_stock": [
+        "O=S(=O)(OS(=O)(=O)C(F)(F)F)C(F)(F)F"
+      ]
+    },
+    {
+      "index": 269,
+      "score": 0.7490529289315001,
+      "number_of_steps": 4,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "Nc1ccccc1S",
+        "ClCCNCCCl",
+        "Cc1ccc(O)c(C)c1",
+        "Nc1ccc(N(S(=O)(=O)C(F)(F)F)S(=O)(=O)C(F)(F)F)cc1"
+      ],
+      "leaves_not_in_stock": [
+        "Nc1ccc(N(S(=O)(=O)C(F)(F)F)S(=O)(=O)C(F)(F)F)cc1"
+      ]
+    },
+    {
+      "index": 270,
+      "score": 0.7490529289315001,
+      "number_of_steps": 4,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "Nc1ccccc1S",
+        "ClCCNCCCl",
+        "Cc1ccc(O)c(C)c1",
+        "Nc1cccc(N(S(=O)(=O)C(F)(F)F)S(=O)(=O)C(F)(F)F)c1"
+      ],
+      "leaves_not_in_stock": [
+        "Nc1cccc(N(S(=O)(=O)C(F)(F)F)S(=O)(=O)C(F)(F)F)c1"
+      ]
+    },
+    {
+      "index": 271,
+      "score": 0.7490529289315001,
+      "number_of_steps": 4,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "Nc1ccccc1S",
+        "ClCCNCCCl",
+        "Cc1ccc(O)c(C)c1",
+        "Nc1ccccc1N(S(=O)(=O)C(F)(F)F)S(=O)(=O)C(F)(F)F"
+      ],
+      "leaves_not_in_stock": [
+        "Nc1ccccc1N(S(=O)(=O)C(F)(F)F)S(=O)(=O)C(F)(F)F"
+      ]
+    },
+    {
+      "index": 272,
+      "score": 0.7490529289315001,
+      "number_of_steps": 4,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "Nc1ccccc1S",
+        "ClCCN(CCCl)Cc1ccccc1",
+        "Cc1ccc(O)c(C)c1",
+        "O=S(=O)(OS(=O)(=O)C(F)(F)F)C(F)(F)F"
+      ],
+      "leaves_not_in_stock": [
+        "O=S(=O)(OS(=O)(=O)C(F)(F)F)C(F)(F)F"
+      ]
+    },
+    {
+      "index": 273,
+      "score": 0.7490529289315001,
+      "number_of_steps": 3,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "C1CNCCN1",
+        "Cc1ccc(S)c(C)c1",
+        "Ic1ccccc1",
+        "II"
+      ],
+      "leaves_not_in_stock": [
+        "II"
+      ]
+    },
+    {
+      "index": 274,
+      "score": 0.7490529289315001,
+      "number_of_steps": 3,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "C1CNCCN1",
+        "Sc1ccccc1",
+        "Cc1ccc(I)c(C)c1",
+        "II"
+      ],
+      "leaves_not_in_stock": [
+        "II"
+      ]
+    },
+    {
+      "index": 275,
+      "score": 0.7490529289315001,
+      "number_of_steps": 3,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "C1CNCCN1",
+        "Cc1ccc(S)c(C)c1",
+        "Ic1ccccc1",
+        "II"
+      ],
+      "leaves_not_in_stock": [
+        "II"
+      ]
+    },
+    {
+      "index": 276,
+      "score": 0.7490529289315001,
+      "number_of_steps": 3,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "C1CNCCN1",
+        "II",
+        "Sc1ccccc1Br",
+        "Cc1ccc(I)c(C)c1"
+      ],
+      "leaves_not_in_stock": [
+        "II"
+      ]
+    },
+    {
+      "index": 277,
+      "score": 0.7490529289315001,
+      "number_of_steps": 3,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "C1CNCCN1",
+        "Cc1ccc(S)c(C)c1",
+        "Oc1ccccc1I",
+        "O=S(=O)(OS(=O)(=O)C(F)(F)F)C(F)(F)F"
+      ],
+      "leaves_not_in_stock": [
+        "O=S(=O)(OS(=O)(=O)C(F)(F)F)C(F)(F)F"
+      ]
+    },
+    {
+      "index": 278,
+      "score": 0.7490529289315001,
+      "number_of_steps": 3,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "C1CNCCN1",
+        "Oc1ccccc1S",
+        "Cc1ccc(I)c(C)c1",
+        "O=S(=O)(OS(=O)(=O)C(F)(F)F)C(F)(F)F"
+      ],
+      "leaves_not_in_stock": [
+        "O=S(=O)(OS(=O)(=O)C(F)(F)F)C(F)(F)F"
+      ]
+    },
+    {
+      "index": 279,
+      "score": 0.7490529289315001,
+      "number_of_steps": 3,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "C1CNCCN1",
+        "Cc1ccc(S)c(C)c1",
+        "Oc1ccccc1I",
+        "O=S(=O)(N(c1ccccc1)S(=O)(=O)C(F)(F)F)C(F)(F)F"
+      ],
+      "leaves_not_in_stock": [
+        "O=S(=O)(N(c1ccccc1)S(=O)(=O)C(F)(F)F)C(F)(F)F"
+      ]
+    },
+    {
+      "index": 280,
+      "score": 0.7490529289315001,
+      "number_of_steps": 4,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "C1CNCCN1",
+        "Cc1ccc(S)c(C)c1",
+        "Oc1ccccc1I",
+        "Nc1ccc(N(S(=O)(=O)C(F)(F)F)S(=O)(=O)C(F)(F)F)cc1"
+      ],
+      "leaves_not_in_stock": [
+        "Nc1ccc(N(S(=O)(=O)C(F)(F)F)S(=O)(=O)C(F)(F)F)cc1"
+      ]
+    },
+    {
+      "index": 281,
+      "score": 0.7490529289315001,
+      "number_of_steps": 4,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "C1CNCCN1",
+        "Cc1ccc(S)c(C)c1",
+        "Oc1ccccc1I",
+        "Nc1cccc(N(S(=O)(=O)C(F)(F)F)S(=O)(=O)C(F)(F)F)c1"
+      ],
+      "leaves_not_in_stock": [
+        "Nc1cccc(N(S(=O)(=O)C(F)(F)F)S(=O)(=O)C(F)(F)F)c1"
+      ]
+    },
+    {
+      "index": 282,
+      "score": 0.7490529289315001,
+      "number_of_steps": 4,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "C1CNCCN1",
+        "Cc1ccc(S)c(C)c1",
+        "Oc1ccccc1I",
+        "Nc1ccccc1N(S(=O)(=O)C(F)(F)F)S(=O)(=O)C(F)(F)F"
+      ],
+      "leaves_not_in_stock": [
+        "Nc1ccccc1N(S(=O)(=O)C(F)(F)F)S(=O)(=O)C(F)(F)F"
+      ]
+    },
+    {
+      "index": 283,
+      "score": 0.7490529289315001,
+      "number_of_steps": 3,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "C1CNCCN1",
+        "Oc1ccccc1S",
+        "Cc1ccc(I)c(C)c1",
+        "O=S(=O)(N(c1ccccc1)S(=O)(=O)C(F)(F)F)C(F)(F)F"
+      ],
+      "leaves_not_in_stock": [
+        "O=S(=O)(N(c1ccccc1)S(=O)(=O)C(F)(F)F)C(F)(F)F"
+      ]
+    },
+    {
+      "index": 284,
+      "score": 0.7490529289315001,
+      "number_of_steps": 3,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "C1CNCCN1",
+        "Cc1ccc(F)c(C)c1",
+        "Oc1ccccc1S",
+        "O=S(=O)(OS(=O)(=O)C(F)(F)F)C(F)(F)F"
+      ],
+      "leaves_not_in_stock": [
+        "O=S(=O)(OS(=O)(=O)C(F)(F)F)C(F)(F)F"
+      ]
+    },
+    {
+      "index": 285,
+      "score": 0.7490529289315001,
+      "number_of_steps": 3,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "C1CNCCN1",
+        "Cc1ccc(S)c(C)c1",
+        "Oc1ccccc1I",
+        "O=S(=O)(OS(=O)(=O)C(F)(F)F)C(F)(F)F"
+      ],
+      "leaves_not_in_stock": [
+        "O=S(=O)(OS(=O)(=O)C(F)(F)F)C(F)(F)F"
+      ]
+    },
+    {
+      "index": 286,
+      "score": 0.7490529289315001,
+      "number_of_steps": 3,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "C1CNCCN1",
+        "Cc1ccc(S)c(C)c1",
+        "Oc1ccccc1Cl",
+        "O=S(=O)(OS(=O)(=O)C(F)(F)F)C(F)(F)F"
+      ],
+      "leaves_not_in_stock": [
+        "O=S(=O)(OS(=O)(=O)C(F)(F)F)C(F)(F)F"
+      ]
+    },
+    {
+      "index": 287,
+      "score": 0.7490529289315001,
+      "number_of_steps": 3,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "C1CNCCN1",
+        "Cc1ccc(Br)c(C)c1",
+        "Oc1ccccc1S",
+        "O=S(=O)(OS(=O)(=O)C(F)(F)F)C(F)(F)F"
+      ],
+      "leaves_not_in_stock": [
+        "O=S(=O)(OS(=O)(=O)C(F)(F)F)C(F)(F)F"
+      ]
+    },
+    {
+      "index": 288,
+      "score": 0.7490529289315001,
+      "number_of_steps": 3,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "C1CNCCN1",
+        "Cc1ccc(S)c(C)c1",
+        "Oc1ccccc1F",
+        "O=S(=O)(OS(=O)(=O)C(F)(F)F)C(F)(F)F"
+      ],
+      "leaves_not_in_stock": [
+        "O=S(=O)(OS(=O)(=O)C(F)(F)F)C(F)(F)F"
+      ]
+    },
+    {
+      "index": 289,
+      "score": 0.7490529289315001,
+      "number_of_steps": 3,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "C1CNCCN1",
+        "Cc1ccc(I)c(C)c1",
+        "Oc1ccccc1S",
+        "O=S(=O)(OS(=O)(=O)C(F)(F)F)C(F)(F)F"
+      ],
+      "leaves_not_in_stock": [
+        "O=S(=O)(OS(=O)(=O)C(F)(F)F)C(F)(F)F"
+      ]
+    },
+    {
+      "index": 290,
+      "score": 0.7490529289315001,
+      "number_of_steps": 3,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "C1CNCCN1",
+        "Cc1ccc(Cl)c(C)c1",
+        "Oc1ccccc1S",
+        "O=S(=O)(OS(=O)(=O)C(F)(F)F)C(F)(F)F"
+      ],
+      "leaves_not_in_stock": [
+        "O=S(=O)(OS(=O)(=O)C(F)(F)F)C(F)(F)F"
+      ]
+    },
+    {
+      "index": 291,
+      "score": 0.7490529289315001,
+      "number_of_steps": 3,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "C1CNCCN1",
+        "Cc1ccc(S)c(C)c1",
+        "Oc1ccccc1Br",
+        "O=S(=O)(OS(=O)(=O)C(F)(F)F)C(F)(F)F"
+      ],
+      "leaves_not_in_stock": [
+        "O=S(=O)(OS(=O)(=O)C(F)(F)F)C(F)(F)F"
+      ]
+    },
+    {
+      "index": 292,
+      "score": 0.7490529289315001,
+      "number_of_steps": 3,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "CC(C)(C)OC(=O)N1CCNCC1",
+        "BrBr",
+        "Sc1ccccc1",
+        "Cc1ccc(I)c(C)c1"
+      ],
+      "leaves_not_in_stock": [
+        "BrBr"
+      ]
+    },
+    {
+      "index": 293,
+      "score": 0.7490529289315001,
+      "number_of_steps": 3,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "CC(C)(C)OC(=O)N1CCNCC1",
+        "BrBr",
+        "Cc1ccc(S)c(C)c1",
+        "Ic1ccccc1"
+      ],
+      "leaves_not_in_stock": [
+        "BrBr"
+      ]
+    },
+    {
+      "index": 294,
+      "score": 0.7490529289315001,
+      "number_of_steps": 3,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "CC(C)(C)OC(=O)N1CCNCC1",
+        "Cc1ccc(S)c(C)c1",
+        "I",
+        "Nc1ccccc1Br"
+      ],
+      "leaves_not_in_stock": [
+        "I"
+      ]
+    },
+    {
+      "index": 295,
+      "score": 0.7490529289315001,
+      "number_of_steps": 4,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "Fc1ccccc1S",
+        "Cc1ccc(I)c(C)c1",
+        "C1CNCCN1",
+        "O=[N+]([O-])c1ccc(S(=O)(=O)Cl)cc1"
+      ],
+      "leaves_not_in_stock": [
+        "O=[N+]([O-])c1ccc(S(=O)(=O)Cl)cc1"
+      ]
+    },
+    {
+      "index": 296,
+      "score": 0.7490529289315001,
+      "number_of_steps": 4,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "Cc1ccc(S)c(C)c1",
+        "Clc1ccccc1I",
+        "C1CNCCN1",
+        "O=[N+]([O-])c1ccc(S(=O)(=O)Cl)cc1"
+      ],
+      "leaves_not_in_stock": [
+        "O=[N+]([O-])c1ccc(S(=O)(=O)Cl)cc1"
+      ]
+    },
+    {
+      "index": 297,
+      "score": 0.7490529289315001,
+      "number_of_steps": 3,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "Cc1ccc(S)c(C)c1",
+        "C1CNCCN1",
+        "I",
+        "Nc1ccccc1Br"
+      ],
+      "leaves_not_in_stock": [
+        "I"
+      ]
+    },
+    {
+      "index": 298,
+      "score": 0.7490529289315001,
+      "number_of_steps": 3,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "Cc1ccc(S)c(C)c1",
+        "C1CNCCN1",
+        "Ic1ccccc1",
+        "II"
+      ],
+      "leaves_not_in_stock": [
+        "II"
+      ]
+    },
+    {
+      "index": 299,
+      "score": 0.7490529289315001,
+      "number_of_steps": 3,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "Cc1ccc(S)c(C)c1",
+        "C1CNCCN1",
+        "Oc1ccccc1Br",
+        "O=S(=O)(OS(=O)(=O)C(F)(F)F)C(F)(F)F"
+      ],
+      "leaves_not_in_stock": [
+        "O=S(=O)(OS(=O)(=O)C(F)(F)F)C(F)(F)F"
+      ]
+    },
+    {
+      "index": 300,
+      "score": 0.7490529289315001,
+      "number_of_steps": 3,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "Cc1ccc(S)c(C)c1",
+        "C1CNCCN1",
+        "Oc1ccccc1F",
+        "O=S(=O)(OS(=O)(=O)C(F)(F)F)C(F)(F)F"
+      ],
+      "leaves_not_in_stock": [
+        "O=S(=O)(OS(=O)(=O)C(F)(F)F)C(F)(F)F"
+      ]
+    },
+    {
+      "index": 301,
+      "score": 0.7490529289315001,
+      "number_of_steps": 3,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "Cc1ccc(S)c(C)c1",
+        "C1CNCCN1",
+        "Oc1ccccc1Cl",
+        "O=S(=O)(OS(=O)(=O)C(F)(F)F)C(F)(F)F"
+      ],
+      "leaves_not_in_stock": [
+        "O=S(=O)(OS(=O)(=O)C(F)(F)F)C(F)(F)F"
+      ]
+    },
+    {
+      "index": 302,
+      "score": 0.7374999999999999,
+      "number_of_steps": 4,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "Cc1ccc(N)c(C)c1",
+        "NCc1ccccc1",
+        "O=S(Cl)Cl",
+        "OCCN(CCCl)c1ccccc1S"
+      ],
+      "leaves_not_in_stock": [
+        "OCCN(CCCl)c1ccccc1S"
+      ]
+    },
+    {
+      "index": 303,
+      "score": 0.7374999999999999,
+      "number_of_steps": 4,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "Cc1ccc(N)c(C)c1",
+        "Cc1ccc(S(N)(=O)=O)cc1",
+        "O=S(Cl)Cl",
+        "OCCN(CCCl)c1ccccc1S"
+      ],
+      "leaves_not_in_stock": [
+        "OCCN(CCCl)c1ccccc1S"
+      ]
+    },
+    {
+      "index": 304,
+      "score": 0.7374999999999999,
+      "number_of_steps": 4,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "Cc1ccc(N)c(C)c1",
+        "Fc1ccccc1S",
+        "C1CNCCN1",
+        "O=[N+]([O-])c1ccc(S(=O)(=O)Cl)cc1"
+      ],
+      "leaves_not_in_stock": [
+        "O=[N+]([O-])c1ccc(S(=O)(=O)Cl)cc1"
+      ]
+    },
+    {
+      "index": 305,
+      "score": 0.7374999999999999,
+      "number_of_steps": 4,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "C1CNCCN1",
+        "Br",
+        "Cc1ccc(S)c(C)c1",
+        "O=[N+]([O-])c1ccccc1Cl"
+      ],
+      "leaves_not_in_stock": [
+        "Br"
+      ]
+    },
+    {
+      "index": 306,
+      "score": 0.7374999999999999,
+      "number_of_steps": 4,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "C1CNCCN1",
+        "Br",
+        "Cc1ccc(Cl)c(C)c1",
+        "O=[N+]([O-])c1ccccc1S"
+      ],
+      "leaves_not_in_stock": [
+        "Br"
+      ]
+    },
+    {
+      "index": 307,
+      "score": 0.7374999999999999,
+      "number_of_steps": 4,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "NCc1ccccc1",
+        "O=S(Cl)Cl",
+        "OCCN(CCCl)c1ccccc1S",
+        "Cc1ccc(I)c(C)c1"
+      ],
+      "leaves_not_in_stock": [
+        "OCCN(CCCl)c1ccccc1S"
+      ]
+    },
+    {
+      "index": 308,
+      "score": 0.7374999999999999,
+      "number_of_steps": 4,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "Nc1ccccc1S",
+        "O=S(Cl)Cl",
+        "Cc1ccc(S(=O)(=O)N(CCO)CCCl)cc1",
+        "Cc1ccc(I)c(C)c1"
+      ],
+      "leaves_not_in_stock": [
+        "Cc1ccc(S(=O)(=O)N(CCO)CCCl)cc1"
+      ]
+    },
+    {
+      "index": 309,
+      "score": 0.7374999999999999,
+      "number_of_steps": 4,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "Fc1ccccc1S",
+        "C1CNCCN1",
+        "O=[N+]([O-])c1ccc(S(=O)(=O)Cl)cc1",
+        "Cc1ccc(I)c(C)c1"
+      ],
+      "leaves_not_in_stock": [
+        "O=[N+]([O-])c1ccc(S(=O)(=O)Cl)cc1"
+      ]
+    },
+    {
+      "index": 310,
+      "score": 0.7374999999999999,
+      "number_of_steps": 4,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "Cc1ccc(S)c(C)c1",
+        "NCc1ccccc1",
+        "O=S(Cl)Cl",
+        "OCCN(CCCl)c1ccccc1I"
+      ],
+      "leaves_not_in_stock": [
+        "OCCN(CCCl)c1ccccc1I"
+      ]
+    },
+    {
+      "index": 311,
+      "score": 0.7374999999999999,
+      "number_of_steps": 4,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "Cc1ccc(F)c(C)c1",
+        "NCc1ccccc1",
+        "O=S(Cl)Cl",
+        "OCCN(CCCl)c1ccccc1S"
+      ],
+      "leaves_not_in_stock": [
+        "OCCN(CCCl)c1ccccc1S"
+      ]
+    },
+    {
+      "index": 312,
+      "score": 0.7374999999999999,
+      "number_of_steps": 4,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "NCc1ccccc1",
+        "Cc1ccc(I)c(C)c1",
+        "O=S(Cl)Cl",
+        "OCCN(CCCl)c1ccccc1S"
+      ],
+      "leaves_not_in_stock": [
+        "OCCN(CCCl)c1ccccc1S"
+      ]
+    },
+    {
+      "index": 313,
+      "score": 0.7374999999999999,
+      "number_of_steps": 4,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "NCc1ccccc1",
+        "Cc1ccc(S)c(C)c1",
+        "O=S(Cl)Cl",
+        "OCCN(CCCl)c1ccccc1I"
+      ],
+      "leaves_not_in_stock": [
+        "OCCN(CCCl)c1ccccc1I"
+      ]
+    },
+    {
+      "index": 314,
+      "score": 0.7374999999999999,
+      "number_of_steps": 4,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "Cc1ccc(N)c(C)c1",
+        "NCc1ccccc1",
+        "O=S(Cl)Cl",
+        "OCCN(CCCl)c1ccccc1S"
+      ],
+      "leaves_not_in_stock": [
+        "OCCN(CCCl)c1ccccc1S"
+      ]
+    },
+    {
+      "index": 315,
+      "score": 0.7374999999999999,
+      "number_of_steps": 4,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "CCOC(=O)Cl",
+        "Cc1ccc(I)c(C)c1",
+        "NCc1ccccc1",
+        "Sc1ccccc1N(CCCl)CCCl"
+      ],
+      "leaves_not_in_stock": [
+        "Sc1ccccc1N(CCCl)CCCl"
+      ]
+    },
+    {
+      "index": 316,
+      "score": 0.7374999999999999,
+      "number_of_steps": 4,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "C1CNCCN1",
+        "F",
+        "Cc1ccc(S)c(C)c1",
+        "O=[N+]([O-])c1ccccc1Cl"
+      ],
+      "leaves_not_in_stock": [
+        "F"
+      ]
+    },
+    {
+      "index": 317,
+      "score": 0.7374999999999999,
+      "number_of_steps": 4,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "C1CNCCN1",
+        "F",
+        "Cc1ccc(Cl)c(C)c1",
+        "O=[N+]([O-])c1ccccc1S"
+      ],
+      "leaves_not_in_stock": [
+        "F"
+      ]
+    },
+    {
+      "index": 318,
+      "score": 0.7374999999999999,
+      "number_of_steps": 4,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "C1CNCCN1",
+        "Cl",
+        "Cc1ccc(S)c(C)c1",
+        "O=[N+]([O-])c1ccccc1Cl"
+      ],
+      "leaves_not_in_stock": [
+        "Cl"
+      ]
+    },
+    {
+      "index": 319,
+      "score": 0.7374999999999999,
+      "number_of_steps": 4,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "C1CNCCN1",
+        "Cl",
+        "Cc1ccc(Cl)c(C)c1",
+        "O=[N+]([O-])c1ccccc1S"
+      ],
+      "leaves_not_in_stock": [
+        "Cl"
+      ]
+    },
+    {
+      "index": 320,
+      "score": 0.7374999999999999,
+      "number_of_steps": 4,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "Cc1ccc(S)c(C)c1",
+        "Fc1ccccc1N1CCNCC1",
+        "Cc1ccccc1",
+        "O=S(=O)(O)Cl"
+      ],
+      "leaves_not_in_stock": [
+        "O=S(=O)(O)Cl"
+      ]
+    },
+    {
+      "index": 321,
+      "score": 0.7374999999999999,
+      "number_of_steps": 4,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "Cc1ccc(S(N)(=O)=O)cc1",
+        "Cc1ccc(S)c(C)c1",
+        "O=S(Cl)Cl",
+        "OCCN(CCCl)c1ccccc1I"
+      ],
+      "leaves_not_in_stock": [
+        "OCCN(CCCl)c1ccccc1I"
+      ]
+    },
+    {
+      "index": 322,
+      "score": 0.7374999999999999,
+      "number_of_steps": 5,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "Cc1ccc(S)c(C)c1",
+        "O=[N+]([O-])c1ccccc1Cl",
+        "O=S(Cl)Cl",
+        "Cc1ccc(S(=O)(=O)N(CCO)CCCl)cc1"
+      ],
+      "leaves_not_in_stock": [
+        "Cc1ccc(S(=O)(=O)N(CCO)CCCl)cc1"
+      ]
+    },
+    {
+      "index": 323,
+      "score": 0.7374999999999999,
+      "number_of_steps": 5,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "Cc1ccc(Cl)c(C)c1",
+        "O=[N+]([O-])c1ccccc1S",
+        "O=S(Cl)Cl",
+        "Cc1ccc(S(=O)(=O)N(CCO)CCCl)cc1"
+      ],
+      "leaves_not_in_stock": [
+        "Cc1ccc(S(=O)(=O)N(CCO)CCCl)cc1"
+      ]
+    },
+    {
+      "index": 324,
+      "score": 0.7374999999999999,
+      "number_of_steps": 4,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "Cc1ccc(S)c(C)c1",
+        "O=CO",
+        "ClCCNCCCl",
+        "Nc1ccccc1I"
+      ],
+      "leaves_not_in_stock": [
+        "O=CO"
+      ]
+    },
+    {
+      "index": 325,
+      "score": 0.7374999999999999,
+      "number_of_steps": 5,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "Cc1ccc(S)c(C)c1",
+        "O=COP(=O)(O)O",
+        "ClCCNCCCl",
+        "Nc1ccccc1I"
+      ],
+      "leaves_not_in_stock": [
+        "O=COP(=O)(O)O"
+      ]
+    },
+    {
+      "index": 326,
+      "score": 0.7374999999999999,
+      "number_of_steps": 4,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "Cc1ccc(N)c(C)c1",
+        "O=CO",
+        "Nc1ccccc1S",
+        "ClCCNCCCl"
+      ],
+      "leaves_not_in_stock": [
+        "O=CO"
+      ]
+    },
+    {
+      "index": 327,
+      "score": 0.7374999999999999,
+      "number_of_steps": 5,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "Cc1ccc(N)c(C)c1",
+        "O=COP(=O)(O)O",
+        "Nc1ccccc1S",
+        "ClCCNCCCl"
+      ],
+      "leaves_not_in_stock": [
+        "O=COP(=O)(O)O"
+      ]
+    },
+    {
+      "index": 328,
+      "score": 0.7374999999999999,
+      "number_of_steps": 4,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "Cc1ccc(Cl)c(C)c1",
+        "O=CO",
+        "Nc1ccccc1S",
+        "ClCCNCCCl"
+      ],
+      "leaves_not_in_stock": [
+        "O=CO"
+      ]
+    },
+    {
+      "index": 329,
+      "score": 0.7374999999999999,
+      "number_of_steps": 5,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "Cc1ccc(Cl)c(C)c1",
+        "O=COP(=O)(O)O",
+        "Nc1ccccc1S",
+        "ClCCNCCCl"
+      ],
+      "leaves_not_in_stock": [
+        "O=COP(=O)(O)O"
+      ]
+    },
+    {
+      "index": 330,
+      "score": 0.7374999999999999,
+      "number_of_steps": 4,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "O=CO",
+        "Nc1ccccc1S",
+        "ClCCNCCCl",
+        "Cc1ccc(I)c(C)c1"
+      ],
+      "leaves_not_in_stock": [
+        "O=CO"
+      ]
+    },
+    {
+      "index": 331,
+      "score": 0.7374999999999999,
+      "number_of_steps": 5,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "O=COP(=O)(O)O",
+        "Nc1ccccc1S",
+        "ClCCNCCCl",
+        "Cc1ccc(I)c(C)c1"
+      ],
+      "leaves_not_in_stock": [
+        "O=COP(=O)(O)O"
+      ]
+    },
+    {
+      "index": 332,
+      "score": 0.7374999999999999,
+      "number_of_steps": 4,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "Cc1ccc(F)c(C)c1",
+        "O=CO",
+        "Nc1ccccc1S",
+        "ClCCNCCCl"
+      ],
+      "leaves_not_in_stock": [
+        "O=CO"
+      ]
+    },
+    {
+      "index": 333,
+      "score": 0.7374999999999999,
+      "number_of_steps": 5,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "Cc1ccc(F)c(C)c1",
+        "O=COP(=O)(O)O",
+        "Nc1ccccc1S",
+        "ClCCNCCCl"
+      ],
+      "leaves_not_in_stock": [
+        "O=COP(=O)(O)O"
+      ]
+    },
+    {
+      "index": 334,
+      "score": 0.7374999999999999,
+      "number_of_steps": 4,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "O=C(OCc1ccccc1)N1CCNCC1",
+        "Cc1ccc(S)c(C)c1",
+        "I",
+        "Nc1ccccc1Br"
+      ],
+      "leaves_not_in_stock": [
+        "I"
+      ]
+    },
+    {
+      "index": 335,
+      "score": 0.7374999999999999,
+      "number_of_steps": 4,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "O=C1CNCCN1",
+        "Cc1ccc(S)c(C)c1",
+        "I",
+        "Nc1ccccc1Br"
+      ],
+      "leaves_not_in_stock": [
+        "I"
+      ]
+    },
+    {
+      "index": 336,
+      "score": 0.7374999999999999,
+      "number_of_steps": 4,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "Cc1ccc(S)c(C)c1",
+        "N#CBr",
+        "CN(CCCl)CCCl",
+        "Nc1ccccc1I"
+      ],
+      "leaves_not_in_stock": [
+        "N#CBr"
+      ]
+    },
+    {
+      "index": 337,
+      "score": 0.7374999999999999,
+      "number_of_steps": 5,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "Nc1ccccc1S",
+        "ClCCNCCCl",
+        "Cc1ccc(O)c(C)c1",
+        "O=[N+]([O-])c1ccccc1N(S(=O)(=O)C(F)(F)F)S(=O)(=O)C(F)(F)F"
+      ],
+      "leaves_not_in_stock": [
+        "O=[N+]([O-])c1ccccc1N(S(=O)(=O)C(F)(F)F)S(=O)(=O)C(F)(F)F"
+      ]
+    },
+    {
+      "index": 338,
+      "score": 0.7374999999999999,
+      "number_of_steps": 4,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "CCCCOC(N)=O",
+        "Cc1ccc(I)c(C)c1",
+        "O=S(Cl)Cl",
+        "OCCN(CCCl)c1ccccc1S"
+      ],
+      "leaves_not_in_stock": [
+        "OCCN(CCCl)c1ccccc1S"
+      ]
+    },
+    {
+      "index": 339,
+      "score": 0.7374999999999999,
+      "number_of_steps": 4,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "CCCCOC(N)=O",
+        "Cc1ccc(S)c(C)c1",
+        "O=S(Cl)Cl",
+        "OCCN(CCCl)c1ccccc1I"
+      ],
+      "leaves_not_in_stock": [
+        "OCCN(CCCl)c1ccccc1I"
+      ]
+    },
+    {
+      "index": 340,
+      "score": 0.7374999999999999,
+      "number_of_steps": 4,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "C1CNCCN1",
+        "I",
+        "Cc1ccc(S)c(C)c1",
+        "O=[N+]([O-])c1ccccc1Cl"
+      ],
+      "leaves_not_in_stock": [
+        "I"
+      ]
+    },
+    {
+      "index": 341,
+      "score": 0.7374999999999999,
+      "number_of_steps": 4,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "C1CNCCN1",
+        "I",
+        "Cc1ccc(Cl)c(C)c1",
+        "O=[N+]([O-])c1ccccc1S"
+      ],
+      "leaves_not_in_stock": [
+        "I"
+      ]
+    },
+    {
+      "index": 342,
+      "score": 0.7374999999999999,
+      "number_of_steps": 4,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "C1CNCCN1",
+        "Cc1ccc(S)c(C)c1",
+        "O=[N+]([O-])c1ccccc1Cl",
+        "II"
+      ],
+      "leaves_not_in_stock": [
+        "II"
+      ]
+    },
+    {
+      "index": 343,
+      "score": 0.7374999999999999,
+      "number_of_steps": 4,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "C1CNCCN1",
+        "Cc1ccc(Cl)c(C)c1",
+        "O=[N+]([O-])c1ccccc1S",
+        "II"
+      ],
+      "leaves_not_in_stock": [
+        "II"
+      ]
+    },
+    {
+      "index": 344,
+      "score": 0.7374999999999999,
+      "number_of_steps": 5,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "C1CNCCN1",
+        "Cc1ccc(S)c(C)c1",
+        "Oc1ccccc1I",
+        "O=[N+]([O-])c1cccc(N(S(=O)(=O)C(F)(F)F)S(=O)(=O)C(F)(F)F)c1"
+      ],
+      "leaves_not_in_stock": [
+        "O=[N+]([O-])c1cccc(N(S(=O)(=O)C(F)(F)F)S(=O)(=O)C(F)(F)F)c1"
+      ]
+    },
+    {
+      "index": 345,
+      "score": 0.7374999999999999,
+      "number_of_steps": 4,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "Cc1ccc(Br)c(C)c1",
+        "Nc1ccccc1S",
+        "O=S(Cl)Cl",
+        "Cc1ccc(S(=O)(=O)N(CCO)CCCl)cc1"
+      ],
+      "leaves_not_in_stock": [
+        "Cc1ccc(S(=O)(=O)N(CCO)CCCl)cc1"
+      ]
+    },
+    {
+      "index": 346,
+      "score": 0.7374999999999999,
+      "number_of_steps": 4,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "Cc1ccc(Br)c(C)c1",
+        "Fc1ccccc1S",
+        "C1CNCCN1",
+        "O=[N+]([O-])c1ccc(S(=O)(=O)Cl)cc1"
+      ],
+      "leaves_not_in_stock": [
+        "O=[N+]([O-])c1ccc(S(=O)(=O)Cl)cc1"
+      ]
+    },
+    {
+      "index": 347,
+      "score": 0.7374999999999999,
+      "number_of_steps": 4,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "Cc1ccc(S)c(C)c1",
+        "O=C(Cl)c1ccccc1",
+        "Oc1ccccc1N1CCNCC1",
+        "O=S(=O)(OS(=O)(=O)C(F)(F)F)C(F)(F)F"
+      ],
+      "leaves_not_in_stock": [
+        "O=S(=O)(OS(=O)(=O)C(F)(F)F)C(F)(F)F"
+      ]
+    },
+    {
+      "index": 348,
+      "score": 0.7374999999999999,
+      "number_of_steps": 4,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "CC(C)(C)OC(=O)N1CCNCC1",
+        "Br",
+        "Cc1ccc(S)c(C)c1",
+        "O=[N+]([O-])c1ccccc1Cl"
+      ],
+      "leaves_not_in_stock": [
+        "Br"
+      ]
+    },
+    {
+      "index": 349,
+      "score": 0.7374999999999999,
+      "number_of_steps": 4,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "CC(C)(C)OC(=O)N1CCNCC1",
+        "Br",
+        "Cc1ccc(Cl)c(C)c1",
+        "O=[N+]([O-])c1ccccc1S"
+      ],
+      "leaves_not_in_stock": [
+        "Br"
+      ]
+    },
+    {
+      "index": 350,
+      "score": 0.7374999999999999,
+      "number_of_steps": 4,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "O=C(O)N1CCNCC1",
+        "Cc1ccc(S)c(C)c1",
+        "I",
+        "Nc1ccccc1Br"
+      ],
+      "leaves_not_in_stock": [
+        "I"
+      ]
+    },
+    {
+      "index": 351,
+      "score": 0.7374999999999999,
+      "number_of_steps": 4,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "Cc1ccc(S)c(C)c1",
+        "BrBr",
+        "O=C(O)N1CCNCC1",
+        "Brc1ccccc1"
+      ],
+      "leaves_not_in_stock": [
+        "BrBr"
+      ]
+    },
+    {
+      "index": 352,
+      "score": 0.7374999999999999,
+      "number_of_steps": 4,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "NC(=O)O",
+        "Cc1ccc(S)c(C)c1",
+        "O=S(Cl)Cl",
+        "OCCN(CCCl)c1ccccc1I"
+      ],
+      "leaves_not_in_stock": [
+        "OCCN(CCCl)c1ccccc1I"
+      ]
+    },
+    {
+      "index": 353,
+      "score": 0.7374999999999999,
+      "number_of_steps": 4,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "Cc1ccc(S)c(C)c1",
+        "Fc1ccccc1N1CCNCC1",
+        "O=S(=O)(O)Cl",
+        "O=[N+]([O-])c1ccccc1"
+      ],
+      "leaves_not_in_stock": [
+        "O=S(=O)(O)Cl"
+      ]
+    },
+    {
+      "index": 354,
+      "score": 0.7374999999999999,
+      "number_of_steps": 4,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "Cc1ccc(S)c(C)c1",
+        "Nc1ccccc1N1CCNCC1",
+        "O=S(=O)(O)Cl",
+        "O=[N+]([O-])c1ccccc1"
+      ],
+      "leaves_not_in_stock": [
+        "O=S(=O)(O)Cl"
+      ]
+    },
+    {
+      "index": 355,
+      "score": 0.7374999999999999,
+      "number_of_steps": 4,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "Cc1ccc(S)c(C)c1",
+        "Clc1ccccc1N1CCNCC1",
+        "O=S(=O)(O)Cl",
+        "O=[N+]([O-])c1ccccc1"
+      ],
+      "leaves_not_in_stock": [
+        "O=S(=O)(O)Cl"
+      ]
+    },
+    {
+      "index": 356,
+      "score": 0.7374999999999999,
+      "number_of_steps": 4,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "Cc1ccc(S)c(C)c1",
+        "NCc1ccccc1",
+        "O=S(Cl)Cl",
+        "OCCN(CCCl)c1ccccc1I"
+      ],
+      "leaves_not_in_stock": [
+        "OCCN(CCCl)c1ccccc1I"
+      ]
+    },
+    {
+      "index": 357,
+      "score": 0.7374999999999999,
+      "number_of_steps": 4,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "Cc1ccc(S)c(C)c1",
+        "O=C(Cl)OCc1ccccc1",
+        "NCc1ccccc1",
+        "ClCCN(CCCl)c1ccccc1I"
+      ],
+      "leaves_not_in_stock": [
+        "ClCCN(CCCl)c1ccccc1I"
+      ]
+    },
+    {
+      "index": 358,
+      "score": 0.7374999999999999,
+      "number_of_steps": 4,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "Cc1ccc(Cl)c(C)c1",
+        "Nc1ccccc1S",
+        "O=S(Cl)Cl",
+        "Cc1ccc(S(=O)(=O)N(CCO)CCCl)cc1"
+      ],
+      "leaves_not_in_stock": [
+        "Cc1ccc(S(=O)(=O)N(CCO)CCCl)cc1"
+      ]
+    }
+  ],
+  "environment": {
+    "run_id": "full-export-rerun",
+    "started_at": "2026-12-15T09:30:56+00:00",
+    "python": "3.11.18",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "aizynthfinder": "4.4.1",
+    "rdkit": "2023.9.6",
+    "onnxruntime": "1.19.2",
+    "command": "skill/synthesis-report/scripts/run_aizynthfinder.py --name vortioxetine --smiles Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1 --out results/vortioxetine_full --data-dir C:/Users/KKY/AppData/Local/organic_synthesis_kgy/models/aizynthfinder --iterations 500 --time-limit 300 --max-transforms 5 --seed 42 --run-id full-export-rerun",
+    "data_dir": "C:/Users/KKY/AppData/Local/organic_synthesis_kgy/models/aizynthfinder",
+    "data_file_sha256": {
+      "uspto_model.onnx": "bd0a3cb74cd7068de474c8fb789a00a66bc42c75636d66510ccac585ebe928f8",
+      "uspto_templates.csv.gz": "a4f1945e90cfa195538320833d68aed38f14e2fcc2f8afb5d958bc920edcafbe",
+      "zinc_stock.hdf5": "99d39a6f807c3e815487500bafc2b4a9dc66a31af189e3b1776874fb0d4a188d"
+    }
+  },
+  "catalog_supplement_used": false,
+  "catalog_entry_count": 0,
+  "stock_notice": "원본 ZINC 파일은 바꾸지 않았다. 재고 보충을 쓴 경우 출처를 aizynth_catalog_stock.json 에 적었다. 재고 기록은 실제 구매 가능이나 실험 검증을 뜻하지 않는다.",
+  "selected_route_index": 4,
+  "route_selection_criterion": "재고에서 완성되고 단계 수가 2 이상인 경로 중 점수가 가장 높은 것",
+  "stock_solved_multistep_route_count": 211,
+  "route_score_notice": "경로 점수와 정책 확률은 수율이나 합성 성공 확률이 아니다.",
+  "selected_route_steps": 2,
+  "graph_validation_problems": [],
+  "selected_graph_validation_pass": true
+}

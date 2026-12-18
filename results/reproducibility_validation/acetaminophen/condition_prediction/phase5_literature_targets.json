@@ -1,0 +1,1000 @@
+{
+  "generated_at": "2026-12-17T11:32:58Z",
+  "purpose": "Phase 5 문헌 검증 대상 목록. 이번 단계에서 논문·특허의 조건·수율·DOI 를 확인하지 않았으므로 해당 필드는 비어 있다.",
+  "target_count": 35,
+  "priority_legend": {
+    "1": "대표 경로 핵심 반응",
+    "2": "주요 Pareto 경로 반응",
+    "3": "수율 모델 적용성 검토 대상",
+    "4": "조건의 화학적 타당성이 불명확한 반응"
+  },
+  "priority_counts": {
+    "1": 1,
+    "2": 1,
+    "3": 8,
+    "4": 25
+  },
+  "separation_policy": "문헌 검증 결과와 모델 예측 결과는 서로 다른 필드에 두어 섞이지 않게 한다.",
+  "targets": [
+    {
+      "reaction_id": "X009",
+      "selection_reason": "대표 경로 R009 의 핵심 반응",
+      "priority": 1,
+      "forward_reaction_smiles": "CC(=O)O.Nc1ccc(O)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "reaction_type_candidate": "C-N 결합 형성",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "predicted_top1_conditions": {
+        "catalyst1": null,
+        "solvent1": "CC(=O)O",
+        "solvent2": null,
+        "reagent1": "CC(=O)OC(C)=O",
+        "reagent2": null
+      },
+      "plausibility_verdict": "requires_review",
+      "items_to_check_in_literature": [
+        "이 변환에 대한 실제 보고 사례가 있는가",
+        "보고된 촉매·용매·염기가 예측 조건과 겹치는가",
+        "보고된 온도·시간 (모델은 예측하지 않는다)",
+        "보고된 수율 (Phase 4 에서 다룬다)"
+      ],
+      "literature_found": null,
+      "literature_conditions": null,
+      "literature_yield": null,
+      "doi": null,
+      "verification_status": "not_verified"
+    },
+    {
+      "reaction_id": "X003",
+      "selection_reason": "주요 Pareto 경로 R003 의 반응",
+      "priority": 2,
+      "forward_reaction_smiles": "COc1ccc(NC(C)=O)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "reaction_type_candidate": "작용기 변환",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "predicted_top1_conditions": {
+        "catalyst1": null,
+        "solvent1": "ClCCl",
+        "solvent2": null,
+        "reagent1": "BrB(Br)Br",
+        "reagent2": null
+      },
+      "plausibility_verdict": "requires_review",
+      "items_to_check_in_literature": [
+        "이 변환에 대한 실제 보고 사례가 있는가",
+        "보고된 촉매·용매·염기가 예측 조건과 겹치는가",
+        "보고된 온도·시간 (모델은 예측하지 않는다)",
+        "보고된 수율 (Phase 4 에서 다룬다)"
+      ],
+      "literature_found": null,
+      "literature_conditions": null,
+      "literature_yield": null,
+      "doi": null,
+      "verification_status": "not_verified"
+    },
+    {
+      "reaction_id": "X004",
+      "selection_reason": "수율 모델 적용성 검토 대상",
+      "priority": 3,
+      "forward_reaction_smiles": "CC(=O)Cl.Nc1ccc(O)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "reaction_type_candidate": "C-N 결합 형성",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "predicted_top1_conditions": {
+        "catalyst1": null,
+        "solvent1": "ClCCl",
+        "solvent2": null,
+        "reagent1": "CCN(CC)CC",
+        "reagent2": null
+      },
+      "plausibility_verdict": "requires_review",
+      "items_to_check_in_literature": [
+        "이 변환에 대한 실제 보고 사례가 있는가",
+        "보고된 촉매·용매·염기가 예측 조건과 겹치는가",
+        "보고된 온도·시간 (모델은 예측하지 않는다)",
+        "보고된 수율 (Phase 4 에서 다룬다)"
+      ],
+      "literature_found": null,
+      "literature_conditions": null,
+      "literature_yield": null,
+      "doi": null,
+      "verification_status": "not_verified"
+    },
+    {
+      "reaction_id": "X011",
+      "selection_reason": "수율 모델 적용성 검토 대상",
+      "priority": 3,
+      "forward_reaction_smiles": "CC(N)=O.Oc1ccc(Br)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "reaction_type_candidate": "C-N 결합 형성",
+      "named_reaction_candidate": "Buchwald-Hartwig amination (Pd 촉매 C-N 교차결합)",
+      "named_reaction_is_candidate_only": true,
+      "predicted_top1_conditions": {
+        "catalyst1": "[Cu]I",
+        "solvent1": "C1COCCO1",
+        "solvent2": null,
+        "reagent1": "CNCCNC",
+        "reagent2": "O=P([O-])([O-])[O-].[K+].[K+].[K+]"
+      },
+      "plausibility_verdict": "requires_review",
+      "items_to_check_in_literature": [
+        "이 변환에 대한 실제 보고 사례가 있는가",
+        "보고된 촉매·용매·염기가 예측 조건과 겹치는가",
+        "보고된 온도·시간 (모델은 예측하지 않는다)",
+        "보고된 수율 (Phase 4 에서 다룬다)"
+      ],
+      "literature_found": null,
+      "literature_conditions": null,
+      "literature_yield": null,
+      "doi": null,
+      "verification_status": "not_verified"
+    },
+    {
+      "reaction_id": "X012",
+      "selection_reason": "수율 모델 적용성 검토 대상",
+      "priority": 3,
+      "forward_reaction_smiles": "CC(=O)Cl.O=[N+]([O-])c1ccc(O)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "reaction_type_candidate": "C-N 결합 형성",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "predicted_top1_conditions": {
+        "catalyst1": "[Pd]",
+        "solvent1": "C1CCOC1",
+        "solvent2": null,
+        "reagent1": "CCN(CC)CC",
+        "reagent2": null
+      },
+      "plausibility_verdict": "not_contradicted",
+      "items_to_check_in_literature": [
+        "이 변환에 대한 실제 보고 사례가 있는가",
+        "보고된 촉매·용매·염기가 예측 조건과 겹치는가",
+        "보고된 온도·시간 (모델은 예측하지 않는다)",
+        "보고된 수율 (Phase 4 에서 다룬다)"
+      ],
+      "literature_found": null,
+      "literature_conditions": null,
+      "literature_yield": null,
+      "doi": null,
+      "verification_status": "not_verified"
+    },
+    {
+      "reaction_id": "X028",
+      "selection_reason": "수율 모델 적용성 검토 대상",
+      "priority": 3,
+      "forward_reaction_smiles": "CC(=O)Cl.Nc1ccc(OC(=O)c2ccccc2)cc1>>CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1",
+      "reaction_type_candidate": "C-N 결합 형성",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "predicted_top1_conditions": {
+        "catalyst1": null,
+        "solvent1": "ClCCl",
+        "solvent2": null,
+        "reagent1": "CCN(CC)CC",
+        "reagent2": null
+      },
+      "plausibility_verdict": "requires_review",
+      "items_to_check_in_literature": [
+        "이 변환에 대한 실제 보고 사례가 있는가",
+        "보고된 촉매·용매·염기가 예측 조건과 겹치는가",
+        "보고된 온도·시간 (모델은 예측하지 않는다)",
+        "보고된 수율 (Phase 4 에서 다룬다)"
+      ],
+      "literature_found": null,
+      "literature_conditions": null,
+      "literature_yield": null,
+      "doi": null,
+      "verification_status": "not_verified"
+    },
+    {
+      "reaction_id": "X034",
+      "selection_reason": "수율 모델 적용성 검토 대상",
+      "priority": 3,
+      "forward_reaction_smiles": "CC(=O)Cl.O=[N+]([O-])c1ccc(OC2CCCCO2)cc1>>CC(=O)Nc1ccc(OC2CCCCO2)cc1",
+      "reaction_type_candidate": "C-N 결합 형성",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "predicted_top1_conditions": {
+        "catalyst1": "[Pd]",
+        "solvent1": "C1CCOC1",
+        "solvent2": null,
+        "reagent1": "CCN(CC)CC",
+        "reagent2": null
+      },
+      "plausibility_verdict": "not_contradicted",
+      "items_to_check_in_literature": [
+        "이 변환에 대한 실제 보고 사례가 있는가",
+        "보고된 촉매·용매·염기가 예측 조건과 겹치는가",
+        "보고된 온도·시간 (모델은 예측하지 않는다)",
+        "보고된 수율 (Phase 4 에서 다룬다)"
+      ],
+      "literature_found": null,
+      "literature_conditions": null,
+      "literature_yield": null,
+      "doi": null,
+      "verification_status": "not_verified"
+    },
+    {
+      "reaction_id": "X035",
+      "selection_reason": "수율 모델 적용성 검토 대상",
+      "priority": 3,
+      "forward_reaction_smiles": "CC(N)=O.O=C(Oc1ccc(Br)cc1)c1ccccc1>>CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1",
+      "reaction_type_candidate": "C-N 결합 형성",
+      "named_reaction_candidate": "Buchwald-Hartwig amination (Pd 촉매 C-N 교차결합)",
+      "named_reaction_is_candidate_only": true,
+      "predicted_top1_conditions": {
+        "catalyst1": "[Cu]I",
+        "solvent1": "Cc1ccccc1",
+        "solvent2": null,
+        "reagent1": "CNCCNC",
+        "reagent2": "O=P([O-])([O-])[O-].[K+].[K+].[K+]"
+      },
+      "plausibility_verdict": "requires_review",
+      "items_to_check_in_literature": [
+        "이 변환에 대한 실제 보고 사례가 있는가",
+        "보고된 촉매·용매·염기가 예측 조건과 겹치는가",
+        "보고된 온도·시간 (모델은 예측하지 않는다)",
+        "보고된 수율 (Phase 4 에서 다룬다)"
+      ],
+      "literature_found": null,
+      "literature_conditions": null,
+      "literature_yield": null,
+      "doi": null,
+      "verification_status": "not_verified"
+    },
+    {
+      "reaction_id": "X039",
+      "selection_reason": "수율 모델 적용성 검토 대상",
+      "priority": 3,
+      "forward_reaction_smiles": "CC(=O)Cl.Nc1ccc(OC2CCCCO2)cc1>>CC(=O)Nc1ccc(OC2CCCCO2)cc1",
+      "reaction_type_candidate": "C-N 결합 형성",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "predicted_top1_conditions": {
+        "catalyst1": null,
+        "solvent1": "ClCCl",
+        "solvent2": null,
+        "reagent1": "CCN(CC)CC",
+        "reagent2": null
+      },
+      "plausibility_verdict": "requires_review",
+      "items_to_check_in_literature": [
+        "이 변환에 대한 실제 보고 사례가 있는가",
+        "보고된 촉매·용매·염기가 예측 조건과 겹치는가",
+        "보고된 온도·시간 (모델은 예측하지 않는다)",
+        "보고된 수율 (Phase 4 에서 다룬다)"
+      ],
+      "literature_found": null,
+      "literature_conditions": null,
+      "literature_yield": null,
+      "doi": null,
+      "verification_status": "not_verified"
+    },
+    {
+      "reaction_id": "X057",
+      "selection_reason": "수율 모델 적용성 검토 대상",
+      "priority": 3,
+      "forward_reaction_smiles": "CC(=O)Cl.Nc1ccc(OC(=O)c2ccccc2[N+](=O)[O-])cc1>>CC(=O)Nc1ccc(OC(=O)c2ccccc2[N+](=O)[O-])cc1",
+      "reaction_type_candidate": "C-N 결합 형성",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "predicted_top1_conditions": {
+        "catalyst1": null,
+        "solvent1": "ClCCl",
+        "solvent2": null,
+        "reagent1": "CCN(CC)CC",
+        "reagent2": null
+      },
+      "plausibility_verdict": "requires_review",
+      "items_to_check_in_literature": [
+        "이 변환에 대한 실제 보고 사례가 있는가",
+        "보고된 촉매·용매·염기가 예측 조건과 겹치는가",
+        "보고된 온도·시간 (모델은 예측하지 않는다)",
+        "보고된 수율 (Phase 4 에서 다룬다)"
+      ],
+      "literature_found": null,
+      "literature_conditions": null,
+      "literature_yield": null,
+      "doi": null,
+      "verification_status": "not_verified"
+    },
+    {
+      "reaction_id": "X005",
+      "selection_reason": "조건의 화학적 타당성이 불명확 (기질 작용기와 조건; 조건 슬롯 간 충돌)",
+      "priority": 4,
+      "forward_reaction_smiles": "CC(=O)Nc1ccc(OC(C)=O)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "reaction_type_candidate": "작용기 변환",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "predicted_top1_conditions": {
+        "catalyst1": null,
+        "solvent1": "CO",
+        "solvent2": null,
+        "reagent1": "O=C([O-])[O-].[K+].[K+]",
+        "reagent2": null
+      },
+      "plausibility_verdict": "requires_review",
+      "items_to_check_in_literature": [
+        "이 변환에 대한 실제 보고 사례가 있는가",
+        "보고된 촉매·용매·염기가 예측 조건과 겹치는가",
+        "보고된 온도·시간 (모델은 예측하지 않는다)",
+        "보고된 수율 (Phase 4 에서 다룬다)"
+      ],
+      "literature_found": null,
+      "literature_conditions": null,
+      "literature_yield": null,
+      "doi": null,
+      "verification_status": "not_verified"
+    },
+    {
+      "reaction_id": "X017",
+      "selection_reason": "조건의 화학적 타당성이 불명확 (기질 작용기와 조건; 조건 슬롯 간 충돌)",
+      "priority": 4,
+      "forward_reaction_smiles": "COC(=O)Oc1ccc(NC(C)=O)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "reaction_type_candidate": "작용기 변환",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "predicted_top1_conditions": {
+        "catalyst1": null,
+        "solvent1": "CO",
+        "solvent2": null,
+        "reagent1": "O=C([O-])[O-].[K+].[K+]",
+        "reagent2": null
+      },
+      "plausibility_verdict": "requires_review",
+      "items_to_check_in_literature": [
+        "이 변환에 대한 실제 보고 사례가 있는가",
+        "보고된 촉매·용매·염기가 예측 조건과 겹치는가",
+        "보고된 온도·시간 (모델은 예측하지 않는다)",
+        "보고된 수율 (Phase 4 에서 다룬다)"
+      ],
+      "literature_found": null,
+      "literature_conditions": null,
+      "literature_yield": null,
+      "doi": null,
+      "verification_status": "not_verified"
+    },
+    {
+      "reaction_id": "X026",
+      "selection_reason": "조건의 화학적 타당성이 불명확 (기질 작용기와 조건; 조건 슬롯 간 충돌)",
+      "priority": 4,
+      "forward_reaction_smiles": "CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "reaction_type_candidate": "작용기 변환",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "predicted_top1_conditions": {
+        "catalyst1": null,
+        "solvent1": "CO",
+        "solvent2": null,
+        "reagent1": "[Na+].[OH-]",
+        "reagent2": null
+      },
+      "plausibility_verdict": "requires_review",
+      "items_to_check_in_literature": [
+        "이 변환에 대한 실제 보고 사례가 있는가",
+        "보고된 촉매·용매·염기가 예측 조건과 겹치는가",
+        "보고된 온도·시간 (모델은 예측하지 않는다)",
+        "보고된 수율 (Phase 4 에서 다룬다)"
+      ],
+      "literature_found": null,
+      "literature_conditions": null,
+      "literature_yield": null,
+      "doi": null,
+      "verification_status": "not_verified"
+    },
+    {
+      "reaction_id": "X024",
+      "selection_reason": "조건의 화학적 타당성이 불명확 (반응 유형과 조건의 관계; 조건 슬롯 간 충돌)",
+      "priority": 4,
+      "forward_reaction_smiles": "CC(=O)Nc1ccc(N)cc1.O=NO>>CC(=O)Nc1ccc(O)cc1",
+      "reaction_type_candidate": "C-O 결합 형성",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "predicted_top1_conditions": {
+        "catalyst1": "[Pd]",
+        "solvent1": "CCOC(C)=O",
+        "solvent2": null,
+        "reagent1": null,
+        "reagent2": null
+      },
+      "plausibility_verdict": "requires_review",
+      "items_to_check_in_literature": [
+        "이 변환에 대한 실제 보고 사례가 있는가",
+        "보고된 촉매·용매·염기가 예측 조건과 겹치는가",
+        "보고된 온도·시간 (모델은 예측하지 않는다)",
+        "보고된 수율 (Phase 4 에서 다룬다)"
+      ],
+      "literature_found": null,
+      "literature_conditions": null,
+      "literature_yield": null,
+      "doi": null,
+      "verification_status": "not_verified"
+    },
+    {
+      "reaction_id": "X010",
+      "selection_reason": "조건의 화학적 타당성이 불명확 (기질 작용기와 조건; 조건 슬롯 간 충돌)",
+      "priority": 4,
+      "forward_reaction_smiles": "CC(=O)Nc1ccc(OC(C)(C)C)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "reaction_type_candidate": "작용기 변환",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "predicted_top1_conditions": {
+        "catalyst1": null,
+        "solvent1": "ClCCl",
+        "solvent2": null,
+        "reagent1": "O=C(O)C(F)(F)F",
+        "reagent2": null
+      },
+      "plausibility_verdict": "requires_review",
+      "items_to_check_in_literature": [
+        "이 변환에 대한 실제 보고 사례가 있는가",
+        "보고된 촉매·용매·염기가 예측 조건과 겹치는가",
+        "보고된 온도·시간 (모델은 예측하지 않는다)",
+        "보고된 수율 (Phase 4 에서 다룬다)"
+      ],
+      "literature_found": null,
+      "literature_conditions": null,
+      "literature_yield": null,
+      "doi": null,
+      "verification_status": "not_verified"
+    },
+    {
+      "reaction_id": "X001",
+      "selection_reason": "조건의 화학적 타당성이 불명확 (반응 유형과 조건의 관계)",
+      "priority": 4,
+      "forward_reaction_smiles": "CC(=O)OC(C)=O.Nc1ccc(O)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "reaction_type_candidate": "C-N 결합 형성",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "predicted_top1_conditions": {
+        "catalyst1": null,
+        "solvent1": "O",
+        "solvent2": null,
+        "reagent1": null,
+        "reagent2": null
+      },
+      "plausibility_verdict": "requires_review",
+      "items_to_check_in_literature": [
+        "이 변환에 대한 실제 보고 사례가 있는가",
+        "보고된 촉매·용매·염기가 예측 조건과 겹치는가",
+        "보고된 온도·시간 (모델은 예측하지 않는다)",
+        "보고된 수율 (Phase 4 에서 다룬다)"
+      ],
+      "literature_found": null,
+      "literature_conditions": null,
+      "literature_yield": null,
+      "doi": null,
+      "verification_status": "not_verified"
+    },
+    {
+      "reaction_id": "X006",
+      "selection_reason": "조건의 화학적 타당성이 불명확 (기질 작용기와 조건)",
+      "priority": 4,
+      "forward_reaction_smiles": "CC(=O)Nc1ccc(OCc2ccccc2)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "reaction_type_candidate": "작용기 변환",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "predicted_top1_conditions": {
+        "catalyst1": "[Pd]",
+        "solvent1": "CCO",
+        "solvent2": null,
+        "reagent1": null,
+        "reagent2": null
+      },
+      "plausibility_verdict": "requires_review",
+      "items_to_check_in_literature": [
+        "이 변환에 대한 실제 보고 사례가 있는가",
+        "보고된 촉매·용매·염기가 예측 조건과 겹치는가",
+        "보고된 온도·시간 (모델은 예측하지 않는다)",
+        "보고된 수율 (Phase 4 에서 다룬다)"
+      ],
+      "literature_found": null,
+      "literature_conditions": null,
+      "literature_yield": null,
+      "doi": null,
+      "verification_status": "not_verified"
+    },
+    {
+      "reaction_id": "X007",
+      "selection_reason": "조건의 화학적 타당성이 불명확 (기질 작용기와 조건)",
+      "priority": 4,
+      "forward_reaction_smiles": "COCOc1ccc(NC(C)=O)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "reaction_type_candidate": "작용기 변환",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "predicted_top1_conditions": {
+        "catalyst1": null,
+        "solvent1": "CO",
+        "solvent2": null,
+        "reagent1": "Cl",
+        "reagent2": null
+      },
+      "plausibility_verdict": "requires_review",
+      "items_to_check_in_literature": [
+        "이 변환에 대한 실제 보고 사례가 있는가",
+        "보고된 촉매·용매·염기가 예측 조건과 겹치는가",
+        "보고된 온도·시간 (모델은 예측하지 않는다)",
+        "보고된 수율 (Phase 4 에서 다룬다)"
+      ],
+      "literature_found": null,
+      "literature_conditions": null,
+      "literature_yield": null,
+      "doi": null,
+      "verification_status": "not_verified"
+    },
+    {
+      "reaction_id": "X013",
+      "selection_reason": "조건의 화학적 타당성이 불명확 (기질 작용기와 조건)",
+      "priority": 4,
+      "forward_reaction_smiles": "C=CCOc1ccc(NC(C)=O)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "reaction_type_candidate": "작용기 변환",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "predicted_top1_conditions": {
+        "catalyst1": null,
+        "solvent1": "Cc1ccccc1",
+        "solvent2": null,
+        "reagent1": "CC(C)(C#N)N=NC(C)(C)C#N",
+        "reagent2": "CCCC[SnH](CCCC)CCCC"
+      },
+      "plausibility_verdict": "requires_review",
+      "items_to_check_in_literature": [
+        "이 변환에 대한 실제 보고 사례가 있는가",
+        "보고된 촉매·용매·염기가 예측 조건과 겹치는가",
+        "보고된 온도·시간 (모델은 예측하지 않는다)",
+        "보고된 수율 (Phase 4 에서 다룬다)"
+      ],
+      "literature_found": null,
+      "literature_conditions": null,
+      "literature_yield": null,
+      "doi": null,
+      "verification_status": "not_verified"
+    },
+    {
+      "reaction_id": "X014",
+      "selection_reason": "조건의 화학적 타당성이 불명확 (반응 유형과 조건의 관계)",
+      "priority": 4,
+      "forward_reaction_smiles": "CC(=O)Nc1ccc(N)cc1.NC(N)=O>>CC(=O)Nc1ccc(O)cc1",
+      "reaction_type_candidate": "C-O 결합 형성",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "predicted_top1_conditions": {
+        "catalyst1": null,
+        "solvent1": "CC(=O)O",
+        "solvent2": null,
+        "reagent1": null,
+        "reagent2": null
+      },
+      "plausibility_verdict": "requires_review",
+      "items_to_check_in_literature": [
+        "이 변환에 대한 실제 보고 사례가 있는가",
+        "보고된 촉매·용매·염기가 예측 조건과 겹치는가",
+        "보고된 온도·시간 (모델은 예측하지 않는다)",
+        "보고된 수율 (Phase 4 에서 다룬다)"
+      ],
+      "literature_found": null,
+      "literature_conditions": null,
+      "literature_yield": null,
+      "doi": null,
+      "verification_status": "not_verified"
+    },
+    {
+      "reaction_id": "X015",
+      "selection_reason": "조건의 화학적 타당성이 불명확 (반응 유형과 조건의 관계)",
+      "priority": 4,
+      "forward_reaction_smiles": "CC(=O)Nc1ccc(C=O)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "reaction_type_candidate": "C-O 결합 형성",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "predicted_top1_conditions": {
+        "catalyst1": null,
+        "solvent1": "O",
+        "solvent2": null,
+        "reagent1": "[BH4-].[Na+]",
+        "reagent2": null
+      },
+      "plausibility_verdict": "requires_review",
+      "items_to_check_in_literature": [
+        "이 변환에 대한 실제 보고 사례가 있는가",
+        "보고된 촉매·용매·염기가 예측 조건과 겹치는가",
+        "보고된 온도·시간 (모델은 예측하지 않는다)",
+        "보고된 수율 (Phase 4 에서 다룬다)"
+      ],
+      "literature_found": null,
+      "literature_conditions": null,
+      "literature_yield": null,
+      "doi": null,
+      "verification_status": "not_verified"
+    },
+    {
+      "reaction_id": "X016",
+      "selection_reason": "조건의 화학적 타당성이 불명확 (반응 유형과 조건의 관계)",
+      "priority": 4,
+      "forward_reaction_smiles": "CC(=O)n1ccnc1.Nc1ccc(O)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "reaction_type_candidate": "C-N 결합 형성",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "predicted_top1_conditions": {
+        "catalyst1": null,
+        "solvent1": "C1CCOC1",
+        "solvent2": null,
+        "reagent1": null,
+        "reagent2": null
+      },
+      "plausibility_verdict": "requires_review",
+      "items_to_check_in_literature": [
+        "이 변환에 대한 실제 보고 사례가 있는가",
+        "보고된 촉매·용매·염기가 예측 조건과 겹치는가",
+        "보고된 온도·시간 (모델은 예측하지 않는다)",
+        "보고된 수율 (Phase 4 에서 다룬다)"
+      ],
+      "literature_found": null,
+      "literature_conditions": null,
+      "literature_yield": null,
+      "doi": null,
+      "verification_status": "not_verified"
+    },
+    {
+      "reaction_id": "X018",
+      "selection_reason": "조건의 화학적 타당성이 불명확 (기질 작용기와 조건)",
+      "priority": 4,
+      "forward_reaction_smiles": "CC(=O)Nc1ccc(O)c(Br)c1>>CC(=O)Nc1ccc(O)cc1",
+      "reaction_type_candidate": "작용기 변환",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "predicted_top1_conditions": {
+        "catalyst1": "[Pd]",
+        "solvent1": "CCO",
+        "solvent2": null,
+        "reagent1": null,
+        "reagent2": null
+      },
+      "plausibility_verdict": "requires_review",
+      "items_to_check_in_literature": [
+        "이 변환에 대한 실제 보고 사례가 있는가",
+        "보고된 촉매·용매·염기가 예측 조건과 겹치는가",
+        "보고된 온도·시간 (모델은 예측하지 않는다)",
+        "보고된 수율 (Phase 4 에서 다룬다)"
+      ],
+      "literature_found": null,
+      "literature_conditions": null,
+      "literature_yield": null,
+      "doi": null,
+      "verification_status": "not_verified"
+    },
+    {
+      "reaction_id": "X019",
+      "selection_reason": "조건의 화학적 타당성이 불명확 (기질 작용기와 조건)",
+      "priority": 4,
+      "forward_reaction_smiles": "CC(=O)Nc1ccc(O)cc1Br>>CC(=O)Nc1ccc(O)cc1",
+      "reaction_type_candidate": "작용기 변환",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "predicted_top1_conditions": {
+        "catalyst1": "[Pd]",
+        "solvent1": "CCO",
+        "solvent2": null,
+        "reagent1": null,
+        "reagent2": null
+      },
+      "plausibility_verdict": "requires_review",
+      "items_to_check_in_literature": [
+        "이 변환에 대한 실제 보고 사례가 있는가",
+        "보고된 촉매·용매·염기가 예측 조건과 겹치는가",
+        "보고된 온도·시간 (모델은 예측하지 않는다)",
+        "보고된 수율 (Phase 4 에서 다룬다)"
+      ],
+      "literature_found": null,
+      "literature_conditions": null,
+      "literature_yield": null,
+      "doi": null,
+      "verification_status": "not_verified"
+    },
+    {
+      "reaction_id": "X020",
+      "selection_reason": "조건의 화학적 타당성이 불명확 (반응 유형과 조건의 관계)",
+      "priority": 4,
+      "forward_reaction_smiles": "CC(=O)OC(C)=O.Nc1ccc(O)cc1Br>>CC(=O)Nc1ccc(O)cc1Br",
+      "reaction_type_candidate": "C-N 결합 형성",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "predicted_top1_conditions": {
+        "catalyst1": null,
+        "solvent1": "O",
+        "solvent2": null,
+        "reagent1": null,
+        "reagent2": null
+      },
+      "plausibility_verdict": "requires_review",
+      "items_to_check_in_literature": [
+        "이 변환에 대한 실제 보고 사례가 있는가",
+        "보고된 촉매·용매·염기가 예측 조건과 겹치는가",
+        "보고된 온도·시간 (모델은 예측하지 않는다)",
+        "보고된 수율 (Phase 4 에서 다룬다)"
+      ],
+      "literature_found": null,
+      "literature_conditions": null,
+      "literature_yield": null,
+      "doi": null,
+      "verification_status": "not_verified"
+    },
+    {
+      "reaction_id": "X021",
+      "selection_reason": "조건의 화학적 타당성이 불명확 (반응 유형과 조건의 관계)",
+      "priority": 4,
+      "forward_reaction_smiles": "CC(=O)Cl.Nc1ccc(O)cc1Br>>CC(=O)Nc1ccc(O)cc1Br",
+      "reaction_type_candidate": "C-N 결합 형성",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "predicted_top1_conditions": {
+        "catalyst1": null,
+        "solvent1": "ClCCl",
+        "solvent2": null,
+        "reagent1": "c1ccncc1",
+        "reagent2": null
+      },
+      "plausibility_verdict": "requires_review",
+      "items_to_check_in_literature": [
+        "이 변환에 대한 실제 보고 사례가 있는가",
+        "보고된 촉매·용매·염기가 예측 조건과 겹치는가",
+        "보고된 온도·시간 (모델은 예측하지 않는다)",
+        "보고된 수율 (Phase 4 에서 다룬다)"
+      ],
+      "literature_found": null,
+      "literature_conditions": null,
+      "literature_yield": null,
+      "doi": null,
+      "verification_status": "not_verified"
+    },
+    {
+      "reaction_id": "X023",
+      "selection_reason": "조건의 화학적 타당성이 불명확 (기질 작용기와 조건)",
+      "priority": 4,
+      "forward_reaction_smiles": "COc1ccc(NC(C)=O)c(Br)c1>>CC(=O)Nc1ccc(O)cc1Br",
+      "reaction_type_candidate": "작용기 변환",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "predicted_top1_conditions": {
+        "catalyst1": null,
+        "solvent1": "ClCCl",
+        "solvent2": null,
+        "reagent1": "BrB(Br)Br",
+        "reagent2": null
+      },
+      "plausibility_verdict": "requires_review",
+      "items_to_check_in_literature": [
+        "이 변환에 대한 실제 보고 사례가 있는가",
+        "보고된 촉매·용매·염기가 예측 조건과 겹치는가",
+        "보고된 온도·시간 (모델은 예측하지 않는다)",
+        "보고된 수율 (Phase 4 에서 다룬다)"
+      ],
+      "literature_found": null,
+      "literature_conditions": null,
+      "literature_yield": null,
+      "doi": null,
+      "verification_status": "not_verified"
+    },
+    {
+      "reaction_id": "X027",
+      "selection_reason": "조건의 화학적 타당성이 불명확 (반응 유형과 조건의 관계)",
+      "priority": 4,
+      "forward_reaction_smiles": "CC(=O)OC(C)=O.Nc1ccc(OC(=O)c2ccccc2)cc1>>CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1",
+      "reaction_type_candidate": "C-N 결합 형성",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "predicted_top1_conditions": {
+        "catalyst1": null,
+        "solvent1": "c1ccncc1",
+        "solvent2": null,
+        "reagent1": null,
+        "reagent2": null
+      },
+      "plausibility_verdict": "requires_review",
+      "items_to_check_in_literature": [
+        "이 변환에 대한 실제 보고 사례가 있는가",
+        "보고된 촉매·용매·염기가 예측 조건과 겹치는가",
+        "보고된 온도·시간 (모델은 예측하지 않는다)",
+        "보고된 수율 (Phase 4 에서 다룬다)"
+      ],
+      "literature_found": null,
+      "literature_conditions": null,
+      "literature_yield": null,
+      "doi": null,
+      "verification_status": "not_verified"
+    },
+    {
+      "reaction_id": "X029",
+      "selection_reason": "조건의 화학적 타당성이 불명확 (반응 유형과 조건의 관계)",
+      "priority": 4,
+      "forward_reaction_smiles": "CC(=O)OC(C)=O.O=C(Oc1ccc([N+](=O)[O-])cc1)c1ccccc1>>CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1",
+      "reaction_type_candidate": "C-N 결합 형성",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "predicted_top1_conditions": {
+        "catalyst1": null,
+        "solvent1": "c1ccncc1",
+        "solvent2": null,
+        "reagent1": null,
+        "reagent2": null
+      },
+      "plausibility_verdict": "requires_review",
+      "items_to_check_in_literature": [
+        "이 변환에 대한 실제 보고 사례가 있는가",
+        "보고된 촉매·용매·염기가 예측 조건과 겹치는가",
+        "보고된 온도·시간 (모델은 예측하지 않는다)",
+        "보고된 수율 (Phase 4 에서 다룬다)"
+      ],
+      "literature_found": null,
+      "literature_conditions": null,
+      "literature_yield": null,
+      "doi": null,
+      "verification_status": "not_verified"
+    },
+    {
+      "reaction_id": "X030",
+      "selection_reason": "조건의 화학적 타당성이 불명확 (기질 작용기와 조건)",
+      "priority": 4,
+      "forward_reaction_smiles": "CC(=O)Nc1ccc(OC2CCCCO2)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "reaction_type_candidate": "작용기 변환",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "predicted_top1_conditions": {
+        "catalyst1": null,
+        "solvent1": "CCO",
+        "solvent2": null,
+        "reagent1": "Cc1ccc(S(=O)(=O)[O-])cc1.c1cc[nH+]cc1",
+        "reagent2": null
+      },
+      "plausibility_verdict": "requires_review",
+      "items_to_check_in_literature": [
+        "이 변환에 대한 실제 보고 사례가 있는가",
+        "보고된 촉매·용매·염기가 예측 조건과 겹치는가",
+        "보고된 온도·시간 (모델은 예측하지 않는다)",
+        "보고된 수율 (Phase 4 에서 다룬다)"
+      ],
+      "literature_found": null,
+      "literature_conditions": null,
+      "literature_yield": null,
+      "doi": null,
+      "verification_status": "not_verified"
+    },
+    {
+      "reaction_id": "X032",
+      "selection_reason": "조건의 화학적 타당성이 불명확 (반응 유형과 조건의 관계)",
+      "priority": 4,
+      "forward_reaction_smiles": "C1=COCCC1.O=[N+]([O-])c1ccc(O)cc1>>O=[N+]([O-])c1ccc(OC2CCCCO2)cc1",
+      "reaction_type_candidate": "C-O 결합 형성",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "predicted_top1_conditions": {
+        "catalyst1": null,
+        "solvent1": "ClCCl",
+        "solvent2": null,
+        "reagent1": "Cc1ccc(S(=O)(=O)[O-])cc1.c1cc[nH+]cc1",
+        "reagent2": null
+      },
+      "plausibility_verdict": "requires_review",
+      "items_to_check_in_literature": [
+        "이 변환에 대한 실제 보고 사례가 있는가",
+        "보고된 촉매·용매·염기가 예측 조건과 겹치는가",
+        "보고된 온도·시간 (모델은 예측하지 않는다)",
+        "보고된 수율 (Phase 4 에서 다룬다)"
+      ],
+      "literature_found": null,
+      "literature_conditions": null,
+      "literature_yield": null,
+      "doi": null,
+      "verification_status": "not_verified"
+    },
+    {
+      "reaction_id": "X036",
+      "selection_reason": "조건의 화학적 타당성이 불명확 (반응 유형과 조건의 관계)",
+      "priority": 4,
+      "forward_reaction_smiles": "O=C(Cl)c1ccccc1.Oc1ccc(Br)cc1>>O=C(Oc1ccc(Br)cc1)c1ccccc1",
+      "reaction_type_candidate": "C-O 결합 형성",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "predicted_top1_conditions": {
+        "catalyst1": null,
+        "solvent1": "ClCCl",
+        "solvent2": null,
+        "reagent1": "CCN(CC)CC",
+        "reagent2": null
+      },
+      "plausibility_verdict": "requires_review",
+      "items_to_check_in_literature": [
+        "이 변환에 대한 실제 보고 사례가 있는가",
+        "보고된 촉매·용매·염기가 예측 조건과 겹치는가",
+        "보고된 온도·시간 (모델은 예측하지 않는다)",
+        "보고된 수율 (Phase 4 에서 다룬다)"
+      ],
+      "literature_found": null,
+      "literature_conditions": null,
+      "literature_yield": null,
+      "doi": null,
+      "verification_status": "not_verified"
+    },
+    {
+      "reaction_id": "X037",
+      "selection_reason": "조건의 화학적 타당성이 불명확 (반응 유형과 조건의 관계)",
+      "priority": 4,
+      "forward_reaction_smiles": "CC(=O)OC(C)=O.Nc1ccc(OC2CCCCO2)cc1>>CC(=O)Nc1ccc(OC2CCCCO2)cc1",
+      "reaction_type_candidate": "C-N 결합 형성",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "predicted_top1_conditions": {
+        "catalyst1": null,
+        "solvent1": "c1ccncc1",
+        "solvent2": null,
+        "reagent1": null,
+        "reagent2": null
+      },
+      "plausibility_verdict": "requires_review",
+      "items_to_check_in_literature": [
+        "이 변환에 대한 실제 보고 사례가 있는가",
+        "보고된 촉매·용매·염기가 예측 조건과 겹치는가",
+        "보고된 온도·시간 (모델은 예측하지 않는다)",
+        "보고된 수율 (Phase 4 에서 다룬다)"
+      ],
+      "literature_found": null,
+      "literature_conditions": null,
+      "literature_yield": null,
+      "doi": null,
+      "verification_status": "not_verified"
+    },
+    {
+      "reaction_id": "X040",
+      "selection_reason": "조건의 화학적 타당성이 불명확 (반응 유형과 조건의 관계)",
+      "priority": 4,
+      "forward_reaction_smiles": "CC(=O)O.Nc1ccc(OC2CCCCO2)cc1>>CC(=O)Nc1ccc(OC2CCCCO2)cc1",
+      "reaction_type_candidate": "C-N 결합 형성",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "predicted_top1_conditions": {
+        "catalyst1": null,
+        "solvent1": "CC(=O)O",
+        "solvent2": null,
+        "reagent1": "CC(=O)OC(C)=O",
+        "reagent2": null
+      },
+      "plausibility_verdict": "requires_review",
+      "items_to_check_in_literature": [
+        "이 변환에 대한 실제 보고 사례가 있는가",
+        "보고된 촉매·용매·염기가 예측 조건과 겹치는가",
+        "보고된 온도·시간 (모델은 예측하지 않는다)",
+        "보고된 수율 (Phase 4 에서 다룬다)"
+      ],
+      "literature_found": null,
+      "literature_conditions": null,
+      "literature_yield": null,
+      "doi": null,
+      "verification_status": "not_verified"
+    },
+    {
+      "reaction_id": "X041",
+      "selection_reason": "조건의 화학적 타당성이 불명확 (기질 작용기와 조건)",
+      "priority": 4,
+      "forward_reaction_smiles": "CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1N>>CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1",
+      "reaction_type_candidate": "작용기 변환",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "predicted_top1_conditions": {
+        "catalyst1": null,
+        "solvent1": "c1ccncc1",
+        "solvent2": null,
+        "reagent1": "Cl",
+        "reagent2": null
+      },
+      "plausibility_verdict": "requires_review",
+      "items_to_check_in_literature": [
+        "이 변환에 대한 실제 보고 사례가 있는가",
+        "보고된 촉매·용매·염기가 예측 조건과 겹치는가",
+        "보고된 온도·시간 (모델은 예측하지 않는다)",
+        "보고된 수율 (Phase 4 에서 다룬다)"
+      ],
+      "literature_found": null,
+      "literature_conditions": null,
+      "literature_yield": null,
+      "doi": null,
+      "verification_status": "not_verified"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+annotated-types==0.8.0
+certifi @ file:///home/conda/feedstock_root/build_artifacts/certifi_1795250546817/work/certifi
+charset-normalizer @ file:///D:/bld/bld/rattler-build_charset-normalizer_1795433163/work
+contourpy @ file:///D:/bld/bld/rattler-build_contourpy_1769155974/work
+cycler @ file:///home/conda/feedstock_root/build_artifacts/bld/rattler-build_cycler_1764466758/work
+et_xmlfile==2.0.0
+fonttools @ file:///D:/bld/bld/rattler-build_fonttools_1796331808/work
+freetype-py @ file:///home/conda/feedstock_root/build_artifacts/freetype-py_1650983368720/work
+idna @ file:///home/conda/feedstock_root/build_artifacts/bld/rattler-build_idna_h5ded981_1796998177/work
+kiwisolver @ file:///D:/bld/bld/rattler-build_kiwisolver_1796311531/work
+lxml==6.2.1
+matplotlib==3.9.4
+munkres==1.1.4
+networkx==3.4.2
+numpy==2.2.6
+openpyxl==3.1.5
+packaging @ file:///home/conda/feedstock_root/build_artifacts/bld/rattler-build_packaging_hc364b38_1795582404/work
+pandas @ file:///D:/bld/bld/rattler-build_pandas_1796487916/work
+pillow @ file:///D:/bld/bld/rattler-build_pillow_1794884434/work
+pycairo==1.29.2
+pydantic==2.14.4
+pydantic_core==2.50.5
+pyparsing @ file:///home/conda/feedstock_root/build_artifacts/bld/rattler-build_pyparsing_1790063282/work
+PySide6==6.12.1
+python-dateutil @ file:///home/conda/feedstock_root/build_artifacts/bld/rattler-build_python-dateutil_h5ded981_1793535232/work
+python-docx @ file:///home/conda/feedstock_root/build_artifacts/python-docx_1750157474613/work
+PyYAML @ file:///D:/bld/bld/rattler-build_pyyaml_1795255204/work
+rdkit @ file:///D:/bld/rdkit-meta_1740757845303/work
+reportlab @ file:///home/conda/feedstock_root/build_artifacts/bld/rattler-build_reportlab_h5ded981_1797137330/work
+requests @ file:///home/conda/feedstock_root/build_artifacts/bld/rattler-build_requests_1778851103/work
+rlPyCairo @ file:///home/conda/feedstock_root/build_artifacts/rlpycairo_1756864152814/work
+scipy==1.14.1
+shiboken6==6.12.1
+SQLAlchemy @ file:///D:/bld/bld/rattler-build_sqlalchemy_1796476295/work
+-e git+https://github.com/schwallergroup/synthex.git@e4ff392ef0e9bdd58799922444901d6e76e5e6fd#egg=synthex
+tornado @ file:///D:/bld/bld/rattler-build_tornado_1796286623/work
+typing-inspection==0.4.5
+typing_extensions @ file:///home/conda/feedstock_root/build_artifacts/bld/rattler-build_typing_extensions_1783002732/work
+tzdata @ file:///home/conda/feedstock_root/build_artifacts/bld/rattler-build_python-tzdata_h5ded981_1793205938/work
+unicodedata2 @ file:///D:/bld/unicodedata2_1796323974156/work
+urllib3 @ file:///home/conda/feedstock_root/build_artifacts/bld/rattler-build_urllib3_h5ded981_1794575230/work

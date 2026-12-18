@@ -1,0 +1,287 @@
+{
+ "generated_at": "2026-12-15T15:37:44Z",
+ "principle": "기존 Phase 2~6 판정을 바꾸지 않는다. 양자화학 결과를 경로 순위 점수로 추가하지 않는다.",
+ "reactions": {
+  "X004": {
+   "AiZynthFinder 결과": {
+    "reaction_id": "X004",
+    "reaction_class": "C-S 결합 형성",
+    "reaction_smiles": "Brc1ccccc1N1CCNCC1.Cc1ccc(S)c(C)c1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+    "policy_probability": 0.0005000000237487257,
+    "policy_name": "uspto",
+    "template_library_occurrence": 204,
+    "occurrence_route_count": 1,
+    "occurrence_step_count": 1,
+    "named_reaction_top": "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)",
+    "note": "policy probability 는 템플릿 선택 확률이며 실제 합성 성공 확률이 아니다."
+   },
+   "SynthEx 전략": {
+    "strategy_index": 1,
+    "strategy_text": "Palladium- or copper-catalyzed C-S cross-coupling between 2,4-dimethylbenzenethiol and 1-(2-bromophenyl)piperazine.",
+    "model": "gemini-3.7-flash",
+    "mapping_basis": "SynthEx 전략 단계는 자연어 문장을 낸다. 문장에 명시된 화합물명을 사람이 구조로 옮기고 RDKit 정규 SMILES 로 Phase 2 반응 레지스트리(357개)와 대조했다. 이 매핑은 사람의 해석이며 모델 출력 자체가 아니다.",
+    "caveat": "전략 문장은 언어모델의 제안이다. 실험적 타당성이나 수율의 근거가 아니다."
+   },
+   "SynthEx 구조화된 경로": {
+    "status": "not_generated",
+    "note": "SynthEx 경로 생성 단계에서 이 전략의 구조화된 경로가 만들어지지 않았다. Phase 6 기록 참조."
+   },
+   "문헌 근거": {
+    "best_structural_match_level": "C",
+    "level_meaning": "동일한 약물 또는 동일 경로를 다루지만 생성물 또는 형성 결합이 달라 대상 반응과 직접 대응하지 않는다.",
+    "level_a_count": 0,
+    "level_b_count": 0,
+    "independent_families_level_a": 0,
+    "families_level_a": [],
+    "experimental_evidence_status": "미확보 (Level A 정확 일치 사례 없음. 아래 참고 자료만 존재)",
+    "experimental_literature_yield": null
+   },
+   "양자화학 계산 대상": [
+    {
+     "molecule_id": "M01",
+     "name": "1-(2-bromophenyl)piperazine",
+     "role": "reactant"
+    },
+    {
+     "molecule_id": "M02",
+     "name": "2,4-dimethylbenzenethiol",
+     "role": "reactant"
+    },
+    {
+     "molecule_id": "M03",
+     "name": "vortioxetine (free base)",
+     "role": "product"
+    }
+   ],
+   "주요 전자구조 특성": [
+    {
+     "molecule_id": "M01",
+     "name": "1-(2-bromophenyl)piperazine",
+     "role": "reactant",
+     "heat_of_formation_kcal_mol": 35.80574,
+     "homo_ev": -8.888,
+     "lumo_ev": -0.179,
+     "homo_lumo_gap_ev": 8.709,
+     "dipole_total_debye": 3.732
+    },
+    {
+     "molecule_id": "M02",
+     "name": "2,4-dimethylbenzenethiol",
+     "role": "reactant",
+     "heat_of_formation_kcal_mol": 4.38477,
+     "homo_ev": -8.514,
+     "lumo_ev": -0.254,
+     "homo_lumo_gap_ev": 8.26,
+     "dipole_total_debye": 2.501
+    },
+    {
+     "molecule_id": "M03",
+     "name": "vortioxetine (free base)",
+     "role": "product",
+     "heat_of_formation_kcal_mol": 39.289,
+     "homo_ev": -8.252,
+     "lumo_ev": -0.273,
+     "homo_lumo_gap_ev": 7.979,
+     "dipole_total_debye": 2.414
+    }
+   ],
+   "반응 자리 요약": [
+    "C-S"
+   ],
+   "해석 한계": "양자화학 결과는 기존 경로 순위에 점수로 더해지지 않는다. Phase 2 MCDA 가중치, Phase 4 수율 모델 적용 가능성 판정, Phase 5 문헌 근거 등급은 그대로 유지된다."
+  },
+  "X009": {
+   "AiZynthFinder 결과": {
+    "reaction_id": "X009",
+    "reaction_class": "C-N 결합 형성",
+    "reaction_smiles": "C1CNCCN1.Cc1ccc(Sc2ccccc2Br)c(C)c1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+    "policy_probability": 0.09319999814033508,
+    "policy_name": "uspto",
+    "template_library_occurrence": 3171,
+    "occurrence_route_count": 16,
+    "occurrence_step_count": 16,
+    "named_reaction_top": "Buchwald-Hartwig amination (Pd 촉매 C-N 교차결합)",
+    "note": "policy probability 는 템플릿 선택 확률이며 실제 합성 성공 확률이 아니다."
+   },
+   "SynthEx 전략": {
+    "strategy_index": 2,
+    "strategy_text": "Palladium-catalyzed Buchwald-Hartwig amination between piperazine and (2-bromophenyl)(2,4-dimethylphenyl)sulfane.",
+    "model": "gemini-3.7-flash",
+    "mapping_basis": "SynthEx 전략 단계는 자연어 문장을 낸다. 문장에 명시된 화합물명을 사람이 구조로 옮기고 RDKit 정규 SMILES 로 Phase 2 반응 레지스트리(357개)와 대조했다. 이 매핑은 사람의 해석이며 모델 출력 자체가 아니다.",
+    "caveat": "전략 문장은 언어모델의 제안이다. 실험적 타당성이나 수율의 근거가 아니다."
+   },
+   "SynthEx 구조화된 경로": {
+    "status": "not_generated",
+    "note": "SynthEx 경로 생성 단계에서 이 전략의 구조화된 경로가 만들어지지 않았다. Phase 6 기록 참조."
+   },
+   "문헌 근거": {
+    "status": "not_targeted",
+    "note": "Phase 5 문헌 검증 대상 반응에 포함되지 않았다. 문헌 근거가 없다는 뜻이 아니라 검증을 수행하지 않았다는 뜻이다."
+   },
+   "양자화학 계산 대상": [
+    {
+     "molecule_id": "M03",
+     "name": "vortioxetine (free base)",
+     "role": "product"
+    },
+    {
+     "molecule_id": "M04",
+     "name": "piperazine",
+     "role": "reactant"
+    },
+    {
+     "molecule_id": "M05",
+     "name": "(2-bromophenyl)(2,4-dimethylphenyl)sulfane",
+     "role": "reactant"
+    }
+   ],
+   "주요 전자구조 특성": [
+    {
+     "molecule_id": "M03",
+     "name": "vortioxetine (free base)",
+     "role": "product",
+     "heat_of_formation_kcal_mol": 39.289,
+     "homo_ev": -8.252,
+     "lumo_ev": -0.273,
+     "homo_lumo_gap_ev": 7.979,
+     "dipole_total_debye": 2.414
+    },
+    {
+     "molecule_id": "M04",
+     "name": "piperazine",
+     "role": "reactant",
+     "heat_of_formation_kcal_mol": 4.72978,
+     "homo_ev": -8.846,
+     "lumo_ev": 2.721,
+     "homo_lumo_gap_ev": 11.567,
+     "dipole_total_debye": 0.438
+    },
+    {
+     "molecule_id": "M05",
+     "name": "(2-bromophenyl)(2,4-dimethylphenyl)sulfane",
+     "role": "reactant",
+     "heat_of_formation_kcal_mol": 33.29148,
+     "homo_ev": -8.388,
+     "lumo_ev": -0.408,
+     "homo_lumo_gap_ev": 7.98,
+     "dipole_total_debye": 3.879
+    }
+   ],
+   "반응 자리 요약": [
+    "C-N"
+   ],
+   "해석 한계": "양자화학 결과는 기존 경로 순위에 점수로 더해지지 않는다. Phase 2 MCDA 가중치, Phase 4 수율 모델 적용 가능성 판정, Phase 5 문헌 근거 등급은 그대로 유지된다."
+  },
+  "X019": {
+   "AiZynthFinder 결과": {
+    "reaction_id": "X019",
+    "reaction_class": "고리 형성 (C-N 2개)",
+    "reaction_smiles": "Cc1ccc(Sc2ccccc2N)c(C)c1.ClCCNCCCl>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+    "policy_probability": 0.08619999885559082,
+    "policy_name": "uspto",
+    "template_library_occurrence": 215,
+    "occurrence_route_count": 16,
+    "occurrence_step_count": 16,
+    "named_reaction_top": "이중 N-알킬화에 의한 피페라진 고리 형성",
+    "note": "policy probability 는 템플릿 선택 확률이며 실제 합성 성공 확률이 아니다."
+   },
+   "SynthEx 전략": {
+    "strategy_index": 3,
+    "strategy_text": "Piperazine ring construction via double nucleophilic displacement of bis(2-chloroethyl)amine hydrochloride with 2-((2,4-dimethylphenyl)thio)aniline.",
+    "model": "gemini-3.7-flash",
+    "mapping_basis": "SynthEx 전략 단계는 자연어 문장을 낸다. 문장에 명시된 화합물명을 사람이 구조로 옮기고 RDKit 정규 SMILES 로 Phase 2 반응 레지스트리(357개)와 대조했다. 이 매핑은 사람의 해석이며 모델 출력 자체가 아니다.",
+    "caveat": "전략 문장은 언어모델의 제안이다. 실험적 타당성이나 수율의 근거가 아니다."
+   },
+   "SynthEx 구조화된 경로": {
+    "status": "not_generated",
+    "note": "SynthEx 경로 생성 단계에서 이 전략의 구조화된 경로가 만들어지지 않았다. Phase 6 기록 참조."
+   },
+   "문헌 근거": {
+    "best_structural_match_level": "A",
+    "level_meaning": "생성물이 동일하고, 반응물 집합이 동일하며, 형성 결합이 동일하다.",
+    "level_a_count": 2,
+    "level_b_count": 3,
+    "independent_families_level_a": 2,
+    "families_level_a": [
+     "FAM-PIRAMAL-2017 (US15/896,193; US20180230116A1)",
+     "FAM-ZENTIVA-2014 (PCT/CZ2015/000071; WO2016004908A1; US20170204074A1)"
+    ],
+    "experimental_evidence_status": "확보 (Level A 정확 일치 + 원문 확인)",
+    "experimental_literature_yield": [
+     {
+      "example_id": "L07-CB",
+      "value_percent": 50.0,
+      "yield_definition": "isolated",
+      "isolated_form": "4-chlorobenzoate salt",
+      "yield_basis": "4-클로로벤조산염 기준",
+      "patent": "US9920021B2",
+      "locator": "보티옥세틴 4-클로로벤조에이트 제조 절차 (명세서 본문)"
+     }
+    ]
+   },
+   "양자화학 계산 대상": [
+    {
+     "molecule_id": "M03",
+     "name": "vortioxetine (free base)",
+     "role": "product"
+    },
+    {
+     "molecule_id": "M06",
+     "name": "2-((2,4-dimethylphenyl)thio)aniline",
+     "role": "reactant"
+    },
+    {
+     "molecule_id": "M07",
+     "name": "bis(2-chloroethyl)amine",
+     "role": "reactant"
+    }
+   ],
+   "주요 전자구조 특성": [
+    {
+     "molecule_id": "M03",
+     "name": "vortioxetine (free base)",
+     "role": "product",
+     "heat_of_formation_kcal_mol": 39.289,
+     "homo_ev": -8.252,
+     "lumo_ev": -0.273,
+     "homo_lumo_gap_ev": 7.979,
+     "dipole_total_debye": 2.414
+    },
+    {
+     "molecule_id": "M06",
+     "name": "2-((2,4-dimethylphenyl)thio)aniline",
+     "role": "reactant",
+     "heat_of_formation_kcal_mol": 27.47502,
+     "homo_ev": -8.104,
+     "lumo_ev": -0.146,
+     "homo_lumo_gap_ev": 7.958,
+     "dipole_total_debye": 2.576
+    },
+    {
+     "molecule_id": "M07",
+     "name": "bis(2-chloroethyl)amine",
+     "role": "reactant",
+     "heat_of_formation_kcal_mol": -31.33852,
+     "homo_ev": -9.593,
+     "lumo_ev": 0.725,
+     "homo_lumo_gap_ev": 10.318,
+     "dipole_total_debye": 3.929
+    }
+   ],
+   "반응 자리 요약": [
+    "C-N",
+    "C-N"
+   ],
+   "해석 한계": "양자화학 결과는 기존 경로 순위에 점수로 더해지지 않는다. Phase 2 MCDA 가중치, Phase 4 수율 모델 적용 가능성 판정, Phase 5 문헌 근거 등급은 그대로 유지된다."
+  }
+ },
+ "interpretation_limits": [
+  "HOMO/LUMO 에너지는 정성적인 전자 주개·받개 지표다. 실제 이온화 에너지, 전자 친화도, 광학 여기 에너지와 같지 않다.",
+  "HOMO-LUMO gap 은 활성화 에너지가 아니다. gap 이 작다고 반응이 빠르거나 수율이 높다는 뜻이 아니다.",
+  "단일 분자의 전자구조 계산은 촉매 반응 메커니즘을 증명하지 않는다. 전이상태와 활성화 장벽은 계산하지 않았다.",
+  "PM7 은 반경험적 방법이다. DFT 나 ab initio 수준의 정확도를 주장하지 않는다.",
+  "진동수 계산을 하지 않았으므로 최적화 구조가 local minimum 임이 완전히 검증된 것은 아니며, 전역 최저 에너지 구조라고 단정할 수 없다.",
+  "모든 계산은 기체상이다. 실제 반응 용매 효과는 반영되어 있지 않다.",
+  "부분 전하는 MOPAC 출력의 net atomic charge 정의를 따른다. 형식 전하와 다르고, 전하 정의에 따라 값이 달라진다."
+ ]
+}

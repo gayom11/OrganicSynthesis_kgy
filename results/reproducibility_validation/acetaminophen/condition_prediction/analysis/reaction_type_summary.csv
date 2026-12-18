@@ -1,0 +1,4 @@
+﻿reaction_type,reaction_count,with_conditions,predicted,reused,other_status,coverage_numerator,coverage_denominator,coverage_rate,top1_catalyst_most_common,top1_catalyst_count,top1_solvent_most_common,top1_solvent_count,top1_reagent_most_common,top1_reagent_count,distinct_condition_combinations,total_condition_candidates,model_score_min,model_score_median,model_score_max,small_sample
+작용기 변환,28,28,27,1,0,28,28,1.0,(없음),17,CO,7,(없음),10,180,420,-12.9283,-4.8179,-0.6265,False
+C-N 결합 형성,26,26,25,1,0,26,26,1.0,(없음),17,ClCCl,6,(없음),12,155,390,-10.9185,-4.7112,-0.2393,False
+C-O 결합 형성,17,17,17,0,0,17,17,1.0,(없음),13,ClCCl,6,(없음),6,150,255,-10.9434,-4.5324,-0.3522,False

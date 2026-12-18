@@ -1,0 +1,69 @@
+{
+  "figure_count": 7,
+  "note": "유효한 수율을 얻지 못한 근거를 보이는 그림들이다.",
+  "figures": [
+    {
+      "file": "p4_fig01_r2_by_eval_set.png",
+      "title": "평가집합별 R² 과 학습 중복 여부",
+      "data_sources": [
+        "analysis/heldout_metrics.json"
+      ],
+      "report_priority": "high",
+      "note": "BH 의 높은 R² 는 학습 중복 때문이다. 독립 평가는 0.31~0.36 이다."
+    },
+    {
+      "file": "p4_fig02_model_vs_baseline_mae.png",
+      "title": "모델 오차와 상수 기준선 오차",
+      "data_sources": [
+        "analysis/baseline_comparison.csv"
+      ],
+      "report_priority": "high",
+      "note": "피페라진 고리 형성에서는 상수 기준선이 모델보다 낫다."
+    },
+    {
+      "file": "p4_fig03_prediction_spread.png",
+      "title": "예측값 분산 비교",
+      "data_sources": [
+        "analysis/heldout_metrics.json"
+      ],
+      "report_priority": "high",
+      "note": "대상 반응의 예측 분산이 평가집합보다 뚜렷이 좁다."
+    },
+    {
+      "file": "p4_fig04_negative_controls.png",
+      "title": "음성 대조군 비교",
+      "data_sources": [
+        "raw_model_outputs/reactiont5_controls.json"
+      ],
+      "report_priority": "high",
+      "note": "출력이 화학적 성립 여부를 반영하지 않는다는 근거다."
+    },
+    {
+      "file": "p4_fig05_pred_vs_true.png",
+      "title": "예측 대 실제 수율 산점도",
+      "data_sources": [
+        "raw_model_outputs/"
+      ],
+      "report_priority": "high",
+      "note": "왼쪽이 독립 평가, 오른쪽이 학습 중복이 확인된 평가다."
+    },
+    {
+      "file": "p4_fig06_distribution.png",
+      "title": "실제 수율 분포와 대상 예측 분포",
+      "data_sources": [
+        "raw_model_outputs/"
+      ],
+      "report_priority": "medium",
+      "note": "실제 분포는 넓고 양 끝이 두텁지만 예측은 중앙에 몰린다."
+    },
+    {
+      "file": "p4_fig07_selected_routes.png",
+      "title": "선정 경로 단계별 모델 출력과 판정",
+      "data_sources": [
+        "analysis/selected_route_yield_results.json"
+      ],
+      "report_priority": "high",
+      "note": "오차 막대는 해당 반응 유형의 독립 평가 MAE 다."
+    }
+  ]
+}

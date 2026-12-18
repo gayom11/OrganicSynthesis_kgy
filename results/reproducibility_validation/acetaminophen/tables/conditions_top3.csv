@@ -1,0 +1,9 @@
+﻿forward_step,model,rank,components,temperature_C,score,review_flags
+1,ASKCOS,,실행하지 않음,,,URLError: <urlopen error [WinError 10061] 대상 컴퓨터에서 연결을 거부했으므로 연결하지 못했습니다>
+1,Parrot,1,solvent1: oxidane,,-1.5788,
+1,Parrot,2,solvent1: dichloromethane,,-2.779,
+1,Parrot,3,solvent1: oxolane,,-2.8192,
+2,ASKCOS,,실행하지 않음,,,URLError: <urlopen error [WinError 10061] 대상 컴퓨터에서 연결을 거부했으므로 연결하지 못했습니다>
+2,Parrot,1,"catalyst1: palladium, solvent1: ethanol",,-1.8103,
+2,Parrot,2,"catalyst1: palladium, solvent1: methanol",,-2.0803,
+2,Parrot,3,"catalyst1: palladium, solvent1: ethanol, reagent1: molecular hydrogen",,-2.9824,

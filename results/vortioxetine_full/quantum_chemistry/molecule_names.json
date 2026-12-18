@@ -1,0 +1,15 @@
+{
+ "Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1": "vortioxetine (free base)",
+ "Brc1ccccc1N1CCNCC1": "1-(2-bromophenyl)piperazine",
+ "Cc1ccc(S)c(C)c1": "2,4-dimethylbenzenethiol",
+ "C1CNCCN1": "piperazine",
+ "Cc1ccc(Sc2ccccc2Br)c(C)c1": "(2-bromophenyl)(2,4-dimethylphenyl)sulfane",
+ "Cc1ccc(Sc2ccccc2N)c(C)c1": "2-((2,4-dimethylphenyl)thio)aniline",
+ "ClCCNCCCl": "bis(2-chloroethyl)amine",
+ "Nc1ccccc1I": "2-iodoaniline",
+ "Cc1ccc(N)c(C)c1": "2,4-dimethylaniline",
+ "Nc1ccccc1S": "2-aminobenzenethiol",
+ "Sc1ccccc1N1CCNCC1": "2-(piperazin-1-yl)benzenethiol",
+ "Br": "hydrogen bromide",
+ "Cl": "hydrogen chloride"
+}

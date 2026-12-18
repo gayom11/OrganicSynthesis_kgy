@@ -1,0 +1,1515 @@
+{
+ "generated_at": "2026-12-17T10:56:28Z",
+ "phase": "Phase 2 — 경로 분류·중복 제거·다기준 평가·대표 경로 선정",
+ "target_molecule": {
+  "canonical_smiles": "CC(=O)Nc1ccc(O)cc1",
+  "inchikey": "RZVAJINKPMORJF-UHFFFAOYSA-N",
+  "molecular_formula": "C8H9NO2",
+  "molecular_weight": 151.165,
+  "source_file": "route_analysis/unique_routes.json"
+ },
+ "route_counts": {
+  "mcts_routes_explored": 221,
+  "mcts_solved_routes": 50,
+  "routes_exported_by_model": 50,
+  "input_route_count": 50,
+  "exact_duplicate_count": 0,
+  "unique_route_count": 50,
+  "excluded_route_count": 0,
+  "evaluated_route_count": 50,
+  "count_identity_expression": "50 (원본) = 50 (고유) + 0 (완전 중복) + 0 (검증 사유 제외)",
+  "count_identity_holds": true
+ },
+ "strategy_cluster_count": 16,
+ "strategy_clusters": [
+  {
+   "cluster_id": "C01",
+   "strategy_name": "단일 단계: C-N 결합 형성",
+   "generic_strategy_name": "단일 단계: C-N 결합 형성",
+   "strategy_name_source": "generic_algorithm",
+   "description": "한 단계로 목표를 만든다",
+   "route_count": 8,
+   "route_ids": [
+    "R001",
+    "R002",
+    "R004",
+    "R008",
+    "R009",
+    "R011",
+    "R012",
+    "R016"
+   ],
+   "forward_class_sequence": [
+    "C-N 결합 형성"
+   ],
+   "common_core_reactions": [],
+   "common_intermediates": [],
+   "ring_systems_constructed_in_route": [],
+   "ring_systems_present_in_starting_materials": [
+    "c1ccccc1"
+   ],
+   "representative_starting_materials": [
+    {
+     "canonical_smiles": "Nc1ccc(O)cc1",
+     "route_count": 4
+    },
+    {
+     "canonical_smiles": "O=[N+]([O-])c1ccc(O)cc1",
+     "route_count": 3
+    },
+    {
+     "canonical_smiles": "CC(=O)OC(C)=O",
+     "route_count": 2
+    },
+    {
+     "canonical_smiles": "CC(=O)Cl",
+     "route_count": 2
+    },
+    {
+     "canonical_smiles": "CC(=O)O",
+     "route_count": 2
+    },
+    {
+     "canonical_smiles": "CC(N)=O",
+     "route_count": 1
+    }
+   ],
+   "route_length_distribution": {
+    "1단계": 8
+   },
+   "starting_material_count_distribution": {
+    "2종": 8
+   },
+   "potential_advantages": [],
+   "identified_limits": [],
+   "evidence": "정방향 반응 유형 순서와 경로에서 형성되는 고리 계로 묶었다",
+   "uncertainty": "반응 유형은 원자 매핑 기반 결합 변화에서 얻었다. 전략의 장점과 한계는 구조적 근거에 따른 검토 의견이며 실험 결과가 아니다."
+  },
+  {
+   "cluster_id": "C02",
+   "strategy_name": "단일 단계: 작용기 변환",
+   "generic_strategy_name": "단일 단계: 작용기 변환",
+   "strategy_name_source": "generic_algorithm",
+   "description": "한 단계로 목표를 만든다",
+   "route_count": 8,
+   "route_ids": [
+    "R003",
+    "R005",
+    "R006",
+    "R007",
+    "R010",
+    "R013",
+    "R017",
+    "R018"
+   ],
+   "forward_class_sequence": [
+    "작용기 변환"
+   ],
+   "common_core_reactions": [],
+   "common_intermediates": [],
+   "ring_systems_constructed_in_route": [],
+   "ring_systems_present_in_starting_materials": [
+    "c1ccccc1"
+   ],
+   "representative_starting_materials": [
+    {
+     "canonical_smiles": "COc1ccc(NC(C)=O)cc1",
+     "route_count": 1
+    },
+    {
+     "canonical_smiles": "CC(=O)Nc1ccc(OC(C)=O)cc1",
+     "route_count": 1
+    },
+    {
+     "canonical_smiles": "CC(=O)Nc1ccc(OCc2ccccc2)cc1",
+     "route_count": 1
+    },
+    {
+     "canonical_smiles": "COCOc1ccc(NC(C)=O)cc1",
+     "route_count": 1
+    },
+    {
+     "canonical_smiles": "CC(=O)Nc1ccc(OC(C)(C)C)cc1",
+     "route_count": 1
+    },
+    {
+     "canonical_smiles": "C=CCOc1ccc(NC(C)=O)cc1",
+     "route_count": 1
+    }
+   ],
+   "route_length_distribution": {
+    "1단계": 8
+   },
+   "starting_material_count_distribution": {
+    "1종": 8
+   },
+   "potential_advantages": [],
+   "identified_limits": [],
+   "evidence": "정방향 반응 유형 순서와 경로에서 형성되는 고리 계로 묶었다",
+   "uncertainty": "반응 유형은 원자 매핑 기반 결합 변화에서 얻었다. 전략의 장점과 한계는 구조적 근거에 따른 검토 의견이며 실험 결과가 아니다."
+  },
+  {
+   "cluster_id": "C03",
+   "strategy_name": "정방향 순서: C-N 결합 형성 → 작용기 변환",
+   "generic_strategy_name": "정방향 순서: C-N 결합 형성 → 작용기 변환",
+   "strategy_name_source": "generic_algorithm",
+   "description": "정방향 반응 유형 순서로 구분한 전략군",
+   "route_count": 6,
+   "route_ids": [
+    "R019",
+    "R020",
+    "R021",
+    "R024",
+    "R025",
+    "R026"
+   ],
+   "forward_class_sequence": [
+    "C-N 결합 형성",
+    "작용기 변환"
+   ],
+   "common_core_reactions": [],
+   "common_intermediates": [],
+   "ring_systems_constructed_in_route": [],
+   "ring_systems_present_in_starting_materials": [
+    "c1ccccc1"
+   ],
+   "representative_starting_materials": [
+    {
+     "canonical_smiles": "CC(=O)OC(C)=O",
+     "route_count": 4
+    },
+    {
+     "canonical_smiles": "Nc1ccc(O)cc1Br",
+     "route_count": 2
+    },
+    {
+     "canonical_smiles": "CC(=O)Cl",
+     "route_count": 2
+    },
+    {
+     "canonical_smiles": "Nc1ccc(OC(=O)c2ccccc2)cc1",
+     "route_count": 2
+    },
+    {
+     "canonical_smiles": "O=[N+]([O-])c1ccc(O)cc1Br",
+     "route_count": 1
+    },
+    {
+     "canonical_smiles": "O=C(Oc1ccc([N+](=O)[O-])cc1)c1ccccc1",
+     "route_count": 1
+    }
+   ],
+   "route_length_distribution": {
+    "2단계": 6
+   },
+   "starting_material_count_distribution": {
+    "2종": 6
+   },
+   "potential_advantages": [],
+   "identified_limits": [],
+   "evidence": "정방향 반응 유형 순서와 경로에서 형성되는 고리 계로 묶었다",
+   "uncertainty": "반응 유형은 원자 매핑 기반 결합 변화에서 얻었다. 전략의 장점과 한계는 구조적 근거에 따른 검토 의견이며 실험 결과가 아니다."
+  },
+  {
+   "cluster_id": "C04",
+   "strategy_name": "정방향 순서: C-O 결합 형성 → C-N 결합 형성 → 작용기 변환",
+   "generic_strategy_name": "정방향 순서: C-O 결합 형성 → C-N 결합 형성 → 작용기 변환",
+   "strategy_name_source": "generic_algorithm",
+   "description": "정방향 반응 유형 순서로 구분한 전략군",
+   "route_count": 4,
+   "route_ids": [
+    "R027",
+    "R028",
+    "R029",
+    "R030"
+   ],
+   "forward_class_sequence": [
+    "C-O 결합 형성",
+    "C-N 결합 형성",
+    "작용기 변환"
+   ],
+   "common_core_reactions": [],
+   "common_intermediates": [],
+   "ring_systems_constructed_in_route": [],
+   "ring_systems_present_in_starting_materials": [
+    "c1ccccc1"
+   ],
+   "representative_starting_materials": [
+    {
+     "canonical_smiles": "C1=COCCC1",
+     "route_count": 3
+    },
+    {
+     "canonical_smiles": "O=[N+]([O-])c1ccc(O)cc1",
+     "route_count": 3
+    },
+    {
+     "canonical_smiles": "CC(=O)OC(C)=O",
+     "route_count": 1
+    },
+    {
+     "canonical_smiles": "CC(=O)O",
+     "route_count": 1
+    },
+    {
+     "canonical_smiles": "CC(=O)Cl",
+     "route_count": 1
+    },
+    {
+     "canonical_smiles": "CC(N)=O",
+     "route_count": 1
+    }
+   ],
+   "route_length_distribution": {
+    "3단계": 4
+   },
+   "starting_material_count_distribution": {
+    "3종": 4
+   },
+   "potential_advantages": [],
+   "identified_limits": [],
+   "evidence": "정방향 반응 유형 순서와 경로에서 형성되는 고리 계로 묶었다",
+   "uncertainty": "반응 유형은 원자 매핑 기반 결합 변화에서 얻었다. 전략의 장점과 한계는 구조적 근거에 따른 검토 의견이며 실험 결과가 아니다."
+  },
+  {
+   "cluster_id": "C05",
+   "strategy_name": "정방향 순서: C-O 결합 형성 → C-N 결합 형성",
+   "generic_strategy_name": "정방향 순서: C-O 결합 형성 → C-N 결합 형성",
+   "strategy_name_source": "generic_algorithm",
+   "description": "정방향 반응 유형 순서로 구분한 전략군",
+   "route_count": 4,
+   "route_ids": [
+    "R045",
+    "R046",
+    "R047",
+    "R048"
+   ],
+   "forward_class_sequence": [
+    "C-O 결합 형성",
+    "C-N 결합 형성"
+   ],
+   "common_core_reactions": [
+    "X063"
+   ],
+   "common_intermediates": [
+    "CC(=O)OCc1c2ccccc2c(COC(C)=O)c2ccccc12"
+   ],
+   "ring_systems_constructed_in_route": [],
+   "ring_systems_present_in_starting_materials": [
+    "c1ccccc1"
+   ],
+   "representative_starting_materials": [
+    {
+     "canonical_smiles": "Nc1ccc(O)cc1",
+     "route_count": 4
+    },
+    {
+     "canonical_smiles": "CC(=O)OCc1c2ccccc2c(CO)c2ccccc12",
+     "route_count": 2
+    },
+    {
+     "canonical_smiles": "CC(=O)O",
+     "route_count": 2
+    },
+    {
+     "canonical_smiles": "CC(=O)OC(C)=O",
+     "route_count": 1
+    },
+    {
+     "canonical_smiles": "CC(=O)OCc1c2ccccc2c(CCl)c2ccccc12",
+     "route_count": 1
+    },
+    {
+     "canonical_smiles": "CC(=O)OCc1c2ccccc2c(CBr)c2ccccc12",
+     "route_count": 1
+    }
+   ],
+   "route_length_distribution": {
+    "2단계": 4
+   },
+   "starting_material_count_distribution": {
+    "3종": 4
+   },
+   "potential_advantages": [],
+   "identified_limits": [],
+   "evidence": "정방향 반응 유형 순서와 경로에서 형성되는 고리 계로 묶었다",
+   "uncertainty": "반응 유형은 원자 매핑 기반 결합 변화에서 얻었다. 전략의 장점과 한계는 구조적 근거에 따른 검토 의견이며 실험 결과가 아니다."
+  },
+  {
+   "cluster_id": "C06",
+   "strategy_name": "정방향 순서: C-O 결합 형성 → 작용기 변환 → C-N 결합 형성 → 작용기 변환",
+   "generic_strategy_name": "정방향 순서: C-O 결합 형성 → 작용기 변환 → C-N 결합 형성 → 작용기 변환",
+   "strategy_name_source": "generic_algorithm",
+   "description": "정방향 반응 유형 순서로 구분한 전략군",
+   "route_count": 3,
+   "route_ids": [
+    "R031",
+    "R032",
+    "R033"
+   ],
+   "forward_class_sequence": [
+    "C-O 결합 형성",
+    "작용기 변환",
+    "C-N 결합 형성",
+    "작용기 변환"
+   ],
+   "common_core_reactions": [
+    "X030",
+    "X032",
+    "X038"
+   ],
+   "common_intermediates": [
+    "CC(=O)Nc1ccc(OC2CCCCO2)cc1",
+    "Nc1ccc(OC2CCCCO2)cc1",
+    "O=[N+]([O-])c1ccc(OC2CCCCO2)cc1"
+   ],
+   "ring_systems_constructed_in_route": [],
+   "ring_systems_present_in_starting_materials": [
+    "c1ccccc1"
+   ],
+   "representative_starting_materials": [
+    {
+     "canonical_smiles": "C1=COCCC1",
+     "route_count": 3
+    },
+    {
+     "canonical_smiles": "O=[N+]([O-])c1ccc(O)cc1",
+     "route_count": 3
+    },
+    {
+     "canonical_smiles": "CC(=O)OC(C)=O",
+     "route_count": 1
+    },
+    {
+     "canonical_smiles": "CC(=O)Cl",
+     "route_count": 1
+    },
+    {
+     "canonical_smiles": "CC(=O)O",
+     "route_count": 1
+    }
+   ],
+   "route_length_distribution": {
+    "4단계": 3
+   },
+   "starting_material_count_distribution": {
+    "3종": 3
+   },
+   "potential_advantages": [],
+   "identified_limits": [],
+   "evidence": "정방향 반응 유형 순서와 경로에서 형성되는 고리 계로 묶었다",
+   "uncertainty": "반응 유형은 원자 매핑 기반 결합 변화에서 얻었다. 전략의 장점과 한계는 구조적 근거에 따른 검토 의견이며 실험 결과가 아니다."
+  },
+  {
+   "cluster_id": "C07",
+   "strategy_name": "정방향 순서: C-O 결합 형성 → C-N 결합 형성 → 작용기 변환 → 작용기 변환 → 작용기 변환",
+   "generic_strategy_name": "정방향 순서: C-O 결합 형성 → C-N 결합 형성 → 작용기 변환 → 작용기 변환 → 작용기 변환",
+   "strategy_name_source": "generic_algorithm",
+   "description": "정방향 반응 유형 순서로 구분한 전략군",
+   "route_count": 3,
+   "route_ids": [
+    "R037",
+    "R038",
+    "R039"
+   ],
+   "forward_class_sequence": [
+    "C-O 결합 형성",
+    "C-N 결합 형성",
+    "작용기 변환",
+    "작용기 변환",
+    "작용기 변환"
+   ],
+   "common_core_reactions": [
+    "X026"
+   ],
+   "common_intermediates": [
+    "CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1"
+   ],
+   "ring_systems_constructed_in_route": [],
+   "ring_systems_present_in_starting_materials": [
+    "c1ccccc1"
+   ],
+   "representative_starting_materials": [
+    {
+     "canonical_smiles": "Nc1ccc(O)cc1",
+     "route_count": 3
+    },
+    {
+     "canonical_smiles": "CC(=O)OC(C)=O",
+     "route_count": 2
+    },
+    {
+     "canonical_smiles": "O=C(O)c1ccc([N+](=O)[O-])cc1",
+     "route_count": 1
+    },
+    {
+     "canonical_smiles": "CC(=O)Cl",
+     "route_count": 1
+    },
+    {
+     "canonical_smiles": "O=C(O)c1ccccc1[N+](=O)[O-]",
+     "route_count": 1
+    },
+    {
+     "canonical_smiles": "O=C(O)c1cccc([N+](=O)[O-])c1",
+     "route_count": 1
+    }
+   ],
+   "route_length_distribution": {
+    "5단계": 3
+   },
+   "starting_material_count_distribution": {
+    "3종": 3
+   },
+   "potential_advantages": [],
+   "identified_limits": [],
+   "evidence": "정방향 반응 유형 순서와 경로에서 형성되는 고리 계로 묶었다",
+   "uncertainty": "반응 유형은 원자 매핑 기반 결합 변화에서 얻었다. 전략의 장점과 한계는 구조적 근거에 따른 검토 의견이며 실험 결과가 아니다."
+  },
+  {
+   "cluster_id": "C08",
+   "strategy_name": "단일 단계: C-O 결합 형성",
+   "generic_strategy_name": "단일 단계: C-O 결합 형성",
+   "strategy_name_source": "generic_algorithm",
+   "description": "한 단계로 목표를 만든다",
+   "route_count": 2,
+   "route_ids": [
+    "R014",
+    "R015"
+   ],
+   "forward_class_sequence": [
+    "C-O 결합 형성"
+   ],
+   "common_core_reactions": [],
+   "common_intermediates": [],
+   "ring_systems_constructed_in_route": [],
+   "ring_systems_present_in_starting_materials": [
+    "c1ccccc1"
+   ],
+   "representative_starting_materials": [
+    {
+     "canonical_smiles": "NC(N)=O",
+     "route_count": 1
+    },
+    {
+     "canonical_smiles": "CC(=O)Nc1ccc(N)cc1",
+     "route_count": 1
+    },
+    {
+     "canonical_smiles": "CC(=O)Nc1ccc(C=O)cc1",
+     "route_count": 1
+    }
+   ],
+   "route_length_distribution": {
+    "1단계": 2
+   },
+   "starting_material_count_distribution": {
+    "1종": 1,
+    "2종": 1
+   },
+   "potential_advantages": [],
+   "identified_limits": [],
+   "evidence": "정방향 반응 유형 순서와 경로에서 형성되는 고리 계로 묶었다",
+   "uncertainty": "반응 유형은 원자 매핑 기반 결합 변화에서 얻었다. 전략의 장점과 한계는 구조적 근거에 따른 검토 의견이며 실험 결과가 아니다."
+  },
+  {
+   "cluster_id": "C09",
+   "strategy_name": "정방향 순서: C-O 결합 형성 → 작용기 변환 → 작용기 변환 → 작용기 변환",
+   "generic_strategy_name": "정방향 순서: C-O 결합 형성 → 작용기 변환 → 작용기 변환 → 작용기 변환",
+   "strategy_name_source": "generic_algorithm",
+   "description": "정방향 반응 유형 순서로 구분한 전략군",
+   "route_count": 2,
+   "route_ids": [
+    "R034",
+    "R035"
+   ],
+   "forward_class_sequence": [
+    "C-O 결합 형성",
+    "작용기 변환",
+    "작용기 변환",
+    "작용기 변환"
+   ],
+   "common_core_reactions": [
+    "X026"
+   ],
+   "common_intermediates": [
+    "CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1"
+   ],
+   "ring_systems_constructed_in_route": [],
+   "ring_systems_present_in_starting_materials": [
+    "c1ccccc1"
+   ],
+   "representative_starting_materials": [
+    {
+     "canonical_smiles": "O=C(Cl)c1ccccc1",
+     "route_count": 2
+    },
+    {
+     "canonical_smiles": "CC(=O)Nc1ccc(O)cc1[N+](=O)[O-]",
+     "route_count": 1
+    },
+    {
+     "canonical_smiles": "CC(=O)Nc1ccc(O)c([N+](=O)[O-])c1",
+     "route_count": 1
+    }
+   ],
+   "route_length_distribution": {
+    "4단계": 2
+   },
+   "starting_material_count_distribution": {
+    "2종": 2
+   },
+   "potential_advantages": [],
+   "identified_limits": [],
+   "evidence": "정방향 반응 유형 순서와 경로에서 형성되는 고리 계로 묶었다",
+   "uncertainty": "반응 유형은 원자 매핑 기반 결합 변화에서 얻었다. 전략의 장점과 한계는 구조적 근거에 따른 검토 의견이며 실험 결과가 아니다."
+  },
+  {
+   "cluster_id": "C10",
+   "strategy_name": "정방향 순서: C-O 결합 형성 → 작용기 변환 → C-O 결합 형성 → C-N 결합 형성",
+   "generic_strategy_name": "정방향 순서: C-O 결합 형성 → 작용기 변환 → C-O 결합 형성 → C-N 결합 형성",
+   "strategy_name_source": "generic_algorithm",
+   "description": "정방향 반응 유형 순서로 구분한 전략군",
+   "route_count": 2,
+   "route_ids": [
+    "R041",
+    "R042"
+   ],
+   "forward_class_sequence": [
+    "C-O 결합 형성",
+    "작용기 변환",
+    "C-O 결합 형성",
+    "C-N 결합 형성"
+   ],
+   "common_core_reactions": [
+    "X063",
+    "X067",
+    "X068"
+   ],
+   "common_intermediates": [
+    "CC(=O)OCc1c2ccccc2c(C=O)c2ccccc12",
+    "CC(=O)OCc1c2ccccc2c(CO)c2ccccc12",
+    "CC(=O)OCc1c2ccccc2c(COC(C)=O)c2ccccc12"
+   ],
+   "ring_systems_constructed_in_route": [],
+   "ring_systems_present_in_starting_materials": [
+    "c1ccccc1"
+   ],
+   "representative_starting_materials": [
+    {
+     "canonical_smiles": "Nc1ccc(O)cc1",
+     "route_count": 2
+    },
+    {
+     "canonical_smiles": "CC(=O)OC(C)=O",
+     "route_count": 2
+    },
+    {
+     "canonical_smiles": "O=Cc1c2ccccc2c(CO)c2ccccc12",
+     "route_count": 2
+    },
+    {
+     "canonical_smiles": "CCOC(C)=O",
+     "route_count": 1
+    }
+   ],
+   "route_length_distribution": {
+    "4단계": 2
+   },
+   "starting_material_count_distribution": {
+    "3종": 1,
+    "4종": 1
+   },
+   "potential_advantages": [],
+   "identified_limits": [],
+   "evidence": "정방향 반응 유형 순서와 경로에서 형성되는 고리 계로 묶었다",
+   "uncertainty": "반응 유형은 원자 매핑 기반 결합 변화에서 얻었다. 전략의 장점과 한계는 구조적 근거에 따른 검토 의견이며 실험 결과가 아니다."
+  },
+  {
+   "cluster_id": "C11",
+   "strategy_name": "정방향 순서: 작용기 변환 → C-O 결합 형성 → 작용기 변환 → C-O 결합 형성 → C-N 결합 형성",
+   "generic_strategy_name": "정방향 순서: 작용기 변환 → C-O 결합 형성 → 작용기 변환 → C-O 결합 형성 → C-N 결합 형성",
+   "strategy_name_source": "generic_algorithm",
+   "description": "정방향 반응 유형 순서로 구분한 전략군",
+   "route_count": 2,
+   "route_ids": [
+    "R043",
+    "R044"
+   ],
+   "forward_class_sequence": [
+    "작용기 변환",
+    "C-O 결합 형성",
+    "작용기 변환",
+    "C-O 결합 형성",
+    "C-N 결합 형성"
+   ],
+   "common_core_reactions": [
+    "X063",
+    "X067",
+    "X068",
+    "X070"
+   ],
+   "common_intermediates": [
+    "CC(=O)OCc1c2ccccc2c(C=O)c2ccccc12",
+    "CC(=O)OCc1c2ccccc2c(CO)c2ccccc12",
+    "CC(=O)OCc1c2ccccc2c(COC(C)=O)c2ccccc12",
+    "O=Cc1c2ccccc2c(CO)c2ccccc12"
+   ],
+   "ring_systems_constructed_in_route": [],
+   "ring_systems_present_in_starting_materials": [
+    "c1ccccc1"
+   ],
+   "representative_starting_materials": [
+    {
+     "canonical_smiles": "Nc1ccc(O)cc1",
+     "route_count": 2
+    },
+    {
+     "canonical_smiles": "CC(=O)OC(C)=O",
+     "route_count": 2
+    },
+    {
+     "canonical_smiles": "O=Cc1c2ccccc2c(C=O)c2ccccc12",
+     "route_count": 2
+    },
+    {
+     "canonical_smiles": "CCOC(C)=O",
+     "route_count": 1
+    }
+   ],
+   "route_length_distribution": {
+    "5단계": 2
+   },
+   "starting_material_count_distribution": {
+    "3종": 1,
+    "4종": 1
+   },
+   "potential_advantages": [],
+   "identified_limits": [],
+   "evidence": "정방향 반응 유형 순서와 경로에서 형성되는 고리 계로 묶었다",
+   "uncertainty": "반응 유형은 원자 매핑 기반 결합 변화에서 얻었다. 전략의 장점과 한계는 구조적 근거에 따른 검토 의견이며 실험 결과가 아니다."
+  },
+  {
+   "cluster_id": "C12",
+   "strategy_name": "정방향 순서: 작용기 변환 → C-O 결합 형성 → C-N 결합 형성",
+   "generic_strategy_name": "정방향 순서: 작용기 변환 → C-O 결합 형성 → C-N 결합 형성",
+   "strategy_name_source": "generic_algorithm",
+   "description": "정방향 반응 유형 순서로 구분한 전략군",
+   "route_count": 2,
+   "route_ids": [
+    "R049",
+    "R050"
+   ],
+   "forward_class_sequence": [
+    "작용기 변환",
+    "C-O 결합 형성",
+    "C-N 결합 형성"
+   ],
+   "common_core_reactions": [
+    "X063",
+    "X067"
+   ],
+   "common_intermediates": [
+    "CC(=O)OCc1c2ccccc2c(CO)c2ccccc12",
+    "CC(=O)OCc1c2ccccc2c(COC(C)=O)c2ccccc12"
+   ],
+   "ring_systems_constructed_in_route": [],
+   "ring_systems_present_in_starting_materials": [
+    "c1ccccc1"
+   ],
+   "representative_starting_materials": [
+    {
+     "canonical_smiles": "Nc1ccc(O)cc1",
+     "route_count": 2
+    },
+    {
+     "canonical_smiles": "CC(=O)OCc1c2ccccc2c(C=O)c2ccccc12",
+     "route_count": 2
+    },
+    {
+     "canonical_smiles": "CC(=O)OC(C)=O",
+     "route_count": 1
+    },
+    {
+     "canonical_smiles": "CCOC(C)=O",
+     "route_count": 1
+    }
+   ],
+   "route_length_distribution": {
+    "3단계": 2
+   },
+   "starting_material_count_distribution": {
+    "3종": 2
+   },
+   "potential_advantages": [],
+   "identified_limits": [],
+   "evidence": "정방향 반응 유형 순서와 경로에서 형성되는 고리 계로 묶었다",
+   "uncertainty": "반응 유형은 원자 매핑 기반 결합 변화에서 얻었다. 전략의 장점과 한계는 구조적 근거에 따른 검토 의견이며 실험 결과가 아니다."
+  },
+  {
+   "cluster_id": "C13",
+   "strategy_name": "정방향 순서: 작용기 변환 → 작용기 변환",
+   "generic_strategy_name": "정방향 순서: 작용기 변환 → 작용기 변환",
+   "strategy_name_source": "generic_algorithm",
+   "description": "정방향 반응 유형 순서로 구분한 전략군",
+   "route_count": 1,
+   "route_ids": [
+    "R022"
+   ],
+   "forward_class_sequence": [
+    "작용기 변환",
+    "작용기 변환"
+   ],
+   "common_core_reactions": [
+    "X019",
+    "X023"
+   ],
+   "common_intermediates": [
+    "CC(=O)Nc1ccc(O)cc1Br"
+   ],
+   "ring_systems_constructed_in_route": [],
+   "ring_systems_present_in_starting_materials": [
+    "c1ccccc1"
+   ],
+   "representative_starting_materials": [
+    {
+     "canonical_smiles": "COc1ccc(NC(C)=O)c(Br)c1",
+     "route_count": 1
+    }
+   ],
+   "route_length_distribution": {
+    "2단계": 1
+   },
+   "starting_material_count_distribution": {
+    "1종": 1
+   },
+   "potential_advantages": [],
+   "identified_limits": [],
+   "evidence": "정방향 반응 유형 순서와 경로에서 형성되는 고리 계로 묶었다",
+   "uncertainty": "반응 유형은 원자 매핑 기반 결합 변화에서 얻었다. 전략의 장점과 한계는 구조적 근거에 따른 검토 의견이며 실험 결과가 아니다."
+  },
+  {
+   "cluster_id": "C14",
+   "strategy_name": "정방향 순서: 작용기 변환 → C-O 결합 형성",
+   "generic_strategy_name": "정방향 순서: 작용기 변환 → C-O 결합 형성",
+   "strategy_name_source": "generic_algorithm",
+   "description": "정방향 반응 유형 순서로 구분한 전략군",
+   "route_count": 1,
+   "route_ids": [
+    "R023"
+   ],
+   "forward_class_sequence": [
+    "작용기 변환",
+    "C-O 결합 형성"
+   ],
+   "common_core_reactions": [
+    "X024",
+    "X025"
+   ],
+   "common_intermediates": [
+    "O=NO"
+   ],
+   "ring_systems_constructed_in_route": [],
+   "ring_systems_present_in_starting_materials": [
+    "c1ccccc1"
+   ],
+   "representative_starting_materials": [
+    {
+     "canonical_smiles": "O=NOCc1ccccc1",
+     "route_count": 1
+    },
+    {
+     "canonical_smiles": "CC(=O)Nc1ccc(N)cc1",
+     "route_count": 1
+    }
+   ],
+   "route_length_distribution": {
+    "2단계": 1
+   },
+   "starting_material_count_distribution": {
+    "2종": 1
+   },
+   "potential_advantages": [],
+   "identified_limits": [],
+   "evidence": "정방향 반응 유형 순서와 경로에서 형성되는 고리 계로 묶었다",
+   "uncertainty": "반응 유형은 원자 매핑 기반 결합 변화에서 얻었다. 전략의 장점과 한계는 구조적 근거에 따른 검토 의견이며 실험 결과가 아니다."
+  },
+  {
+   "cluster_id": "C15",
+   "strategy_name": "정방향 순서: C-O 결합 형성 → 작용기 변환 → C-N 결합 형성 → 작용기 변환 → 작용기 변환",
+   "generic_strategy_name": "정방향 순서: C-O 결합 형성 → 작용기 변환 → C-N 결합 형성 → 작용기 변환 → 작용기 변환",
+   "strategy_name_source": "generic_algorithm",
+   "description": "정방향 반응 유형 순서로 구분한 전략군",
+   "route_count": 1,
+   "route_ids": [
+    "R036"
+   ],
+   "forward_class_sequence": [
+    "C-O 결합 형성",
+    "작용기 변환",
+    "C-N 결합 형성",
+    "작용기 변환",
+    "작용기 변환"
+   ],
+   "common_core_reactions": [
+    "X019",
+    "X047",
+    "X048",
+    "X049",
+    "X050"
+   ],
+   "common_intermediates": [
+    "CC(=O)Nc1ccc(O)cc1Br",
+    "CC(=O)Nc1ccc(OCc2ccccc2)cc1Br",
+    "Nc1ccc(OCc2ccccc2)cc1Br",
+    "O=[N+]([O-])c1ccc(OCc2ccccc2)cc1Br"
+   ],
+   "ring_systems_constructed_in_route": [],
+   "ring_systems_present_in_starting_materials": [
+    "c1ccccc1"
+   ],
+   "representative_starting_materials": [
+    {
+     "canonical_smiles": "CC(=O)Cl",
+     "route_count": 1
+    },
+    {
+     "canonical_smiles": "OCc1ccccc1",
+     "route_count": 1
+    },
+    {
+     "canonical_smiles": "O=[N+]([O-])c1ccc(F)cc1Br",
+     "route_count": 1
+    }
+   ],
+   "route_length_distribution": {
+    "5단계": 1
+   },
+   "starting_material_count_distribution": {
+    "3종": 1
+   },
+   "potential_advantages": [],
+   "identified_limits": [],
+   "evidence": "정방향 반응 유형 순서와 경로에서 형성되는 고리 계로 묶었다",
+   "uncertainty": "반응 유형은 원자 매핑 기반 결합 변화에서 얻었다. 전략의 장점과 한계는 구조적 근거에 따른 검토 의견이며 실험 결과가 아니다."
+  },
+  {
+   "cluster_id": "C16",
+   "strategy_name": "정방향 순서: C-O 결합 형성 → C-O 결합 형성 → C-N 결합 형성",
+   "generic_strategy_name": "정방향 순서: C-O 결합 형성 → C-O 결합 형성 → C-N 결합 형성",
+   "strategy_name_source": "generic_algorithm",
+   "description": "정방향 반응 유형 순서로 구분한 전략군",
+   "route_count": 1,
+   "route_ids": [
+    "R040"
+   ],
+   "forward_class_sequence": [
+    "C-O 결합 형성",
+    "C-O 결합 형성",
+    "C-N 결합 형성"
+   ],
+   "common_core_reactions": [
+    "X063",
+    "X064",
+    "X065"
+   ],
+   "common_intermediates": [
+    "CC(=O)OCc1c2ccccc2c(CBr)c2ccccc12",
+    "CC(=O)OCc1c2ccccc2c(COC(C)=O)c2ccccc12"
+   ],
+   "ring_systems_constructed_in_route": [],
+   "ring_systems_present_in_starting_materials": [
+    "c1ccccc1"
+   ],
+   "representative_starting_materials": [
+    {
+     "canonical_smiles": "Nc1ccc(O)cc1",
+     "route_count": 1
+    },
+    {
+     "canonical_smiles": "CC(=O)O",
+     "route_count": 1
+    },
+    {
+     "canonical_smiles": "BrCc1c2ccccc2c(CBr)c2ccccc12",
+     "route_count": 1
+    }
+   ],
+   "route_length_distribution": {
+    "3단계": 1
+   },
+   "starting_material_count_distribution": {
+    "3종": 1
+   },
+   "potential_advantages": [],
+   "identified_limits": [],
+   "evidence": "정방향 반응 유형 순서와 경로에서 형성되는 고리 계로 묶었다",
+   "uncertainty": "반응 유형은 원자 매핑 기반 결합 변화에서 얻었다. 전략의 장점과 한계는 구조적 근거에 따른 검토 의견이며 실험 결과가 아니다."
+  }
+ ],
+ "unique_reaction_count": 71,
+ "total_step_count": 121,
+ "reaction_class_distribution": {
+  "작용기 변환": 28,
+  "C-N 결합 형성": 26,
+  "C-O 결합 형성": 17
+ },
+ "named_reaction_candidate_distribution": {
+  "Buchwald-Hartwig amination (Pd 촉매 C-N 교차결합)": 2
+ },
+ "protecting_group_action_distribution": {
+  "none": 63,
+  "protecting_group_removed": 6,
+  "protecting_group_introduced": 2
+ },
+ "atom_mapping_available_count": 71,
+ "route_length_statistics": {
+  "total_reaction_count": {
+   "min": null,
+   "max": null,
+   "mean": null,
+   "distribution": {}
+  },
+  "longest_linear_sequence": {
+   "min": null,
+   "max": null,
+   "mean": null,
+   "distribution": {}
+  },
+  "all_routes_linear": true,
+  "note": "전체 반응 단계 수와 LLS 는 다른 지표다. 두 값이 같다면 모든 경로가 선형이라는 뜻이다."
+ },
+ "clustering": {
+  "performed": true,
+  "cluster_count": 13,
+  "linkage_method": "average",
+  "threshold": 0.65,
+  "threshold_source": "auto_max_strategy_agreement",
+  "agreement_with_strategy_classification": null
+ },
+ "chemical_review": {
+  "status_counts": {
+   "plausible_but_unverified": 63,
+   "requires_review": 8
+  },
+  "review_aspect_counts": {
+   "템플릿 선례 부족": 8
+  },
+  "supported_status_assigned": false,
+  "note": "실험 근거나 문헌 검증을 하지 않았으므로 supported 상태를 부여하지 않았다."
+ },
+ "selected_primary_route": {
+  "route_id": "R009",
+  "role": "primary",
+  "original_rank": 9,
+  "mcda_rank": 1,
+  "mcda_total_score": 0.991663,
+  "strategy_cluster_id": "C01",
+  "strategy_name": "단일 단계: C-N 결합 형성",
+  "total_reaction_count": null,
+  "longest_linear_sequence": null,
+  "starting_materials": [
+   {
+    "canonical_smiles": "CC(=O)O",
+    "in_stock": true
+   },
+   {
+    "canonical_smiles": "Nc1ccc(O)cc1",
+    "in_stock": true
+   }
+  ],
+  "reactions": [
+   {
+    "forward_step": null,
+    "reaction_id": "X009",
+    "reaction_smiles": "CC(=O)O.Nc1ccc(O)cc1>>CC(=O)Nc1ccc(O)cc1"
+   }
+  ]
+ },
+ "selected_alternative_route": {
+  "route_id": "R003",
+  "role": "alternative",
+  "original_rank": 3,
+  "mcda_rank": 13,
+  "mcda_total_score": 0.830215,
+  "strategy_cluster_id": "C02",
+  "strategy_name": "단일 단계: 작용기 변환",
+  "total_reaction_count": null,
+  "longest_linear_sequence": null,
+  "starting_materials": [
+   {
+    "canonical_smiles": "COc1ccc(NC(C)=O)cc1",
+    "in_stock": true
+   }
+  ],
+  "reactions": [
+   {
+    "forward_step": null,
+    "reaction_id": "X003",
+    "reaction_smiles": "COc1ccc(NC(C)=O)cc1>>CC(=O)Nc1ccc(O)cc1"
+   }
+  ]
+ },
+ "selected_research_route": {
+  "route_id": "R019",
+  "role": "research",
+  "original_rank": 19,
+  "mcda_rank": 11,
+  "mcda_total_score": 0.834068,
+  "strategy_cluster_id": "C03",
+  "strategy_name": "정방향 순서: C-N 결합 형성 → 작용기 변환",
+  "total_reaction_count": null,
+  "longest_linear_sequence": null,
+  "starting_materials": [
+   {
+    "canonical_smiles": "CC(=O)OC(C)=O",
+    "in_stock": true
+   },
+   {
+    "canonical_smiles": "Nc1ccc(O)cc1Br",
+    "in_stock": true
+   }
+  ],
+  "reactions": [
+   {
+    "forward_step": null,
+    "reaction_id": "X019",
+    "reaction_smiles": "CC(=O)Nc1ccc(O)cc1Br>>CC(=O)Nc1ccc(O)cc1"
+   },
+   {
+    "forward_step": null,
+    "reaction_id": "X020",
+    "reaction_smiles": "CC(=O)OC(C)=O.Nc1ccc(O)cc1Br>>CC(=O)Nc1ccc(O)cc1Br"
+   }
+  ]
+ },
+ "ranking_methodology": {
+  "criteria": [
+   {
+    "key": "route_length",
+    "name": "반응 단계 수 및 LLS",
+    "weight": 0.25,
+    "rationale": "짧은 경로는 조작·정제 횟수와 누적 손실이 적다",
+    "limitation": "단계 수만으로 실제 수율이나 난이도를 알 수 없다. 짧은 경로가 복잡한 출발물질에 의존할 수 있어 출발물질 기준과 함께 보아야 한다",
+    "metrics": [
+     {
+      "variable": "total_reaction_count",
+      "direction": "lower_better",
+      "description": "전체 반응 단계 수"
+     },
+     {
+      "variable": "longest_linear_sequence",
+      "direction": "lower_better",
+      "description": "최장 선형 합성 단계 수"
+     }
+    ]
+   },
+   {
+    "key": "starting_materials",
+    "name": "출발물질의 복잡성과 Stock 근거",
+    "weight": 0.2,
+    "rationale": "단순하고 재고에서 확인되는 출발물질은 확보가 쉬울 가능성이 크다",
+    "limitation": "ZINC 재고 등재는 실제 구매 가능 여부·가격·재고를 뜻하지 않는다. 가격을 확인하지 않았다",
+    "metrics": [
+     {
+      "variable": "sm_sa_score_max",
+      "direction": "lower_better",
+      "description": "출발물질 중 합성 접근성 점수 최대값"
+     },
+     {
+      "variable": "sm_bertz_mean",
+      "direction": "lower_better",
+      "description": "출발물질 Bertz 복잡성 평균"
+     },
+     {
+      "variable": "largest_sm_heavy_atom_fraction_of_target",
+      "direction": "lower_better",
+      "description": "가장 큰 출발물질이 목표 분자 중원자에서 차지하는 비율"
+     },
+     {
+      "variable": "available_sm_fraction",
+      "direction": "higher_better",
+      "description": "재고에서 확인된 출발물질 비율"
+     }
+    ]
+   },
+   {
+    "key": "chemical_feasibility",
+    "name": "반응 분류 근거 및 화학적 타당성",
+    "weight": 0.25,
+    "rationale": "결합 변화 근거가 분명하고 검토 요인이 적을수록 구조적 신뢰도가 높다",
+    "limitation": "검토 요인은 구조적 근거에 따른 의견이며 실험 결과가 아니다. 어느 경로도 실험으로 검증되지 않았다",
+    "metrics": [
+     {
+      "variable": "severity_weighted_findings",
+      "direction": "lower_better",
+      "description": "검토 요인 심각도 가중 합 (high 3, medium 2, low 1)"
+     },
+     {
+      "variable": "high_severity_finding_count",
+      "direction": "lower_better",
+      "description": "중대한 검토 요인 수"
+     },
+     {
+      "variable": "severity_weighted_findings_per_step",
+      "direction": "lower_better",
+      "description": "단계당 검토 요인 심각도 가중 합"
+     },
+     {
+      "variable": "high_severity_findings_per_step",
+      "direction": "lower_better",
+      "description": "단계당 중대한 검토 요인 수"
+     },
+     {
+      "variable": "high_confidence_class_fraction",
+      "direction": "higher_better",
+      "description": "분류 신뢰도가 high 인 단계 비율"
+     },
+     {
+      "variable": "atom_mapped_fraction",
+      "direction": "higher_better",
+      "description": "원자 매핑이 있는 단계 비율"
+     }
+    ]
+   },
+   {
+    "key": "synthetic_strategy",
+    "name": "합성 전략 및 불필요한 변환 최소화",
+    "weight": 0.15,
+    "rationale": "핵심 골격 형성에 직접 기여하는 단계의 비중이 높고 보호기·중복 변환이 적을수록 효율적이다",
+    "limitation": "보호기 집계는 구조 motif 추정이다. 이번 데이터에서는 보호기 단계가 없어 이 지표가 경로를 구분하지 못한다",
+    "metrics": [
+     {
+      "variable": "core_step_fraction",
+      "direction": "higher_better",
+      "description": "핵심 결합 형성 단계 비율"
+     },
+     {
+      "variable": "protecting_group_step_count",
+      "direction": "lower_better",
+      "description": "보호기 도입·제거 단계 수"
+     },
+     {
+      "variable": "repeated_reaction_class_step_count",
+      "direction": "lower_better",
+      "description": "같은 반응 유형이 반복되는 단계 수"
+     }
+    ]
+   },
+   {
+    "key": "model_score",
+    "name": "AiZynthFinder 원본 경로 점수",
+    "weight": 0.1,
+    "rationale": "모델이 자체 기준으로 매긴 경로 평가를 참고로 반영한다",
+    "limitation": "이 점수는 합성 성공 확률이나 수율이 아니다. 재고 해결 여부와 단계 수를 이미 반영하므로 다른 기준과 정보가 겹칠 수 있다",
+    "metrics": [
+     {
+      "variable": "original_route_score",
+      "direction": "higher_better",
+      "description": "AiZynthFinder 경로 점수"
+     }
+    ]
+   },
+   {
+    "key": "data_completeness",
+    "name": "데이터 완전성 및 검증 가능성",
+    "weight": 0.05,
+    "rationale": "근거 데이터가 갖추어진 경로일수록 보고서에서 검증하기 쉽다",
+    "limitation": "데이터가 갖추어졌다는 것이 화학적 타당성을 뜻하지 않는다",
+    "metrics": [
+     {
+      "variable": "data_completeness_fraction",
+      "direction": "higher_better",
+      "description": "데이터 완전성 비율"
+     }
+    ]
+   }
+  ],
+  "weight_sum": 1.0,
+  "normalization": "지표별 min-max 정규화 후 방향에 따라 반전. 기준 점수는 그 기준에 속한 지표 점수의 단순 평균. 종합 점수는 계산 가능한 기준만 가중 평균한 뒤 유효 가중치 합으로 나눈다.",
+  "missing_value_policy": [
+   "결측 지표에 0점이나 최대 점수를 주지 않는다",
+   "결측 지표는 해당 기준의 평균에서 빼고 남은 지표로 계산한다",
+   "기준 전체가 결측이면 그 기준을 빼고 유효 가중치를 다시 정규화한다",
+   "정규화 분모가 0이 되는(모든 경로가 같은 값인) 지표는 순위에 기여하지 않는다",
+   "보수적 결측 처리(결측에 최저점 부여) 결과를 함께 계산해 비교한다"
+  ],
+  "non_contributing_metrics": [
+   "high_severity_finding_count",
+   "high_severity_findings_per_step",
+   "atom_mapped_fraction"
+  ],
+  "weight_notice": "이 가중치는 실험적으로 검증된 최적 가중치가 아니라 프로젝트 목적에 따라 연구자가 정의한 분석 기준이다."
+ },
+ "sensitivity_analysis": {
+  "seed": 42,
+  "scenario_count": 5,
+  "top1_frequency": {
+   "R009": {
+    "count": 2000,
+    "fraction": 1.0
+   }
+  },
+  "distinct_scenario_top1_count": 1,
+  "rank_correlations_vs_baseline": [
+   {
+    "scenario": "efficiency",
+    "label": "합성 효율 중심",
+    "spearman_rho_vs_baseline": 0.9659,
+    "spearman_p": 8.019621572440182e-30,
+    "kendall_tau_vs_baseline": 0.8855,
+    "kendall_p": 1.2996357478981155e-19,
+    "top1_route": "R009"
+   },
+   {
+    "scenario": "feasibility",
+    "label": "타당성 중심",
+    "spearman_rho_vs_baseline": 0.9484,
+    "spearman_p": 1.3569034719074026e-25,
+    "kendall_tau_vs_baseline": 0.8496,
+    "kendall_p": 3.5516618643226745e-18,
+    "top1_route": "R009"
+   },
+   {
+    "scenario": "starting_material",
+    "label": "출발물질 중심",
+    "spearman_rho_vs_baseline": 0.9955,
+    "spearman_p": 9.378646926359293e-51,
+    "kendall_tau_vs_baseline": 0.9673,
+    "kendall_p": 4.289034468814081e-23,
+    "top1_route": "R009"
+   },
+   {
+    "scenario": "redundancy_corrected",
+    "label": "중복 보정형",
+    "spearman_rho_vs_baseline": 0.9842,
+    "spearman_p": 1.015800701626448e-37,
+    "kendall_tau_vs_baseline": 0.9411,
+    "kendall_p": 6.013901509489912e-22,
+    "top1_route": "R009"
+   }
+  ]
+ },
+ "pareto_analysis": {
+  "performed": true,
+  "objectives_used": [
+   {
+    "variable": "total_reaction_count",
+    "direction": "minimize",
+    "description": "반응 단계 수"
+   },
+   {
+    "variable": "largest_sm_heavy_atom_fraction_of_target",
+    "direction": "minimize",
+    "description": "가장 큰 출발물질이 목표 분자에서 차지하는 비율 (출발물질 복잡성)"
+   },
+   {
+    "variable": "sm_sa_score_max",
+    "direction": "minimize",
+    "description": "출발물질 합성 접근성 점수 최대값"
+   },
+   {
+    "variable": "severity_weighted_findings_per_step",
+    "direction": "minimize",
+    "description": "단계당 검토 요인 심각도 가중 합 (낮을수록 타당성 근거가 깨끗하다)"
+   },
+   {
+    "variable": "non_core_step_count",
+    "direction": "minimize",
+    "description": "핵심 골격 형성과 무관한 단계 수"
+   }
+  ],
+  "pareto_front_size": 2,
+  "pareto_front_route_ids": [
+   "R003",
+   "R009"
+  ]
+ },
+ "yield_domain_screening": {
+  "status_counts": {
+   "likely_out_of_domain": 63,
+   "missing_required_inputs": 8
+  },
+  "candidate_count": 8,
+  "candidate_reaction_ids": [
+   "X004",
+   "X011",
+   "X012",
+   "X028",
+   "X034",
+   "X035",
+   "X039",
+   "X057"
+  ],
+  "model_domain": {
+   "yield_bert_model": "Yield-BERT (rxn_yields) Buchwald-Hartwig FullCV_01 checkpoint-1730-epoch-10",
+   "yield_bert_checkpoint": "trained_models/buchwald_hartwig/FullCV_01_split_2768/checkpoint-1730-epoch-10",
+   "training_data": "data/Buchwald-Hartwig/Dreher_and_Doyle_input_data.xlsx",
+   "training_data_sha256": "d7f318abfbb42eaadca482b1e9aa54540eeed60e0089b6a0eb4e75366c31ee2e",
+   "training_reaction_class": "Buchwald-Hartwig coupling",
+   "training_input_schema": "아릴 할로젠화물 . 4-메틸아닐린 . 팔라듐 촉매 . 리간드 . 염기 . 첨가제 >> 생성물",
+   "training_amine_is_fixed": "Cc1ccc(N)cc1",
+   "held_out_evaluation": {
+    "sheet": "FullCV_01",
+    "split_index": 2768,
+    "train_samples": 2767,
+    "heldout_samples": 1188,
+    "train_mean_percent": 32.70961316731369,
+    "train_std_percent": 27.162499161167496,
+    "mae_percentage_points": 4.251022137034291,
+    "rmse_percentage_points": 6.280794938726231,
+    "r2": 0.9480965130605192,
+    "overlap_with_training": 0,
+    "overlap_check": "학습은 iloc[:2767], 평가는 iloc[2767:] 로 행이 겹치지 않는다"
+   },
+   "drfp_dataset": "reymond-group/drfp 에 포함된 AstraZeneca ELN 수율 데이터",
+   "drfp_regressor": {
+    "trees": 1000,
+    "random_state": 42
+   },
+   "drfp_training_input_schema": "reactant_smiles . solvent_smiles . base_smiles >> product_smiles",
+   "held_out_performance_provenance": "Phase 1 에서 공개 체크포인트를 받아 이 프로젝트가 직접 계산한 값이다. 학습 2767행 / 평가 1188행으로 나누었고 겹침은 0 이다. 논문에 적힌 수치를 옮겨 적은 것이 아니다."
+  },
+  "notices": [
+   "이 단계는 후속 검증 후보를 선별하는 단계이며 적용 가능성을 확정하지 않는다.",
+   "반응 유형이 학습 데이터와 같다는 사실만으로 applicable 을 주지 않았다.",
+   "수율 예측값을 만들지 않았고 반응 성분을 임의로 추가하지 않았다.",
+   "Phase 1 대표 경로의 적용 불가 판정을 바꾸지 않았다.",
+   "특정 수율 모델이 적용될 가능성이 높다는 이유로 그 경로의 실제 수율이 높다고 판단하지 않는다."
+  ]
+ },
+ "phase1_route_comparison": {
+  "phase1_route_id": "R019",
+  "phase2_primary_route_id": "R009",
+  "same_as_phase1": false,
+  "phase1_route_mcda_rank": 11,
+  "phase1_route_new_role": "research"
+ },
+ "figure_references": {
+  "figure_01": {
+   "file": "route_analysis/figures/fig01_target_molecule.png",
+   "title": "목표 분자 2D 구조",
+   "priority": "high"
+  },
+  "figure_02": {
+   "file": "route_analysis/figures/fig02_route_analysis_workflow.png",
+   "title": "경로 분석 처리 흐름",
+   "priority": "high"
+  },
+  "figure_03": {
+   "file": "route_analysis/figures/fig03_route_filtering_summary.png",
+   "title": "경로 선별 집계",
+   "priority": "high"
+  },
+  "figure_04": {
+   "file": "route_analysis/figures/fig04_route_length_distribution.png",
+   "title": "경로 길이 분포",
+   "priority": "high"
+  },
+  "figure_05": {
+   "file": "route_analysis/figures/fig05_strategy_distribution.png",
+   "title": "합성 전략군별 경로 수",
+   "priority": "high"
+  },
+  "figure_06": {
+   "file": "route_analysis/figures/fig06_reaction_class_distribution.png",
+   "title": "반응 유형 분포 (고유 반응 수와 출현 횟수를 구분)",
+   "priority": "high"
+  },
+  "figure_07": {
+   "file": "route_analysis/figures/fig07_common_intermediate_network.png",
+   "title": "공통 중간체와 경로의 연결 관계",
+   "priority": "medium"
+  },
+  "figure_08": {
+   "file": "route_analysis/figures/fig08_route_similarity_heatmap.png",
+   "title": "경로 유사도 행렬",
+   "priority": "medium"
+  },
+  "figure_09": {
+   "file": "route_analysis/figures/fig09_hierarchical_clustering.png",
+   "title": "경로 계층적 군집화 dendrogram",
+   "priority": "medium"
+  },
+  "figure_10": {
+   "file": "route_analysis/figures/fig10_route_ranking.png",
+   "title": "상위 경로의 종합 평가 점수",
+   "priority": "high"
+  },
+  "figure_11": {
+   "file": "route_analysis/figures/fig11_criteria_breakdown.png",
+   "title": "상위 경로의 평가 기준별 점수",
+   "priority": "medium"
+  },
+  "figure_12": {
+   "file": "route_analysis/figures/fig12_ranking_sensitivity.png",
+   "title": "시나리오별 순위 변화",
+   "priority": "high"
+  },
+  "figure_12b": {
+   "file": "route_analysis/figures/fig12b_top_k_frequency.png",
+   "title": "가중치 표본에서의 Top-k 포함 빈도",
+   "priority": "medium"
+  },
+  "figure_13": {
+   "file": "route_analysis/figures/fig13_pareto_front.png",
+   "title": "Pareto front (다목적 경로 비교)",
+   "priority": "high"
+  },
+  "figure_14": {
+   "file": "route_analysis/figures/fig14_primary_route.png",
+   "title": "Figure 14. 대표 경로 (정방향 합성)",
+   "priority": "high"
+  },
+  "figure_15": {
+   "file": "route_analysis/figures/fig15_alternative_route.png",
+   "title": "Figure 15. 대안 경로 (정방향 합성)",
+   "priority": "high"
+  },
+  "figure_16": {
+   "file": "route_analysis/figures/fig16_research_route.png",
+   "title": "Figure 16. 연구용 경로 (정방향 합성)",
+   "priority": "high"
+  },
+  "figure_17": {
+   "file": "route_analysis/figures/fig17_representative_route_comparison.png",
+   "title": "선정 경로의 핵심 합성 전략 비교",
+   "priority": "high"
+  }
+ },
+ "data_provenance": {
+  "aizynth_run_id": "aizynth-20261217T104833Z",
+  "routes_file": "raw/aizynth_routes_all.json",
+  "routes_file_sha256": "c0441a9275f1a1935c53efd655dfd824b6e465a10a3f77684c7eb431c10e4d74",
+  "summary_file": "raw/aizynth_summary.json",
+  "summary_file_sha256": "a0a85ca60175721f1ed6a98752e7e13594b6d70cdcde3fb5ecd82c3ffcaaed7c",
+  "expansion_policy": [
+   "uspto"
+  ],
+  "stock": [
+   "zinc"
+  ],
+  "seed": 42,
+  "limits": {
+   "max_transforms": 5,
+   "iteration_limit": 300,
+   "time_limit": 120,
+   "return_first": false
+  },
+  "target_in_selected_stock_before_search": true,
+  "exclude_target_from_stock": true
+ },
+ "key_findings": [
+  "모델이 내보낸 경로 50개 가운데 구조적 완전 중복은 0개였다. 서로 다른 합성 경로 50개가 분석에 들어갔다.",
+  "고유 반응은 71종이고 전체 반응 단계는 121개다. 경로 수와 반응 수는 다른 값이다.",
+  "합성 전략군은 구조 서명 기준으로 16개 군으로 나뉘었다.",
+  "대표 경로는 R009이며 MCDA 순위 1위, 총점 0.991663, 반응 None단계다. 이것은 모델 점수에 따른 순위이며 실험으로 확인한 최적 경로가 아니다.",
+  "수율 모델의 적용 범위에 드는 후보 반응은 8개다. 후보라는 것은 적용 범위 판정을 더 해 볼 수 있다는 뜻이지 수율을 안다는 뜻이 아니다.",
+  "화학적 검토 상태 분포는 {\"plausible_but_unverified\": 63, \"requires_review\": 8}다. supported 상태는 하나도 부여하지 않았다."
+ ],
+ "limitations": [
+  "경로 순위는 모델 점수와 계산 지표로 매긴 것이다. 실험 수율, 비용, 공정 안전성은 들어 있지 않다.",
+  "반응이 실제 조건에서 진행되는지, 위치선택성과 입체선택성이 어떻게 되는지는 확인하지 않았다.",
+  "재고 기록에 있다는 것이 실제 구매 가능을 뜻하지 않는다."
+ ]
+}

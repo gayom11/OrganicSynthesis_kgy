@@ -1,0 +1,14 @@
+﻿분자 ID,이름,SMILES,HOMO (eV),LUMO (eV),Gap (eV),쌍극자 (D),BP 추정 (C),MP 추정 (C),log Kow 추정,EPI 내장 실험값 일치,DSV 분자 표면적 (A^2)
+M01,1-(2-bromophenyl)piperazine,Brc1ccccc1N1CCNCC1,-8.769,-0.151,8.618,1.348,313.16,106.1,2.4342,없음,193.132446289062
+M02,"2,4-dimethylbenzenethiol",Cc1ccc(S)c(C)c1,-8.514,-0.254,8.26,2.501,216.25,3.64,3.7801,없음,152.725540161133
+M03,vortioxetine (free base),Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1,-8.252,-0.273,7.979,2.414,425.93,174.64,4.9363,없음,281.972412109375
+M04,piperazine,C1CNCCN1,-8.846,2.721,11.567,0.438,163.75,7.3,-0.799,있음,106.659820556641
+M05,"(2-bromophenyl)(2,4-dimethylphenyl)sulfane",Cc1ccc(Sc2ccccc2Br)c(C)c1,-8.389,-0.41,7.979,3.936,357.81,116.5,6.2751,없음,239.702911376953
+M06,"2-((2,4-dimethylphenyl)thio)aniline",Cc1ccc(Sc2ccccc2N)c(C)c1,-8.104,-0.147,7.957,2.603,369.68,122.26,4.4681,없음,232.244445800781
+M07,bis(2-chloroethyl)amine,ClCCNCCCl,-9.593,0.725,10.318,3.929,190.23,-14.2,0.6976,없음,142.859725952148
+M08,2-iodoaniline,Nc1ccccc1I,-8.47,-0.099,8.371,2.452,262.95,52.18,2.2432,있음,not_run
+M09,"2,4-dimethylaniline",Cc1ccc(N)c(C)c1,-8.151,0.443,8.594,1.532,223.42,29.14,2.1706,있음,not_run
+M10,2-aminobenzenethiol,Nc1ccccc1S,-8.639,-0.333,8.306,2.071,246.98,36.72,1.7685,있음,not_run
+M11,2-(piperazin-1-yl)benzenethiol,Sc1ccccc1N1CCNCC1,-8.402,-0.188,8.214,2.885,321.92,104.1,2.2367,없음,not_run
+M12,hydrogen bromide,Br,-10.655,1.88,12.535,1.638,not_run,not_run,not_run,not_run,not_run
+M13,hydrogen chloride,Cl,-11.727,2.069,13.796,1.747,not_run,not_run,not_run,not_run,not_run

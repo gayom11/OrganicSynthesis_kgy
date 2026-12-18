@@ -1,0 +1,31 @@
+{
+  "total_rows": 227439,
+  "rows_with_valid_yield": 68362,
+  "source_csv": "all_ord_reaction_uniq_with_attr20240506_v3_test.csv",
+  "buckets": {
+    "general": {
+      "count": 1000,
+      "yield_min": 0.0,
+      "yield_max": 100.0,
+      "yield_mean": 63.02
+    },
+    "aryl_cs": {
+      "count": 1172,
+      "yield_min": 0.0,
+      "yield_max": 100.0,
+      "yield_mean": 63.1382
+    },
+    "n_aryl_pz": {
+      "count": 946,
+      "yield_min": 0.0,
+      "yield_max": 100.0,
+      "yield_mean": 58.6723
+    },
+    "pz_ring": {
+      "count": 19,
+      "yield_min": 6.0,
+      "yield_max": 90.0,
+      "yield_mean": 39.5263
+    }
+  }
+}

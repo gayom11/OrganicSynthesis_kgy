@@ -1,0 +1,234 @@
+{
+  "generated_at": "2026-12-15T09:37:53Z",
+  "input_dir": "vortioxetine",
+  "output_dir": "route_analysis",
+  "seed": 42,
+  "top_k": 5,
+  "strict_validation": false,
+  "cluster_threshold": null,
+  "monte_carlo_samples": 2000,
+  "bh_dataset_provided": true,
+  "environment": {
+    "python": "3.11.18",
+    "platform": "Windows",
+    "rdkit": "2024.09.6",
+    "numpy": "2.2.6",
+    "scipy": "1.14.1",
+    "networkx": "3.4.2",
+    "matplotlib": "3.9.4",
+    "pandas": "3.1.2"
+  },
+  "stage_count": 17,
+  "success_count": 17,
+  "skipped_count": 0,
+  "failed_count": 0,
+  "total_seconds": 6.352,
+  "stages": [
+    {
+      "stage": "normalize",
+      "module": "normalize_routes",
+      "status": "success",
+      "exit_code": 0,
+      "seconds": 1.088,
+      "products": [
+        "normalized_routes.json",
+        "molecule_registry.json"
+      ],
+      "products_present": true
+    },
+    {
+      "stage": "validate",
+      "module": "validate_routes",
+      "status": "success",
+      "exit_code": 0,
+      "seconds": 0.039,
+      "products": [
+        "route_validation.json",
+        "route_validation.csv"
+      ],
+      "products_present": true
+    },
+    {
+      "stage": "classify",
+      "module": "classify_reactions",
+      "status": "success",
+      "exit_code": 0,
+      "seconds": 0.103,
+      "products": [
+        "reaction_registry.json",
+        "reaction_registry.csv"
+      ],
+      "products_present": true
+    },
+    {
+      "stage": "deduplicate",
+      "module": "deduplicate_routes",
+      "status": "success",
+      "exit_code": 0,
+      "seconds": 0.046,
+      "products": [
+        "unique_routes.json",
+        "deduplication_summary.json",
+        "duplicate_mapping.csv"
+      ],
+      "products_present": true
+    },
+    {
+      "stage": "strategy",
+      "module": "classify_strategies",
+      "status": "success",
+      "exit_code": 0,
+      "seconds": 0.035,
+      "products": [
+        "strategy_clusters.json",
+        "strategy_summary.csv"
+      ],
+      "products_present": true
+    },
+    {
+      "stage": "metrics",
+      "module": "calculate_route_metrics",
+      "status": "success",
+      "exit_code": 0,
+      "seconds": 0.017,
+      "products": [
+        "route_metrics.csv",
+        "route_complexity_analysis.json"
+      ],
+      "products_present": true
+    },
+    {
+      "stage": "feasibility",
+      "module": "assess_feasibility",
+      "status": "success",
+      "exit_code": 0,
+      "seconds": 0.023,
+      "products": [
+        "route_feasibility.csv",
+        "chemical_review_notes.json"
+      ],
+      "products_present": true
+    },
+    {
+      "stage": "cluster",
+      "module": "cluster_routes",
+      "status": "success",
+      "exit_code": 0,
+      "seconds": 0.243,
+      "products": [
+        "route_clusters.json",
+        "route_similarity_matrix.csv"
+      ],
+      "products_present": true
+    },
+    {
+      "stage": "yield_screen",
+      "module": "screen_yield_domain",
+      "status": "success",
+      "exit_code": 0,
+      "seconds": 0.328,
+      "products": [
+        "yield_domain_screening.csv",
+        "yield_model_candidate_reactions.json"
+      ],
+      "products_present": true
+    },
+    {
+      "stage": "score",
+      "module": "score_routes",
+      "status": "success",
+      "exit_code": 0,
+      "seconds": 0.238,
+      "products": [
+        "route_scoring.csv",
+        "route_ranking.csv",
+        "scoring_breakdown.json"
+      ],
+      "products_present": true
+    },
+    {
+      "stage": "sensitivity",
+      "module": "analyze_sensitivity",
+      "status": "success",
+      "exit_code": 0,
+      "seconds": 1.889,
+      "products": [
+        "ranking_sensitivity.csv",
+        "sensitivity_summary.json"
+      ],
+      "products_present": true
+    },
+    {
+      "stage": "pareto",
+      "module": "analyze_pareto",
+      "status": "success",
+      "exit_code": 0,
+      "seconds": 0.016,
+      "products": [
+        "pareto_analysis.json",
+        "pareto_front.csv"
+      ],
+      "products_present": true
+    },
+    {
+      "stage": "select",
+      "module": "select_routes",
+      "status": "success",
+      "exit_code": 0,
+      "seconds": 0.026,
+      "products": [
+        "selected_routes.json",
+        "top_routes_comparison.csv"
+      ],
+      "products_present": true
+    },
+    {
+      "stage": "figures",
+      "module": "make_route_figures",
+      "status": "success",
+      "exit_code": 0,
+      "seconds": 2.127,
+      "products": [
+        "figure_manifest.json"
+      ],
+      "products_present": true
+    },
+    {
+      "stage": "package",
+      "module": "build_report_package",
+      "status": "success",
+      "exit_code": 0,
+      "seconds": 0.019,
+      "products": [
+        "phase2_summary.json",
+        "report_evidence.json"
+      ],
+      "products_present": true
+    },
+    {
+      "stage": "next_phase",
+      "module": "prepare_next_phase",
+      "status": "success",
+      "exit_code": 0,
+      "seconds": 0.027,
+      "products": [
+        "phase3_reaction_list.json",
+        "phase4_yield_candidates.json",
+        "phase5_literature_targets.json",
+        "phase7_9_molecule_list.json"
+      ],
+      "products_present": true
+    },
+    {
+      "stage": "verify",
+      "module": "verify_phase2",
+      "status": "success",
+      "exit_code": 0,
+      "seconds": 0.089,
+      "products": [
+        "phase2_consistency.json"
+      ],
+      "products_present": true
+    }
+  ]
+}

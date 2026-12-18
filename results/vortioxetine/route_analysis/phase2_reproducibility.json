@@ -1,0 +1,15 @@
+{
+  "generated_at": "2026-12-15T09:00:32Z",
+  "reference_dir": "p2final",
+  "target_dir": "route_analysis",
+  "excluded_from_comparison": [
+    "generated_at",
+    "실행 경로",
+    "소요 시간 등 메타데이터"
+  ],
+  "item_count": 29,
+  "identical_count": 29,
+  "different_count": 0,
+  "reproducible": true,
+  "differences": []
+}

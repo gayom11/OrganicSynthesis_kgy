@@ -1,0 +1,153 @@
+{
+  "generated_at": "2026-12-17T11:32:58Z",
+  "check_count": 29,
+  "passed": 29,
+  "failed": 0,
+  "checks": [
+    {
+      "check": "반응 ID 유일성",
+      "passed": true,
+      "detail": "고유 ID 71개 / 레코드 71개"
+    },
+    {
+      "check": "처리 상태 합계 일치",
+      "passed": true,
+      "detail": "71 (전체 고유 반응) = 69 (신규 성공) + 2 (재사용) + 0 (그 밖의 상태)"
+    },
+    {
+      "check": "입력 검증 집계 일치",
+      "passed": true,
+      "detail": "71 (고유 반응) = 2 (재사용) + 69 (신규 추론 대상) + 0 (입력 차단)"
+    },
+    {
+      "check": "모든 반응에 상태가 하나씩",
+      "passed": true,
+      "detail": "상태 없는 반응 0개"
+    },
+    {
+      "check": "재사용 반응이 신규 추론에 포함되지 않음",
+      "passed": true,
+      "detail": "재사용 2종 전부 출처 기록 있음"
+    },
+    {
+      "check": "원본 SMILES 보존",
+      "passed": true,
+      "detail": "불일치 0개"
+    },
+    {
+      "check": "조건 성분이 모두 구조로 해석됨",
+      "passed": true,
+      "detail": "해석 실패 0건"
+    },
+    {
+      "check": "빈 슬롯과 결측을 구분해 기록",
+      "passed": true,
+      "detail": "빈 슬롯 존재 True, 설명 기록 True"
+    },
+    {
+      "check": "출력 검증이 상태에 반영됨",
+      "passed": true,
+      "detail": "output_invalid 0건 (0이어도 정상)"
+    },
+    {
+      "check": "경로가 참조하는 반응이 모두 존재",
+      "passed": true,
+      "detail": "없는 반응 0개"
+    },
+    {
+      "check": "커버리지 계산 정확",
+      "passed": true,
+      "detail": "오차 0건"
+    },
+    {
+      "check": "Top-k 순위와 점수 정렬 일관",
+      "passed": true,
+      "detail": "이상 0건"
+    },
+    {
+      "check": "문헌 검증값과 예측값 구분",
+      "passed": true,
+      "detail": "문헌 확인 반응 0종 (0이어야 한다)"
+    },
+    {
+      "check": "모델이 예측하지 않는 온도를 만들지 않음",
+      "passed": true,
+      "detail": "온도값이 들어간 후보 0개"
+    },
+    {
+      "check": "수율값을 만들지 않음",
+      "passed": true,
+      "detail": "수율값 0건"
+    },
+    {
+      "check": "Phase 4 수율 상태가 not_run",
+      "passed": true,
+      "detail": "후보 8종"
+    },
+    {
+      "check": "DOI·문헌 조건을 만들지 않음",
+      "passed": true,
+      "detail": "DOI 기재 0건"
+    },
+    {
+      "check": "점수를 probability 로 부르지 않음",
+      "passed": true,
+      "detail": "필드: model_score 사용"
+    },
+    {
+      "check": "반응명을 확정 반응명으로 쓰지 않음",
+      "passed": true,
+      "detail": "candidate_only 아닌 반응 0개"
+    },
+    {
+      "check": "요약의 반응 수가 실제와 일치",
+      "passed": true,
+      "detail": "요약 71 / 실제 71"
+    },
+    {
+      "check": "요약의 상태 분포가 실제와 일치",
+      "passed": true,
+      "detail": "일치"
+    },
+    {
+      "check": "보고서 근거 파일이 실제 결과와 일치",
+      "passed": true,
+      "detail": "E01=71 E02=50 E03=69 E04=2"
+    },
+    {
+      "check": "조건 후보 합계 일치",
+      "passed": true,
+      "detail": "1065 / 1065"
+    },
+    {
+      "check": "추론 묶음 실패 없음",
+      "passed": true,
+      "detail": "완료 2, 실패 0"
+    },
+    {
+      "check": "모델 입력 중복 추론 없음",
+      "passed": true,
+      "detail": "모델 입력이 같은 반응은 한 번만 추론하고 결과를 각 reaction_id 에 연결한다. 반응 69종 -> 모델 입력 69개."
+    },
+    {
+      "check": "실행 시간이 실측값",
+      "passed": true,
+      "detail": "누적 27.6초"
+    },
+    {
+      "check": "그림 목록과 실제 파일 일치",
+      "passed": true,
+      "detail": "목록 12장, 없는 파일 0장"
+    },
+    {
+      "check": "타당성 판정이 모든 반응에 있음",
+      "passed": true,
+      "detail": "검토 71종 / 반응 71종"
+    },
+    {
+      "check": "supported 표현을 쓰지 않음",
+      "passed": true,
+      "detail": "판정: not_contradicted, requires_review"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+$ <PYTHON_ENV:core>\python.exe <PROJECT_ROOT>\skill\synthesis-report\scripts\build_phase9_package.py --dir results\reproducibility_validation\acetaminophen\structure_visualization --qc-dir results\reproducibility_validation\acetaminophen\quantum_chemistry --ds-root C:/Program Files/BIOVIA/Discovery Studio 2025 --work-dir <ORGSYN_DATA>\ds_work
+
+--- stdout ---
+판정: CONDITIONAL GO
+  - Discovery Studio 를 실제로 실행해 핵심 분자 3종의 구조를 읽고 MOPAC 원본과 모두 일치함을 확인했다.
+  - 반응 자리 4건의 거리와 표면적을 Discovery Studio 가 계산한 값으로 확보했다.
+  - 보고서용 3D 화면 이미지는 클라이언트 화면이 그려져 있어야 저장되므로 사용자 조작 항목으로 남겼다.
+근거 8건, 구조 파일 3개 보존
+
+--- stderr ---

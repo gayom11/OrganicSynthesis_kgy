@@ -1,0 +1,280 @@
+$ <PYTHON_ENV:core>\python.exe <PROJECT_ROOT>\skill\synthesis-report\scripts\run_phase4.py --yield-dir results\reproducibility_validation\acetaminophen\yield_prediction --route-analysis results\reproducibility_validation\acetaminophen\route_analysis --conditions results\reproducibility_validation\acetaminophen\condition_prediction\predictions\condition_predictions.json --ord-dir <ORGSYN_DATA>\datasets\reactiont5_ord\extracted --repo <ORGSYN_DATA>\repos\ReactionT5 --model-python <PYTHON_ENV:yieldbert>\python.exe --drfp-python <PYTHON_ENV:drfp>\python.exe --analysis-python <PYTHON_ENV:core>\python.exe
+
+--- stdout ---
+
+======================================================================
+[build_inputs] <PYTHON_ENV:core>\python.exe <PROJECT_ROOT>\skill\synthesis-report\scripts\build_yield_inputs.py --route-analysis
+======================================================================
+우선 대상 반응 4개를 자료에서 골랐다: X009(대표 경로), X003(대안 경로), X019(연구용 경로), X020(연구용 경로)
+yield_input_tier1_no_reagent.json             4건
+yield_input_tier1_phase3_top1.json            4건
+yield_input_tier2_no_reagent.json             8건
+yield_input_tier2_phase3_top1.json            8건
+yield_input_all_no_reagent.json              71건
+yield_input_all_phase3_top1.json             71건
+
+매니페스트 저장 완료
+[build_inputs] 완료 (0.1초)
+
+======================================================================
+[infer_targets] <PYTHON_ENV:yieldbert>\python.exe <PROJECT_ROOT>\skill\synthesis-report\scripts\run_reactiont5.py --input
+======================================================================
+입력 4건
+모델 로딩: sagawa/ReactionT5v2-yield
+로딩 2.5초, 파라미터 200.4M
+추론 1.0초 (건당 0.260초)
+저장: results\reproducibility_validation\acetaminophen\yield_prediction\raw_model_outputs\reactiont5_tier1_no_reagent.json
+  잘린 예측 0건 / 입력 절단 0건
+[infer_targets] 완료 (6.6초)
+
+======================================================================
+[infer_targets] <PYTHON_ENV:yieldbert>\python.exe <PROJECT_ROOT>\skill\synthesis-report\scripts\run_reactiont5.py --input
+======================================================================
+입력 4건
+모델 로딩: sagawa/ReactionT5v2-yield
+로딩 2.5초, 파라미터 200.4M
+추론 1.0초 (건당 0.258초)
+저장: results\reproducibility_validation\acetaminophen\yield_prediction\raw_model_outputs\reactiont5_tier1_phase3_top1.json
+  잘린 예측 0건 / 입력 절단 0건
+[infer_targets] 완료 (6.5초)
+
+======================================================================
+[infer_targets] <PYTHON_ENV:yieldbert>\python.exe <PROJECT_ROOT>\skill\synthesis-report\scripts\run_reactiont5.py --input
+======================================================================
+입력 8건
+모델 로딩: sagawa/ReactionT5v2-yield
+로딩 2.5초, 파라미터 200.4M
+추론 2.1초 (건당 0.256초)
+저장: results\reproducibility_validation\acetaminophen\yield_prediction\raw_model_outputs\reactiont5_tier2_no_reagent.json
+  잘린 예측 0건 / 입력 절단 0건
+[infer_targets] 완료 (7.6초)
+
+======================================================================
+[infer_targets] <PYTHON_ENV:yieldbert>\python.exe <PROJECT_ROOT>\skill\synthesis-report\scripts\run_reactiont5.py --input
+======================================================================
+입력 8건
+모델 로딩: sagawa/ReactionT5v2-yield
+로딩 2.5초, 파라미터 200.4M
+추론 2.1초 (건당 0.258초)
+저장: results\reproducibility_validation\acetaminophen\yield_prediction\raw_model_outputs\reactiont5_tier2_phase3_top1.json
+  잘린 예측 0건 / 입력 절단 0건
+[infer_targets] 완료 (7.6초)
+
+======================================================================
+[infer_targets] <PYTHON_ENV:yieldbert>\python.exe <PROJECT_ROOT>\skill\synthesis-report\scripts\run_reactiont5.py --input
+======================================================================
+입력 71건
+모델 로딩: sagawa/ReactionT5v2-yield
+로딩 2.5초, 파라미터 200.4M
+추론 17.8초 (건당 0.250초)
+저장: results\reproducibility_validation\acetaminophen\yield_prediction\raw_model_outputs\reactiont5_all_no_reagent.json
+  잘린 예측 0건 / 입력 절단 0건
+[infer_targets] 완료 (23.3초)
+
+======================================================================
+[infer_targets] <PYTHON_ENV:yieldbert>\python.exe <PROJECT_ROOT>\skill\synthesis-report\scripts\run_reactiont5.py --input
+======================================================================
+입력 71건
+모델 로딩: sagawa/ReactionT5v2-yield
+로딩 2.5초, 파라미터 200.4M
+추론 17.9초 (건당 0.252초)
+저장: results\reproducibility_validation\acetaminophen\yield_prediction\raw_model_outputs\reactiont5_all_phase3_top1.json
+  잘린 예측 0건 / 입력 절단 0건
+[infer_targets] 완료 (23.3초)
+
+======================================================================
+[extract_eval] <PYTHON_ENV:core>\python.exe -I <PROJECT_ROOT>\skill\synthesis-report\scripts\extract_ord_eval_sets.py
+======================================================================
+  50000행 (수율 15108)
+  100000행 (수율 30200)
+  150000행 (수율 45127)
+  200000행 (수율 60155)
+general       1000건  수율 0.0~100.0 평균 63.0
+aryl_cs       1172건  수율 0.0~100.0 평균 63.1
+n_aryl_pz      946건  수율 0.0~100.0 평균 58.7
+pz_ring         19건  수율 6.0~90.0 평균 39.5
+
+전체 227439행 중 유효 수율 68362행
+[extract_eval] 완료 (16.4초)
+
+======================================================================
+[infer_eval] <PYTHON_ENV:yieldbert>\python.exe <PROJECT_ROOT>\skill\synthesis-report\scripts\run_reactiont5.py --input
+======================================================================
+입력 1000건
+모델 로딩: sagawa/ReactionT5v2-yield
+로딩 2.5초, 파라미터 200.4M
+추론 251.9초 (건당 0.252초)
+평가 n=1000  MAE 17.81 %p  RMSE 21.81 %p  R2 0.329849  r 0.574973
+저장: results\reproducibility_validation\acetaminophen\yield_prediction\raw_model_outputs\reactiont5_ord_test_general.json
+  잘린 예측 0건 / 입력 절단 0건
+[infer_eval] 완료 (258.1초)
+
+======================================================================
+[infer_eval] <PYTHON_ENV:yieldbert>\python.exe <PROJECT_ROOT>\skill\synthesis-report\scripts\run_reactiont5.py --input
+======================================================================
+입력 1172건
+모델 로딩: sagawa/ReactionT5v2-yield
+로딩 2.5초, 파라미터 200.4M
+추론 296.5초 (건당 0.253초)
+평가 n=1172  MAE 16.77 %p  RMSE 20.81 %p  R2 0.362929  r 0.606589
+저장: results\reproducibility_validation\acetaminophen\yield_prediction\raw_model_outputs\reactiont5_ord_test_aryl_cs.json
+  잘린 예측 0건 / 입력 절단 3건
+[infer_eval] 완료 (302.8초)
+
+======================================================================
+[infer_eval] <PYTHON_ENV:yieldbert>\python.exe <PROJECT_ROOT>\skill\synthesis-report\scripts\run_reactiont5.py --input
+======================================================================
+입력 946건
+모델 로딩: sagawa/ReactionT5v2-yield
+로딩 2.5초, 파라미터 200.4M
+추론 239.2초 (건당 0.253초)
+평가 n=946  MAE 17.56 %p  RMSE 21.69 %p  R2 0.305303  r 0.554378
+저장: results\reproducibility_validation\acetaminophen\yield_prediction\raw_model_outputs\reactiont5_ord_test_n_aryl_pz.json
+  잘린 예측 0건 / 입력 절단 0건
+[infer_eval] 완료 (245.6초)
+
+======================================================================
+[infer_eval] <PYTHON_ENV:yieldbert>\python.exe <PROJECT_ROOT>\skill\synthesis-report\scripts\run_reactiont5.py --input
+======================================================================
+입력 19건
+모델 로딩: sagawa/ReactionT5v2-yield
+로딩 2.5초, 파라미터 200.4M
+추론 4.9초 (건당 0.256초)
+평가 n=19  MAE 23.01 %p  RMSE 25.10 %p  R2 -0.174339  r 0.386132
+저장: results\reproducibility_validation\acetaminophen\yield_prediction\raw_model_outputs\reactiont5_ord_test_pz_ring.json
+  잘린 예측 0건 / 입력 절단 0건
+[infer_eval] 완료 (10.4초)
+
+======================================================================
+[controls] <PYTHON_ENV:yieldbert>\python.exe <PROJECT_ROOT>\skill\synthesis-report\scripts\run_reactiont5.py --input
+======================================================================
+[controls] 실패 (종료 코드 1, 0.1초)
+
+======================================================================
+[controls] <PYTHON_ENV:yieldbert>\python.exe <PROJECT_ROOT>\skill\synthesis-report\scripts\run_yieldbert_uspto.py --input
+======================================================================
+[controls] 실패 (종료 코드 1, 3.0초)
+
+======================================================================
+[controls] <PYTHON_ENV:yieldbert>\python.exe <PROJECT_ROOT>\skill\synthesis-report\scripts\run_yieldbert_uspto.py --input
+======================================================================
+[controls] 실패 (종료 코드 1, 2.9초)
+
+======================================================================
+[audit] <PYTHON_ENV:core>\python.exe -I <PROJECT_ROOT>\skill\synthesis-report\scripts\audit_yield_dataset.py
+======================================================================
+대상 반응 키 71개
+[audit] 실패 (종료 코드 1, 0.2초)
+
+======================================================================
+[similarity] <PYTHON_ENV:drfp>\python.exe <PROJECT_ROOT>\skill\synthesis-report\scripts\compute_reaction_similarity.py --targets
+======================================================================
+[similarity] 실패 (종료 코드 1, 0.4초)
+
+======================================================================
+[assess] <PYTHON_ENV:core>\python.exe <PROJECT_ROOT>\skill\synthesis-report\scripts\assess_yield_applicability.py --yield-dir
+======================================================================
+ord_test_general     n= 1000  R2 0.329849  MAE 17.8061  예측sd 14.68 / 실제sd 26.66  [독립]
+ord_test_aryl_cs     n= 1172  R2 0.362929  MAE 16.766  예측sd 14.49 / 실제sd 26.08  [독립]
+ord_test_n_aryl_pz   n=  946  R2 0.305303  MAE 17.5562  예측sd 14.31 / 실제sd 26.04  [독립]
+ord_test_pz_ring     n=   19  R2 -0.174339  MAE 23.0121  예측sd 8.55 / 실제sd 23.80  [독립]
+없음: reactiont5_bh_test1_heldout.json
+없음: reactiont5_bh400.json
+
+판정 결과:
+  no_reagent     not_applicable   71건
+  phase3_top1    not_applicable   71건
+
+저장: applicability_assessment.csv / heldout_metrics.json / baseline_comparison.csv / validation_predictions.csv
+[assess] 완료 (0.1초)
+
+======================================================================
+[consolidate] <PYTHON_ENV:core>\python.exe <PROJECT_ROOT>\skill\synthesis-report\scripts\consolidate_yields.py --yield-dir
+======================================================================
+예측 142행 (유효 0 / 미채택 142)
+미채택 사유 분포: {'not_applicable': 142}
+경로 50개, 유효 수율이 하나라도 있는 경로 0개
+선정 경로: R009(primary_route), R003(alternative_route), R019(research_route)
+저장 완료
+[consolidate] 완료 (0.1초)
+
+======================================================================
+[figures] <PYTHON_ENV:core>\python.exe <PROJECT_ROOT>\skill\synthesis-report\scripts\make_phase4_figures.py --yield-dir
+======================================================================
+  p4_fig01_r2_by_eval_set.png
+  p4_fig02_model_vs_baseline_mae.png
+  p4_fig03_prediction_spread.png
+  p4_fig05_pred_vs_true.png
+  p4_fig06_distribution.png
+  p4_fig07_selected_routes.png
+
+그림 6개 생성
+[figures] 완료 (0.9초)
+
+======================================================================
+[verify] <PYTHON_ENV:core>\python.exe <PROJECT_ROOT>\skill\synthesis-report\scripts\verify_phase4.py --yield-dir
+======================================================================
+[verify] 실패 (종료 코드 1, 0.1초)
+
+======================================================================
+성공 15 / 실패 6 / 건너뜀 0
+
+--- stderr ---
+Traceback (most recent call last):
+  File "<PROJECT_ROOT>\skill\synthesis-report\scripts\run_reactiont5.py", line 322, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "<PROJECT_ROOT>\skill\synthesis-report\scripts\run_reactiont5.py", line 219, in main
+    with open(args.input, encoding="utf-8") as fh:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'results\\reproducibility_validation\\acetaminophen\\yield_prediction\\raw\\eval_input_controls.json'
+<PYTHON_ENV:yieldbert>\Lib\site-packages\rxnfp\tokenization.py:14: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+Traceback (most recent call last):
+  File "<PROJECT_ROOT>\skill\synthesis-report\scripts\run_yieldbert_uspto.py", line 188, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "<PROJECT_ROOT>\skill\synthesis-report\scripts\run_yieldbert_uspto.py", line 79, in main
+    inner = [d for d in sorted(os.listdir(base))
+                               ^^^^^^^^^^^^^^^^
+FileNotFoundError: [WinError 3] 지정된 경로를 찾을 수 없습니다: '<ORGSYN_DATA>\\repos\\ReactionT5\\trained_models\\uspto\\uspto_gram_smooth_random_test_epochs_2_pretrained'
+<PYTHON_ENV:yieldbert>\Lib\site-packages\rxnfp\tokenization.py:14: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+Traceback (most recent call last):
+  File "<PROJECT_ROOT>\skill\synthesis-report\scripts\run_yieldbert_uspto.py", line 188, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "<PROJECT_ROOT>\skill\synthesis-report\scripts\run_yieldbert_uspto.py", line 79, in main
+    inner = [d for d in sorted(os.listdir(base))
+                               ^^^^^^^^^^^^^^^^
+FileNotFoundError: [WinError 3] 지정된 경로를 찾을 수 없습니다: '<ORGSYN_DATA>\\repos\\ReactionT5\\trained_models\\uspto\\uspto_milligram_smooth_random_test_epochs_2_pretrained'
+Traceback (most recent call last):
+  File "<PROJECT_ROOT>\skill\synthesis-report\scripts\audit_yield_dataset.py", line 272, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "<PROJECT_ROOT>\skill\synthesis-report\scripts\audit_yield_dataset.py", line 105, in main
+    with open(args.bh_reference, encoding="utf-8") as fh:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'results\\reproducibility_validation\\acetaminophen\\yield_prediction\\raw\\eval_input_bh_test1to4_heldout.json'
+Traceback (most recent call last):
+  File "<PROJECT_ROOT>\skill\synthesis-report\scripts\compute_reaction_similarity.py", line 157, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "<PROJECT_ROOT>\skill\synthesis-report\scripts\compute_reaction_similarity.py", line 52, in main
+    rf = load(args.reference)
+         ^^^^^^^^^^^^^^^^^^^^
+  File "<PROJECT_ROOT>\skill\synthesis-report\scripts\compute_reaction_similarity.py", line 48, in load
+    with open(p, encoding="utf-8") as fh:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'results\\reproducibility_validation\\acetaminophen\\yield_prediction\\raw\\eval_input_bh_test1_heldout.json'
+Traceback (most recent call last):
+  File "<PROJECT_ROOT>\skill\synthesis-report\scripts\verify_phase4.py", line 163, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "<PROJECT_ROOT>\skill\synthesis-report\scripts\verify_phase4.py", line 47, in main
+    man = load(MF, "yield_inference_manifest.json")
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<PROJECT_ROOT>\skill\synthesis-report\scripts\verify_phase4.py", line 13, in load
+    with open(os.path.join(*p), encoding="utf-8") as fh:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'results\\reproducibility_validation\\acetaminophen\\yield_prediction\\manifests\\yield_inference_manifest.json'

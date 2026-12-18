@@ -1,0 +1,12 @@
+$ <PYTHON_ENV:core>\python.exe <PROJECT_ROOT>\skill\synthesis-report\scripts\build_opencode_package.py --root <PROJECT_ROOT> --results-dir results/reproducibility_validation/acetaminophen
+
+--- stdout ---
+OpenCode 입력 묶음
+  따라 할 순서: results\reproducibility_validation\acetaminophen\report_generation\RUN_IN_OPENCODE.md
+  합친 입력: results\reproducibility_validation\acetaminophen\report_generation\solar_pro4_full_prompt.md
+    1054줄, 55640바이트, 토큰 어림 22256
+    SKILL.md 516줄 전문 포함 (요약 아님)
+  입력 매니페스트: results\reproducibility_validation\acetaminophen\report_generation\input_manifest.json
+    근거 파일 해시 15개, 그림 7개
+
+--- stderr ---

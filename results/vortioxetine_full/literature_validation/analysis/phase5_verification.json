@@ -1,0 +1,85 @@
+{
+ "verified_at": "2026-12-15T13:43:23Z",
+ "purpose": "Phase 5 종료 시점의 무결성 및 회귀 검증 기록 (§20).",
+ "baseline": "results/vortioxetine_full/literature_validation/baseline_hashes.json (Phase 5 시작 시점, 288개 파일)",
+ "groups": {
+  "phase1_raw": {
+   "total": 19,
+   "identical": 19,
+   "changed": 0,
+   "missing": 0
+  },
+  "phase2_full_analysis": {
+   "total": 85,
+   "identical": 85,
+   "changed": 0,
+   "missing": 0
+  },
+  "phase3_condition_prediction": {
+   "total": 56,
+   "identical": 56,
+   "changed": 0,
+   "missing": 0
+  },
+  "phase4_yield_prediction": {
+   "total": 74,
+   "identical": 74,
+   "changed": 0,
+   "missing": 0
+  },
+  "professor_example": {
+   "total": 25,
+   "identical": 25,
+   "changed": 0,
+   "missing": 0
+  },
+  "docs": {
+   "total": 27,
+   "identical": 25,
+   "changed": 2,
+   "missing": 0
+  },
+  "skill": {
+   "total": 2,
+   "identical": 1,
+   "changed": 1,
+   "missing": 0
+  }
+ },
+ "total_files": 288,
+ "identical": 285,
+ "changed_files": [
+  "docs/reuse_log.md",
+  "docs/validation_and_corrections.md",
+  "skill/synthesis-report/SKILL.md"
+ ],
+ "changed_as_intended": [
+  "docs/reuse_log.md",
+  "docs/validation_and_corrections.md",
+  "skill/synthesis-report/SKILL.md"
+ ],
+ "unexpected_changes": [],
+ "result_data_intact": true,
+ "note": "Phase 1~4 의 결과 데이터와 교수님 예제 259개 파일은 전부 그대로다. 변경된 3건은 Phase 5 가 의도적으로 갱신한 문서와 Skill 이며 docs/reuse_log.md 에 기록했다.",
+ "tests": {
+  "route_analysis": 59,
+  "condition_prediction": 52,
+  "yield_prediction": 44,
+  "literature_validation": 35,
+  "total": 190,
+  "all_passed": true
+ },
+ "reproducibility": {
+  "method": "저장된 literature_evidence.json 에서 분석 스크립트 6종을 재실행하고 generated_at / verified_at 타임스탬프를 제외하고 바이트 비교했다.",
+  "files_compared": 17,
+  "identical": 17,
+  "differing": 0,
+  "live_call_exclusion": "source_verification.json 은 실시간 네트워크 호출 결과이므로 재현성 보장 대상이 아니다. 이번 재현 실행에서는 verify_sources.py 를 다시 호출하지 않았다 (§20 재현성 항목)."
+ },
+ "semantic_checker": {
+  "phase5_checks": 10,
+  "tested_with": "일부러 틀리게 쓴 보고서 10문장 + 올바르게 쓴 대조군 10문장",
+  "flagged_in_bad_report": 12,
+  "false_positives_in_good_report": 0
+ }
+}

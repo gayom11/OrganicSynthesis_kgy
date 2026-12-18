@@ -1,0 +1,47 @@
+{
+ "purpose": "이 Skill 을 다른 코딩 하네스에서 쓸 수 있는지 본다.",
+ "what_was_actually_tested": [
+  {
+   "check": "하네스 전용 API 를 쓰지 않는가",
+   "method": "scripts/*.py 에서 claude_code 등 하네스 전용 임포트를 찾는다",
+   "result": "없음",
+   "portable": true
+  },
+  {
+   "check": "명령줄만으로 실행 계획이 나오는가",
+   "method": "run_pipeline.py --mode preflight 를 직접 실행",
+   "result": "종료 코드 0, 단계 23개 출력",
+   "portable": true
+  },
+  {
+   "check": "SKILL.md 가 특정 하네스의 도구 이름에 기대는가",
+   "method": "SKILL.md 에서 도구 이름을 찾는다",
+   "result": "없음",
+   "portable": true
+  },
+  {
+   "check": "외부 프로그램 경로를 환경 변수로 받는가",
+   "method": "run_pipeline.py 에서 환경 변수 이름을 찾는다",
+   "result": "5개 사용: MOPAC_EXE, EPISUITE_DIR, DSV_ROOT, ASKCOS_URL, ORGSYN_REPOS_DIR",
+   "portable": true
+  }
+ ],
+ "portable": true,
+ "tested_harnesses": [
+  "Claude Code"
+ ],
+ "not_tested": [
+  "OpenCode",
+  "Pi",
+  "Feynman"
+ ],
+ "why_not_tested": "이 환경에 설치되어 있지 않다. 설치하지 않았으므로 실제로 돌려 보지 않았다. 돌려 봤다고 쓰지 않는다.",
+ "what_portability_means_here": "하네스 전용 API 를 쓰지 않고, 명령줄만으로 전체 실행이 되며, 경로를 환경 변수로 받는다는 뜻이다. 다른 하네스에서 실제로 동작함을 확인한 것은 아니다.",
+ "how_to_run_elsewhere": [
+  "1. environments/README.md 대로 Python 환경을 만든다",
+  "2. .env.example 을 복사해 .env 를 만들고 경로를 채운다",
+  "3. run_pipeline.py --mode preflight 로 준비 상태를 본다",
+  "4. run_pipeline.py --mode full 로 실행한다",
+  "하네스가 Python 을 실행할 수 있으면 된다. 특별한 통합은 없다."
+ ]
+}

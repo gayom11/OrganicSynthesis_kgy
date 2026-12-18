@@ -1,0 +1,8 @@
+$ <PYTHON_ENV:core>\python.exe <PROJECT_ROOT>\skill\synthesis-report\scripts\collect_results.py --dir <HOME>\AppData\Local\Temp\claude\s\663405288581\scratchpad\repro\acetaminophen
+
+--- stdout ---
+summary.json, tables/ 생성: <HOME>\AppData\Local\Temp\claude\s\663405288581\scratchpad\repro\acetaminophen
+  경로 단계 2개, 조건 모델 상태 {'askcos': 'success', 'parrot': 'success'}, 수율 보고 가능 False
+names.json 에 없는 화합물(이름을 만들지 않았다): CC(=O)O, CC(=O)OC(C)=O, CCO, CCOC(C)=O, CO, Cl, Nc1ccc(O)cc1, O, [H][H], [Pd]
+
+--- stderr ---

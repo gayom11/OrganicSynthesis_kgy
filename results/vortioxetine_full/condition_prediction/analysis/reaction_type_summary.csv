@@ -1,0 +1,7 @@
+﻿reaction_type,reaction_count,with_conditions,predicted,reused,other_status,coverage_numerator,coverage_denominator,coverage_rate,top1_catalyst_most_common,top1_catalyst_count,top1_solvent_most_common,top1_solvent_count,top1_reagent_most_common,top1_reagent_count,distinct_condition_combinations,total_condition_candidates,model_score_min,model_score_median,model_score_max,small_sample
+C-S 결합 형성,175,175,174,1,0,175,175,1.0,(없음),115,CN(C)C=O,93,O=C([O-])[O-].[K+].[K+],66,649,2625,-13.5686,-4.7639,-0.9812,False
+C-N 결합 형성,78,78,77,1,0,78,78,1.0,(없음),69,ClCCl,24,(없음),23,414,1170,-13.8901,-5.0226,-0.8386,False
+작용기 변환,45,45,45,0,0,45,45,1.0,(없음),33,CCO,13,(없음),10,280,675,-13.046,-5.0607,-0.5929,False
+기타 반응,38,38,38,0,0,38,38,1.0,(없음),36,ClCCl,20,CCN(CC)CC,13,255,570,-11.2761,-4.8392,-0.8654,False
+고리 형성 (C-N 2개),20,20,20,0,0,20,20,1.0,(없음),20,CCO,4,Cl,11,191,300,-15.7148,-6.0146,-0.5633,False
+C-O 결합 형성,1,1,1,0,0,1,1,1.0,(없음),1,c1ccccc1,1,c1ccncc1,1,15,15,-8.4514,-4.2011,-2.5094,True

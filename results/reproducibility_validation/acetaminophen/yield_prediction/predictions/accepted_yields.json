@@ -1,0 +1,6 @@
+{
+  "count": 0,
+  "criteria_reference": "analysis/heldout_metrics.json 의 criteria",
+  "note": "적용 가능성 판정이 applicable 인 반응만 담는다. 비어 있다면 유효한 수율 예측값을 확보하지 못했다는 뜻이다.",
+  "items": []
+}

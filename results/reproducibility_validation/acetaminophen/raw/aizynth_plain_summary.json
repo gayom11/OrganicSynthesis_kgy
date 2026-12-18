@@ -1,0 +1,597 @@
+{
+  "label": "plain",
+  "target_smiles": "CC(=O)NC1=CC=C(C=C1)O",
+  "target_in_selected_stock_before_search": true,
+  "exclude_target_from_stock": true,
+  "selected_expansion_policy": [
+    "uspto"
+  ],
+  "selected_stock": [
+    "zinc"
+  ],
+  "limits": {
+    "max_transforms": 5,
+    "iteration_limit": 180,
+    "time_limit": 60,
+    "return_first": false
+  },
+  "seed": 42,
+  "elapsed_seconds": 2.2542,
+  "statistics": {
+    "target": "CC(=O)Nc1ccc(O)cc1",
+    "search_time": 2.2521865367889404,
+    "first_solution_time": 0.021094799041748047,
+    "first_solution_iteration": 1,
+    "number_of_nodes": 148,
+    "max_transforms": 5,
+    "max_children": 31,
+    "number_of_routes": 88,
+    "number_of_solved_routes": 43,
+    "top_score": 0.9976287063411217,
+    "is_solved": true,
+    "number_of_steps": 1,
+    "number_of_precursors": 2,
+    "number_of_precursors_in_stock": 2,
+    "precursors_in_stock": "CC(=O)OC(C)=O, Nc1ccc(O)cc1",
+    "precursors_not_in_stock": "",
+    "precursors_availability": "zinc;zinc",
+    "policy_used_counts": {
+      "uspto": 147
+    },
+    "profiling": {
+      "expansion_calls": 68,
+      "reactants_generations": 1036,
+      "iterations": 180
+    }
+  },
+  "solved_leaf_node_count": 43,
+  "leaf_node_count": 88,
+  "model_route_collection_count": 43,
+  "route_count_exported": 43,
+  "export_limit": null,
+  "export_truncated": false,
+  "route_count_notice": "solved_leaf_node_count 는 MCTS 말단 노드 수이고 경로 수가 아니다. model_route_collection_count 는 모델이 자체 중복 제거 후 모아 준 경로 수다. route_count_exported 는 실제로 저장한 경로 수다. 세 값은 서로 다른 뜻이므로 바꿔 쓰지 않는다.",
+  "routes": [
+    {
+      "index": 0,
+      "score": 0.9976287063411217,
+      "number_of_steps": 1,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "CC(=O)OC(C)=O",
+        "Nc1ccc(O)cc1"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 1,
+      "score": 0.9976287063411217,
+      "number_of_steps": 1,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "CC(=O)OC(C)=O",
+        "O=[N+]([O-])c1ccc(O)cc1"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 2,
+      "score": 0.9976287063411217,
+      "number_of_steps": 1,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "COc1ccc(NC(C)=O)cc1"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 3,
+      "score": 0.9976287063411217,
+      "number_of_steps": 1,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "CC(=O)Cl",
+        "Nc1ccc(O)cc1"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 4,
+      "score": 0.9976287063411217,
+      "number_of_steps": 1,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "CC(=O)Nc1ccc(OC(C)=O)cc1"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 5,
+      "score": 0.9976287063411217,
+      "number_of_steps": 1,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "CC(=O)Nc1ccc(OCc2ccccc2)cc1"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 6,
+      "score": 0.9976287063411217,
+      "number_of_steps": 1,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "COCOc1ccc(NC(C)=O)cc1"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 7,
+      "score": 0.9976287063411217,
+      "number_of_steps": 1,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "CC(=O)O",
+        "O=[N+]([O-])c1ccc(O)cc1"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 8,
+      "score": 0.9976287063411217,
+      "number_of_steps": 1,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "CC(=O)O",
+        "Nc1ccc(O)cc1"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 9,
+      "score": 0.9976287063411217,
+      "number_of_steps": 1,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "CC(=O)Nc1ccc(OC(C)(C)C)cc1"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 10,
+      "score": 0.9976287063411217,
+      "number_of_steps": 1,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "CC(N)=O",
+        "Oc1ccc(Br)cc1"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 11,
+      "score": 0.9976287063411217,
+      "number_of_steps": 1,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "CC(=O)Cl",
+        "O=[N+]([O-])c1ccc(O)cc1"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 12,
+      "score": 0.9976287063411217,
+      "number_of_steps": 1,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "C=CCOc1ccc(NC(C)=O)cc1"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 13,
+      "score": 0.9976287063411217,
+      "number_of_steps": 1,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "NC(N)=O",
+        "CC(=O)Nc1ccc(N)cc1"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 14,
+      "score": 0.9976287063411217,
+      "number_of_steps": 1,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "CC(=O)Nc1ccc(C=O)cc1"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 15,
+      "score": 0.9976287063411217,
+      "number_of_steps": 1,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "Nc1ccc(O)cc1",
+        "CC(=O)n1ccnc1"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 16,
+      "score": 0.9976287063411217,
+      "number_of_steps": 1,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "COC(=O)Oc1ccc(NC(C)=O)cc1"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 17,
+      "score": 0.9976287063411217,
+      "number_of_steps": 1,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "CC(=O)Nc1ccc(O)c(Br)c1"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 18,
+      "score": 0.994039853898894,
+      "number_of_steps": 2,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "CC(=O)OC(C)=O",
+        "Nc1ccc(O)cc1Br"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 19,
+      "score": 0.994039853898894,
+      "number_of_steps": 2,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "CC(=O)Cl",
+        "Nc1ccc(O)cc1Br"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 20,
+      "score": 0.994039853898894,
+      "number_of_steps": 2,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "CC(=O)OC(C)=O",
+        "O=[N+]([O-])c1ccc(O)cc1Br"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 21,
+      "score": 0.994039853898894,
+      "number_of_steps": 2,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "COc1ccc(NC(C)=O)c(Br)c1"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 22,
+      "score": 0.994039853898894,
+      "number_of_steps": 2,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "O=NOCc1ccccc1",
+        "CC(=O)Nc1ccc(N)cc1"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 23,
+      "score": 0.994039853898894,
+      "number_of_steps": 2,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "CC(=O)OC(C)=O",
+        "Nc1ccc(OC(=O)c2ccccc2)cc1"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 24,
+      "score": 0.994039853898894,
+      "number_of_steps": 2,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "CC(=O)Cl",
+        "Nc1ccc(OC(=O)c2ccccc2)cc1"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 25,
+      "score": 0.994039853898894,
+      "number_of_steps": 2,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "CC(=O)OC(C)=O",
+        "O=C(Oc1ccc([N+](=O)[O-])cc1)c1ccccc1"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 26,
+      "score": 0.9865529289315002,
+      "number_of_steps": 3,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "CC(=O)OC(C)=O",
+        "C1=COCCC1",
+        "O=[N+]([O-])c1ccc(O)cc1"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 27,
+      "score": 0.9865529289315002,
+      "number_of_steps": 3,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "CC(=O)O",
+        "C1=COCCC1",
+        "O=[N+]([O-])c1ccc(O)cc1"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 28,
+      "score": 0.9865529289315002,
+      "number_of_steps": 3,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "CC(N)=O",
+        "O=C(Cl)c1ccccc1",
+        "Oc1ccc(Br)cc1"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 29,
+      "score": 0.975,
+      "number_of_steps": 4,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "CC(=O)OC(C)=O",
+        "C1=COCCC1",
+        "O=[N+]([O-])c1ccc(O)cc1"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 30,
+      "score": 0.975,
+      "number_of_steps": 4,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "CC(=O)Cl",
+        "C1=COCCC1",
+        "O=[N+]([O-])c1ccc(O)cc1"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 31,
+      "score": 0.975,
+      "number_of_steps": 4,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "CC(=O)O",
+        "C1=COCCC1",
+        "O=[N+]([O-])c1ccc(O)cc1"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 32,
+      "score": 0.9634470710684997,
+      "number_of_steps": 5,
+      "solved_in_stock": true,
+      "leaf_smiles": [
+        "CC(=O)OC(C)=O",
+        "Nc1ccc(O)cc1",
+        "O=C(O)c1cccc([N+](=O)[O-])c1"
+      ],
+      "leaves_not_in_stock": []
+    },
+    {
+      "index": 33,
+      "score": 0.7374999999999999,
+      "number_of_steps": 4,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "Nc1ccc(O)cc1",
+        "CC(=O)OC(C)=O",
+        "CC(=O)OC(C)=O",
+        "O=Cc1c2ccccc2c(CO)c2ccccc12"
+      ],
+      "leaves_not_in_stock": [
+        "O=Cc1c2ccccc2c(CO)c2ccccc12"
+      ]
+    },
+    {
+      "index": 34,
+      "score": 0.7259470710684996,
+      "number_of_steps": 5,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "Nc1ccc(O)cc1",
+        "CC(=O)OC(C)=O",
+        "CC(=O)OC(C)=O",
+        "O=Cc1c2ccccc2c(C=O)c2ccccc12"
+      ],
+      "leaves_not_in_stock": [
+        "O=Cc1c2ccccc2c(C=O)c2ccccc12"
+      ]
+    },
+    {
+      "index": 35,
+      "score": 0.6773731872322274,
+      "number_of_steps": 2,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "Nc1ccc(O)cc1",
+        "CC(=O)OC(C)=O",
+        "CC(=O)OCc1c2ccccc2c(CO)c2ccccc12"
+      ],
+      "leaves_not_in_stock": [
+        "CC(=O)OCc1c2ccccc2c(CO)c2ccccc12"
+      ]
+    },
+    {
+      "index": 36,
+      "score": 0.6773731872322274,
+      "number_of_steps": 2,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "Nc1ccc(O)cc1",
+        "CC(=O)O",
+        "CC(=O)OCc1c2ccccc2c(CCl)c2ccccc12"
+      ],
+      "leaves_not_in_stock": [
+        "CC(=O)OCc1c2ccccc2c(CCl)c2ccccc12"
+      ]
+    },
+    {
+      "index": 37,
+      "score": 0.6698862622648335,
+      "number_of_steps": 3,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "Nc1ccc(O)cc1",
+        "CC(=O)OC(C)=O",
+        "CC(=O)OCc1c2ccccc2c(C=O)c2ccccc12"
+      ],
+      "leaves_not_in_stock": [
+        "CC(=O)OCc1c2ccccc2c(C=O)c2ccccc12"
+      ]
+    },
+    {
+      "index": 38,
+      "score": 0.6698862622648335,
+      "number_of_steps": 3,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "CC(=O)O",
+        "O=[N+]([O-])c1ccc(O)cc1",
+        "CC(C)[Si](OS(=O)(=O)C(F)(F)F)(C(C)C)C(C)C"
+      ],
+      "leaves_not_in_stock": [
+        "CC(C)[Si](OS(=O)(=O)C(F)(F)F)(C(C)C)C(C)C"
+      ]
+    },
+    {
+      "index": 39,
+      "score": 0.6583333333333333,
+      "number_of_steps": 4,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "Nc1ccc(O)cc1",
+        "CC(=O)O",
+        "C=O",
+        "Cl",
+        "CC(=O)OC(C)=O",
+        "OCc1c2ccccc2cc2ccccc12"
+      ],
+      "leaves_not_in_stock": [
+        "C=O",
+        "Cl"
+      ]
+    },
+    {
+      "index": 40,
+      "score": 0.6583333333333333,
+      "number_of_steps": 4,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "CC(=O)OC(C)=O",
+        "O=[N+]([O-])c1ccc(O)cc1",
+        "CC(C)[Si](OS(=O)(=O)C(F)(F)F)(C(C)C)C(C)C"
+      ],
+      "leaves_not_in_stock": [
+        "CC(C)[Si](OS(=O)(=O)C(F)(F)F)(C(C)C)C(C)C"
+      ]
+    },
+    {
+      "index": 41,
+      "score": 0.6583333333333333,
+      "number_of_steps": 4,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "CC(=O)Cl",
+        "O=[N+]([O-])c1ccc(O)cc1",
+        "CC(C)[Si](OS(=O)(=O)C(F)(F)F)(C(C)C)C(C)C"
+      ],
+      "leaves_not_in_stock": [
+        "CC(C)[Si](OS(=O)(=O)C(F)(F)F)(C(C)C)C(C)C"
+      ]
+    },
+    {
+      "index": 42,
+      "score": 0.6583333333333333,
+      "number_of_steps": 4,
+      "solved_in_stock": false,
+      "leaf_smiles": [
+        "CC(=O)O",
+        "O=[N+]([O-])c1ccc(O)cc1",
+        "CC(C)[Si](OS(=O)(=O)C(F)(F)F)(C(C)C)C(C)CBr"
+      ],
+      "leaves_not_in_stock": [
+        "CC(C)[Si](OS(=O)(=O)C(F)(F)F)(C(C)C)C(C)CBr"
+      ]
+    }
+  ],
+  "environment": {
+    "run_id": "aizynth-20261217T104833Z",
+    "started_at": "2026-12-17T10:48:33+00:00",
+    "python": "3.11.18",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "aizynthfinder": "4.4.1",
+    "rdkit": "2023.9.6",
+    "onnxruntime": "1.19.2",
+    "command": "C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy\\skill\\synthesis-report\\scripts\\run_aizynthfinder.py --out results\\reproducibility_validation\\acetaminophen --name acetaminophen --smiles CC(=O)NC1=CC=C(C=C1)O --data-dir C:\\Users\\KKY\\AppData\\Local\\organic_synthesis_kgy\\models\\aizynthfinder --seed 42",
+    "data_dir": "C:\\Users\\KKY\\AppData\\Local\\organic_synthesis_kgy\\models\\aizynthfinder",
+    "data_file_sha256": {
+      "uspto_model.onnx": "bd0a3cb74cd7068de474c8fb789a00a66bc42c75636d66510ccac585ebe928f8",
+      "uspto_templates.csv.gz": "a4f1945e90cfa195538320833d68aed38f14e2fcc2f8afb5d958bc920edcafbe",
+      "zinc_stock.hdf5": "99d39a6f807c3e815487500bafc2b4a9dc66a31af189e3b1776874fb0d4a188d"
+    }
+  },
+  "multistep_solved_route_indices": [
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32
+  ],
+  "maximum_solved_depth": 5,
+  "error": null
+}

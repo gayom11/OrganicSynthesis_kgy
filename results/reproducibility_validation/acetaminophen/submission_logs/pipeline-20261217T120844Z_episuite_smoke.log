@@ -1,0 +1,26 @@
+$ <PYTHON_ENV:core>\python.exe <PROJECT_ROOT>\skill\synthesis-report\scripts\smoke_test_episuite.py --smoke-dir results\reproducibility_validation\acetaminophen\physicochemical_properties\smoke_test --parsed results\reproducibility_validation\acetaminophen\physicochemical_properties\parsed\parsed_properties.json --run-manifest results\reproducibility_validation\acetaminophen\physicochemical_properties\run_manifest.json --input-smi results\reproducibility_validation\acetaminophen\physicochemical_properties\logs\run_input.smi
+
+--- stdout ---
+필수 항목 9/10 통과
+  [통과] EPI Suite 모듈이 실제로 실행됐다
+  [실패] 입력한 SMILES 가 출력에 그대로 echo 됐다
+  [통과] MPBPWIN 모듈이 결과를 냈다
+  [통과] 끓는점 예측값이 출력에 있다
+  [통과] 녹는점 예측값이 출력에 있다
+  [통과] 결과 파일이 저장됐다
+  [통과] 저장된 출력이 실제로 파싱됐다
+  [통과] 실험값과 예측값이 서로 다른 필드에 들어갔다
+  [통과] 값마다 단위와 조건이 기록됐다
+  [통과] 입력한 분자가 빠짐없이 결과에 나타났다
+
+  M01       실험 BP 117.9   MP 16.635   | 예측 BP 122.3   MP -21.26   (차이 BP 4.4, MP -37.9)
+  M02       실험 BP 284.0   MP 187.5    | 예측 BP 241.84  MP 53.57    (차이 BP -42.16, MP -133.93)
+  M03       실험 BP None    MP 170.0    | 예측 BP 340.65  MP 119.92   (차이 BP None, MP -50.08)
+  M04       실험 BP 335.0   MP 131.0    | 예측 BP 328.74  MP 106.95   (차이 BP -6.26, MP -24.05)
+  M05       실험 BP 139.5   MP -73.0    | 예측 BP 52.62   MP -95.1    (차이 BP -86.88, MP -22.1)
+  M06       실험 BP None    MP None     | 예측 BP 286.06  MP 84.51    (차이 BP None, MP None)
+  M07       실험 BP None    MP None     | 예측 BP 371.48  MP 148.78   (차이 BP None, MP None)
+
+저장: results\reproducibility_validation\acetaminophen\physicochemical_properties\smoke_test\smoke_test_results.json
+
+--- stderr ---

@@ -1,0 +1,42 @@
+{
+ "status": "pending_user_action",
+ "why": "Discovery Studio 의 SaveImage 는 클라이언트 화면이 실제로 그려져 있어야 파일을 만든다. 백그라운드 세션에서는 창을 앞으로 가져올 수 없어 이 조건을 만들지 못했다.",
+ "evidence_of_attempt": {
+  "script_ran_in_client": true,
+  "proof": "ds_render.pl 이 클라이언트 안에서 실행되어 대상 분자(M03), 원자 수(43), 반응 자리(6,7,12,13,14)를 정확히 기록했다.",
+  "one_image_succeeded_earlier": "사용자가 창을 띄워 둔 상태에서는 SaveImage(path,'png') 가 실제로 파일을 만들었다 (45,875 bytes).",
+  "blocked_calls": [
+   "SetForegroundWindow -> False",
+   "SendInput -> 0"
+  ]
+ },
+ "user_steps": [
+  "Discovery Studio Visualizer 창을 클릭해 앞으로 가져온다.",
+  "File > Open 으로 C:/Users/KKY/AppData/Local/organic_synthesis_kgy/ds_render/ds_render.pl 을 연다.",
+  "실행이 끝날 때까지 Discovery Studio 창을 계속 앞에 둔다.",
+  "끝나면 알려 준다. 나머지(이미지 검증, 통합 반영)는 자동으로 처리한다."
+ ],
+ "prepared_files": {
+  "work_dir": "C:/Users/KKY/AppData/Local/organic_synthesis_kgy/ds_render",
+  "render_script": "C:/Users/KKY/AppData/Local/organic_synthesis_kgy/ds_render/ds_render.pl",
+  "job_file": "C:/Users/KKY/AppData/Local/organic_synthesis_kgy/ds_render/ds_render_job.json",
+  "input_structures": "C:/Users/KKY/AppData/Local/organic_synthesis_kgy/ds_render/in",
+  "output_dir": "C:/Users/KKY/AppData/Local/organic_synthesis_kgy/ds_render/out",
+  "script_copy_in_repo": "skill/synthesis-report/scripts/ds_render.pl",
+  "note": "작업 폴더를 임시 경로에서 영구 경로로 옮겼다. ASCII 전용 경로다."
+ },
+ "command": "Discovery Studio Visualizer 창을 앞으로 가져온 뒤 File > Open 으로 C:/Users/KKY/AppData/Local/organic_synthesis_kgy/ds_render/ds_render.pl 을 연다. .pl 을 열면 그 자리에서 실행되며 작업 지시의 분자 7종을 한 번에 처리한다.",
+ "manual_alternative": [
+  "Discovery Studio Visualizer 에서 File > Open 으로 structures/M03.sdf 를 연다.",
+  "분자를 선택하고 View > Display Style 에서 Ball and Stick 을 고른다.",
+  "File > Save As 에서 파일 형식을 PNG 로 하여 저장한다.",
+  "M01, M02, M04, M05, M06, M07 에 대해 같은 절차를 반복한다."
+ ],
+ "blocks_phase10": false,
+ "note": "이 항목이 비어 있어도 Phase 10 통합은 진행할 수 있다. 실제 계산 결과는 모두 확보했다.",
+ "expected_output": {
+  "images": 8,
+  "detail": "ball_and_stick 7종(M01~M07) + surface 1종(M03)",
+  "logs": "이미지마다 ds_render_log_<분자>_<양식>.json"
+ }
+}

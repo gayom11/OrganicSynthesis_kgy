@@ -1,0 +1,173 @@
+ *******************************************************************************
+ **                                                                           **
+ **                              MOPAC v23.2.6                                **
+ **                                                                           **
+ *******************************************************************************
+ ** MOPAC's Digital Object Identifier: https://doi.org/10.5281/zenodo.6511958 **
+ **                                                                           **
+ ** Please cite the open-source release paper for use of this MOPAC version:  **
+ ** J. E. Moussa and J. J. P. Stewart (2026)                                  **
+ ** MOPAC: An open-source semiempirical molecular orbital program             **
+ ** J. Open Source Softw., 11(119), 8025, https://doi.org/10.21105/joss.08025 **
+ *******************************************************************************
+
+                              PM7 CALCULATION RESULTS
+
+ *******************************************************************************
+ *  CALCULATION DONE: (MAX THREADS = 12)             Wed Dec 16 00:37:42 2026  *
+ *  PM7        - The PM7 Hamiltonian to be used
+ *  PRECISE    - TIGHTER CRITERIA TO BE USED
+ *  XYZ        - CARTESIAN COORDINATE SYSTEM TO BE USED
+ *  EF         - USE EF ROUTINE FOR MINIMUM SEARCH
+ *  T=         - A TIME OF 172800.0 SECONDS REQUESTED
+ *  DUMP=N     - RESTART FILE WRITTEN EVERY 7200.0 SECONDS REQUESTED
+ *  AUX        - OUTPUT AUXILIARY INFORMATION
+ *******************************************************************************
+PM7 PRECISE XYZ EF AUX
+ water smoke test
+
+   ATOM   CHEMICAL          X               Y               Z
+  NUMBER   SYMBOL      (ANGSTROMS)     (ANGSTROMS)     (ANGSTROMS)
+
+     1       O          0.00504184  *   0.39778311  *   0.00000000  *
+     2       H         -0.76592744  *  -0.18921547  *   0.00000000  *
+     3       H          0.76088559  *  -0.20856764  *   0.00000000  *
+
+
+
+          CARTESIAN COORDINATES 
+
+    NO.       ATOM           X           Y           Z
+
+     1         O          0.0050      0.3978      0.0000
+     2         H         -0.7659     -0.1892      0.0000
+     3         H          0.7609     -0.2086      0.0000
+
+ General Reference for PM7:
+ "Optimization of Parameters for Semiempirical Methods VI: More Modifications to the 
+ NDDO Approximations and Re-optimization of Parameters", J. J. P. Stewart, J. Mol. Mod., 1:32, 19 (2013)
+ https://link.springer.com/article/10.1007/s00894-012-1667-x
+
+           Empirical Formula: H2 O  =     3 atoms
+
+
+
+      MOLECULAR POINT GROUP   :   C2v 
+
+
+      RHF CALCULATION, NO. OF DOUBLY OCCUPIED LEVELS = 4
+
+
+          Geometry optimization using EF
+
+          DIAGONAL MATRIX USED AS START HESSIAN
+
+ CYCLE:     1 TIME:   0.006 TIME LEFT:  2.00D  GRAD.:    14.878 HEAT: -57.68945
+ CYCLE:     2 TIME:   0.008 TIME LEFT:  2.00D  GRAD.:     1.923 HEAT: -57.79385
+ CYCLE:     3 TIME:   0.003 TIME LEFT:  2.00D  GRAD.:     0.587 HEAT: -57.79932
+ CYCLE:     4 TIME:   0.003 TIME LEFT:  2.00D  GRAD.:     0.006 HEAT: -57.79986
+
+     GRADIENT =  0.00599 IS LESS THAN CUTOFF =  0.05000
+
+
+
+ -------------------------------------------------------------------------------
+ PM7 PRECISE XYZ EF AUX
+ water smoke test
+
+
+
+     GEOMETRY OPTIMISED USING EIGENVECTOR FOLLOWING (EF).     
+     SCF FIELD WAS ACHIEVED                                   
+
+
+                              PM7 CALCULATION
+                                                       MOPAC v23.2.6 Windows
+                                                       Wed Dec 16 00:37:42 2026
+
+
+
+
+          FINAL HEAT OF FORMATION =        -57.79986 KCAL/MOL =    -241.83461 KJ/MOL
+
+
+          COSMO AREA              =         42.43 SQUARE ANGSTROMS
+          COSMO VOLUME            =         25.19 CUBIC ANGSTROMS
+
+          GRADIENT NORM           =          0.00599          =       0.00346 PER ATOM
+          IONIZATION POTENTIAL    =         12.115449 EV
+          HOMO LUMO ENERGIES (EV) =        -12.115  4.049
+          NO. OF FILLED LEVELS    =          4
+          MOLECULAR WEIGHT        =         18.0152         POINT GROUP:  C2v 
+
+          MOLECULAR DIMENSIONS (Angstroms)
+
+            Atom       Atom       Distance
+            H     3    H     2     1.51965
+            H     2    O     1     0.57904
+            H     3    O     1     0.00000
+
+
+          SCF CALCULATIONS        =          7
+
+          WALL-CLOCK TIME         =      0.041 SECONDS
+          COMPUTATION TIME        =      0.109 SECONDS
+
+
+
+
+   ATOM   CHEMICAL          X               Y               Z
+  NUMBER   SYMBOL      (ANGSTROMS)     (ANGSTROMS)     (ANGSTROMS)
+
+     1       O          0.00496695  *   0.39187400  *   0.00000000  *
+     2       H         -0.76213335  *  -0.17749009  *   0.00000000  *
+     3       H          0.75738987  *  -0.19674983  *   0.00000000  *
+
+                             CARTESIAN COORDINATES
+
+   1    O        0.004966953     0.391873997     0.000000000
+   2    H       -0.762133353    -0.177490087     0.000000000
+   3    H        0.757389869    -0.196749828     0.000000000
+
+
+           Empirical Formula: H2 O  =     3 atoms
+
+
+
+      MOLECULAR POINT GROUP   :   C2v 
+
+
+                  EIGENVALUES  
+ -29.61486 -17.83939 -14.21601 -12.11545   4.04867   6.35083
+
+
+              NET ATOMIC CHARGES AND DIPOLE CONTRIBUTIONS
+
+  ATOM NO.   TYPE          CHARGE      No. of ELECS.   s-Pop       p-Pop       
+    1          O          -0.649376        6.6494     1.81330     4.83608
+    2          H           0.324688        0.6753     0.67531
+    3          H           0.324688        0.6753     0.67531
+ DIPOLE           X         Y         Z       TOTAL
+ POINT-CHG.    -0.023    -1.806     0.000     1.806
+ HYBRID        -0.004    -0.323    -0.000     0.323
+ SUM           -0.027    -2.129    -0.000     2.129
+
+
+          ATOMIC ORBITAL ELECTRON POPULATIONS
+
+     Atom    s        px        py        pz   
+    1  O   1.81330   1.35060   1.48547   2.00000
+    2  H   0.67531
+    3  H   0.67531
+
+ **********************
+ *                    *
+ * JOB ENDED NORMALLY *
+ *                    *
+ **********************
+
+
+
+ TOTAL JOB TIME:             0.04 SECONDS
+
+ == MOPAC DONE ==

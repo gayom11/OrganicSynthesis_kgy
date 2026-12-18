@@ -1,0 +1,497 @@
+{
+  "generated_at": "2026-12-15T11:56:03+00:00",
+  "label": "음성/양성 대조군",
+  "model": {
+    "model_id": "sagawa/ReactionT5v2-yield",
+    "repository": "https://github.com/sagawatatsuya/ReactionT5v2",
+    "paper_doi": "10.1186/s13321-025-01075-4",
+    "license": "MIT",
+    "parameter_count": 200414977,
+    "loading_info": {
+      "missing_keys": [
+        "model.lm_head.weight"
+      ],
+      "unexpected_keys": []
+    },
+    "load_seconds": 3.95
+  },
+  "inference_config": {
+    "max_length": 400,
+    "padding": "max_length",
+    "truncation": true,
+    "batch_size": 16,
+    "device": "cpu",
+    "padding_note": "이 구현의 디코더 교차주의는 패딩을 마스킹하지 않는다. 출력이 max_length 에 따라 조금 달라지므로 설정값을 함께 기록한다."
+  },
+  "output_semantics": {
+    "raw_model_output": "모델이 100 을 곱한 값. 0~100 을 벗어날 수 있다.",
+    "clipped_prediction_percent": "공식 스크립트와 같이 [0,100] 으로 자른 값",
+    "yield_definition": "불명확. 학습 데이터(ORD)의 수율 정의가 isolated/assay 중 무엇인지 확인하지 못했다."
+  },
+  "count": 27,
+  "elapsed_seconds": 5.93,
+  "seconds_per_reaction": 0.2195,
+  "clipped_count": 0,
+  "truncated_count": 0,
+  "predictions": [
+    {
+      "id": "X004_orig",
+      "model_input": "REACTANT:Brc1ccccc1N1CCNCC1.Cc1ccc(S)c(C)c1REAGENT: PRODUCT:Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+      "input_token_length": 56,
+      "input_truncated": false,
+      "component_status": {
+        "reactant": "ok",
+        "product": "ok",
+        "catalyst": "blank",
+        "reagent": "blank",
+        "reagent_slot_filled": false
+      },
+      "raw_model_output": 63.91251,
+      "clipped_prediction_percent": 63.91251,
+      "was_clipped": false,
+      "output_unit": "percent (0-100)"
+    },
+    {
+      "id": "X004_wrongprod",
+      "model_input": "REACTANT:Brc1ccccc1N1CCNCC1.Cc1ccc(S)c(C)c1REAGENT: PRODUCT:c1ccc2c(c1)[nH]c1ccccc12",
+      "input_token_length": 52,
+      "input_truncated": false,
+      "component_status": {
+        "reactant": "ok",
+        "product": "ok",
+        "catalyst": "blank",
+        "reagent": "blank",
+        "reagent_slot_filled": false
+      },
+      "raw_model_output": 68.561806,
+      "clipped_prediction_percent": 68.561806,
+      "was_clipped": false,
+      "output_unit": "percent (0-100)"
+    },
+    {
+      "id": "X004_reversed",
+      "model_input": "REACTANT:Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1REAGENT: PRODUCT:Brc1ccccc1N1CCNCC1",
+      "input_token_length": 42,
+      "input_truncated": false,
+      "component_status": {
+        "reactant": "ok",
+        "product": "ok",
+        "catalyst": "blank",
+        "reagent": "blank",
+        "reagent_slot_filled": false
+      },
+      "raw_model_output": 75.715126,
+      "clipped_prediction_percent": 75.715126,
+      "was_clipped": false,
+      "output_unit": "percent (0-100)"
+    },
+    {
+      "id": "X004_identity",
+      "model_input": "REACTANT:Brc1ccccc1N1CCNCC1REAGENT: PRODUCT:Brc1ccccc1N1CCNCC1",
+      "input_token_length": 31,
+      "input_truncated": false,
+      "component_status": {
+        "reactant": "ok",
+        "product": "ok",
+        "catalyst": "blank",
+        "reagent": "blank",
+        "reagent_slot_filled": false
+      },
+      "raw_model_output": 80.857994,
+      "clipped_prediction_percent": 80.857994,
+      "was_clipped": false,
+      "output_unit": "percent (0-100)"
+    },
+    {
+      "id": "X019_orig",
+      "model_input": "REACTANT:Cc1ccc(Sc2ccccc2N)c(C)c1.ClCCNCCClREAGENT: PRODUCT:Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+      "input_token_length": 53,
+      "input_truncated": false,
+      "component_status": {
+        "reactant": "ok",
+        "product": "ok",
+        "catalyst": "blank",
+        "reagent": "blank",
+        "reagent_slot_filled": false
+      },
+      "raw_model_output": 59.859581,
+      "clipped_prediction_percent": 59.859581,
+      "was_clipped": false,
+      "output_unit": "percent (0-100)"
+    },
+    {
+      "id": "X019_wrongprod",
+      "model_input": "REACTANT:Cc1ccc(Sc2ccccc2N)c(C)c1.ClCCNCCClREAGENT: PRODUCT:c1ccc2c(c1)[nH]c1ccccc12",
+      "input_token_length": 49,
+      "input_truncated": false,
+      "component_status": {
+        "reactant": "ok",
+        "product": "ok",
+        "catalyst": "blank",
+        "reagent": "blank",
+        "reagent_slot_filled": false
+      },
+      "raw_model_output": 63.585144,
+      "clipped_prediction_percent": 63.585144,
+      "was_clipped": false,
+      "output_unit": "percent (0-100)"
+    },
+    {
+      "id": "X019_reversed",
+      "model_input": "REACTANT:Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1REAGENT: PRODUCT:Cc1ccc(Sc2ccccc2N)c(C)c1",
+      "input_token_length": 48,
+      "input_truncated": false,
+      "component_status": {
+        "reactant": "ok",
+        "product": "ok",
+        "catalyst": "blank",
+        "reagent": "blank",
+        "reagent_slot_filled": false
+      },
+      "raw_model_output": 73.955063,
+      "clipped_prediction_percent": 73.955063,
+      "was_clipped": false,
+      "output_unit": "percent (0-100)"
+    },
+    {
+      "id": "X019_identity",
+      "model_input": "REACTANT:Cc1ccc(Sc2ccccc2N)c(C)c1REAGENT: PRODUCT:Cc1ccc(Sc2ccccc2N)c(C)c1",
+      "input_token_length": 43,
+      "input_truncated": false,
+      "component_status": {
+        "reactant": "ok",
+        "product": "ok",
+        "catalyst": "blank",
+        "reagent": "blank",
+        "reagent_slot_filled": false
+      },
+      "raw_model_output": 70.162376,
+      "clipped_prediction_percent": 70.162376,
+      "was_clipped": false,
+      "output_unit": "percent (0-100)"
+    },
+    {
+      "id": "X020_orig",
+      "model_input": "REACTANT:Cc1ccc(S)c(C)c1.Nc1ccccc1IREAGENT: PRODUCT:Cc1ccc(Sc2ccccc2N)c(C)c1",
+      "input_token_length": 46,
+      "input_truncated": false,
+      "component_status": {
+        "reactant": "ok",
+        "product": "ok",
+        "catalyst": "blank",
+        "reagent": "blank",
+        "reagent_slot_filled": false
+      },
+      "raw_model_output": 65.932587,
+      "clipped_prediction_percent": 65.932587,
+      "was_clipped": false,
+      "output_unit": "percent (0-100)"
+    },
+    {
+      "id": "X020_wrongprod",
+      "model_input": "REACTANT:Cc1ccc(S)c(C)c1.Nc1ccccc1IREAGENT: PRODUCT:c1ccc2c(c1)[nH]c1ccccc12",
+      "input_token_length": 47,
+      "input_truncated": false,
+      "component_status": {
+        "reactant": "ok",
+        "product": "ok",
+        "catalyst": "blank",
+        "reagent": "blank",
+        "reagent_slot_filled": false
+      },
+      "raw_model_output": 64.562668,
+      "clipped_prediction_percent": 64.562668,
+      "was_clipped": false,
+      "output_unit": "percent (0-100)"
+    },
+    {
+      "id": "X020_reversed",
+      "model_input": "REACTANT:Cc1ccc(Sc2ccccc2N)c(C)c1REAGENT: PRODUCT:Cc1ccc(S)c(C)c1",
+      "input_token_length": 37,
+      "input_truncated": false,
+      "component_status": {
+        "reactant": "ok",
+        "product": "ok",
+        "catalyst": "blank",
+        "reagent": "blank",
+        "reagent_slot_filled": false
+      },
+      "raw_model_output": 71.216949,
+      "clipped_prediction_percent": 71.216949,
+      "was_clipped": false,
+      "output_unit": "percent (0-100)"
+    },
+    {
+      "id": "X020_identity",
+      "model_input": "REACTANT:Cc1ccc(S)c(C)c1REAGENT: PRODUCT:Cc1ccc(S)c(C)c1",
+      "input_token_length": 31,
+      "input_truncated": false,
+      "component_status": {
+        "reactant": "ok",
+        "product": "ok",
+        "catalyst": "blank",
+        "reagent": "blank",
+        "reagent_slot_filled": false
+      },
+      "raw_model_output": 72.222603,
+      "clipped_prediction_percent": 72.222603,
+      "was_clipped": false,
+      "output_unit": "percent (0-100)"
+    },
+    {
+      "id": "X005_orig",
+      "model_input": "REACTANT:Cc1ccc(N)c(C)c1.Sc1ccccc1N1CCNCC1REAGENT: PRODUCT:Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+      "input_token_length": 56,
+      "input_truncated": false,
+      "component_status": {
+        "reactant": "ok",
+        "product": "ok",
+        "catalyst": "blank",
+        "reagent": "blank",
+        "reagent_slot_filled": false
+      },
+      "raw_model_output": 67.020638,
+      "clipped_prediction_percent": 67.020638,
+      "was_clipped": false,
+      "output_unit": "percent (0-100)"
+    },
+    {
+      "id": "X005_wrongprod",
+      "model_input": "REACTANT:Cc1ccc(N)c(C)c1.Sc1ccccc1N1CCNCC1REAGENT: PRODUCT:c1ccc2c(c1)[nH]c1ccccc12",
+      "input_token_length": 52,
+      "input_truncated": false,
+      "component_status": {
+        "reactant": "ok",
+        "product": "ok",
+        "catalyst": "blank",
+        "reagent": "blank",
+        "reagent_slot_filled": false
+      },
+      "raw_model_output": 65.766167,
+      "clipped_prediction_percent": 65.766167,
+      "was_clipped": false,
+      "output_unit": "percent (0-100)"
+    },
+    {
+      "id": "X005_reversed",
+      "model_input": "REACTANT:Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1REAGENT: PRODUCT:Cc1ccc(N)c(C)c1",
+      "input_token_length": 42,
+      "input_truncated": false,
+      "component_status": {
+        "reactant": "ok",
+        "product": "ok",
+        "catalyst": "blank",
+        "reagent": "blank",
+        "reagent_slot_filled": false
+      },
+      "raw_model_output": 72.267632,
+      "clipped_prediction_percent": 72.267632,
+      "was_clipped": false,
+      "output_unit": "percent (0-100)"
+    },
+    {
+      "id": "X005_identity",
+      "model_input": "REACTANT:Cc1ccc(N)c(C)c1REAGENT: PRODUCT:Cc1ccc(N)c(C)c1",
+      "input_token_length": 31,
+      "input_truncated": false,
+      "component_status": {
+        "reactant": "ok",
+        "product": "ok",
+        "catalyst": "blank",
+        "reagent": "blank",
+        "reagent_slot_filled": false
+      },
+      "raw_model_output": 69.460907,
+      "clipped_prediction_percent": 69.460907,
+      "was_clipped": false,
+      "output_unit": "percent (0-100)"
+    },
+    {
+      "id": "X006_orig",
+      "model_input": "REACTANT:ClCCNCCCl.Nc1ccccc1SREAGENT: PRODUCT:Sc1ccccc1N1CCNCC1",
+      "input_token_length": 31,
+      "input_truncated": false,
+      "component_status": {
+        "reactant": "ok",
+        "product": "ok",
+        "catalyst": "blank",
+        "reagent": "blank",
+        "reagent_slot_filled": false
+      },
+      "raw_model_output": 53.82378,
+      "clipped_prediction_percent": 53.82378,
+      "was_clipped": false,
+      "output_unit": "percent (0-100)"
+    },
+    {
+      "id": "X006_wrongprod",
+      "model_input": "REACTANT:ClCCNCCCl.Nc1ccccc1SREAGENT: PRODUCT:c1ccc2c(c1)[nH]c1ccccc12",
+      "input_token_length": 38,
+      "input_truncated": false,
+      "component_status": {
+        "reactant": "ok",
+        "product": "ok",
+        "catalyst": "blank",
+        "reagent": "blank",
+        "reagent_slot_filled": false
+      },
+      "raw_model_output": 55.324966,
+      "clipped_prediction_percent": 55.324966,
+      "was_clipped": false,
+      "output_unit": "percent (0-100)"
+    },
+    {
+      "id": "X006_reversed",
+      "model_input": "REACTANT:Sc1ccccc1N1CCNCC1REAGENT: PRODUCT:ClCCNCCCl",
+      "input_token_length": 22,
+      "input_truncated": false,
+      "component_status": {
+        "reactant": "ok",
+        "product": "ok",
+        "catalyst": "blank",
+        "reagent": "blank",
+        "reagent_slot_filled": false
+      },
+      "raw_model_output": 74.377937,
+      "clipped_prediction_percent": 74.377937,
+      "was_clipped": false,
+      "output_unit": "percent (0-100)"
+    },
+    {
+      "id": "X006_identity",
+      "model_input": "REACTANT:ClCCNCCClREAGENT: PRODUCT:ClCCNCCCl",
+      "input_token_length": 13,
+      "input_truncated": false,
+      "component_status": {
+        "reactant": "ok",
+        "product": "ok",
+        "catalyst": "blank",
+        "reagent": "blank",
+        "reagent_slot_filled": false
+      },
+      "raw_model_output": 68.250046,
+      "clipped_prediction_percent": 68.250046,
+      "was_clipped": false,
+      "output_unit": "percent (0-100)"
+    },
+    {
+      "id": "CTL_imposs1",
+      "model_input": "REACTANT:O.c1ccccc1REAGENT: PRODUCT:Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+      "input_token_length": 37,
+      "input_truncated": false,
+      "component_status": {
+        "reactant": "ok",
+        "product": "ok",
+        "catalyst": "blank",
+        "reagent": "blank",
+        "reagent_slot_filled": false
+      },
+      "raw_model_output": 61.135406,
+      "clipped_prediction_percent": 61.135406,
+      "was_clipped": false,
+      "output_unit": "percent (0-100)"
+    },
+    {
+      "id": "CTL_imposs2",
+      "model_input": "REACTANT:C.OREAGENT: PRODUCT:c1ccc2c(c1)[nH]c1ccccc12",
+      "input_token_length": 28,
+      "input_truncated": false,
+      "component_status": {
+        "reactant": "ok",
+        "product": "ok",
+        "catalyst": "blank",
+        "reagent": "blank",
+        "reagent_slot_filled": false
+      },
+      "raw_model_output": 68.424248,
+      "clipped_prediction_percent": 68.424248,
+      "was_clipped": false,
+      "output_unit": "percent (0-100)"
+    },
+    {
+      "id": "CTL_imposs3",
+      "model_input": "REACTANT:CCOREAGENT: PRODUCT:Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+      "input_token_length": 30,
+      "input_truncated": false,
+      "component_status": {
+        "reactant": "ok",
+        "product": "ok",
+        "catalyst": "blank",
+        "reagent": "blank",
+        "reagent_slot_filled": false
+      },
+      "raw_model_output": 72.415787,
+      "clipped_prediction_percent": 72.415787,
+      "was_clipped": false,
+      "output_unit": "percent (0-100)"
+    },
+    {
+      "id": "CTL_massbal",
+      "model_input": "REACTANT:CREAGENT: PRODUCT:Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+      "input_token_length": 30,
+      "input_truncated": false,
+      "component_status": {
+        "reactant": "ok",
+        "product": "ok",
+        "catalyst": "blank",
+        "reagent": "blank",
+        "reagent_slot_filled": false
+      },
+      "raw_model_output": 69.361725,
+      "clipped_prediction_percent": 69.361725,
+      "was_clipped": false,
+      "output_unit": "percent (0-100)"
+    },
+    {
+      "id": "CTL_known1",
+      "model_input": "REACTANT:CC(=O)Cl.NCc1ccccc1REAGENT: PRODUCT:CC(=O)NCc1ccccc1",
+      "input_token_length": 30,
+      "input_truncated": false,
+      "component_status": {
+        "reactant": "ok",
+        "product": "ok",
+        "catalyst": "blank",
+        "reagent": "blank",
+        "reagent_slot_filled": false
+      },
+      "raw_model_output": 82.475838,
+      "clipped_prediction_percent": 82.475838,
+      "was_clipped": false,
+      "output_unit": "percent (0-100)"
+    },
+    {
+      "id": "CTL_known2",
+      "model_input": "REACTANT:CO.O=C(O)c1ccccc1REAGENT: PRODUCT:COC(=O)c1ccccc1",
+      "input_token_length": 28,
+      "input_truncated": false,
+      "component_status": {
+        "reactant": "ok",
+        "product": "ok",
+        "catalyst": "blank",
+        "reagent": "blank",
+        "reagent_slot_filled": false
+      },
+      "raw_model_output": 84.763374,
+      "clipped_prediction_percent": 84.763374,
+      "was_clipped": false,
+      "output_unit": "percent (0-100)"
+    },
+    {
+      "id": "CTL_known3",
+      "model_input": "REACTANT:Brc1ccccc1.OB(O)c1ccccc1REAGENT: PRODUCT:c1ccc(-c2ccccc2)cc1",
+      "input_token_length": 38,
+      "input_truncated": false,
+      "component_status": {
+        "reactant": "ok",
+        "product": "ok",
+        "catalyst": "blank",
+        "reagent": "blank",
+        "reagent_slot_filled": false
+      },
+      "raw_model_output": 81.229568,
+      "clipped_prediction_percent": 81.229568,
+      "was_clipped": false,
+      "output_unit": "percent (0-100)"
+    }
+  ]
+}

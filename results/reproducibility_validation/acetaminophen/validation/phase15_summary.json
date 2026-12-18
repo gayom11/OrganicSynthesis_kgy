@@ -1,0 +1,163 @@
+{
+ "generated_at": "2026-12-17T15:41:40Z",
+ "phase": "Phase 15 - 최종 제출 준비",
+ "verdict": "GO (업로드 준비 완료, 사용자 승인 대기)",
+ "verdict_note": "이 판정은 '저장소를 올릴 준비가 됐는가' 에 대한 것이다. Phase 14 의 CONDITIONAL GO 를 바꾸지 않는다. 그 판정과 조건 4가지는 그대로다.",
+ "phase14_verdict_unchanged": "CONDITIONAL GO",
+ "preservation": {
+  "method": "Phase 15 작업 시작 전에 phase15_baseline.json 으로 파일별 SHA-256 을 떠 두고, 작업이 끝난 뒤 같은 방법으로 다시 계산해 대조했다.",
+  "individual_files": {
+   "checked": 10,
+   "changed": 0
+  },
+  "directories": {
+   "results/vortioxetine": {
+    "files": 140,
+    "changed": 0
+   },
+   "results/vortioxetine_full": {
+    "files": 701,
+    "changed": 0
+   },
+   "ai_synthesis_final_project_example": {
+    "files": 31,
+    "changed": 0
+   },
+   "tests": {
+    "files": 17,
+    "changed": 0
+   }
+  },
+  "docs_changed": [
+   "docs/reuse_log.md"
+  ],
+  "docs_note": "고친 범용 코드를 기록하라는 상시 규칙에 따라 reuse_log.md 에만 덧붙였다. 기존 내용은 지우지 않았다.",
+  "frozen_baseline_check": "바뀌면 안 되는 파일은 모두 그대로다",
+  "professor_example": "31/31 그대로, .gitignore 로 저장소에서 제외"
+ },
+ "submission_logs": {
+  "referenced_by_manifest": 106,
+  "submitted": 106,
+  "excluded": 0,
+  "excluded_reasons": [],
+  "substitutions": 864,
+  "bytes": 216858,
+  "what_changed": "경로에 든 로컬 사용자명과 소속 대학명만 자리표로 바꿨다. 명령 인자, 표준 출력, 오류 메시지, 종료 코드는 손대지 않았다. 원본과 사본의 SHA-256 을 둘 다 적어 두었으니 직접 대조할 수 있다.",
+  "verification": {
+   "forbidden_content_remaining": 0,
+   "hash_mismatches": 0,
+   "content_differs_beyond_paths": 0,
+   "line_count_changed": 0,
+   "method": "원본에 치환 규칙만 적용한 결과와 제출본을 글자 단위로 비교했다. 106개 모두 일치한다. 즉 경로 말고는 아무것도 바뀌지 않았다."
+  },
+  "original_preserved": "logs/ 원본 106개와 execution_manifest.json 은 그대로다. 원본 매니페스트의 log 경로를 고쳐 쓰지 않았다."
+ },
+ "gitignore": {
+  "lines_before": 51,
+  "lines_after": 106,
+  "added": [
+   "외부 프로그램 실행 파일 (*.exe, *.dll, *.msi, episuite/, BIOVIA/ 등)",
+   "Python 가상환경 (venv/, .venv/, envs/ 등)",
+   "임시 파일 (*.tmp, scratchpad/ 등)",
+   "선별 제출 로그는 예외로 포함 (! 규칙)",
+   "보고서와 그림은 예외로 포함 (! 규칙)"
+  ],
+  "verified_with": "git check-ignore -q (종료 코드로 판정)",
+  "excluded_ok": [
+   "logs/",
+   "ai_synthesis_final_project_example/",
+   ".env",
+   "__pycache__/"
+  ],
+  "included_ok": [
+   "README.md",
+   "SKILL.md",
+   "보고서 DOCX·PDF 4개",
+   "submission_logs/ 사본",
+   "그림 PNG"
+  ]
+ },
+ "upload_set": {
+  "files": 1511,
+  "bytes": 98179823,
+  "megabytes": 93.6,
+  "files_over_100mb": 0,
+  "largest_file": {
+   "path": "results/vortioxetine_full/condition_prediction/predictions/condition_predictions.json",
+   "megabytes": 6.9
+  },
+  "by_top_dir": {
+   "results": 1286,
+   "skill": 136,
+   "docs": 50,
+   "tests": 17,
+   "environments": 8,
+   "config": 6,
+   "report": 3,
+   ".env.example": 1,
+   ".gitignore": 1,
+   "README.md": 1,
+   "data": 1,
+   "requirements.txt": 1
+  }
+ },
+ "scans": {
+  "text_files_checked": 1090,
+  "google_api_key": 0,
+  "sk_up_key": 0,
+  "key_value_pairs": 0,
+  "user_email": 0,
+  "local_username": 66,
+  "university_name": 37,
+  "username_note": "기록일 뿐 실행 의존성이 아니다. 41개가 동결된 보티옥세틴 결과, 18개가 Phase 14 결과라 고치면 무결성 기준과 보존 검증이 깨진다. 범용성 검사는 문제 0건이다.",
+  "user_decision": "공개 저장소로 두고 그대로 올리기로 사용자가 결정했다. 그에 따라 로컬 사용자명과 소속 대학명이 공개된다.",
+  "broken_references": {
+   "README.md": 0,
+   "SKILL.md": 0
+  },
+  "reports_openable": {
+   "docx": "2/2 정상",
+   "pdf": "2/2 정상"
+  }
+ },
+ "portability": {
+  "problems": 0,
+  "to_review": 1,
+  "note": "README 생성기에 물질 이름을 박았다가 문제가 8건으로 늘었던 것을 되돌렸다. 검사기를 돌리지 않았으면 그대로 제출될 뻔했다."
+ },
+ "regression_tests": {
+  "total": 561,
+  "failed_suites": 0,
+  "suites": 13,
+  "matches_phase14_record": true
+ },
+ "open_items": {
+  "open_work_items": 5,
+  "verdict_conditions": 4,
+  "code_defects_remaining": 0,
+  "tally_by_kind": {
+   "데이터·모델 적용 범위의 한계": 2,
+   "외부 환경 제약": 2,
+   "해결된 오류": 1,
+   "연구 범위에서 제외된 작업": 2,
+   "기존 문서에 기록이 없는 것": 1,
+   "측정된 부정적 결과": 1
+  },
+  "why_counts_differ": "두 기록은 세는 대상이 다르다. issues_and_fixes.json 의 '미해결' 5건은 **작업 항목**으로, Phase 14 를 하면서 손대지 못했거나 보완에 그친 일을 센다. phase14_summary.json 의 verdict_conditions 4건은 **판정에 붙은 조건**으로, 왜 그냥 GO 가 아닌지를 센다. 그래서 수가 다르고, 한쪽에만 있는 항목도 있다."
+ },
+ "git": {
+  "repo_existed_before": false,
+  "initialized_in_phase15": true,
+  "history_preserved": "이력이 없었으므로 바꾸거나 지운 것이 없다",
+  "remote": "https://github.com/gayom11/OrganicSynthesis_kgy",
+  "repo_name_chosen": "OrganicSynthesis_kgy",
+  "visibility_chosen": "public",
+  "pushed": false,
+  "push_blocked_until": "사용자 최종 승인",
+  "commit_identity": {
+   "name": "gayom11",
+   "email": "gayom11@users.noreply.github.com",
+   "why": "공개 저장소에는 커밋 이메일이 영구히 남는다. 실제 메일 주소 대신 GitHub 의 noreply 주소를 써서 개인 메일이 공개되지 않게 했다."
+  }
+ }
+}

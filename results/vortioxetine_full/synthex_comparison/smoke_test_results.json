@@ -1,0 +1,76 @@
+{
+ "generated_at": "2026-12-15T14:17:18Z",
+ "purpose": "공식 예제와 검증 명령으로 설치 상태를 확인한다. 실제 추론과는 별개다.",
+ "tests": [
+  {
+   "id": "T1",
+   "name": "ReactionJSON 스키마 검증",
+   "command": "synthex reaction validate examples/reactionjson/bond-break.json",
+   "result": "PASS",
+   "output": "valid reactionjson-1.0",
+   "requires_credentials": false
+  },
+  {
+   "id": "T2",
+   "name": "RouteJSON 스키마 검증",
+   "command": "synthex route validate examples/routejson/two-step-route.json",
+   "result": "PASS",
+   "output": "valid routejson-1.0",
+   "requires_credentials": false
+  },
+  {
+   "id": "T3",
+   "name": "공식 오프라인 데모",
+   "command": "python demo/run_demo.py (synthex_win_adapter 경유)",
+   "result": "PASS",
+   "output": "SynthEx offline demo: PASS / target nature-demo (CCCC) / completed stages: strategies -> routes -> reviewed_routes -> analyses -> stitched_routes / 1 route with 1 step / analysis acceptable / simulated LLM responses replayed: 5",
+   "requires_credentials": false,
+   "first_attempt": "FAIL - ValueError: checkpoint digest mismatch: strategies.json",
+   "resolution": "Windows CRLF 변환으로 인한 상류 결함. 어댑터로 해결했고 공식 코드는 수정하지 않았다.",
+   "is_real_inference": false,
+   "important_note": "이 데모는 미리 저장된 LLM 응답 5건을 재생한다. 실제 모델 추론이 아니다. 파이프라인 동작만 검증한다."
+  },
+  {
+   "id": "T4",
+   "name": "실행 매니페스트 검증",
+   "command": "synthex validate-run runs/nature-demo",
+   "result": "PASS",
+   "output": "valid run-manifest-1.0: complete, 5 checkpoint(s)",
+   "requires_credentials": false
+  },
+  {
+   "id": "T5",
+   "name": "공식 기대 요약과 대조",
+   "command": "demo/expected-summary.json 비교",
+   "result": "PASS",
+   "output": "target_id, completed_stages(5), strategy_count 1, route_count 1, route_steps 1, critic_resolved, analysis_category acceptable, replayed_llm_calls 5 가 모두 기대값과 일치",
+   "requires_credentials": false
+  },
+  {
+   "id": "T6",
+   "name": "설정 검증 (외부 자산 포함)",
+   "command": "synthex config validate configs/synthex.manuscript.yml --assets",
+   "result": "PASS",
+   "output": "valid synthex-config-1.0; 1 asset path(s) found",
+   "requires_credentials": false,
+   "note": "Phase 1 AiZynthFinder 4.4.1 자산 경로를 SYNTHEX_AIZYNTHFINDER_CONFIG 로 지정했다."
+  },
+  {
+   "id": "T7",
+   "name": "Gemini 자격증명 및 모델 접근 확인",
+   "command": "google-genai models.list()",
+   "result": "PASS",
+   "output": "인증 성공, gemini 계열 56종 접근 가능, gemini-3.7-flash 와 gemini-3.1-pro-preview 모두 사용 가능",
+   "requires_credentials": true,
+   "note": "키 값은 기록하지 않는다. 존재와 유효성만 기록한다."
+  }
+ ],
+ "summary": {
+  "total": 7,
+  "passed": 7,
+  "failed": 0,
+  "credential_free_tests": 6,
+  "credential_tests": 1
+ },
+ "conclusion": "설치와 공식 예제가 모두 통과했다. 실제 추론은 별도로 수행한다."
+}

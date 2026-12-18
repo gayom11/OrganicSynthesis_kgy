@@ -1,0 +1,21 @@
+{
+  "generated_at": "2026-12-15T12:21:28+00:00",
+  "selection_criteria": [
+    "공개 체크포인트가 실제로 존재하고 내려받을 수 있을 것",
+    "라이선스가 명확할 것",
+    "대상 반응(아릴 C-S 결합 형성, 피페라진 고리 형성)을 입력으로 표현할 수 있을 것",
+    "CPU 만으로 추론이 끝날 것",
+    "학습 데이터를 확인할 수 있어 적용 범위를 판정할 수 있을 것"
+  ],
+  "primary_model": "ReactionT5v2-yield",
+  "secondary_model": "Yield-BERT (rxn_yields) USPTO",
+  "models_not_installed": [
+    "ReaMVP",
+    "ReactionT5v1-yield"
+  ],
+  "not_installed_reason": "ReactionT5v2 의 실제 추론과 독립 평가로 적용 범위 문제의 원인(대상 반응 유형의 수율 학습 데이터 부족)이 확인되었다. 다른 모델도 같은 ORD/USPTO 계열 데이터에 의존하므로 결론이 바뀔 가능성이 낮다. §24 의 '불필요한 다수 모델 설치' 금지에 따라 중단했다.",
+  "drfp_extension_decision": {
+    "performed": false,
+    "reason": "§8 의 DRFP 확장은 '필요한 경우에만' 하도록 되어 있다. 확장 학습에 쓸 수율 라벨 데이터가 대상 반응 유형에 거의 없다. ORD test 분할에서 피페라진 고리 형성 후보는 19건이고, 이 정도로는 학습도 검증도 할 수 없다. 데이터가 없는 상태에서 모델만 늘리면 검증되지 않은 수치가 하나 더 생길 뿐이다."
+  }
+}

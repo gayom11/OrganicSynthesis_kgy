@@ -1,0 +1,50 @@
+{
+  "run_id": "pipeline-20261214T163626Z",
+  "target": "vortioxetine",
+  "smiles": "CC1=CC(=C(C=C1)SC2=CC=CC=C2N3CCNCC3)C",
+  "started_at": "2026-12-14T16:36:26+00:00",
+  "stages": [
+    {
+      "stage": "names",
+      "env": "core",
+      "status": "success",
+      "exit_code": 0,
+      "seconds": 65.41,
+      "log": "logs\\pipeline-20261214T163626Z_names.log",
+      "stderr_tail": ""
+    },
+    {
+      "stage": "versions",
+      "env": "core",
+      "status": "success",
+      "exit_code": 0,
+      "seconds": 0.08,
+      "log": "logs\\pipeline-20261214T163626Z_versions.log",
+      "stderr_tail": ""
+    },
+    {
+      "stage": "collect",
+      "env": "core",
+      "status": "success",
+      "exit_code": 0,
+      "seconds": 0.1,
+      "log": "logs\\pipeline-20261214T163626Z_collect.log",
+      "stderr_tail": ""
+    },
+    {
+      "stage": "figures",
+      "env": "core",
+      "status": "success",
+      "exit_code": 0,
+      "seconds": 0.77,
+      "log": "logs\\pipeline-20261214T163626Z_figures.log",
+      "stderr_tail": ""
+    }
+  ],
+  "finished_at": "2026-12-14T16:37:32+00:00",
+  "summary": {
+    "total": 4,
+    "success": 4,
+    "stopped_at": null
+  }
+}

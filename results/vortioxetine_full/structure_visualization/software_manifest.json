@@ -1,0 +1,39 @@
+{
+ "program": "BIOVIA Discovery Studio Visualizer",
+ "vendor": "Dassault Systemes BIOVIA",
+ "official_source": "https://discover.3ds.com/discovery-studio-visualizer-download",
+ "registration_required_to_download": true,
+ "registration_note": "공식 내려받기 쪽은 이름과 소속을 적는 등록 양식을 요구한다. 설치와 등록은 사용자가 직접 수행했다. 이 작업에서는 개인 정보를 다루지 않았다.",
+ "license": "무료 Visualizer. 유료 기능은 쓰지 않았고 우회하지 않았다.",
+ "installation": {
+  "install_path": "C:/Program Files/BIOVIA/Discovery Studio 2025",
+  "buildinfo": "518165 20241010 2048",
+  "registry": {
+   "DisplayName": "BIOVIA Discovery Studio 2025 Client",
+   "DisplayVersion": "25.1.0",
+   "Publisher": "Dassault Systemes"
+  }
+ },
+ "automation_interface": {
+  "name": "DiscoveryScript (Perl)",
+  "perl": "설치본에 들어 있는 perl 5.36.3",
+  "modules": "lib/vendor_perl/5.36.3 (MdmDiscoveryScript 등)",
+  "headless_supported": true,
+  "headless_note": "설치본을 고치지 않고 작업 폴더에 DynaLoader 용 auto/ 트리를 만들어 모듈을 읽게 했다.",
+  "gui_control": "UI Automation 으로 메뉴를, Win32 로 파일 대화상자를 다뤘다."
+ },
+ "verified_capabilities": {
+  "open_structure_files": true,
+  "atom_and_bond_properties": true,
+  "three_d_coordinates": true,
+  "molecule_surface_area": true,
+  "solid_surface_creation": true,
+  "distance_monitors": true,
+  "save_image_headless": false,
+  "save_image_in_client": "조건부 — 화면이 실제로 그려져 있어야 한다"
+ },
+ "unverified": [
+  "정전기 퍼텐셜 표면에 실제 전하 데이터를 연결하는 기능은 확인하지 않았다.",
+  "용매 접근 가능 표면(SAS)을 따로 만드는 기능은 확인하지 않았다."
+ ]
+}

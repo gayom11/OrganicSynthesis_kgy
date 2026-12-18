@@ -1,0 +1,44 @@
+{
+ "performed_by_agent": [
+  {
+   "visualization_id": "P9-V1",
+   "description": "MOPAC 최적화 구조를 Discovery Studio 로 읽어 원자·결합·좌표·연결을 원본과 대조했다.",
+   "actual_tool": "BIOVIA Discovery Studio Visualizer (DiscoveryScript)",
+   "evidence": "structure_validation.json",
+   "status": "완료"
+  },
+  {
+   "visualization_id": "P9-V2",
+   "description": "분자 표면을 만들고 프로그램이 붙인 표면 이름과 부피를 기록했다.",
+   "actual_tool": "BIOVIA Discovery Studio Visualizer (CreateSolidSurface)",
+   "evidence": "analysis/ds_raw_output.json",
+   "status": "완료",
+   "surface_name_from_dsv": "Soft Interpolated Charge Surface",
+   "caution": "이 이름을 용매 접근 가능 표면이나 정전기 퍼텐셜 표면으로 바꿔 부르지 않는다."
+  },
+  {
+   "visualization_id": "P9-V3",
+   "description": "반응 자리 원자에서 다른 원자까지의 거리를 거리 모니터로 측정했다.",
+   "actual_tool": "BIOVIA Discovery Studio Visualizer (CreateDistanceMonitor)",
+   "evidence": "reaction_site_accessibility.csv",
+   "status": "완료"
+  }
+ ],
+ "requires_user_action": [
+  {
+   "visualization_id": "P9-V4",
+   "description": "보고서용 3D 화면 이미지 (공-막대 모형, 반응 자리 이름표)",
+   "actual_tool": "BIOVIA Discovery Studio Visualizer (SaveImage)",
+   "status": "보류",
+   "reason": "SaveImage 는 클라이언트 화면이 실제로 그려져 있을 때만 파일을 만든다. 이 작업 세션에서는 창을 앞으로 가져올 수 없어(SetForegroundWindow 실패, SendInput 차단) 화면이 그려지지 않았다.",
+   "handoff": "docs/phase9_manual_handoff.md"
+  }
+ ],
+ "substitutes": [
+  {
+   "figure_id": "P9-F2",
+   "actual_tool": "RDKit",
+   "note": "RDKit 이 그린 2D 구조다. Discovery Studio 결과가 아니다."
+  }
+ ]
+}

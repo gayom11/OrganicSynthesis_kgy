@@ -1,0 +1,360 @@
+﻿route_id,cluster_id,strategy_name,strategy_name_source,forward_class_sequence,forward_leaving_groups,total_reaction_count,longest_linear_sequence,piperazine_ring_constructed,ring_systems_constructed_in_route,starting_material_count,c_s_bond_step,c_n_aryl_bond_step,piperazine_ring_step,forward_step_count
+R001,C25,1단계 — 고도로 관능화된 출발물질 직접 결합,target_specific_module,C-S 결합 형성,Cl,1,1,False,,2,1,,,1
+R002,C25,1단계 — 고도로 관능화된 출발물질 직접 결합,target_specific_module,C-S 결합 형성,F,1,1,False,,2,1,,,1
+R003,C25,1단계 — 고도로 관능화된 출발물질 직접 결합,target_specific_module,C-S 결합 형성,N,1,1,False,,2,1,,,1
+R004,C25,1단계 — 고도로 관능화된 출발물질 직접 결합,target_specific_module,C-S 결합 형성,Br,1,1,False,,2,1,,,1
+R005,C15,피페라진 고리 구축 먼저 — 이후 티오에터 연결,target_specific_module,고리 형성 (C-N 2개) → C-S 결합 형성,"Cl,Cl,N",2,2,True,C1CNCCN1,3,2,,1,2
+R006,C09,C-N 먼저 — 피페라진 도입 후 티오에터 연결,target_specific_module,C-N 결합 형성 → C-S 결합 형성,"Br,N",2,2,False,,3,2,1,,2
+R007,C09,C-N 먼저 — 피페라진 도입 후 티오에터 연결,target_specific_module,C-N 결합 형성 → C-S 결합 형성,"F,N",2,2,False,,3,2,1,,2
+R008,C01,C-S 먼저 — 티오에터 연결 후 피페라진 도입,target_specific_module,C-S 결합 형성 → C-N 결합 형성,"I,Br",2,2,False,,3,1,2,,2
+R009,C01,C-S 먼저 — 티오에터 연결 후 피페라진 도입,target_specific_module,C-S 결합 형성 → C-N 결합 형성,"N,Br",2,2,False,,3,1,2,,2
+R010,C01,C-S 먼저 — 티오에터 연결 후 피페라진 도입,target_specific_module,C-S 결합 형성 → C-N 결합 형성,"Br,Br",2,2,False,,3,1,2,,2
+R011,C01,C-S 먼저 — 티오에터 연결 후 피페라진 도입,target_specific_module,C-S 결합 형성 → C-N 결합 형성,"F,Br",2,2,False,,3,1,2,,2
+R012,C01,C-S 먼저 — 티오에터 연결 후 피페라진 도입,target_specific_module,C-S 결합 형성 → C-N 결합 형성,"Cl,Br",2,2,False,,3,1,2,,2
+R013,C01,C-S 먼저 — 티오에터 연결 후 피페라진 도입,target_specific_module,C-S 결합 형성 → C-N 결합 형성,"N,Br",2,2,False,,3,1,2,,2
+R014,C01,C-S 먼저 — 티오에터 연결 후 피페라진 도입,target_specific_module,C-S 결합 형성 → C-N 결합 형성,"Br,Br",2,2,False,,3,1,2,,2
+R015,C01,C-S 먼저 — 티오에터 연결 후 피페라진 도입,target_specific_module,C-S 결합 형성 → C-N 결합 형성,"F,Br",2,2,False,,3,1,2,,2
+R016,C01,C-S 먼저 — 티오에터 연결 후 피페라진 도입,target_specific_module,C-S 결합 형성 → C-N 결합 형성,"Cl,Br",2,2,False,,3,1,2,,2
+R017,C03,C-S 먼저 — 티오에터 연결 후 피페라진 고리 구축,target_specific_module,C-S 결합 형성 → 고리 형성 (C-N 2개),"I,Cl,Cl",2,2,True,C1CNCCN1,3,1,,2,2
+R018,C03,C-S 먼저 — 티오에터 연결 후 피페라진 고리 구축,target_specific_module,C-S 결합 형성 → 고리 형성 (C-N 2개),"Cl,Cl,Cl",2,2,True,C1CNCCN1,3,1,,2,2
+R019,C03,C-S 먼저 — 티오에터 연결 후 피페라진 고리 구축,target_specific_module,C-S 결합 형성 → 고리 형성 (C-N 2개),"F,Cl,Cl",2,2,True,C1CNCCN1,3,1,,2,2
+R020,C03,C-S 먼저 — 티오에터 연결 후 피페라진 고리 구축,target_specific_module,C-S 결합 형성 → 고리 형성 (C-N 2개),"Br,Cl,Cl",2,2,True,C1CNCCN1,3,1,,2,2
+R021,C03,C-S 먼저 — 티오에터 연결 후 피페라진 고리 구축,target_specific_module,C-S 결합 형성 → 고리 형성 (C-N 2개),"N,Cl,Cl",2,2,True,C1CNCCN1,3,1,,2,2
+R022,C03,C-S 먼저 — 티오에터 연결 후 피페라진 고리 구축,target_specific_module,C-S 결합 형성 → 고리 형성 (C-N 2개),"I,Cl,Cl",2,2,True,C1CNCCN1,3,1,,2,2
+R023,C03,C-S 먼저 — 티오에터 연결 후 피페라진 고리 구축,target_specific_module,C-S 결합 형성 → 고리 형성 (C-N 2개),"Cl,Cl,Cl",2,2,True,C1CNCCN1,3,1,,2,2
+R024,C03,C-S 먼저 — 티오에터 연결 후 피페라진 고리 구축,target_specific_module,C-S 결합 형성 → 고리 형성 (C-N 2개),"F,Cl,Cl",2,2,True,C1CNCCN1,3,1,,2,2
+R025,C03,C-S 먼저 — 티오에터 연결 후 피페라진 고리 구축,target_specific_module,C-S 결합 형성 → 고리 형성 (C-N 2개),"Br,Cl,Cl",2,2,True,C1CNCCN1,3,1,,2,2
+R026,C03,C-S 먼저 — 티오에터 연결 후 피페라진 고리 구축,target_specific_module,C-S 결합 형성 → 고리 형성 (C-N 2개),"N,Cl,Cl",2,2,True,C1CNCCN1,3,1,,2,2
+R027,C15,피페라진 고리 구축 먼저 — 이후 티오에터 연결,target_specific_module,고리 형성 (C-N 2개) → C-S 결합 형성,"Cl,Cl,I",2,2,True,C1CNCCN1,3,2,,1,2
+R028,C09,C-N 먼저 — 피페라진 도입 후 티오에터 연결,target_specific_module,C-N 결합 형성 → C-S 결합 형성,"Br,I",2,2,False,,3,2,1,,2
+R029,C09,C-N 먼저 — 피페라진 도입 후 티오에터 연결,target_specific_module,C-N 결합 형성 → C-S 결합 형성,"F,I",2,2,False,,3,2,1,,2
+R030,C01,C-S 먼저 — 티오에터 연결 후 피페라진 도입,target_specific_module,C-S 결합 형성 → C-N 결합 형성,"I,F",2,2,False,,3,1,2,,2
+R031,C01,C-S 먼저 — 티오에터 연결 후 피페라진 도입,target_specific_module,C-S 결합 형성 → C-N 결합 형성,"Br,F",2,2,False,,3,1,2,,2
+R032,C01,C-S 먼저 — 티오에터 연결 후 피페라진 도입,target_specific_module,C-S 결합 형성 → C-N 결합 형성,"F,F",2,2,False,,3,1,2,,2
+R033,C01,C-S 먼저 — 티오에터 연결 후 피페라진 도입,target_specific_module,C-S 결합 형성 → C-N 결합 형성,"N,F",2,2,False,,3,1,2,,2
+R034,C01,C-S 먼저 — 티오에터 연결 후 피페라진 도입,target_specific_module,C-S 결합 형성 → C-N 결합 형성,"Cl,F",2,2,False,,3,1,2,,2
+R035,C01,C-S 먼저 — 티오에터 연결 후 피페라진 도입,target_specific_module,C-S 결합 형성 → C-N 결합 형성,"I,F",2,2,False,,3,1,2,,2
+R036,C01,C-S 먼저 — 티오에터 연결 후 피페라진 도입,target_specific_module,C-S 결합 형성 → C-N 결합 형성,"Br,F",2,2,False,,3,1,2,,2
+R037,C01,C-S 먼저 — 티오에터 연결 후 피페라진 도입,target_specific_module,C-S 결합 형성 → C-N 결합 형성,"F,F",2,2,False,,3,1,2,,2
+R038,C01,C-S 먼저 — 티오에터 연결 후 피페라진 도입,target_specific_module,C-S 결합 형성 → C-N 결합 형성,"N,F",2,2,False,,3,1,2,,2
+R039,C01,C-S 먼저 — 티오에터 연결 후 피페라진 도입,target_specific_module,C-S 결합 형성 → C-N 결합 형성,"Cl,F",2,2,False,,3,1,2,,2
+R040,C03,C-S 먼저 — 티오에터 연결 후 피페라진 고리 구축,target_specific_module,C-S 결합 형성 → 고리 형성 (C-N 2개),"I,Br,Br",2,2,True,C1CNCCN1,3,1,,2,2
+R041,C03,C-S 먼저 — 티오에터 연결 후 피페라진 고리 구축,target_specific_module,C-S 결합 형성 → 고리 형성 (C-N 2개),"Cl,Br,Br",2,2,True,C1CNCCN1,3,1,,2,2
+R042,C03,C-S 먼저 — 티오에터 연결 후 피페라진 고리 구축,target_specific_module,C-S 결합 형성 → 고리 형성 (C-N 2개),"F,Br,Br",2,2,True,C1CNCCN1,3,1,,2,2
+R043,C03,C-S 먼저 — 티오에터 연결 후 피페라진 고리 구축,target_specific_module,C-S 결합 형성 → 고리 형성 (C-N 2개),"Br,Br,Br",2,2,True,C1CNCCN1,3,1,,2,2
+R044,C03,C-S 먼저 — 티오에터 연결 후 피페라진 고리 구축,target_specific_module,C-S 결합 형성 → 고리 형성 (C-N 2개),"N,Br,Br",2,2,True,C1CNCCN1,3,1,,2,2
+R045,C03,C-S 먼저 — 티오에터 연결 후 피페라진 고리 구축,target_specific_module,C-S 결합 형성 → 고리 형성 (C-N 2개),"I,Br,Br",2,2,True,C1CNCCN1,3,1,,2,2
+R046,C03,C-S 먼저 — 티오에터 연결 후 피페라진 고리 구축,target_specific_module,C-S 결합 형성 → 고리 형성 (C-N 2개),"Cl,Br,Br",2,2,True,C1CNCCN1,3,1,,2,2
+R047,C03,C-S 먼저 — 티오에터 연결 후 피페라진 고리 구축,target_specific_module,C-S 결합 형성 → 고리 형성 (C-N 2개),"F,Br,Br",2,2,True,C1CNCCN1,3,1,,2,2
+R048,C03,C-S 먼저 — 티오에터 연결 후 피페라진 고리 구축,target_specific_module,C-S 결합 형성 → 고리 형성 (C-N 2개),"Br,Br,Br",2,2,True,C1CNCCN1,3,1,,2,2
+R049,C03,C-S 먼저 — 티오에터 연결 후 피페라진 고리 구축,target_specific_module,C-S 결합 형성 → 고리 형성 (C-N 2개),"N,Br,Br",2,2,True,C1CNCCN1,3,1,,2,2
+R050,C01,C-S 먼저 — 티오에터 연결 후 피페라진 도입,target_specific_module,C-S 결합 형성 → C-N 결합 형성,"I,Cl",2,2,False,,3,1,2,,2
+R051,C01,C-S 먼저 — 티오에터 연결 후 피페라진 도입,target_specific_module,C-S 결합 형성 → C-N 결합 형성,"F,Cl",2,2,False,,3,1,2,,2
+R052,C01,C-S 먼저 — 티오에터 연결 후 피페라진 도입,target_specific_module,C-S 결합 형성 → C-N 결합 형성,"Cl,Cl",2,2,False,,3,1,2,,2
+R053,C01,C-S 먼저 — 티오에터 연결 후 피페라진 도입,target_specific_module,C-S 결합 형성 → C-N 결합 형성,"N,Cl",2,2,False,,3,1,2,,2
+R054,C01,C-S 먼저 — 티오에터 연결 후 피페라진 도입,target_specific_module,C-S 결합 형성 → C-N 결합 형성,"Br,Cl",2,2,False,,3,1,2,,2
+R055,C01,C-S 먼저 — 티오에터 연결 후 피페라진 도입,target_specific_module,C-S 결합 형성 → C-N 결합 형성,"I,Cl",2,2,False,,3,1,2,,2
+R056,C01,C-S 먼저 — 티오에터 연결 후 피페라진 도입,target_specific_module,C-S 결합 형성 → C-N 결합 형성,"F,Cl",2,2,False,,3,1,2,,2
+R057,C01,C-S 먼저 — 티오에터 연결 후 피페라진 도입,target_specific_module,C-S 결합 형성 → C-N 결합 형성,"Cl,Cl",2,2,False,,3,1,2,,2
+R058,C01,C-S 먼저 — 티오에터 연결 후 피페라진 도입,target_specific_module,C-S 결합 형성 → C-N 결합 형성,"N,Cl",2,2,False,,3,1,2,,2
+R059,C01,C-S 먼저 — 티오에터 연결 후 피페라진 도입,target_specific_module,C-S 결합 형성 → C-N 결합 형성,"Br,Cl",2,2,False,,3,1,2,,2
+R060,C36,정방향 순서: C-S 결합 형성 → 작용기 변환,generic_algorithm,C-S 결합 형성 → 작용기 변환,"N,unknown",2,2,False,,2,1,,,2
+R061,C01,C-S 먼저 — 티오에터 연결 후 피페라진 도입,target_specific_module,C-S 결합 형성 → C-N 결합 형성,"I,-",2,2,False,,3,1,2,,2
+R062,C01,C-S 먼저 — 티오에터 연결 후 피페라진 도입,target_specific_module,C-S 결합 형성 → C-N 결합 형성,"N,-",2,2,False,,3,1,2,,2
+R063,C01,C-S 먼저 — 티오에터 연결 후 피페라진 도입,target_specific_module,C-S 결합 형성 → C-N 결합 형성,"Cl,-",2,2,False,,3,1,2,,2
+R064,C01,C-S 먼저 — 티오에터 연결 후 피페라진 도입,target_specific_module,C-S 결합 형성 → C-N 결합 형성,"Br,-",2,2,False,,3,1,2,,2
+R065,C01,C-S 먼저 — 티오에터 연결 후 피페라진 도입,target_specific_module,C-S 결합 형성 → C-N 결합 형성,"F,-",2,2,False,,3,1,2,,2
+R066,C01,C-S 먼저 — 티오에터 연결 후 피페라진 도입,target_specific_module,C-S 결합 형성 → C-N 결합 형성,"I,-",2,2,False,,3,1,2,,2
+R067,C01,C-S 먼저 — 티오에터 연결 후 피페라진 도입,target_specific_module,C-S 결합 형성 → C-N 결합 형성,"N,-",2,2,False,,3,1,2,,2
+R068,C01,C-S 먼저 — 티오에터 연결 후 피페라진 도입,target_specific_module,C-S 결합 형성 → C-N 결합 형성,"Cl,-",2,2,False,,3,1,2,,2
+R069,C01,C-S 먼저 — 티오에터 연결 후 피페라진 도입,target_specific_module,C-S 결합 형성 → C-N 결합 형성,"Br,-",2,2,False,,3,1,2,,2
+R070,C01,C-S 먼저 — 티오에터 연결 후 피페라진 도입,target_specific_module,C-S 결합 형성 → C-N 결합 형성,"F,-",2,2,False,,3,1,2,,2
+R071,C01,C-S 먼저 — 티오에터 연결 후 피페라진 도입,target_specific_module,C-S 결합 형성 → C-N 결합 형성,"N,I",2,2,False,,3,1,2,,2
+R072,C01,C-S 먼저 — 티오에터 연결 후 피페라진 도입,target_specific_module,C-S 결합 형성 → C-N 결합 형성,"Cl,I",2,2,False,,3,1,2,,2
+R073,C01,C-S 먼저 — 티오에터 연결 후 피페라진 도입,target_specific_module,C-S 결합 형성 → C-N 결합 형성,"F,I",2,2,False,,3,1,2,,2
+R074,C01,C-S 먼저 — 티오에터 연결 후 피페라진 도입,target_specific_module,C-S 결합 형성 → C-N 결합 형성,"I,I",2,2,False,,3,1,2,,2
+R075,C01,C-S 먼저 — 티오에터 연결 후 피페라진 도입,target_specific_module,C-S 결합 형성 → C-N 결합 형성,"N,I",2,2,False,,3,1,2,,2
+R076,C01,C-S 먼저 — 티오에터 연결 후 피페라진 도입,target_specific_module,C-S 결합 형성 → C-N 결합 형성,"Cl,I",2,2,False,,3,1,2,,2
+R077,C01,C-S 먼저 — 티오에터 연결 후 피페라진 도입,target_specific_module,C-S 결합 형성 → C-N 결합 형성,"F,I",2,2,False,,3,1,2,,2
+R078,C15,피페라진 고리 구축 먼저 — 이후 티오에터 연결,target_specific_module,고리 형성 (C-N 2개) → C-S 결합 형성,"Cl,Cl,Br",2,2,True,C1CNCCN1,3,2,,1,2
+R079,C09,C-N 먼저 — 피페라진 도입 후 티오에터 연결,target_specific_module,C-N 결합 형성 → C-S 결합 형성,"Br,Br",2,2,False,,3,2,1,,2
+R080,C09,C-N 먼저 — 피페라진 도입 후 티오에터 연결,target_specific_module,C-N 결합 형성 → C-S 결합 형성,"F,Br",2,2,False,,3,2,1,,2
+R081,C01,C-S 먼저 — 티오에터 연결 후 피페라진 도입,target_specific_module,C-S 결합 형성 → C-N 결합 형성,"I,Br",2,2,False,,3,1,2,,2
+R082,C01,C-S 먼저 — 티오에터 연결 후 피페라진 도입,target_specific_module,C-S 결합 형성 → C-N 결합 형성,"N,Br",2,2,False,,3,1,2,,2
+R083,C01,C-S 먼저 — 티오에터 연결 후 피페라진 도입,target_specific_module,C-S 결합 형성 → C-N 결합 형성,"Br,Br",2,2,False,,3,1,2,,2
+R084,C01,C-S 먼저 — 티오에터 연결 후 피페라진 도입,target_specific_module,C-S 결합 형성 → C-N 결합 형성,"F,Br",2,2,False,,3,1,2,,2
+R085,C01,C-S 먼저 — 티오에터 연결 후 피페라진 도입,target_specific_module,C-S 결합 형성 → C-N 결합 형성,"Cl,Br",2,2,False,,3,1,2,,2
+R086,C01,C-S 먼저 — 티오에터 연결 후 피페라진 도입,target_specific_module,C-S 결합 형성 → C-N 결합 형성,"N,Br",2,2,False,,3,1,2,,2
+R087,C01,C-S 먼저 — 티오에터 연결 후 피페라진 도입,target_specific_module,C-S 결합 형성 → C-N 결합 형성,"Br,Br",2,2,False,,3,1,2,,2
+R088,C01,C-S 먼저 — 티오에터 연결 후 피페라진 도입,target_specific_module,C-S 결합 형성 → C-N 결합 형성,"F,Br",2,2,False,,3,1,2,,2
+R089,C01,C-S 먼저 — 티오에터 연결 후 피페라진 도입,target_specific_module,C-S 결합 형성 → C-N 결합 형성,"Cl,Br",2,2,False,,3,1,2,,2
+R090,C15,피페라진 고리 구축 먼저 — 이후 티오에터 연결,target_specific_module,고리 형성 (C-N 2개) → C-S 결합 형성,"Cl,Cl,I",2,2,True,C1CNCCN1,3,2,,1,2
+R091,C09,C-N 먼저 — 피페라진 도입 후 티오에터 연결,target_specific_module,C-N 결합 형성 → C-S 결합 형성,"F,I",2,2,False,,3,2,1,,2
+R092,C15,피페라진 고리 구축 먼저 — 이후 티오에터 연결,target_specific_module,고리 형성 (C-N 2개) → C-S 결합 형성,"Cl,Cl,Cl",2,2,True,C1CNCCN1,3,2,,1,2
+R093,C09,C-N 먼저 — 피페라진 도입 후 티오에터 연결,target_specific_module,C-N 결합 형성 → C-S 결합 형성,"Br,Cl",2,2,False,,3,2,1,,2
+R094,C09,C-N 먼저 — 피페라진 도입 후 티오에터 연결,target_specific_module,C-N 결합 형성 → C-S 결합 형성,"F,Cl",2,2,False,,3,2,1,,2
+R095,C15,피페라진 고리 구축 먼저 — 이후 티오에터 연결,target_specific_module,고리 형성 (C-N 2개) → C-S 결합 형성,"Cl,Cl,F",2,2,True,C1CNCCN1,3,2,,1,2
+R096,C09,C-N 먼저 — 피페라진 도입 후 티오에터 연결,target_specific_module,C-N 결합 형성 → C-S 결합 형성,"Br,F",2,2,False,,3,2,1,,2
+R097,C09,C-N 먼저 — 피페라진 도입 후 티오에터 연결,target_specific_module,C-N 결합 형성 → C-S 결합 형성,"F,F",2,2,False,,3,2,1,,2
+R098,C36,정방향 순서: C-S 결합 형성 → 작용기 변환,generic_algorithm,C-S 결합 형성 → 작용기 변환,"Cl,unknown",2,2,False,,2,1,,,2
+R099,C16,정방향 순서: 고리 형성 (C-N 2개) → 작용기 변환 → C-S 결합 형성 (경로에서 고리 C1CNCCN1 형성),generic_algorithm,고리 형성 (C-N 2개) → 작용기 변환 → C-S 결합 형성,"Cl,Cl,unknown,N",3,3,True,C1CNCCN1,3,3,,1,3
+R100,C17,정방향 순서: C-N 결합 형성 → 작용기 변환 → C-S 결합 형성,generic_algorithm,C-N 결합 형성 → 작용기 변환 → C-S 결합 형성,"F,unknown,N",3,3,False,,3,3,1,,3
+R101,C05,정방향 순서: C-S 결합 형성 → 기타 반응 → C-N 결합 형성,generic_algorithm,C-S 결합 형성 → 기타 반응 → C-N 결합 형성,"I,N,Br",3,3,False,,4,1,3,,3
+R102,C05,정방향 순서: C-S 결합 형성 → 기타 반응 → C-N 결합 형성,generic_algorithm,C-S 결합 형성 → 기타 반응 → C-N 결합 형성,"I,N,Br",3,3,False,,4,1,3,,3
+R103,C12,정방향 순서: C-S 결합 형성 → 작용기 변환 → 고리 형성 (C-N 2개) (경로에서 고리 C1CNCCN1 형성),generic_algorithm,C-S 결합 형성 → 작용기 변환 → 고리 형성 (C-N 2개),"Cl,unknown,Cl,Cl",3,3,True,C1CNCCN1,3,1,,3,3
+R104,C12,정방향 순서: C-S 결합 형성 → 작용기 변환 → 고리 형성 (C-N 2개) (경로에서 고리 C1CNCCN1 형성),generic_algorithm,C-S 결합 형성 → 작용기 변환 → 고리 형성 (C-N 2개),"Cl,unknown,Cl,Cl",3,3,True,C1CNCCN1,3,1,,3,3
+R105,C12,정방향 순서: C-S 결합 형성 → 작용기 변환 → 고리 형성 (C-N 2개) (경로에서 고리 C1CNCCN1 형성),generic_algorithm,C-S 결합 형성 → 작용기 변환 → 고리 형성 (C-N 2개),"I,unknown,Cl,Cl",3,3,True,C1CNCCN1,3,1,,3,3
+R106,C12,정방향 순서: C-S 결합 형성 → 작용기 변환 → 고리 형성 (C-N 2개) (경로에서 고리 C1CNCCN1 형성),generic_algorithm,C-S 결합 형성 → 작용기 변환 → 고리 형성 (C-N 2개),"I,unknown,Cl,Cl",3,3,True,C1CNCCN1,3,1,,3,3
+R107,C37,정방향 순서: C-S 결합 형성 → C-N 결합 형성 → 고리 형성 (C-N 2개) (경로에서 고리 C1CNCCN1 형성),generic_algorithm,C-S 결합 형성 → C-N 결합 형성 → 고리 형성 (C-N 2개),"Br,C,N,P,Cl,Cl",3,3,True,C1CNCCN1,4,1,2,3,3
+R108,C16,정방향 순서: 고리 형성 (C-N 2개) → 작용기 변환 → C-S 결합 형성 (경로에서 고리 C1CNCCN1 형성),generic_algorithm,고리 형성 (C-N 2개) → 작용기 변환 → C-S 결합 형성,"Cl,Cl,unknown,I",3,3,True,C1CNCCN1,3,3,,1,3
+R109,C17,정방향 순서: C-N 결합 형성 → 작용기 변환 → C-S 결합 형성,generic_algorithm,C-N 결합 형성 → 작용기 변환 → C-S 결합 형성,"F,unknown,I",3,3,False,,3,3,1,,3
+R110,C26,정방향 순서: 고리 형성 (C-N 2개) → C-S 결합 형성 → 작용기 변환 (경로에서 고리 C1CNCCN1 형성),generic_algorithm,고리 형성 (C-N 2개) → C-S 결합 형성 → 작용기 변환,"Cl,Cl,I,unknown",3,3,True,C1CNCCN1,3,2,,1,3
+R111,C10,정방향 순서: C-S 결합 형성 → C-N 결합 형성 → 작용기 변환,generic_algorithm,C-S 결합 형성 → C-N 결합 형성 → 작용기 변환,"I,Br,unknown",3,3,False,,3,1,2,,3
+R112,C26,정방향 순서: 고리 형성 (C-N 2개) → C-S 결합 형성 → 작용기 변환 (경로에서 고리 C1CNCCN1 형성),generic_algorithm,고리 형성 (C-N 2개) → C-S 결합 형성 → 작용기 변환,"Cl,Cl,F,unknown",3,3,True,C1CNCCN1,3,2,,1,3
+R113,C26,정방향 순서: 고리 형성 (C-N 2개) → C-S 결합 형성 → 작용기 변환 (경로에서 고리 C1CNCCN1 형성),generic_algorithm,고리 형성 (C-N 2개) → C-S 결합 형성 → 작용기 변환,"Cl,Cl,I,unknown",3,3,True,C1CNCCN1,3,2,,1,3
+R114,C26,정방향 순서: 고리 형성 (C-N 2개) → C-S 결합 형성 → 작용기 변환 (경로에서 고리 C1CNCCN1 형성),generic_algorithm,고리 형성 (C-N 2개) → C-S 결합 형성 → 작용기 변환,"Cl,Cl,N,unknown",3,3,True,C1CNCCN1,3,2,,1,3
+R115,C04,정방향 순서: C-N 결합 형성 → C-S 결합 형성 → 작용기 변환,generic_algorithm,C-N 결합 형성 → C-S 결합 형성 → 작용기 변환,"F,F,unknown",3,3,False,,3,2,1,,3
+R116,C10,정방향 순서: C-S 결합 형성 → C-N 결합 형성 → 작용기 변환,generic_algorithm,C-S 결합 형성 → C-N 결합 형성 → 작용기 변환,"I,Br,unknown",3,3,False,,3,1,2,,3
+R117,C04,정방향 순서: C-N 결합 형성 → C-S 결합 형성 → 작용기 변환,generic_algorithm,C-N 결합 형성 → C-S 결합 형성 → 작용기 변환,"Cl,Br,unknown",3,3,False,,3,2,1,,3
+R118,C04,정방향 순서: C-N 결합 형성 → C-S 결합 형성 → 작용기 변환,generic_algorithm,C-N 결합 형성 → C-S 결합 형성 → 작용기 변환,"Cl,Cl,unknown",3,3,False,,3,2,1,,3
+R119,C04,정방향 순서: C-N 결합 형성 → C-S 결합 형성 → 작용기 변환,generic_algorithm,C-N 결합 형성 → C-S 결합 형성 → 작용기 변환,"Cl,F,unknown",3,3,False,,3,2,1,,3
+R120,C12,정방향 순서: C-S 결합 형성 → 작용기 변환 → 고리 형성 (C-N 2개) (경로에서 고리 C1CNCCN1 형성),generic_algorithm,C-S 결합 형성 → 작용기 변환 → 고리 형성 (C-N 2개),"Cl,unknown,Br,Br",3,3,True,C1CNCCN1,3,1,,3,3
+R121,C12,정방향 순서: C-S 결합 형성 → 작용기 변환 → 고리 형성 (C-N 2개) (경로에서 고리 C1CNCCN1 형성),generic_algorithm,C-S 결합 형성 → 작용기 변환 → 고리 형성 (C-N 2개),"Cl,unknown,Br,Br",3,3,True,C1CNCCN1,3,1,,3,3
+R122,C12,정방향 순서: C-S 결합 형성 → 작용기 변환 → 고리 형성 (C-N 2개) (경로에서 고리 C1CNCCN1 형성),generic_algorithm,C-S 결합 형성 → 작용기 변환 → 고리 형성 (C-N 2개),"I,unknown,Br,Br",3,3,True,C1CNCCN1,3,1,,3,3
+R123,C12,정방향 순서: C-S 결합 형성 → 작용기 변환 → 고리 형성 (C-N 2개) (경로에서 고리 C1CNCCN1 형성),generic_algorithm,C-S 결합 형성 → 작용기 변환 → 고리 형성 (C-N 2개),"I,unknown,Br,Br",3,3,True,C1CNCCN1,3,1,,3,3
+R124,C37,정방향 순서: C-S 결합 형성 → C-N 결합 형성 → 고리 형성 (C-N 2개) (경로에서 고리 C1CNCCN1 형성),generic_algorithm,C-S 결합 형성 → C-N 결합 형성 → 고리 형성 (C-N 2개),"Br,C,N,P,Br,Br",3,3,True,C1CNCCN1,4,1,2,3,3
+R125,C10,정방향 순서: C-S 결합 형성 → C-N 결합 형성 → 작용기 변환,generic_algorithm,C-S 결합 형성 → C-N 결합 형성 → 작용기 변환,"I,Br,unknown",3,3,False,,3,1,2,,3
+R126,C10,정방향 순서: C-S 결합 형성 → C-N 결합 형성 → 작용기 변환,generic_algorithm,C-S 결합 형성 → C-N 결합 형성 → 작용기 변환,"I,Br,unknown",3,3,False,,3,1,2,,3
+R127,C04,정방향 순서: C-N 결합 형성 → C-S 결합 형성 → 작용기 변환,generic_algorithm,C-N 결합 형성 → C-S 결합 형성 → 작용기 변환,"Cl,F,unknown",3,3,False,,3,2,1,,3
+R128,C04,정방향 순서: C-N 결합 형성 → C-S 결합 형성 → 작용기 변환,generic_algorithm,C-N 결합 형성 → C-S 결합 형성 → 작용기 변환,"Cl,Cl,unknown",3,3,False,,3,2,1,,3
+R129,C04,정방향 순서: C-N 결합 형성 → C-S 결합 형성 → 작용기 변환,generic_algorithm,C-N 결합 형성 → C-S 결합 형성 → 작용기 변환,"Cl,Br,unknown",3,3,False,,3,2,1,,3
+R130,C04,정방향 순서: C-N 결합 형성 → C-S 결합 형성 → 작용기 변환,generic_algorithm,C-N 결합 형성 → C-S 결합 형성 → 작용기 변환,"F,N,unknown",3,3,False,,3,2,1,,3
+R131,C04,정방향 순서: C-N 결합 형성 → C-S 결합 형성 → 작용기 변환,generic_algorithm,C-N 결합 형성 → C-S 결합 형성 → 작용기 변환,"F,I,unknown",3,3,False,,3,2,1,,3
+R132,C04,정방향 순서: C-N 결합 형성 → C-S 결합 형성 → 작용기 변환,generic_algorithm,C-N 결합 형성 → C-S 결합 형성 → 작용기 변환,"F,Cl,unknown",3,3,False,,3,2,1,,3
+R133,C04,정방향 순서: C-N 결합 형성 → C-S 결합 형성 → 작용기 변환,generic_algorithm,C-N 결합 형성 → C-S 결합 형성 → 작용기 변환,"F,F,unknown",3,3,False,,3,2,1,,3
+R134,C10,정방향 순서: C-S 결합 형성 → C-N 결합 형성 → 작용기 변환,generic_algorithm,C-S 결합 형성 → C-N 결합 형성 → 작용기 변환,"I,Br,unknown",3,3,False,,3,1,2,,3
+R135,C10,정방향 순서: C-S 결합 형성 → C-N 결합 형성 → 작용기 변환,generic_algorithm,C-S 결합 형성 → C-N 결합 형성 → 작용기 변환,"I,F,unknown",3,3,False,,3,1,2,,3
+R136,C10,정방향 순서: C-S 결합 형성 → C-N 결합 형성 → 작용기 변환,generic_algorithm,C-S 결합 형성 → C-N 결합 형성 → 작용기 변환,"I,F,unknown",3,3,False,,3,1,2,,3
+R137,C04,정방향 순서: C-N 결합 형성 → C-S 결합 형성 → 작용기 변환,generic_algorithm,C-N 결합 형성 → C-S 결합 형성 → 작용기 변환,"F,I,unknown",3,3,False,,3,2,1,,3
+R138,C04,정방향 순서: C-N 결합 형성 → C-S 결합 형성 → 작용기 변환,generic_algorithm,C-N 결합 형성 → C-S 결합 형성 → 작용기 변환,"F,Cl,unknown",3,3,False,,3,2,1,,3
+R139,C04,정방향 순서: C-N 결합 형성 → C-S 결합 형성 → 작용기 변환,generic_algorithm,C-N 결합 형성 → C-S 결합 형성 → 작용기 변환,"F,F,unknown",3,3,False,,3,2,1,,3
+R140,C10,정방향 순서: C-S 결합 형성 → C-N 결합 형성 → 작용기 변환,generic_algorithm,C-S 결합 형성 → C-N 결합 형성 → 작용기 변환,"I,Br,unknown",3,3,False,,3,1,2,,3
+R141,C04,정방향 순서: C-N 결합 형성 → C-S 결합 형성 → 작용기 변환,generic_algorithm,C-N 결합 형성 → C-S 결합 형성 → 작용기 변환,"Cl,Br,unknown",3,3,False,,3,2,1,,3
+R142,C16,정방향 순서: 고리 형성 (C-N 2개) → 작용기 변환 → C-S 결합 형성 (경로에서 고리 C1CNCCN1 형성),generic_algorithm,고리 형성 (C-N 2개) → 작용기 변환 → C-S 결합 형성,"Cl,Cl,unknown,Br",3,3,True,C1CNCCN1,3,3,,1,3
+R143,C17,정방향 순서: C-N 결합 형성 → 작용기 변환 → C-S 결합 형성,generic_algorithm,C-N 결합 형성 → 작용기 변환 → C-S 결합 형성,"F,unknown,Br",3,3,False,,3,3,1,,3
+R144,C10,정방향 순서: C-S 결합 형성 → C-N 결합 형성 → 작용기 변환,generic_algorithm,C-S 결합 형성 → C-N 결합 형성 → 작용기 변환,"I,Br,unknown",3,3,False,,3,1,2,,3
+R145,C04,정방향 순서: C-N 결합 형성 → C-S 결합 형성 → 작용기 변환,generic_algorithm,C-N 결합 형성 → C-S 결합 형성 → 작용기 변환,"Cl,Br,unknown",3,3,False,,3,2,1,,3
+R146,C04,정방향 순서: C-N 결합 형성 → C-S 결합 형성 → 작용기 변환,generic_algorithm,C-N 결합 형성 → C-S 결합 형성 → 작용기 변환,"Cl,F,unknown",3,3,False,,3,2,1,,3
+R147,C04,정방향 순서: C-N 결합 형성 → C-S 결합 형성 → 작용기 변환,generic_algorithm,C-N 결합 형성 → C-S 결합 형성 → 작용기 변환,"Cl,Cl,unknown",3,3,False,,3,2,1,,3
+R148,C05,정방향 순서: C-S 결합 형성 → 기타 반응 → C-N 결합 형성,generic_algorithm,C-S 결합 형성 → 기타 반응 → C-N 결합 형성,"I,N,Br",3,3,False,,4,1,3,,3
+R149,C05,정방향 순서: C-S 결합 형성 → 기타 반응 → C-N 결합 형성,generic_algorithm,C-S 결합 형성 → 기타 반응 → C-N 결합 형성,"I,N,Br",3,3,False,,4,1,3,,3
+R150,C10,정방향 순서: C-S 결합 형성 → C-N 결합 형성 → 작용기 변환,generic_algorithm,C-S 결합 형성 → C-N 결합 형성 → 작용기 변환,"I,Br,unknown",3,3,False,,3,1,2,,3
+R151,C04,정방향 순서: C-N 결합 형성 → C-S 결합 형성 → 작용기 변환,generic_algorithm,C-N 결합 형성 → C-S 결합 형성 → 작용기 변환,"Br,Cl,unknown",3,3,False,,3,2,1,,3
+R152,C16,정방향 순서: 고리 형성 (C-N 2개) → 작용기 변환 → C-S 결합 형성 (경로에서 고리 C1CNCCN1 형성),generic_algorithm,고리 형성 (C-N 2개) → 작용기 변환 → C-S 결합 형성,"Cl,Cl,unknown,I",3,3,True,C1CNCCN1,3,3,,1,3
+R153,C17,정방향 순서: C-N 결합 형성 → 작용기 변환 → C-S 결합 형성,generic_algorithm,C-N 결합 형성 → 작용기 변환 → C-S 결합 형성,"F,unknown,I",3,3,False,,3,3,1,,3
+R154,C16,정방향 순서: 고리 형성 (C-N 2개) → 작용기 변환 → C-S 결합 형성 (경로에서 고리 C1CNCCN1 형성),generic_algorithm,고리 형성 (C-N 2개) → 작용기 변환 → C-S 결합 형성,"Cl,Cl,unknown,Cl",3,3,True,C1CNCCN1,3,3,,1,3
+R155,C17,정방향 순서: C-N 결합 형성 → 작용기 변환 → C-S 결합 형성,generic_algorithm,C-N 결합 형성 → 작용기 변환 → C-S 결합 형성,"F,unknown,Cl",3,3,False,,3,3,1,,3
+R156,C16,정방향 순서: 고리 형성 (C-N 2개) → 작용기 변환 → C-S 결합 형성 (경로에서 고리 C1CNCCN1 형성),generic_algorithm,고리 형성 (C-N 2개) → 작용기 변환 → C-S 결합 형성,"Cl,Cl,unknown,F",3,3,True,C1CNCCN1,3,3,,1,3
+R157,C17,정방향 순서: C-N 결합 형성 → 작용기 변환 → C-S 결합 형성,generic_algorithm,C-N 결합 형성 → 작용기 변환 → C-S 결합 형성,"F,unknown,F",3,3,False,,3,3,1,,3
+R158,C10,정방향 순서: C-S 결합 형성 → C-N 결합 형성 → 작용기 변환,generic_algorithm,C-S 결합 형성 → C-N 결합 형성 → 작용기 변환,"I,I,unknown",3,3,False,,3,1,2,,3
+R159,C13,정방향 순서: 고리 형성 (C-N 2개) → C-N 결합 형성 → 작용기 변환 → C-S 결합 형성 (경로에서 고리 C1CNCCN1 형성),generic_algorithm,고리 형성 (C-N 2개) → C-N 결합 형성 → 작용기 변환 → C-S 결합 형성,"Cl,Cl,C,Cl,unknown,N",4,4,True,C1CNCCN1,4,4,2,1,4
+R160,C20,정방향 순서: C-N 결합 형성 → 작용기 변환 → 작용기 변환 → C-S 결합 형성,generic_algorithm,C-N 결합 형성 → 작용기 변환 → 작용기 변환 → C-S 결합 형성,"I,unknown,unknown,N",4,4,False,,3,4,1,,4
+R161,C38,정방향 순서: C-N 결합 형성 → C-S 결합 형성 → 작용기 변환 → 고리 형성 (C-N 2개) (경로에서 고리 C1CNCCN1 형성),generic_algorithm,C-N 결합 형성 → C-S 결합 형성 → 작용기 변환 → 고리 형성 (C-N 2개),"O,I,unknown,Cl,Cl",4,4,True,C1CNCCN1,4,2,1,4,4
+R162,C13,정방향 순서: 고리 형성 (C-N 2개) → C-N 결합 형성 → 작용기 변환 → C-S 결합 형성 (경로에서 고리 C1CNCCN1 형성),generic_algorithm,고리 형성 (C-N 2개) → C-N 결합 형성 → 작용기 변환 → C-S 결합 형성,"Cl,Cl,C,Cl,unknown,I",4,4,True,C1CNCCN1,4,4,2,1,4
+R163,C20,정방향 순서: C-N 결합 형성 → 작용기 변환 → 작용기 변환 → C-S 결합 형성,generic_algorithm,C-N 결합 형성 → 작용기 변환 → 작용기 변환 → C-S 결합 형성,"I,unknown,unknown,I",4,4,False,,3,4,1,,4
+R164,C27,정방향 순서: C-S 결합 형성 → 작용기 변환 → 고리 형성 (C-N 2개) → 작용기 변환 (경로에서 고리 C1CNCCN1 형성),generic_algorithm,C-S 결합 형성 → 작용기 변환 → 고리 형성 (C-N 2개) → 작용기 변환,"Cl,unknown,Cl,Cl,unknown",4,4,True,C1CNCCN1,3,1,,3,4
+R165,C27,정방향 순서: C-S 결합 형성 → 작용기 변환 → 고리 형성 (C-N 2개) → 작용기 변환 (경로에서 고리 C1CNCCN1 형성),generic_algorithm,C-S 결합 형성 → 작용기 변환 → 고리 형성 (C-N 2개) → 작용기 변환,"Cl,unknown,Cl,Cl,unknown",4,4,True,C1CNCCN1,3,1,,3,4
+R166,C08,정방향 순서: C-N 결합 형성 → 작용기 변환 → C-S 결합 형성 → 작용기 변환,generic_algorithm,C-N 결합 형성 → 작용기 변환 → C-S 결합 형성 → 작용기 변환,"F,unknown,N,unknown",4,4,False,,3,3,1,,4
+R167,C28,정방향 순서: 고리 형성 (C-N 2개) → C-S 결합 형성 → C-N 결합 형성 → 작용기 변환 (경로에서 고리 C1CNCCN1 형성),generic_algorithm,고리 형성 (C-N 2개) → C-S 결합 형성 → C-N 결합 형성 → 작용기 변환,"Cl,Cl,I,C,Cl,unknown",4,4,True,C1CNCCN1,4,2,3,1,4
+R168,C02,정방향 순서: 고리 형성 (C-N 2개) → C-N 결합 형성 → C-S 결합 형성 → 작용기 변환 (경로에서 고리 C1CNCCN1 형성),generic_algorithm,고리 형성 (C-N 2개) → C-N 결합 형성 → C-S 결합 형성 → 작용기 변환,"Cl,Cl,Cl,I,unknown",4,4,True,C1CNCCN1,4,3,2,1,4
+R169,C08,정방향 순서: C-N 결합 형성 → 작용기 변환 → C-S 결합 형성 → 작용기 변환,generic_algorithm,C-N 결합 형성 → 작용기 변환 → C-S 결합 형성 → 작용기 변환,"F,unknown,N,unknown",4,4,False,,3,3,1,,4
+R170,C02,정방향 순서: 고리 형성 (C-N 2개) → C-N 결합 형성 → C-S 결합 형성 → 작용기 변환 (경로에서 고리 C1CNCCN1 형성),generic_algorithm,고리 형성 (C-N 2개) → C-N 결합 형성 → C-S 결합 형성 → 작용기 변환,"Cl,Cl,Cl,Br,unknown",4,4,True,C1CNCCN1,4,3,2,1,4
+R171,C02,정방향 순서: 고리 형성 (C-N 2개) → C-N 결합 형성 → C-S 결합 형성 → 작용기 변환 (경로에서 고리 C1CNCCN1 형성),generic_algorithm,고리 형성 (C-N 2개) → C-N 결합 형성 → C-S 결합 형성 → 작용기 변환,"Cl,Cl,Cl,Cl,unknown",4,4,True,C1CNCCN1,4,3,2,1,4
+R172,C28,정방향 순서: 고리 형성 (C-N 2개) → C-S 결합 형성 → C-N 결합 형성 → 작용기 변환 (경로에서 고리 C1CNCCN1 형성),generic_algorithm,고리 형성 (C-N 2개) → C-S 결합 형성 → C-N 결합 형성 → 작용기 변환,"Cl,Cl,I,C,Cl,unknown",4,4,True,C1CNCCN1,4,2,3,1,4
+R173,C02,정방향 순서: 고리 형성 (C-N 2개) → C-N 결합 형성 → C-S 결합 형성 → 작용기 변환 (경로에서 고리 C1CNCCN1 형성),generic_algorithm,고리 형성 (C-N 2개) → C-N 결합 형성 → C-S 결합 형성 → 작용기 변환,"Cl,Cl,Cl,F,unknown",4,4,True,C1CNCCN1,4,3,2,1,4
+R174,C02,정방향 순서: 고리 형성 (C-N 2개) → C-N 결합 형성 → C-S 결합 형성 → 작용기 변환 (경로에서 고리 C1CNCCN1 형성),generic_algorithm,고리 형성 (C-N 2개) → C-N 결합 형성 → C-S 결합 형성 → 작용기 변환,"Cl,Cl,Cl,I,unknown",4,4,True,C1CNCCN1,4,3,2,1,4
+R175,C02,정방향 순서: 고리 형성 (C-N 2개) → C-N 결합 형성 → C-S 결합 형성 → 작용기 변환 (경로에서 고리 C1CNCCN1 형성),generic_algorithm,고리 형성 (C-N 2개) → C-N 결합 형성 → C-S 결합 형성 → 작용기 변환,"Cl,Cl,Cl,N,unknown",4,4,True,C1CNCCN1,4,3,2,1,4
+R176,C38,정방향 순서: C-N 결합 형성 → C-S 결합 형성 → 작용기 변환 → 고리 형성 (C-N 2개) (경로에서 고리 C1CNCCN1 형성),generic_algorithm,C-N 결합 형성 → C-S 결합 형성 → 작용기 변환 → 고리 형성 (C-N 2개),"O,I,unknown,Br,Br",4,4,True,C1CNCCN1,4,2,1,4,4
+R177,C39,정방향 순서: C-S 결합 형성 → C-O 결합 형성 → 기타 반응 → C-N 결합 형성,generic_algorithm,C-S 결합 형성 → C-O 결합 형성 → 기타 반응 → C-N 결합 형성,"I,Cl,C,O,Cl",4,4,False,,4,1,4,,4
+R178,C39,정방향 순서: C-S 결합 형성 → C-O 결합 형성 → 기타 반응 → C-N 결합 형성,generic_algorithm,C-S 결합 형성 → C-O 결합 형성 → 기타 반응 → C-N 결합 형성,"I,Cl,C,O,Cl",4,4,False,,4,1,4,,4
+R179,C08,정방향 순서: C-N 결합 형성 → 작용기 변환 → C-S 결합 형성 → 작용기 변환,generic_algorithm,C-N 결합 형성 → 작용기 변환 → C-S 결합 형성 → 작용기 변환,"F,unknown,N,unknown",4,4,False,,3,3,1,,4
+R180,C02,정방향 순서: 고리 형성 (C-N 2개) → C-N 결합 형성 → C-S 결합 형성 → 작용기 변환 (경로에서 고리 C1CNCCN1 형성),generic_algorithm,고리 형성 (C-N 2개) → C-N 결합 형성 → C-S 결합 형성 → 작용기 변환,"Cl,Cl,Cl,I,unknown",4,4,True,C1CNCCN1,4,3,2,1,4
+R181,C08,정방향 순서: C-N 결합 형성 → 작용기 변환 → C-S 결합 형성 → 작용기 변환,generic_algorithm,C-N 결합 형성 → 작용기 변환 → C-S 결합 형성 → 작용기 변환,"Cl,unknown,N,unknown",4,4,False,,3,3,1,,4
+R182,C28,정방향 순서: 고리 형성 (C-N 2개) → C-S 결합 형성 → C-N 결합 형성 → 작용기 변환 (경로에서 고리 C1CNCCN1 형성),generic_algorithm,고리 형성 (C-N 2개) → C-S 결합 형성 → C-N 결합 형성 → 작용기 변환,"Cl,Cl,I,C,Cl,unknown",4,4,True,C1CNCCN1,4,2,3,1,4
+R183,C02,정방향 순서: 고리 형성 (C-N 2개) → C-N 결합 형성 → C-S 결합 형성 → 작용기 변환 (경로에서 고리 C1CNCCN1 형성),generic_algorithm,고리 형성 (C-N 2개) → C-N 결합 형성 → C-S 결합 형성 → 작용기 변환,"Cl,Cl,Cl,I,unknown",4,4,True,C1CNCCN1,4,3,2,1,4
+R184,C27,정방향 순서: C-S 결합 형성 → 작용기 변환 → 고리 형성 (C-N 2개) → 작용기 변환 (경로에서 고리 C1CNCCN1 형성),generic_algorithm,C-S 결합 형성 → 작용기 변환 → 고리 형성 (C-N 2개) → 작용기 변환,"Cl,unknown,Cl,Cl,unknown",4,4,True,C1CNCCN1,3,1,,3,4
+R185,C27,정방향 순서: C-S 결합 형성 → 작용기 변환 → 고리 형성 (C-N 2개) → 작용기 변환 (경로에서 고리 C1CNCCN1 형성),generic_algorithm,C-S 결합 형성 → 작용기 변환 → 고리 형성 (C-N 2개) → 작용기 변환,"Cl,unknown,Cl,Cl,unknown",4,4,True,C1CNCCN1,3,1,,3,4
+R186,C02,정방향 순서: 고리 형성 (C-N 2개) → C-N 결합 형성 → C-S 결합 형성 → 작용기 변환 (경로에서 고리 C1CNCCN1 형성),generic_algorithm,고리 형성 (C-N 2개) → C-N 결합 형성 → C-S 결합 형성 → 작용기 변환,"Cl,Cl,Cl,N,unknown",4,4,True,C1CNCCN1,4,3,2,1,4
+R187,C02,정방향 순서: 고리 형성 (C-N 2개) → C-N 결합 형성 → C-S 결합 형성 → 작용기 변환 (경로에서 고리 C1CNCCN1 형성),generic_algorithm,고리 형성 (C-N 2개) → C-N 결합 형성 → C-S 결합 형성 → 작용기 변환,"Cl,Cl,Cl,I,unknown",4,4,True,C1CNCCN1,4,3,2,1,4
+R188,C08,정방향 순서: C-N 결합 형성 → 작용기 변환 → C-S 결합 형성 → 작용기 변환,generic_algorithm,C-N 결합 형성 → 작용기 변환 → C-S 결합 형성 → 작용기 변환,"Cl,unknown,N,unknown",4,4,False,,3,3,1,,4
+R189,C02,정방향 순서: 고리 형성 (C-N 2개) → C-N 결합 형성 → C-S 결합 형성 → 작용기 변환 (경로에서 고리 C1CNCCN1 형성),generic_algorithm,고리 형성 (C-N 2개) → C-N 결합 형성 → C-S 결합 형성 → 작용기 변환,"Cl,Cl,Cl,Br,unknown",4,4,True,C1CNCCN1,4,3,2,1,4
+R190,C13,정방향 순서: 고리 형성 (C-N 2개) → C-N 결합 형성 → 작용기 변환 → C-S 결합 형성 (경로에서 고리 C1CNCCN1 형성),generic_algorithm,고리 형성 (C-N 2개) → C-N 결합 형성 → 작용기 변환 → C-S 결합 형성,"Cl,Cl,C,Cl,unknown,Br",4,4,True,C1CNCCN1,4,4,2,1,4
+R191,C20,정방향 순서: C-N 결합 형성 → 작용기 변환 → 작용기 변환 → C-S 결합 형성,generic_algorithm,C-N 결합 형성 → 작용기 변환 → 작용기 변환 → C-S 결합 형성,"I,unknown,unknown,Br",4,4,False,,3,4,1,,4
+R192,C02,정방향 순서: 고리 형성 (C-N 2개) → C-N 결합 형성 → C-S 결합 형성 → 작용기 변환 (경로에서 고리 C1CNCCN1 형성),generic_algorithm,고리 형성 (C-N 2개) → C-N 결합 형성 → C-S 결합 형성 → 작용기 변환,"Cl,Cl,Cl,I,unknown",4,4,True,C1CNCCN1,4,3,2,1,4
+R193,C08,정방향 순서: C-N 결합 형성 → 작용기 변환 → C-S 결합 형성 → 작용기 변환,generic_algorithm,C-N 결합 형성 → 작용기 변환 → C-S 결합 형성 → 작용기 변환,"Cl,unknown,N,unknown",4,4,False,,3,3,1,,4
+R194,C02,정방향 순서: 고리 형성 (C-N 2개) → C-N 결합 형성 → C-S 결합 형성 → 작용기 변환 (경로에서 고리 C1CNCCN1 형성),generic_algorithm,고리 형성 (C-N 2개) → C-N 결합 형성 → C-S 결합 형성 → 작용기 변환,"Cl,Cl,Cl,F,unknown",4,4,True,C1CNCCN1,4,3,2,1,4
+R195,C02,정방향 순서: 고리 형성 (C-N 2개) → C-N 결합 형성 → C-S 결합 형성 → 작용기 변환 (경로에서 고리 C1CNCCN1 형성),generic_algorithm,고리 형성 (C-N 2개) → C-N 결합 형성 → C-S 결합 형성 → 작용기 변환,"Cl,Cl,Cl,Cl,unknown",4,4,True,C1CNCCN1,4,3,2,1,4
+R196,C02,정방향 순서: 고리 형성 (C-N 2개) → C-N 결합 형성 → C-S 결합 형성 → 작용기 변환 (경로에서 고리 C1CNCCN1 형성),generic_algorithm,고리 형성 (C-N 2개) → C-N 결합 형성 → C-S 결합 형성 → 작용기 변환,"Cl,Cl,Cl,I,unknown",4,4,True,C1CNCCN1,4,3,2,1,4
+R197,C02,정방향 순서: 고리 형성 (C-N 2개) → C-N 결합 형성 → C-S 결합 형성 → 작용기 변환 (경로에서 고리 C1CNCCN1 형성),generic_algorithm,고리 형성 (C-N 2개) → C-N 결합 형성 → C-S 결합 형성 → 작용기 변환,"Cl,Cl,Cl,N,unknown",4,4,True,C1CNCCN1,4,3,2,1,4
+R198,C02,정방향 순서: 고리 형성 (C-N 2개) → C-N 결합 형성 → C-S 결합 형성 → 작용기 변환 (경로에서 고리 C1CNCCN1 형성),generic_algorithm,고리 형성 (C-N 2개) → C-N 결합 형성 → C-S 결합 형성 → 작용기 변환,"Cl,Cl,Cl,Br,unknown",4,4,True,C1CNCCN1,4,3,2,1,4
+R199,C08,정방향 순서: C-N 결합 형성 → 작용기 변환 → C-S 결합 형성 → 작용기 변환,generic_algorithm,C-N 결합 형성 → 작용기 변환 → C-S 결합 형성 → 작용기 변환,"F,unknown,N,unknown",4,4,False,,3,3,1,,4
+R200,C13,정방향 순서: 고리 형성 (C-N 2개) → C-N 결합 형성 → 작용기 변환 → C-S 결합 형성 (경로에서 고리 C1CNCCN1 형성),generic_algorithm,고리 형성 (C-N 2개) → C-N 결합 형성 → 작용기 변환 → C-S 결합 형성,"Cl,Cl,C,Cl,unknown,I",4,4,True,C1CNCCN1,4,4,2,1,4
+R201,C13,정방향 순서: 고리 형성 (C-N 2개) → C-N 결합 형성 → 작용기 변환 → C-S 결합 형성 (경로에서 고리 C1CNCCN1 형성),generic_algorithm,고리 형성 (C-N 2개) → C-N 결합 형성 → 작용기 변환 → C-S 결합 형성,"Cl,Cl,C,Cl,unknown,Cl",4,4,True,C1CNCCN1,4,4,2,1,4
+R202,C20,정방향 순서: C-N 결합 형성 → 작용기 변환 → 작용기 변환 → C-S 결합 형성,generic_algorithm,C-N 결합 형성 → 작용기 변환 → 작용기 변환 → C-S 결합 형성,"I,unknown,unknown,Cl",4,4,False,,3,4,1,,4
+R203,C13,정방향 순서: 고리 형성 (C-N 2개) → C-N 결합 형성 → 작용기 변환 → C-S 결합 형성 (경로에서 고리 C1CNCCN1 형성),generic_algorithm,고리 형성 (C-N 2개) → C-N 결합 형성 → 작용기 변환 → C-S 결합 형성,"Cl,Cl,C,Cl,unknown,F",4,4,True,C1CNCCN1,4,4,2,1,4
+R204,C20,정방향 순서: C-N 결합 형성 → 작용기 변환 → 작용기 변환 → C-S 결합 형성,generic_algorithm,C-N 결합 형성 → 작용기 변환 → 작용기 변환 → C-S 결합 형성,"I,unknown,unknown,F",4,4,False,,3,4,1,,4
+R205,C08,정방향 순서: C-N 결합 형성 → 작용기 변환 → C-S 결합 형성 → 작용기 변환,generic_algorithm,C-N 결합 형성 → 작용기 변환 → C-S 결합 형성 → 작용기 변환,"I,unknown,N,unknown",4,4,False,,3,3,1,,4
+R206,C08,정방향 순서: C-N 결합 형성 → 작용기 변환 → C-S 결합 형성 → 작용기 변환,generic_algorithm,C-N 결합 형성 → 작용기 변환 → C-S 결합 형성 → 작용기 변환,"I,unknown,Cl,unknown",4,4,False,,3,3,1,,4
+R207,C08,정방향 순서: C-N 결합 형성 → 작용기 변환 → C-S 결합 형성 → 작용기 변환,generic_algorithm,C-N 결합 형성 → 작용기 변환 → C-S 결합 형성 → 작용기 변환,"I,unknown,I,unknown",4,4,False,,3,3,1,,4
+R208,C08,정방향 순서: C-N 결합 형성 → 작용기 변환 → C-S 결합 형성 → 작용기 변환,generic_algorithm,C-N 결합 형성 → 작용기 변환 → C-S 결합 형성 → 작용기 변환,"I,unknown,F,unknown",4,4,False,,3,3,1,,4
+R209,C40,정방향 순서: C-N 결합 형성 → C-S 결합 형성 → 작용기 변환 → 작용기 변환,generic_algorithm,C-N 결합 형성 → C-S 결합 형성 → 작용기 변환 → 작용기 변환,"I,I,unknown,unknown",4,4,False,,3,2,1,,4
+R210,C08,정방향 순서: C-N 결합 형성 → 작용기 변환 → C-S 결합 형성 → 작용기 변환,generic_algorithm,C-N 결합 형성 → 작용기 변환 → C-S 결합 형성 → 작용기 변환,"I,unknown,F,unknown",4,4,False,,3,3,1,,4
+R211,C40,정방향 순서: C-N 결합 형성 → C-S 결합 형성 → 작용기 변환 → 작용기 변환,generic_algorithm,C-N 결합 형성 → C-S 결합 형성 → 작용기 변환 → 작용기 변환,"I,I,unknown,unknown",4,4,False,,3,2,1,,4
+R212,C50,정방향 순서: 고리 형성 (C-N 2개) → C-N 결합 형성 → C-S 결합 형성 → 작용기 변환 → 작용기 변환 (경로에서 고리 C1CNCCN1 형성),generic_algorithm,고리 형성 (C-N 2개) → C-N 결합 형성 → C-S 결합 형성 → 작용기 변환 → 작용기 변환,"Cl,Cl,Cl,I,unknown,unknown",5,5,True,C1CNCCN1,4,3,2,1,5
+R213,C41,정방향 순서: C-S 결합 형성 → 작용기 변환 → 고리 형성 (C-N 2개) → C-N 결합 형성 → 작용기 변환 (경로에서 고리 C1CNCCN1 형성),generic_algorithm,C-S 결합 형성 → 작용기 변환 → 고리 형성 (C-N 2개) → C-N 결합 형성 → 작용기 변환,"Cl,unknown,Cl,Cl,O,unknown",5,5,True,C1CNCCN1,4,1,4,3,5
+R214,C41,정방향 순서: C-S 결합 형성 → 작용기 변환 → 고리 형성 (C-N 2개) → C-N 결합 형성 → 작용기 변환 (경로에서 고리 C1CNCCN1 형성),generic_algorithm,C-S 결합 형성 → 작용기 변환 → 고리 형성 (C-N 2개) → C-N 결합 형성 → 작용기 변환,"Cl,unknown,Cl,Cl,O,unknown",5,5,True,C1CNCCN1,4,1,4,3,5
+R215,C51,정방향 순서: C-N 결합 형성 → 작용기 변환 → 작용기 변환 → C-S 결합 형성 → 작용기 변환,generic_algorithm,C-N 결합 형성 → 작용기 변환 → 작용기 변환 → C-S 결합 형성 → 작용기 변환,"Br,unknown,unknown,N,unknown",5,5,False,,3,4,1,,5
+R216,C42,정방향 순서: C-S 결합 형성 → C-S 결합 형성 → 기타 반응 → 작용기 변환 → 기타 반응 → 고리 형성 (C-N 2개) → 작용기 변환 (경로에서 고리 C1CNCCN1 형성),generic_algorithm,C-S 결합 형성 → C-S 결합 형성 → 기타 반응 → 작용기 변환 → 기타 반응 → 고리 형성 (C-N 2개) → 작용기 변환,"O,Cl,Cl,unknown,O,S,Cl,Cl,unknown",7,5,True,C1CNCCN1,6,1,,6,7
+R217,C42,정방향 순서: C-S 결합 형성 → C-S 결합 형성 → 기타 반응 → 작용기 변환 → 기타 반응 → 고리 형성 (C-N 2개) → 작용기 변환 (경로에서 고리 C1CNCCN1 형성),generic_algorithm,C-S 결합 형성 → C-S 결합 형성 → 기타 반응 → 작용기 변환 → 기타 반응 → 고리 형성 (C-N 2개) → 작용기 변환,"O,Cl,Cl,unknown,O,S,Cl,Cl,unknown",7,5,True,C1CNCCN1,6,1,,6,7
+R218,C21,정방향 순서: C-S 결합 형성 → 고리 형성 (C-N 2개) → 기타 반응 → C-S 결합 형성 → 작용기 변환 (경로에서 고리 C1CNCCN1 형성),generic_algorithm,C-S 결합 형성 → 고리 형성 (C-N 2개) → 기타 반응 → C-S 결합 형성 → 작용기 변환,"O,Cl,Cl,Cl,I,unknown",5,4,True,C1CNCCN1,5,1,,2,5
+R219,C21,정방향 순서: C-S 결합 형성 → 고리 형성 (C-N 2개) → 기타 반응 → C-S 결합 형성 → 작용기 변환 (경로에서 고리 C1CNCCN1 형성),generic_algorithm,C-S 결합 형성 → 고리 형성 (C-N 2개) → 기타 반응 → C-S 결합 형성 → 작용기 변환,"O,Cl,Cl,Cl,I,unknown",5,4,True,C1CNCCN1,5,1,,2,5
+R220,C21,정방향 순서: C-S 결합 형성 → 고리 형성 (C-N 2개) → 기타 반응 → C-S 결합 형성 → 작용기 변환 (경로에서 고리 C1CNCCN1 형성),generic_algorithm,C-S 결합 형성 → 고리 형성 (C-N 2개) → 기타 반응 → C-S 결합 형성 → 작용기 변환,"O,Cl,Cl,Cl,F,unknown",5,4,True,C1CNCCN1,5,1,,2,5
+R221,C21,정방향 순서: C-S 결합 형성 → 고리 형성 (C-N 2개) → 기타 반응 → C-S 결합 형성 → 작용기 변환 (경로에서 고리 C1CNCCN1 형성),generic_algorithm,C-S 결합 형성 → 고리 형성 (C-N 2개) → 기타 반응 → C-S 결합 형성 → 작용기 변환,"O,Cl,Cl,Cl,N,unknown",5,4,True,C1CNCCN1,5,1,,2,5
+R222,C43,정방향 순서: C-S 결합 형성 → 기타 반응 → 작용기 변환 → 기타 반응 → 고리 형성 (C-N 2개) → 작용기 변환 (경로에서 고리 C1CNCCN1 형성),generic_algorithm,C-S 결합 형성 → 기타 반응 → 작용기 변환 → 기타 반응 → 고리 형성 (C-N 2개) → 작용기 변환,"Cl,Cl,unknown,O,S,Cl,Cl,unknown",6,4,True,C1CNCCN1,5,1,,5,6
+R223,C43,정방향 순서: C-S 결합 형성 → 기타 반응 → 작용기 변환 → 기타 반응 → 고리 형성 (C-N 2개) → 작용기 변환 (경로에서 고리 C1CNCCN1 형성),generic_algorithm,C-S 결합 형성 → 기타 반응 → 작용기 변환 → 기타 반응 → 고리 형성 (C-N 2개) → 작용기 변환,"Cl,Cl,unknown,O,S,Cl,Cl,unknown",6,4,True,C1CNCCN1,5,1,,5,6
+R224,C52,정방향 순서: 고리 형성 (C-N 2개) → C-N 결합 형성 → 작용기 변환 → 기타 반응 → C-S 결합 형성 (경로에서 고리 C1CNCCN1 형성),generic_algorithm,고리 형성 (C-N 2개) → C-N 결합 형성 → 작용기 변환 → 기타 반응 → C-S 결합 형성,"Cl,Cl,C,Cl,unknown,O,O",5,4,True,C1CNCCN1,5,5,2,1,5
+R225,C53,정방향 순서: 고리 형성 (C-N 2개) → 기타 반응 → C-N 결합 형성 → C-S 결합 형성 → 작용기 변환 (경로에서 고리 C1CNCCN1 형성),generic_algorithm,고리 형성 (C-N 2개) → 기타 반응 → C-N 결합 형성 → C-S 결합 형성 → 작용기 변환,"Cl,Cl,O,Cl,O,unknown",5,4,True,C1CNCCN1,5,4,3,1,5
+R226,C29,정방향 순서: 고리 형성 (C-N 2개) → C-S 결합 형성 → 기타 반응 → C-S 결합 형성 → 작용기 변환 (경로에서 고리 C1CNCCN1 형성),generic_algorithm,고리 형성 (C-N 2개) → C-S 결합 형성 → 기타 반응 → C-S 결합 형성 → 작용기 변환,"Cl,Cl,O,Cl,Cl,unknown",5,4,True,C1CNCCN1,5,2,,1,5
+R227,C21,정방향 순서: C-S 결합 형성 → 고리 형성 (C-N 2개) → 기타 반응 → C-S 결합 형성 → 작용기 변환 (경로에서 고리 C1CNCCN1 형성),generic_algorithm,C-S 결합 형성 → 고리 형성 (C-N 2개) → 기타 반응 → C-S 결합 형성 → 작용기 변환,"O,Cl,Cl,Cl,I,unknown",5,4,True,C1CNCCN1,5,1,,2,5
+R228,C44,정방향 순서: C-S 결합 형성 → C-S 결합 형성 → 기타 반응 → C-N 결합 형성 → 작용기 변환,generic_algorithm,C-S 결합 형성 → C-S 결합 형성 → 기타 반응 → C-N 결합 형성 → 작용기 변환,"O,I,Cl,F,unknown",5,4,False,,5,1,4,,5
+R229,C44,정방향 순서: C-S 결합 형성 → C-S 결합 형성 → 기타 반응 → C-N 결합 형성 → 작용기 변환,generic_algorithm,C-S 결합 형성 → C-S 결합 형성 → 기타 반응 → C-N 결합 형성 → 작용기 변환,"O,I,Cl,Cl,unknown",5,4,False,,5,1,4,,5
+R230,C29,정방향 순서: 고리 형성 (C-N 2개) → C-S 결합 형성 → 기타 반응 → C-S 결합 형성 → 작용기 변환 (경로에서 고리 C1CNCCN1 형성),generic_algorithm,고리 형성 (C-N 2개) → C-S 결합 형성 → 기타 반응 → C-S 결합 형성 → 작용기 변환,"Cl,Cl,O,Cl,F,unknown",5,4,True,C1CNCCN1,5,2,,1,5
+R231,C29,정방향 순서: 고리 형성 (C-N 2개) → C-S 결합 형성 → 기타 반응 → C-S 결합 형성 → 작용기 변환 (경로에서 고리 C1CNCCN1 형성),generic_algorithm,고리 형성 (C-N 2개) → C-S 결합 형성 → 기타 반응 → C-S 결합 형성 → 작용기 변환,"Cl,Cl,O,Cl,I,unknown",5,4,True,C1CNCCN1,5,2,,1,5
+R232,C29,정방향 순서: 고리 형성 (C-N 2개) → C-S 결합 형성 → 기타 반응 → C-S 결합 형성 → 작용기 변환 (경로에서 고리 C1CNCCN1 형성),generic_algorithm,고리 형성 (C-N 2개) → C-S 결합 형성 → 기타 반응 → C-S 결합 형성 → 작용기 변환,"Cl,Cl,O,Cl,N,unknown",5,4,True,C1CNCCN1,5,2,,1,5
+R233,C11,정방향 순서: 기타 반응 → 기타 반응 → 고리 형성 (C-N 2개) → 작용기 변환 → C-S 결합 형성 (경로에서 고리 C1CNCCN1 형성),generic_algorithm,기타 반응 → 기타 반응 → 고리 형성 (C-N 2개) → 작용기 변환 → C-S 결합 형성,"O,S,O,S,Cl,Cl,unknown,N",5,5,True,C1CNCCN1,4,5,,3,5
+R234,C11,정방향 순서: 기타 반응 → 기타 반응 → 고리 형성 (C-N 2개) → 작용기 변환 → C-S 결합 형성 (경로에서 고리 C1CNCCN1 형성),generic_algorithm,기타 반응 → 기타 반응 → 고리 형성 (C-N 2개) → 작용기 변환 → C-S 결합 형성,"O,S,O,S,Cl,Cl,unknown,N",5,5,True,C1CNCCN1,4,5,,3,5
+R235,C22,정방향 순서: C-S 결합 형성 → 기타 반응 → C-N 결합 형성 → 작용기 변환 → C-S 결합 형성,generic_algorithm,C-S 결합 형성 → 기타 반응 → C-N 결합 형성 → 작용기 변환 → C-S 결합 형성,"O,Cl,F,unknown,N",5,5,False,,5,1,3,,5
+R236,C11,정방향 순서: 기타 반응 → 기타 반응 → 고리 형성 (C-N 2개) → 작용기 변환 → C-S 결합 형성 (경로에서 고리 C1CNCCN1 형성),generic_algorithm,기타 반응 → 기타 반응 → 고리 형성 (C-N 2개) → 작용기 변환 → C-S 결합 형성,"O,S,O,S,Cl,Cl,unknown,I",5,5,True,C1CNCCN1,4,5,,3,5
+R237,C11,정방향 순서: 기타 반응 → 기타 반응 → 고리 형성 (C-N 2개) → 작용기 변환 → C-S 결합 형성 (경로에서 고리 C1CNCCN1 형성),generic_algorithm,기타 반응 → 기타 반응 → 고리 형성 (C-N 2개) → 작용기 변환 → C-S 결합 형성,"Cl,O,S,Cl,Cl,unknown,I",5,5,True,C1CNCCN1,5,5,,3,5
+R238,C22,정방향 순서: C-S 결합 형성 → 기타 반응 → C-N 결합 형성 → 작용기 변환 → C-S 결합 형성,generic_algorithm,C-S 결합 형성 → 기타 반응 → C-N 결합 형성 → 작용기 변환 → C-S 결합 형성,"O,Cl,F,unknown,I",5,5,False,,5,1,3,,5
+R239,C31,정방향 순서: 기타 반응 → 기타 반응 → 고리 형성 (C-N 2개) → C-S 결합 형성 → 작용기 변환 (경로에서 고리 C1CNCCN1 형성),generic_algorithm,기타 반응 → 기타 반응 → 고리 형성 (C-N 2개) → C-S 결합 형성 → 작용기 변환,"O,S,O,S,Cl,Cl,I,unknown",5,5,True,C1CNCCN1,4,4,,3,5
+R240,C31,정방향 순서: 기타 반응 → 기타 반응 → 고리 형성 (C-N 2개) → C-S 결합 형성 → 작용기 변환 (경로에서 고리 C1CNCCN1 형성),generic_algorithm,기타 반응 → 기타 반응 → 고리 형성 (C-N 2개) → C-S 결합 형성 → 작용기 변환,"O,S,O,S,Cl,Cl,F,unknown",5,5,True,C1CNCCN1,4,4,,3,5
+R241,C18,정방향 순서: 기타 반응 → 기타 반응 → C-S 결합 형성 → 고리 형성 (C-N 2개) → 작용기 변환 (경로에서 고리 C1CNCCN1 형성),generic_algorithm,기타 반응 → 기타 반응 → C-S 결합 형성 → 고리 형성 (C-N 2개) → 작용기 변환,"O,S,O,S,I,Cl,Cl,unknown",5,5,True,C1CNCCN1,4,3,,4,5
+R242,C18,정방향 순서: 기타 반응 → 기타 반응 → C-S 결합 형성 → 고리 형성 (C-N 2개) → 작용기 변환 (경로에서 고리 C1CNCCN1 형성),generic_algorithm,기타 반응 → 기타 반응 → C-S 결합 형성 → 고리 형성 (C-N 2개) → 작용기 변환,"O,S,O,S,I,Cl,Cl,unknown",5,5,True,C1CNCCN1,4,3,,4,5
+R243,C31,정방향 순서: 기타 반응 → 기타 반응 → 고리 형성 (C-N 2개) → C-S 결합 형성 → 작용기 변환 (경로에서 고리 C1CNCCN1 형성),generic_algorithm,기타 반응 → 기타 반응 → 고리 형성 (C-N 2개) → C-S 결합 형성 → 작용기 변환,"O,S,O,S,Cl,Cl,N,unknown",5,5,True,C1CNCCN1,4,4,,3,5
+R244,C18,정방향 순서: 기타 반응 → 기타 반응 → C-S 결합 형성 → 고리 형성 (C-N 2개) → 작용기 변환 (경로에서 고리 C1CNCCN1 형성),generic_algorithm,기타 반응 → 기타 반응 → C-S 결합 형성 → 고리 형성 (C-N 2개) → 작용기 변환,"O,S,O,S,I,Cl,Cl,unknown",5,5,True,C1CNCCN1,4,3,,4,5
+R245,C18,정방향 순서: 기타 반응 → 기타 반응 → C-S 결합 형성 → 고리 형성 (C-N 2개) → 작용기 변환 (경로에서 고리 C1CNCCN1 형성),generic_algorithm,기타 반응 → 기타 반응 → C-S 결합 형성 → 고리 형성 (C-N 2개) → 작용기 변환,"O,S,O,S,I,Cl,Cl,unknown",5,5,True,C1CNCCN1,4,3,,4,5
+R246,C18,정방향 순서: 기타 반응 → 기타 반응 → C-S 결합 형성 → 고리 형성 (C-N 2개) → 작용기 변환 (경로에서 고리 C1CNCCN1 형성),generic_algorithm,기타 반응 → 기타 반응 → C-S 결합 형성 → 고리 형성 (C-N 2개) → 작용기 변환,"O,S,O,S,I,Cl,Cl,unknown",5,5,True,C1CNCCN1,4,3,,4,5
+R247,C11,정방향 순서: 기타 반응 → 기타 반응 → 고리 형성 (C-N 2개) → 작용기 변환 → C-S 결합 형성 (경로에서 고리 C1CNCCN1 형성),generic_algorithm,기타 반응 → 기타 반응 → 고리 형성 (C-N 2개) → 작용기 변환 → C-S 결합 형성,"Cl,O,S,Cl,Cl,unknown,Br",5,5,True,C1CNCCN1,5,5,,3,5
+R248,C22,정방향 순서: C-S 결합 형성 → 기타 반응 → C-N 결합 형성 → 작용기 변환 → C-S 결합 형성,generic_algorithm,C-S 결합 형성 → 기타 반응 → C-N 결합 형성 → 작용기 변환 → C-S 결합 형성,"O,Cl,F,unknown,Br",5,5,False,,5,1,3,,5
+R249,C18,정방향 순서: 기타 반응 → 기타 반응 → C-S 결합 형성 → 고리 형성 (C-N 2개) → 작용기 변환 (경로에서 고리 C1CNCCN1 형성),generic_algorithm,기타 반응 → 기타 반응 → C-S 결합 형성 → 고리 형성 (C-N 2개) → 작용기 변환,"O,S,O,S,I,Cl,Cl,unknown",5,5,True,C1CNCCN1,4,3,,4,5
+R250,C11,정방향 순서: 기타 반응 → 기타 반응 → 고리 형성 (C-N 2개) → 작용기 변환 → C-S 결합 형성 (경로에서 고리 C1CNCCN1 형성),generic_algorithm,기타 반응 → 기타 반응 → 고리 형성 (C-N 2개) → 작용기 변환 → C-S 결합 형성,"O,S,O,S,Cl,Cl,unknown,I",5,5,True,C1CNCCN1,4,5,,3,5
+R251,C54,정방향 순서: 기타 반응 → 고리 형성 (C-N 2개) → C-N 결합 형성 → 작용기 변환 → C-S 결합 형성 (경로에서 고리 C1CNCCN1 형성),generic_algorithm,기타 반응 → 고리 형성 (C-N 2개) → C-N 결합 형성 → 작용기 변환 → C-S 결합 형성,"O,S,Cl,Cl,C,Cl,unknown,I",5,5,True,C1CNCCN1,5,5,3,2,5
+R252,C11,정방향 순서: 기타 반응 → 기타 반응 → 고리 형성 (C-N 2개) → 작용기 변환 → C-S 결합 형성 (경로에서 고리 C1CNCCN1 형성),generic_algorithm,기타 반응 → 기타 반응 → 고리 형성 (C-N 2개) → 작용기 변환 → C-S 결합 형성,"Cl,O,S,Cl,Cl,unknown,Cl",5,5,True,C1CNCCN1,5,5,,3,5
+R253,C22,정방향 순서: C-S 결합 형성 → 기타 반응 → C-N 결합 형성 → 작용기 변환 → C-S 결합 형성,generic_algorithm,C-S 결합 형성 → 기타 반응 → C-N 결합 형성 → 작용기 변환 → C-S 결합 형성,"O,Cl,F,unknown,Cl",5,5,False,,5,1,3,,5
+R254,C11,정방향 순서: 기타 반응 → 기타 반응 → 고리 형성 (C-N 2개) → 작용기 변환 → C-S 결합 형성 (경로에서 고리 C1CNCCN1 형성),generic_algorithm,기타 반응 → 기타 반응 → 고리 형성 (C-N 2개) → 작용기 변환 → C-S 결합 형성,"O,S,O,S,Cl,Cl,unknown,F",5,5,True,C1CNCCN1,4,5,,3,5
+R255,C11,정방향 순서: 기타 반응 → 기타 반응 → 고리 형성 (C-N 2개) → 작용기 변환 → C-S 결합 형성 (경로에서 고리 C1CNCCN1 형성),generic_algorithm,기타 반응 → 기타 반응 → 고리 형성 (C-N 2개) → 작용기 변환 → C-S 결합 형성,"Cl,O,S,Cl,Cl,unknown,F",5,5,True,C1CNCCN1,5,5,,3,5
+R256,C22,정방향 순서: C-S 결합 형성 → 기타 반응 → C-N 결합 형성 → 작용기 변환 → C-S 결합 형성,generic_algorithm,C-S 결합 형성 → 기타 반응 → C-N 결합 형성 → 작용기 변환 → C-S 결합 형성,"O,Cl,F,unknown,F",5,5,False,,5,1,3,,5
+R257,C45,정방향 순서: 고리 형성 (C-N 2개) → 기타 반응 → C-S 결합 형성 (경로에서 고리 C1CNCCN1 형성),generic_algorithm,고리 형성 (C-N 2개) → 기타 반응 → C-S 결합 형성,"Cl,Cl,O,O",3,2,True,C1CNCCN1,4,3,,1,3
+R258,C45,정방향 순서: 고리 형성 (C-N 2개) → 기타 반응 → C-S 결합 형성 (경로에서 고리 C1CNCCN1 형성),generic_algorithm,고리 형성 (C-N 2개) → 기타 반응 → C-S 결합 형성,"Cl,Cl,N,O",3,2,True,C1CNCCN1,4,3,,1,3
+R259,C46,정방향 순서: C-N 결합 형성 → 기타 반응 → C-S 결합 형성,generic_algorithm,C-N 결합 형성 → 기타 반응 → C-S 결합 형성,"Br,O,O",3,2,False,,4,3,1,,3
+R260,C46,정방향 순서: C-N 결합 형성 → 기타 반응 → C-S 결합 형성,generic_algorithm,C-N 결합 형성 → 기타 반응 → C-S 결합 형성,"F,O,O",3,2,False,,4,3,1,,3
+R261,C05,정방향 순서: C-S 결합 형성 → 기타 반응 → C-N 결합 형성,generic_algorithm,C-S 결합 형성 → 기타 반응 → C-N 결합 형성,"I,Br,Br",3,3,False,,4,1,3,,3
+R262,C05,정방향 순서: C-S 결합 형성 → 기타 반응 → C-N 결합 형성,generic_algorithm,C-S 결합 형성 → 기타 반응 → C-N 결합 형성,"I,Br,Br",3,3,False,,4,1,3,,3
+R263,C06,정방향 순서: 기타 반응 → C-S 결합 형성 → C-N 결합 형성,generic_algorithm,기타 반응 → C-S 결합 형성 → C-N 결합 형성,"N,I,Br",3,3,False,,4,2,3,,3
+R264,C06,정방향 순서: 기타 반응 → C-S 결합 형성 → C-N 결합 형성,generic_algorithm,기타 반응 → C-S 결합 형성 → C-N 결합 형성,"O,O,F",3,3,False,,4,2,3,,3
+R265,C06,정방향 순서: 기타 반응 → C-S 결합 형성 → C-N 결합 형성,generic_algorithm,기타 반응 → C-S 결합 형성 → C-N 결합 형성,"O,O,F",3,3,False,,4,2,3,,3
+R266,C06,정방향 순서: 기타 반응 → C-S 결합 형성 → C-N 결합 형성,generic_algorithm,기타 반응 → C-S 결합 형성 → C-N 결합 형성,"O,O,Cl",3,3,False,,4,2,3,,3
+R267,C47,정방향 순서: C-N 결합 형성 → 기타 반응 → C-S 결합 형성 → 작용기 변환,generic_algorithm,C-N 결합 형성 → 기타 반응 → C-S 결합 형성 → 작용기 변환,"F,O,O,unknown",4,3,False,,4,3,1,,4
+R268,C55,정방향 순서: C-N 결합 형성 → C-S 결합 형성 → C-N 결합 형성 → 작용기 변환,generic_algorithm,C-N 결합 형성 → C-S 결합 형성 → C-N 결합 형성 → 작용기 변환,"Br,I,F,unknown",4,3,False,,4,2,1,,4
+R269,C06,정방향 순서: 기타 반응 → C-S 결합 형성 → C-N 결합 형성,generic_algorithm,기타 반응 → C-S 결합 형성 → C-N 결합 형성,"O,O,-",3,3,False,,4,2,3,,3
+R270,C32,정방향 순서: 작용기 변환 → 고리 형성 (C-N 2개) → 기타 반응 → C-S 결합 형성 (경로에서 고리 C1CNCCN1 형성),generic_algorithm,작용기 변환 → 고리 형성 (C-N 2개) → 기타 반응 → C-S 결합 형성,"unknown,Cl,Cl,N,O",4,3,True,C1CNCCN1,4,4,,2,4
+R271,C32,정방향 순서: 작용기 변환 → 고리 형성 (C-N 2개) → 기타 반응 → C-S 결합 형성 (경로에서 고리 C1CNCCN1 형성),generic_algorithm,작용기 변환 → 고리 형성 (C-N 2개) → 기타 반응 → C-S 결합 형성,"unknown,Cl,Cl,N,O",4,3,True,C1CNCCN1,4,4,,2,4
+R272,C32,정방향 순서: 작용기 변환 → 고리 형성 (C-N 2개) → 기타 반응 → C-S 결합 형성 (경로에서 고리 C1CNCCN1 형성),generic_algorithm,작용기 변환 → 고리 형성 (C-N 2개) → 기타 반응 → C-S 결합 형성,"unknown,Cl,Cl,N,O",4,3,True,C1CNCCN1,4,4,,2,4
+R273,C56,정방향 순서: 고리 형성 (C-N 2개) → 작용기 변환 → 기타 반응 → C-S 결합 형성 (경로에서 고리 C1CNCCN1 형성),generic_algorithm,고리 형성 (C-N 2개) → 작용기 변환 → 기타 반응 → C-S 결합 형성,"Cl,Cl,unknown,O,O",4,3,True,C1CNCCN1,4,4,,1,4
+R274,C06,정방향 순서: 기타 반응 → C-S 결합 형성 → C-N 결합 형성,generic_algorithm,기타 반응 → C-S 결합 형성 → C-N 결합 형성,"I,I,I",3,3,False,,4,2,3,,3
+R275,C05,정방향 순서: C-S 결합 형성 → 기타 반응 → C-N 결합 형성,generic_algorithm,C-S 결합 형성 → 기타 반응 → C-N 결합 형성,"I,I,I",3,3,False,,4,1,3,,3
+R276,C05,정방향 순서: C-S 결합 형성 → 기타 반응 → C-N 결합 형성,generic_algorithm,C-S 결합 형성 → 기타 반응 → C-N 결합 형성,"I,I,I",3,3,False,,4,1,3,,3
+R277,C05,정방향 순서: C-S 결합 형성 → 기타 반응 → C-N 결합 형성,generic_algorithm,C-S 결합 형성 → 기타 반응 → C-N 결합 형성,"I,Br,I,I",3,3,False,,4,1,3,,3
+R278,C05,정방향 순서: C-S 결합 형성 → 기타 반응 → C-N 결합 형성,generic_algorithm,C-S 결합 형성 → 기타 반응 → C-N 결합 형성,"I,O,O",3,3,False,,4,1,3,,3
+R279,C05,정방향 순서: C-S 결합 형성 → 기타 반응 → C-N 결합 형성,generic_algorithm,C-S 결합 형성 → 기타 반응 → C-N 결합 형성,"I,O,O",3,3,False,,4,1,3,,3
+R280,C05,정방향 순서: C-S 결합 형성 → 기타 반응 → C-N 결합 형성,generic_algorithm,C-S 결합 형성 → 기타 반응 → C-N 결합 형성,"I,N,O",3,3,False,,4,1,3,,3
+R281,C07,정방향 순서: C-S 결합 형성 → 작용기 변환 → 기타 반응 → C-N 결합 형성,generic_algorithm,C-S 결합 형성 → 작용기 변환 → 기타 반응 → C-N 결합 형성,"I,unknown,N,O",4,3,False,,4,1,4,,4
+R282,C07,정방향 순서: C-S 결합 형성 → 작용기 변환 → 기타 반응 → C-N 결합 형성,generic_algorithm,C-S 결합 형성 → 작용기 변환 → 기타 반응 → C-N 결합 형성,"I,unknown,N,O",4,3,False,,4,1,4,,4
+R283,C07,정방향 순서: C-S 결합 형성 → 작용기 변환 → 기타 반응 → C-N 결합 형성,generic_algorithm,C-S 결합 형성 → 작용기 변환 → 기타 반응 → C-N 결합 형성,"I,unknown,N,O",4,3,False,,4,1,4,,4
+R284,C05,정방향 순서: C-S 결합 형성 → 기타 반응 → C-N 결합 형성,generic_algorithm,C-S 결합 형성 → 기타 반응 → C-N 결합 형성,"I,N,O",3,3,False,,4,1,3,,3
+R285,C06,정방향 순서: 기타 반응 → C-S 결합 형성 → C-N 결합 형성,generic_algorithm,기타 반응 → C-S 결합 형성 → C-N 결합 형성,"O,F,O",3,3,False,,4,2,3,,3
+R286,C06,정방향 순서: 기타 반응 → C-S 결합 형성 → C-N 결합 형성,generic_algorithm,기타 반응 → C-S 결합 형성 → C-N 결합 형성,"O,I,O",3,3,False,,4,2,3,,3
+R287,C06,정방향 순서: 기타 반응 → C-S 결합 형성 → C-N 결합 형성,generic_algorithm,기타 반응 → C-S 결합 형성 → C-N 결합 형성,"O,Cl,O",3,3,False,,4,2,3,,3
+R288,C06,정방향 순서: 기타 반응 → C-S 결합 형성 → C-N 결합 형성,generic_algorithm,기타 반응 → C-S 결합 형성 → C-N 결합 형성,"O,Br,O",3,3,False,,4,2,3,,3
+R289,C06,정방향 순서: 기타 반응 → C-S 결합 형성 → C-N 결합 형성,generic_algorithm,기타 반응 → C-S 결합 형성 → C-N 결합 형성,"O,F,O",3,3,False,,4,2,3,,3
+R290,C06,정방향 순서: 기타 반응 → C-S 결합 형성 → C-N 결합 형성,generic_algorithm,기타 반응 → C-S 결합 형성 → C-N 결합 형성,"O,I,O",3,3,False,,4,2,3,,3
+R291,C06,정방향 순서: 기타 반응 → C-S 결합 형성 → C-N 결합 형성,generic_algorithm,기타 반응 → C-S 결합 형성 → C-N 결합 형성,"O,Cl,O",3,3,False,,4,2,3,,3
+R292,C06,정방향 순서: 기타 반응 → C-S 결합 형성 → C-N 결합 형성,generic_algorithm,기타 반응 → C-S 결합 형성 → C-N 결합 형성,"O,Br,O",3,3,False,,4,2,3,,3
+R293,C05,정방향 순서: C-S 결합 형성 → 기타 반응 → C-N 결합 형성,generic_algorithm,C-S 결합 형성 → 기타 반응 → C-N 결합 형성,"I,Br,Br",3,3,False,,4,1,3,,3
+R294,C05,정방향 순서: C-S 결합 형성 → 기타 반응 → C-N 결합 형성,generic_algorithm,C-S 결합 형성 → 기타 반응 → C-N 결합 형성,"I,Br,Br",3,3,False,,4,1,3,,3
+R295,C06,정방향 순서: 기타 반응 → C-S 결합 형성 → C-N 결합 형성,generic_algorithm,기타 반응 → C-S 결합 형성 → C-N 결합 형성,"N,I,Br",3,3,False,,4,2,3,,3
+R296,C48,정방향 순서: C-S 결합 형성 → 기타 반응 → C-N 결합 형성 → 작용기 변환,generic_algorithm,C-S 결합 형성 → 기타 반응 → C-N 결합 형성 → 작용기 변환,"I,Cl,F,unknown",4,3,False,,4,1,3,,4
+R297,C48,정방향 순서: C-S 결합 형성 → 기타 반응 → C-N 결합 형성 → 작용기 변환,generic_algorithm,C-S 결합 형성 → 기타 반응 → C-N 결합 형성 → 작용기 변환,"I,Cl,Cl,unknown",4,3,False,,4,1,3,,4
+R298,C23,정방향 순서: 기타 반응 → C-N 결합 형성 → C-S 결합 형성,generic_algorithm,기타 반응 → C-N 결합 형성 → C-S 결합 형성,"N,Br,I",3,3,False,,4,3,2,,3
+R299,C23,정방향 순서: 기타 반응 → C-N 결합 형성 → C-S 결합 형성,generic_algorithm,기타 반응 → C-N 결합 형성 → C-S 결합 형성,"I,I,I",3,3,False,,4,3,2,,3
+R300,C23,정방향 순서: 기타 반응 → C-N 결합 형성 → C-S 결합 형성,generic_algorithm,기타 반응 → C-N 결합 형성 → C-S 결합 형성,"O,Br,O",3,3,False,,4,3,2,,3
+R301,C23,정방향 순서: 기타 반응 → C-N 결합 형성 → C-S 결합 형성,generic_algorithm,기타 반응 → C-N 결합 형성 → C-S 결합 형성,"O,F,O",3,3,False,,4,3,2,,3
+R302,C23,정방향 순서: 기타 반응 → C-N 결합 형성 → C-S 결합 형성,generic_algorithm,기타 반응 → C-N 결합 형성 → C-S 결합 형성,"O,Cl,O",3,3,False,,4,3,2,,3
+R303,C14,정방향 순서: 기타 반응 → 고리 형성 (C-N 2개) → 작용기 변환 → C-S 결합 형성 (경로에서 고리 C1CNCCN1 형성),generic_algorithm,기타 반응 → 고리 형성 (C-N 2개) → 작용기 변환 → C-S 결합 형성,"O,S,Cl,Cl,unknown,N",4,4,True,C1CNCCN1,4,4,,2,4
+R304,C14,정방향 순서: 기타 반응 → 고리 형성 (C-N 2개) → 작용기 변환 → C-S 결합 형성 (경로에서 고리 C1CNCCN1 형성),generic_algorithm,기타 반응 → 고리 형성 (C-N 2개) → 작용기 변환 → C-S 결합 형성,"O,S,Cl,Cl,unknown,N",4,4,True,C1CNCCN1,4,4,,2,4
+R305,C33,정방향 순서: 기타 반응 → C-N 결합 형성 → 작용기 변환 → C-S 결합 형성,generic_algorithm,기타 반응 → C-N 결합 형성 → 작용기 변환 → C-S 결합 형성,"Cl,F,unknown,N",4,4,False,,4,4,2,,4
+R306,C07,정방향 순서: C-S 결합 형성 → 작용기 변환 → 기타 반응 → C-N 결합 형성,generic_algorithm,C-S 결합 형성 → 작용기 변환 → 기타 반응 → C-N 결합 형성,"Cl,unknown,N,Br",4,4,False,,4,1,4,,4
+R307,C07,정방향 순서: C-S 결합 형성 → 작용기 변환 → 기타 반응 → C-N 결합 형성,generic_algorithm,C-S 결합 형성 → 작용기 변환 → 기타 반응 → C-N 결합 형성,"Cl,unknown,N,Br",4,4,False,,4,1,4,,4
+R308,C14,정방향 순서: 기타 반응 → 고리 형성 (C-N 2개) → 작용기 변환 → C-S 결합 형성 (경로에서 고리 C1CNCCN1 형성),generic_algorithm,기타 반응 → 고리 형성 (C-N 2개) → 작용기 변환 → C-S 결합 형성,"O,S,Cl,Cl,unknown,I",4,4,True,C1CNCCN1,4,4,,2,4
+R309,C14,정방향 순서: 기타 반응 → 고리 형성 (C-N 2개) → 작용기 변환 → C-S 결합 형성 (경로에서 고리 C1CNCCN1 형성),generic_algorithm,기타 반응 → 고리 형성 (C-N 2개) → 작용기 변환 → C-S 결합 형성,"O,S,Cl,Cl,unknown,I",4,4,True,C1CNCCN1,4,4,,2,4
+R310,C33,정방향 순서: 기타 반응 → C-N 결합 형성 → 작용기 변환 → C-S 결합 형성,generic_algorithm,기타 반응 → C-N 결합 형성 → 작용기 변환 → C-S 결합 형성,"Cl,F,unknown,I",4,4,False,,4,4,2,,4
+R311,C34,정방향 순서: 기타 반응 → 고리 형성 (C-N 2개) → C-S 결합 형성 → 작용기 변환 (경로에서 고리 C1CNCCN1 형성),generic_algorithm,기타 반응 → 고리 형성 (C-N 2개) → C-S 결합 형성 → 작용기 변환,"O,S,Cl,Cl,I,unknown",4,4,True,C1CNCCN1,4,3,,2,4
+R312,C34,정방향 순서: 기타 반응 → 고리 형성 (C-N 2개) → C-S 결합 형성 → 작용기 변환 (경로에서 고리 C1CNCCN1 형성),generic_algorithm,기타 반응 → 고리 형성 (C-N 2개) → C-S 결합 형성 → 작용기 변환,"O,S,Cl,Cl,F,unknown",4,4,True,C1CNCCN1,4,3,,2,4
+R313,C19,정방향 순서: 기타 반응 → C-S 결합 형성 → 고리 형성 (C-N 2개) → 작용기 변환 (경로에서 고리 C1CNCCN1 형성),generic_algorithm,기타 반응 → C-S 결합 형성 → 고리 형성 (C-N 2개) → 작용기 변환,"O,S,I,Cl,Cl,unknown",4,4,True,C1CNCCN1,4,2,,3,4
+R314,C19,정방향 순서: 기타 반응 → C-S 결합 형성 → 고리 형성 (C-N 2개) → 작용기 변환 (경로에서 고리 C1CNCCN1 형성),generic_algorithm,기타 반응 → C-S 결합 형성 → 고리 형성 (C-N 2개) → 작용기 변환,"O,S,I,Cl,Cl,unknown",4,4,True,C1CNCCN1,4,2,,3,4
+R315,C34,정방향 순서: 기타 반응 → 고리 형성 (C-N 2개) → C-S 결합 형성 → 작용기 변환 (경로에서 고리 C1CNCCN1 형성),generic_algorithm,기타 반응 → 고리 형성 (C-N 2개) → C-S 결합 형성 → 작용기 변환,"O,S,Cl,Cl,N,unknown",4,4,True,C1CNCCN1,4,3,,2,4
+R316,C28,정방향 순서: 고리 형성 (C-N 2개) → C-S 결합 형성 → C-N 결합 형성 → 작용기 변환 (경로에서 고리 C1CNCCN1 형성),generic_algorithm,고리 형성 (C-N 2개) → C-S 결합 형성 → C-N 결합 형성 → 작용기 변환,"Cl,Cl,I,C,Cl,unknown",4,4,True,C1CNCCN1,4,2,3,1,4
+R317,C07,정방향 순서: C-S 결합 형성 → 작용기 변환 → 기타 반응 → C-N 결합 형성,generic_algorithm,C-S 결합 형성 → 작용기 변환 → 기타 반응 → C-N 결합 형성,"Cl,unknown,N,F",4,4,False,,4,1,4,,4
+R318,C07,정방향 순서: C-S 결합 형성 → 작용기 변환 → 기타 반응 → C-N 결합 형성,generic_algorithm,C-S 결합 형성 → 작용기 변환 → 기타 반응 → C-N 결합 형성,"Cl,unknown,N,F",4,4,False,,4,1,4,,4
+R319,C07,정방향 순서: C-S 결합 형성 → 작용기 변환 → 기타 반응 → C-N 결합 형성,generic_algorithm,C-S 결합 형성 → 작용기 변환 → 기타 반응 → C-N 결합 형성,"Cl,unknown,N,Cl",4,4,False,,4,1,4,,4
+R320,C07,정방향 순서: C-S 결합 형성 → 작용기 변환 → 기타 반응 → C-N 결합 형성,generic_algorithm,C-S 결합 형성 → 작용기 변환 → 기타 반응 → C-N 결합 형성,"Cl,unknown,N,Cl",4,4,False,,4,1,4,,4
+R321,C30,정방향 순서: C-S 결합 형성 → 기타 반응 → C-S 결합 형성 → 작용기 변환,generic_algorithm,C-S 결합 형성 → 기타 반응 → C-S 결합 형성 → 작용기 변환,"O,Cl,F,unknown",4,4,False,,4,1,,,4
+R322,C19,정방향 순서: 기타 반응 → C-S 결합 형성 → 고리 형성 (C-N 2개) → 작용기 변환 (경로에서 고리 C1CNCCN1 형성),generic_algorithm,기타 반응 → C-S 결합 형성 → 고리 형성 (C-N 2개) → 작용기 변환,"O,S,I,Cl,Cl,unknown",4,4,True,C1CNCCN1,4,2,,3,4
+R323,C49,정방향 순서: C-S 결합 형성 → 작용기 변환 → 기타 반응 → 고리 형성 (C-N 2개) → 작용기 변환 (경로에서 고리 C1CNCCN1 형성),generic_algorithm,C-S 결합 형성 → 작용기 변환 → 기타 반응 → 고리 형성 (C-N 2개) → 작용기 변환,"Cl,unknown,O,S,Cl,Cl,unknown",5,4,True,C1CNCCN1,4,1,,4,5
+R324,C49,정방향 순서: C-S 결합 형성 → 작용기 변환 → 기타 반응 → 고리 형성 (C-N 2개) → 작용기 변환 (경로에서 고리 C1CNCCN1 형성),generic_algorithm,C-S 결합 형성 → 작용기 변환 → 기타 반응 → 고리 형성 (C-N 2개) → 작용기 변환,"Cl,unknown,O,S,Cl,Cl,unknown",5,4,True,C1CNCCN1,4,1,,4,5
+R325,C02,정방향 순서: 고리 형성 (C-N 2개) → C-N 결합 형성 → C-S 결합 형성 → 작용기 변환 (경로에서 고리 C1CNCCN1 형성),generic_algorithm,고리 형성 (C-N 2개) → C-N 결합 형성 → C-S 결합 형성 → 작용기 변환,"Cl,Cl,O,I,unknown",4,4,True,C1CNCCN1,4,3,2,1,4
+R326,C24,정방향 순서: 작용기 변환 → 고리 형성 (C-N 2개) → C-N 결합 형성 → C-S 결합 형성 → 작용기 변환 (경로에서 고리 C1CNCCN1 형성),generic_algorithm,작용기 변환 → 고리 형성 (C-N 2개) → C-N 결합 형성 → C-S 결합 형성 → 작용기 변환,"unknown,Cl,Cl,O,I,unknown",5,4,True,C1CNCCN1,4,4,3,2,5
+R327,C02,정방향 순서: 고리 형성 (C-N 2개) → C-N 결합 형성 → C-S 결합 형성 → 작용기 변환 (경로에서 고리 C1CNCCN1 형성),generic_algorithm,고리 형성 (C-N 2개) → C-N 결합 형성 → C-S 결합 형성 → 작용기 변환,"Cl,Cl,O,N,unknown",4,4,True,C1CNCCN1,4,3,2,1,4
+R328,C24,정방향 순서: 작용기 변환 → 고리 형성 (C-N 2개) → C-N 결합 형성 → C-S 결합 형성 → 작용기 변환 (경로에서 고리 C1CNCCN1 형성),generic_algorithm,작용기 변환 → 고리 형성 (C-N 2개) → C-N 결합 형성 → C-S 결합 형성 → 작용기 변환,"unknown,Cl,Cl,O,N,unknown",5,4,True,C1CNCCN1,4,4,3,2,5
+R329,C02,정방향 순서: 고리 형성 (C-N 2개) → C-N 결합 형성 → C-S 결합 형성 → 작용기 변환 (경로에서 고리 C1CNCCN1 형성),generic_algorithm,고리 형성 (C-N 2개) → C-N 결합 형성 → C-S 결합 형성 → 작용기 변환,"Cl,Cl,O,Cl,unknown",4,4,True,C1CNCCN1,4,3,2,1,4
+R330,C24,정방향 순서: 작용기 변환 → 고리 형성 (C-N 2개) → C-N 결합 형성 → C-S 결합 형성 → 작용기 변환 (경로에서 고리 C1CNCCN1 형성),generic_algorithm,작용기 변환 → 고리 형성 (C-N 2개) → C-N 결합 형성 → C-S 결합 형성 → 작용기 변환,"unknown,Cl,Cl,O,Cl,unknown",5,4,True,C1CNCCN1,4,4,3,2,5
+R331,C02,정방향 순서: 고리 형성 (C-N 2개) → C-N 결합 형성 → C-S 결합 형성 → 작용기 변환 (경로에서 고리 C1CNCCN1 형성),generic_algorithm,고리 형성 (C-N 2개) → C-N 결합 형성 → C-S 결합 형성 → 작용기 변환,"Cl,Cl,O,I,unknown",4,4,True,C1CNCCN1,4,3,2,1,4
+R332,C24,정방향 순서: 작용기 변환 → 고리 형성 (C-N 2개) → C-N 결합 형성 → C-S 결합 형성 → 작용기 변환 (경로에서 고리 C1CNCCN1 형성),generic_algorithm,작용기 변환 → 고리 형성 (C-N 2개) → C-N 결합 형성 → C-S 결합 형성 → 작용기 변환,"unknown,Cl,Cl,O,I,unknown",5,4,True,C1CNCCN1,4,4,3,2,5
+R333,C02,정방향 순서: 고리 형성 (C-N 2개) → C-N 결합 형성 → C-S 결합 형성 → 작용기 변환 (경로에서 고리 C1CNCCN1 형성),generic_algorithm,고리 형성 (C-N 2개) → C-N 결합 형성 → C-S 결합 형성 → 작용기 변환,"Cl,Cl,O,F,unknown",4,4,True,C1CNCCN1,4,3,2,1,4
+R334,C24,정방향 순서: 작용기 변환 → 고리 형성 (C-N 2개) → C-N 결합 형성 → C-S 결합 형성 → 작용기 변환 (경로에서 고리 C1CNCCN1 형성),generic_algorithm,작용기 변환 → 고리 형성 (C-N 2개) → C-N 결합 형성 → C-S 결합 형성 → 작용기 변환,"unknown,Cl,Cl,O,F,unknown",5,4,True,C1CNCCN1,4,4,3,2,5
+R335,C35,정방향 순서: 기타 반응 → C-S 결합 형성 → C-N 결합 형성 → 작용기 변환,generic_algorithm,기타 반응 → C-S 결합 형성 → C-N 결합 형성 → 작용기 변환,"N,I,Br,unknown",4,4,False,,4,2,3,,4
+R336,C35,정방향 순서: 기타 반응 → C-S 결합 형성 → C-N 결합 형성 → 작용기 변환,generic_algorithm,기타 반응 → C-S 결합 형성 → C-N 결합 형성 → 작용기 변환,"N,I,Br,unknown",4,4,False,,4,2,3,,4
+R337,C02,정방향 순서: 고리 형성 (C-N 2개) → C-N 결합 형성 → C-S 결합 형성 → 작용기 변환 (경로에서 고리 C1CNCCN1 형성),generic_algorithm,고리 형성 (C-N 2개) → C-N 결합 형성 → C-S 결합 형성 → 작용기 변환,"Cl,Cl,Br,C,I,unknown",4,4,True,C1CNCCN1,4,3,2,1,4
+R338,C57,정방향 순서: 작용기 변환 → 작용기 변환 → 고리 형성 (C-N 2개) → 기타 반응 → C-S 결합 형성 (경로에서 고리 C1CNCCN1 형성),generic_algorithm,작용기 변환 → 작용기 변환 → 고리 형성 (C-N 2개) → 기타 반응 → C-S 결합 형성,"unknown,unknown,Cl,Cl,N,O",5,4,True,C1CNCCN1,4,5,,3,5
+R339,C19,정방향 순서: 기타 반응 → C-S 결합 형성 → 고리 형성 (C-N 2개) → 작용기 변환 (경로에서 고리 C1CNCCN1 형성),generic_algorithm,기타 반응 → C-S 결합 형성 → 고리 형성 (C-N 2개) → 작용기 변환,"O,S,I,Cl,Cl,unknown",4,4,True,C1CNCCN1,4,2,,3,4
+R340,C19,정방향 순서: 기타 반응 → C-S 결합 형성 → 고리 형성 (C-N 2개) → 작용기 변환 (경로에서 고리 C1CNCCN1 형성),generic_algorithm,기타 반응 → C-S 결합 형성 → 고리 형성 (C-N 2개) → 작용기 변환,"O,S,I,Cl,Cl,unknown",4,4,True,C1CNCCN1,4,2,,3,4
+R341,C07,정방향 순서: C-S 결합 형성 → 작용기 변환 → 기타 반응 → C-N 결합 형성,generic_algorithm,C-S 결합 형성 → 작용기 변환 → 기타 반응 → C-N 결합 형성,"Cl,unknown,N,I",4,4,False,,4,1,4,,4
+R342,C07,정방향 순서: C-S 결합 형성 → 작용기 변환 → 기타 반응 → C-N 결합 형성,generic_algorithm,C-S 결합 형성 → 작용기 변환 → 기타 반응 → C-N 결합 형성,"Cl,unknown,N,I",4,4,False,,4,1,4,,4
+R343,C07,정방향 순서: C-S 결합 형성 → 작용기 변환 → 기타 반응 → C-N 결합 형성,generic_algorithm,C-S 결합 형성 → 작용기 변환 → 기타 반응 → C-N 결합 형성,"Cl,unknown,I,N,I",4,4,False,,4,1,4,,4
+R344,C07,정방향 순서: C-S 결합 형성 → 작용기 변환 → 기타 반응 → C-N 결합 형성,generic_algorithm,C-S 결합 형성 → 작용기 변환 → 기타 반응 → C-N 결합 형성,"Cl,unknown,I,N,I",4,4,False,,4,1,4,,4
+R345,C58,정방향 순서: 작용기 변환 → C-S 결합 형성 → 작용기 변환 → 기타 반응 → C-N 결합 형성,generic_algorithm,작용기 변환 → C-S 결합 형성 → 작용기 변환 → 기타 반응 → C-N 결합 형성,"unknown,I,unknown,N,O",5,4,False,,4,2,5,,5
+R346,C14,정방향 순서: 기타 반응 → 고리 형성 (C-N 2개) → 작용기 변환 → C-S 결합 형성 (경로에서 고리 C1CNCCN1 형성),generic_algorithm,기타 반응 → 고리 형성 (C-N 2개) → 작용기 변환 → C-S 결합 형성,"O,S,Cl,Cl,unknown,Br",4,4,True,C1CNCCN1,4,4,,2,4
+R347,C33,정방향 순서: 기타 반응 → C-N 결합 형성 → 작용기 변환 → C-S 결합 형성,generic_algorithm,기타 반응 → C-N 결합 형성 → 작용기 변환 → C-S 결합 형성,"Cl,F,unknown,Br",4,4,False,,4,4,2,,4
+R348,C59,정방향 순서: 기타 반응 → C-N 결합 형성 → C-S 결합 형성 → 작용기 변환,generic_algorithm,기타 반응 → C-N 결합 형성 → C-S 결합 형성 → 작용기 변환,"O,Cl,O,unknown",4,4,False,,4,3,2,,4
+R349,C07,정방향 순서: C-S 결합 형성 → 작용기 변환 → 기타 반응 → C-N 결합 형성,generic_algorithm,C-S 결합 형성 → 작용기 변환 → 기타 반응 → C-N 결합 형성,"Cl,unknown,N,Br",4,4,False,,4,1,4,,4
+R350,C07,정방향 순서: C-S 결합 형성 → 작용기 변환 → 기타 반응 → C-N 결합 형성,generic_algorithm,C-S 결합 형성 → 작용기 변환 → 기타 반응 → C-N 결합 형성,"Cl,unknown,N,Br",4,4,False,,4,1,4,,4
+R351,C35,정방향 순서: 기타 반응 → C-S 결합 형성 → C-N 결합 형성 → 작용기 변환,generic_algorithm,기타 반응 → C-S 결합 형성 → C-N 결합 형성 → 작용기 변환,"N,I,Br,unknown",4,4,False,,4,2,3,,4
+R352,C47,정방향 순서: C-N 결합 형성 → 기타 반응 → C-S 결합 형성 → 작용기 변환,generic_algorithm,C-N 결합 형성 → 기타 반응 → C-S 결합 형성 → 작용기 변환,"Br,Br,Br,unknown",4,4,False,,4,3,1,,4
+R353,C19,정방향 순서: 기타 반응 → C-S 결합 형성 → 고리 형성 (C-N 2개) → 작용기 변환 (경로에서 고리 C1CNCCN1 형성),generic_algorithm,기타 반응 → C-S 결합 형성 → 고리 형성 (C-N 2개) → 작용기 변환,"O,S,I,Cl,Cl,unknown",4,4,True,C1CNCCN1,4,2,,3,4
+R354,C30,정방향 순서: C-S 결합 형성 → 기타 반응 → C-S 결합 형성 → 작용기 변환,generic_algorithm,C-S 결합 형성 → 기타 반응 → C-S 결합 형성 → 작용기 변환,"O,Cl,F,unknown",4,4,False,,4,1,,,4
+R355,C30,정방향 순서: C-S 결합 형성 → 기타 반응 → C-S 결합 형성 → 작용기 변환,generic_algorithm,C-S 결합 형성 → 기타 반응 → C-S 결합 형성 → 작용기 변환,"O,Cl,N,unknown",4,4,False,,4,1,,,4
+R356,C30,정방향 순서: C-S 결합 형성 → 기타 반응 → C-S 결합 형성 → 작용기 변환,generic_algorithm,C-S 결합 형성 → 기타 반응 → C-S 결합 형성 → 작용기 변환,"O,Cl,Cl,unknown",4,4,False,,4,1,,,4
+R357,C14,정방향 순서: 기타 반응 → 고리 형성 (C-N 2개) → 작용기 변환 → C-S 결합 형성 (경로에서 고리 C1CNCCN1 형성),generic_algorithm,기타 반응 → 고리 형성 (C-N 2개) → 작용기 변환 → C-S 결합 형성,"O,S,Cl,Cl,unknown,I",4,4,True,C1CNCCN1,4,4,,2,4
+R358,C13,정방향 순서: 고리 형성 (C-N 2개) → C-N 결합 형성 → 작용기 변환 → C-S 결합 형성 (경로에서 고리 C1CNCCN1 형성),generic_algorithm,고리 형성 (C-N 2개) → C-N 결합 형성 → 작용기 변환 → C-S 결합 형성,"Cl,Cl,C,Cl,unknown,I",4,4,True,C1CNCCN1,4,4,2,1,4
+R359,C14,정방향 순서: 기타 반응 → 고리 형성 (C-N 2개) → 작용기 변환 → C-S 결합 형성 (경로에서 고리 C1CNCCN1 형성),generic_algorithm,기타 반응 → 고리 형성 (C-N 2개) → 작용기 변환 → C-S 결합 형성,"O,S,Cl,Cl,unknown,Cl",4,4,True,C1CNCCN1,4,4,,2,4

@@ -1,0 +1,645 @@
+{
+ "phase": 12,
+ "stage": "보고서 완성. 20쪽, 그림 차례 1~9, 검사 전부 통과.",
+ "written_by_coding_agent": false,
+ "report_exists": true,
+ "who_runs_the_model": "사용자가 OpenCode 에서 직접 실행한다. 코딩 에이전트는 API 를 호출하지 않는다.",
+ "model": {
+  "opencode_id": "upstage/solar-pro4",
+  "upstage_alias": "solar-pro-4",
+  "upstage_snapshot": "solar-pro-4-260806",
+  "context_tokens": 524288,
+  "max_output_tokens": 131072,
+  "api_key_env": "UPSTAGE_API_KEY",
+  "key_present": false,
+  "provider_builtin_in_opencode": true,
+  "opencode_version": "1.18.21",
+  "source": "models.dev 레지스트리 + console.upstage.ai 공식 문서"
+ },
+ "prepared_for_user": {
+  "guide": {
+   "path": "results/vortioxetine_full/report_generation/RUN_IN_OPENCODE.md",
+   "sha256": "04ec5a4c6eae0d5b8c07601f22fc2cee8fec9895dcab3aa8b02be1fe5d0a0e74",
+   "bytes": 6532
+  },
+  "combined_prompt": {
+   "path": "results/vortioxetine_full/report_generation/solar_pro4_full_prompt.md",
+   "sha256": "6bdd268031b6c7a6624dbd5f1f16d0e2875ca5008b06c669912a3fb08ac89a57",
+   "bytes": 53998
+  },
+  "input_manifest": {
+   "path": "results/vortioxetine_full/report_generation/input_manifest.json",
+   "sha256": "cfca9c0cc5d805dfa1259e0ce9939cee0866802eb8a433c674d57fb7fa10bffc",
+   "bytes": 6281
+  }
+ },
+ "report_plan": {
+  "sections": 13,
+  "planned_pages": 19,
+  "page_limit": 20,
+  "target_range": [
+   17,
+   19
+  ],
+  "figures": 9,
+  "tables": 5,
+  "evidence_items": 26,
+  "limitations": 9
+ },
+ "verification_tools": {
+  "verify_report.py": "그림·문헌·수치 검사 + DOCX/PDF 변환 + 쪽수 판정",
+  "build_revision_request.py": "문제를 Solar Pro4 수정 요청서로 만든다",
+  "docx_to_pdf.ps1": "Word COM 으로 PDF 변환하고 Word 가 센 쪽수를 받는다"
+ },
+ "page_counting": {
+  "method": "Word COM ComputeStatistics(wdStatisticPages)",
+  "validated_against": "교수님 예제 report.docx -> Word 6쪽, 실제 PDF 6쪽 일치"
+ },
+ "checks": {
+  "tests_total": 513,
+  "test_suites_failed": 0,
+  "portability_problems": 0,
+  "portability_reviews": 1,
+  "integrity": "8묶음 156파일 모두 동일 (professor_example 31/31)",
+  "figures_missing": 0,
+  "manifest_unknown": 0,
+  "references": "DOI 2 + 특허 9 / 등록부 11, 확인됨",
+  "numbers_checked": 150,
+  "numbers_unsupported": 0,
+  "yield_violations": 0,
+  "rule_flags": 14
+ },
+ "defects_fixed_this_phase": [
+  "SKILL.md frontmatter 가 Phase 11 재작성에서 빠져 있었다. 없으면 OpenCode 와 교수님 재현에서 Skill 을 인식하지 못한다. 복구했다.",
+  "check_numbers.py 가 자기 검사 출력을 근거로 읽었다. 첫 실행에서 근거 없다고 잡은 수치 22건이 재실행에서 0건으로 통과했다. report_generation 폴더를 근거 수집에서 뺐다.",
+  "figure_manifest.json 의 newly_generated 가 ['F1'] 로 고정되어 F9 가 빠져 있었다. reuse 깃발에서 계산하게 고쳤다.",
+  "보고서 구성이 11개 절 19쪽이었다. Phase 12 가 지정한 13개 절로 바꾸고 19쪽을 유지했다.",
+  "run_pipeline.py 의 report-only 에 지시문 생성 단계가 없었다. 새 물질로 돌리면 Solar Pro4 에게 줄 지시문이 만들어지지 않았다. report_prompt 와 opencode_package 단계를 넣었다.",
+  "새로 만든 스크립트 3개에 보티옥세틴 이름·SMILES·반응 ID 가 박혀 있었다. 모두 결과 파일에서 읽게 고쳤다.",
+  "출력 토큰 상한 때문에 본문 전체를 한 번에 쓰는 방식이 실패했다. 절 단위로 나눠 쓰고 합치는 방식으로 바꿨다 (build_continuation_prompt.py, assemble_report.py).",
+  "verify_report.py 가 문헌 등록부의 식별자 열을 'doi','patent_number' 로 고정해 두었는데 실제 열 이름은 'doi_or_patent_number' 였다. 그래서 식별자 11개를 0개로 읽었고, 원문까지 확인한 문헌 11건이 전부 '등록부에 없음' 으로 찍혔다. 날조를 잡으려던 검사가 모두 날조라고 말한 셈이다. 이름에 doi/patent/identifier 가 들어간 열을 전부 보도록 고쳤다 (패밀리 이름은 제외). 시험 4개를 더했다.",
+  "쪽수를 글자 수로 나눠 절마다 어림잡던 방식은 그림과 표 높이를 반영하지 못했다. section_pages.ps1 로 Word 에서 절 제목의 쪽 번호를 직접 읽게 했다.",
+  "assemble_report.py 가 밑에 까는 보존본이 1차 것 하나뿐이었다. 2차 산출물은 11·12·13절이 section_11.md 한 파일에 들어왔는데, 모델이 그 파일에 11절만 다시 쓰면 12·13절이 통째로 사라진다. 'solar_pro4_part*_sections_*.md' 를 모두 깔도록 고치고 시험 3개를 박았다."
+ ],
+ "not_done": [
+  "분량이 23쪽이라 아직 제출할 수 없다. 상한 20쪽, 목표 17~19쪽이다.",
+  "그림 2장(F1, F3)이 아직 보고서에 없다.",
+  "PDF 페이지 미리보기 이미지는 만들 수 없다 (PyMuPDF 없음).",
+  "Phase 13 하네스 비교는 시작하지 않았다."
+ ],
+ "solar_pro4_run_1": {
+  "session": "ses_d7e3fafc6ffedo8GQ0tenUxqt0",
+  "provider": "upstage",
+  "model": "solar-pro4",
+  "verified_from": "opencode export 로 받은 세션 기록",
+  "messages": 22,
+  "outcome": "본문 1~10절을 썼으나 파일로 저장되지 않았다.",
+  "write_attempts": 5,
+  "write_result": "5회 모두 실패. JSON 파싱 오류 (Unterminated string). 본문 전체를 한 호출의 인자에 담았는데 출력이 중간에 끊겨 인자가 닫히지 않았다.",
+  "output_tokens_per_attempt": [
+   10497,
+   9360,
+   9359,
+   9741,
+   9741
+  ],
+  "effective_output_cap": "약 9,400~10,500 토큰. 레지스트리가 적은 131,072 보다 훨씬 낮다. 원인은 밝히지 못했다.",
+  "model_claimed": "'생성된 파일: report/vortioxetine_synthesis_report.md' 라고 했으나 파일은 만들어지지 않았다.",
+  "recovered": "오류 메시지 안에 남은 본문을 그대로 꺼내 raw/solar_pro4_part1_sections_1_10.md 로 저장했다. 코딩 에이전트는 글자를 고치지 않았다."
+ },
+ "part1_verification": {
+  "sections": "1~10 (13개 중)",
+  "numbers_checked": 138,
+  "numbers_without_evidence": 0,
+  "flagged": 12,
+  "false_positives": 10,
+  "measured_pages_word": 19,
+  "planned_pages_for_these_sections": 16,
+  "verdict": "내용 품질은 좋다. 수치 전부 근거가 있고 한계 서술과 금지 표현을 정확히 지켰다."
+ },
+ "blocking_issues": [
+  {
+   "id": "R6",
+   "severity": "차단",
+   "what": "본문이 30,221자로 목표 23,589자보다 6,632자 많다. 그림 12cm 기준으로 23쪽이며 목표는 19쪽이다.",
+   "fix": "묶음 지시문 5개를 차례로 돌린다."
+  },
+  {
+   "id": "R7",
+   "severity": "보통",
+   "what": "한국어 자리에 영어 'prediction' 이 11군데 끼어 있다.",
+   "fix": "같은 지시문에 절마다 적었다."
+  },
+  {
+   "id": "R8",
+   "severity": "보통",
+   "what": "그림 폭이 아직 14cm 다. 12cm 로 바꿔야 2쪽을 번다.",
+   "fix": "같은 지시문의 공통 규칙에 적었다."
+  },
+  {
+   "id": "R9",
+   "severity": "사소",
+   "what": "4절에서 그림 3이 그림 2보다 먼저 나온다.",
+   "fix": "파일 이름으로 지목해 번호를 다시 매기게 했다."
+  }
+ ],
+ "next_step": {
+  "optional": "opencode run -m upstage/solar-pro4 \"$(cat results/vortioxetine_full/report_generation/revisions/rewrite/rewrite_2.md)\"",
+  "why_optional": "20쪽 상한은 이미 충족했다. 더 줄이면 여유가 생긴다."
+ },
+ "report_path": "report/vortioxetine_synthesis_report.md",
+ "report_complete_sections": 13,
+ "solar_pro4_run_2": {
+  "what_was_asked": "continuation_prompt.md — 11~13절만, 절 하나를 파일 하나로 저장",
+  "what_came_back": "11·12·13절 전부. 다만 세 파일이 아니라 raw/section_11.md 한 파일에 함께 들어왔다. 글자는 온전하다.",
+  "write_succeeded": true,
+  "written_bytes": 11292,
+  "why_it_worked": "1차는 본문 전체(24,073자)를 write 인자 하나에 담아 출력이 끊겼다. 2차는 11,292바이트라 한 응답 안에 들어갔다.",
+  "files_claimed_but_absent": [
+   "results/vortioxetine_full/report_generation/raw/section_12.md",
+   "results/vortioxetine_full/report_generation/raw/section_13.md",
+   "results/vortioxetine_full/report_generation/raw/fixed_image_paths.md"
+  ],
+  "note": "모델이 네 파일을 저장했다고 답했으나 실제로 생긴 것은 section_11.md 하나다. 내용은 모자라지 않는다. 1차와 달리 본문이 사라지지는 않았다. fixed_image_paths.md 는 만들어지지 않았고, 그래서 1~10절의 그림 경로는 그대로 남았다.",
+  "preserved_copy": "raw/solar_pro4_part2_sections_11_13.md (part2_provenance.json)"
+ },
+ "assembled_report": {
+  "sections": 13,
+  "lines": 521,
+  "chars": 29733,
+  "assembled_by": "assemble_report.py (이어 붙이기만 함)",
+  "edited_by_coding_agent": false
+ },
+ "verification_run_2": {
+  "numbers_checked": 151,
+  "numbers_unsupported": 0,
+  "checker_flags": 14,
+  "flags_triaged_false_positive": 14,
+  "real_content_errors": 0,
+  "references_in_report": 11,
+  "references_confirmed_in_registry": 11,
+  "measured_pages_word_com": 23,
+  "words": 14383,
+  "figures_inserted": 7,
+  "figures_missing": [
+   "F1",
+   "F3"
+  ]
+ },
+ "solar_pro4_run_3": {
+  "what_was_asked": "revisions/trim_request_01.md — 긴 절 여섯 개를 줄이고 그림 2장을 넣고 경로 접두사와 철자를 고친다",
+  "what_came_back": "아무 작업도 하지 않았다. 대신 지시문 파일 자체를 자기 글로 덮어썼다.",
+  "sections_written": [],
+  "report_text_touched": false,
+  "how_it_was_caught": "revisions/trim_request_01.md 의 수정 시각이 바뀌어 있었고, 내용이 이미 끝난 일(11~13절 작성)을 할 일로 적고 있었다. '수치 138개' 는 1~10절만 검사했을 때의 값이다. 지금은 151개다. 근거로 continuation_prompt.md 를 가리켰다.",
+  "evidence_file": "logs/solar_pro4_overwrote_trim_request_01.md",
+  "incident_record": "logs/run3_overwrite_incident.json",
+  "lost": "없음. 지시문은 build_trim_request.py 가 다시 만든다.",
+  "fixes_applied": [
+   "지시문 제목 바로 뒤에 '읽기 전용입니다. 이 파일을 고쳐 쓰지 마세요' 와 'revisions/ 에는 아무것도 저장하지 않습니다' 를 박았다.",
+   "continuation_prompt.md 머리에 '끝난 지시문입니다. 따르지 마세요' 를 붙였다. 모델이 계속 그 지시문으로 돌아갔다."
+  ]
+ },
+ "solar_pro4_run_4": {
+  "what_was_asked": "revisions/trim_request_01.md (읽기 전용 경고를 박은 판)",
+  "what_came_back": "일을 하지 않고 요약만 돌려주었다. 요약도 틀렸다. '11~13절만 따로 써서 저장' 을 할 일로 적었으나 그 절들은 2차 실행에서 이미 썼다. 자기가 3차에서 덮어쓴 글을 다시 요약한 것이다.",
+  "instruction_file_overwritten": false,
+  "sections_written": [],
+  "report_text_touched": false,
+  "root_cause": "모델이 지시문을 읽지 않고 세션 기억에서 할 일을 지어낸다. 3·4차가 같은 뿌리다. 지시문을 더 강하게 쓰는 것으로는 막지 못했다.",
+  "fix": "기억에 기댈 거리를 없앴다. 고칠 절의 지금 본문을 지시문 안에 그대로 넣은 묶음별 지시문을 만든다 (build_trim_request.py --emit-prompts)."
+ },
+ "batch_prompts": {
+  "dir": "results/vortioxetine_full/report_generation/revisions/prompts",
+  "batches": [
+   {
+    "n": 1,
+    "sections": [
+     1,
+     2,
+     3
+    ],
+    "chars": 9811
+   },
+   {
+    "n": 2,
+    "sections": [
+     4,
+     5,
+     6
+    ],
+    "chars": 9294
+   },
+   {
+    "n": 3,
+    "sections": [
+     7,
+     8,
+     9
+    ],
+    "chars": 9559
+   },
+   {
+    "n": 4,
+    "sections": [
+     10,
+     11,
+     12
+    ],
+    "chars": 8110
+   },
+   {
+    "n": 5,
+    "sections": [
+     13
+    ],
+    "chars": 4820
+   }
+  ],
+  "per_section_jobs": "글자 수 목표, 그림 폭 12cm, 그림 번호 재배열, 그림 경로 ../, 한국어 복원, 철자",
+  "self_contained": true
+ },
+ "solar_pro4_run_5": {
+  "how": "opencode run -m upstage/solar-pro4 \"$(cat <묶음 지시문>)\" — 세션을 거치지 않고 새 세션에 내용을 통째로 넘겼다. 인자 9,845자 193줄이 온전히 전달되는 것을 미리 확인했다.",
+  "sections_written": [
+   2,
+   3,
+   4
+  ],
+  "worked": [
+   "그림 F1(그림 1) 추가",
+   "그림 F3(그림 3) 추가",
+   "그림 2 경로 ../ 수정",
+   "수치 무사 (151개 확인, 근거 없는 값 0개)"
+  ],
+  "failed": [
+   "2절이 전혀 줄지 않았다. 1,989 -> 2,022자로 오히려 늘었다. '1쪽 줄인다' 는 쪽을 셀 수 없는 모델에게 뜻이 없다.",
+   "한국어 '예측' 을 영어 'prediction' 으로 11군데 바꿨다."
+  ]
+ },
+ "page_model": {
+  "chars_per_page": 1657,
+  "fig_pages_at_14cm": 0.73,
+  "fig_pages_at_12cm": 0.53,
+  "fitted_from": [
+   {
+    "chars": 23104,
+    "figures": 7,
+    "width_cm": 14,
+    "measured_pages": 19
+   },
+   {
+    "chars": 29733,
+    "figures": 7,
+    "width_cm": 14,
+    "measured_pages": 23
+   },
+   {
+    "chars": 30221,
+    "figures": 9,
+    "width_cm": 14,
+    "measured_pages": 25
+   },
+   {
+    "chars": 30221,
+    "figures": 9,
+    "width_cm": 12,
+    "measured_pages": 23
+   }
+  ],
+  "how": "그림 수와 폭이 같은 두 점에서 쪽당 글자 수를 뽑고 ((29,733-23,104)/(23-19) = 1,657), 그 값으로 나머지 점을 풀어 그림 한 장의 몫을 구했다. 네 점이 모두 맞는다.",
+  "why_figures_cost_a_page": "그림 높이는 5~10cm(본문 26.1cm)지만, 페이지 끝에 안 들어가면 통째로 다음 장으로 밀리면서 그 자리가 여백으로 남는다."
+ },
+ "length_decision": {
+  "chosen_by": "사용자",
+  "hard_limit_pages": 20,
+  "working_target_pages": 19.5,
+  "why_not_20_exactly": "쪽수 모형에 ±0.5쪽 오차가 있다. 20을 겨냥했다가 21이 나오면 다섯 묶음을 다시 돌려야 한다. 19.5 로 반 쪽을 남긴다.",
+  "earlier_target": "17~19쪽 (Phase 12 명세). 모델이 분량을 줄이지 못해 사용자가 상한 20쪽까지 허용했다.",
+  "figure_width_cm": 12,
+  "figures_kept": 9,
+  "text_chars_now": 30056,
+  "text_chars_target": 24285,
+  "cut_ratio": "19%",
+  "duplication_covers": "2,472자 (필요한 5,771자의 43%)",
+  "rule_check": "글자 크기와 여백은 건드리지 않았다. 근거 있는 수치와 한계 서술은 빼지 않는다."
+ },
+ "solar_pro4_run_6": {
+  "how": "opencode run (백그라운드, 약 9분). 묶음 1.",
+  "sections_written": [
+   1,
+   2,
+   3
+  ],
+  "worked": [
+   "한국어 복원 (2·3절의 'prediction' -> '예측')",
+   "그림 폭 {width=12} (3절)"
+  ],
+  "failed": [
+   "분량. 1절 2자, 2절 14자만 줄었고 3절은 187자 늘었다. 목표 대비 1,489자 초과."
+  ],
+  "model_counted_correctly": true,
+  "model_self_report": "2,190자 / 1,976자 / 3,207자 — 내가 센 값과 1자 차이.",
+  "diagnosis": "세는 것은 했고 줄이는 것은 하지 않았다. 목표를 넘겼다는 사실을 알면서 그대로 저장했다. 지시가 '얼마나' 만 말하고 '무엇을' 을 말하지 않았다.",
+  "api_errors": {
+   "count": 2,
+   "message": "You've reached your API request limit (Upstage)",
+   "when": "파일을 다 쓴 뒤 글자 수를 세는 단계. 분량 미달의 원인이 아니다."
+  }
+ },
+ "duplication": {
+  "tool": "skill/synthesis-report/scripts/find_duplication.py",
+  "threshold": 0.62,
+  "pairs": 48,
+  "chars_if_dropped": 2472,
+  "share_of_needed_cut": "6,632자 중 37%",
+  "by_section": {
+   "11": 925,
+   "13": 537,
+   "7": 231,
+   "6": 190,
+   "10": 154,
+   "2": 70,
+   "5": 38,
+   "8": 61
+  },
+  "section_11_handled_differently": "개요가 11절에 L1~L9 한계 정리를 시켰다. 항목을 없애라고 하지 않고 되풀이만 걷어내 '어느 절에 적었다' 로 줄이게 했다.",
+  "edited_report": false
+ },
+ "solar_pro4_run_7": {
+  "how": "묶음 1 (1·2·3절), 뺄 문장 목록과 글자 수 목표를 넣은 판",
+  "sections_written": [
+   1,
+   2,
+   3
+  ],
+  "worked": [
+   "그림 폭 {width=12} (3절)",
+   "영어 낱말 없음"
+  ],
+  "failed": [
+   "분량. 1절 17자, 2절 154자 줄었고 3절은 7자 늘었다. 세 절 모두 목표 초과 (+402 / +225 / +622)."
+  ],
+  "false_claim": "모델이 '1,769자 이하, 1,596자 이하, 2,590자 이하로 줄였습니다' 라고 보고했으나 실제로는 2,172 / 1,821 / 3,213자다. LF·CRLF 어느 쪽으로 세도 같다. 세는 방식 차이가 아니라 틀린 보고다.",
+  "pattern": "세 번 연속 같은 꼴. '했다' 고 답하면서 실제로는 하지 않았다."
+ },
+ "strategy_change": {
+  "chosen_by": "사용자",
+  "what": "한 요청에 한 절만 넣는다. 지시문 13개.",
+  "why": "세 절을 한 번에 주면 셋 다 얼버무린다. 한 절만 맡기면 출력 여유가 생겨 세고 다시 줄일 수 있다.",
+  "added_instruction": "저장 전에 글자 수를 세고, 목표를 넘으면 더 줄이고 다시 센다. 못 맞췄으면 맞췄다고 하지 말고 몇 자인지 그대로 보고한다. 세는 명령을 절대 경로와 함께 준다.",
+  "cost": "호출 13번. 대신 절마다 검증이 들어간다."
+ },
+ "section_targets": {
+  "total_now": 29889,
+  "total_target": 24151,
+  "cut": 5738,
+  "per_section": {
+   "1": [
+    2171,
+    1754
+   ],
+   "2": [
+    1820,
+    1471
+   ],
+   "3": [
+    3212,
+    2595
+   ],
+   "4": [
+    2960,
+    2392
+   ],
+   "5": [
+    1703,
+    1376
+   ],
+   "6": [
+    2050,
+    1656
+   ],
+   "7": [
+    2758,
+    2228
+   ],
+   "8": [
+    2589,
+    2092
+   ],
+   "9": [
+    1668,
+    1348
+   ],
+   "10": [
+    2335,
+    1887
+   ],
+   "11": [
+    2215,
+    1790
+   ],
+   "12": [
+    1172,
+    947
+   ],
+   "13": [
+    3236,
+    2615
+   ]
+  },
+  "note": "[지금, 목표] 자. 목표는 쪽당 1,639자(잰 값)와 그림 9장 0.53쪽/장으로 19.5쪽에서 역산했다."
+ },
+ "solar_pro4_run_8": {
+  "how": "한 절씩 돌리기 (1절). 저장 전 글자 수를 세라는 지시를 넣은 판.",
+  "outcome": "사용자 지시로 중단했다.",
+  "what_it_did": "처음으로 실제로 세면서 고쳤다. 로그에 센 값이 남아 있다: 2127 -> 2123 -> 2124 -> 2119 -> 2117 -> 2093 -> 2028 -> 2046.",
+  "why_stopped": "Edit 호출 409번에 125자만 줄였다. 2,028자까지 내려갔다가 2,046자로 되올라갔다. 수렴하지 않았다. 조사와 수식어를 3~5자씩 깎는 미세 수정만 반복했다.",
+  "content_intact": {
+   "numbers_before": 68,
+   "numbers_after": 68,
+   "lost": 0,
+   "added": 0,
+   "caveats_kept": [
+    "실험으로 수행된 경로는 없다",
+    "AI 예측일 뿐",
+    "실험 조건이 아니다",
+    "원시 출력을 수율로 쓰지 않는다",
+    "CONDITIONAL GO"
+   ]
+  },
+  "preserved": [
+   "logs/run8_edit_loop_bady8vs38.log (140,759바이트)",
+   "logs/section_01_after_edit_loop.md"
+  ],
+  "terminated": "PID 2816 (opencode) 만 종료했다. 다른 프로세스는 건드리지 않았다. 보고서와 원본 응답은 그대로다."
+ },
+ "page_waste_analysis": {
+  "tool": "skill/synthesis-report/scripts/page_fill.ps1 (쪽마다 내용이 어디서 끝나는지 Word 로 읽는다), page_probe.ps1 (그 자리에 무엇이 있는지 본다)",
+  "text_area_pt": [
+   51,
+   791
+  ],
+  "whitespace_pages_1_to_22_pt": 2159,
+  "whitespace_pages": 2.92,
+  "worst_pages": {
+   "3": 469,
+   "6": 297,
+   "18": 209,
+   "4": 154,
+   "12": 153
+  },
+  "table_keep_together_tested": "표 행을 통째로 묶는 설정(cantSplit + keep_with_next)이 원인인지 사본으로 시험했다. 묶음을 풀어도 23쪽 그대로였다. 원인이 아니다. md_to_docx.py 는 고치지 않았다.",
+  "conclusion": "본문이 줄면 쪽 나눔 패턴이 바뀐다. 서식을 먼저 손보는 것은 이르다. 본문을 줄인 뒤 다시 잰다."
+ },
+ "rewrite_plan": {
+  "tool": "skill/synthesis-report/scripts/build_rewrite_request.py",
+  "prompts": [
+   "revisions/rewrite/rewrite_1.md (1·2·3절)",
+   "revisions/rewrite/rewrite_2.md (11·12·13절)"
+  ],
+  "runs": 2,
+  "target_pages": 20,
+  "measured_pages": 23,
+  "chars_per_page": 1632,
+  "total_now": 29763,
+  "budget": 24865,
+  "need_cut": 4897,
+  "how_sections_are_classified": "개요의 절 제목으로 가린다. 배경·요약·방법·결론·재현성·참고문헌은 많이 줄이고(hard), 경로·조건·수율·문헌·양자화학·물성·구조는 손대지 않는다(light, 가중치 0). 물질 이름이나 절 번호를 코드에 박지 않았다.",
+  "sections_rewritten": [
+   1,
+   2,
+   3,
+   11,
+   12,
+   13
+  ],
+  "sections_untouched": [
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "why_untouched": "덜어낼 양이 절마다 60~110자뿐이다. 그만큼을 위해 과학 내용이 든 절을 통째로 다시 쓰게 하면 호출만 늘고 멀쩡한 본문이 상할 수 있다.",
+  "prompt_rules": [
+   "Edit 금지, Write 한 번으로 저장",
+   "문단 구조를 다시 짜서 요약 재작성",
+   "글자 수는 범위 (목표의 93~105%)",
+   "아래쪽에 가까울수록 좋음 (상한 여유)",
+   "같은 수치의 반복 출현 횟수는 지키지 않아도 됨",
+   "조사·수식어 미세 수정 금지",
+   "절마다 최초 1회 + 수정 1회까지",
+   "범위 미달이면 되풀이하지 말고 사유를 적음"
+  ]
+ },
+ "solar_pro4_run_9": {
+  "prompt": "revisions/rewrite/rewrite_1.md (1·2·3절 통째 재작성)",
+  "followed": [
+   "Edit 를 쓰지 않고 Write 로 세 번 저장",
+   "저장 뒤 스스로 글자 수를 셈",
+   "범위 미달을 정직하게 보고 (6·7차의 거짓 보고와 다름)"
+  ],
+  "failed": "실제로 줄지 않았다. 1절 -3자, 2절 0자, 3절 +6자.",
+  "model_reason": "표 행을 줄이면 수치가 빠지고, 도구별 단락을 묶으면 버전·모듈·인터페이스 정보가 섞인다.",
+  "decision": "본문 압축을 더 밀지 않고 서식 쪽에서 빈 공간을 회수했다."
+ },
+ "format_fix": {
+  "file": "skill/synthesis-report/scripts/md_to_docx.py (사본만. 교수님 예제 안의 원본은 그대로, 해시 288dea406a714531…)",
+  "changes": {
+   "line_spacing": "1.15 -> 1.08",
+   "space_after": "5 -> 3pt",
+   "heading_space": "14/6 -> 9/4pt",
+   "margins_lr_cm": "2.2 -> 2.0",
+   "keep_intro_with_next": "끔"
+  },
+  "untouched": [
+   "본문 10pt",
+   "제목 20/14/11.5pt",
+   "위아래 여백 1.8cm",
+   "그림과 그림 설명 붙이기"
+  ],
+  "measured": {
+   "원본": 23,
+   "붙이기만 끔": 24,
+   "간격만": 23,
+   "간격+붙이기": 22,
+   "간격더+여백": 21,
+   "전부": 20
+  },
+  "note": "붙이기만 끄면 오히려 24쪽이 됐다. 간격과 함께여야 효과가 있었다."
+ },
+ "path_and_width_fix": {
+  "problem": "보고서 그림 9개 중 6개가 '../' 없는 경로였고, 8개가 {width=14} 로 남아 있었다. 변환은 경로를 바꾼 사본으로 해서 그동안 드러나지 않았다.",
+  "fix": "assemble_report.py 의 fix_image_paths / fix_image_width. 없는 파일의 경로는 손대지 않는다.",
+  "record": "assembly_record.json 의 image_path_fixes 6건, image_width_fixes 8건"
+ },
+ "current_document": {
+  "md": "report/vortioxetine_synthesis_report.md (525줄, 29,340자, 13절)",
+  "docx": "report/vortioxetine_synthesis_report.docx",
+  "pdf": "report/vortioxetine_synthesis_report.pdf",
+  "pages_word": 20,
+  "pages_pdf": 20,
+  "words": 14001,
+  "limit": 20,
+  "figures": 9,
+  "figure_width_cm": 12,
+  "figure_order": "1~9, 중복 없음, 읽는 차례와 일치",
+  "figures_with_caption_same_page": "9 / 9",
+  "korean_contamination": "없음"
+ },
+ "remaining": [],
+ "solar_pro4_run_10": {
+  "prompt": "revisions/rewrite/rewrite_2.md (11·12·13절 통째 재작성)",
+  "tool_calls": "Edit 0회, Write 3회",
+  "sizes": {
+   "11": {
+    "before": 2215,
+    "after": 1880,
+    "target": "1,323~1,494"
+   },
+   "12": {
+    "before": 1172,
+    "after": 1114,
+    "target": "700~791"
+   },
+   "13": {
+    "before": 3236,
+    "after": 3154,
+    "target": "1,933~2,183"
+   }
+  },
+  "total_cut": 475,
+  "verdict": "줄긴 했으나 세 절 모두 목표 범위 밖이다. 11절이 335자, 12절이 58자, 13절이 82자 줄었다.",
+  "content_check": {
+   "doi": "2 -> 2",
+   "patent_ids": "18 -> 18",
+   "lost_values": [
+    "2",
+    "284",
+    "3",
+    "5"
+   ],
+   "note": "284 는 5절 등에 5번 남아 있다. 11절의 중복 출현만 빠졌으니 허용한 범위다. 나머지는 되풀이 횟수가 준 것이다.",
+   "korean_to_english": "없음",
+   "sections_12_13_survived": true
+  },
+  "file_split": "section_11.md 에 11절만 쓰고 12·13절을 따로 저장했다. 밑에 깔린 solar_pro4_part2_sections_11_13.md 덕분에 사라진 절은 없다 (시험 V2 가 지키는 장치)."
+ },
+ "stop_rule_met": "과학적으로 정확하고(수치 150개 근거 0 누락, 수율 위반 0건, 참고문헌 11건 확인됨) 가독성이 확보된(그림 9장 모두 설명과 같은 쪽) 상태로 20쪽이다. 추가 압축을 멈춘다.",
+ "solar_pro4_run_11": {
+  "prompt": "revisions/rewrite/fix_figure_numbers.md (4절 그림 번호 + 한국어)",
+  "tool_calls": "Edit 0회, Write 1회",
+  "changes": [
+   "그림 3 -> 그림 2 (fig06_reaction_class_distribution.png)",
+   "그림 2 -> 그림 3 (fig17_representative_route_comparison.png)",
+   "AI prediction 경로이며 -> AI 예측 경로이며",
+   "AI 역합성 prediction이며 -> AI 역합성 예측이며",
+   "AI prediction 경로 중 -> AI 예측 경로 중"
+  ],
+  "unintended_changes": "없음. logs/section_04_before_figure_fix.md 와 대조해 확인했다.",
+  "key": "번호가 아니라 파일 이름으로 찾으라고 적었다. 번호로 차례로 바꾸면 둘 다 3번이 된다."
+ }
+}

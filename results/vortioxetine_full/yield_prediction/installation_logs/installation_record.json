@@ -1,0 +1,37 @@
+{
+  "generated_at": "2026-12-15T12:38:36+00:00",
+  "what_was_installed": "없음. 패키지를 새로 설치하지 않았다.",
+  "why": "ReactionT5v2-yield 는 기존 yieldbert 환경의 torch/transformers 로 그대로 동작했다. 이 모델의 토크나이저는 tokenizer.json 기반이라 sentencepiece 가 필요 없다. 동작 중인 환경을 바꾸지 않는다는 §25.13 을 지켰다.",
+  "environment_name": "yieldbert",
+  "python": "3.11.18",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "relevant_packages": {
+    "torch": "2.5.1+cpu",
+    "transformers": "4.46.3",
+    "tokenizers": "0.20.3",
+    "huggingface-hub": null,
+    "rdkit": "2026.9.3",
+    "rxnfp": "0.1.0",
+    "numpy": "2.4.6",
+    "pandas": "3.1.2",
+    "openpyxl": "3.1.5"
+  },
+  "package_count": 41,
+  "downloads": [
+    {
+      "what": "sagawa/ReactionT5v2-yield 체크포인트",
+      "how": "huggingface_hub.snapshot_download",
+      "bytes_approx": 1603000000,
+      "destination": "AppData/Local/organic_synthesis_kgy/models/hf_cache"
+    },
+    {
+      "what": "ORD.zip (학습 데이터)",
+      "how": "curl (Google Drive)",
+      "bytes": 233136954,
+      "sha256": "05a999637c9e4a94673a6f8914e1b682cb7d90434fbc9678d296aa9285159c8b",
+      "destination": "AppData/Local/organic_synthesis_kgy/datasets/reactiont5_ord"
+    }
+  ],
+  "no_new_environment_created": true,
+  "existing_environments_unmodified": true
+}

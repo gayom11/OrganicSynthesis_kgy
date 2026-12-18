@@ -1,0 +1,343 @@
+{
+ "threshold": 0.62,
+ "pairs": [
+  {
+   "similarity": 1.0,
+   "drop_section": 7,
+   "drop_text": "문헌 실험 수율은 AI 예측 수율과 다른 종류의 값이며, 한 칸에 합치지 않는다.",
+   "keep_section": 6,
+   "keep_text": "문헌 실험 수율은 AI 예측 수율과 다른 종류의 값이며, 한 칸에 합치지 않는다."
+  },
+  {
+   "similarity": 1.0,
+   "drop_section": 11,
+   "drop_text": "문헌에 실험 결과가 있는 반응도 이 과제에서 재현하지 않았다.",
+   "keep_section": 2,
+   "keep_text": "문헌에 실험 결과가 있는 반응도 이 과제에서 재현하지 않았다."
+  },
+  {
+   "similarity": 1.0,
+   "drop_section": 11,
+   "drop_text": "값이 있다고 해서 실험이 가능하거나 수율이 높다고 해석하지 않는다.",
+   "keep_section": 2,
+   "keep_text": "값이 있다고 해서 실험이 가능하거나 수율이 높다고 해석하지 않는다."
+  },
+  {
+   "similarity": 1.0,
+   "drop_section": 11,
+   "drop_text": "전이 상태와 활성화 에너지를 계산하지 않았다.",
+   "keep_section": 8,
+   "keep_text": "전이 상태와 활성화 에너지를 계산하지 않았다."
+  },
+  {
+   "similarity": 0.954,
+   "drop_section": 7,
+   "drop_text": "대표 경로 X004는 Level A 일치를 찾지 못했다.",
+   "keep_section": 1,
+   "keep_text": "대표 경로 X004는 Level A 일치 사례를 찾지 못했다."
+  },
+  {
+   "similarity": 0.938,
+   "drop_section": 11,
+   "drop_text": "ReactionT5 모델 카드 재현 실패의 근본 원인은 끝내 밝히지 못했다.",
+   "keep_section": 6,
+   "keep_text": "ReactionT5 모델 카드의 재현 실패 원인은 끝내 밝히지 못했다."
+  },
+  {
+   "similarity": 0.933,
+   "drop_section": 11,
+   "drop_text": "L7: EPI Suite 값은 추정값이며 측정값이 아니다.",
+   "keep_section": 9,
+   "keep_text": "EPI Suite 값은 추정값이며 측정값이 아니다."
+  },
+  {
+   "similarity": 0.929,
+   "drop_section": 11,
+   "drop_text": "모델의 원시 출력은 보존했으나 수율로 쓰지 않는다.",
+   "keep_section": 2,
+   "keep_text": "모델의 원시 출력은 보존했지만 수율로 쓰지 않는다."
+  },
+  {
+   "similarity": 0.863,
+   "drop_section": 11,
+   "drop_text": "경로 순위는 Phase 2 MCDA 결과 그대로이며 이후 단계의 결과를 점수로 더하지 않았다.",
+   "keep_section": 4,
+   "keep_text": "이 순위는 Phase 2의 결과이며 이후 단계의 결과를 점수로 더하지 않았다."
+  },
+  {
+   "similarity": 0.845,
+   "drop_section": 11,
+   "drop_text": "경로 순위는 Phase 2 MCDA 결과 그대로이며 이후 단계의 결과를 점수로 더하지 않았다.",
+   "keep_section": 4,
+   "keep_text": "경로 순위는 Phase 2 MCDA 결과 그대로이며, 이후 단계의 양자화학·물성·접근성 값을 점수로 더하지 않았다."
+  },
+  {
+   "similarity": 0.836,
+   "drop_section": 11,
+   "drop_text": "AI 원시 출력은 보존했으나 수율로 쓰지 않는다.",
+   "keep_section": 2,
+   "keep_text": "모델의 원시 출력은 보존했지만 수율로 쓰지 않는다."
+  },
+  {
+   "similarity": 0.833,
+   "drop_section": 13,
+   "drop_text": "실제 확인한 출처 11건(특허 9건, 논문 2건)이다.",
+   "keep_section": 7,
+   "keep_text": "조사한 출처는 총 11건(특허 9건, 논문 2건)이다."
+  },
+  {
+   "similarity": 0.824,
+   "drop_section": 11,
+   "drop_text": "X019는 문헌 근거가 가장 강한 반응이지만 PM7 형식 반응 엔탈피로는 유일한 흡열 반응(+2.180 kcal/mol)이다.",
+   "keep_section": 8,
+   "keep_text": "X019는 문헌 근거가 가장 강한 반응이지만 형식 반응 엔탈피로는 유일한 흡열 반응이다."
+  },
+  {
+   "similarity": 0.819,
+   "drop_section": 11,
+   "drop_text": "녹는점은 추정 방법 간 차이가 커 분자 6종에서 60 °C 이상 벌어진다.",
+   "keep_section": 9,
+   "keep_text": "추정 녹는점은 방법 간 차이가 크다.** 6종에서 60 °C 이상 벌어진다."
+  },
+  {
+   "similarity": 0.815,
+   "drop_section": 10,
+   "drop_text": "구조를 새로 최적화하지 않았고, MOPAC 좌표를 그대로 사용했다.",
+   "keep_section": 3,
+   "keep_text": "구조를 새로 최적화하지 않았고 Phase 7의 MOPAC 좌표를 그대로 읽었다."
+  },
+  {
+   "similarity": 0.815,
+   "drop_section": 11,
+   "drop_text": "형식 반응 엔탈피가 실제 수율이나 실현 가능성의 지표가 아님을 보여 주는 사례다.",
+   "keep_section": 8,
+   "keep_text": "형식 반응 엔탈피가 합성 실현 가능성의 지표가 아님을 보여 준다."
+  },
+  {
+   "similarity": 0.808,
+   "drop_section": 11,
+   "drop_text": "L1: AiZynthFinder가 제안한 경로 359개 가운데 어느 것도 이 과제에서 실험으로 수행되지 않았다.",
+   "keep_section": 2,
+   "keep_text": "실험으로 확인된 합성 경로를 찾지 않았다.** AiZynthFinder가 제안한 경로 359개 가운데 어느 것도 이 과제에서 실험으로 수행되지 않았다."
+  },
+  {
+   "similarity": 0.781,
+   "drop_section": 2,
+   "drop_text": "SynthEx는 전략 3건이 AiZynthFinder 반응에 모두 대응했으나, API 503 오류로 전략 비교까지만 수행했다.",
+   "keep_section": 1,
+   "keep_text": "SynthEx는 전략 3건이 AiZynthFinder 반응에 모두 대응했으나, 제공자 쪽 503 오류가 반복되어 전략 비교까지만 수행했고 전체 경로 검증 단계로 넘어가지 못했다."
+  },
+  {
+   "similarity": 0.767,
+   "drop_section": 7,
+   "drop_text": "대표 경로 R004의 X004는 Level A·B 일치 사례가 없었다.",
+   "keep_section": 1,
+   "keep_text": "대표 경로 X004는 Level A 일치 사례를 찾지 못했다."
+  },
+  {
+   "similarity": 0.766,
+   "drop_section": 11,
+   "drop_text": "L5: SynthEx는 제공자 쪽 503 오류가 반복되어 전략 비교까지만 수행했고 전체 경로 검증 단계로 넘어가지 못했다.",
+   "keep_section": 1,
+   "keep_text": "SynthEx는 전략 3건이 AiZynthFinder 반응에 모두 대응했으나, 제공자 쪽 503 오류가 반복되어 전략 비교까지만 수행했고 전체 경로 검증 단계로 넘어가지 못했다."
+  },
+  {
+   "similarity": 0.758,
+   "drop_section": 10,
+   "drop_text": "Discovery Studio가 만든 표면의 이름은 프로그램이 붙인 것을 그대로 사용했으며(Soft Interpolated Charge Surface), 용매 접근 가능 표면(SAS)과 같다고 단정하지 않는다.",
+   "keep_section": 3,
+   "keep_text": "표면적은 프로그램이 붙인 이름(Soft Interpolated Charge Surface)을 그대로 사용했으며, 용매 접근 가능 표면(SAS)과 같다고 단정하지 않는다."
+  },
+  {
+   "similarity": 0.743,
+   "drop_section": 11,
+   "drop_text": "714행 전부 accepted_yield_percent가 null이며, 이는 미완의 작업이 아니라 기록된 연구 한계다.",
+   "keep_section": 6,
+   "keep_text": "714행 전부 accepted_yield_percent가 null이다."
+  },
+  {
+   "similarity": 0.733,
+   "drop_section": 5,
+   "drop_text": "Parrot은 고유 반응 357종 전수에 대해 반응 조건을 예측했다.",
+   "keep_section": 2,
+   "keep_text": "3. 반응 조건 예측: Parrot으로 고유 반응 357종 전수에 대해 조건 후보를 예측했다."
+  },
+  {
+   "similarity": 0.722,
+   "drop_section": 13,
+   "drop_text": "EPI Suite: https://www.epa.gov/tsca-screening-tools/epi-suitetm-estimation-program-interface",
+   "keep_section": 3,
+   "keep_text": "EPI Suite | 물성 추정 | 8 | https://www.epa.gov/tsca-screening-tools/epi-suitetm-estimation-program-interface | SMILES 배치 파일 | ○ | ○ | × | 분자 11종, BP·MP 포함 4개 모듈 성공"
+  },
+  {
+   "similarity": 0.714,
+   "drop_section": 11,
+   "drop_text": "X019만 문헌 실험 수율이 있으나, 그것은 4-클로로벤조산염 기준 분리 수율이며 유리 염기 기준이 아니고, 이 과제에서 재현하지 않았다.",
+   "keep_section": 7,
+   "keep_text": "문헌 실험 수율 50%는 4-클로로벤조산염 기준 분리 수율이며 유리 염기 기준이 아니다."
+  },
+  {
+   "similarity": 0.712,
+   "drop_section": 11,
+   "drop_text": "L4: 대표 경로 X004와 정확히 일치하는 실험 사례를 찾지 못했다.",
+   "keep_section": 1,
+   "keep_text": "대표 경로 X004는 Level A 일치 사례를 찾지 못했다."
+  },
+  {
+   "similarity": 0.712,
+   "drop_section": 13,
+   "drop_text": "Discovery Studio Visualizer: https://discover.3ds.com/discovery-studio-visualizer-download",
+   "keep_section": 3,
+   "keep_text": "Discovery Studio Visualizer | 3D 구조·입체 환경 | 9 | https://discover.3ds.com/discovery-studio-visualizer-download | SDF/MOL | ○ | ○ | × | 구조 검증 7/7 통과, 반응 부위 12곳 분석"
+  },
+  {
+   "similarity": 0.708,
+   "drop_section": 11,
+   "drop_text": "L2: Parrot은 온도를 예측하지 않으며, 조건 후보 5,355개 중 문헌으로 확인된 것은 0건이다.",
+   "keep_section": 2,
+   "keep_text": "검증된 반응 조건을 확보하지 않았다.** 조건 후보 5,355개 중 문헌으로 확인된 것은 0건이다."
+  },
+  {
+   "similarity": 0.704,
+   "drop_section": 11,
+   "drop_text": "모든 결과는 계산·예측·문헌 조사의 산물이다.",
+   "keep_section": 2,
+   "keep_text": "이 과제에서 수행한 실험은 없다.** 모든 결과는 계산·예측·문헌 조사의 산물이다."
+  },
+  {
+   "similarity": 0.697,
+   "drop_section": 11,
+   "drop_text": "714행 전부 accepted_yield_percent가 null이며, 이는 미완의 작업이 아니라 기록된 연구 한계다.",
+   "keep_section": 6,
+   "keep_text": "714행 전부에 대해 accepted_yield_percent는 null이다."
+  },
+  {
+   "similarity": 0.69,
+   "drop_section": 6,
+   "drop_text": "714행 전부 accepted_yield_percent가 null이다.",
+   "keep_section": 2,
+   "keep_text": "유효한 AI 수율 prediction값을 확보하지 못했다.** 714행 전부 accepted_yield_percent가 null이다."
+  },
+  {
+   "similarity": 0.685,
+   "drop_section": 8,
+   "drop_text": "MOPAC 23.2.6, PM7 방법, 기체상(용매 모델 없음)에서 분자 13종, 입체구조 24개를 계산했다.",
+   "keep_section": 3,
+   "keep_text": "MOPAC은 버전 23.2.6, 방법 PM7, 기체상(용매 모델 없음) 조건에서 실행했다."
+  },
+  {
+   "similarity": 0.661,
+   "drop_section": 13,
+   "drop_text": "원문 접근이 가능했던 출처는 2건이며, 원문 접근에 실패한 출처가 2건 있다(J. Med. Chem. 2011, RSC Adv. 2024).",
+   "keep_section": 7,
+   "keep_text": "원문 접근이 가능했던 문헌은 2건이며, 원문 접근에 실패한 출처가 2건 있다."
+  },
+  {
+   "similarity": 0.659,
+   "drop_section": 11,
+   "drop_text": "Level A 일치는 X019 한 건이고, 원문 접근에 실패한 출처가 2건 있다.",
+   "keep_section": 7,
+   "keep_text": "원문 접근이 가능했던 문헌은 2건이며, 원문 접근에 실패한 출처가 2건 있다."
+  },
+  {
+   "similarity": 0.657,
+   "drop_section": 11,
+   "drop_text": "L4: 대표 경로 X004와 정확히 일치하는 실험 사례를 찾지 못했다.",
+   "keep_section": 7,
+   "keep_text": "대표 경로 X004는 Level A 일치를 찾지 못했다."
+  },
+  {
+   "similarity": 0.651,
+   "drop_section": 11,
+   "drop_text": "X004는 Level A·B 일치 사례를 찾지 못했고, X009는 문헌 검증 대상이 아니었다.",
+   "keep_section": 1,
+   "keep_text": "대표 경로 X004는 Level A 일치 사례를 찾지 못했다."
+  },
+  {
+   "similarity": 0.651,
+   "drop_section": 11,
+   "drop_text": "녹는점은 추정 방법 간 차이가 커 분자 6종에서 60 °C 이상 벌어진다.",
+   "keep_section": 9,
+   "keep_text": "추정 녹는점은 방법 간 차이가 커 M03 기준 198 °C 범위로 벌어진다."
+  },
+  {
+   "similarity": 0.65,
+   "drop_section": 6,
+   "drop_text": "714행 전부에 대해 accepted_yield_percent는 null이다.",
+   "keep_section": 2,
+   "keep_text": "유효한 AI 수율 prediction값을 확보하지 못했다.** 714행 전부 accepted_yield_percent가 null이다."
+  },
+  {
+   "similarity": 0.648,
+   "drop_section": 7,
+   "drop_text": "식별자 11건의 실존을 모두 확인했고, 날조된 식별자는 0건이다.",
+   "keep_section": 1,
+   "keep_text": "문헌 조사에서는 출처 11건(특허 9건, 논문 2건)을 조사하여 식별자 11건의 실존을 모두 확인했고 날조된 식별자는 0건이었다."
+  },
+  {
+   "similarity": 0.643,
+   "drop_section": 11,
+   "drop_text": "L5: SynthEx는 제공자 쪽 503 오류가 반복되어 전략 비교까지만 수행했고 전체 경로 검증 단계로 넘어가지 못했다.",
+   "keep_section": 7,
+   "keep_text": "또한 제공 측에서 API 503 오류가 반복되어 **전략 비교까지만 수행했고 전체 경로 검증 단계로 넘어가지 못했다.** 따라서 \"두 모델의 전체 경로를 비교했다\"고 쓰지 않는다."
+  },
+  {
+   "similarity": 0.643,
+   "drop_section": 13,
+   "drop_text": "모델과 프로그램의 공식 저장소 주소도 함께 적는다.",
+   "keep_section": 12,
+   "keep_text": "GUI 프로그램의 이미지 재현 한계도 함께 적는다."
+  },
+  {
+   "similarity": 0.641,
+   "drop_section": 6,
+   "drop_text": "문헌 실험 수율은 AI 예측 수율과 다른 종류의 값이며, 한 칸에 합치지 않는다.",
+   "keep_section": 4,
+   "keep_text": "경로 수와 반응 수는 다른 값이므로 한 칸에 합치지 않는다."
+  },
+  {
+   "similarity": 0.641,
+   "drop_section": 7,
+   "drop_text": "문헌 실험 수율은 AI 예측 수율과 다른 종류의 값이며, 한 칸에 합치지 않는다.",
+   "keep_section": 4,
+   "keep_text": "경로 수와 반응 수는 다른 값이므로 한 칸에 합치지 않는다."
+  },
+  {
+   "similarity": 0.638,
+   "drop_section": 7,
+   "drop_text": "대안 경로 R017의 X019만이 Level A 일치를 보였다.",
+   "keep_section": 1,
+   "keep_text": "대표 경로 X004는 Level A 일치 사례를 찾지 못했다."
+  },
+  {
+   "similarity": 0.638,
+   "drop_section": 13,
+   "drop_text": "ReactionT5v2-yield: https://huggingface.co/sagawa/ReactionT5v2-yield",
+   "keep_section": 3,
+   "keep_text": "ReactionT5v2-yield | 수율 prediction | 4 | https://huggingface.co/sagawa/ReactionT5v2-yield | reaction SMILES | ○ | × | × | 호출 5,910회; 채택된 수율 0건"
+  },
+  {
+   "similarity": 0.637,
+   "drop_section": 13,
+   "drop_text": "SynthEx: https://github.com/schwallergroup/synthex/tree/submission",
+   "keep_section": 3,
+   "keep_text": "SynthEx | 역합성 전략 비교 | 6 | https://github.com/schwallergroup/synthex/tree/submission | target SMILES | ○ | ○ | × | 전략 3건; API 503 오류로 일부 실행"
+  },
+  {
+   "similarity": 0.633,
+   "drop_section": 6,
+   "drop_text": "ReactionT5v2-yield의 원시 출력은 보존했으나, 적용 범위 판정을 통과하지 못해 수율로 쓰지 않는다.",
+   "keep_section": 3,
+   "keep_text": "예를 들어 ReactionT5v2-yield는 설치되어 추론을 수행했고(제출 성공), 예측값도 출력했지만, 적용 범위 판정을 통과하지 못해 유효 결과로 채택되지는 않았다."
+  },
+  {
+   "similarity": 0.632,
+   "drop_section": 13,
+   "drop_text": "ASKCOS Context Recommender: https://gitlab.com/mlpds_mit/askcosv2/context_recommender",
+   "keep_section": 3,
+   "keep_text": "ASKCOS Context Recommender | 반응 조건 참고 | 1 | https://gitlab.com/mlpds_mit/askcosv2/context_recommender | reaction SMILES | ○ | ○ | × | v2 FP 모델로 조건 후보 확보, 대상 2단계 성공. 357종 전체로 확장하지 않음"
+  }
+ ],
+ "chars_if_dropped": 2472,
+ "note": "후보만 적는다. 본문은 고치지 않았다. 어느 쪽을 뺄지는 11절이면 11절, 아니면 뒤에 나오는 절로 정했다."
+}

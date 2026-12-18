@@ -1,0 +1,51 @@
+﻿route_id,cluster_id,strategy_name,strategy_name_source,forward_class_sequence,forward_leaving_groups,total_reaction_count,longest_linear_sequence,piperazine_ring_constructed,ring_systems_constructed_in_route,starting_material_count
+R001,C01,단일 단계: C-N 결합 형성,generic_algorithm,C-N 결합 형성,O,1,1,,,2
+R002,C01,단일 단계: C-N 결합 형성,generic_algorithm,C-N 결합 형성,"O,O",1,1,,,2
+R003,C02,단일 단계: 작용기 변환,generic_algorithm,작용기 변환,unknown,1,1,,,1
+R004,C01,단일 단계: C-N 결합 형성,generic_algorithm,C-N 결합 형성,Cl,1,1,,,2
+R005,C02,단일 단계: 작용기 변환,generic_algorithm,작용기 변환,unknown,1,1,,,1
+R006,C02,단일 단계: 작용기 변환,generic_algorithm,작용기 변환,unknown,1,1,,,1
+R007,C02,단일 단계: 작용기 변환,generic_algorithm,작용기 변환,unknown,1,1,,,1
+R008,C01,단일 단계: C-N 결합 형성,generic_algorithm,C-N 결합 형성,"O,O",1,1,,,2
+R009,C01,단일 단계: C-N 결합 형성,generic_algorithm,C-N 결합 형성,O,1,1,,,2
+R010,C02,단일 단계: 작용기 변환,generic_algorithm,작용기 변환,unknown,1,1,,,1
+R011,C01,단일 단계: C-N 결합 형성,generic_algorithm,C-N 결합 형성,Br,1,1,,,2
+R012,C01,단일 단계: C-N 결합 형성,generic_algorithm,C-N 결합 형성,"Cl,O",1,1,,,2
+R013,C02,단일 단계: 작용기 변환,generic_algorithm,작용기 변환,unknown,1,1,,,1
+R014,C08,단일 단계: C-O 결합 형성,generic_algorithm,C-O 결합 형성,"C,N",1,1,,,2
+R015,C08,단일 단계: C-O 결합 형성,generic_algorithm,C-O 결합 형성,"C,C",1,1,,,1
+R016,C01,단일 단계: C-N 결합 형성,generic_algorithm,C-N 결합 형성,N,1,1,,,2
+R017,C02,단일 단계: 작용기 변환,generic_algorithm,작용기 변환,unknown,1,1,,,1
+R018,C02,단일 단계: 작용기 변환,generic_algorithm,작용기 변환,unknown,1,1,,,1
+R019,C03,정방향 순서: C-N 결합 형성 → 작용기 변환,generic_algorithm,C-N 결합 형성 → 작용기 변환,"O,unknown",2,2,,,2
+R020,C03,정방향 순서: C-N 결합 형성 → 작용기 변환,generic_algorithm,C-N 결합 형성 → 작용기 변환,"Cl,unknown",2,2,,,2
+R021,C03,정방향 순서: C-N 결합 형성 → 작용기 변환,generic_algorithm,C-N 결합 형성 → 작용기 변환,"O,O,unknown",2,2,,,2
+R022,C13,정방향 순서: 작용기 변환 → 작용기 변환,generic_algorithm,작용기 변환 → 작용기 변환,"unknown,unknown",2,2,,,1
+R023,C14,정방향 순서: 작용기 변환 → C-O 결합 형성,generic_algorithm,작용기 변환 → C-O 결합 형성,"unknown,N,N",2,2,,,2
+R024,C03,정방향 순서: C-N 결합 형성 → 작용기 변환,generic_algorithm,C-N 결합 형성 → 작용기 변환,"O,unknown",2,2,,,2
+R025,C03,정방향 순서: C-N 결합 형성 → 작용기 변환,generic_algorithm,C-N 결합 형성 → 작용기 변환,"Cl,unknown",2,2,,,2
+R026,C03,정방향 순서: C-N 결합 형성 → 작용기 변환,generic_algorithm,C-N 결합 형성 → 작용기 변환,"O,O,unknown",2,2,,,2
+R027,C04,정방향 순서: C-O 결합 형성 → C-N 결합 형성 → 작용기 변환,generic_algorithm,C-O 결합 형성 → C-N 결합 형성 → 작용기 변환,"-,O,O,unknown",3,3,,,3
+R028,C04,정방향 순서: C-O 결합 형성 → C-N 결합 형성 → 작용기 변환,generic_algorithm,C-O 결합 형성 → C-N 결합 형성 → 작용기 변환,"-,O,O,unknown",3,3,,,3
+R029,C04,정방향 순서: C-O 결합 형성 → C-N 결합 형성 → 작용기 변환,generic_algorithm,C-O 결합 형성 → C-N 결합 형성 → 작용기 변환,"-,Cl,O,unknown",3,3,,,3
+R030,C04,정방향 순서: C-O 결합 형성 → C-N 결합 형성 → 작용기 변환,generic_algorithm,C-O 결합 형성 → C-N 결합 형성 → 작용기 변환,"Cl,Br,unknown",3,3,,,3
+R031,C06,정방향 순서: C-O 결합 형성 → 작용기 변환 → C-N 결합 형성 → 작용기 변환,generic_algorithm,C-O 결합 형성 → 작용기 변환 → C-N 결합 형성 → 작용기 변환,"-,unknown,O,unknown",4,4,,,3
+R032,C06,정방향 순서: C-O 결합 형성 → 작용기 변환 → C-N 결합 형성 → 작용기 변환,generic_algorithm,C-O 결합 형성 → 작용기 변환 → C-N 결합 형성 → 작용기 변환,"-,unknown,Cl,unknown",4,4,,,3
+R033,C06,정방향 순서: C-O 결합 형성 → 작용기 변환 → C-N 결합 형성 → 작용기 변환,generic_algorithm,C-O 결합 형성 → 작용기 변환 → C-N 결합 형성 → 작용기 변환,"-,unknown,O,unknown",4,4,,,3
+R034,C09,정방향 순서: C-O 결합 형성 → 작용기 변환 → 작용기 변환 → 작용기 변환,generic_algorithm,C-O 결합 형성 → 작용기 변환 → 작용기 변환 → 작용기 변환,"Cl,unknown,unknown,unknown",4,4,,,2
+R035,C09,정방향 순서: C-O 결합 형성 → 작용기 변환 → 작용기 변환 → 작용기 변환,generic_algorithm,C-O 결합 형성 → 작용기 변환 → 작용기 변환 → 작용기 변환,"Cl,unknown,unknown,unknown",4,4,,,2
+R036,C15,정방향 순서: C-O 결합 형성 → 작용기 변환 → C-N 결합 형성 → 작용기 변환 → 작용기 변환,generic_algorithm,C-O 결합 형성 → 작용기 변환 → C-N 결합 형성 → 작용기 변환 → 작용기 변환,"F,unknown,Cl,unknown,unknown",5,5,,,3
+R037,C07,정방향 순서: C-O 결합 형성 → C-N 결합 형성 → 작용기 변환 → 작용기 변환 → 작용기 변환,generic_algorithm,C-O 결합 형성 → C-N 결합 형성 → 작용기 변환 → 작용기 변환 → 작용기 변환,"O,O,unknown,unknown,unknown",5,5,,,3
+R038,C07,정방향 순서: C-O 결합 형성 → C-N 결합 형성 → 작용기 변환 → 작용기 변환 → 작용기 변환,generic_algorithm,C-O 결합 형성 → C-N 결합 형성 → 작용기 변환 → 작용기 변환 → 작용기 변환,"O,Cl,unknown,unknown,unknown",5,5,,,3
+R039,C07,정방향 순서: C-O 결합 형성 → C-N 결합 형성 → 작용기 변환 → 작용기 변환 → 작용기 변환,generic_algorithm,C-O 결합 형성 → C-N 결합 형성 → 작용기 변환 → 작용기 변환 → 작용기 변환,"O,O,unknown,unknown,unknown",5,5,,,3
+R040,C16,정방향 순서: C-O 결합 형성 → C-O 결합 형성 → C-N 결합 형성,generic_algorithm,C-O 결합 형성 → C-O 결합 형성 → C-N 결합 형성,"Br,Br,O",3,3,,,3
+R041,C10,정방향 순서: C-O 결합 형성 → 작용기 변환 → C-O 결합 형성 → C-N 결합 형성,generic_algorithm,C-O 결합 형성 → 작용기 변환 → C-O 결합 형성 → C-N 결합 형성,"O,-,O,O",4,4,,,3
+R042,C10,정방향 순서: C-O 결합 형성 → 작용기 변환 → C-O 결합 형성 → C-N 결합 형성,generic_algorithm,C-O 결합 형성 → 작용기 변환 → C-O 결합 형성 → C-N 결합 형성,"O,-,O,O",4,4,,,4
+R043,C11,정방향 순서: 작용기 변환 → C-O 결합 형성 → 작용기 변환 → C-O 결합 형성 → C-N 결합 형성,generic_algorithm,작용기 변환 → C-O 결합 형성 → 작용기 변환 → C-O 결합 형성 → C-N 결합 형성,"-,O,-,O,O",5,5,,,3
+R044,C11,정방향 순서: 작용기 변환 → C-O 결합 형성 → 작용기 변환 → C-O 결합 형성 → C-N 결합 형성,generic_algorithm,작용기 변환 → C-O 결합 형성 → 작용기 변환 → C-O 결합 형성 → C-N 결합 형성,"-,O,-,O,O",5,5,,,4
+R045,C05,정방향 순서: C-O 결합 형성 → C-N 결합 형성,generic_algorithm,C-O 결합 형성 → C-N 결합 형성,"O,O",2,2,,,3
+R046,C05,정방향 순서: C-O 결합 형성 → C-N 결합 형성,generic_algorithm,C-O 결합 형성 → C-N 결합 형성,"Cl,O",2,2,,,3
+R047,C05,정방향 순서: C-O 결합 형성 → C-N 결합 형성,generic_algorithm,C-O 결합 형성 → C-N 결합 형성,"Br,O",2,2,,,3
+R048,C05,정방향 순서: C-O 결합 형성 → C-N 결합 형성,generic_algorithm,C-O 결합 형성 → C-N 결합 형성,"O,O",2,2,,,3
+R049,C12,정방향 순서: 작용기 변환 → C-O 결합 형성 → C-N 결합 형성,generic_algorithm,작용기 변환 → C-O 결합 형성 → C-N 결합 형성,"-,O,O",3,3,,,3
+R050,C12,정방향 순서: 작용기 변환 → C-O 결합 형성 → C-N 결합 형성,generic_algorithm,작용기 변환 → C-O 결합 형성 → C-N 결합 형성,"-,O,O",3,3,,,3

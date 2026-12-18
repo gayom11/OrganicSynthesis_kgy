@@ -1,0 +1,34 @@
+{
+ "conformer_id": "M13_c1",
+ "molecule_id": "M13",
+ "status": "success",
+ "reason": "SCF 와 geometry 가 모두 수렴하고 정상 종료했다 (기준 'GEOMETRY OPTIMISED USING EIGENVECTOR FOLLOWING (EF)', gradient norm 0.01414)",
+ "scf_converged": true,
+ "geometry_converged": true,
+ "convergence_criterion": "GEOMETRY OPTIMISED USING EIGENVECTOR FOLLOWING (EF)",
+ "gradient_norm": 0.01414,
+ "tight_convergence": true,
+ "exit_code": 0,
+ "timed_out": false,
+ "wall_seconds": 0.06,
+ "settings_key": "aadbe8bde1e870f8b67da6a37f44358f",
+ "settings": {
+  "method": "PM7",
+  "keywords": "PM7 PRECISE XYZ EF AUX",
+  "charge": 0,
+  "multiplicity": 1,
+  "optimize": true,
+  "environment": "gas phase",
+  "initial_xyz_sha256": "d4a8d3e9442ea2dbd4f1cc44eb847f307cdfbcae815d313e0eb749cbb9905fc5",
+  "mopac_version": "MOPAC version 23.2.6"
+ },
+ "input_file": "M13_c1.mop",
+ "output_files": [
+  "M13_c1.out",
+  "M13_c1.arc",
+  "M13_c1.aux"
+ ],
+ "output_sha256": "61e4d09a92556ca26a3b1a5cc1162ce1bee1989f30bd5d3f01a4bb689d489f8a",
+ "reused": false,
+ "ran_at": "2026-12-15T15:20:33Z"
+}

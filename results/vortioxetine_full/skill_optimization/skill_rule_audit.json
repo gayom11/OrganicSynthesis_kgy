@@ -1,0 +1,1808 @@
+{
+ "skill_path": "results/vortioxetine_full/skill_optimization/SKILL_before_phase11.md",
+ "sha256": "6d1e42c73be8eeceb1e44b0eeb04d82402fab101951c24013e1a3117db896fcd",
+ "lines": 1034,
+ "characters": 30245,
+ "utf8_bytes": 55143,
+ "sections": 31,
+ "section_titles": [
+  "1. 무엇을 하는가",
+  "2. 입력 규칙",
+  "3. 미리 준비할 것",
+  "4. 폴더 구조",
+  "5. 실행 절차",
+  "6. 모델별 해석 규칙",
+  "7. 산출율 적용 판정 — 가장 조심할 부분",
+  "8. 경로 검증",
+  "9. 이름 규칙",
+  "10. 그림과 표",
+  "11. 보고서 구성",
+  "12. 한국어 문체 규칙",
+  "13. 보고서 검증",
+  "14. 실패 처리",
+  "15. 금지 사항",
+  "16. 재현",
+  "17. 경로 분석 (여러 경로를 비교해 대표를 고를 때)",
+  "18. 반응 조건 예측 (경로의 각 단계에 어떤 조건을 쓸지 볼 때)",
+  "19. 금지 사항 (Phase 3)",
+  "20. 수율 예측 (경로나 단계의 산출율을 다룰 때)",
+  "21. 금지 사항 (Phase 4)",
+  "22. 문헌 및 특허 검증 (예측을 공개 문헌과 대조할 때)",
+  "23. 금지 사항 (Phase 5)",
+  "24. 다른 모델과 교차 비교 (두 번째 역합성 모델을 쓸 때)",
+  "25. 금지 사항 (Phase 6)",
+  "26. 양자화학 계산 (전자구조나 최적화 구조가 필요할 때)",
+  "27. 금지 사항 (Phase 7)",
+  "28. 물성 추정 (끓는점·녹는점 등이 필요할 때)",
+  "29. 3D 구조 시각화 (입체 환경을 볼 때)",
+  "30. 통합 (보고서를 쓰기 직전에)",
+  "31. 금지 사항 (Phase 8~10)"
+ ],
+ "numbered_items": 134,
+ "prohibitions": 105,
+ "prohibition_sections": [
+  "15. 금지 사항",
+  "19. 금지 사항 (Phase 3)",
+  "21. 금지 사항 (Phase 4)",
+  "23. 금지 사항 (Phase 5)",
+  "25. 금지 사항 (Phase 6)",
+  "27. 금지 사항 (Phase 7)",
+  "31. 금지 사항 (Phase 8~10)"
+ ],
+ "rules": [
+  {
+   "number": 1,
+   "line": 12,
+   "section": "1. 무엇을 하는가",
+   "text": "구조와 화학 정보를 검증한다 (RDKit 계산 ↔ PubChem 대조)",
+   "is_prohibition": false,
+   "topics": [],
+   "enforced_by": [
+    "model_instruction"
+   ]
+  },
+  {
+   "number": 2,
+   "line": 13,
+   "section": "1. 무엇을 하는가",
+   "text": "역합성 경로를 예측한다 (AiZynthFinder, SynthEx)",
+   "is_prohibition": false,
+   "topics": [
+    "경로_처리"
+   ],
+   "enforced_by": [
+    "model_instruction"
+   ]
+  },
+  {
+   "number": 3,
+   "line": 14,
+   "section": "1. 무엇을 하는가",
+   "text": "경로가 화학적으로 성립하는지 계산으로 확인한다 (원자 수지, 결합 변화, 연결)",
+   "is_prohibition": false,
+   "topics": [
+    "경로_처리"
+   ],
+   "enforced_by": [
+    "model_instruction"
+   ]
+  },
+  {
+   "number": 4,
+   "line": 15,
+   "section": "1. 무엇을 하는가",
+   "text": "단계마다 반응 조건을 예측한다 (ASKCOS, Parrot)",
+   "is_prohibition": false,
+   "topics": [],
+   "enforced_by": [
+    "model_instruction"
+   ]
+  },
+  {
+   "number": 5,
+   "line": 16,
+   "section": "1. 무엇을 하는가",
+   "text": "단계마다 산출율을 예측하고 **적용 가능한지 판정한다** (Yield-BERT, DRFP)",
+   "is_prohibition": false,
+   "topics": [
+    "수율_적용_판정"
+   ],
+   "enforced_by": [
+    "model_instruction"
+   ]
+  },
+  {
+   "number": 6,
+   "line": 17,
+   "section": "1. 무엇을 하는가",
+   "text": "구조와 경로를 그린다",
+   "is_prohibition": false,
+   "topics": [
+    "경로_처리"
+   ],
+   "enforced_by": [
+    "model_instruction"
+   ]
+  },
+  {
+   "number": 7,
+   "line": 18,
+   "section": "1. 무엇을 하는가",
+   "text": "결과를 모아 한국어 보고서를 쓴다 (Solar Pro4)",
+   "is_prohibition": false,
+   "topics": [
+    "보고서_작성_주체"
+   ],
+   "enforced_by": [
+    "model_instruction"
+   ]
+  },
+  {
+   "number": 8,
+   "line": 19,
+   "section": "1. 무엇을 하는가",
+   "text": "DOCX / PDF 로 내보낸다",
+   "is_prohibition": false,
+   "topics": [],
+   "enforced_by": [
+    "model_instruction"
+   ]
+  },
+  {
+   "number": 1,
+   "line": 207,
+   "section": "11. 보고서 구성",
+   "text": "대상 물질 — 구조, 식별 정보, 검증 결과",
+   "is_prohibition": false,
+   "topics": [],
+   "enforced_by": [
+    "model_instruction"
+   ]
+  },
+  {
+   "number": 2,
+   "line": 208,
+   "section": "11. 보고서 구성",
+   "text": "합성 경로 — 그림, 단계별 설명, 경로 선택 기준",
+   "is_prohibition": false,
+   "topics": [
+    "경로_처리"
+   ],
+   "enforced_by": [
+    "model_instruction"
+   ]
+  },
+  {
+   "number": 3,
+   "line": 209,
+   "section": "11. 보고서 구성",
+   "text": "반응 조건 — 모델별 비교, 켈빈·섭씨 병기",
+   "is_prohibition": false,
+   "topics": [
+    "단위_표기"
+   ],
+   "enforced_by": [
+    "model_instruction"
+   ]
+  },
+  {
+   "number": 4,
+   "line": 210,
+   "section": "11. 보고서 구성",
+   "text": "산출율 — **적용 판정과 그 근거**. 적용 불가면 수율을 적지 않는다",
+   "is_prohibition": false,
+   "topics": [
+    "수율_적용_판정",
+    "출처_추적"
+   ],
+   "enforced_by": [
+    "checker"
+   ]
+  },
+  {
+   "number": 5,
+   "line": 211,
+   "section": "11. 보고서 구성",
+   "text": "화학적 검토 — 검증한 것과 확인하지 못한 것",
+   "is_prohibition": false,
+   "topics": [],
+   "enforced_by": [
+    "model_instruction"
+   ]
+  },
+  {
+   "number": 6,
+   "line": 212,
+   "section": "11. 보고서 구성",
+   "text": "모델과 한계 — 실행 상태, 적용 상태, 판·체크포인트",
+   "is_prohibition": false,
+   "topics": [],
+   "enforced_by": [
+    "model_instruction"
+   ]
+  },
+  {
+   "number": 7,
+   "line": 213,
+   "section": "11. 보고서 구성",
+   "text": "참고 — 모델 저장소, PubChem CID",
+   "is_prohibition": false,
+   "topics": [],
+   "enforced_by": [
+    "model_instruction"
+   ]
+  },
+  {
+   "number": 1,
+   "line": 228,
+   "section": "13. 보고서 검증",
+   "text": "**존재** — 보고서의 수치가 `results/` 의 값과 맞는가",
+   "is_prohibition": false,
+   "topics": [],
+   "enforced_by": [
+    "model_instruction"
+   ]
+  },
+  {
+   "number": 2,
+   "line": 229,
+   "section": "13. 보고서 검증",
+   "text": "**연결** — 그 수치가 문장이 말하는 항목의 자리에 실제로 있는가",
+   "is_prohibition": false,
+   "topics": [],
+   "enforced_by": [
+    "model_instruction"
+   ]
+  },
+  {
+   "number": 3,
+   "line": 231,
+   "section": "13. 보고서 검증",
+   "text": "**금지** — 수율 보고 불가인데 경로 단계의 수율을 제시했는가",
+   "is_prohibition": false,
+   "topics": [
+    "수율_적용_판정",
+    "경로_처리"
+   ],
+   "enforced_by": [
+    "checker"
+   ]
+  },
+  {
+   "number": 1,
+   "line": 246,
+   "section": "15. 금지 사항",
+   "text": "다른 물질의 결과를 이 물질의 결과로 옮기지 않는다",
+   "is_prohibition": true,
+   "topics": [
+    "물질_하드코딩"
+   ],
+   "enforced_by": [
+    "model_instruction"
+   ]
+  },
+  {
+   "number": 2,
+   "line": 247,
+   "section": "15. 금지 사항",
+   "text": "돌리지 않은 모델을 돌린 것처럼 쓰지 않는다",
+   "is_prohibition": true,
+   "topics": [
+    "미실행_결과_생성"
+   ],
+   "enforced_by": [
+    "model_instruction"
+   ]
+  },
+  {
+   "number": 3,
+   "line": 248,
+   "section": "15. 금지 사항",
+   "text": "체크포인트가 없을 때 숫자를 만들지 않는다",
+   "is_prohibition": true,
+   "topics": [
+    "미실행_결과_생성"
+   ],
+   "enforced_by": [
+    "model_instruction"
+   ]
+  },
+  {
+   "number": 4,
+   "line": 249,
+   "section": "15. 금지 사항",
+   "text": "LLM 이 지어낸 경로를 모델 출력으로 제시하지 않는다",
+   "is_prohibition": true,
+   "topics": [
+    "미실행_결과_생성",
+    "경로_처리"
+   ],
+   "enforced_by": [
+    "model_instruction"
+   ]
+  },
+  {
+   "number": 5,
+   "line": 250,
+   "section": "15. 금지 사항",
+   "text": "문헌 수율을 AI 예측 수율로 제시하지 않는다",
+   "is_prohibition": true,
+   "topics": [
+    "예측값과_실험값_구분",
+    "수율_적용_판정"
+   ],
+   "enforced_by": [
+    "checker"
+   ]
+  },
+  {
+   "number": 6,
+   "line": 251,
+   "section": "15. 금지 사항",
+   "text": "**모델 점수·정책 확률을 수율로 해석하지 않는다**",
+   "is_prohibition": true,
+   "topics": [
+    "수율_적용_판정",
+    "모델_점수_오독"
+   ],
+   "enforced_by": [
+    "checker"
+   ]
+  },
+  {
+   "number": 7,
+   "line": 252,
+   "section": "15. 금지 사항",
+   "text": "적용 범위 밖 수율 예측을 유효한 것으로 채택하지 않는다",
+   "is_prohibition": true,
+   "topics": [
+    "수율_적용_판정",
+    "원시출력과_채택값"
+   ],
+   "enforced_by": [
+    "checker"
+   ]
+  },
+  {
+   "number": 8,
+   "line": 253,
+   "section": "15. 금지 사항",
+   "text": "단계 수율이 검증되지 않았는데 전체 수율을 계산하지 않는다",
+   "is_prohibition": true,
+   "topics": [
+    "수율_적용_판정"
+   ],
+   "enforced_by": [
+    "checker"
+   ]
+  },
+  {
+   "number": 9,
+   "line": 254,
+   "section": "15. 금지 사항",
+   "text": "원하는 결론을 위해 원시 결과를 고치지 않는다",
+   "is_prohibition": true,
+   "topics": [
+    "결과_조작_금지"
+   ],
+   "enforced_by": [
+    "model_instruction"
+   ]
+  },
+  {
+   "number": 10,
+   "line": 255,
+   "section": "15. 금지 사항",
+   "text": "특정 약물에 하드코딩하지 않는다",
+   "is_prohibition": true,
+   "topics": [
+    "물질_하드코딩"
+   ],
+   "enforced_by": [
+    "model_instruction"
+   ]
+  },
+  {
+   "number": 11,
+   "line": 256,
+   "section": "15. 금지 사항",
+   "text": "**API 키·자격 증명·개인정보를 저장소에 넣지 않는다**",
+   "is_prohibition": true,
+   "topics": [
+    "비밀값"
+   ],
+   "enforced_by": [
+    "model_instruction"
+   ]
+  },
+  {
+   "number": 12,
+   "line": 257,
+   "section": "15. 금지 사항",
+   "text": "Solar Pro4 가 아닌 모델이 최종 보고서를 쓰지 않는다",
+   "is_prohibition": true,
+   "topics": [
+    "보고서_작성_주체"
+   ],
+   "enforced_by": [
+    "model_instruction"
+   ]
+  },
+  {
+   "number": 13,
+   "line": 258,
+   "section": "15. 금지 사항",
+   "text": "설치하지 않은 프로그램의 결과를 만들지 않는다",
+   "is_prohibition": true,
+   "topics": [
+    "미실행_결과_생성",
+    "실행_성공_구분"
+   ],
+   "enforced_by": [
+    "model_instruction"
+   ]
+  },
+  {
+   "number": 14,
+   "line": 259,
+   "section": "15. 금지 사항",
+   "text": "문헌과 DOI 를 지어내지 않는다",
+   "is_prohibition": true,
+   "topics": [
+    "미실행_결과_생성",
+    "출처_추적"
+   ],
+   "enforced_by": [
+    "checker"
+   ]
+  },
+  {
+   "number": 15,
+   "line": 260,
+   "section": "15. 금지 사항",
+   "text": "실패를 감추려고 로그를 지우지 않는다",
+   "is_prohibition": true,
+   "topics": [
+    "결과_조작_금지"
+   ],
+   "enforced_by": [
+    "model_instruction"
+   ]
+  },
+  {
+   "number": 16,
+   "line": 261,
+   "section": "15. 금지 사항",
+   "text": "**경로 수를 반응 수로 바꿔 쓰지 않는다.** 전체 경로 수, 내보낸 경로 수, 고유 경로 수, 고유 반응 수, 전체 단계 수는 모두 다른 값이다",
+   "is_prohibition": true,
+   "topics": [
+    "경로_처리"
+   ],
+   "enforced_by": [
+    "checker"
+   ]
+  },
+  {
+   "number": 17,
+   "line": 263,
+   "section": "15. 금지 사항",
+   "text": "서로 다른 입체이성질체·염·위치이성질체를 같은 구조로 합치지 않는다",
+   "is_prohibition": true,
+   "topics": [
+    "염_입체_구분"
+   ],
+   "enforced_by": [
+    "model_instruction"
+   ]
+  },
+  {
+   "number": 18,
+   "line": 264,
+   "section": "15. 금지 사항",
+   "text": "문자열 유사성만으로 경로 중복을 지우지 않는다",
+   "is_prohibition": true,
+   "topics": [
+    "경로_처리",
+    "결과_조작_금지"
+   ],
+   "enforced_by": [
+    "model_instruction"
+   ]
+  },
+  {
+   "number": 19,
+   "line": 265,
+   "section": "15. 금지 사항",
+   "text": "**평가 점수를 수율이나 합성 성공 확률로 제시하지 않는다**",
+   "is_prohibition": true,
+   "topics": [
+    "수율_적용_판정",
+    "모델_점수_오독"
+   ],
+   "enforced_by": [
+    "checker"
+   ]
+  },
+  {
+   "number": 20,
+   "line": 266,
+   "section": "15. 금지 사항",
+   "text": "**Top-1 선정 빈도를 합성 성공 확률로 제시하지 않는다**",
+   "is_prohibition": true,
+   "topics": [
+    "모델_점수_오독"
+   ],
+   "enforced_by": [
+    "model_instruction"
+   ]
+  },
+  {
+   "number": 21,
+   "line": 267,
+   "section": "15. 금지 사항",
+   "text": "가중치를 조작해 특정 경로가 1위가 되게 하지 않는다",
+   "is_prohibition": true,
+   "topics": [
+    "경로_처리",
+    "순위_판정_변경"
+   ],
+   "enforced_by": [
+    "model_instruction"
+   ]
+  },
+  {
+   "number": 22,
+   "line": 268,
+   "section": "15. 금지 사항",
+   "text": "반응명 후보를 확정된 반응으로 단정하지 않는다",
+   "is_prohibition": true,
+   "topics": [
+    "단정_금지"
+   ],
+   "enforced_by": [
+    "model_instruction"
+   ]
+  },
+  {
+   "number": 23,
+   "line": 269,
+   "section": "15. 금지 사항",
+   "text": "실험·문헌 근거 없이 타당성을 `supported` 로 표시하지 않는다",
+   "is_prohibition": true,
+   "topics": [
+    "출처_추적",
+    "단정_금지"
+   ],
+   "enforced_by": [
+    "checker"
+   ]
+  },
+  {
+   "number": 24,
+   "line": 270,
+   "section": "15. 금지 사항",
+   "text": "재고 등재를 실제 구매 가능성으로 단정하지 않는다",
+   "is_prohibition": true,
+   "topics": [
+    "단정_금지"
+   ],
+   "enforced_by": [
+    "model_instruction"
+   ]
+  },
+  {
+   "number": 25,
+   "line": 415,
+   "section": "19. 금지 사항 (Phase 3)",
+   "text": "모델이 출력하지 않은 조건 항목을 만들어 채우지 않는다.",
+   "is_prohibition": true,
+   "topics": [
+    "원시출력과_채택값"
+   ],
+   "enforced_by": [
+    "model_instruction"
+   ]
+  },
+  {
+   "number": 26,
+   "line": 416,
+   "section": "19. 금지 사항 (Phase 3)",
+   "text": "조건 점수를 확률이나 수율로 바꾸지 않는다.",
+   "is_prohibition": true,
+   "topics": [
+    "수율_적용_판정",
+    "원본_보존",
+    "모델_점수_오독"
+   ],
+   "enforced_by": [
+    "checker"
+   ]
+  },
+  {
+   "number": 27,
+   "line": 417,
+   "section": "19. 금지 사항 (Phase 3)",
+   "text": "조건이 예측되었다는 사실만으로 합성이 가능하다고 쓰지 않는다.",
+   "is_prohibition": true,
+   "topics": [
+    "단정_금지"
+   ],
+   "enforced_by": [
+    "model_instruction"
+   ]
+  },
+  {
+   "number": 28,
+   "line": 418,
+   "section": "19. 금지 사항 (Phase 3)",
+   "text": "조건 커버리지를 경로의 실험적 타당성으로 쓰지 않는다.",
+   "is_prohibition": true,
+   "topics": [
+    "경로_처리"
+   ],
+   "enforced_by": [
+    "checker"
+   ]
+  },
+  {
+   "number": 29,
+   "line": 419,
+   "section": "19. 금지 사항 (Phase 3)",
+   "text": "실측 조건 정답이 없는 반응에 정확도·F1·RMSE 를 계산하지 않는다.",
+   "is_prohibition": true,
+   "topics": [
+    "예측값과_실험값_구분"
+   ],
+   "enforced_by": [
+    "checker"
+   ]
+  },
+  {
+   "number": 30,
+   "line": 420,
+   "section": "19. 금지 사항 (Phase 3)",
+   "text": "문헌으로 확인하지 않은 조건에 supported, experimentally_validated, confirmed 를 쓰지 않는다.",
+   "is_prohibition": true,
+   "topics": [
+    "단정_금지"
+   ],
+   "enforced_by": [
+    "checker"
+   ]
+  },
+  {
+   "number": 31,
+   "line": 422,
+   "section": "19. 금지 사항 (Phase 3)",
+   "text": "실패한 반응을 통계에서 빼지 않는다. 분모를 항상 밝힌다.",
+   "is_prohibition": true,
+   "topics": [
+    "결과_조작_금지"
+   ],
+   "enforced_by": [
+    "model_instruction"
+   ]
+  },
+  {
+   "number": 32,
+   "line": 423,
+   "section": "19. 금지 사항 (Phase 3)",
+   "text": "단위 테스트 통과만으로 실제 모델 추론에 성공했다고 쓰지 않는다.",
+   "is_prohibition": true,
+   "topics": [
+    "단위_표기"
+   ],
+   "enforced_by": [
+    "checker"
+   ]
+  },
+  {
+   "number": 33,
+   "line": 558,
+   "section": "21. 금지 사항 (Phase 4)",
+   "text": "적용 범위 밖 모델 출력을 유효한 수율로 채택하지 않는다.",
+   "is_prohibition": true,
+   "topics": [
+    "수율_적용_판정",
+    "원시출력과_채택값"
+   ],
+   "enforced_by": [
+    "checker"
+   ]
+  },
+  {
+   "number": 34,
+   "line": 559,
+   "section": "21. 금지 사항 (Phase 4)",
+   "text": "수율값을 얻기 위해 적용 가능성 기준을 사후에 조작하지 않는다.",
+   "is_prohibition": true,
+   "topics": [
+    "미실행_결과_생성",
+    "수율_적용_판정"
+   ],
+   "enforced_by": [
+    "checker"
+   ]
+  },
+  {
+   "number": 35,
+   "line": 560,
+   "section": "21. 금지 사항 (Phase 4)",
+   "text": "학습 데이터와 평가 데이터의 중복을 숨기지 않는다. 발견하면 표시하고 판정 근거에서 뺀다.",
+   "is_prohibition": true,
+   "topics": [
+    "출처_추적",
+    "결과_조작_금지"
+   ],
+   "enforced_by": [
+    "model_instruction"
+   ]
+  },
+  {
+   "number": 36,
+   "line": 562,
+   "section": "21. 금지 사항 (Phase 4)",
+   "text": "정규화 상수를 모르는 채로 모델 출력을 수율 퍼센트로 변환하지 않는다.",
+   "is_prohibition": true,
+   "topics": [
+    "수율_적용_판정"
+   ],
+   "enforced_by": [
+    "checker"
+   ]
+  },
+  {
+   "number": 37,
+   "line": 563,
+   "section": "21. 금지 사항 (Phase 4)",
+   "text": "모델 카드나 논문의 성능 수치를 직접 측정한 값처럼 인용하지 않는다. 미세조정 모델의 값과 범용 체크포인트의 값을 구분한다.",
+   "is_prohibition": true,
+   "topics": [
+    "출처_추적"
+   ],
+   "enforced_by": [
+    "model_instruction"
+   ]
+  },
+  {
+   "number": 38,
+   "line": 565,
+   "section": "21. 금지 사항 (Phase 4)",
+   "text": "유효한 단계 수율 없이 전체 경로 수율을 계산하거나 추정하지 않는다.",
+   "is_prohibition": true,
+   "topics": [
+    "수율_적용_판정",
+    "경로_처리"
+   ],
+   "enforced_by": [
+    "checker"
+   ]
+  },
+  {
+   "number": 39,
+   "line": 566,
+   "section": "21. 금지 사항 (Phase 4)",
+   "text": "예측 수율을 실험으로 확인된 결과로 표현하지 않는다.",
+   "is_prohibition": true,
+   "topics": [
+    "예측값과_실험값_구분",
+    "수율_적용_판정"
+   ],
+   "enforced_by": [
+    "checker"
+   ]
+  },
+  {
+   "number": 40,
+   "line": 567,
+   "section": "21. 금지 사항 (Phase 4)",
+   "text": "실패하거나 수행하지 않은 모델을 성공으로 표시하지 않는다.",
+   "is_prohibition": true,
+   "topics": [
+    "실행_성공_구분"
+   ],
+   "enforced_by": [
+    "model_instruction"
+   ]
+  },
+  {
+   "number": 41,
+   "line": 568,
+   "section": "21. 금지 사항 (Phase 4)",
+   "text": "모델 출력값과 채택된 수율값을 같은 칸에 담지 않는다.",
+   "is_prohibition": true,
+   "topics": [
+    "수율_적용_판정",
+    "원시출력과_채택값"
+   ],
+   "enforced_by": [
+    "checker"
+   ]
+  },
+  {
+   "number": 42,
+   "line": 569,
+   "section": "21. 금지 사항 (Phase 4)",
+   "text": "공식 예제가 재현되지 않으면 숨기지 않고 기록한다.",
+   "is_prohibition": true,
+   "topics": [
+    "결과_조작_금지"
+   ],
+   "enforced_by": [
+    "model_instruction"
+   ]
+  },
+  {
+   "number": 1,
+   "line": 634,
+   "section": "문헌 검색을 쓸 수 없는 환경",
+   "text": "해당 항목을 `verification_status: \"미검증\"`, `structural_match_level: \"U\"` 로 둔다.",
+   "is_prohibition": false,
+   "topics": [],
+   "enforced_by": [
+    "model_instruction"
+   ]
+  },
+  {
+   "number": 2,
+   "line": 635,
+   "section": "문헌 검색을 쓸 수 없는 환경",
+   "text": "왜 검증하지 못했는지 기록한다 (네트워크 없음 / 403 / 유료 장벽 등).",
+   "is_prohibition": false,
+   "topics": [],
+   "enforced_by": [
+    "model_instruction"
+   ]
+  },
+  {
+   "number": 3,
+   "line": 636,
+   "section": "문헌 검색을 쓸 수 없는 환경",
+   "text": "보고서에는 \"문헌 검증을 수행하지 못했다\" 를 명시하고 나머지 분석을 계속한다.",
+   "is_prohibition": false,
+   "topics": [],
+   "enforced_by": [
+    "checker"
+   ]
+  },
+  {
+   "number": 4,
+   "line": 637,
+   "section": "문헌 검색을 쓸 수 없는 환경",
+   "text": "미검증 상태를 검증된 것처럼 쓰지 않는다.",
+   "is_prohibition": false,
+   "topics": [],
+   "enforced_by": [
+    "model_instruction"
+   ]
+  },
+  {
+   "number": 43,
+   "line": 643,
+   "section": "23. 금지 사항 (Phase 5)",
+   "text": "존재하지 않는 DOI, 논문, 특허 번호를 만들지 않는다.",
+   "is_prohibition": true,
+   "topics": [
+    "미실행_결과_생성",
+    "출처_추적"
+   ],
+   "enforced_by": [
+    "model_instruction"
+   ]
+  },
+  {
+   "number": 44,
+   "line": 644,
+   "section": "23. 금지 사항 (Phase 5)",
+   "text": "확인하지 않은 원문을 읽었다고 하지 않는다.",
+   "is_prohibition": true,
+   "topics": [
+    "원문_확인"
+   ],
+   "enforced_by": [
+    "model_instruction"
+   ]
+  },
+  {
+   "number": 45,
+   "line": 645,
+   "section": "23. 금지 사항 (Phase 5)",
+   "text": "실험 수율을 추정해 채우지 않는다. 원문에 적힌 값만 적는다.",
+   "is_prohibition": true,
+   "topics": [
+    "수율_적용_판정",
+    "원문_확인"
+   ],
+   "enforced_by": [
+    "checker"
+   ]
+  },
+  {
+   "number": 46,
+   "line": 646,
+   "section": "23. 금지 사항 (Phase 5)",
+   "text": "구조가 다른 반응의 수율을 대상 반응에 연결하지 않는다. Level A 에서만 연결한다.",
+   "is_prohibition": true,
+   "topics": [
+    "수율_적용_판정"
+   ],
+   "enforced_by": [
+    "checker"
+   ]
+  },
+  {
+   "number": 47,
+   "line": 647,
+   "section": "23. 금지 사항 (Phase 5)",
+   "text": "문헌 실험값을 AI 예측값으로, AI 출력을 문헌값으로 표시하지 않는다.",
+   "is_prohibition": true,
+   "topics": [
+    "예측값과_실험값_구분"
+   ],
+   "enforced_by": [
+    "checker"
+   ]
+  },
+  {
+   "number": 48,
+   "line": 648,
+   "section": "23. 금지 사항 (Phase 5)",
+   "text": "특허 청구 내용이나 명세서의 일반 서술을 실험 결과로 표현하지 않는다.",
+   "is_prohibition": true,
+   "topics": [
+    "출처_추적"
+   ],
+   "enforced_by": [
+    "checker"
+   ]
+  },
+  {
+   "number": 49,
+   "line": 649,
+   "section": "23. 금지 사항 (Phase 5)",
+   "text": "순도·전환율·선택성을 수율로 적지 않는다. 미보고를 0% 로 적지 않는다.",
+   "is_prohibition": true,
+   "topics": [
+    "수율_적용_판정"
+   ],
+   "enforced_by": [
+    "checker"
+   ]
+  },
+  {
+   "number": 50,
+   "line": 650,
+   "section": "23. 금지 사항 (Phase 5)",
+   "text": "같은 특허 패밀리를 독립 근거로 중복해 세지 않는다.",
+   "is_prohibition": true,
+   "topics": [
+    "출처_추적"
+   ],
+   "enforced_by": [
+    "model_instruction"
+   ]
+  },
+  {
+   "number": 51,
+   "line": 651,
+   "section": "23. 금지 사항 (Phase 5)",
+   "text": "문헌 근거가 있다는 이유로 경로의 실험적 성공을 보장한다고 쓰지 않는다.",
+   "is_prohibition": true,
+   "topics": [
+    "경로_처리",
+    "출처_추적"
+   ],
+   "enforced_by": [
+    "checker"
+   ]
+  },
+  {
+   "number": 52,
+   "line": 652,
+   "section": "23. 금지 사항 (Phase 5)",
+   "text": "소수 사례로 성능 지표를 계산하거나 일반화 성능을 주장하지 않는다.",
+   "is_prohibition": true,
+   "topics": [
+    "단정_금지"
+   ],
+   "enforced_by": [
+    "model_instruction"
+   ]
+  },
+  {
+   "number": 53,
+   "line": 653,
+   "section": "23. 금지 사항 (Phase 5)",
+   "text": "문헌 조사 결과로 기존 경로 순위나 적용 가능성 기준을 바꾸지 않는다.",
+   "is_prohibition": true,
+   "topics": [
+    "경로_처리",
+    "원본_보존",
+    "순위_판정_변경"
+   ],
+   "enforced_by": [
+    "checker"
+   ]
+  },
+  {
+   "number": 54,
+   "line": 654,
+   "section": "23. 금지 사항 (Phase 5)",
+   "text": "근거 부족과 원문 접근 실패를 숨기지 않는다. 접근 제한을 우회하지 않는다.",
+   "is_prohibition": true,
+   "topics": [
+    "출처_추적",
+    "결과_조작_금지",
+    "원문_확인"
+   ],
+   "enforced_by": [
+    "model_instruction"
+   ]
+  },
+  {
+   "number": 55,
+   "line": 655,
+   "section": "23. 금지 사항 (Phase 5)",
+   "text": "특정 물질의 검색 결과를 이 파일에 하드코딩하지 않는다.",
+   "is_prohibition": true,
+   "topics": [
+    "물질_하드코딩"
+   ],
+   "enforced_by": [
+    "model_instruction"
+   ]
+  },
+  {
+   "number": 56,
+   "line": 656,
+   "section": "23. 금지 사항 (Phase 5)",
+   "text": "본 작업이 실험적으로 확인하지 않은 값을 \"확인했다\" 로 쓰지 않는다.",
+   "is_prohibition": true,
+   "topics": [],
+   "enforced_by": [
+    "checker"
+   ]
+  },
+  {
+   "number": 1,
+   "line": 692,
+   "section": "실행 전 확인",
+   "text": "외부 자산 경로(`SYNTHEX_AIZYNTHFINDER_CONFIG`). `completion.enabled: true` 면",
+   "is_prohibition": false,
+   "topics": [
+    "경로_처리",
+    "공식코드_라이선스"
+   ],
+   "enforced_by": [
+    "model_instruction"
+   ]
+  },
+  {
+   "number": 2,
+   "line": 694,
+   "section": "실행 전 확인",
+   "text": "API 키 존재. 값이 아니라 존재만 확인하고 기록한다.",
+   "is_prohibition": false,
+   "topics": [
+    "비밀값"
+   ],
+   "enforced_by": [
+    "model_instruction"
+   ]
+  },
+  {
+   "number": 3,
+   "line": 695,
+   "section": "실행 전 확인",
+   "text": "모델 접근 권한.",
+   "is_prohibition": false,
+   "topics": [],
+   "enforced_by": [
+    "model_instruction"
+   ]
+  },
+  {
+   "number": 57,
+   "line": 728,
+   "section": "25. 금지 사항 (Phase 6)",
+   "text": "실행하지 않았거나 일부 단계만 끝난 교차 비교 모델을 성공으로 기록하지 않는다.",
+   "is_prohibition": true,
+   "topics": [
+    "실행_성공_구분"
+   ],
+   "enforced_by": [
+    "model_instruction"
+   ]
+  },
+  {
+   "number": 58,
+   "line": 729,
+   "section": "25. 금지 사항 (Phase 6)",
+   "text": "대체 실행(주 모델 결과 사용)을 교차 비교 모델의 추론 성공으로 쓰지 않는다.",
+   "is_prohibition": true,
+   "topics": [
+    "실행_성공_구분"
+   ],
+   "enforced_by": [
+    "model_instruction"
+   ]
+  },
+  {
+   "number": 59,
+   "line": 730,
+   "section": "25. 금지 사항 (Phase 6)",
+   "text": "모델 출력이 없을 때 가상의 경로·점수·수율을 만들지 않는다.",
+   "is_prohibition": true,
+   "topics": [
+    "미실행_결과_생성",
+    "수율_적용_판정",
+    "경로_처리",
+    "모델_점수_오독"
+   ],
+   "enforced_by": [
+    "checker"
+   ]
+  },
+  {
+   "number": 60,
+   "line": 731,
+   "section": "25. 금지 사항 (Phase 6)",
+   "text": "서로 다른 모델의 점수나 확률을 직접 비교해 우열을 말하지 않는다.",
+   "is_prohibition": true,
+   "topics": [
+    "모델_점수_오독",
+    "물리량_혼동_금지"
+   ],
+   "enforced_by": [
+    "model_instruction"
+   ]
+  },
+  {
+   "number": 61,
+   "line": 732,
+   "section": "25. 금지 사항 (Phase 6)",
+   "text": "경로 개수의 많고 적음을 모델 성능의 근거로 쓰지 않는다.",
+   "is_prohibition": true,
+   "topics": [
+    "경로_처리",
+    "출처_추적"
+   ],
+   "enforced_by": [
+    "model_instruction"
+   ]
+  },
+  {
+   "number": 62,
+   "line": 733,
+   "section": "25. 금지 사항 (Phase 6)",
+   "text": "기존 결과에 없는 경로를 세계 최초나 신규 합성법으로 서술하지 않는다.",
+   "is_prohibition": true,
+   "topics": [
+    "경로_처리"
+   ],
+   "enforced_by": [
+    "model_instruction"
+   ]
+  },
+  {
+   "number": 63,
+   "line": 734,
+   "section": "25. 금지 사항 (Phase 6)",
+   "text": "언어모델의 자연어 서술을 실험적 검증이나 수율 근거로 쓰지 않는다.",
+   "is_prohibition": true,
+   "topics": [
+    "수율_적용_판정",
+    "출처_추적"
+   ],
+   "enforced_by": [
+    "checker"
+   ]
+  },
+  {
+   "number": 64,
+   "line": 735,
+   "section": "25. 금지 사항 (Phase 6)",
+   "text": "공식 모델 코드를 수정하지 않는다. 불가피하면 이유와 변경 내용을 기록하되 외부 어댑터를 먼저 쓴다.",
+   "is_prohibition": true,
+   "topics": [
+    "공식코드_라이선스"
+   ],
+   "enforced_by": [
+    "model_instruction"
+   ]
+  },
+  {
+   "number": 65,
+   "line": 737,
+   "section": "25. 금지 사항 (Phase 6)",
+   "text": "API 키 값을 소스, 로그, 보고서, 명령 기록, 저장소에 남기지 않는다. 존재만 기록한다.",
+   "is_prohibition": true,
+   "topics": [
+    "비밀값"
+   ],
+   "enforced_by": [
+    "model_instruction"
+   ]
+  },
+  {
+   "number": 66,
+   "line": 738,
+   "section": "25. 금지 사항 (Phase 6)",
+   "text": "일시적 서비스 오류를 할당량 초과나 인증 실패로 분류하지 않는다.",
+   "is_prohibition": true,
+   "topics": [
+    "오류_분류"
+   ],
+   "enforced_by": [
+    "model_instruction"
+   ]
+  },
+  {
+   "number": 67,
+   "line": 739,
+   "section": "25. 금지 사항 (Phase 6)",
+   "text": "실행 코드에 특정 물질의 구조나 사용자별 절대 경로를 하드코딩하지 않는다.",
+   "is_prohibition": true,
+   "topics": [
+    "물질_하드코딩",
+    "경로_처리"
+   ],
+   "enforced_by": [
+    "model_instruction"
+   ]
+  },
+  {
+   "number": 68,
+   "line": 740,
+   "section": "25. 금지 사항 (Phase 6)",
+   "text": "교차 비교 때문에 주 모델 결과를 다시 계산하거나 순위를 바꾸지 않는다.",
+   "is_prohibition": true,
+   "topics": [
+    "원본_보존",
+    "순위_판정_변경"
+   ],
+   "enforced_by": [
+    "model_instruction"
+   ]
+  },
+  {
+   "number": 69,
+   "line": 741,
+   "section": "25. 금지 사항 (Phase 6)",
+   "text": "보유하지 않은 공식 라이선스 자산을 보유한 것처럼 쓰지 않는다. 대체 자산을 썼다면 그 사실과 한계를 적는다.",
+   "is_prohibition": true,
+   "topics": [
+    "공식코드_라이선스"
+   ],
+   "enforced_by": [
+    "model_instruction"
+   ]
+  },
+  {
+   "number": 70,
+   "line": 831,
+   "section": "27. 금지 사항 (Phase 7)",
+   "text": "실행하지 않은 양자화학 계산 결과를 보고서에 적지 않는다.",
+   "is_prohibition": true,
+   "topics": [
+    "미실행_결과_생성"
+   ],
+   "enforced_by": [
+    "model_instruction"
+   ]
+  },
+  {
+   "number": 71,
+   "line": 832,
+   "section": "27. 금지 사항 (Phase 7)",
+   "text": "RDKit 등 다른 도구의 값을 MOPAC 계산 결과로 제시하지 않는다.",
+   "is_prohibition": true,
+   "topics": [],
+   "enforced_by": [
+    "model_instruction"
+   ]
+  },
+  {
+   "number": 72,
+   "line": 833,
+   "section": "27. 금지 사항 (Phase 7)",
+   "text": "수렴하지 않은 계산 값을 정상 결과로 쓰지 않는다. 종료 코드 0 은 성공의 근거가 아니다.",
+   "is_prohibition": true,
+   "topics": [
+    "출처_추적",
+    "실행_성공_구분"
+   ],
+   "enforced_by": [
+    "model_instruction"
+   ]
+  },
+  {
+   "number": 73,
+   "line": 834,
+   "section": "27. 금지 사항 (Phase 7)",
+   "text": "HOMO-LUMO gap 을 활성화 에너지로 제시하지 않는다. gap 이 작다고 반응이 빠르거나 수율이 높다고 쓰지 않는다.",
+   "is_prohibition": true,
+   "topics": [
+    "수율_적용_판정",
+    "모델_점수_오독"
+   ],
+   "enforced_by": [
+    "checker"
+   ]
+  },
+  {
+   "number": 74,
+   "line": 836,
+   "section": "27. 금지 사항 (Phase 7)",
+   "text": "양자화학 값을 실험 수율이나 반응 성공 확률로 변환하지 않는다.",
+   "is_prohibition": true,
+   "topics": [
+    "수율_적용_판정",
+    "모델_점수_오독"
+   ],
+   "enforced_by": [
+    "checker"
+   ]
+  },
+  {
+   "number": 75,
+   "line": 837,
+   "section": "27. 금지 사항 (Phase 7)",
+   "text": "생성열이 낮다고 **무조건** 더 안정한 화합물이라고 쓰지 않는다.",
+   "is_prohibition": true,
+   "topics": [
+    "물리량_혼동_금지"
+   ],
+   "enforced_by": [
+    "model_instruction"
+   ]
+  },
+  {
+   "number": 76,
+   "line": 838,
+   "section": "27. 금지 사항 (Phase 7)",
+   "text": "원자 균형이 확인되지 않은 반응식으로 반응 엔탈피를 계산하지 않는다. AI 역합성 반응식은 시약과 부산물을 생략하는 경우가 많다. ΔH 를 Gibbs 자유 에너지와 혼동하지 않는다.",
+   "is_prohibition": true,
+   "topics": [
+    "물리량_혼동_금지"
+   ],
+   "enforced_by": [
+    "model_instruction"
+   ]
+  },
+  {
+   "number": 77,
+   "line": 841,
+   "section": "27. 금지 사항 (Phase 7)",
+   "text": "방법이나 계산 환경이 다른 결과를 무조건 직접 비교하지 않는다. 기체상 결과와 용매 모델 결과를 섞지 않는다.",
+   "is_prohibition": true,
+   "topics": [
+    "물리량_혼동_금지"
+   ],
+   "enforced_by": [
+    "model_instruction"
+   ]
+  },
+  {
+   "number": 78,
+   "line": 843,
+   "section": "27. 금지 사항 (Phase 7)",
+   "text": "단일 분자 계산으로 촉매 반응 메커니즘을 증명했다고 쓰지 않는다.",
+   "is_prohibition": true,
+   "topics": [
+    "물리량_혼동_금지"
+   ],
+   "enforced_by": [
+    "model_instruction"
+   ]
+  },
+  {
+   "number": 79,
+   "line": 844,
+   "section": "27. 금지 사항 (Phase 7)",
+   "text": "최적화 구조를 전역 최저 에너지 구조라고 단정하지 않는다. 진동수 계산 없이 local minimum 이 검증됐다고 쓰지 않는다.",
+   "is_prohibition": true,
+   "topics": [
+    "단정_금지"
+   ],
+   "enforced_by": [
+    "model_instruction"
+   ]
+  },
+  {
+   "number": 80,
+   "line": 846,
+   "section": "27. 금지 사항 (Phase 7)",
+   "text": "실제 궤도 계수 없이 HOMO/LUMO 공간 분포 그림을 만들지 않는다. 원자 전하 색칠 그림이나 임의의 구름을 isosurface 로 제시하지 않는다. 궤도 위상 색을 양·음 전하로 설명하지 않는다.",
+   "is_prohibition": true,
+   "topics": [
+    "미실행_결과_생성",
+    "모델_점수_오독",
+    "물리량_혼동_금지"
+   ],
+   "enforced_by": [
+    "model_instruction"
+   ]
+  },
+  {
+   "number": 81,
+   "line": 849,
+   "section": "27. 금지 사항 (Phase 7)",
+   "text": "부분 전하를 형식 전하와 혼동하지 않는다. 전하 정의를 함께 적는다.",
+   "is_prohibition": true,
+   "topics": [
+    "물리량_혼동_금지"
+   ],
+   "enforced_by": [
+    "model_instruction"
+   ]
+  },
+  {
+   "number": 82,
+   "line": 850,
+   "section": "27. 금지 사항 (Phase 7)",
+   "text": "atom map 번호를 RDKit 인덱스나 MOPAC 번호로 그대로 쓰지 않는다. 대응표를 거친다.",
+   "is_prohibition": true,
+   "topics": [
+    "물리량_혼동_금지"
+   ],
+   "enforced_by": [
+    "model_instruction"
+   ]
+  },
+  {
+   "number": 1,
+   "line": 912,
+   "section": "사용자 조작이 필요할 때",
+   "text": "할 수 있는 분석(구조 검증, 거리, 표면적, 접근성)을 모두 끝낸다.",
+   "is_prohibition": false,
+   "topics": [
+    "물리량_혼동_금지"
+   ],
+   "enforced_by": [
+    "model_instruction"
+   ]
+  },
+  {
+   "number": 2,
+   "line": 913,
+   "section": "사용자 조작이 필요할 때",
+   "text": "남은 항목을 `handoff_manifest.json` 과 인계 문서에 적는다.",
+   "is_prohibition": false,
+   "topics": [],
+   "enforced_by": [
+    "model_instruction"
+   ]
+  },
+  {
+   "number": 3,
+   "line": 914,
+   "section": "사용자 조작이 필요할 때",
+   "text": "사용자가 할 일을 단계별로 적는다.",
+   "is_prohibition": false,
+   "topics": [],
+   "enforced_by": [
+    "model_instruction"
+   ]
+  },
+  {
+   "number": 4,
+   "line": 915,
+   "section": "사용자 조작이 필요할 때",
+   "text": "**되지 않은 일을 되었다고 쓰지 않고** 다음 단계로 넘어간다.",
+   "is_prohibition": false,
+   "topics": [],
+   "enforced_by": [
+    "model_instruction"
+   ]
+  },
+  {
+   "number": 83,
+   "line": 1001,
+   "section": "31. 금지 사항 (Phase 8~10)",
+   "text": "설치나 파일 준비만 하고 분석을 마쳤다고 쓰지 않는다.",
+   "is_prohibition": true,
+   "topics": [
+    "실행_성공_구분"
+   ],
+   "enforced_by": [
+    "model_instruction"
+   ]
+  },
+  {
+   "number": 84,
+   "line": 1002,
+   "section": "31. 금지 사항 (Phase 8~10)",
+   "text": "없는 명령줄 옵션이나 API 를 만들어 쓰지 않는다. 실제로 제공되는 자동화 방법만 쓴다.",
+   "is_prohibition": true,
+   "topics": [
+    "자동화_가능범위"
+   ],
+   "enforced_by": [
+    "model_instruction"
+   ]
+  },
+  {
+   "number": 85,
+   "line": 1004,
+   "section": "31. 금지 사항 (Phase 8~10)",
+   "text": "GUI 로만 되는 일을 했다고 쓰지 않는다. 사용자 조작 항목으로 남긴다.",
+   "is_prohibition": true,
+   "topics": [
+    "자동화_가능범위"
+   ],
+   "enforced_by": [
+    "model_instruction"
+   ]
+  },
+  {
+   "number": 86,
+   "line": 1005,
+   "section": "31. 금지 사항 (Phase 8~10)",
+   "text": "프로그램이 출력하지 않은 값을 만들어 적지 않는다.",
+   "is_prohibition": true,
+   "topics": [
+    "미실행_결과_생성",
+    "원시출력과_채택값"
+   ],
+   "enforced_by": [
+    "model_instruction"
+   ]
+  },
+  {
+   "number": 87,
+   "line": 1006,
+   "section": "31. 금지 사항 (Phase 8~10)",
+   "text": "추정 물성을 실험 측정값으로 쓰지 않는다. 예측값과 내장 실험값을 다른 필드에 둔다.",
+   "is_prohibition": true,
+   "topics": [
+    "예측값과_실험값_구분"
+   ],
+   "enforced_by": [
+    "checker"
+   ]
+  },
+  {
+   "number": 88,
+   "line": 1008,
+   "section": "31. 금지 사항 (Phase 8~10)",
+   "text": "추정 끓는점으로 실제 증류·정제 방법이나 공정 조건을 정했다고 쓰지 않는다. 열분해하는 물질의 추정 끓는점은 증류 온도가 아니다.",
+   "is_prohibition": true,
+   "topics": [
+    "물리량_혼동_금지"
+   ],
+   "enforced_by": [
+    "checker"
+   ]
+  },
+  {
+   "number": 89,
+   "line": 1010,
+   "section": "31. 금지 사항 (Phase 8~10)",
+   "text": "유리 염기와 염을 같은 물질로 쓰지 않는다. 염의 실험값과 유리 염기의 추정값 차이를 모델 오차라고 쓰지 않는다.",
+   "is_prohibition": true,
+   "topics": [
+    "예측값과_실험값_구분",
+    "염_입체_구분"
+   ],
+   "enforced_by": [
+    "checker"
+   ]
+  },
+  {
+   "number": 90,
+   "line": 1012,
+   "section": "31. 금지 사항 (Phase 8~10)",
+   "text": "log Kow 와 log D 를 섞어 쓰지 않는다.",
+   "is_prohibition": true,
+   "topics": [
+    "물리량_혼동_금지"
+   ],
+   "enforced_by": [
+    "model_instruction"
+   ]
+  },
+  {
+   "number": 91,
+   "line": 1013,
+   "section": "31. 금지 사항 (Phase 8~10)",
+   "text": "공식 문서에서 확인하지 못한 적용 범위 기준을 만들어 쓰지 않는다. 확인하지 못했으면 `not_available` 로 적는다.",
+   "is_prohibition": true,
+   "topics": [
+    "수율_적용_판정",
+    "결측값_처리"
+   ],
+   "enforced_by": [
+    "code"
+   ]
+  },
+  {
+   "number": 92,
+   "line": 1015,
+   "section": "31. 금지 사항 (Phase 8~10)",
+   "text": "RDKit 등 다른 도구의 값을 EPI Suite 나 Discovery Studio 의 값으로 쓰지 않는다. 대체 도구를 썼으면 `actual_tool` 에 실제 이름을 적는다.",
+   "is_prohibition": true,
+   "topics": [
+    "실제_도구_표시"
+   ],
+   "enforced_by": [
+    "checker",
+    "code"
+   ]
+  },
+  {
+   "number": 93,
+   "line": 1017,
+   "section": "31. 금지 사항 (Phase 8~10)",
+   "text": "잘못 변환된 결합 구조를 그대로 쓰지 않는다. 원본과 대조해 검증한다.",
+   "is_prohibition": true,
+   "topics": [
+    "원본_보존"
+   ],
+   "enforced_by": [
+    "checker",
+    "code"
+   ]
+  },
+  {
+   "number": 94,
+   "line": 1018,
+   "section": "31. 금지 사항 (Phase 8~10)",
+   "text": "분자 표면과 용매 접근 가능 표면을 같은 것으로 쓰지 않는다. 만든 표면의 정확한 이름을 적는다.",
+   "is_prohibition": true,
+   "topics": [
+    "물리량_혼동_금지"
+   ],
+   "enforced_by": [
+    "model_instruction"
+   ]
+  },
+  {
+   "number": 95,
+   "line": 1020,
+   "section": "31. 금지 사항 (Phase 8~10)",
+   "text": "실제 전하 자료를 연결하지 않은 색칠 표면을 정전기 퍼텐셜 표면이라 쓰지 않는다.",
+   "is_prohibition": true,
+   "topics": [
+    "물리량_혼동_금지"
+   ],
+   "enforced_by": [
+    "model_instruction"
+   ]
+  },
+  {
+   "number": 96,
+   "line": 1021,
+   "section": "31. 금지 사항 (Phase 8~10)",
+   "text": "표면 그림만으로 정량적인 접근성 수치를 주장하지 않는다.",
+   "is_prohibition": true,
+   "topics": [
+    "단정_금지",
+    "물리량_혼동_금지"
+   ],
+   "enforced_by": [
+    "model_instruction"
+   ]
+  },
+  {
+   "number": 97,
+   "line": 1022,
+   "section": "31. 금지 사항 (Phase 8~10)",
+   "text": "입체 접근성에서 반응 성공, 수율, 활성화 에너지를 끌어내지 않는다. 접근성이 높다고 수율이 높은 것이 아니다.",
+   "is_prohibition": true,
+   "topics": [
+    "수율_적용_판정",
+    "염_입체_구분"
+   ],
+   "enforced_by": [
+    "checker"
+   ]
+  },
+  {
+   "number": 98,
+   "line": 1024,
+   "section": "31. 금지 사항 (Phase 8~10)",
+   "text": "경로 수와 반응 수를 섞어 쓰지 않는다.",
+   "is_prohibition": true,
+   "topics": [
+    "경로_처리",
+    "물리량_혼동_금지"
+   ],
+   "enforced_by": [
+    "checker"
+   ]
+  },
+  {
+   "number": 99,
+   "line": 1025,
+   "section": "31. 금지 사항 (Phase 8~10)",
+   "text": "모델의 원시 출력을 채택된 예측값으로 쓰지 않는다.",
+   "is_prohibition": true,
+   "topics": [
+    "원시출력과_채택값"
+   ],
+   "enforced_by": [
+    "model_instruction"
+   ]
+  },
+  {
+   "number": 100,
+   "line": 1026,
+   "section": "31. 금지 사항 (Phase 8~10)",
+   "text": "실행 성공, 유효 결과 확보, 실험 검증을 하나로 합쳐 쓰지 않는다.",
+   "is_prohibition": true,
+   "topics": [
+    "실행_성공_구분"
+   ],
+   "enforced_by": [
+    "checker"
+   ]
+  },
+  {
+   "number": 101,
+   "line": 1027,
+   "section": "31. 금지 사항 (Phase 8~10)",
+   "text": "통합 단계에서 앞 단계의 순위, 적용 범위 판정, 문헌 등급을 바꾸지 않는다. 새 계산 결과를 기존 평가에 점수로 더해 순위를 다시 매기지 않는다.",
+   "is_prohibition": true,
+   "topics": [
+    "수율_적용_판정",
+    "원본_보존",
+    "순위_판정_변경",
+    "모델_점수_오독"
+   ],
+   "enforced_by": [
+    "checker"
+   ]
+  },
+  {
+   "number": 102,
+   "line": 1029,
+   "section": "31. 금지 사항 (Phase 8~10)",
+   "text": "빠진 값을 0 으로 채우거나 다른 항목의 값으로 채우지 않는다.",
+   "is_prohibition": true,
+   "topics": [
+    "결측값_처리"
+   ],
+   "enforced_by": [
+    "code"
+   ]
+  },
+  {
+   "number": 103,
+   "line": 1030,
+   "section": "31. 금지 사항 (Phase 8~10)",
+   "text": "결과 파일을 보고서 숫자에 맞추어 고치지 않는다. 고칠 것은 문서다.",
+   "is_prohibition": true,
+   "topics": [
+    "결과_조작_금지"
+   ],
+   "enforced_by": [
+    "model_instruction"
+   ]
+  },
+  {
+   "number": 104,
+   "line": 1031,
+   "section": "31. 금지 사항 (Phase 8~10)",
+   "text": "보고서 본문을 통합 단계에서 미리 쓰지 않는다. 다른 모델이 쓴 본문을 그대로 넘기지 않는다.",
+   "is_prohibition": true,
+   "topics": [],
+   "enforced_by": [
+    "model_instruction"
+   ]
+  },
+  {
+   "number": 105,
+   "line": 1033,
+   "section": "31. 금지 사항 (Phase 8~10)",
+   "text": "이 과제에서 실험으로 검증했다고 쓰지 않는다. 문헌에 실험 결과가 있는 반응도 직접 재현한 것이 아니다.",
+   "is_prohibition": true,
+   "topics": [
+    "예측값과_실험값_구분"
+   ],
+   "enforced_by": [
+    "checker"
+   ]
+  }
+ ]
+}

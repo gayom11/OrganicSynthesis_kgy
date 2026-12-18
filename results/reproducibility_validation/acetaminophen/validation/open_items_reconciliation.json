@@ -1,0 +1,114 @@
+{
+ "generated_at": "2026-12-17T15:27:39Z",
+ "phase": "Phase 15 - 미해결 항목과 판정 조건 대조",
+ "why_the_counts_differ": "두 기록은 세는 대상이 다르다. issues_and_fixes.json 의 '미해결' 5건은 **작업 항목**으로, Phase 14 를 하면서 손대지 못했거나 보완에 그친 일을 센다. phase14_summary.json 의 verdict_conditions 4건은 **판정에 붙은 조건**으로, 왜 그냥 GO 가 아닌지를 센다. 그래서 수가 다르고, 한쪽에만 있는 항목도 있다.",
+ "overlap": [
+  {
+   "open_item": "P14-O5",
+   "condition": 1,
+   "relation": "둘 다 그림 설명·문구가 앞 물질 기준이라는 같은 뿌리를 가리킨다. 다만 조건 1 은 '그림 파일이 없다' 는 결과이고, P14-O5 는 '설명 글이 앞 물질 것이다' 는 원인 쪽이다."
+  },
+  {
+   "open_item": "P14-O1, P14-O2",
+   "condition": 4,
+   "relation": "수율 쪽으로 이어진다. 조건 4 는 돌린 결과가 적용 범위 밖이라는 판정이고, O1·O2 는 더 돌려 볼 자료·체크포인트가 이 기계에 없다는 사실이다."
+  },
+  {
+   "open_item": "P14-O3",
+   "condition": null,
+   "relation": "ASKCOS 실패는 판정 조건에 들어가지 않았다. 핵심 단계가 결과 파일을 남겼는지를 기준으로 삼았고, 이 단계는 실패를 실패로 기록했기 때문이다. 숨긴 것이 아니라 세는 칸이 다르다."
+  }
+ ],
+ "code_defects_remaining": 0,
+ "code_defects_fixed_in_phase14": 20,
+ "tally_by_kind": {
+  "데이터·모델 적용 범위의 한계": 2,
+  "외부 환경 제약": 2,
+  "해결된 오류": 1,
+  "연구 범위에서 제외된 작업": 2,
+  "기존 문서에 기록이 없는 것": 1,
+  "측정된 부정적 결과": 1
+ },
+ "open_items": [
+  {
+   "id": "P14-O1",
+   "recorded_status": "미해결",
+   "kind": "applicability",
+   "kind_label": "데이터·모델 적용 범위의 한계",
+   "is_code_defect": false,
+   "why": "평가 입력과 매니페스트가 이 기계에 없다. 코드가 틀린 것이 아니라 자료가 없는 것이다. Phase 14 §24 가 모델 추가 설치를 범위 밖으로 두었다.",
+   "detail": "수율 모델의 통제군·보유 평가 입력(eval_input_controls.json, eval_input_bh400.json, eval_input_bh_test1_heldout.json, eval_input_bh_test1to4_heldout.json)과 manifests/baseline_manifest.json, smoke_test_results.json 은 프로젝트 어디에도 만드는 코드가 없다. Phase 4 때 손으로 만들어졌다."
+  },
+  {
+   "id": "P14-O2",
+   "recorded_status": "미해결",
+   "kind": "applicability",
+   "kind_label": "데이터·모델 적용 범위의 한계",
+   "is_code_defect": false,
+   "why": "USPTO 미세조정 체크포인트가 이 기계에 없다. 같은 이유로 모델을 새로 받지 않았다.",
+   "detail": "USPTO 미세조정 체크포인트(uspto_gram_smooth_random_test_epochs_2_pretrained, uspto_milligram_...)가 이 기계에 없고, ReactionT5 저장소도 repos/ 에 복제돼 있지 않다 (모델은 HuggingFace 허브로 직접 받아 쓴다)."
+  },
+  {
+   "id": "P14-O3",
+   "recorded_status": "미해결",
+   "kind": "external",
+   "kind_label": "외부 환경 제약",
+   "is_code_defect": false,
+   "why": "ASKCOS 서버가 연결을 거부했다(WinError 10061). 저장소 코드가 아니라 외부 서비스 쪽이다. 실패를 성공으로 적지 않고 askcos_status.json 에 그대로 남겼다.",
+   "detail": "ASKCOS 호출이 WinError 10061 (연결 거부) 로 실패했다. askcos_raw.json 을 만들지 않았다."
+  },
+  {
+   "id": "P14-O4",
+   "recorded_status": "보완함",
+   "kind": "fixed",
+   "kind_label": "해결된 오류",
+   "is_code_defect": false,
+   "why": "해시 방법을 남기지 않아 다시 계산할 수 없던 문제. 파일별 해시와 계산 방법을 적은 preserved_files.json 으로 보완했다. 상태가 '보완함' 인 이유다.",
+   "detail": "Phase 14 시작 때 적은 baseline_integrity.json 은 폴더마다 트리 해시 한 개만 담았고 계산 방법을 남기지 않아 똑같이 다시 계산할 수 없었다. 파일 수와 바이트 합계는 네 폴더 모두 정확히 일치하는데 해시만 달라 '바뀐 것처럼' 보였다."
+  },
+  {
+   "id": "P14-O5",
+   "recorded_status": "고지하고 남김",
+   "kind": "out_of_scope",
+   "kind_label": "연구 범위에서 제외된 작업",
+   "is_code_defect": false,
+   "why": "그림 설명과 한계 문구는 사람이 쓴 글이라 물질이 바뀌면 안 맞을 수 있다. 감추지 않고 고지로 남겼다. 자동 생성으로 바꾸는 것은 Phase 14 범위 밖이다.",
+   "detail": "보고서 그림 설명과 한계 문구는 보티옥세틴 결과를 보고 사람이 쓴 글이다. 다른 물질로 돌리면 그 설명이 들어맞지 않을 수 있다."
+  }
+ ],
+ "verdict_conditions": [
+  {
+   "n": 1,
+   "condition": "보고서 그림 2개의 파일이 없다 (F5, F9).",
+   "kind": "external",
+   "kind_label": "외부 환경 제약",
+   "is_code_defect": false,
+   "why": "보고서 그림 2개(F5, F9) 의 파일이 없다. F9 는 Discovery Studio 의 자동 이미지 저장이 끝내 실패해 사람이 직접 캡처해야 하는 건이고, Phase 14 §13 이 그 재조사를 금지했다. F5 는 아래 2번과 같은 이유로 문헌 그림이 없다."
+  },
+  {
+   "n": 2,
+   "condition": "이 물질의 문헌 검증은 하지 않았다. 등록부가 앞 물질의 것이라 쓰지 않았고, 새 문헌 조사는 Phase 14 §24 가 범위 밖으로 둔 작업이다.",
+   "kind": "out_of_scope",
+   "kind_label": "연구 범위에서 제외된 작업",
+   "is_code_defect": false,
+   "why": "이 물질의 문헌 검증을 하지 않았다. 등록부가 앞 물질의 것이라 §12 에 따라 쓰지 않았고, 새 문헌 조사는 §24 가 범위 밖으로 두었다."
+  },
+  {
+   "n": 3,
+   "condition": "Phase 2·3 은 원래부터 문서에 GO 판정을 적지 않은 단계라 'not_recorded' 로 남았다. 없는 판정을 지어내지 않았다.",
+   "kind": "documentation",
+   "kind_label": "기존 문서에 기록이 없는 것",
+   "is_code_defect": false,
+   "why": "Phase 2·3 은 원래부터 요약 문서에 GO 판정을 적지 않았다. 없는 판정을 지어내지 않았다. 이 물질에서 생긴 문제가 아니라 앞서부터 있던 기록의 성질이다."
+  },
+  {
+   "n": 4,
+   "condition": "수율 예측은 기술적 구현 GO / 목표 달성 CONDITIONAL GO 다. 보티옥세틴과 같은 결론이지만 이번 물질의 측정값으로 따로 판정했다.",
+   "kind": "negative_result",
+   "kind_label": "측정된 부정적 결과",
+   "is_code_defect": false,
+   "why": "수율 예측 142행이 전부 적용 범위 밖으로 판정됐다. 기술적 구현은 GO, 유효한 수율 확보는 CONDITIONAL GO 다. 일을 덜 한 것이 아니라 측정해서 얻은 부정적 결과다."
+  }
+ ],
+ "conclusion": "남은 항목 9건 가운데 **실제 코드 결함은 0건**이다. 나머지는 외부 환경 제약, 연구 범위에서 뺀 작업, 모델 적용 범위의 한계, 측정된 부정적 결과, 그리고 앞서부터 있던 기록의 성질이다. Phase 14 에서 찾은 범용 코드 결함 20건은 모두 고쳤다. 적용 범위 밖이라는 결과를 실패가 없었던 것처럼 바꾸지 않았고, 기록을 고쳐 GO 로 만들지도 않았다."
+}

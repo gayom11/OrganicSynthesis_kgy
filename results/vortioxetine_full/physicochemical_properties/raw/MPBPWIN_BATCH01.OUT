@@ -1,0 +1,687 @@
+
+Experimental Database Structure Match:  no data
+ 
+SMILES : Brc2ccccc2N1CCNCC1
+CHEM   : M01
+MOL FOR: C10 H13 Br1 N2 
+MOL WT : 241.13
+------------------------ SUMMARY MPBPWIN v1.44 --------------------
+
+
+Boiling Point:  313.16 deg C (Adapted Stein and Brown Method)
+
+Melting Point:  216.84 deg C (Adapted Joback Method)
+Melting Point:   69.19 deg C (Gold and Ogle Method)
+Mean Melt Pt :  143.02 deg C (Joback; Gold,Ogle Methods)
+  Selected MP:  106.10 deg C (Weighted Value)
+
+Vapor Pressure Estimations (25 deg C):
+  (Using BP: 313.16 deg C (estimated))
+  (Using MP: 106.10 deg C (estimated))
+    VP:  0.000108 mm Hg (Antoine Method)
+      :  0.0145 Pa  (Antoine Method)
+    VP:  0.000155 mm Hg (Modified Grain Method)
+      :  0.0207 Pa  (Modified Grain Method)
+    VP:  0.000292 mm Hg (Mackay Method)
+      :  0.0389 Pa  (Mackay Method)
+  Selected VP:  0.000155 mm Hg (Modified Grain Method)
+             :  0.0207 Pa (Modified Grain Method)
+  Subcooled liquid VP:  0.000968 mm Hg (25 deg C, Mod-Grain method)
+                     :  0.129 Pa  (25 deg C, Mod-Grain method)
+
+-------+-----+--------------------+----------+---------
+ TYPE  | NUM |  BOIL DESCRIPTION  |  COEFF   |  VALUE  
+-------+-----+--------------------+----------+---------
+ Group |  4  |  -CH2- (ring)      |   26.44  |  105.76
+ Group |  1  |  >NH   (ring)      |   65.50  |   65.50
+ Group |  4  |  CH (aromatic)     |   28.53  |  114.12
+ Group |  2  |  -C (aromatic)     |   30.76  |   61.52
+ Group |  1  |  >N- (ring)        |   32.77  |   32.77
+ Group |  1  |  -Br (to aromat)   |   61.85  |   61.85
+   *   |     |  Equation Constant |          |  198.18
+=============+====================+==========+=========
+RESULT-uncorr|  BOILING POINT in deg Kelvin  |  639.70
+RESULT- corr |  BOILING POINT in deg Kelvin  |  586.32
+             |  BOILING POINT in deg C       |  313.16
+-------------------------------------------------------
+
+-------+-----+--------------------+----------+---------
+ TYPE  | NUM |  MELT DESCRIPTION  |  COEFF   |  VALUE  
+-------+-----+--------------------+----------+---------
+ Group |  4  |  -CH2- (ring)      |    7.75  |   31.00
+ Group |  1  |  >NH   (ring)      |  101.51  |  101.51
+ Group |  4  |  CH (aromatic)     |    8.13  |   32.52
+ Group |  2  |  -C (aromatic)     |   37.02  |   74.04
+ Group |  1  |  >N- (ring)        |   85.00  |   85.00
+ Group |  1  |  -Br (to aromat)   |   43.43  |   43.43
+   *   |     |  Equation Constant |          |  122.50
+=============+====================+==========+=========
+   RESULT    |  MELTING POINT in deg Kelvin  |  490.00
+             |  MELTING POINT in deg C       |  216.84
+-------------------------------------------------------
+
+
+
+Experimental Database Structure Match:  no data
+ 
+SMILES : Cc1ccc(S)c(C)c1
+CHEM   : M02
+MOL FOR: C8 H10 S1 
+MOL WT : 138.23
+------------------------ SUMMARY MPBPWIN v1.44 --------------------
+
+
+Boiling Point:  216.25 deg C (Adapted Stein and Brown Method)
+
+Melting Point:   -5.32 deg C (Adapted Joback Method)
+Melting Point:   12.61 deg C (Gold and Ogle Method)
+Mean Melt Pt :    3.64 deg C (Joback; Gold,Ogle Methods)
+  Selected MP:    3.64 deg C (Mean Value)
+
+Vapor Pressure Estimations (25 deg C):
+  (Using BP: 216.25 deg C (estimated))
+  (MP not used for liquids)
+    VP:  0.17 mm Hg (Antoine Method)
+      :  22.7 Pa  (Antoine Method)
+    VP:  0.147 mm Hg (Modified Grain Method)
+      :  19.6 Pa  (Modified Grain Method)
+    VP:  0.246 mm Hg (Mackay Method)
+      :  32.8 Pa  (Mackay Method)
+  Selected VP:  0.159 mm Hg (Mean of Antoine & Grain methods)
+             :  21.2 Pa  (Mean of Antoine & Grain methods)
+
+
+
+-------+-----+--------------------+----------+---------
+ TYPE  | NUM |  BOIL DESCRIPTION  |  COEFF   |  VALUE  
+-------+-----+--------------------+----------+---------
+ Group |  2  |  -CH3              |   21.98  |   43.96
+ Group |  3  |  CH (aromatic)     |   28.53  |   85.59
+ Group |  3  |  -C (aromatic)     |   30.76  |   92.28
+ Group |  1  |  -SH (to aromat)   |   77.49  |   77.49
+   *   |     |  Equation Constant |          |  198.18
+=============+====================+==========+=========
+RESULT-uncorr|  BOILING POINT in deg Kelvin  |  497.50
+RESULT- corr |  BOILING POINT in deg Kelvin  |  489.41
+             |  BOILING POINT in deg C       |  216.25
+-------------------------------------------------------
+
+-------+-----+--------------------+----------+---------
+ TYPE  | NUM |  MELT DESCRIPTION  |  COEFF   |  VALUE  
+-------+-----+--------------------+----------+---------
+ Group |  2  |  -CH3              |   -5.10  |  -10.20
+ Group |  3  |  CH (aromatic)     |    8.13  |   24.39
+ Group |  3  |  -C (aromatic)     |   37.02  |  111.06
+ Group |  1  |  -SH (to aromat)   |   20.09  |   20.09
+   *   |     |  Equation Constant |          |  122.50
+=============+====================+==========+=========
+   RESULT    |  MELTING POINT in deg Kelvin  |  267.84
+             |  MELTING POINT in deg C       |   -5.32
+-------------------------------------------------------
+
+
+
+Experimental Database Structure Match:  no data
+ 
+SMILES : Cc1ccc(Sc3ccccc3N2CCNCC2)c(C)c1
+CHEM   : M03
+MOL FOR: C18 H22 N2 S1 
+MOL WT : 298.45
+------------------------ SUMMARY MPBPWIN v1.44 --------------------
+
+
+Boiling Point:  425.93 deg C (Adapted Stein and Brown Method)
+
+Melting Point:  333.06 deg C (Adapted Joback Method)
+Melting Point:  135.04 deg C (Gold and Ogle Method)
+Mean Melt Pt :  234.05 deg C (Joback; Gold,Ogle Methods)
+  Selected MP:  174.64 deg C (Weighted Value)
+
+Vapor Pressure Estimations (25 deg C):
+  (Using BP: 425.93 deg C (estimated))
+  (Using MP: 174.64 deg C (estimated))
+    VP:  6.74E-009 mm Hg (Antoine Method)
+      :  8.99E-007 Pa  (Antoine Method)
+    VP:  5.43E-008 mm Hg (Modified Grain Method)
+      :  7.24E-006 Pa  (Modified Grain Method)
+    VP:  1.33E-007 mm Hg (Mackay Method)
+      :  1.77E-005 Pa  (Mackay Method)
+  Selected VP:  5.43E-008 mm Hg (Modified Grain Method)
+             :  7.24E-006 Pa (Modified Grain Method)
+  Subcooled liquid VP:  1.93E-006 mm Hg (25 deg C, Mod-Grain method)
+                     :  0.000258 Pa  (25 deg C, Mod-Grain method)
+
+-------+-----+--------------------+----------+---------
+ TYPE  | NUM |  BOIL DESCRIPTION  |  COEFF   |  VALUE  
+-------+-----+--------------------+----------+---------
+ Group |  2  |  -CH3              |   21.98  |   43.96
+ Group |  4  |  -CH2- (ring)      |   26.44  |  105.76
+ Group |  1  |  >NH   (ring)      |   65.50  |   65.50
+ Group |  1  |  -S- (nonring)     |   69.42  |   69.42
+ Group |  7  |  CH (aromatic)     |   28.53  |  199.71
+ Group |  5  |  -C (aromatic)     |   30.76  |  153.80
+ Group |  1  |  >N- (ring)        |   32.77  |   32.77
+   *   |     |  Equation Constant |          |  198.18
+=============+====================+==========+=========
+RESULT-uncorr|  BOILING POINT in deg Kelvin  |  869.10
+RESULT- corr |  BOILING POINT in deg Kelvin  |  699.09
+             |  BOILING POINT in deg C       |  425.93
+-------------------------------------------------------
+
+-------+-----+--------------------+----------+---------
+ TYPE  | NUM |  MELT DESCRIPTION  |  COEFF   |  VALUE  
+-------+-----+--------------------+----------+---------
+ Group |  2  |  -CH3              |   -5.10  |  -10.20
+ Group |  4  |  -CH2- (ring)      |    7.75  |   31.00
+ Group |  1  |  >NH   (ring)      |  101.51  |  101.51
+ Group |  1  |  -S- (nonring)     |   34.40  |   34.40
+ Group |  7  |  CH (aromatic)     |    8.13  |   56.91
+ Group |  5  |  -C (aromatic)     |   37.02  |  185.10
+ Group |  1  |  >N- (ring)        |   85.00  |   85.00
+   *   |     |  Equation Constant |          |  122.50
+=============+====================+==========+=========
+   RESULT    |  MELTING POINT in deg Kelvin  |  606.22
+             |  MELTING POINT in deg C       |  333.06
+-------------------------------------------------------
+
+
+
+Experimental Database Structure Match:
+  Name     :  PIPERAZINE
+  CAS Num  :  000110-85-0
+  Exp MP (deg C):  106 
+  Exp BP (deg C):  146 
+  Exp VP (mm Hg):  1.60E-01 
+         (Pa   ):  2.13E+001
+  Exp VP (deg C):  20 
+  Exp VP ref    :  MJOS,K (1978) 
+ 
+SMILES : C1CNCCN1
+CHEM   : M04
+MOL FOR: C4 H10 N2 
+MOL WT : 86.14
+------------------------ SUMMARY MPBPWIN v1.44 --------------------
+
+
+Boiling Point:  163.75 deg C (Adapted Stein and Brown Method)
+
+Melting Point:   83.36 deg C (Adapted Joback Method)
+Melting Point:  -18.05 deg C (Gold and Ogle Method)
+Mean Melt Pt :   32.66 deg C (Joback; Gold,Ogle Methods)
+  Selected MP:    7.30 deg C (Weighted Value)
+
+Vapor Pressure Estimations (25 deg C):
+  (Using BP: 146.00 deg C (exp database))
+  (Using MP: 106.00 deg C (exp database))
+    VP:  0.842 mm Hg (Antoine Method)
+      :  112 Pa  (Antoine Method)
+    VP:  0.712 mm Hg (Modified Grain Method)
+      :  94.9 Pa  (Modified Grain Method)
+    VP:  1 mm Hg (Mackay Method)
+      :  134 Pa  (Mackay Method)
+  Selected VP:  0.712 mm Hg (Modified Grain Method)
+             :  94.9 Pa (Modified Grain Method)
+  Subcooled liquid VP:  1.01 mm Hg (20 deg C, exp database VP )
+                     :  135 Pa  (20 deg C, exp database VP )
+
+-------+-----+--------------------+----------+---------
+ TYPE  | NUM |  BOIL DESCRIPTION  |  COEFF   |  VALUE  
+-------+-----+--------------------+----------+---------
+ Group |  4  |  -CH2- (ring)      |   26.44  |  105.76
+ Group |  2  |  >NH   (ring)      |   65.50  |  131.00
+   *   |     |  Equation Constant |          |  198.18
+=============+====================+==========+=========
+RESULT-uncorr|  BOILING POINT in deg Kelvin  |  434.94
+RESULT- corr |  BOILING POINT in deg Kelvin  |  436.91
+             |  BOILING POINT in deg C       |  163.75
+-------------------------------------------------------
+
+-------+-----+--------------------+----------+---------
+ TYPE  | NUM |  MELT DESCRIPTION  |  COEFF   |  VALUE  
+-------+-----+--------------------+----------+---------
+ Group |  4  |  -CH2- (ring)      |    7.75  |   31.00
+ Group |  2  |  >NH   (ring)      |  101.51  |  203.02
+   *   |     |  Equation Constant |          |  122.50
+=============+====================+==========+=========
+   RESULT    |  MELTING POINT in deg Kelvin  |  356.52
+             |  MELTING POINT in deg C       |   83.36
+-------------------------------------------------------
+
+
+
+Experimental Database Structure Match:  no data
+ 
+SMILES : Cc1ccc(Sc2ccccc2Br)c(C)c1
+CHEM   : M05
+MOL FOR: C14 H13 Br1 S1 
+MOL WT : 293.22
+------------------------ SUMMARY MPBPWIN v1.44 --------------------
+
+
+Boiling Point:  357.81 deg C (Adapted Stein and Brown Method)
+
+Melting Point:  158.98 deg C (Adapted Joback Method)
+Melting Point:   95.26 deg C (Gold and Ogle Method)
+Mean Melt Pt :  127.12 deg C (Joback; Gold,Ogle Methods)
+  Selected MP:  116.50 deg C (Weighted Value)
+
+Vapor Pressure Estimations (25 deg C):
+  (Using BP: 357.81 deg C (estimated))
+  (Using MP: 116.50 deg C (estimated))
+    VP:  4.51E-006 mm Hg (Antoine Method)
+      :  0.000601 Pa  (Antoine Method)
+    VP:  1.07E-005 mm Hg (Modified Grain Method)
+      :  0.00143 Pa  (Modified Grain Method)
+    VP:  2.14E-005 mm Hg (Mackay Method)
+      :  0.00285 Pa  (Mackay Method)
+  Selected VP:  1.07E-005 mm Hg (Modified Grain Method)
+             :  0.00143 Pa (Modified Grain Method)
+  Subcooled liquid VP:  8.61E-005 mm Hg (25 deg C, Mod-Grain method)
+                     :  0.0115 Pa  (25 deg C, Mod-Grain method)
+
+-------+-----+--------------------+----------+---------
+ TYPE  | NUM |  BOIL DESCRIPTION  |  COEFF   |  VALUE  
+-------+-----+--------------------+----------+---------
+ Group |  2  |  -CH3              |   21.98  |   43.96
+ Group |  1  |  -S- (nonring)     |   69.42  |   69.42
+ Group |  7  |  CH (aromatic)     |   28.53  |  199.71
+ Group |  5  |  -C (aromatic)     |   30.76  |  153.80
+ Group |  1  |  -Br (to aromat)   |   61.85  |   61.85
+   *   |     |  Equation Constant |          |  198.18
+=============+====================+==========+=========
+RESULT-uncorr|  BOILING POINT in deg Kelvin  |  726.92
+RESULT- corr |  BOILING POINT in deg Kelvin  |  630.97
+             |  BOILING POINT in deg C       |  357.81
+-------------------------------------------------------
+
+-------+-----+--------------------+----------+---------
+ TYPE  | NUM |  MELT DESCRIPTION  |  COEFF   |  VALUE  
+-------+-----+--------------------+----------+---------
+ Group |  2  |  -CH3              |   -5.10  |  -10.20
+ Group |  1  |  -S- (nonring)     |   34.40  |   34.40
+ Group |  7  |  CH (aromatic)     |    8.13  |   56.91
+ Group |  5  |  -C (aromatic)     |   37.02  |  185.10
+ Group |  1  |  -Br (to aromat)   |   43.43  |   43.43
+   *   |     |  Equation Constant |          |  122.50
+=============+====================+==========+=========
+   RESULT    |  MELTING POINT in deg Kelvin  |  432.14
+             |  MELTING POINT in deg C       |  158.98
+-------------------------------------------------------
+
+
+
+Experimental Database Structure Match:  no data
+ 
+SMILES : Cc1ccc(Sc2ccccc2N)c(C)c1
+CHEM   : M06
+MOL FOR: C14 H15 N1 S1 
+MOL WT : 229.34
+------------------------ SUMMARY MPBPWIN v1.44 --------------------
+
+
+Boiling Point:  369.68 deg C (Adapted Stein and Brown Method)
+
+Melting Point:  182.44 deg C (Adapted Joback Method)
+Melting Point:  102.19 deg C (Gold and Ogle Method)
+Mean Melt Pt :  142.32 deg C (Joback; Gold,Ogle Methods)
+  Selected MP:  122.26 deg C (Weighted Value)
+
+Vapor Pressure Estimations (25 deg C):
+  (Using BP: 369.68 deg C (estimated))
+  (Using MP: 122.26 deg C (estimated))
+    VP:  1.72E-006 mm Hg (Antoine Method)
+      :  0.000229 Pa  (Antoine Method)
+    VP:  4.84E-006 mm Hg (Modified Grain Method)
+      :  0.000645 Pa  (Modified Grain Method)
+    VP:  9.84E-006 mm Hg (Mackay Method)
+      :  0.00131 Pa  (Mackay Method)
+  Selected VP:  4.84E-006 mm Hg (Modified Grain Method)
+             :  0.000645 Pa (Modified Grain Method)
+  Subcooled liquid VP:  4.48E-005 mm Hg (25 deg C, Mod-Grain method)
+                     :  0.00598 Pa  (25 deg C, Mod-Grain method)
+
+-------+-----+--------------------+----------+---------
+ TYPE  | NUM |  BOIL DESCRIPTION  |  COEFF   |  VALUE  
+-------+-----+--------------------+----------+---------
+ Group |  2  |  -CH3              |   21.98  |   43.96
+ Group |  1  |  -S- (nonring)     |   69.42  |   69.42
+ Group |  7  |  CH (aromatic)     |   28.53  |  199.71
+ Group |  5  |  -C (aromatic)     |   30.76  |  153.80
+ Group |  1  |  -NH2 (to arom)    |   86.63  |   86.63
+   *   |     |  Equation Constant |          |  198.18
+=============+====================+==========+=========
+RESULT-uncorr|  BOILING POINT in deg Kelvin  |  751.70
+RESULT- corr |  BOILING POINT in deg Kelvin  |  642.84
+             |  BOILING POINT in deg C       |  369.68
+-------------------------------------------------------
+
+-------+-----+--------------------+----------+---------
+ TYPE  | NUM |  MELT DESCRIPTION  |  COEFF   |  VALUE  
+-------+-----+--------------------+----------+---------
+ Group |  2  |  -CH3              |   -5.10  |  -10.20
+ Group |  1  |  -S- (nonring)     |   34.40  |   34.40
+ Group |  7  |  CH (aromatic)     |    8.13  |   56.91
+ Group |  5  |  -C (aromatic)     |   37.02  |  185.10
+ Group |  1  |  -NH2 (to arom)    |   66.89  |   66.89
+   *   |     |  Equation Constant |          |  122.50
+=============+====================+==========+=========
+   RESULT    |  MELTING POINT in deg Kelvin  |  455.60
+             |  MELTING POINT in deg C       |  182.44
+-------------------------------------------------------
+
+
+
+Experimental Database Structure Match:  no data
+ 
+SMILES : CLCCNCCCL
+CHEM   : M07
+MOL FOR: C4 H9 CL2 N1 
+MOL WT : 142.03
+------------------------ SUMMARY MPBPWIN v1.44 --------------------
+
+
+Boiling Point:  190.23 deg C (Adapted Stein and Brown Method)
+
+Melting Point:  -25.82 deg C (Adapted Joback Method)
+Melting Point:   -2.58 deg C (Gold and Ogle Method)
+Mean Melt Pt :  -14.20 deg C (Joback; Gold,Ogle Methods)
+  Selected MP:  -14.20 deg C (Mean Value)
+
+Vapor Pressure Estimations (25 deg C):
+  (Using BP: 190.23 deg C (estimated))
+  (MP not used for liquids)
+    VP:  0.638 mm Hg (Antoine Method)
+      :  85 Pa  (Antoine Method)
+    VP:  0.533 mm Hg (Modified Grain Method)
+      :  71.1 Pa  (Modified Grain Method)
+    VP:  0.848 mm Hg (Mackay Method)
+      :  113 Pa  (Mackay Method)
+  Selected VP:  0.585 mm Hg (Mean of Antoine & Grain methods)
+             :  78.1 Pa  (Mean of Antoine & Grain methods)
+
+
+
+-------+-----+--------------------+----------+---------
+ TYPE  | NUM |  BOIL DESCRIPTION  |  COEFF   |  VALUE  
+-------+-----+--------------------+----------+---------
+ Group |  4  |  -CH2-             |   24.22  |   96.88
+ Group |  1  |  >NH (nonring)     |   45.28  |   45.28
+ Group |  2  |  -Cl (primary)     |   62.63  |  125.26
+   *   |     |  Equation Constant |          |  198.18
+=============+====================+==========+=========
+RESULT-uncorr|  BOILING POINT in deg Kelvin  |  465.60
+RESULT- corr |  BOILING POINT in deg Kelvin  |  463.39
+             |  BOILING POINT in deg C       |  190.23
+-------------------------------------------------------
+
+-------+-----+--------------------+----------+---------
+ TYPE  | NUM |  MELT DESCRIPTION  |  COEFF   |  VALUE  
+-------+-----+--------------------+----------+---------
+ Group |  4  |  -CH2-             |   11.27  |   45.08
+ Group |  1  |  >NH (nonring)     |   52.66  |   52.66
+ Group |  2  |  -Cl (primary)     |   13.55  |   27.10
+   *   |     |  Equation Constant |          |  122.50
+=============+====================+==========+=========
+   RESULT    |  MELTING POINT in deg Kelvin  |  247.34
+             |  MELTING POINT in deg C       |  -25.82
+-------------------------------------------------------
+
+
+
+Experimental Database Structure Match:
+  Name     :  2-IODOANILINE
+  CAS Num  :  000615-43-0
+  Exp MP (deg C):  56.5 
+  Exp BP (deg C):  --- 
+  Exp VP (mm Hg):  --- 
+ 
+SMILES : Nc1ccccc1I
+CHEM   : M08
+MOL FOR: C6 H6 I1 N1 
+MOL WT : 219.03
+------------------------ SUMMARY MPBPWIN v1.44 --------------------
+
+
+Boiling Point:  262.95 deg C (Adapted Stein and Brown Method)
+
+Melting Point:   64.48 deg C (Adapted Joback Method)
+Melting Point:   39.87 deg C (Gold and Ogle Method)
+Mean Melt Pt :   52.18 deg C (Joback; Gold,Ogle Methods)
+  Selected MP:   52.18 deg C (Mean Value)
+
+Vapor Pressure Estimations (25 deg C):
+  (Using BP: 262.95 deg C (estimated))
+  (Using MP: 56.50 deg C (exp database))
+    VP:  0.00689 mm Hg (Antoine Method)
+      :  0.918 Pa  (Antoine Method)
+    VP:  0.00697 mm Hg (Modified Grain Method)
+      :  0.929 Pa  (Modified Grain Method)
+    VP:  0.012 mm Hg (Mackay Method)
+      :  1.6 Pa  (Mackay Method)
+  Selected VP:  0.00697 mm Hg (Modified Grain Method)
+             :  0.929 Pa (Modified Grain Method)
+  Subcooled liquid VP:  0.0136 mm Hg (25 deg C, Mod-Grain method)
+                     :  1.82 Pa  (25 deg C, Mod-Grain method)
+
+-------+-----+--------------------+----------+---------
+ TYPE  | NUM |  BOIL DESCRIPTION  |  COEFF   |  VALUE  
+-------+-----+--------------------+----------+---------
+ Group |  4  |  CH (aromatic)     |   28.53  |  114.12
+ Group |  2  |  -C (aromatic)     |   30.76  |   61.52
+ Group |  1  |  -NH2 (to arom)    |   86.63  |   86.63
+ Group |  1  |  -I (to aromat)    |   99.93  |   99.93
+   *   |     |  Equation Constant |          |  198.18
+=============+====================+==========+=========
+RESULT-uncorr|  BOILING POINT in deg Kelvin  |  560.38
+RESULT- corr |  BOILING POINT in deg Kelvin  |  536.11
+             |  BOILING POINT in deg C       |  262.95
+-------------------------------------------------------
+
+-------+-----+--------------------+----------+---------
+ TYPE  | NUM |  MELT DESCRIPTION  |  COEFF   |  VALUE  
+-------+-----+--------------------+----------+---------
+ Group |  4  |  CH (aromatic)     |    8.13  |   32.52
+ Group |  2  |  -C (aromatic)     |   37.02  |   74.04
+ Group |  1  |  -NH2 (to arom)    |   66.89  |   66.89
+ Group |  1  |  -I (to aromat)    |   41.69  |   41.69
+   *   |     |  Equation Constant |          |  122.50
+=============+====================+==========+=========
+   RESULT    |  MELTING POINT in deg Kelvin  |  337.64
+             |  MELTING POINT in deg C       |   64.48
+-------------------------------------------------------
+
+
+
+Experimental Database Structure Match:
+  Name     :  2,4-DIMETHYLANILINE
+  CAS Num  :  000095-68-1
+  Exp MP (deg C):  -14.3 
+  Exp BP (deg C):  214 
+  Exp VP (mm Hg):  1.33E-01 
+         (Pa   ):  1.77E+001
+  Exp VP (deg C):  25 
+  Exp VP ref    :  CHAO,J ET AL. (1983) 
+ 
+SMILES : Cc1ccc(N)c(C)c1
+CHEM   : M09
+MOL FOR: C8 H11 N1 
+MOL WT : 121.18
+------------------------ SUMMARY MPBPWIN v1.44 --------------------
+
+
+Boiling Point:  223.42 deg C (Adapted Stein and Brown Method)
+
+Melting Point:   41.48 deg C (Adapted Joback Method)
+Melting Point:   16.79 deg C (Gold and Ogle Method)
+Mean Melt Pt :   29.14 deg C (Joback; Gold,Ogle Methods)
+  Selected MP:   29.14 deg C (Mean Value)
+
+Vapor Pressure Estimations (25 deg C):
+  (Using BP: 214.00 deg C (exp database))
+  (MP not used for liquids)
+    VP:  0.191 mm Hg (Antoine Method)
+      :  25.5 Pa  (Antoine Method)
+    VP:  0.165 mm Hg (Modified Grain Method)
+      :  22 Pa  (Modified Grain Method)
+    VP:  0.274 mm Hg (Mackay Method)
+      :  36.6 Pa  (Mackay Method)
+  Selected VP:  0.178 mm Hg (Mean of Antoine & Grain methods)
+             :  23.7 Pa  (Mean of Antoine & Grain methods)
+
+
+
+-------+-----+--------------------+----------+---------
+ TYPE  | NUM |  BOIL DESCRIPTION  |  COEFF   |  VALUE  
+-------+-----+--------------------+----------+---------
+ Group |  2  |  -CH3              |   21.98  |   43.96
+ Group |  3  |  CH (aromatic)     |   28.53  |   85.59
+ Group |  3  |  -C (aromatic)     |   30.76  |   92.28
+ Group |  1  |  -NH2 (to arom)    |   86.63  |   86.63
+   *   |     |  Equation Constant |          |  198.18
+=============+====================+==========+=========
+RESULT-uncorr|  BOILING POINT in deg Kelvin  |  506.64
+RESULT- corr |  BOILING POINT in deg Kelvin  |  496.58
+             |  BOILING POINT in deg C       |  223.42
+-------------------------------------------------------
+
+-------+-----+--------------------+----------+---------
+ TYPE  | NUM |  MELT DESCRIPTION  |  COEFF   |  VALUE  
+-------+-----+--------------------+----------+---------
+ Group |  2  |  -CH3              |   -5.10  |  -10.20
+ Group |  3  |  CH (aromatic)     |    8.13  |   24.39
+ Group |  3  |  -C (aromatic)     |   37.02  |  111.06
+ Group |  1  |  -NH2 (to arom)    |   66.89  |   66.89
+   *   |     |  Equation Constant |          |  122.50
+=============+====================+==========+=========
+   RESULT    |  MELTING POINT in deg Kelvin  |  314.64
+             |  MELTING POINT in deg C       |   41.48
+-------------------------------------------------------
+
+
+
+Experimental Database Structure Match:
+  Name     :  O-AMINOTHIOPHENOL
+  CAS Num  :  000137-07-5
+  Exp MP (deg C):  26 
+  Exp BP (deg C):  234 
+  Exp VP (mm Hg):  --- 
+ 
+SMILES : Nc1ccccc1S
+CHEM   : M10
+MOL FOR: C6 H7 N1 S1 
+MOL WT : 125.19
+------------------------ SUMMARY MPBPWIN v1.44 --------------------
+
+
+Boiling Point:  246.98 deg C (Adapted Stein and Brown Method)
+
+Melting Point:   42.88 deg C (Adapted Joback Method)
+Melting Point:   30.55 deg C (Gold and Ogle Method)
+Mean Melt Pt :   36.72 deg C (Joback; Gold,Ogle Methods)
+  Selected MP:   36.72 deg C (Mean Value)
+
+Vapor Pressure Estimations (25 deg C):
+  (Using BP: 234.00 deg C (exp database))
+  (Using MP: 26.00 deg C (exp database))
+    VP:  0.0653 mm Hg (Antoine Method)
+      :  8.71 Pa  (Antoine Method)
+    VP:  0.059 mm Hg (Modified Grain Method)
+      :  7.86 Pa  (Modified Grain Method)
+    VP:  0.101 mm Hg (Mackay Method)
+      :  13.5 Pa  (Mackay Method)
+  Selected VP:  0.059 mm Hg (Modified Grain Method)
+             :  7.86 Pa (Modified Grain Method)
+  Subcooled liquid VP:  0.0602 mm Hg (25 deg C, Mod-Grain method)
+                     :  8.03 Pa  (25 deg C, Mod-Grain method)
+
+-------+-----+--------------------+----------+---------
+ TYPE  | NUM |  BOIL DESCRIPTION  |  COEFF   |  VALUE  
+-------+-----+--------------------+----------+---------
+ Group |  4  |  CH (aromatic)     |   28.53  |  114.12
+ Group |  2  |  -C (aromatic)     |   30.76  |   61.52
+ Group |  1  |  -NH2 (to arom)    |   86.63  |   86.63
+ Group |  1  |  -SH (to aromat)   |   77.49  |   77.49
+   *   |     |  Equation Constant |          |  198.18
+=============+====================+==========+=========
+RESULT-uncorr|  BOILING POINT in deg Kelvin  |  537.94
+RESULT- corr |  BOILING POINT in deg Kelvin  |  520.14
+             |  BOILING POINT in deg C       |  246.98
+-------------------------------------------------------
+
+-------+-----+--------------------+----------+---------
+ TYPE  | NUM |  MELT DESCRIPTION  |  COEFF   |  VALUE  
+-------+-----+--------------------+----------+---------
+ Group |  4  |  CH (aromatic)     |    8.13  |   32.52
+ Group |  2  |  -C (aromatic)     |   37.02  |   74.04
+ Group |  1  |  -NH2 (to arom)    |   66.89  |   66.89
+ Group |  1  |  -SH (to aromat)   |   20.09  |   20.09
+   *   |     |  Equation Constant |          |  122.50
+=============+====================+==========+=========
+   RESULT    |  MELTING POINT in deg Kelvin  |  316.04
+             |  MELTING POINT in deg C       |   42.88
+-------------------------------------------------------
+
+
+
+Experimental Database Structure Match:  no data
+ 
+SMILES : Sc2ccccc2N1CCNCC1
+CHEM   : M11
+MOL FOR: C10 H14 N2 S1 
+MOL WT : 194.30
+------------------------ SUMMARY MPBPWIN v1.44 --------------------
+
+
+Boiling Point:  321.92 deg C (Adapted Stein and Brown Method)
+
+Melting Point:  193.50 deg C (Adapted Joback Method)
+Melting Point:   74.30 deg C (Gold and Ogle Method)
+Mean Melt Pt :  133.90 deg C (Joback; Gold,Ogle Methods)
+  Selected MP:  104.10 deg C (Weighted Value)
+
+Vapor Pressure Estimations (25 deg C):
+  (Using BP: 321.92 deg C (estimated))
+  (Using MP: 104.10 deg C (estimated))
+    VP:  6.55E-005 mm Hg (Antoine Method)
+      :  0.00873 Pa  (Antoine Method)
+    VP:  0.000102 mm Hg (Modified Grain Method)
+      :  0.0136 Pa  (Modified Grain Method)
+    VP:  0.000193 mm Hg (Mackay Method)
+      :  0.0257 Pa  (Mackay Method)
+  Selected VP:  0.000102 mm Hg (Modified Grain Method)
+             :  0.0136 Pa (Modified Grain Method)
+  Subcooled liquid VP:  0.000605 mm Hg (25 deg C, Mod-Grain method)
+                     :  0.0806 Pa  (25 deg C, Mod-Grain method)
+
+-------+-----+--------------------+----------+---------
+ TYPE  | NUM |  BOIL DESCRIPTION  |  COEFF   |  VALUE  
+-------+-----+--------------------+----------+---------
+ Group |  4  |  -CH2- (ring)      |   26.44  |  105.76
+ Group |  1  |  >NH   (ring)      |   65.50  |   65.50
+ Group |  4  |  CH (aromatic)     |   28.53  |  114.12
+ Group |  2  |  -C (aromatic)     |   30.76  |   61.52
+ Group |  1  |  >N- (ring)        |   32.77  |   32.77
+ Group |  1  |  -SH (to aromat)   |   77.49  |   77.49
+   *   |     |  Equation Constant |          |  198.18
+=============+====================+==========+=========
+RESULT-uncorr|  BOILING POINT in deg Kelvin  |  655.34
+RESULT- corr |  BOILING POINT in deg Kelvin  |  595.08
+             |  BOILING POINT in deg C       |  321.92
+-------------------------------------------------------
+
+-------+-----+--------------------+----------+---------
+ TYPE  | NUM |  MELT DESCRIPTION  |  COEFF   |  VALUE  
+-------+-----+--------------------+----------+---------
+ Group |  4  |  -CH2- (ring)      |    7.75  |   31.00
+ Group |  1  |  >NH   (ring)      |  101.51  |  101.51
+ Group |  4  |  CH (aromatic)     |    8.13  |   32.52
+ Group |  2  |  -C (aromatic)     |   37.02  |   74.04
+ Group |  1  |  >N- (ring)        |   85.00  |   85.00
+ Group |  1  |  -SH (to aromat)   |   20.09  |   20.09
+   *   |     |  Equation Constant |          |  122.50
+=============+====================+==========+=========
+   RESULT    |  MELTING POINT in deg Kelvin  |  466.66
+             |  MELTING POINT in deg C       |  193.50
+-------------------------------------------------------
+
+

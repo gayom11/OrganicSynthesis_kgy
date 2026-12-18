@@ -1,0 +1,201 @@
+SMILES : Brc2ccccc2N1CCNCC1
+CHEM   : M01
+MOL FOR: C10 H13 Br1 N2 
+MOL WT : 241.13
+-------+-----+--------------------------------------------+----------+---------
+ TYPE  | NUM |    WATER SOLUBILITY FRAGMENT DESCRIPTION   |  COEFF   |  VALUE  
+-------+-----+--------------------------------------------+----------+---------
+ Frag  |  1  |  -NH-    [aliphatic attach]                | 2.1357   |  2.1357
+ Frag  |  4  |  Aromatic Carbon  (C-H type)               |-0.3359   | -1.3435
+ Frag  |  1  |  -Br     [bromine, aromatic attach]        |-0.5661   | -0.5661
+ Frag  |  1  |  -N    [aliphatic N, one aromatic attach]  | 1.2749   |  1.2749
+ Frag  |  2  |  Aromatic Carbon  (C-substituent type)     |-0.5400   | -1.0799
+ Frag  |  4  |  -CH2-  [aliphatic carbon, cyclic]         |-0.3308   | -1.3233
+ Const |     |  Equation Constant                         |          |  0.2492
+-------+-----+--------------------------------------------+----------+---------
+                              Log Water Sol (moles/L) at 25 dec C  =   -0.6530
+                              Water Solubility (mg/L) at 25 dec C  =    53607
+
+
+SMILES : Cc1ccc(S)c(C)c1
+CHEM   : M02
+MOL FOR: C8 H10 S1 
+MOL WT : 138.23
+-------+-----+--------------------------------------------+----------+---------
+ TYPE  | NUM |    WATER SOLUBILITY FRAGMENT DESCRIPTION   |  COEFF   |  VALUE  
+-------+-----+--------------------------------------------+----------+---------
+ Frag  |  2  |  -CH3    [aliphatic carbon]                |-0.3213   | -0.6425
+ Frag  |  3  |  Aromatic Carbon  (C-H type)               |-0.3359   | -1.0076
+ Frag  |  3  |  Aromatic Carbon  (C-substituent type)     |-0.5400   | -1.6199
+ Frag  |  1  |  -SH    [thiol, aromatic attach]           |-0.7201   | -0.7201
+ Const |     |  Equation Constant                         |          |  0.2492
+-------+-----+--------------------------------------------+----------+---------
+                              Log Water Sol (moles/L) at 25 dec C  =   -3.7409
+                              Water Solubility (mg/L) at 25 dec C  =   25.104
+
+
+SMILES : Cc1ccc(Sc3ccccc3N2CCNCC2)c(C)c1
+CHEM   : M03
+MOL FOR: C18 H22 N2 S1 
+MOL WT : 298.45
+-------+-----+--------------------------------------------+----------+---------
+ TYPE  | NUM |    WATER SOLUBILITY FRAGMENT DESCRIPTION   |  COEFF   |  VALUE  
+-------+-----+--------------------------------------------+----------+---------
+ Frag  |  2  |  -CH3    [aliphatic carbon]                |-0.3213   | -0.6425
+ Frag  |  1  |  -NH-    [aliphatic attach]                | 2.1357   |  2.1357
+ Frag  |  7  |  Aromatic Carbon  (C-H type)               |-0.3359   | -2.3510
+ Frag  |  1  |  -N    [aliphatic N, one aromatic attach]  | 1.2749   |  1.2749
+ Frag  |  5  |  Aromatic Carbon  (C-substituent type)     |-0.5400   | -2.6998
+ Frag  |  1  |  -S-   [aliphatic S, two aromatic attach]  |-0.2852   | -0.2852
+ Frag  |  4  |  -CH2-  [aliphatic carbon, cyclic]         |-0.3308   | -1.3233
+ Const |     |  Equation Constant                         |          |  0.2492
+-------+-----+--------------------------------------------+----------+---------
+                              Log Water Sol (moles/L) at 25 dec C  =   -3.6421
+                              Water Solubility (mg/L) at 25 dec C  =   68.048
+
+
+Experimental Water Solubility Database Match:
+  Name     :  PIPERAZINE
+  CAS Num  :  000110-85-0
+  Exp WSol :  1E+006 mg/L (25 deg C)
+  Exp Ref  :  MERCK INDEX (1996) 
+ 
+SMILES : C1CNCCN1
+CHEM   : M04
+MOL FOR: C4 H10 N2 
+MOL WT : 86.14
+-------+-----+--------------------------------------------+----------+---------
+ TYPE  | NUM |    WATER SOLUBILITY FRAGMENT DESCRIPTION   |  COEFF   |  VALUE  
+-------+-----+--------------------------------------------+----------+---------
+ Frag  |  2  |  -NH-    [aliphatic attach]                | 2.1357   |  4.2714
+ Frag  |  4  |  -CH2-  [aliphatic carbon, cyclic]         |-0.3308   | -1.3233
+ Const |     |  Equation Constant                         |          |  0.2492
+-------+-----+--------------------------------------------+----------+---------
+ NOTE  |     |  Maximum Solubility (1,000,000 mg/L) Applied!         |
+-------+-----+--------------------------------------------+----------+---------
+                              Log Water Sol (moles/L) at 25 dec C  =    1.0648
+                              Water Solubility (mg/L) at 25 dec C  =   1e+006
+
+
+SMILES : Cc1ccc(Sc2ccccc2Br)c(C)c1
+CHEM   : M05
+MOL FOR: C14 H13 Br1 S1 
+MOL WT : 293.22
+-------+-----+--------------------------------------------+----------+---------
+ TYPE  | NUM |    WATER SOLUBILITY FRAGMENT DESCRIPTION   |  COEFF   |  VALUE  
+-------+-----+--------------------------------------------+----------+---------
+ Frag  |  2  |  -CH3    [aliphatic carbon]                |-0.3213   | -0.6425
+ Frag  |  7  |  Aromatic Carbon  (C-H type)               |-0.3359   | -2.3510
+ Frag  |  1  |  -Br     [bromine, aromatic attach]        |-0.5661   | -0.5661
+ Frag  |  5  |  Aromatic Carbon  (C-substituent type)     |-0.5400   | -2.6998
+ Frag  |  1  |  -S-   [aliphatic S, two aromatic attach]  |-0.2852   | -0.2852
+ Const |     |  Equation Constant                         |          |  0.2492
+-------+-----+--------------------------------------------+----------+---------
+                              Log Water Sol (moles/L) at 25 dec C  =   -6.2954
+                              Water Solubility (mg/L) at 25 dec C  =  0.14851
+
+
+SMILES : Cc1ccc(Sc2ccccc2N)c(C)c1
+CHEM   : M06
+MOL FOR: C14 H15 N1 S1 
+MOL WT : 229.34
+-------+-----+--------------------------------------------+----------+---------
+ TYPE  | NUM |    WATER SOLUBILITY FRAGMENT DESCRIPTION   |  COEFF   |  VALUE  
+-------+-----+--------------------------------------------+----------+---------
+ Frag  |  2  |  -CH3    [aliphatic carbon]                |-0.3213   | -0.6425
+ Frag  |  7  |  Aromatic Carbon  (C-H type)               |-0.3359   | -2.3510
+ Frag  |  1  |  -N    [aliphatic N, one aromatic attach]  | 1.2749   |  1.2749
+ Frag  |  5  |  Aromatic Carbon  (C-substituent type)     |-0.5400   | -2.6998
+ Frag  |  1  |  -S-   [aliphatic S, two aromatic attach]  |-0.2852   | -0.2852
+ Const |     |  Equation Constant                         |          |  0.2492
+-------+-----+--------------------------------------------+----------+---------
+                              Log Water Sol (moles/L) at 25 dec C  =   -4.4544
+                              Water Solubility (mg/L) at 25 dec C  =    8.055
+
+
+SMILES : CLCCNCCCL
+CHEM   : M07
+MOL FOR: C4 H9 CL2 N1 
+MOL WT : 142.03
+-------+-----+--------------------------------------------+----------+---------
+ TYPE  | NUM |    WATER SOLUBILITY FRAGMENT DESCRIPTION   |  COEFF   |  VALUE  
+-------+-----+--------------------------------------------+----------+---------
+ Frag  |  4  |  -CH2-   [aliphatic carbon]                |-0.5370   | -2.1481
+ Frag  |  1  |  -NH-    [aliphatic attach]                | 2.1357   |  2.1357
+ Frag  |  2  |  -CL     [chlorine, aliphatic attach]      |-0.2872   | -0.5744
+ Const |     |  Equation Constant                         |          |  0.2492
+-------+-----+--------------------------------------------+----------+---------
+                              Log Water Sol (moles/L) at 25 dec C  =   -0.3376
+                              Water Solubility (mg/L) at 25 dec C  =    65286
+
+
+SMILES : Nc1ccccc1I
+CHEM   : M08
+MOL FOR: C6 H6 I1 N1 
+MOL WT : 219.03
+-------+-----+--------------------------------------------+----------+---------
+ TYPE  | NUM |    WATER SOLUBILITY FRAGMENT DESCRIPTION   |  COEFF   |  VALUE  
+-------+-----+--------------------------------------------+----------+---------
+ Frag  |  4  |  Aromatic Carbon  (C-H type)               |-0.3359   | -1.3435
+ Frag  |  1  |  -N    [aliphatic N, one aromatic attach]  | 1.2749   |  1.2749
+ Frag  |  2  |  Aromatic Carbon  (C-substituent type)     |-0.5400   | -1.0799
+ Frag  |  1  |  -I      [aromatic attach]                 |-1.4069   | -1.4069
+ Const |     |  Equation Constant                         |          |  0.2492
+-------+-----+--------------------------------------------+----------+---------
+                              Log Water Sol (moles/L) at 25 dec C  =   -2.3061
+                              Water Solubility (mg/L) at 25 dec C  =   1082.3
+
+
+SMILES : Cc1ccc(N)c(C)c1
+CHEM   : M09
+MOL FOR: C8 H11 N1 
+MOL WT : 121.18
+-------+-----+--------------------------------------------+----------+---------
+ TYPE  | NUM |    WATER SOLUBILITY FRAGMENT DESCRIPTION   |  COEFF   |  VALUE  
+-------+-----+--------------------------------------------+----------+---------
+ Frag  |  2  |  -CH3    [aliphatic carbon]                |-0.3213   | -0.6425
+ Frag  |  3  |  Aromatic Carbon  (C-H type)               |-0.3359   | -1.0076
+ Frag  |  1  |  -N    [aliphatic N, one aromatic attach]  | 1.2749   |  1.2749
+ Frag  |  3  |  Aromatic Carbon  (C-substituent type)     |-0.5400   | -1.6199
+ Const |     |  Equation Constant                         |          |  0.2492
+-------+-----+--------------------------------------------+----------+---------
+                              Log Water Sol (moles/L) at 25 dec C  =   -1.7459
+                              Water Solubility (mg/L) at 25 dec C  =   2175.5
+
+
+SMILES : Nc1ccccc1S
+CHEM   : M10
+MOL FOR: C6 H7 N1 S1 
+MOL WT : 125.19
+-------+-----+--------------------------------------------+----------+---------
+ TYPE  | NUM |    WATER SOLUBILITY FRAGMENT DESCRIPTION   |  COEFF   |  VALUE  
+-------+-----+--------------------------------------------+----------+---------
+ Frag  |  4  |  Aromatic Carbon  (C-H type)               |-0.3359   | -1.3435
+ Frag  |  1  |  -N    [aliphatic N, one aromatic attach]  | 1.2749   |  1.2749
+ Frag  |  2  |  Aromatic Carbon  (C-substituent type)     |-0.5400   | -1.0799
+ Frag  |  1  |  -SH    [thiol, aromatic attach]           |-0.7201   | -0.7201
+ Const |     |  Equation Constant                         |          |  0.2492
+-------+-----+--------------------------------------------+----------+---------
+                              Log Water Sol (moles/L) at 25 dec C  =   -1.6193
+                              Water Solubility (mg/L) at 25 dec C  =   3007.7
+
+
+SMILES : Sc2ccccc2N1CCNCC1
+CHEM   : M11
+MOL FOR: C10 H14 N2 S1 
+MOL WT : 194.30
+-------+-----+--------------------------------------------+----------+---------
+ TYPE  | NUM |    WATER SOLUBILITY FRAGMENT DESCRIPTION   |  COEFF   |  VALUE  
+-------+-----+--------------------------------------------+----------+---------
+ Frag  |  1  |  -NH-    [aliphatic attach]                | 2.1357   |  2.1357
+ Frag  |  4  |  Aromatic Carbon  (C-H type)               |-0.3359   | -1.3435
+ Frag  |  1  |  -N    [aliphatic N, one aromatic attach]  | 1.2749   |  1.2749
+ Frag  |  2  |  Aromatic Carbon  (C-substituent type)     |-0.5400   | -1.0799
+ Frag  |  1  |  -SH    [thiol, aromatic attach]           |-0.7201   | -0.7201
+ Frag  |  4  |  -CH2-  [aliphatic carbon, cyclic]         |-0.3308   | -1.3233
+ Const |     |  Equation Constant                         |          |  0.2492
+-------+-----+--------------------------------------------+----------+---------
+                              Log Water Sol (moles/L) at 25 dec C  =   -0.8070
+                              Water Solubility (mg/L) at 25 dec C  =    30303
+
+

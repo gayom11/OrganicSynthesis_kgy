@@ -1,0 +1,40 @@
+﻿split,feature_kind,feature,count,count_with_yield,fraction_of_split
+train,부분구조,aryl_thioether,57591,15759,0.031652
+train,부분구조,diaryl_thioether,12060,3452,0.006628
+train,부분구조,piperazine_ring,84831,24407,0.046623
+train,부분구조,n_aryl_piperazine,48274,14430,0.026531
+train,부분구조,biaryl_amine,85016,29997,0.046724
+train,부분구조,amide,661057,198040,0.363314
+train,부분구조,free_thiol,26811,7621,0.014735
+train,부분구조,aryl_halide,779875,246797,0.428616
+train,부분구조,bis_chloroethyl_amine,966,239,0.000531
+train,부분구조,primary_aryl_amine,242038,78483,0.133023
+train,반응 유형 후보,aryl_CS_coupling_candidate,33755,9462,0.018552
+train,반응 유형 후보,piperazine_ring_formation_candidate,378,94,0.000208
+train,반응 유형 후보,n_aryl_piperazine_formation_candidate,26964,7893,0.014819
+valid,부분구조,aryl_thioether,7166,1970,0.031507
+valid,부분구조,diaryl_thioether,1484,424,0.006525
+valid,부분구조,piperazine_ring,10907,3072,0.047956
+valid,부분구조,n_aryl_piperazine,6132,1813,0.026961
+valid,부분구조,biaryl_amine,10745,3790,0.047243
+valid,부분구조,amide,82725,24688,0.363724
+valid,부분구조,free_thiol,3350,938,0.014729
+valid,부분구조,aryl_halide,97592,30933,0.429091
+valid,부분구조,bis_chloroethyl_amine,135,36,0.000594
+valid,부분구조,primary_aryl_amine,30293,9691,0.133192
+valid,반응 유형 후보,aryl_CS_coupling_candidate,4207,1170,0.018497
+valid,반응 유형 후보,piperazine_ring_formation_candidate,63,16,0.000277
+valid,반응 유형 후보,n_aryl_piperazine_formation_candidate,3336,988,0.014668
+test,부분구조,aryl_thioether,7230,1986,0.031789
+test,부분구조,diaryl_thioether,1540,465,0.006771
+test,부분구조,piperazine_ring,10675,2995,0.046936
+test,부분구조,n_aryl_piperazine,6074,1766,0.026706
+test,부분구조,biaryl_amine,10550,3666,0.046386
+test,부분구조,amide,83074,24786,0.365258
+test,부분구조,free_thiol,3261,922,0.014338
+test,부분구조,aryl_halide,97163,30527,0.427205
+test,부분구조,bis_chloroethyl_amine,129,45,0.000567
+test,부분구조,primary_aryl_amine,30109,9782,0.132383
+test,반응 유형 후보,aryl_CS_coupling_candidate,4205,1176,0.018488
+test,반응 유형 후보,piperazine_ring_formation_candidate,56,19,0.000246
+test,반응 유형 후보,n_aryl_piperazine_formation_candidate,3335,949,0.014663

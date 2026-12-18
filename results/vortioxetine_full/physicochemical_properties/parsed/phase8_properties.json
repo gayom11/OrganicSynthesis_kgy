@@ -1,0 +1,1357 @@
+{
+ "generated_at": "2026-12-16T02:22:30",
+ "source_manifest": "run_manifest.json",
+ "modules_parsed": [
+  "KOWWIN",
+  "MPBPWIN",
+  "WATERNT",
+  "WSKOWWIN"
+ ],
+ "record_counts": {
+  "MPBPWIN": 11,
+  "KOWWIN": 11,
+  "WSKOWWIN": 11,
+  "WATERNT": 11
+ },
+ "coverage": {
+  "expected_molecules": [
+   "M01",
+   "M02",
+   "M03",
+   "M04",
+   "M05",
+   "M06",
+   "M07",
+   "M08",
+   "M09",
+   "M10",
+   "M11"
+  ],
+  "parsed_molecules": [
+   "M01",
+   "M02",
+   "M03",
+   "M04",
+   "M05",
+   "M06",
+   "M07",
+   "M08",
+   "M09",
+   "M10",
+   "M11"
+  ],
+  "missing": [],
+  "unexpected": []
+ },
+ "problems": [],
+ "value_separation_note": "experimental_database 는 EPI Suite 내장 실험값이고 estimated 는 모델 예측값이다. 두 값을 섞지 않는다.",
+ "molecules": {
+  "M01": {
+   "molecule_key": "M01",
+   "smiles": "Brc2ccccc2N1CCNCC1",
+   "molecular_formula": "C10 H13 Br1 N2",
+   "molecular_weight": 241.13,
+   "modules": {
+    "MPBPWIN": {
+     "experimental_database": {
+      "matched": false,
+      "note": "EPI Suite 실험값 데이터베이스에 구조 일치 항목이 없다."
+     },
+     "estimated": {
+      "boiling_point": {
+       "value_c": 313.16,
+       "unit": "deg C",
+       "method": "Adapted Stein and Brown Method",
+       "kelvin_corrected": 586.32,
+       "kelvin_uncorrected": 639.7,
+       "condition": {
+        "value": "정상 끓는점 (1 atm = 760 mm Hg)",
+        "basis": "MPBPWIN 의 끓는점 추정법은 Stein and Brown 의 'Estimation of Normal Boiling Points' 를 각색한 방법이다. normal boiling point 는 정의상 1 atm 에서의 끓는점이다.",
+        "printed_in_output": false,
+        "caution": "프로그램 출력에는 압력이 명시되지 않는다. 고온에서 분해될 수 있는 물질의 예측 끓는점을 실제 증류 가능 온도로 해석하지 않는다."
+       }
+      },
+      "melting_point": {
+       "value_c": 106.1,
+       "unit": "deg C",
+       "method": "Weighted Value",
+       "joback_c": 216.84,
+       "gold_ogle_c": 69.19,
+       "mean_c": 143.02,
+       "method_spread_c": 147.65,
+       "condition": {
+        "value": "1 atm, 순수 고체의 정상 녹는점",
+        "basis": "MPBPWIN 은 Joback 법과 Gold and Ogle 법의 평균으로 녹는점을 추정한다.",
+        "printed_in_output": false
+       }
+      },
+      "vapor_pressure": {
+       "selected_mmhg": 0.000155,
+       "selected_pa": 0.0207,
+       "method": "Modified Grain Method",
+       "antoine_mmhg": 0.000108,
+       "modified_grain_mmhg": 0.000155,
+       "mackay_mmhg": 0.000292,
+       "temperature_c": 25.0,
+       "boiling_point_used_c": 313.16,
+       "boiling_point_used_source": "estimated",
+       "melting_point_used_c": 106.1,
+       "melting_point_used_source": "estimated",
+       "subcooled_liquid_mmhg": 0.000968,
+       "subcooled_liquid_note": "과냉각 액체 증기압은 고체의 증기압과 다른 양이다. 혼동하지 않는다.",
+       "condition_note": "증기압은 25.0 °C 기준이며, 계산에 사용한 끓는점·녹는점의 출처를 함께 기록했다. 예측 BP/MP 를 입력으로 쓴 경우 불확실성이 누적된다."
+      }
+     }
+    },
+    "KOWWIN": {
+     "experimental_database": {
+      "matched": false,
+      "note": "EPI Suite 실험값 데이터베이스에 구조 일치 항목이 없다."
+     },
+     "estimated": {
+      "log_kow": {
+       "value": 2.4342,
+       "unit": "무차원 (log10)",
+       "method": "KOWWIN 단편 기여법 (atom/fragment contribution)",
+       "definition_note": "log Kow 는 중성 분자의 옥탄올-물 분배계수다. 특정 pH 에서 이온화를 반영하는 log D 와 다르다."
+      }
+     }
+    },
+    "WSKOWWIN": {
+     "experimental_database": {
+      "matched": false,
+      "note": "EPI Suite 실험값 데이터베이스에 구조 일치 항목이 없다."
+     },
+     "estimated": {
+      "water_solubility": {
+       "value_mg_l": 2249.0,
+       "unit": "mg/L",
+       "temperature_c": 25.0,
+       "log_mol_l": -2.03,
+       "method": "WSKOWWIN (log Kow 기반 회귀식)",
+       "equation": "Log S (mol/L) = 0.796 - 0.854 log Kow - 0.00728 MW + Correction",
+       "log_kow_used": 2.43,
+       "log_kow_used_is_experimental": false,
+       "log_kow_estimated": 2.43,
+       "log_kow_experimental": null,
+       "correction_note": "녹는점을 쓰지 않는 식인지 여부가 equation 문자열에 들어 있다. 고체와 액체에 적용되는 식이 다르다."
+      }
+     }
+    },
+    "WATERNT": {
+     "experimental_database": {
+      "matched": false,
+      "note": "EPI Suite 실험값 데이터베이스에 구조 일치 항목이 없다."
+     },
+     "estimated": {
+      "water_solubility_fragment": {
+       "value_mg_l": null,
+       "unit": "mg/L",
+       "method": "WATERNT 단편 기여법"
+      }
+     }
+    }
+   }
+  },
+  "M02": {
+   "molecule_key": "M02",
+   "smiles": "Cc1ccc(S)c(C)c1",
+   "molecular_formula": "C8 H10 S1",
+   "molecular_weight": 138.23,
+   "modules": {
+    "MPBPWIN": {
+     "experimental_database": {
+      "matched": false,
+      "note": "EPI Suite 실험값 데이터베이스에 구조 일치 항목이 없다."
+     },
+     "estimated": {
+      "boiling_point": {
+       "value_c": 216.25,
+       "unit": "deg C",
+       "method": "Adapted Stein and Brown Method",
+       "kelvin_corrected": 489.41,
+       "kelvin_uncorrected": 497.5,
+       "condition": {
+        "value": "정상 끓는점 (1 atm = 760 mm Hg)",
+        "basis": "MPBPWIN 의 끓는점 추정법은 Stein and Brown 의 'Estimation of Normal Boiling Points' 를 각색한 방법이다. normal boiling point 는 정의상 1 atm 에서의 끓는점이다.",
+        "printed_in_output": false,
+        "caution": "프로그램 출력에는 압력이 명시되지 않는다. 고온에서 분해될 수 있는 물질의 예측 끓는점을 실제 증류 가능 온도로 해석하지 않는다."
+       }
+      },
+      "melting_point": {
+       "value_c": 3.64,
+       "unit": "deg C",
+       "method": "Mean Value",
+       "joback_c": -5.32,
+       "gold_ogle_c": 12.61,
+       "mean_c": 3.64,
+       "method_spread_c": 17.93,
+       "condition": {
+        "value": "1 atm, 순수 고체의 정상 녹는점",
+        "basis": "MPBPWIN 은 Joback 법과 Gold and Ogle 법의 평균으로 녹는점을 추정한다.",
+        "printed_in_output": false
+       }
+      },
+      "vapor_pressure": {
+       "selected_mmhg": 0.159,
+       "selected_pa": 21.2,
+       "method": "Mean of Antoine & Grain methods",
+       "antoine_mmhg": 0.17,
+       "modified_grain_mmhg": 0.147,
+       "mackay_mmhg": 0.246,
+       "temperature_c": 25.0,
+       "boiling_point_used_c": 216.25,
+       "boiling_point_used_source": "estimated",
+       "melting_point_used_c": null,
+       "melting_point_used_source": null,
+       "subcooled_liquid_mmhg": null,
+       "subcooled_liquid_note": "과냉각 액체 증기압은 고체의 증기압과 다른 양이다. 혼동하지 않는다.",
+       "condition_note": "증기압은 25.0 °C 기준이며, 계산에 사용한 끓는점·녹는점의 출처를 함께 기록했다. 예측 BP/MP 를 입력으로 쓴 경우 불확실성이 누적된다."
+      }
+     }
+    },
+    "KOWWIN": {
+     "experimental_database": {
+      "matched": false,
+      "note": "EPI Suite 실험값 데이터베이스에 구조 일치 항목이 없다."
+     },
+     "estimated": {
+      "log_kow": {
+       "value": 3.7801,
+       "unit": "무차원 (log10)",
+       "method": "KOWWIN 단편 기여법 (atom/fragment contribution)",
+       "definition_note": "log Kow 는 중성 분자의 옥탄올-물 분배계수다. 특정 pH 에서 이온화를 반영하는 log D 와 다르다."
+      }
+     }
+    },
+    "WSKOWWIN": {
+     "experimental_database": {
+      "matched": false,
+      "note": "EPI Suite 실험값 데이터베이스에 구조 일치 항목이 없다."
+     },
+     "estimated": {
+      "water_solubility": {
+       "value_mg_l": 50.36,
+       "unit": "mg/L",
+       "temperature_c": 25.0,
+       "log_mol_l": -3.439,
+       "method": "WSKOWWIN (log Kow 기반 회귀식)",
+       "equation": "Log S (mol/L) = 0.796 - 0.854 log Kow - 0.00728 MW + Correction",
+       "log_kow_used": 3.78,
+       "log_kow_used_is_experimental": false,
+       "log_kow_estimated": 3.78,
+       "log_kow_experimental": null,
+       "correction_note": "녹는점을 쓰지 않는 식인지 여부가 equation 문자열에 들어 있다. 고체와 액체에 적용되는 식이 다르다."
+      }
+     }
+    },
+    "WATERNT": {
+     "experimental_database": {
+      "matched": false,
+      "note": "EPI Suite 실험값 데이터베이스에 구조 일치 항목이 없다."
+     },
+     "estimated": {
+      "water_solubility_fragment": {
+       "value_mg_l": null,
+       "unit": "mg/L",
+       "method": "WATERNT 단편 기여법"
+      }
+     }
+    }
+   }
+  },
+  "M03": {
+   "molecule_key": "M03",
+   "smiles": "Cc1ccc(Sc3ccccc3N2CCNCC2)c(C)c1",
+   "molecular_formula": "C18 H22 N2 S1",
+   "molecular_weight": 298.45,
+   "modules": {
+    "MPBPWIN": {
+     "experimental_database": {
+      "matched": false,
+      "note": "EPI Suite 실험값 데이터베이스에 구조 일치 항목이 없다."
+     },
+     "estimated": {
+      "boiling_point": {
+       "value_c": 425.93,
+       "unit": "deg C",
+       "method": "Adapted Stein and Brown Method",
+       "kelvin_corrected": 699.09,
+       "kelvin_uncorrected": 869.1,
+       "condition": {
+        "value": "정상 끓는점 (1 atm = 760 mm Hg)",
+        "basis": "MPBPWIN 의 끓는점 추정법은 Stein and Brown 의 'Estimation of Normal Boiling Points' 를 각색한 방법이다. normal boiling point 는 정의상 1 atm 에서의 끓는점이다.",
+        "printed_in_output": false,
+        "caution": "프로그램 출력에는 압력이 명시되지 않는다. 고온에서 분해될 수 있는 물질의 예측 끓는점을 실제 증류 가능 온도로 해석하지 않는다."
+       }
+      },
+      "melting_point": {
+       "value_c": 174.64,
+       "unit": "deg C",
+       "method": "Weighted Value",
+       "joback_c": 333.06,
+       "gold_ogle_c": 135.04,
+       "mean_c": 234.05,
+       "method_spread_c": 198.02,
+       "condition": {
+        "value": "1 atm, 순수 고체의 정상 녹는점",
+        "basis": "MPBPWIN 은 Joback 법과 Gold and Ogle 법의 평균으로 녹는점을 추정한다.",
+        "printed_in_output": false
+       }
+      },
+      "vapor_pressure": {
+       "selected_mmhg": 5.43e-08,
+       "selected_pa": 7.24e-06,
+       "method": "Modified Grain Method",
+       "antoine_mmhg": 6.74e-09,
+       "modified_grain_mmhg": 5.43e-08,
+       "mackay_mmhg": 1.33e-07,
+       "temperature_c": 25.0,
+       "boiling_point_used_c": 425.93,
+       "boiling_point_used_source": "estimated",
+       "melting_point_used_c": 174.64,
+       "melting_point_used_source": "estimated",
+       "subcooled_liquid_mmhg": 1.93e-06,
+       "subcooled_liquid_note": "과냉각 액체 증기압은 고체의 증기압과 다른 양이다. 혼동하지 않는다.",
+       "condition_note": "증기압은 25.0 °C 기준이며, 계산에 사용한 끓는점·녹는점의 출처를 함께 기록했다. 예측 BP/MP 를 입력으로 쓴 경우 불확실성이 누적된다."
+      }
+     }
+    },
+    "KOWWIN": {
+     "experimental_database": {
+      "matched": false,
+      "note": "EPI Suite 실험값 데이터베이스에 구조 일치 항목이 없다."
+     },
+     "estimated": {
+      "log_kow": {
+       "value": 4.9363,
+       "unit": "무차원 (log10)",
+       "method": "KOWWIN 단편 기여법 (atom/fragment contribution)",
+       "definition_note": "log Kow 는 중성 분자의 옥탄올-물 분배계수다. 특정 pH 에서 이온화를 반영하는 log D 와 다르다."
+      }
+     }
+    },
+    "WSKOWWIN": {
+     "experimental_database": {
+      "matched": false,
+      "note": "EPI Suite 실험값 데이터베이스에 구조 일치 항목이 없다."
+     },
+     "estimated": {
+      "water_solubility": {
+       "value_mg_l": 7.772,
+       "unit": "mg/L",
+       "temperature_c": 25.0,
+       "log_mol_l": -4.584,
+       "method": "WSKOWWIN (log Kow 기반 회귀식)",
+       "equation": "Log S (mol/L) = 0.796 - 0.854 log Kow - 0.00728 MW + Correction",
+       "log_kow_used": 4.94,
+       "log_kow_used_is_experimental": false,
+       "log_kow_estimated": 4.94,
+       "log_kow_experimental": null,
+       "correction_note": "녹는점을 쓰지 않는 식인지 여부가 equation 문자열에 들어 있다. 고체와 액체에 적용되는 식이 다르다."
+      }
+     }
+    },
+    "WATERNT": {
+     "experimental_database": {
+      "matched": false,
+      "note": "EPI Suite 실험값 데이터베이스에 구조 일치 항목이 없다."
+     },
+     "estimated": {
+      "water_solubility_fragment": {
+       "value_mg_l": null,
+       "unit": "mg/L",
+       "method": "WATERNT 단편 기여법"
+      }
+     }
+    }
+   }
+  },
+  "M04": {
+   "molecule_key": "M04",
+   "smiles": "C1CNCCN1",
+   "molecular_formula": "C4 H10 N2",
+   "molecular_weight": 86.14,
+   "modules": {
+    "MPBPWIN": {
+     "experimental_database": {
+      "matched": true,
+      "name": "PIPERAZINE",
+      "cas_number": "000110-85-0",
+      "melting_point_c": 106.0,
+      "boiling_point_c": 146.0,
+      "vapor_pressure_mmhg": 0.16,
+      "vapor_pressure_pa": 21.3,
+      "vapor_pressure_temp_c": 20.0,
+      "vapor_pressure_ref": "MJOS,K (1978)",
+      "log_kow": null,
+      "log_kow_ref": null,
+      "water_solubility_mg_l": null,
+      "water_solubility_temp_c": null,
+      "water_solubility_ref": null,
+      "source": "EPI Suite 내장 실험값 데이터베이스 (예측값이 아니다)"
+     },
+     "estimated": {
+      "boiling_point": {
+       "value_c": 163.75,
+       "unit": "deg C",
+       "method": "Adapted Stein and Brown Method",
+       "kelvin_corrected": 436.91,
+       "kelvin_uncorrected": 434.94,
+       "condition": {
+        "value": "정상 끓는점 (1 atm = 760 mm Hg)",
+        "basis": "MPBPWIN 의 끓는점 추정법은 Stein and Brown 의 'Estimation of Normal Boiling Points' 를 각색한 방법이다. normal boiling point 는 정의상 1 atm 에서의 끓는점이다.",
+        "printed_in_output": false,
+        "caution": "프로그램 출력에는 압력이 명시되지 않는다. 고온에서 분해될 수 있는 물질의 예측 끓는점을 실제 증류 가능 온도로 해석하지 않는다."
+       }
+      },
+      "melting_point": {
+       "value_c": 7.3,
+       "unit": "deg C",
+       "method": "Weighted Value",
+       "joback_c": 83.36,
+       "gold_ogle_c": -18.05,
+       "mean_c": 32.66,
+       "method_spread_c": 101.41,
+       "condition": {
+        "value": "1 atm, 순수 고체의 정상 녹는점",
+        "basis": "MPBPWIN 은 Joback 법과 Gold and Ogle 법의 평균으로 녹는점을 추정한다.",
+        "printed_in_output": false
+       }
+      },
+      "vapor_pressure": {
+       "selected_mmhg": 0.712,
+       "selected_pa": 94.9,
+       "method": "Modified Grain Method",
+       "antoine_mmhg": 0.842,
+       "modified_grain_mmhg": 0.712,
+       "mackay_mmhg": 1.0,
+       "temperature_c": 25.0,
+       "boiling_point_used_c": 146.0,
+       "boiling_point_used_source": "exp database",
+       "melting_point_used_c": 106.0,
+       "melting_point_used_source": "exp database",
+       "subcooled_liquid_mmhg": 1.01,
+       "subcooled_liquid_note": "과냉각 액체 증기압은 고체의 증기압과 다른 양이다. 혼동하지 않는다.",
+       "condition_note": "증기압은 25.0 °C 기준이며, 계산에 사용한 끓는점·녹는점의 출처를 함께 기록했다. 예측 BP/MP 를 입력으로 쓴 경우 불확실성이 누적된다."
+      }
+     }
+    },
+    "KOWWIN": {
+     "experimental_database": {
+      "matched": true,
+      "name": "PIPERAZINE",
+      "cas_number": "000110-85-0",
+      "melting_point_c": null,
+      "boiling_point_c": null,
+      "vapor_pressure_mmhg": null,
+      "vapor_pressure_pa": null,
+      "vapor_pressure_temp_c": null,
+      "vapor_pressure_ref": null,
+      "log_kow": -1.5,
+      "log_kow_ref": "HANSCH,C ET AL. (1995)",
+      "water_solubility_mg_l": null,
+      "water_solubility_temp_c": null,
+      "water_solubility_ref": null,
+      "source": "EPI Suite 내장 실험값 데이터베이스 (예측값이 아니다)"
+     },
+     "estimated": {
+      "log_kow": {
+       "value": -0.799,
+       "unit": "무차원 (log10)",
+       "method": "KOWWIN 단편 기여법 (atom/fragment contribution)",
+       "definition_note": "log Kow 는 중성 분자의 옥탄올-물 분배계수다. 특정 pH 에서 이온화를 반영하는 log D 와 다르다."
+      }
+     }
+    },
+    "WSKOWWIN": {
+     "experimental_database": {
+      "matched": true,
+      "name": "PIPERAZINE",
+      "cas_number": "000110-85-0",
+      "melting_point_c": null,
+      "boiling_point_c": null,
+      "vapor_pressure_mmhg": null,
+      "vapor_pressure_pa": null,
+      "vapor_pressure_temp_c": null,
+      "vapor_pressure_ref": null,
+      "log_kow": null,
+      "log_kow_ref": null,
+      "water_solubility_mg_l": 1000000.0,
+      "water_solubility_temp_c": 25.0,
+      "water_solubility_ref": "MERCK INDEX (1996)",
+      "source": "EPI Suite 내장 실험값 데이터베이스 (예측값이 아니다)"
+     },
+     "estimated": {
+      "water_solubility": {
+       "value_mg_l": 1000000.0,
+       "unit": "mg/L",
+       "temperature_c": 25.0,
+       "log_mol_l": 2.458,
+       "method": "WSKOWWIN (log Kow 기반 회귀식)",
+       "equation": "Log S (mol/L) = 0.796 - 0.854 log Kow - 0.00728 MW + Correction",
+       "log_kow_used": -1.5,
+       "log_kow_used_is_experimental": true,
+       "log_kow_estimated": -0.8,
+       "log_kow_experimental": -1.5,
+       "correction_note": "녹는점을 쓰지 않는 식인지 여부가 equation 문자열에 들어 있다. 고체와 액체에 적용되는 식이 다르다."
+      }
+     }
+    },
+    "WATERNT": {
+     "experimental_database": {
+      "matched": true,
+      "name": "PIPERAZINE",
+      "cas_number": "000110-85-0",
+      "melting_point_c": null,
+      "boiling_point_c": null,
+      "vapor_pressure_mmhg": null,
+      "vapor_pressure_pa": null,
+      "vapor_pressure_temp_c": null,
+      "vapor_pressure_ref": null,
+      "log_kow": null,
+      "log_kow_ref": null,
+      "water_solubility_mg_l": 1000000.0,
+      "water_solubility_temp_c": 25.0,
+      "water_solubility_ref": "MERCK INDEX (1996)",
+      "source": "EPI Suite 내장 실험값 데이터베이스 (예측값이 아니다)"
+     },
+     "estimated": {
+      "water_solubility_fragment": {
+       "value_mg_l": null,
+       "unit": "mg/L",
+       "method": "WATERNT 단편 기여법"
+      }
+     }
+    }
+   }
+  },
+  "M05": {
+   "molecule_key": "M05",
+   "smiles": "Cc1ccc(Sc2ccccc2Br)c(C)c1",
+   "molecular_formula": "C14 H13 Br1 S1",
+   "molecular_weight": 293.22,
+   "modules": {
+    "MPBPWIN": {
+     "experimental_database": {
+      "matched": false,
+      "note": "EPI Suite 실험값 데이터베이스에 구조 일치 항목이 없다."
+     },
+     "estimated": {
+      "boiling_point": {
+       "value_c": 357.81,
+       "unit": "deg C",
+       "method": "Adapted Stein and Brown Method",
+       "kelvin_corrected": 630.97,
+       "kelvin_uncorrected": 726.92,
+       "condition": {
+        "value": "정상 끓는점 (1 atm = 760 mm Hg)",
+        "basis": "MPBPWIN 의 끓는점 추정법은 Stein and Brown 의 'Estimation of Normal Boiling Points' 를 각색한 방법이다. normal boiling point 는 정의상 1 atm 에서의 끓는점이다.",
+        "printed_in_output": false,
+        "caution": "프로그램 출력에는 압력이 명시되지 않는다. 고온에서 분해될 수 있는 물질의 예측 끓는점을 실제 증류 가능 온도로 해석하지 않는다."
+       }
+      },
+      "melting_point": {
+       "value_c": 116.5,
+       "unit": "deg C",
+       "method": "Weighted Value",
+       "joback_c": 158.98,
+       "gold_ogle_c": 95.26,
+       "mean_c": 127.12,
+       "method_spread_c": 63.72,
+       "condition": {
+        "value": "1 atm, 순수 고체의 정상 녹는점",
+        "basis": "MPBPWIN 은 Joback 법과 Gold and Ogle 법의 평균으로 녹는점을 추정한다.",
+        "printed_in_output": false
+       }
+      },
+      "vapor_pressure": {
+       "selected_mmhg": 1.07e-05,
+       "selected_pa": 0.00143,
+       "method": "Modified Grain Method",
+       "antoine_mmhg": 4.51e-06,
+       "modified_grain_mmhg": 1.07e-05,
+       "mackay_mmhg": 2.14e-05,
+       "temperature_c": 25.0,
+       "boiling_point_used_c": 357.81,
+       "boiling_point_used_source": "estimated",
+       "melting_point_used_c": 116.5,
+       "melting_point_used_source": "estimated",
+       "subcooled_liquid_mmhg": 8.61e-05,
+       "subcooled_liquid_note": "과냉각 액체 증기압은 고체의 증기압과 다른 양이다. 혼동하지 않는다.",
+       "condition_note": "증기압은 25.0 °C 기준이며, 계산에 사용한 끓는점·녹는점의 출처를 함께 기록했다. 예측 BP/MP 를 입력으로 쓴 경우 불확실성이 누적된다."
+      }
+     }
+    },
+    "KOWWIN": {
+     "experimental_database": {
+      "matched": false,
+      "note": "EPI Suite 실험값 데이터베이스에 구조 일치 항목이 없다."
+     },
+     "estimated": {
+      "log_kow": {
+       "value": 6.2751,
+       "unit": "무차원 (log10)",
+       "method": "KOWWIN 단편 기여법 (atom/fragment contribution)",
+       "definition_note": "log Kow 는 중성 분자의 옥탄올-물 분배계수다. 특정 pH 에서 이온화를 반영하는 log D 와 다르다."
+      }
+     }
+    },
+    "WSKOWWIN": {
+     "experimental_database": {
+      "matched": false,
+      "note": "EPI Suite 실험값 데이터베이스에 구조 일치 항목이 없다."
+     },
+     "estimated": {
+      "water_solubility": {
+       "value_mg_l": 0.05883,
+       "unit": "mg/L",
+       "temperature_c": 25.0,
+       "log_mol_l": -6.698,
+       "method": "WSKOWWIN (log Kow 기반 회귀식)",
+       "equation": "Log S (mol/L) = 0.796 - 0.854 log Kow - 0.00728 MW + Correction",
+       "log_kow_used": 6.28,
+       "log_kow_used_is_experimental": false,
+       "log_kow_estimated": 6.28,
+       "log_kow_experimental": null,
+       "correction_note": "녹는점을 쓰지 않는 식인지 여부가 equation 문자열에 들어 있다. 고체와 액체에 적용되는 식이 다르다."
+      }
+     }
+    },
+    "WATERNT": {
+     "experimental_database": {
+      "matched": false,
+      "note": "EPI Suite 실험값 데이터베이스에 구조 일치 항목이 없다."
+     },
+     "estimated": {
+      "water_solubility_fragment": {
+       "value_mg_l": null,
+       "unit": "mg/L",
+       "method": "WATERNT 단편 기여법"
+      }
+     }
+    }
+   }
+  },
+  "M06": {
+   "molecule_key": "M06",
+   "smiles": "Cc1ccc(Sc2ccccc2N)c(C)c1",
+   "molecular_formula": "C14 H15 N1 S1",
+   "molecular_weight": 229.34,
+   "modules": {
+    "MPBPWIN": {
+     "experimental_database": {
+      "matched": false,
+      "note": "EPI Suite 실험값 데이터베이스에 구조 일치 항목이 없다."
+     },
+     "estimated": {
+      "boiling_point": {
+       "value_c": 369.68,
+       "unit": "deg C",
+       "method": "Adapted Stein and Brown Method",
+       "kelvin_corrected": 642.84,
+       "kelvin_uncorrected": 751.7,
+       "condition": {
+        "value": "정상 끓는점 (1 atm = 760 mm Hg)",
+        "basis": "MPBPWIN 의 끓는점 추정법은 Stein and Brown 의 'Estimation of Normal Boiling Points' 를 각색한 방법이다. normal boiling point 는 정의상 1 atm 에서의 끓는점이다.",
+        "printed_in_output": false,
+        "caution": "프로그램 출력에는 압력이 명시되지 않는다. 고온에서 분해될 수 있는 물질의 예측 끓는점을 실제 증류 가능 온도로 해석하지 않는다."
+       }
+      },
+      "melting_point": {
+       "value_c": 122.26,
+       "unit": "deg C",
+       "method": "Weighted Value",
+       "joback_c": 182.44,
+       "gold_ogle_c": 102.19,
+       "mean_c": 142.32,
+       "method_spread_c": 80.25,
+       "condition": {
+        "value": "1 atm, 순수 고체의 정상 녹는점",
+        "basis": "MPBPWIN 은 Joback 법과 Gold and Ogle 법의 평균으로 녹는점을 추정한다.",
+        "printed_in_output": false
+       }
+      },
+      "vapor_pressure": {
+       "selected_mmhg": 4.84e-06,
+       "selected_pa": 0.000645,
+       "method": "Modified Grain Method",
+       "antoine_mmhg": 1.72e-06,
+       "modified_grain_mmhg": 4.84e-06,
+       "mackay_mmhg": 9.84e-06,
+       "temperature_c": 25.0,
+       "boiling_point_used_c": 369.68,
+       "boiling_point_used_source": "estimated",
+       "melting_point_used_c": 122.26,
+       "melting_point_used_source": "estimated",
+       "subcooled_liquid_mmhg": 4.48e-05,
+       "subcooled_liquid_note": "과냉각 액체 증기압은 고체의 증기압과 다른 양이다. 혼동하지 않는다.",
+       "condition_note": "증기압은 25.0 °C 기준이며, 계산에 사용한 끓는점·녹는점의 출처를 함께 기록했다. 예측 BP/MP 를 입력으로 쓴 경우 불확실성이 누적된다."
+      }
+     }
+    },
+    "KOWWIN": {
+     "experimental_database": {
+      "matched": false,
+      "note": "EPI Suite 실험값 데이터베이스에 구조 일치 항목이 없다."
+     },
+     "estimated": {
+      "log_kow": {
+       "value": 4.4681,
+       "unit": "무차원 (log10)",
+       "method": "KOWWIN 단편 기여법 (atom/fragment contribution)",
+       "definition_note": "log Kow 는 중성 분자의 옥탄올-물 분배계수다. 특정 pH 에서 이온화를 반영하는 log D 와 다르다."
+      }
+     }
+    },
+    "WSKOWWIN": {
+     "experimental_database": {
+      "matched": false,
+      "note": "EPI Suite 실험값 데이터베이스에 구조 일치 항목이 없다."
+     },
+     "estimated": {
+      "water_solubility": {
+       "value_mg_l": 4.689,
+       "unit": "mg/L",
+       "temperature_c": 25.0,
+       "log_mol_l": -4.689,
+       "method": "WSKOWWIN (log Kow 기반 회귀식)",
+       "equation": "Log S (mol/L) = 0.796 - 0.854 log Kow - 0.00728 MW + Correction",
+       "log_kow_used": 4.47,
+       "log_kow_used_is_experimental": false,
+       "log_kow_estimated": 4.47,
+       "log_kow_experimental": null,
+       "correction_note": "녹는점을 쓰지 않는 식인지 여부가 equation 문자열에 들어 있다. 고체와 액체에 적용되는 식이 다르다."
+      }
+     }
+    },
+    "WATERNT": {
+     "experimental_database": {
+      "matched": false,
+      "note": "EPI Suite 실험값 데이터베이스에 구조 일치 항목이 없다."
+     },
+     "estimated": {
+      "water_solubility_fragment": {
+       "value_mg_l": null,
+       "unit": "mg/L",
+       "method": "WATERNT 단편 기여법"
+      }
+     }
+    }
+   }
+  },
+  "M07": {
+   "molecule_key": "M07",
+   "smiles": "CLCCNCCCL",
+   "molecular_formula": "C4 H9 CL2 N1",
+   "molecular_weight": 142.03,
+   "modules": {
+    "MPBPWIN": {
+     "experimental_database": {
+      "matched": false,
+      "note": "EPI Suite 실험값 데이터베이스에 구조 일치 항목이 없다."
+     },
+     "estimated": {
+      "boiling_point": {
+       "value_c": 190.23,
+       "unit": "deg C",
+       "method": "Adapted Stein and Brown Method",
+       "kelvin_corrected": 463.39,
+       "kelvin_uncorrected": 465.6,
+       "condition": {
+        "value": "정상 끓는점 (1 atm = 760 mm Hg)",
+        "basis": "MPBPWIN 의 끓는점 추정법은 Stein and Brown 의 'Estimation of Normal Boiling Points' 를 각색한 방법이다. normal boiling point 는 정의상 1 atm 에서의 끓는점이다.",
+        "printed_in_output": false,
+        "caution": "프로그램 출력에는 압력이 명시되지 않는다. 고온에서 분해될 수 있는 물질의 예측 끓는점을 실제 증류 가능 온도로 해석하지 않는다."
+       }
+      },
+      "melting_point": {
+       "value_c": -14.2,
+       "unit": "deg C",
+       "method": "Mean Value",
+       "joback_c": -25.82,
+       "gold_ogle_c": -2.58,
+       "mean_c": -14.2,
+       "method_spread_c": 23.24,
+       "condition": {
+        "value": "1 atm, 순수 고체의 정상 녹는점",
+        "basis": "MPBPWIN 은 Joback 법과 Gold and Ogle 법의 평균으로 녹는점을 추정한다.",
+        "printed_in_output": false
+       }
+      },
+      "vapor_pressure": {
+       "selected_mmhg": 0.585,
+       "selected_pa": 78.1,
+       "method": "Mean of Antoine & Grain methods",
+       "antoine_mmhg": 0.638,
+       "modified_grain_mmhg": 0.533,
+       "mackay_mmhg": 0.848,
+       "temperature_c": 25.0,
+       "boiling_point_used_c": 190.23,
+       "boiling_point_used_source": "estimated",
+       "melting_point_used_c": null,
+       "melting_point_used_source": null,
+       "subcooled_liquid_mmhg": null,
+       "subcooled_liquid_note": "과냉각 액체 증기압은 고체의 증기압과 다른 양이다. 혼동하지 않는다.",
+       "condition_note": "증기압은 25.0 °C 기준이며, 계산에 사용한 끓는점·녹는점의 출처를 함께 기록했다. 예측 BP/MP 를 입력으로 쓴 경우 불확실성이 누적된다."
+      }
+     }
+    },
+    "KOWWIN": {
+     "experimental_database": {
+      "matched": false,
+      "note": "EPI Suite 실험값 데이터베이스에 구조 일치 항목이 없다."
+     },
+     "estimated": {
+      "log_kow": {
+       "value": 0.6976,
+       "unit": "무차원 (log10)",
+       "method": "KOWWIN 단편 기여법 (atom/fragment contribution)",
+       "definition_note": "log Kow 는 중성 분자의 옥탄올-물 분배계수다. 특정 pH 에서 이온화를 반영하는 log D 와 다르다."
+      }
+     }
+    },
+    "WSKOWWIN": {
+     "experimental_database": {
+      "matched": false,
+      "note": "EPI Suite 실험값 데이터베이스에 구조 일치 항목이 없다."
+     },
+     "estimated": {
+      "water_solubility": {
+       "value_mg_l": 212200.0,
+       "unit": "mg/L",
+       "temperature_c": 25.0,
+       "log_mol_l": 0.174,
+       "method": "WSKOWWIN (log Kow 기반 회귀식)",
+       "equation": "Log S (mol/L) = 0.796 - 0.854 log Kow - 0.00728 MW + Correction",
+       "log_kow_used": 0.7,
+       "log_kow_used_is_experimental": false,
+       "log_kow_estimated": 0.7,
+       "log_kow_experimental": null,
+       "correction_note": "녹는점을 쓰지 않는 식인지 여부가 equation 문자열에 들어 있다. 고체와 액체에 적용되는 식이 다르다."
+      }
+     }
+    },
+    "WATERNT": {
+     "experimental_database": {
+      "matched": false,
+      "note": "EPI Suite 실험값 데이터베이스에 구조 일치 항목이 없다."
+     },
+     "estimated": {
+      "water_solubility_fragment": {
+       "value_mg_l": null,
+       "unit": "mg/L",
+       "method": "WATERNT 단편 기여법"
+      }
+     }
+    }
+   }
+  },
+  "M08": {
+   "molecule_key": "M08",
+   "smiles": "Nc1ccccc1I",
+   "molecular_formula": "C6 H6 I1 N1",
+   "molecular_weight": 219.03,
+   "modules": {
+    "MPBPWIN": {
+     "experimental_database": {
+      "matched": true,
+      "name": "2-IODOANILINE",
+      "cas_number": "000615-43-0",
+      "melting_point_c": 56.5,
+      "boiling_point_c": null,
+      "vapor_pressure_mmhg": null,
+      "vapor_pressure_pa": null,
+      "vapor_pressure_temp_c": null,
+      "vapor_pressure_ref": null,
+      "log_kow": null,
+      "log_kow_ref": null,
+      "water_solubility_mg_l": null,
+      "water_solubility_temp_c": null,
+      "water_solubility_ref": null,
+      "source": "EPI Suite 내장 실험값 데이터베이스 (예측값이 아니다)"
+     },
+     "estimated": {
+      "boiling_point": {
+       "value_c": 262.95,
+       "unit": "deg C",
+       "method": "Adapted Stein and Brown Method",
+       "kelvin_corrected": 536.11,
+       "kelvin_uncorrected": 560.38,
+       "condition": {
+        "value": "정상 끓는점 (1 atm = 760 mm Hg)",
+        "basis": "MPBPWIN 의 끓는점 추정법은 Stein and Brown 의 'Estimation of Normal Boiling Points' 를 각색한 방법이다. normal boiling point 는 정의상 1 atm 에서의 끓는점이다.",
+        "printed_in_output": false,
+        "caution": "프로그램 출력에는 압력이 명시되지 않는다. 고온에서 분해될 수 있는 물질의 예측 끓는점을 실제 증류 가능 온도로 해석하지 않는다."
+       }
+      },
+      "melting_point": {
+       "value_c": 52.18,
+       "unit": "deg C",
+       "method": "Mean Value",
+       "joback_c": 64.48,
+       "gold_ogle_c": 39.87,
+       "mean_c": 52.18,
+       "method_spread_c": 24.61,
+       "condition": {
+        "value": "1 atm, 순수 고체의 정상 녹는점",
+        "basis": "MPBPWIN 은 Joback 법과 Gold and Ogle 법의 평균으로 녹는점을 추정한다.",
+        "printed_in_output": false
+       }
+      },
+      "vapor_pressure": {
+       "selected_mmhg": 0.00697,
+       "selected_pa": 0.929,
+       "method": "Modified Grain Method",
+       "antoine_mmhg": 0.00689,
+       "modified_grain_mmhg": 0.00697,
+       "mackay_mmhg": 0.012,
+       "temperature_c": 25.0,
+       "boiling_point_used_c": 262.95,
+       "boiling_point_used_source": "estimated",
+       "melting_point_used_c": 56.5,
+       "melting_point_used_source": "exp database",
+       "subcooled_liquid_mmhg": 0.0136,
+       "subcooled_liquid_note": "과냉각 액체 증기압은 고체의 증기압과 다른 양이다. 혼동하지 않는다.",
+       "condition_note": "증기압은 25.0 °C 기준이며, 계산에 사용한 끓는점·녹는점의 출처를 함께 기록했다. 예측 BP/MP 를 입력으로 쓴 경우 불확실성이 누적된다."
+      }
+     }
+    },
+    "KOWWIN": {
+     "experimental_database": {
+      "matched": true,
+      "name": "2-IODOANILINE",
+      "cas_number": "000615-43-0",
+      "melting_point_c": null,
+      "boiling_point_c": null,
+      "vapor_pressure_mmhg": null,
+      "vapor_pressure_pa": null,
+      "vapor_pressure_temp_c": null,
+      "vapor_pressure_ref": null,
+      "log_kow": 2.32,
+      "log_kow_ref": "HANSCH,C ET AL. (1995)",
+      "water_solubility_mg_l": null,
+      "water_solubility_temp_c": null,
+      "water_solubility_ref": null,
+      "source": "EPI Suite 내장 실험값 데이터베이스 (예측값이 아니다)"
+     },
+     "estimated": {
+      "log_kow": {
+       "value": 2.2432,
+       "unit": "무차원 (log10)",
+       "method": "KOWWIN 단편 기여법 (atom/fragment contribution)",
+       "definition_note": "log Kow 는 중성 분자의 옥탄올-물 분배계수다. 특정 pH 에서 이온화를 반영하는 log D 와 다르다."
+      }
+     }
+    },
+    "WSKOWWIN": {
+     "experimental_database": {
+      "matched": false,
+      "note": "EPI Suite 실험값 데이터베이스에 구조 일치 항목이 없다."
+     },
+     "estimated": {
+      "water_solubility": {
+       "value_mg_l": 363.7,
+       "unit": "mg/L",
+       "temperature_c": 25.0,
+       "log_mol_l": -2.78,
+       "method": "WSKOWWIN (log Kow 기반 회귀식)",
+       "equation": "Log S (mol/L) = 0.796 - 0.854 log Kow - 0.00728 MW + Correction",
+       "log_kow_used": 2.32,
+       "log_kow_used_is_experimental": true,
+       "log_kow_estimated": 2.24,
+       "log_kow_experimental": 2.32,
+       "correction_note": "녹는점을 쓰지 않는 식인지 여부가 equation 문자열에 들어 있다. 고체와 액체에 적용되는 식이 다르다."
+      }
+     }
+    },
+    "WATERNT": {
+     "experimental_database": {
+      "matched": false,
+      "note": "EPI Suite 실험값 데이터베이스에 구조 일치 항목이 없다."
+     },
+     "estimated": {
+      "water_solubility_fragment": {
+       "value_mg_l": null,
+       "unit": "mg/L",
+       "method": "WATERNT 단편 기여법"
+      }
+     }
+    }
+   }
+  },
+  "M09": {
+   "molecule_key": "M09",
+   "smiles": "Cc1ccc(N)c(C)c1",
+   "molecular_formula": "C8 H11 N1",
+   "molecular_weight": 121.18,
+   "modules": {
+    "MPBPWIN": {
+     "experimental_database": {
+      "matched": true,
+      "name": "2,4-DIMETHYLANILINE",
+      "cas_number": "000095-68-1",
+      "melting_point_c": -14.3,
+      "boiling_point_c": 214.0,
+      "vapor_pressure_mmhg": 0.133,
+      "vapor_pressure_pa": 17.7,
+      "vapor_pressure_temp_c": 25.0,
+      "vapor_pressure_ref": "CHAO,J ET AL. (1983)",
+      "log_kow": null,
+      "log_kow_ref": null,
+      "water_solubility_mg_l": null,
+      "water_solubility_temp_c": null,
+      "water_solubility_ref": null,
+      "source": "EPI Suite 내장 실험값 데이터베이스 (예측값이 아니다)"
+     },
+     "estimated": {
+      "boiling_point": {
+       "value_c": 223.42,
+       "unit": "deg C",
+       "method": "Adapted Stein and Brown Method",
+       "kelvin_corrected": 496.58,
+       "kelvin_uncorrected": 506.64,
+       "condition": {
+        "value": "정상 끓는점 (1 atm = 760 mm Hg)",
+        "basis": "MPBPWIN 의 끓는점 추정법은 Stein and Brown 의 'Estimation of Normal Boiling Points' 를 각색한 방법이다. normal boiling point 는 정의상 1 atm 에서의 끓는점이다.",
+        "printed_in_output": false,
+        "caution": "프로그램 출력에는 압력이 명시되지 않는다. 고온에서 분해될 수 있는 물질의 예측 끓는점을 실제 증류 가능 온도로 해석하지 않는다."
+       }
+      },
+      "melting_point": {
+       "value_c": 29.14,
+       "unit": "deg C",
+       "method": "Mean Value",
+       "joback_c": 41.48,
+       "gold_ogle_c": 16.79,
+       "mean_c": 29.14,
+       "method_spread_c": 24.69,
+       "condition": {
+        "value": "1 atm, 순수 고체의 정상 녹는점",
+        "basis": "MPBPWIN 은 Joback 법과 Gold and Ogle 법의 평균으로 녹는점을 추정한다.",
+        "printed_in_output": false
+       }
+      },
+      "vapor_pressure": {
+       "selected_mmhg": 0.178,
+       "selected_pa": 23.7,
+       "method": "Mean of Antoine & Grain methods",
+       "antoine_mmhg": 0.191,
+       "modified_grain_mmhg": 0.165,
+       "mackay_mmhg": 0.274,
+       "temperature_c": 25.0,
+       "boiling_point_used_c": 214.0,
+       "boiling_point_used_source": "exp database",
+       "melting_point_used_c": null,
+       "melting_point_used_source": null,
+       "subcooled_liquid_mmhg": null,
+       "subcooled_liquid_note": "과냉각 액체 증기압은 고체의 증기압과 다른 양이다. 혼동하지 않는다.",
+       "condition_note": "증기압은 25.0 °C 기준이며, 계산에 사용한 끓는점·녹는점의 출처를 함께 기록했다. 예측 BP/MP 를 입력으로 쓴 경우 불확실성이 누적된다."
+      }
+     }
+    },
+    "KOWWIN": {
+     "experimental_database": {
+      "matched": true,
+      "name": "2,4-DIMETHYLANILINE",
+      "cas_number": "000095-68-1",
+      "melting_point_c": null,
+      "boiling_point_c": null,
+      "vapor_pressure_mmhg": null,
+      "vapor_pressure_pa": null,
+      "vapor_pressure_temp_c": null,
+      "vapor_pressure_ref": null,
+      "log_kow": 1.68,
+      "log_kow_ref": "HANSCH,C ET AL. (1995)",
+      "water_solubility_mg_l": null,
+      "water_solubility_temp_c": null,
+      "water_solubility_ref": null,
+      "source": "EPI Suite 내장 실험값 데이터베이스 (예측값이 아니다)"
+     },
+     "estimated": {
+      "log_kow": {
+       "value": 2.1706,
+       "unit": "무차원 (log10)",
+       "method": "KOWWIN 단편 기여법 (atom/fragment contribution)",
+       "definition_note": "log Kow 는 중성 분자의 옥탄올-물 분배계수다. 특정 pH 에서 이온화를 반영하는 log D 와 다르다."
+      }
+     }
+    },
+    "WSKOWWIN": {
+     "experimental_database": {
+      "matched": false,
+      "note": "EPI Suite 실험값 데이터베이스에 구조 일치 항목이 없다."
+     },
+     "estimated": {
+      "water_solubility": {
+       "value_mg_l": 3652.0,
+       "unit": "mg/L",
+       "temperature_c": 25.0,
+       "log_mol_l": -1.521,
+       "method": "WSKOWWIN (log Kow 기반 회귀식)",
+       "equation": "Log S (mol/L) = 0.796 - 0.854 log Kow - 0.00728 MW + Correction",
+       "log_kow_used": 1.68,
+       "log_kow_used_is_experimental": true,
+       "log_kow_estimated": 2.17,
+       "log_kow_experimental": 1.68,
+       "correction_note": "녹는점을 쓰지 않는 식인지 여부가 equation 문자열에 들어 있다. 고체와 액체에 적용되는 식이 다르다."
+      }
+     }
+    },
+    "WATERNT": {
+     "experimental_database": {
+      "matched": false,
+      "note": "EPI Suite 실험값 데이터베이스에 구조 일치 항목이 없다."
+     },
+     "estimated": {
+      "water_solubility_fragment": {
+       "value_mg_l": null,
+       "unit": "mg/L",
+       "method": "WATERNT 단편 기여법"
+      }
+     }
+    }
+   }
+  },
+  "M10": {
+   "molecule_key": "M10",
+   "smiles": "Nc1ccccc1S",
+   "molecular_formula": "C6 H7 N1 S1",
+   "molecular_weight": 125.19,
+   "modules": {
+    "MPBPWIN": {
+     "experimental_database": {
+      "matched": true,
+      "name": "O-AMINOTHIOPHENOL",
+      "cas_number": "000137-07-5",
+      "melting_point_c": 26.0,
+      "boiling_point_c": 234.0,
+      "vapor_pressure_mmhg": null,
+      "vapor_pressure_pa": null,
+      "vapor_pressure_temp_c": null,
+      "vapor_pressure_ref": null,
+      "log_kow": null,
+      "log_kow_ref": null,
+      "water_solubility_mg_l": null,
+      "water_solubility_temp_c": null,
+      "water_solubility_ref": null,
+      "source": "EPI Suite 내장 실험값 데이터베이스 (예측값이 아니다)"
+     },
+     "estimated": {
+      "boiling_point": {
+       "value_c": 246.98,
+       "unit": "deg C",
+       "method": "Adapted Stein and Brown Method",
+       "kelvin_corrected": 520.14,
+       "kelvin_uncorrected": 537.94,
+       "condition": {
+        "value": "정상 끓는점 (1 atm = 760 mm Hg)",
+        "basis": "MPBPWIN 의 끓는점 추정법은 Stein and Brown 의 'Estimation of Normal Boiling Points' 를 각색한 방법이다. normal boiling point 는 정의상 1 atm 에서의 끓는점이다.",
+        "printed_in_output": false,
+        "caution": "프로그램 출력에는 압력이 명시되지 않는다. 고온에서 분해될 수 있는 물질의 예측 끓는점을 실제 증류 가능 온도로 해석하지 않는다."
+       }
+      },
+      "melting_point": {
+       "value_c": 36.72,
+       "unit": "deg C",
+       "method": "Mean Value",
+       "joback_c": 42.88,
+       "gold_ogle_c": 30.55,
+       "mean_c": 36.72,
+       "method_spread_c": 12.33,
+       "condition": {
+        "value": "1 atm, 순수 고체의 정상 녹는점",
+        "basis": "MPBPWIN 은 Joback 법과 Gold and Ogle 법의 평균으로 녹는점을 추정한다.",
+        "printed_in_output": false
+       }
+      },
+      "vapor_pressure": {
+       "selected_mmhg": 0.059,
+       "selected_pa": 7.86,
+       "method": "Modified Grain Method",
+       "antoine_mmhg": 0.0653,
+       "modified_grain_mmhg": 0.059,
+       "mackay_mmhg": 0.101,
+       "temperature_c": 25.0,
+       "boiling_point_used_c": 234.0,
+       "boiling_point_used_source": "exp database",
+       "melting_point_used_c": 26.0,
+       "melting_point_used_source": "exp database",
+       "subcooled_liquid_mmhg": 0.0602,
+       "subcooled_liquid_note": "과냉각 액체 증기압은 고체의 증기압과 다른 양이다. 혼동하지 않는다.",
+       "condition_note": "증기압은 25.0 °C 기준이며, 계산에 사용한 끓는점·녹는점의 출처를 함께 기록했다. 예측 BP/MP 를 입력으로 쓴 경우 불확실성이 누적된다."
+      }
+     }
+    },
+    "KOWWIN": {
+     "experimental_database": {
+      "matched": true,
+      "name": "O-AMINOTHIOPHENOL",
+      "cas_number": "000137-07-5",
+      "melting_point_c": null,
+      "boiling_point_c": null,
+      "vapor_pressure_mmhg": null,
+      "vapor_pressure_pa": null,
+      "vapor_pressure_temp_c": null,
+      "vapor_pressure_ref": null,
+      "log_kow": 1.43,
+      "log_kow_ref": "HANSCH,C ET AL. (1995)",
+      "water_solubility_mg_l": null,
+      "water_solubility_temp_c": null,
+      "water_solubility_ref": null,
+      "source": "EPI Suite 내장 실험값 데이터베이스 (예측값이 아니다)"
+     },
+     "estimated": {
+      "log_kow": {
+       "value": 1.7685,
+       "unit": "무차원 (log10)",
+       "method": "KOWWIN 단편 기여법 (atom/fragment contribution)",
+       "definition_note": "log Kow 는 중성 분자의 옥탄올-물 분배계수다. 특정 pH 에서 이온화를 반영하는 log D 와 다르다."
+      }
+     }
+    },
+    "WSKOWWIN": {
+     "experimental_database": {
+      "matched": false,
+      "note": "EPI Suite 실험값 데이터베이스에 구조 일치 항목이 없다."
+     },
+     "estimated": {
+      "water_solubility": {
+       "value_mg_l": 5767.0,
+       "unit": "mg/L",
+       "temperature_c": 25.0,
+       "log_mol_l": -1.337,
+       "method": "WSKOWWIN (log Kow 기반 회귀식)",
+       "equation": "Log S (mol/L) = 0.796 - 0.854 log Kow - 0.00728 MW + Correction",
+       "log_kow_used": 1.43,
+       "log_kow_used_is_experimental": true,
+       "log_kow_estimated": 1.77,
+       "log_kow_experimental": 1.43,
+       "correction_note": "녹는점을 쓰지 않는 식인지 여부가 equation 문자열에 들어 있다. 고체와 액체에 적용되는 식이 다르다."
+      }
+     }
+    },
+    "WATERNT": {
+     "experimental_database": {
+      "matched": false,
+      "note": "EPI Suite 실험값 데이터베이스에 구조 일치 항목이 없다."
+     },
+     "estimated": {
+      "water_solubility_fragment": {
+       "value_mg_l": null,
+       "unit": "mg/L",
+       "method": "WATERNT 단편 기여법"
+      }
+     }
+    }
+   }
+  },
+  "M11": {
+   "molecule_key": "M11",
+   "smiles": "Sc2ccccc2N1CCNCC1",
+   "molecular_formula": "C10 H14 N2 S1",
+   "molecular_weight": 194.3,
+   "modules": {
+    "MPBPWIN": {
+     "experimental_database": {
+      "matched": false,
+      "note": "EPI Suite 실험값 데이터베이스에 구조 일치 항목이 없다."
+     },
+     "estimated": {
+      "boiling_point": {
+       "value_c": 321.92,
+       "unit": "deg C",
+       "method": "Adapted Stein and Brown Method",
+       "kelvin_corrected": 595.08,
+       "kelvin_uncorrected": 655.34,
+       "condition": {
+        "value": "정상 끓는점 (1 atm = 760 mm Hg)",
+        "basis": "MPBPWIN 의 끓는점 추정법은 Stein and Brown 의 'Estimation of Normal Boiling Points' 를 각색한 방법이다. normal boiling point 는 정의상 1 atm 에서의 끓는점이다.",
+        "printed_in_output": false,
+        "caution": "프로그램 출력에는 압력이 명시되지 않는다. 고온에서 분해될 수 있는 물질의 예측 끓는점을 실제 증류 가능 온도로 해석하지 않는다."
+       }
+      },
+      "melting_point": {
+       "value_c": 104.1,
+       "unit": "deg C",
+       "method": "Weighted Value",
+       "joback_c": 193.5,
+       "gold_ogle_c": 74.3,
+       "mean_c": 133.9,
+       "method_spread_c": 119.2,
+       "condition": {
+        "value": "1 atm, 순수 고체의 정상 녹는점",
+        "basis": "MPBPWIN 은 Joback 법과 Gold and Ogle 법의 평균으로 녹는점을 추정한다.",
+        "printed_in_output": false
+       }
+      },
+      "vapor_pressure": {
+       "selected_mmhg": 0.000102,
+       "selected_pa": 0.0136,
+       "method": "Modified Grain Method",
+       "antoine_mmhg": 6.55e-05,
+       "modified_grain_mmhg": 0.000102,
+       "mackay_mmhg": 0.000193,
+       "temperature_c": 25.0,
+       "boiling_point_used_c": 321.92,
+       "boiling_point_used_source": "estimated",
+       "melting_point_used_c": 104.1,
+       "melting_point_used_source": "estimated",
+       "subcooled_liquid_mmhg": 0.000605,
+       "subcooled_liquid_note": "과냉각 액체 증기압은 고체의 증기압과 다른 양이다. 혼동하지 않는다.",
+       "condition_note": "증기압은 25.0 °C 기준이며, 계산에 사용한 끓는점·녹는점의 출처를 함께 기록했다. 예측 BP/MP 를 입력으로 쓴 경우 불확실성이 누적된다."
+      }
+     }
+    },
+    "KOWWIN": {
+     "experimental_database": {
+      "matched": false,
+      "note": "EPI Suite 실험값 데이터베이스에 구조 일치 항목이 없다."
+     },
+     "estimated": {
+      "log_kow": {
+       "value": 2.2367,
+       "unit": "무차원 (log10)",
+       "method": "KOWWIN 단편 기여법 (atom/fragment contribution)",
+       "definition_note": "log Kow 는 중성 분자의 옥탄올-물 분배계수다. 특정 pH 에서 이온화를 반영하는 log D 와 다르다."
+      }
+     }
+    },
+    "WSKOWWIN": {
+     "experimental_database": {
+      "matched": false,
+      "note": "EPI Suite 실험값 데이터베이스에 구조 일치 항목이 없다."
+     },
+     "estimated": {
+      "water_solubility": {
+       "value_mg_l": 5859.0,
+       "unit": "mg/L",
+       "temperature_c": 25.0,
+       "log_mol_l": -1.521,
+       "method": "WSKOWWIN (log Kow 기반 회귀식)",
+       "equation": "Log S (mol/L) = 0.796 - 0.854 log Kow - 0.00728 MW + Correction",
+       "log_kow_used": 2.24,
+       "log_kow_used_is_experimental": false,
+       "log_kow_estimated": 2.24,
+       "log_kow_experimental": null,
+       "correction_note": "녹는점을 쓰지 않는 식인지 여부가 equation 문자열에 들어 있다. 고체와 액체에 적용되는 식이 다르다."
+      }
+     }
+    },
+    "WATERNT": {
+     "experimental_database": {
+      "matched": false,
+      "note": "EPI Suite 실험값 데이터베이스에 구조 일치 항목이 없다."
+     },
+     "estimated": {
+      "water_solubility_fragment": {
+       "value_mg_l": null,
+       "unit": "mg/L",
+       "method": "WATERNT 단편 기여법"
+      }
+     }
+    }
+   }
+  }
+ }
+}

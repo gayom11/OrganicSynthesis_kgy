@@ -1,0 +1,123 @@
+{
+  "target_smiles": "CC(=O)NC1=CC=C(C=C1)O",
+  "target_canonical_smiles": "CC(=O)Nc1ccc(O)cc1",
+  "step_count": 2,
+  "steps": [
+    {
+      "forward_step": 1,
+      "unique_reaction_id": "U2",
+      "reaction_smiles": "CC(=O)OC(C)=O.Nc1ccc(O)cc1Br>>CC(=O)Nc1ccc(O)cc1Br",
+      "aizynth_template_label": "0.0 Unrecognized",
+      "policy_probability": 0.30070000886917114,
+      "reactants": [
+        {
+          "smiles": "CC(=O)OC(C)=O",
+          "canonical": "CC(=O)OC(C)=O",
+          "formula": "C4H6O3",
+          "parsed": true
+        },
+        {
+          "smiles": "Nc1ccc(O)cc1Br",
+          "canonical": "Nc1ccc(O)cc1Br",
+          "formula": "C6H6BrNO",
+          "parsed": true
+        }
+      ],
+      "products": [
+        {
+          "smiles": "CC(=O)Nc1ccc(O)cc1Br",
+          "canonical": "CC(=O)Nc1ccc(O)cc1Br",
+          "formula": "C8H8BrNO2",
+          "parsed": true
+        }
+      ],
+      "all_parsed": true,
+      "heavy_atom_balance": {
+        "reactant_elements": {
+          "Br": 1,
+          "C": 10,
+          "N": 1,
+          "O": 4
+        },
+        "product_elements": {
+          "Br": 1,
+          "C": 8,
+          "N": 1,
+          "O": 2
+        },
+        "elements_created_in_product": {},
+        "atoms_conserved_or_lost": true
+      },
+      "formal_bond_changes": {
+        "formed": {
+          "C-N-1.0": 1
+        },
+        "broken": {
+          "C-C-1.0": 1,
+          "C-O-2.0": 1,
+          "C-O-1.0": 2
+        }
+      }
+    },
+    {
+      "forward_step": 2,
+      "unique_reaction_id": "U1",
+      "reaction_smiles": "CC(=O)Nc1ccc(O)cc1Br>>CC(=O)Nc1ccc(O)cc1",
+      "aizynth_template_label": "0.0 Unrecognized",
+      "policy_probability": 0.0007999999797903001,
+      "reactants": [
+        {
+          "smiles": "CC(=O)Nc1ccc(O)cc1Br",
+          "canonical": "CC(=O)Nc1ccc(O)cc1Br",
+          "formula": "C8H8BrNO2",
+          "parsed": true
+        }
+      ],
+      "products": [
+        {
+          "smiles": "CC(=O)Nc1ccc(O)cc1",
+          "canonical": "CC(=O)Nc1ccc(O)cc1",
+          "formula": "C8H9NO2",
+          "parsed": true
+        }
+      ],
+      "all_parsed": true,
+      "heavy_atom_balance": {
+        "reactant_elements": {
+          "Br": 1,
+          "C": 8,
+          "N": 1,
+          "O": 2
+        },
+        "product_elements": {
+          "C": 8,
+          "N": 1,
+          "O": 2
+        },
+        "elements_created_in_product": {},
+        "atoms_conserved_or_lost": true
+      },
+      "formal_bond_changes": {
+        "formed": {},
+        "broken": {
+          "Br-C-1.0": 1
+        }
+      },
+      "linked_to_previous_product": [
+        "CC(=O)Nc1ccc(O)cc1Br"
+      ]
+    }
+  ],
+  "problems": [],
+  "final_product_canonical_smiles": "CC(=O)Nc1ccc(O)cc1",
+  "final_product_matches_target": true,
+  "unparsed_smiles": [],
+  "all_checks_passed": true,
+  "not_verified": [
+    "반응 조건에서의 실제 진행 여부",
+    "위치선택성과 입체선택성",
+    "수율",
+    "AiZynthFinder 템플릿 라벨의 화학적 정확성",
+    "재고 기록의 실제 구매 가능성"
+  ]
+}

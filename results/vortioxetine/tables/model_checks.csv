@@ -1,0 +1,21 @@
+﻿model,check,value
+Yield-BERT,held-out 반응 수,1188
+Yield-BERT,held-out MAE(%p),4.25
+Yield-BERT,held-out RMSE(%p),6.28
+Yield-BERT,held-out R²,0.9481
+Yield-BERT,대조 A: 실측 / 예측 / 절대 오차(%p),38.07 / 46.22 / 8.15
+Yield-BERT,대조 B: 실측 / 예측 / 절대 오차(%p),14.82 / 11.78 / 3.03
+Yield-BERT,대조 C: 실측 / 예측 / 절대 오차(%p),12.16 / 9.04 / 3.12
+Yield-BERT,순위가 뒤바뀐 쌍,없음
+Yield-BERT,경로에서 적용 가능한 단계 수,0
+DRFP + 랜덤 포레스트,학습+검증 반응 수,577
+DRFP + 랜덤 포레스트,시험 반응 수,225
+DRFP + 랜덤 포레스트,MAE(%p),20.80
+DRFP + 랜덤 포레스트,RMSE(%p),25.64
+DRFP + 랜덤 포레스트,R²,0.2315
+DRFP + 랜덤 포레스트,평균 예측 기준 MAE(%p),26.36
+DRFP 데이터 점검,원본 행 수 / 고유 반응 수,750 / 551
+DRFP 데이터 점검,학습·시험에 함께 나오는 반응 수,58
+DRFP 데이터 점검,시험 행 가운데 학습에도 있는 반응의 행 수,74
+DRFP 데이터 점검,같은 반응의 수율 표준편차 평균(%p),11.54
+DRFP 데이터 점검,같은 반응의 수율 최대 폭(%p),84.63

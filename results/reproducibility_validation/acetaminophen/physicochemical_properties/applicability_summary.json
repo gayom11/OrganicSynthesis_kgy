@@ -1,0 +1,222 @@
+{
+ "molecular_weight_range": {
+  "min": 60.05,
+  "max": 230.06,
+  "note": "분석 대상의 실제 분자량 범위다."
+ },
+ "program_reported_flags": {
+  "note": "프로그램이 출력에 직접 인쇄한 한계 신호만 모았다. 공식 문서에서 확인하지 못한 수치 기준을 임의로 만들지 않았다.",
+  "found": [
+   {
+    "flag": "Maximum Solubility (1,000,000 mg/L) Applied!",
+    "module": "WATERNT",
+    "meaning": "용해도 상한에 걸렸다. 그 이상은 구분하지 않는다."
+   },
+   {
+    "flag": "Applied Upper Limit",
+    "module": "WSKOWWIN",
+    "meaning": "물 용해도 추정이 상한값으로 잘렸다."
+   }
+  ]
+ },
+ "module_versions_note": "실제 창 제목에서 읽은 버전을 run_manifest.json 에 기록했다.",
+ "per_molecule": [
+  {
+   "molecule_id": "M01",
+   "name": "acetic acid",
+   "molecular_weight": 60.05,
+   "formal_charge_input": 0,
+   "form": "free base / neutral",
+   "structure_recognized": true,
+   "structure_recognized_basis": "KOWWIN 단편 표에 모든 원자가 분해되어 나타났고 인식 실패 표시가 없다.",
+   "experimental_database_match": true,
+   "signals": []
+  },
+  {
+   "molecule_id": "M02",
+   "name": "4-aminophenol",
+   "molecular_weight": 109.13,
+   "formal_charge_input": 0,
+   "form": "free base / neutral",
+   "structure_recognized": true,
+   "structure_recognized_basis": "KOWWIN 단편 표에 모든 원자가 분해되어 나타났고 인식 실패 표시가 없다.",
+   "experimental_database_match": true,
+   "signals": [
+    {
+     "signal": "녹는점 두 방법의 불일치가 크다 (78.1 °C)",
+     "detail": "Adapted Joback 105.62 °C 대 Gold and Ogle 27.55 °C",
+     "consequence": "선택된 녹는점의 신뢰도가 낮다고 본다.",
+     "source": "MPBPWIN 출력에 인쇄된 두 방법의 값"
+    },
+    {
+     "signal": "이온화 가능한 질소를 포함한다",
+     "detail": "SMILES 에 질소가 있다. 아민은 수용액에서 양성자화될 수 있다.",
+     "consequence": "중성 분자 기준 예측값(log Kow, 용해도)이 실제 pH 조건의 거동을 확정하지 않는다.",
+     "source": "입력 구조 (SMILES)"
+    }
+   ]
+  },
+  {
+   "molecule_id": "M03",
+   "name": "N-(4-hydroxyphenyl)acetamide",
+   "molecular_weight": 151.17,
+   "formal_charge_input": 0,
+   "form": "free base / neutral",
+   "structure_recognized": true,
+   "structure_recognized_basis": "KOWWIN 단편 표에 모든 원자가 분해되어 나타났고 인식 실패 표시가 없다.",
+   "experimental_database_match": true,
+   "signals": [
+    {
+     "signal": "녹는점 두 방법의 불일치가 크다 (173.4 °C)",
+     "detail": "Adapted Joback 258.63 °C 대 Gold and Ogle 85.25 °C",
+     "consequence": "선택된 녹는점의 신뢰도가 낮다고 본다.",
+     "source": "MPBPWIN 출력에 인쇄된 두 방법의 값"
+    },
+    {
+     "signal": "증기압이 예측 끓는점을 입력으로 썼다",
+     "detail": "사용 BP 340.65 °C (estimated)",
+     "consequence": "끓는점의 오차가 증기압으로 전파된다.",
+     "source": "MPBPWIN 출력의 '(Using BP: ...)' 행"
+    },
+    {
+     "signal": "이온화 가능한 질소를 포함한다",
+     "detail": "SMILES 에 질소가 있다. 아민은 수용액에서 양성자화될 수 있다.",
+     "consequence": "중성 분자 기준 예측값(log Kow, 용해도)이 실제 pH 조건의 거동을 확정하지 않는다.",
+     "source": "입력 구조 (SMILES)"
+    }
+   ]
+  },
+  {
+   "molecule_id": "M04",
+   "name": "COc1ccc(NC(C)=O)cc1",
+   "molecular_weight": 165.19,
+   "formal_charge_input": 0,
+   "form": "free base / neutral",
+   "structure_recognized": true,
+   "structure_recognized_basis": "KOWWIN 단편 표에 모든 원자가 분해되어 나타났고 인식 실패 표시가 없다.",
+   "experimental_database_match": true,
+   "signals": [
+    {
+     "signal": "녹는점 두 방법의 불일치가 크다 (114.6 °C)",
+     "detail": "Adapted Joback 192.93 °C 대 Gold and Ogle 78.29 °C",
+     "consequence": "선택된 녹는점의 신뢰도가 낮다고 본다.",
+     "source": "MPBPWIN 출력에 인쇄된 두 방법의 값"
+    },
+    {
+     "signal": "이온화 가능한 질소를 포함한다",
+     "detail": "SMILES 에 질소가 있다. 아민은 수용액에서 양성자화될 수 있다.",
+     "consequence": "중성 분자 기준 예측값(log Kow, 용해도)이 실제 pH 조건의 거동을 확정하지 않는다.",
+     "source": "입력 구조 (SMILES)"
+    }
+   ]
+  },
+  {
+   "molecule_id": "M05",
+   "name": "acetyl acetate",
+   "molecular_weight": 102.09,
+   "formal_charge_input": 0,
+   "form": "free base / neutral",
+   "structure_recognized": true,
+   "structure_recognized_basis": "KOWWIN 단편 표에 모든 원자가 분해되어 나타났고 인식 실패 표시가 없다.",
+   "experimental_database_match": true,
+   "signals": []
+  },
+  {
+   "molecule_id": "M06",
+   "name": "4-amino-3-bromophenol",
+   "molecular_weight": 188.02,
+   "formal_charge_input": 0,
+   "form": "free base / neutral",
+   "structure_recognized": true,
+   "structure_recognized_basis": "KOWWIN 단편 표에 모든 원자가 분해되어 나타났고 인식 실패 표시가 없다.",
+   "experimental_database_match": false,
+   "signals": [
+    {
+     "signal": "녹는점 두 방법의 불일치가 크다 (124.6 °C)",
+     "detail": "Adapted Joback 177.94 °C 대 Gold and Ogle 53.37 °C",
+     "consequence": "선택된 녹는점의 신뢰도가 낮다고 본다.",
+     "source": "MPBPWIN 출력에 인쇄된 두 방법의 값"
+    },
+    {
+     "signal": "증기압이 예측 끓는점을 입력으로 썼다",
+     "detail": "사용 BP 286.06 °C (estimated)",
+     "consequence": "끓는점의 오차가 증기압으로 전파된다.",
+     "source": "MPBPWIN 출력의 '(Using BP: ...)' 행"
+    },
+    {
+     "signal": "EPI Suite 내장 실험값 DB 에 구조 일치 항목이 없다",
+     "detail": "예측값을 대조할 프로그램 내부 실험값이 없다.",
+     "consequence": "이 분자의 예측 정확도를 프로그램 안에서 확인할 수 없다.",
+     "source": "출력에 'Experimental Database Structure Match' 가 없음"
+    },
+    {
+     "signal": "이온화 가능한 질소를 포함한다",
+     "detail": "SMILES 에 질소가 있다. 아민은 수용액에서 양성자화될 수 있다.",
+     "consequence": "중성 분자 기준 예측값(log Kow, 용해도)이 실제 pH 조건의 거동을 확정하지 않는다.",
+     "source": "입력 구조 (SMILES)"
+    }
+   ]
+  },
+  {
+   "molecule_id": "M07",
+   "name": "N-(2-bromo-4-hydroxyphenyl)acetamide",
+   "molecular_weight": 230.06,
+   "formal_charge_input": 0,
+   "form": "free base / neutral",
+   "structure_recognized": true,
+   "structure_recognized_basis": "KOWWIN 단편 표에 모든 원자가 분해되어 나타났고 인식 실패 표시가 없다.",
+   "experimental_database_match": false,
+   "signals": [
+    {
+     "signal": "녹는점 두 방법의 불일치가 크다 (227.7 °C)",
+     "detail": "Adapted Joback 330.95 °C 대 Gold and Ogle 103.24 °C",
+     "consequence": "선택된 녹는점의 신뢰도가 낮다고 본다.",
+     "source": "MPBPWIN 출력에 인쇄된 두 방법의 값"
+    },
+    {
+     "signal": "증기압이 예측 끓는점을 입력으로 썼다",
+     "detail": "사용 BP 371.48 °C (estimated)",
+     "consequence": "끓는점의 오차가 증기압으로 전파된다.",
+     "source": "MPBPWIN 출력의 '(Using BP: ...)' 행"
+    },
+    {
+     "signal": "EPI Suite 내장 실험값 DB 에 구조 일치 항목이 없다",
+     "detail": "예측값을 대조할 프로그램 내부 실험값이 없다.",
+     "consequence": "이 분자의 예측 정확도를 프로그램 안에서 확인할 수 없다.",
+     "source": "출력에 'Experimental Database Structure Match' 가 없음"
+    },
+    {
+     "signal": "이온화 가능한 질소를 포함한다",
+     "detail": "SMILES 에 질소가 있다. 아민은 수용액에서 양성자화될 수 있다.",
+     "consequence": "중성 분자 기준 예측값(log Kow, 용해도)이 실제 pH 조건의 거동을 확정하지 않는다.",
+     "source": "입력 구조 (SMILES)"
+    }
+   ]
+  }
+ ],
+ "interpretation_limits": [
+  "예측 끓는점은 정상 끓는점(1 atm)이며, 고온에서 분해되는 물질의 실제 증류 가능 온도가 아니다.",
+  "log Kow 는 중성 분자 기준이다. 특정 pH 에서의 분배(log D)와 다르다.",
+  "이온화 가능한 아민을 가진 분자의 실제 거동을 중성 분자 예측값만으로 확정하지 않는다.",
+  "물 용해도 예측은 녹는점 사용 여부에 따라 식이 달라지며, 예측 녹는점을 쓴 경우 불확실성이 누적된다.",
+  "증기압이 예측 BP/MP 를 입력으로 쓴 경우 두 단계의 오차가 함께 전파된다.",
+  "과냉각 액체 증기압은 고체 증기압과 다른 양이다.",
+  "계산된 물성만으로 실제 정제법, 공정 조건, 최적 반응 조건이 확정되지 않는다.",
+  "물성 예측값과 양자화학 계산값은 서로 다른 종류의 결과다. 같은 축에서 비교하지 않는다.",
+  "유리 염기의 예측값과 염의 실험값 차이를 모델의 예측 오차로 단정하지 않는다."
+ ],
+ "output_files": [
+  {
+   "module": "MPBPWIN",
+   "output_file": "MPBPWIN_BATCH01.OUT"
+  },
+  {
+   "module": "KOWWIN",
+   "output_file": "KOWWIN_BATCH01.OUT"
+  },
+  {
+   "module": "WSKOWWIN",
+   "output_file": "WSKOWWIN_BATCH01.OUT"
+  }
+ ]
+}

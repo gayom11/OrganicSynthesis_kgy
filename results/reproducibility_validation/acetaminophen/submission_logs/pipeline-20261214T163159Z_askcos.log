@@ -1,0 +1,9 @@
+$ <PYTHON_ENV:core>\python.exe <PROJECT_ROOT>\skill\synthesis-report\scripts\run_askcos.py --dir <HOME>\AppData\Local\Temp\claude\s\663405288581\scratchpad\repro\acetaminophen --url http://localhost:9901
+
+--- stdout ---
+공식 테스트 입력 통과: 후보 10개
+  U2 1단계: 후보 3개
+  U1 2단계: 후보 3개
+저장: <HOME>\AppData\Local\Temp\claude\s\663405288581\scratchpad\repro\acetaminophen\raw\askcos_raw.json
+
+--- stderr ---

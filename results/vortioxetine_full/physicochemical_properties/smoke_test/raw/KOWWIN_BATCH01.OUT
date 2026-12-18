@@ -1,0 +1,39 @@
+Experimental Database Structure Match:
+  Name     :  BENZENE
+  CAS Num  :  000071-43-2
+  Exp Log P:  2.13 
+  Exp Ref  :  HANSCH,C ET AL. (1995) 
+ 
+SMILES : c1ccccc1
+CHEM   : benzene
+MOL FOR: C6 H6 
+MOL WT : 78.11
+-------+-----+--------------------------------------------+---------+--------
+ TYPE  | NUM |        LOGKOW FRAGMENT DESCRIPTION         |  COEFF  |  VALUE 
+-------+-----+--------------------------------------------+---------+--------
+ Frag  |  6  |  Aromatic Carbon                           | 0.2940  |  1.7640
+ Const |     |  Equation Constant                         |         |  0.2290
+-------+-----+--------------------------------------------+---------+--------
+                                                         Log Kow   =   1.9930
+
+
+Experimental Database Structure Match:
+  Name     :  TOLUENE
+  CAS Num  :  000108-88-3
+  Exp Log P:  2.73 
+  Exp Ref  :  HANSCH,C ET AL. (1995) 
+ 
+SMILES : Cc1ccccc1
+CHEM   : toluene
+MOL FOR: C7 H8 
+MOL WT : 92.14
+-------+-----+--------------------------------------------+---------+--------
+ TYPE  | NUM |        LOGKOW FRAGMENT DESCRIPTION         |  COEFF  |  VALUE 
+-------+-----+--------------------------------------------+---------+--------
+ Frag  |  1  |  -CH3    [aliphatic carbon]                | 0.5473  |  0.5473
+ Frag  |  6  |  Aromatic Carbon                           | 0.2940  |  1.7640
+ Const |     |  Equation Constant                         |         |  0.2290
+-------+-----+--------------------------------------------+---------+--------
+                                                         Log Kow   =   2.5403
+
+

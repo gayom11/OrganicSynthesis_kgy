@@ -1,0 +1,18 @@
+{
+  "generated_at": "2026-12-17T10:52:33Z",
+  "cache_stats": {
+    "lookup_count": 67,
+    "unique_canonical_count": 67,
+    "parse_failure_count": 0
+  },
+  "parse_failures": [],
+  "inchikey_unavailable": [],
+  "multi_fragment_molecules": [],
+  "charged_molecules": [],
+  "stereocenter_molecules": [
+    "CC(=O)Nc1ccc(OC2CCCCO2)cc1",
+    "O=[N+]([O-])c1ccc(OC2CCCCO2)cc1",
+    "Nc1ccc(OC2CCCCO2)cc1"
+  ],
+  "notice": "염 제거나 호변이성질체 통합은 하지 않았다. 동일 구조 판정은 입체화학을 보존한 canonical SMILES 로 한다."
+}

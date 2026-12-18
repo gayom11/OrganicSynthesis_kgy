@@ -1,0 +1,51 @@
+﻿route_id,cluster_id,strategy_name,strategy_name_source,forward_class_sequence,forward_leaving_groups,total_reaction_count,longest_linear_sequence,piperazine_ring_constructed,ring_systems_constructed_in_route,starting_material_count,c_s_bond_step,c_n_aryl_bond_step,piperazine_ring_step,forward_step_count
+R001,C03,1단계 — 고도로 관능화된 출발물질 직접 결합,target_specific_module,C-S 결합 형성,N,1,1,False,,2,1,,,1
+R002,C03,1단계 — 고도로 관능화된 출발물질 직접 결합,target_specific_module,C-S 결합 형성,Br,1,1,False,,2,1,,,1
+R003,C03,1단계 — 고도로 관능화된 출발물질 직접 결합,target_specific_module,C-S 결합 형성,Cl,1,1,False,,2,1,,,1
+R004,C03,1단계 — 고도로 관능화된 출발물질 직접 결합,target_specific_module,C-S 결합 형성,F,1,1,False,,2,1,,,1
+R005,C01,C-S 먼저 — 티오에터 연결 후 피페라진 도입,target_specific_module,C-S 결합 형성 → C-N 결합 형성,"I,Br",2,2,False,,3,1,2,,2
+R006,C01,C-S 먼저 — 티오에터 연결 후 피페라진 도입,target_specific_module,C-S 결합 형성 → C-N 결합 형성,"N,Br",2,2,False,,3,1,2,,2
+R007,C01,C-S 먼저 — 티오에터 연결 후 피페라진 도입,target_specific_module,C-S 결합 형성 → C-N 결합 형성,"Br,Br",2,2,False,,3,1,2,,2
+R008,C01,C-S 먼저 — 티오에터 연결 후 피페라진 도입,target_specific_module,C-S 결합 형성 → C-N 결합 형성,"F,Br",2,2,False,,3,1,2,,2
+R009,C01,C-S 먼저 — 티오에터 연결 후 피페라진 도입,target_specific_module,C-S 결합 형성 → C-N 결합 형성,"Cl,Br",2,2,False,,3,1,2,,2
+R010,C01,C-S 먼저 — 티오에터 연결 후 피페라진 도입,target_specific_module,C-S 결합 형성 → C-N 결합 형성,"N,Br",2,2,False,,3,1,2,,2
+R011,C01,C-S 먼저 — 티오에터 연결 후 피페라진 도입,target_specific_module,C-S 결합 형성 → C-N 결합 형성,"Br,Br",2,2,False,,3,1,2,,2
+R012,C01,C-S 먼저 — 티오에터 연결 후 피페라진 도입,target_specific_module,C-S 결합 형성 → C-N 결합 형성,"F,Br",2,2,False,,3,1,2,,2
+R013,C01,C-S 먼저 — 티오에터 연결 후 피페라진 도입,target_specific_module,C-S 결합 형성 → C-N 결합 형성,"Cl,Br",2,2,False,,3,1,2,,2
+R014,C02,C-S 먼저 — 티오에터 연결 후 피페라진 고리 구축,target_specific_module,C-S 결합 형성 → 고리 형성 (C-N 2개),"I,Cl,Cl",2,2,True,C1CNCCN1,3,1,,2,2
+R015,C02,C-S 먼저 — 티오에터 연결 후 피페라진 고리 구축,target_specific_module,C-S 결합 형성 → 고리 형성 (C-N 2개),"Cl,Cl,Cl",2,2,True,C1CNCCN1,3,1,,2,2
+R016,C02,C-S 먼저 — 티오에터 연결 후 피페라진 고리 구축,target_specific_module,C-S 결합 형성 → 고리 형성 (C-N 2개),"F,Cl,Cl",2,2,True,C1CNCCN1,3,1,,2,2
+R017,C02,C-S 먼저 — 티오에터 연결 후 피페라진 고리 구축,target_specific_module,C-S 결합 형성 → 고리 형성 (C-N 2개),"Br,Cl,Cl",2,2,True,C1CNCCN1,3,1,,2,2
+R018,C02,C-S 먼저 — 티오에터 연결 후 피페라진 고리 구축,target_specific_module,C-S 결합 형성 → 고리 형성 (C-N 2개),"N,Cl,Cl",2,2,True,C1CNCCN1,3,1,,2,2
+R019,C02,C-S 먼저 — 티오에터 연결 후 피페라진 고리 구축,target_specific_module,C-S 결합 형성 → 고리 형성 (C-N 2개),"I,Cl,Cl",2,2,True,C1CNCCN1,3,1,,2,2
+R020,C02,C-S 먼저 — 티오에터 연결 후 피페라진 고리 구축,target_specific_module,C-S 결합 형성 → 고리 형성 (C-N 2개),"Cl,Cl,Cl",2,2,True,C1CNCCN1,3,1,,2,2
+R021,C02,C-S 먼저 — 티오에터 연결 후 피페라진 고리 구축,target_specific_module,C-S 결합 형성 → 고리 형성 (C-N 2개),"F,Cl,Cl",2,2,True,C1CNCCN1,3,1,,2,2
+R022,C02,C-S 먼저 — 티오에터 연결 후 피페라진 고리 구축,target_specific_module,C-S 결합 형성 → 고리 형성 (C-N 2개),"Br,Cl,Cl",2,2,True,C1CNCCN1,3,1,,2,2
+R023,C02,C-S 먼저 — 티오에터 연결 후 피페라진 고리 구축,target_specific_module,C-S 결합 형성 → 고리 형성 (C-N 2개),"N,Cl,Cl",2,2,True,C1CNCCN1,3,1,,2,2
+R024,C05,피페라진 고리 구축 먼저 — 이후 티오에터 연결,target_specific_module,고리 형성 (C-N 2개) → C-S 결합 형성,"Cl,Cl,I",2,2,True,C1CNCCN1,3,2,,1,2
+R025,C04,C-N 먼저 — 피페라진 도입 후 티오에터 연결,target_specific_module,C-N 결합 형성 → C-S 결합 형성,"F,I",2,2,False,,3,2,1,,2
+R026,C01,C-S 먼저 — 티오에터 연결 후 피페라진 도입,target_specific_module,C-S 결합 형성 → C-N 결합 형성,"I,F",2,2,False,,3,1,2,,2
+R027,C01,C-S 먼저 — 티오에터 연결 후 피페라진 도입,target_specific_module,C-S 결합 형성 → C-N 결합 형성,"Br,F",2,2,False,,3,1,2,,2
+R028,C01,C-S 먼저 — 티오에터 연결 후 피페라진 도입,target_specific_module,C-S 결합 형성 → C-N 결합 형성,"F,F",2,2,False,,3,1,2,,2
+R029,C01,C-S 먼저 — 티오에터 연결 후 피페라진 도입,target_specific_module,C-S 결합 형성 → C-N 결합 형성,"N,F",2,2,False,,3,1,2,,2
+R030,C01,C-S 먼저 — 티오에터 연결 후 피페라진 도입,target_specific_module,C-S 결합 형성 → C-N 결합 형성,"Cl,F",2,2,False,,3,1,2,,2
+R031,C01,C-S 먼저 — 티오에터 연결 후 피페라진 도입,target_specific_module,C-S 결합 형성 → C-N 결합 형성,"I,F",2,2,False,,3,1,2,,2
+R032,C01,C-S 먼저 — 티오에터 연결 후 피페라진 도입,target_specific_module,C-S 결합 형성 → C-N 결합 형성,"Br,F",2,2,False,,3,1,2,,2
+R033,C01,C-S 먼저 — 티오에터 연결 후 피페라진 도입,target_specific_module,C-S 결합 형성 → C-N 결합 형성,"F,F",2,2,False,,3,1,2,,2
+R034,C01,C-S 먼저 — 티오에터 연결 후 피페라진 도입,target_specific_module,C-S 결합 형성 → C-N 결합 형성,"N,F",2,2,False,,3,1,2,,2
+R035,C01,C-S 먼저 — 티오에터 연결 후 피페라진 도입,target_specific_module,C-S 결합 형성 → C-N 결합 형성,"Cl,F",2,2,False,,3,1,2,,2
+R036,C05,피페라진 고리 구축 먼저 — 이후 티오에터 연결,target_specific_module,고리 형성 (C-N 2개) → C-S 결합 형성,"Cl,Cl,Cl",2,2,True,C1CNCCN1,3,2,,1,2
+R037,C04,C-N 먼저 — 피페라진 도입 후 티오에터 연결,target_specific_module,C-N 결합 형성 → C-S 결합 형성,"Br,Cl",2,2,False,,3,2,1,,2
+R038,C04,C-N 먼저 — 피페라진 도입 후 티오에터 연결,target_specific_module,C-N 결합 형성 → C-S 결합 형성,"F,Cl",2,2,False,,3,2,1,,2
+R039,C02,C-S 먼저 — 티오에터 연결 후 피페라진 고리 구축,target_specific_module,C-S 결합 형성 → 고리 형성 (C-N 2개),"I,Br,Br",2,2,True,C1CNCCN1,3,1,,2,2
+R040,C02,C-S 먼저 — 티오에터 연결 후 피페라진 고리 구축,target_specific_module,C-S 결합 형성 → 고리 형성 (C-N 2개),"Cl,Br,Br",2,2,True,C1CNCCN1,3,1,,2,2
+R041,C02,C-S 먼저 — 티오에터 연결 후 피페라진 고리 구축,target_specific_module,C-S 결합 형성 → 고리 형성 (C-N 2개),"F,Br,Br",2,2,True,C1CNCCN1,3,1,,2,2
+R042,C02,C-S 먼저 — 티오에터 연결 후 피페라진 고리 구축,target_specific_module,C-S 결합 형성 → 고리 형성 (C-N 2개),"Br,Br,Br",2,2,True,C1CNCCN1,3,1,,2,2
+R043,C02,C-S 먼저 — 티오에터 연결 후 피페라진 고리 구축,target_specific_module,C-S 결합 형성 → 고리 형성 (C-N 2개),"N,Br,Br",2,2,True,C1CNCCN1,3,1,,2,2
+R044,C02,C-S 먼저 — 티오에터 연결 후 피페라진 고리 구축,target_specific_module,C-S 결합 형성 → 고리 형성 (C-N 2개),"I,Br,Br",2,2,True,C1CNCCN1,3,1,,2,2
+R045,C02,C-S 먼저 — 티오에터 연결 후 피페라진 고리 구축,target_specific_module,C-S 결합 형성 → 고리 형성 (C-N 2개),"Cl,Br,Br",2,2,True,C1CNCCN1,3,1,,2,2
+R046,C02,C-S 먼저 — 티오에터 연결 후 피페라진 고리 구축,target_specific_module,C-S 결합 형성 → 고리 형성 (C-N 2개),"F,Br,Br",2,2,True,C1CNCCN1,3,1,,2,2
+R047,C02,C-S 먼저 — 티오에터 연결 후 피페라진 고리 구축,target_specific_module,C-S 결합 형성 → 고리 형성 (C-N 2개),"Br,Br,Br",2,2,True,C1CNCCN1,3,1,,2,2
+R048,C02,C-S 먼저 — 티오에터 연결 후 피페라진 고리 구축,target_specific_module,C-S 결합 형성 → 고리 형성 (C-N 2개),"N,Br,Br",2,2,True,C1CNCCN1,3,1,,2,2
+R049,C01,C-S 먼저 — 티오에터 연결 후 피페라진 도입,target_specific_module,C-S 결합 형성 → C-N 결합 형성,"I,Cl",2,2,False,,3,1,2,,2
+R050,C01,C-S 먼저 — 티오에터 연결 후 피페라진 도입,target_specific_module,C-S 결합 형성 → C-N 결합 형성,"F,Cl",2,2,False,,3,1,2,,2

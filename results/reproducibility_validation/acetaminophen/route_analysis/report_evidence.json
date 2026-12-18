@@ -1,0 +1,122 @@
+{
+ "generated_at": "2026-12-17T10:56:28Z",
+ "purpose": "보고서에서 인용할 수 있는 수치와 그 출처를 연결한다. 여기에 없는 수치는 인용하지 않는다.",
+ "claim_type_cautions": {
+  "route_count": "경로 수를 반응 수로 바꿔 쓰지 않는다.",
+  "reaction_count": "고유 반응 수와 전체 반응 단계 수를 구분한다.",
+  "score": "MCDA 총점은 수율도 성공 확률도 아니다.",
+  "cluster_count": "전략군 수와 유사도 군집 수는 다른 값이다.",
+  "count": "적용 범위 후보 수는 수율 값이 아니다."
+ },
+ "evidence_count": 9,
+ "evidence": [
+  {
+   "evidence_id": "EV001",
+   "claim_type": "route_count",
+   "verified_value": 50,
+   "unit": "경로 수",
+   "source_file": "route_analysis/deduplication_summary.json",
+   "source_field": "original_route_count",
+   "route_id": null,
+   "reaction_id": null,
+   "verification_status": "verified",
+   "note": "분석에 입력된 경로 수다. 반응 수가 아니다."
+  },
+  {
+   "evidence_id": "EV002",
+   "claim_type": "route_count",
+   "verified_value": 50,
+   "unit": "경로 수",
+   "source_file": "route_analysis/deduplication_summary.json",
+   "source_field": "unique_route_count",
+   "route_id": null,
+   "reaction_id": null,
+   "verification_status": "verified",
+   "note": "구조적 완전 중복을 뺀 고유 경로 수다."
+  },
+  {
+   "evidence_id": "EV003",
+   "claim_type": "route_count",
+   "verified_value": 50,
+   "unit": "경로 수",
+   "source_file": "route_analysis/../raw/aizynth_summary.json",
+   "source_field": "solved_leaf_node_count",
+   "route_id": null,
+   "reaction_id": null,
+   "verification_status": "verified",
+   "note": "MCTS 가 재고에서 완성한 말단 노드 수다. 내보낸 경로 수와 다를 수 있다."
+  },
+  {
+   "evidence_id": "EV004",
+   "claim_type": "reaction_count",
+   "verified_value": 71,
+   "unit": "반응 종류",
+   "source_file": "route_analysis/reaction_registry.json",
+   "source_field": "unique_reaction_count",
+   "route_id": null,
+   "reaction_id": null,
+   "verification_status": "verified",
+   "note": "고유 반응 수다. 경로 수와 섞어 쓰지 않는다."
+  },
+  {
+   "evidence_id": "EV005",
+   "claim_type": "reaction_count",
+   "verified_value": 121,
+   "unit": "반응 단계",
+   "source_file": "route_analysis/reaction_registry.json",
+   "source_field": "total_step_count",
+   "route_id": null,
+   "reaction_id": null,
+   "verification_status": "verified",
+   "note": "모든 경로의 반응 단계를 합한 수다."
+  },
+  {
+   "evidence_id": "EV006",
+   "claim_type": "cluster_count",
+   "verified_value": 16,
+   "unit": "전략군",
+   "source_file": "route_analysis/strategy_clusters.json",
+   "source_field": "strategy_cluster_count",
+   "route_id": null,
+   "reaction_id": null,
+   "verification_status": "verified",
+   "note": "구조 서명으로 나눈 합성 전략군 수다."
+  },
+  {
+   "evidence_id": "EV007",
+   "claim_type": "cluster_count",
+   "verified_value": 13,
+   "unit": "군집",
+   "source_file": "route_analysis/route_clusters.json",
+   "source_field": "cluster_count",
+   "route_id": null,
+   "reaction_id": null,
+   "verification_status": "verified",
+   "note": "유사도 기반 계층 군집 수다. 전략군 수와 다른 값이다."
+  },
+  {
+   "evidence_id": "EV008",
+   "claim_type": "score",
+   "verified_value": 0.991663,
+   "unit": "MCDA 총점",
+   "source_file": "route_analysis/route_ranking.csv",
+   "source_field": "total_score",
+   "route_id": "R009",
+   "reaction_id": null,
+   "verification_status": "verified",
+   "note": "모델 점수와 계산 지표로 매긴 값이다. 수율도 성공 확률도 아니다."
+  },
+  {
+   "evidence_id": "EV009",
+   "claim_type": "count",
+   "verified_value": 8,
+   "unit": "반응 수",
+   "source_file": "route_analysis/yield_model_candidate_reactions.json",
+   "source_field": "candidate_count",
+   "route_id": null,
+   "reaction_id": null,
+   "verification_status": "verified",
+   "note": "수율 모델 적용 범위 후보 반응 수다. 수율 값이 아니다."
+  }
+ ]
+}

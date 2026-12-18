@@ -1,0 +1,130 @@
+{
+ "target_pages": 20.0,
+ "measured_pages": 23,
+ "figures": 9,
+ "chars_per_page": 1633,
+ "total_now": 29763,
+ "budget": 24865,
+ "need_cut": 4897,
+ "sections": {
+  "1": {
+   "now": 2045,
+   "kind": "hard",
+   "target": 1314,
+   "low": 1222,
+   "high": 1380,
+   "cut": 731,
+   "title": "1. 표지 및 요약"
+  },
+  "2": {
+   "now": 1820,
+   "kind": "hard",
+   "target": 1169,
+   "low": 1087,
+   "high": 1227,
+   "cut": 651,
+   "title": "2. 연구 목적과 범위"
+  },
+  "3": {
+   "now": 3212,
+   "kind": "hard",
+   "target": 2064,
+   "low": 1920,
+   "high": 2167,
+   "cut": 1148,
+   "title": "3. 모델과 방법"
+  },
+  "4": {
+   "now": 2960,
+   "kind": "light",
+   "target": 2960,
+   "low": 2753,
+   "high": 3108,
+   "cut": 0,
+   "title": "4. 역합성 경로 예측"
+  },
+  "5": {
+   "now": 1703,
+   "kind": "light",
+   "target": 1703,
+   "low": 1584,
+   "high": 1788,
+   "cut": 0,
+   "title": "5. 반응 조건 예측"
+  },
+  "6": {
+   "now": 2050,
+   "kind": "light",
+   "target": 2050,
+   "low": 1906,
+   "high": 2152,
+   "cut": 0,
+   "title": "6. 수율 예측 시도와 결과"
+  },
+  "7": {
+   "now": 2758,
+   "kind": "light",
+   "target": 2758,
+   "low": 2565,
+   "high": 2896,
+   "cut": 0,
+   "title": "7. 문헌 검증과 모델 간 비교"
+  },
+  "8": {
+   "now": 2589,
+   "kind": "light",
+   "target": 2589,
+   "low": 2408,
+   "high": 2718,
+   "cut": 0,
+   "title": "8. MOPAC 양자화학 분석"
+  },
+  "9": {
+   "now": 1668,
+   "kind": "light",
+   "target": 1668,
+   "low": 1551,
+   "high": 1751,
+   "cut": 0,
+   "title": "9. EPI Suite 물성 분석"
+  },
+  "10": {
+   "now": 2335,
+   "kind": "light",
+   "target": 2335,
+   "low": 2172,
+   "high": 2452,
+   "cut": 0,
+   "title": "10. Discovery Studio 구조 및 접근성 분석"
+  },
+  "11": {
+   "now": 2215,
+   "kind": "hard",
+   "target": 1423,
+   "low": 1323,
+   "high": 1494,
+   "cut": 792,
+   "title": "11. 종합 논의 및 결론"
+  },
+  "12": {
+   "now": 1172,
+   "kind": "hard",
+   "target": 753,
+   "low": 700,
+   "high": 791,
+   "cut": 419,
+   "title": "12. Skill 및 연구 재현성"
+  },
+  "13": {
+   "now": 3236,
+   "kind": "hard",
+   "target": 2079,
+   "low": 1933,
+   "high": 2183,
+   "cut": 1157,
+   "title": "13. 참고문헌"
+  }
+ },
+ "edited_report": false,
+ "note": "본문은 고치지 않았다. 지시문만 만들었다."
+}

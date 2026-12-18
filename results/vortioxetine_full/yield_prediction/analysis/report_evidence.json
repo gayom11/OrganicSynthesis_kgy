@@ -1,0 +1,332 @@
+{
+  "generated_at": "2026-12-15T13:02:51+00:00",
+  "phase": 4,
+  "purpose": "Solar Pro4 가 최종 보고서를 작성할 때 참조할 근거다. 보고서를 대신 쓰지 않는다 (§25.15).",
+  "headline": "공개 수율 예측 모델을 실제로 적용하고 독립 데이터로 성능을 측정한 결과, 보티옥세틴 합성 경로의 반응들에 대해서는 신뢰할 수 있는 수율 예측값을 얻지 못했다.",
+  "evidence_count": 10,
+  "evidence": [
+    {
+      "key": "inference_performed",
+      "claim": "공개 수율 예측 모델을 실제로 설치해 추론을 수행했다.",
+      "numbers": {
+        "runs": 15,
+        "model_calls": 5910,
+        "device": "cpu",
+        "model": "sagawa/ReactionT5v2-yield"
+      },
+      "correct_reading": "모델을 실제로 돌렸고 원시 출력이 모두 보존되어 있다.",
+      "incorrect_reading": "추론에 성공했으므로 수율을 예측했다 — 아니다. 추론 성공과 유효한 수율 확보는 다른 문제다.",
+      "data_sources": [
+        "manifests/yield_inference_manifest.json"
+      ]
+    },
+    {
+      "key": "no_accepted_yield",
+      "claim": "대상 반응에 대해 유효한 수율 예측값으로 채택한 결과는 없다.",
+      "numbers": {
+        "total_rows": 714,
+        "accepted": 0,
+        "not_applicable": 674,
+        "uncertain": 40
+      },
+      "correct_reading": "모델 출력 수치는 있으나 적용 가능성 기준을 충족하지 못해 수율로 채택하지 않았다.",
+      "incorrect_reading": "대표 경로의 예상 수율은 63.9% 이다 — 적용 범위 밖 출력을 수율로 읽은 것이다.",
+      "data_sources": [
+        "predictions/yield_predictions.csv",
+        "predictions/accepted_yields.json"
+      ]
+    },
+    {
+      "key": "independent_performance",
+      "claim": "학습에 쓰이지 않은 데이터로 모델 성능을 측정했다.",
+      "numbers": {
+        "ord_test_aryl_cs": {
+          "n": 1172,
+          "r2": 0.362929,
+          "mae_pp": 16.766
+        },
+        "ord_test_n_aryl_pz": {
+          "n": 946,
+          "r2": 0.305303,
+          "mae_pp": 17.5562
+        },
+        "ord_test_general": {
+          "n": 1000,
+          "r2": 0.329849,
+          "mae_pp": 17.8061
+        },
+        "ord_test_pz_ring": {
+          "n": 19,
+          "r2": -0.174339,
+          "mae_pp": 23.0121
+        }
+      },
+      "correct_reading": "아릴 C-S 결합 형성에 대한 독립 평가 성능은 R² 0.363, 평균 절대 오차 16.8 퍼센트포인트였다.",
+      "incorrect_reading": "모델의 R² 는 0.947 이다 — 그것은 Buchwald-Hartwig 로 따로 미세조정한 모델의 값이고 여기서 쓴 범용 체크포인트의 값이 아니다.",
+      "data_sources": [
+        "analysis/heldout_metrics.json"
+      ]
+    },
+    {
+      "key": "contamination",
+      "claim": "Buchwald-Hartwig 평가는 학습 중복이 확인되어 판정 근거에서 뺐다.",
+      "numbers": {
+        "bh_r2": 0.722453,
+        "matched_reaction_keys": 15,
+        "total_keys": 15,
+        "matched_rows": 4312
+      },
+      "correct_reading": "BH 로 측정한 R² 0.722 는 반응 핵심 15개가 모두 학습 데이터에 있어 독립 검증이 아니다.",
+      "incorrect_reading": "이 모델은 R² 0.72 로 수율을 잘 맞힌다 — 중복된 평가의 값이다.",
+      "data_sources": [
+        "analysis/dataset_audit.json",
+        "analysis/heldout_metrics.json"
+      ]
+    },
+    {
+      "key": "negative_control",
+      "claim": "음성 대조군에서 모델 출력이 화학적 성립 여부를 반영하지 않았다.",
+      "numbers": {
+        "original_mean": 62.1098,
+        "chemically_invalid_mean": 69.3487,
+        "group_means": {
+          "원본": 62.1098,
+          "무관한 생성물": 63.5602,
+          "역방향": 73.5065,
+          "항등": 72.1908,
+          "불가능": 67.3251,
+          "질량수지 위반": 69.3617,
+          "잘 알려진 반응": 82.8229
+        }
+      },
+      "correct_reading": "화학적으로 불가능한 반응이 대상 반응보다 높은 값을 받았다. 중간 범위 출력만으로 반응이 진행된다고 볼 근거가 없다.",
+      "incorrect_reading": "모델이 고장났다 — 아니다. 실제 반응만으로 학습된 회귀 모델이므로 성립하지 않는 반응에 낮은 값을 낼 이유가 없다.",
+      "data_sources": [
+        "raw_model_outputs/reactiont5_controls.json"
+      ]
+    },
+    {
+      "key": "training_data_coverage",
+      "claim": "대상 반응 유형이 학습 데이터에 얼마나 있는지 전수 조사했다.",
+      "numbers": {
+        "train_rows": 1819521,
+        "train_rows_with_yield": 548502,
+        "aryl_CS_with_yield": 9462,
+        "piperazine_ring_with_yield": 94,
+        "yield_mean": 64.2043,
+        "yield_median": 69.0
+      },
+      "correct_reading": "피페라진 고리 형성은 수율이 붙은 학습 행이 548,502건 중 94건으로 0.017% 에 불과하다. 모델을 바꿔도 풀리지 않는 문제다.",
+      "incorrect_reading": "학습 데이터가 없어서 전부 실패했다 — 아릴 C-S 는 9,462건이 있는데도 R² 0.363 이다. 원인이 반응 유형마다 다르다.",
+      "data_sources": [
+        "analysis/dataset_audit.json",
+        "analysis/reaction_type_coverage.csv"
+      ]
+    },
+    {
+      "key": "selected_routes",
+      "claim": "선정 경로 세 개의 단계별 결과를 정리했다.",
+      "numbers": {
+        "R004": {
+          "role": "primary_route",
+          "steps": [
+            {
+              "reaction_id": "X004",
+              "model_output_percent": 63.91251,
+              "applicability_status": "not_applicable",
+              "accepted_yield_percent": null
+            }
+          ],
+          "overall_yield_percent": null
+        },
+        "R017": {
+          "role": "alternative_route",
+          "steps": [
+            {
+              "reaction_id": "X019",
+              "model_output_percent": 59.859581,
+              "applicability_status": "uncertain",
+              "accepted_yield_percent": null
+            },
+            {
+              "reaction_id": "X020",
+              "model_output_percent": 65.932587,
+              "applicability_status": "not_applicable",
+              "accepted_yield_percent": null
+            }
+          ],
+          "overall_yield_percent": null
+        },
+        "R005": {
+          "role": "research_route",
+          "steps": [
+            {
+              "reaction_id": "X005",
+              "model_output_percent": 67.020638,
+              "applicability_status": "not_applicable",
+              "accepted_yield_percent": null
+            },
+            {
+              "reaction_id": "X006",
+              "model_output_percent": 53.82378,
+              "applicability_status": "uncertain",
+              "accepted_yield_percent": null
+            }
+          ],
+          "overall_yield_percent": null
+        }
+      },
+      "correct_reading": "세 경로 모두 단계 수율이 유효하지 않아 전체 수율을 계산하지 않았다.",
+      "incorrect_reading": "세 경로의 전체 수율은 각각 … 이다 — 계산하지 않았고 계산할 근거가 없다.",
+      "data_sources": [
+        "analysis/selected_route_yield_results.json"
+      ]
+    },
+    {
+      "key": "condition_sensitivity",
+      "claim": "조건을 넣어도 예측이 거의 달라지지 않았다.",
+      "numbers": {
+        "selected_route_delta_range_pp": [
+          -3.88,
+          5.55
+        ],
+        "solvent_limitation": "ReactionT5v2-yield 입력 형식에 용매 자리가 없어 Phase 3 예측 용매는 모델에 전달되지 않는다."
+      },
+      "correct_reading": "이 모델의 예측을 'Phase 3 가 제안한 조건에서의 수율'로 읽으면 안 된다. 촉매와 시약만 반영되고 용매는 반영되지 않는다.",
+      "incorrect_reading": "조건을 바꿔도 수율이 비슷하다 — 모델이 조건에 둔감한 것이지 실제 반응이 조건에 둔감한 것이 아니다.",
+      "data_sources": [
+        "raw_model_outputs/reactiont5_all_phase3_top1.json"
+      ]
+    },
+    {
+      "key": "yieldbert_uspto",
+      "claim": "Yield-BERT USPTO 체크포인트는 추론은 되지만 수율 단위로 변환할 수 없다.",
+      "numbers": {
+        "checkpoints_run": 2,
+        "reactions": 357,
+        "unknown_tokens": 0,
+        "author_recorded_r2_range": [
+          0.0953,
+          0.3883
+        ],
+        "randomized_control_r2": [
+          -0.0004,
+          0.0002
+        ]
+      },
+      "correct_reading": "학습 데이터가 없어 train_mean 과 train_std 를 알 수 없고, 정규화를 되돌릴 수 없어 수율 퍼센트를 내지 않았다.",
+      "incorrect_reading": "모델이 낸 z 값을 수율로 읽는 것 — 점수는 수율이 아니다.",
+      "data_sources": [
+        "raw_model_outputs/yieldbert_*.json"
+      ]
+    },
+    {
+      "key": "verification",
+      "claim": "결과의 일관성과 금지 사항 준수를 자동으로 확인했다.",
+      "numbers": {
+        "internal_checks": "24/24",
+        "phase4_tests": 42,
+        "phase3_tests": 52,
+        "phase2_tests": 59,
+        "baseline_files": 252,
+        "baseline_unchanged": 252
+      },
+      "correct_reading": "Phase 1~3 결과와 교수님 예제 252개 파일이 모두 그대로다.",
+      "incorrect_reading": "검증을 통과했으므로 수율 예측이 맞다 — 검증은 일관성과 금지 사항 준수를 본 것이지 예측의 정확도를 보증하지 않는다.",
+      "data_sources": [
+        "analysis/phase4_verification.json",
+        "manifests/baseline_manifest.json"
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "file": "p4_fig01_r2_by_eval_set.png",
+      "title": "평가집합별 R² 과 학습 중복 여부",
+      "data_sources": [
+        "analysis/heldout_metrics.json"
+      ],
+      "report_priority": "high",
+      "note": "BH 의 높은 R² 는 학습 중복 때문이다. 독립 평가는 0.31~0.36 이다."
+    },
+    {
+      "file": "p4_fig02_model_vs_baseline_mae.png",
+      "title": "모델 오차와 상수 기준선 오차",
+      "data_sources": [
+        "analysis/baseline_comparison.csv"
+      ],
+      "report_priority": "high",
+      "note": "피페라진 고리 형성에서는 상수 기준선이 모델보다 낫다."
+    },
+    {
+      "file": "p4_fig03_prediction_spread.png",
+      "title": "예측값 분산 비교",
+      "data_sources": [
+        "analysis/heldout_metrics.json"
+      ],
+      "report_priority": "high",
+      "note": "대상 반응의 예측 분산이 평가집합보다 뚜렷이 좁다."
+    },
+    {
+      "file": "p4_fig04_negative_controls.png",
+      "title": "음성 대조군 비교",
+      "data_sources": [
+        "raw_model_outputs/reactiont5_controls.json"
+      ],
+      "report_priority": "high",
+      "note": "출력이 화학적 성립 여부를 반영하지 않는다는 근거다."
+    },
+    {
+      "file": "p4_fig05_pred_vs_true.png",
+      "title": "예측 대 실제 수율 산점도",
+      "data_sources": [
+        "raw_model_outputs/"
+      ],
+      "report_priority": "high",
+      "note": "왼쪽이 독립 평가, 오른쪽이 학습 중복이 확인된 평가다."
+    },
+    {
+      "file": "p4_fig06_distribution.png",
+      "title": "실제 수율 분포와 대상 예측 분포",
+      "data_sources": [
+        "raw_model_outputs/"
+      ],
+      "report_priority": "medium",
+      "note": "실제 분포는 넓고 양 끝이 두텁지만 예측은 중앙에 몰린다."
+    },
+    {
+      "file": "p4_fig07_selected_routes.png",
+      "title": "선정 경로 단계별 모델 출력과 판정",
+      "data_sources": [
+        "analysis/selected_route_yield_results.json"
+      ],
+      "report_priority": "high",
+      "note": "오차 막대는 해당 반응 유형의 독립 평가 MAE 다."
+    }
+  ],
+  "verdict_for_report": {
+    "technical_implementation": "GO",
+    "objective_achievement": "CONDITIONAL GO",
+    "how_to_write": "보고서에는 두 가지를 구분해 적는다. (1) 수율 예측 파이프라인을 실제로 구축하고 검증했다 — 이것은 달성했다. (2) 이 경로의 반응들에 대한 유효한 수율 예측값을 얻었다 — 이것은 달성하지 못했다. 둘을 합쳐 쓰면 안 된다.",
+    "why_no_valid_yield": [
+      "독립 평가 R² 가 0.305~0.363 으로 적용 가능 기준 0.50 에 미달한다.",
+      "음성 대조군에서 화학적으로 불가능한 반응이 대상 반응보다 높은 값을 받아, 출력이 화학적 성립 여부를 반영하지 않는다.",
+      "대상 반응 예측의 표준편차가 8.37 %p 로 성능을 측정한 집합의 0.58 배에 그쳐, 모델이 학습 분포의 중앙을 답하고 있다.",
+      "피페라진 고리 형성은 수율이 붙은 학습 행이 548,502건 중 94건 (0.017%) 으로 데이터 자체가 없다.",
+      "Yield-BERT USPTO 는 학습 정규화 상수가 없어 수율 퍼센트로 변환할 수 없다."
+    ]
+  },
+  "unresolved_and_preserved": [
+    "ReactionT5v2-yield 모델 카드 예시 출력값(19.1666)의 재현 실패 원인을 확정하지 못했다. transformers 버전 차이로 추정하나 확인하지 않았다. manifests/smoke_test_results.json 에 reproduced: false 로 보존한다.",
+    "ORD test 분할이 배포 체크포인트의 학습에서 실제로 제외되었는지 확인할 수 없다. '확인되지 않음' 으로 표기해 보존한다."
+  ],
+  "writing_rules": [
+    "모델 출력 수치를 수율로 쓰지 않는다. 'model_output_percent' 와 'accepted_yield_percent' 를 구분한다.",
+    "accepted_yield_percent 가 null 이면 그 반응의 수율을 제시하지 않는다.",
+    "전체 경로 수율을 계산하거나 추정하지 않는다.",
+    "예측 수율을 실험으로 확인된 결과로 표현하지 않는다.",
+    "모델 카드의 R² 0.947 을 이 작업의 성능으로 인용하지 않는다. 그것은 BH 미세조정 모델의 값이다.",
+    "Buchwald-Hartwig 평가 결과를 독립 검증으로 인용하지 않는다.",
+    "반응 유형 분류는 구조 기반 후보이며 확정된 반응명이 아니라고 적는다."
+  ]
+}

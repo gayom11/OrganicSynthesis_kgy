@@ -1,0 +1,24 @@
+{
+  "generated_at": "2026-12-15T14:50:03Z",
+  "source_file": "routes.tree.json",
+  "source_stage": "routes",
+  "source_stage_note": "경로 구성 단계 산출물. Critic/Editor 검토와 말단 완성을 거치지 않았다.",
+  "run_status": "failed",
+  "completed_stages": [
+    "strategies",
+    "routes"
+  ],
+  "synthex_route_count": 3,
+  "status_counts": {
+    "not_generated": 2,
+    "partial": 1
+  },
+  "duplicate_pairs": [],
+  "exact_route_matches": 0,
+  "partial_matches": 1,
+  "not_found_in_aizynth": 0,
+  "not_comparable": 2,
+  "not_generated": 2,
+  "structurally_present": 1,
+  "generation_note": "모델이 경로를 내지 못한 항목은 not_generated 다. 구조 검증 실패와 구분한다."
+}

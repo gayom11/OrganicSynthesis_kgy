@@ -1,0 +1,30 @@
+$ <PYTHON_ENV:core>\python.exe <PROJECT_ROOT>\skill\synthesis-report\scripts\build_integration.py --root <PROJECT_ROOT> --results-dir results/reproducibility_validation/acetaminophen --out-dir results\reproducibility_validation\acetaminophen\integrated_analysis
+
+--- stdout ---
+자료 점검: 9단계, 문제 4건
+  Phase 1  기술 GO               목표 GO               (docs/phase1_summary.md · 본문 표기)
+  Phase 2  기술 not_recorded     목표 not_recorded     (판정이 문서에 명시돼 있지 않다)
+  Phase 3  기술 not_recorded     목표 not_recorded     (판정이 문서에 명시돼 있지 않다)
+  Phase 4  기술 GO               목표 CONDITIONAL GO   (phase4_summary.json · verdict)
+  Phase 5  기술 not_recorded     목표 not_recorded     (판정이 문서에 명시돼 있지 않다)
+  Phase 6  기술 GO               목표 CONDITIONAL GO   (docs/phase6_summary.md · 본문 표기)
+  Phase 7  기술 GO               목표 GO               (phase7_summary.json · verdict)
+  Phase 8  기술 GO               목표 GO               (phase8_summary.json · verdict)
+  Phase 9  기술 GO               목표 CONDITIONAL GO   (phase9_summary.json · verdict + technical_implementation)
+  - Phase 5: <PROJECT_ROOT>/results/reproducibility_validation/acetaminophen/literature_validation/phase5_summary.json 가 없다
+  - Phase 5: <PROJECT_ROOT>/results/reproducibility_validation/acetaminophen/literature_validation/analysis/report_evidence.json 가 없다
+  - Phase 6: <PROJECT_ROOT>/results/reproducibility_validation/acetaminophen/synthex_comparison/phase6_summary.json 가 없다
+  - Phase 6: <PROJECT_ROOT>/results/reproducibility_validation/acetaminophen/synthex_comparison/report_evidence.json 가 없다
+식별자: route_id 50, reaction_id 71, molecule_id 7, conformer_id 7, representative_conformer_id 7, property_prediction_id 7, visualization_id 4, literature_evidence_id 0, literature_example_id 0
+모델 10종 (실행 성공 9, 유효 결과 6, 실험 검증 0)
+근거 119건
+  ai_retrosynthesis_prediction                     9
+  ai_condition_prediction                          6
+  raw_ai_yield_output                              10
+  literature_reported_experimental_result          5
+  semiempirical_quantum_chemistry_calculation      46
+  estimated_physicochemical_property               35
+  structural_visualization                         7
+  qualitative_interpretation                       1
+
+--- stderr ---

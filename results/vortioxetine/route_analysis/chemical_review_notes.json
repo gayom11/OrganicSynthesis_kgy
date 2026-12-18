@@ -1,0 +1,1843 @@
+{
+  "generated_at": "2026-12-15T09:37:48Z",
+  "reaction_count": 47,
+  "status_counts": {
+    "requires_review": 47
+  },
+  "review_aspect_counts": {
+    "촉매 피독 가능성": 33,
+    "후속 반응과의 양립 가능성": 16,
+    "이탈기 반응성": 9,
+    "템플릿 선례 부족": 8,
+    "이탈기 적합성": 8,
+    "단계 수 과소 표시": 7,
+    "위치선택성 / 과반응": 6,
+    "중간체 안정성 / 경쟁 반응": 4,
+    "SNAr 활성화 부족": 3
+  },
+  "condition_prediction_linked_reactions": [
+    "X005",
+    "X006"
+  ],
+  "evaluation_rules": [
+    "원자 매핑으로 결합 변화를 확인할 수 있으면 구조적 근거로 삼는다",
+    "템플릿 등장 횟수가 50 회 미만이면 선례 부족으로 본다",
+    "황 함유 기질과 금속 촉매 교차결합이 겹치면 촉매 피독을 검토 요인으로 둔다",
+    "친핵체에 반응 가능한 자리가 둘 이상이면 위치선택성·과반응을 검토 요인으로 둔다",
+    "SNAr 후보인데 강한 전자끌개가 없으면 활성화 부족으로 둔다",
+    "다이아조늄 경유 반응은 조작 수가 과소 표시된 것으로 둔다",
+    "이중 N-알킬화 고리화는 분자간 경쟁 반응을 검토 요인으로 둔다",
+    "아릴 플루오라이드를 금속 촉매 교차결합 기질로 제안하면 적합성을 낮게 본다"
+  ],
+  "notices": [
+    "이 Phase 에서는 supported 상태를 부여하지 않았다. 실험 근거나 문헌 검증을 수행하지 않았기 때문이다.",
+    "ASKCOS·Parrot 에서 조건을 예측할 수 있다는 이유만으로 반응의 타당성이 검증되었다고 표시하지 않았다.",
+    "Phase 1 조건 예측 결과는 정규화된 반응이 정확히 일치하는 단계에만 연결했다. 다른 경로로 옮기지 않았다.",
+    "검토 요인은 구조적 근거에 따른 의견이며 실험 결과가 아니다."
+  ],
+  "reactions": [
+    {
+      "reaction_id": "X001",
+      "reaction_smiles": "Cc1ccc(S)c(C)c1.Nc1ccccc1N1CCNCC1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+      "reaction_class": "C-S 결합 형성",
+      "named_reaction_top": "다이아조늄 경유 싸이오에터화 (Sandmeyer 형)",
+      "feasibility_status": "requires_review",
+      "status_reason": "검토가 필요한 중대한 요인이 있다",
+      "structural_support": [
+        {
+          "aspect": "결합 변화 근거",
+          "detail": "원자 매핑으로 형성·절단 결합을 확인했다 (form:C-S|break:-)"
+        },
+        {
+          "aspect": "반응 분류 신뢰도",
+          "detail": "결합 변화 기반 일반 분류의 신뢰도가 high 이다 (C-S 결합 형성)"
+        }
+      ],
+      "review_findings": [
+        {
+          "aspect": "템플릿 선례 부족",
+          "detail": "템플릿 등장 횟수가 25 회로 적다. 일반화하기 어렵다.",
+          "severity": "medium"
+        },
+        {
+          "aspect": "후속 반응과의 양립 가능성",
+          "detail": "생성물에 유리 고리 NH 가 남는다. 이후 금속 촉매 단계에서 배위하거나 추가 반응할 수 있어 단계 순서를 검토해야 한다.",
+          "severity": "low"
+        },
+        {
+          "aspect": "단계 수 과소 표시",
+          "detail": "아릴 아민에서 출발하므로 다이아조화와 치환 두 조작이 필요하다. 템플릿 한 단계가 실제 조작 수보다 적게 보인다. 다이아조늄 중간체의 안정성과 취급도 검토해야 한다.",
+          "severity": "high"
+        }
+      ],
+      "high_severity_count": 1,
+      "medium_severity_count": 1,
+      "low_severity_count": 1,
+      "condition_prediction_linked": false,
+      "literature_verification_status": "not_performed"
+    },
+    {
+      "reaction_id": "X002",
+      "reaction_smiles": "Brc1ccccc1N1CCNCC1.Cc1ccc(S)c(C)c1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+      "reaction_class": "C-S 결합 형성",
+      "named_reaction_top": "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)",
+      "feasibility_status": "requires_review",
+      "status_reason": "검토가 필요한 요인이 있다",
+      "structural_support": [
+        {
+          "aspect": "결합 변화 근거",
+          "detail": "원자 매핑으로 형성·절단 결합을 확인했다 (form:C-S|break:-)"
+        },
+        {
+          "aspect": "반응 분류 신뢰도",
+          "detail": "결합 변화 기반 일반 분류의 신뢰도가 high 이다 (C-S 결합 형성)"
+        },
+        {
+          "aspect": "템플릿 선례",
+          "detail": "USPTO 템플릿 라이브러리 등장 횟수 204 회"
+        }
+      ],
+      "review_findings": [
+        {
+          "aspect": "촉매 피독 가능성",
+          "detail": "기질에 황이 있고 제안된 반응명이 금속 촉매 교차결합이다. 싸이올·싸이오에터는 Pd/Cu 촉매에 배위해 활성을 떨어뜨릴 수 있다. 촉매·리간드 선택과 당량 검토가 필요하다.",
+          "severity": "medium"
+        },
+        {
+          "aspect": "후속 반응과의 양립 가능성",
+          "detail": "생성물에 유리 고리 NH 가 남는다. 이후 금속 촉매 단계에서 배위하거나 추가 반응할 수 있어 단계 순서를 검토해야 한다.",
+          "severity": "low"
+        }
+      ],
+      "high_severity_count": 0,
+      "medium_severity_count": 1,
+      "low_severity_count": 1,
+      "condition_prediction_linked": false,
+      "literature_verification_status": "not_performed"
+    },
+    {
+      "reaction_id": "X003",
+      "reaction_smiles": "Cc1ccc(S)c(C)c1.Clc1ccccc1N1CCNCC1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+      "reaction_class": "C-S 결합 형성",
+      "named_reaction_top": "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)",
+      "feasibility_status": "requires_review",
+      "status_reason": "검토가 필요한 요인이 있다",
+      "structural_support": [
+        {
+          "aspect": "결합 변화 근거",
+          "detail": "원자 매핑으로 형성·절단 결합을 확인했다 (form:C-S|break:-)"
+        },
+        {
+          "aspect": "반응 분류 신뢰도",
+          "detail": "결합 변화 기반 일반 분류의 신뢰도가 high 이다 (C-S 결합 형성)"
+        },
+        {
+          "aspect": "템플릿 선례",
+          "detail": "USPTO 템플릿 라이브러리 등장 횟수 275 회"
+        }
+      ],
+      "review_findings": [
+        {
+          "aspect": "촉매 피독 가능성",
+          "detail": "기질에 황이 있고 제안된 반응명이 금속 촉매 교차결합이다. 싸이올·싸이오에터는 Pd/Cu 촉매에 배위해 활성을 떨어뜨릴 수 있다. 촉매·리간드 선택과 당량 검토가 필요하다.",
+          "severity": "medium"
+        },
+        {
+          "aspect": "후속 반응과의 양립 가능성",
+          "detail": "생성물에 유리 고리 NH 가 남는다. 이후 금속 촉매 단계에서 배위하거나 추가 반응할 수 있어 단계 순서를 검토해야 한다.",
+          "severity": "low"
+        },
+        {
+          "aspect": "이탈기 반응성",
+          "detail": "아릴 클로라이드는 브로마이드·아이오다이드보다 산화적 첨가가 느리다. 활성 리간드나 높은 온도가 필요할 수 있다.",
+          "severity": "low"
+        }
+      ],
+      "high_severity_count": 0,
+      "medium_severity_count": 1,
+      "low_severity_count": 2,
+      "condition_prediction_linked": false,
+      "literature_verification_status": "not_performed"
+    },
+    {
+      "reaction_id": "X004",
+      "reaction_smiles": "Cc1ccc(S)c(C)c1.Fc1ccccc1N1CCNCC1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+      "reaction_class": "C-S 결합 형성",
+      "named_reaction_top": "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)",
+      "feasibility_status": "requires_review",
+      "status_reason": "검토가 필요한 요인이 있다",
+      "structural_support": [
+        {
+          "aspect": "결합 변화 근거",
+          "detail": "원자 매핑으로 형성·절단 결합을 확인했다 (form:C-S|break:-)"
+        },
+        {
+          "aspect": "반응 분류 신뢰도",
+          "detail": "결합 변화 기반 일반 분류의 신뢰도가 high 이다 (C-S 결합 형성)"
+        },
+        {
+          "aspect": "템플릿 선례",
+          "detail": "USPTO 템플릿 라이브러리 등장 횟수 358 회"
+        }
+      ],
+      "review_findings": [
+        {
+          "aspect": "촉매 피독 가능성",
+          "detail": "기질에 황이 있고 제안된 반응명이 금속 촉매 교차결합이다. 싸이올·싸이오에터는 Pd/Cu 촉매에 배위해 활성을 떨어뜨릴 수 있다. 촉매·리간드 선택과 당량 검토가 필요하다.",
+          "severity": "medium"
+        },
+        {
+          "aspect": "후속 반응과의 양립 가능성",
+          "detail": "생성물에 유리 고리 NH 가 남는다. 이후 금속 촉매 단계에서 배위하거나 추가 반응할 수 있어 단계 순서를 검토해야 한다.",
+          "severity": "low"
+        },
+        {
+          "aspect": "이탈기 적합성",
+          "detail": "아릴 플루오라이드는 금속 촉매 교차결합의 기질로 거의 쓰이지 않는다. 이 결합은 SNAr 쪽이 더 그럴듯하다.",
+          "severity": "medium"
+        }
+      ],
+      "high_severity_count": 0,
+      "medium_severity_count": 2,
+      "low_severity_count": 1,
+      "condition_prediction_linked": false,
+      "literature_verification_status": "not_performed"
+    },
+    {
+      "reaction_id": "X005",
+      "reaction_smiles": "C1CNCCN1.Cc1ccc(Sc2ccccc2Br)c(C)c1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+      "reaction_class": "C-N 결합 형성",
+      "named_reaction_top": "Buchwald-Hartwig amination (Pd 촉매 C-N 교차결합)",
+      "feasibility_status": "requires_review",
+      "status_reason": "검토가 필요한 중대한 요인이 있다",
+      "structural_support": [
+        {
+          "aspect": "결합 변화 근거",
+          "detail": "원자 매핑으로 형성·절단 결합을 확인했다 (form:C-N|break:-)"
+        },
+        {
+          "aspect": "반응 분류 신뢰도",
+          "detail": "결합 변화 기반 일반 분류의 신뢰도가 high 이다 (C-N 결합 형성)"
+        },
+        {
+          "aspect": "템플릿 선례",
+          "detail": "USPTO 템플릿 라이브러리 등장 횟수 3171 회"
+        }
+      ],
+      "review_findings": [
+        {
+          "aspect": "촉매 피독 가능성",
+          "detail": "기질에 황이 있고 제안된 반응명이 금속 촉매 교차결합이다. 싸이올·싸이오에터는 Pd/Cu 촉매에 배위해 활성을 떨어뜨릴 수 있다. 촉매·리간드 선택과 당량 검토가 필요하다.",
+          "severity": "medium"
+        },
+        {
+          "aspect": "위치선택성 / 과반응",
+          "detail": "친핵체 `C1CNCCN1` 에 반응 가능한 고리 NH 가 2 개 있다. 이중 아릴화(bis-arylation)가 경쟁한다. 당량 조절이나 한쪽 질소의 보호가 필요할 수 있다.",
+          "severity": "high"
+        },
+        {
+          "aspect": "후속 반응과의 양립 가능성",
+          "detail": "생성물에 유리 고리 NH 가 남는다. 이후 금속 촉매 단계에서 배위하거나 추가 반응할 수 있어 단계 순서를 검토해야 한다.",
+          "severity": "low"
+        }
+      ],
+      "high_severity_count": 1,
+      "medium_severity_count": 1,
+      "low_severity_count": 1,
+      "condition_prediction_linked": true,
+      "literature_verification_status": "not_performed",
+      "condition_prediction_note": "Phase 1 에서 이 반응에 대해 ASKCOS·Parrot 조건 예측을 실행했다. 조건을 예측할 수 있다는 사실이 반응의 타당성을 검증하지는 않는다."
+    },
+    {
+      "reaction_id": "X006",
+      "reaction_smiles": "Cc1ccc(I)c(C)c1.Sc1ccccc1Br>>Cc1ccc(Sc2ccccc2Br)c(C)c1",
+      "reaction_class": "C-S 결합 형성",
+      "named_reaction_top": "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)",
+      "feasibility_status": "requires_review",
+      "status_reason": "검토가 필요한 요인이 있다",
+      "structural_support": [
+        {
+          "aspect": "결합 변화 근거",
+          "detail": "원자 매핑으로 형성·절단 결합을 확인했다 (form:C-S|break:-)"
+        },
+        {
+          "aspect": "반응 분류 신뢰도",
+          "detail": "결합 변화 기반 일반 분류의 신뢰도가 high 이다 (C-S 결합 형성)"
+        },
+        {
+          "aspect": "템플릿 선례",
+          "detail": "USPTO 템플릿 라이브러리 등장 횟수 290 회"
+        }
+      ],
+      "review_findings": [
+        {
+          "aspect": "촉매 피독 가능성",
+          "detail": "기질에 황이 있고 제안된 반응명이 금속 촉매 교차결합이다. 싸이올·싸이오에터는 Pd/Cu 촉매에 배위해 활성을 떨어뜨릴 수 있다. 촉매·리간드 선택과 당량 검토가 필요하다.",
+          "severity": "medium"
+        }
+      ],
+      "high_severity_count": 0,
+      "medium_severity_count": 1,
+      "low_severity_count": 0,
+      "condition_prediction_linked": true,
+      "literature_verification_status": "not_performed",
+      "condition_prediction_note": "Phase 1 에서 이 반응에 대해 ASKCOS·Parrot 조건 예측을 실행했다. 조건을 예측할 수 있다는 사실이 반응의 타당성을 검증하지는 않는다."
+    },
+    {
+      "reaction_id": "X007",
+      "reaction_smiles": "Cc1ccc(N)c(C)c1.Sc1ccccc1Br>>Cc1ccc(Sc2ccccc2Br)c(C)c1",
+      "reaction_class": "C-S 결합 형성",
+      "named_reaction_top": "다이아조늄 경유 싸이오에터화 (Sandmeyer 형)",
+      "feasibility_status": "requires_review",
+      "status_reason": "검토가 필요한 중대한 요인이 있다",
+      "structural_support": [
+        {
+          "aspect": "결합 변화 근거",
+          "detail": "원자 매핑으로 형성·절단 결합을 확인했다 (form:C-S|break:-)"
+        },
+        {
+          "aspect": "반응 분류 신뢰도",
+          "detail": "결합 변화 기반 일반 분류의 신뢰도가 high 이다 (C-S 결합 형성)"
+        }
+      ],
+      "review_findings": [
+        {
+          "aspect": "템플릿 선례 부족",
+          "detail": "템플릿 등장 횟수가 25 회로 적다. 일반화하기 어렵다.",
+          "severity": "medium"
+        },
+        {
+          "aspect": "단계 수 과소 표시",
+          "detail": "아릴 아민에서 출발하므로 다이아조화와 치환 두 조작이 필요하다. 템플릿 한 단계가 실제 조작 수보다 적게 보인다. 다이아조늄 중간체의 안정성과 취급도 검토해야 한다.",
+          "severity": "high"
+        }
+      ],
+      "high_severity_count": 1,
+      "medium_severity_count": 1,
+      "low_severity_count": 0,
+      "condition_prediction_linked": false,
+      "literature_verification_status": "not_performed"
+    },
+    {
+      "reaction_id": "X008",
+      "reaction_smiles": "Cc1ccc(Br)c(C)c1.Sc1ccccc1Br>>Cc1ccc(Sc2ccccc2Br)c(C)c1",
+      "reaction_class": "C-S 결합 형성",
+      "named_reaction_top": "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)",
+      "feasibility_status": "requires_review",
+      "status_reason": "검토가 필요한 요인이 있다",
+      "structural_support": [
+        {
+          "aspect": "결합 변화 근거",
+          "detail": "원자 매핑으로 형성·절단 결합을 확인했다 (form:C-S|break:-)"
+        },
+        {
+          "aspect": "반응 분류 신뢰도",
+          "detail": "결합 변화 기반 일반 분류의 신뢰도가 high 이다 (C-S 결합 형성)"
+        },
+        {
+          "aspect": "템플릿 선례",
+          "detail": "USPTO 템플릿 라이브러리 등장 횟수 204 회"
+        }
+      ],
+      "review_findings": [
+        {
+          "aspect": "촉매 피독 가능성",
+          "detail": "기질에 황이 있고 제안된 반응명이 금속 촉매 교차결합이다. 싸이올·싸이오에터는 Pd/Cu 촉매에 배위해 활성을 떨어뜨릴 수 있다. 촉매·리간드 선택과 당량 검토가 필요하다.",
+          "severity": "medium"
+        }
+      ],
+      "high_severity_count": 0,
+      "medium_severity_count": 1,
+      "low_severity_count": 0,
+      "condition_prediction_linked": false,
+      "literature_verification_status": "not_performed"
+    },
+    {
+      "reaction_id": "X009",
+      "reaction_smiles": "Cc1ccc(F)c(C)c1.Sc1ccccc1Br>>Cc1ccc(Sc2ccccc2Br)c(C)c1",
+      "reaction_class": "C-S 결합 형성",
+      "named_reaction_top": "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)",
+      "feasibility_status": "requires_review",
+      "status_reason": "검토가 필요한 요인이 있다",
+      "structural_support": [
+        {
+          "aspect": "결합 변화 근거",
+          "detail": "원자 매핑으로 형성·절단 결합을 확인했다 (form:C-S|break:-)"
+        },
+        {
+          "aspect": "반응 분류 신뢰도",
+          "detail": "결합 변화 기반 일반 분류의 신뢰도가 high 이다 (C-S 결합 형성)"
+        },
+        {
+          "aspect": "템플릿 선례",
+          "detail": "USPTO 템플릿 라이브러리 등장 횟수 358 회"
+        }
+      ],
+      "review_findings": [
+        {
+          "aspect": "촉매 피독 가능성",
+          "detail": "기질에 황이 있고 제안된 반응명이 금속 촉매 교차결합이다. 싸이올·싸이오에터는 Pd/Cu 촉매에 배위해 활성을 떨어뜨릴 수 있다. 촉매·리간드 선택과 당량 검토가 필요하다.",
+          "severity": "medium"
+        },
+        {
+          "aspect": "이탈기 적합성",
+          "detail": "아릴 플루오라이드는 금속 촉매 교차결합의 기질로 거의 쓰이지 않는다. 이 결합은 SNAr 쪽이 더 그럴듯하다.",
+          "severity": "medium"
+        }
+      ],
+      "high_severity_count": 0,
+      "medium_severity_count": 2,
+      "low_severity_count": 0,
+      "condition_prediction_linked": false,
+      "literature_verification_status": "not_performed"
+    },
+    {
+      "reaction_id": "X010",
+      "reaction_smiles": "Cc1ccc(Cl)c(C)c1.Sc1ccccc1Br>>Cc1ccc(Sc2ccccc2Br)c(C)c1",
+      "reaction_class": "C-S 결합 형성",
+      "named_reaction_top": "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)",
+      "feasibility_status": "requires_review",
+      "status_reason": "검토가 필요한 요인이 있다",
+      "structural_support": [
+        {
+          "aspect": "결합 변화 근거",
+          "detail": "원자 매핑으로 형성·절단 결합을 확인했다 (form:C-S|break:-)"
+        },
+        {
+          "aspect": "반응 분류 신뢰도",
+          "detail": "결합 변화 기반 일반 분류의 신뢰도가 high 이다 (C-S 결합 형성)"
+        },
+        {
+          "aspect": "템플릿 선례",
+          "detail": "USPTO 템플릿 라이브러리 등장 횟수 275 회"
+        }
+      ],
+      "review_findings": [
+        {
+          "aspect": "촉매 피독 가능성",
+          "detail": "기질에 황이 있고 제안된 반응명이 금속 촉매 교차결합이다. 싸이올·싸이오에터는 Pd/Cu 촉매에 배위해 활성을 떨어뜨릴 수 있다. 촉매·리간드 선택과 당량 검토가 필요하다.",
+          "severity": "medium"
+        },
+        {
+          "aspect": "이탈기 반응성",
+          "detail": "아릴 클로라이드는 브로마이드·아이오다이드보다 산화적 첨가가 느리다. 활성 리간드나 높은 온도가 필요할 수 있다.",
+          "severity": "low"
+        }
+      ],
+      "high_severity_count": 0,
+      "medium_severity_count": 1,
+      "low_severity_count": 1,
+      "condition_prediction_linked": false,
+      "literature_verification_status": "not_performed"
+    },
+    {
+      "reaction_id": "X011",
+      "reaction_smiles": "Cc1ccc(S)c(C)c1.Nc1ccccc1Br>>Cc1ccc(Sc2ccccc2Br)c(C)c1",
+      "reaction_class": "C-S 결합 형성",
+      "named_reaction_top": "다이아조늄 경유 싸이오에터화 (Sandmeyer 형)",
+      "feasibility_status": "requires_review",
+      "status_reason": "검토가 필요한 중대한 요인이 있다",
+      "structural_support": [
+        {
+          "aspect": "결합 변화 근거",
+          "detail": "원자 매핑으로 형성·절단 결합을 확인했다 (form:C-S|break:-)"
+        },
+        {
+          "aspect": "반응 분류 신뢰도",
+          "detail": "결합 변화 기반 일반 분류의 신뢰도가 high 이다 (C-S 결합 형성)"
+        }
+      ],
+      "review_findings": [
+        {
+          "aspect": "템플릿 선례 부족",
+          "detail": "템플릿 등장 횟수가 25 회로 적다. 일반화하기 어렵다.",
+          "severity": "medium"
+        },
+        {
+          "aspect": "단계 수 과소 표시",
+          "detail": "아릴 아민에서 출발하므로 다이아조화와 치환 두 조작이 필요하다. 템플릿 한 단계가 실제 조작 수보다 적게 보인다. 다이아조늄 중간체의 안정성과 취급도 검토해야 한다.",
+          "severity": "high"
+        }
+      ],
+      "high_severity_count": 1,
+      "medium_severity_count": 1,
+      "low_severity_count": 0,
+      "condition_prediction_linked": false,
+      "literature_verification_status": "not_performed"
+    },
+    {
+      "reaction_id": "X012",
+      "reaction_smiles": "Brc1ccccc1Br.Cc1ccc(S)c(C)c1>>Cc1ccc(Sc2ccccc2Br)c(C)c1",
+      "reaction_class": "C-S 결합 형성",
+      "named_reaction_top": "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)",
+      "feasibility_status": "requires_review",
+      "status_reason": "검토가 필요한 요인이 있다",
+      "structural_support": [
+        {
+          "aspect": "결합 변화 근거",
+          "detail": "원자 매핑으로 형성·절단 결합을 확인했다 (form:C-S|break:-)"
+        },
+        {
+          "aspect": "반응 분류 신뢰도",
+          "detail": "결합 변화 기반 일반 분류의 신뢰도가 high 이다 (C-S 결합 형성)"
+        },
+        {
+          "aspect": "템플릿 선례",
+          "detail": "USPTO 템플릿 라이브러리 등장 횟수 204 회"
+        }
+      ],
+      "review_findings": [
+        {
+          "aspect": "촉매 피독 가능성",
+          "detail": "기질에 황이 있고 제안된 반응명이 금속 촉매 교차결합이다. 싸이올·싸이오에터는 Pd/Cu 촉매에 배위해 활성을 떨어뜨릴 수 있다. 촉매·리간드 선택과 당량 검토가 필요하다.",
+          "severity": "medium"
+        }
+      ],
+      "high_severity_count": 0,
+      "medium_severity_count": 1,
+      "low_severity_count": 0,
+      "condition_prediction_linked": false,
+      "literature_verification_status": "not_performed"
+    },
+    {
+      "reaction_id": "X013",
+      "reaction_smiles": "Cc1ccc(S)c(C)c1.Fc1ccccc1Br>>Cc1ccc(Sc2ccccc2Br)c(C)c1",
+      "reaction_class": "C-S 결합 형성",
+      "named_reaction_top": "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)",
+      "feasibility_status": "requires_review",
+      "status_reason": "검토가 필요한 요인이 있다",
+      "structural_support": [
+        {
+          "aspect": "결합 변화 근거",
+          "detail": "원자 매핑으로 형성·절단 결합을 확인했다 (form:C-S|break:-)"
+        },
+        {
+          "aspect": "반응 분류 신뢰도",
+          "detail": "결합 변화 기반 일반 분류의 신뢰도가 high 이다 (C-S 결합 형성)"
+        },
+        {
+          "aspect": "템플릿 선례",
+          "detail": "USPTO 템플릿 라이브러리 등장 횟수 358 회"
+        }
+      ],
+      "review_findings": [
+        {
+          "aspect": "촉매 피독 가능성",
+          "detail": "기질에 황이 있고 제안된 반응명이 금속 촉매 교차결합이다. 싸이올·싸이오에터는 Pd/Cu 촉매에 배위해 활성을 떨어뜨릴 수 있다. 촉매·리간드 선택과 당량 검토가 필요하다.",
+          "severity": "medium"
+        },
+        {
+          "aspect": "이탈기 적합성",
+          "detail": "아릴 플루오라이드는 금속 촉매 교차결합의 기질로 거의 쓰이지 않는다. 이 결합은 SNAr 쪽이 더 그럴듯하다.",
+          "severity": "medium"
+        }
+      ],
+      "high_severity_count": 0,
+      "medium_severity_count": 2,
+      "low_severity_count": 0,
+      "condition_prediction_linked": false,
+      "literature_verification_status": "not_performed"
+    },
+    {
+      "reaction_id": "X014",
+      "reaction_smiles": "Cc1ccc(S)c(C)c1.Clc1ccccc1Br>>Cc1ccc(Sc2ccccc2Br)c(C)c1",
+      "reaction_class": "C-S 결합 형성",
+      "named_reaction_top": "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)",
+      "feasibility_status": "requires_review",
+      "status_reason": "검토가 필요한 요인이 있다",
+      "structural_support": [
+        {
+          "aspect": "결합 변화 근거",
+          "detail": "원자 매핑으로 형성·절단 결합을 확인했다 (form:C-S|break:-)"
+        },
+        {
+          "aspect": "반응 분류 신뢰도",
+          "detail": "결합 변화 기반 일반 분류의 신뢰도가 high 이다 (C-S 결합 형성)"
+        },
+        {
+          "aspect": "템플릿 선례",
+          "detail": "USPTO 템플릿 라이브러리 등장 횟수 275 회"
+        }
+      ],
+      "review_findings": [
+        {
+          "aspect": "촉매 피독 가능성",
+          "detail": "기질에 황이 있고 제안된 반응명이 금속 촉매 교차결합이다. 싸이올·싸이오에터는 Pd/Cu 촉매에 배위해 활성을 떨어뜨릴 수 있다. 촉매·리간드 선택과 당량 검토가 필요하다.",
+          "severity": "medium"
+        },
+        {
+          "aspect": "이탈기 반응성",
+          "detail": "아릴 클로라이드는 브로마이드·아이오다이드보다 산화적 첨가가 느리다. 활성 리간드나 높은 온도가 필요할 수 있다.",
+          "severity": "low"
+        }
+      ],
+      "high_severity_count": 0,
+      "medium_severity_count": 1,
+      "low_severity_count": 1,
+      "condition_prediction_linked": false,
+      "literature_verification_status": "not_performed"
+    },
+    {
+      "reaction_id": "X015",
+      "reaction_smiles": "Cc1ccc(Sc2ccccc2N)c(C)c1.ClCCNCCCl>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+      "reaction_class": "고리 형성 (C-N 2개)",
+      "named_reaction_top": "이중 N-알킬화에 의한 피페라진 고리 형성",
+      "feasibility_status": "requires_review",
+      "status_reason": "검토가 필요한 중대한 요인이 있다",
+      "structural_support": [
+        {
+          "aspect": "결합 변화 근거",
+          "detail": "원자 매핑으로 형성·절단 결합을 확인했다 (form:C-N,C-N|break:-)"
+        },
+        {
+          "aspect": "반응 분류 신뢰도",
+          "detail": "결합 변화 기반 일반 분류의 신뢰도가 high 이다 (고리 형성 (C-N 2개))"
+        },
+        {
+          "aspect": "템플릿 선례",
+          "detail": "USPTO 템플릿 라이브러리 등장 횟수 215 회"
+        }
+      ],
+      "review_findings": [
+        {
+          "aspect": "후속 반응과의 양립 가능성",
+          "detail": "생성물에 유리 고리 NH 가 남는다. 이후 금속 촉매 단계에서 배위하거나 추가 반응할 수 있어 단계 순서를 검토해야 한다.",
+          "severity": "low"
+        },
+        {
+          "aspect": "중간체 안정성 / 경쟁 반응",
+          "detail": "이중 N-알킬화로 고리를 만든다. 분자간 과알킬화와 올리고머화가 경쟁하므로 희석 조건과 염기 선택이 중요하다. 4차 암모늄 형성도 가능하다.",
+          "severity": "high"
+        }
+      ],
+      "high_severity_count": 1,
+      "medium_severity_count": 0,
+      "low_severity_count": 1,
+      "condition_prediction_linked": false,
+      "literature_verification_status": "not_performed"
+    },
+    {
+      "reaction_id": "X016",
+      "reaction_smiles": "Cc1ccc(I)c(C)c1.Nc1ccccc1S>>Cc1ccc(Sc2ccccc2N)c(C)c1",
+      "reaction_class": "C-S 결합 형성",
+      "named_reaction_top": "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)",
+      "feasibility_status": "requires_review",
+      "status_reason": "검토가 필요한 요인이 있다",
+      "structural_support": [
+        {
+          "aspect": "결합 변화 근거",
+          "detail": "원자 매핑으로 형성·절단 결합을 확인했다 (form:C-S|break:-)"
+        },
+        {
+          "aspect": "반응 분류 신뢰도",
+          "detail": "결합 변화 기반 일반 분류의 신뢰도가 high 이다 (C-S 결합 형성)"
+        },
+        {
+          "aspect": "템플릿 선례",
+          "detail": "USPTO 템플릿 라이브러리 등장 횟수 290 회"
+        }
+      ],
+      "review_findings": [
+        {
+          "aspect": "촉매 피독 가능성",
+          "detail": "기질에 황이 있고 제안된 반응명이 금속 촉매 교차결합이다. 싸이올·싸이오에터는 Pd/Cu 촉매에 배위해 활성을 떨어뜨릴 수 있다. 촉매·리간드 선택과 당량 검토가 필요하다.",
+          "severity": "medium"
+        }
+      ],
+      "high_severity_count": 0,
+      "medium_severity_count": 1,
+      "low_severity_count": 0,
+      "condition_prediction_linked": false,
+      "literature_verification_status": "not_performed"
+    },
+    {
+      "reaction_id": "X017",
+      "reaction_smiles": "Cc1ccc(Cl)c(C)c1.Nc1ccccc1S>>Cc1ccc(Sc2ccccc2N)c(C)c1",
+      "reaction_class": "C-S 결합 형성",
+      "named_reaction_top": "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)",
+      "feasibility_status": "requires_review",
+      "status_reason": "검토가 필요한 요인이 있다",
+      "structural_support": [
+        {
+          "aspect": "결합 변화 근거",
+          "detail": "원자 매핑으로 형성·절단 결합을 확인했다 (form:C-S|break:-)"
+        },
+        {
+          "aspect": "반응 분류 신뢰도",
+          "detail": "결합 변화 기반 일반 분류의 신뢰도가 high 이다 (C-S 결합 형성)"
+        },
+        {
+          "aspect": "템플릿 선례",
+          "detail": "USPTO 템플릿 라이브러리 등장 횟수 275 회"
+        }
+      ],
+      "review_findings": [
+        {
+          "aspect": "촉매 피독 가능성",
+          "detail": "기질에 황이 있고 제안된 반응명이 금속 촉매 교차결합이다. 싸이올·싸이오에터는 Pd/Cu 촉매에 배위해 활성을 떨어뜨릴 수 있다. 촉매·리간드 선택과 당량 검토가 필요하다.",
+          "severity": "medium"
+        },
+        {
+          "aspect": "이탈기 반응성",
+          "detail": "아릴 클로라이드는 브로마이드·아이오다이드보다 산화적 첨가가 느리다. 활성 리간드나 높은 온도가 필요할 수 있다.",
+          "severity": "low"
+        }
+      ],
+      "high_severity_count": 0,
+      "medium_severity_count": 1,
+      "low_severity_count": 1,
+      "condition_prediction_linked": false,
+      "literature_verification_status": "not_performed"
+    },
+    {
+      "reaction_id": "X018",
+      "reaction_smiles": "Cc1ccc(S)c(C)c1.Nc1ccccc1F>>Cc1ccc(Sc2ccccc2N)c(C)c1",
+      "reaction_class": "C-S 결합 형성",
+      "named_reaction_top": "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)",
+      "feasibility_status": "requires_review",
+      "status_reason": "검토가 필요한 요인이 있다",
+      "structural_support": [
+        {
+          "aspect": "결합 변화 근거",
+          "detail": "원자 매핑으로 형성·절단 결합을 확인했다 (form:C-S|break:-)"
+        },
+        {
+          "aspect": "반응 분류 신뢰도",
+          "detail": "결합 변화 기반 일반 분류의 신뢰도가 high 이다 (C-S 결합 형성)"
+        },
+        {
+          "aspect": "템플릿 선례",
+          "detail": "USPTO 템플릿 라이브러리 등장 횟수 358 회"
+        }
+      ],
+      "review_findings": [
+        {
+          "aspect": "촉매 피독 가능성",
+          "detail": "기질에 황이 있고 제안된 반응명이 금속 촉매 교차결합이다. 싸이올·싸이오에터는 Pd/Cu 촉매에 배위해 활성을 떨어뜨릴 수 있다. 촉매·리간드 선택과 당량 검토가 필요하다.",
+          "severity": "medium"
+        },
+        {
+          "aspect": "이탈기 적합성",
+          "detail": "아릴 플루오라이드는 금속 촉매 교차결합의 기질로 거의 쓰이지 않는다. 이 결합은 SNAr 쪽이 더 그럴듯하다.",
+          "severity": "medium"
+        }
+      ],
+      "high_severity_count": 0,
+      "medium_severity_count": 2,
+      "low_severity_count": 0,
+      "condition_prediction_linked": false,
+      "literature_verification_status": "not_performed"
+    },
+    {
+      "reaction_id": "X019",
+      "reaction_smiles": "Cc1ccc(Br)c(C)c1.Nc1ccccc1S>>Cc1ccc(Sc2ccccc2N)c(C)c1",
+      "reaction_class": "C-S 결합 형성",
+      "named_reaction_top": "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)",
+      "feasibility_status": "requires_review",
+      "status_reason": "검토가 필요한 요인이 있다",
+      "structural_support": [
+        {
+          "aspect": "결합 변화 근거",
+          "detail": "원자 매핑으로 형성·절단 결합을 확인했다 (form:C-S|break:-)"
+        },
+        {
+          "aspect": "반응 분류 신뢰도",
+          "detail": "결합 변화 기반 일반 분류의 신뢰도가 high 이다 (C-S 결합 형성)"
+        },
+        {
+          "aspect": "템플릿 선례",
+          "detail": "USPTO 템플릿 라이브러리 등장 횟수 204 회"
+        }
+      ],
+      "review_findings": [
+        {
+          "aspect": "촉매 피독 가능성",
+          "detail": "기질에 황이 있고 제안된 반응명이 금속 촉매 교차결합이다. 싸이올·싸이오에터는 Pd/Cu 촉매에 배위해 활성을 떨어뜨릴 수 있다. 촉매·리간드 선택과 당량 검토가 필요하다.",
+          "severity": "medium"
+        }
+      ],
+      "high_severity_count": 0,
+      "medium_severity_count": 1,
+      "low_severity_count": 0,
+      "condition_prediction_linked": false,
+      "literature_verification_status": "not_performed"
+    },
+    {
+      "reaction_id": "X020",
+      "reaction_smiles": "Cc1ccc(S)c(C)c1.Nc1ccccc1N>>Cc1ccc(Sc2ccccc2N)c(C)c1",
+      "reaction_class": "C-S 결합 형성",
+      "named_reaction_top": "다이아조늄 경유 싸이오에터화 (Sandmeyer 형)",
+      "feasibility_status": "requires_review",
+      "status_reason": "검토가 필요한 중대한 요인이 있다",
+      "structural_support": [
+        {
+          "aspect": "결합 변화 근거",
+          "detail": "원자 매핑으로 형성·절단 결합을 확인했다 (form:C-S|break:-)"
+        },
+        {
+          "aspect": "반응 분류 신뢰도",
+          "detail": "결합 변화 기반 일반 분류의 신뢰도가 high 이다 (C-S 결합 형성)"
+        }
+      ],
+      "review_findings": [
+        {
+          "aspect": "템플릿 선례 부족",
+          "detail": "템플릿 등장 횟수가 25 회로 적다. 일반화하기 어렵다.",
+          "severity": "medium"
+        },
+        {
+          "aspect": "단계 수 과소 표시",
+          "detail": "아릴 아민에서 출발하므로 다이아조화와 치환 두 조작이 필요하다. 템플릿 한 단계가 실제 조작 수보다 적게 보인다. 다이아조늄 중간체의 안정성과 취급도 검토해야 한다.",
+          "severity": "high"
+        }
+      ],
+      "high_severity_count": 1,
+      "medium_severity_count": 1,
+      "low_severity_count": 0,
+      "condition_prediction_linked": false,
+      "literature_verification_status": "not_performed"
+    },
+    {
+      "reaction_id": "X021",
+      "reaction_smiles": "Cc1ccc(S)c(C)c1.Nc1ccccc1I>>Cc1ccc(Sc2ccccc2N)c(C)c1",
+      "reaction_class": "C-S 결합 형성",
+      "named_reaction_top": "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)",
+      "feasibility_status": "requires_review",
+      "status_reason": "검토가 필요한 요인이 있다",
+      "structural_support": [
+        {
+          "aspect": "결합 변화 근거",
+          "detail": "원자 매핑으로 형성·절단 결합을 확인했다 (form:C-S|break:-)"
+        },
+        {
+          "aspect": "반응 분류 신뢰도",
+          "detail": "결합 변화 기반 일반 분류의 신뢰도가 high 이다 (C-S 결합 형성)"
+        },
+        {
+          "aspect": "템플릿 선례",
+          "detail": "USPTO 템플릿 라이브러리 등장 횟수 290 회"
+        }
+      ],
+      "review_findings": [
+        {
+          "aspect": "촉매 피독 가능성",
+          "detail": "기질에 황이 있고 제안된 반응명이 금속 촉매 교차결합이다. 싸이올·싸이오에터는 Pd/Cu 촉매에 배위해 활성을 떨어뜨릴 수 있다. 촉매·리간드 선택과 당량 검토가 필요하다.",
+          "severity": "medium"
+        }
+      ],
+      "high_severity_count": 0,
+      "medium_severity_count": 1,
+      "low_severity_count": 0,
+      "condition_prediction_linked": false,
+      "literature_verification_status": "not_performed"
+    },
+    {
+      "reaction_id": "X022",
+      "reaction_smiles": "Cc1ccc(S)c(C)c1.Nc1ccccc1Cl>>Cc1ccc(Sc2ccccc2N)c(C)c1",
+      "reaction_class": "C-S 결합 형성",
+      "named_reaction_top": "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)",
+      "feasibility_status": "requires_review",
+      "status_reason": "검토가 필요한 요인이 있다",
+      "structural_support": [
+        {
+          "aspect": "결합 변화 근거",
+          "detail": "원자 매핑으로 형성·절단 결합을 확인했다 (form:C-S|break:-)"
+        },
+        {
+          "aspect": "반응 분류 신뢰도",
+          "detail": "결합 변화 기반 일반 분류의 신뢰도가 high 이다 (C-S 결합 형성)"
+        },
+        {
+          "aspect": "템플릿 선례",
+          "detail": "USPTO 템플릿 라이브러리 등장 횟수 275 회"
+        }
+      ],
+      "review_findings": [
+        {
+          "aspect": "촉매 피독 가능성",
+          "detail": "기질에 황이 있고 제안된 반응명이 금속 촉매 교차결합이다. 싸이올·싸이오에터는 Pd/Cu 촉매에 배위해 활성을 떨어뜨릴 수 있다. 촉매·리간드 선택과 당량 검토가 필요하다.",
+          "severity": "medium"
+        },
+        {
+          "aspect": "이탈기 반응성",
+          "detail": "아릴 클로라이드는 브로마이드·아이오다이드보다 산화적 첨가가 느리다. 활성 리간드나 높은 온도가 필요할 수 있다.",
+          "severity": "low"
+        }
+      ],
+      "high_severity_count": 0,
+      "medium_severity_count": 1,
+      "low_severity_count": 1,
+      "condition_prediction_linked": false,
+      "literature_verification_status": "not_performed"
+    },
+    {
+      "reaction_id": "X023",
+      "reaction_smiles": "Cc1ccc(F)c(C)c1.Nc1ccccc1S>>Cc1ccc(Sc2ccccc2N)c(C)c1",
+      "reaction_class": "C-S 결합 형성",
+      "named_reaction_top": "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)",
+      "feasibility_status": "requires_review",
+      "status_reason": "검토가 필요한 요인이 있다",
+      "structural_support": [
+        {
+          "aspect": "결합 변화 근거",
+          "detail": "원자 매핑으로 형성·절단 결합을 확인했다 (form:C-S|break:-)"
+        },
+        {
+          "aspect": "반응 분류 신뢰도",
+          "detail": "결합 변화 기반 일반 분류의 신뢰도가 high 이다 (C-S 결합 형성)"
+        },
+        {
+          "aspect": "템플릿 선례",
+          "detail": "USPTO 템플릿 라이브러리 등장 횟수 358 회"
+        }
+      ],
+      "review_findings": [
+        {
+          "aspect": "촉매 피독 가능성",
+          "detail": "기질에 황이 있고 제안된 반응명이 금속 촉매 교차결합이다. 싸이올·싸이오에터는 Pd/Cu 촉매에 배위해 활성을 떨어뜨릴 수 있다. 촉매·리간드 선택과 당량 검토가 필요하다.",
+          "severity": "medium"
+        },
+        {
+          "aspect": "이탈기 적합성",
+          "detail": "아릴 플루오라이드는 금속 촉매 교차결합의 기질로 거의 쓰이지 않는다. 이 결합은 SNAr 쪽이 더 그럴듯하다.",
+          "severity": "medium"
+        }
+      ],
+      "high_severity_count": 0,
+      "medium_severity_count": 2,
+      "low_severity_count": 0,
+      "condition_prediction_linked": false,
+      "literature_verification_status": "not_performed"
+    },
+    {
+      "reaction_id": "X024",
+      "reaction_smiles": "Cc1ccc(S)c(C)c1.Nc1ccccc1Br>>Cc1ccc(Sc2ccccc2N)c(C)c1",
+      "reaction_class": "C-S 결합 형성",
+      "named_reaction_top": "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)",
+      "feasibility_status": "requires_review",
+      "status_reason": "검토가 필요한 요인이 있다",
+      "structural_support": [
+        {
+          "aspect": "결합 변화 근거",
+          "detail": "원자 매핑으로 형성·절단 결합을 확인했다 (form:C-S|break:-)"
+        },
+        {
+          "aspect": "반응 분류 신뢰도",
+          "detail": "결합 변화 기반 일반 분류의 신뢰도가 high 이다 (C-S 결합 형성)"
+        },
+        {
+          "aspect": "템플릿 선례",
+          "detail": "USPTO 템플릿 라이브러리 등장 횟수 204 회"
+        }
+      ],
+      "review_findings": [
+        {
+          "aspect": "촉매 피독 가능성",
+          "detail": "기질에 황이 있고 제안된 반응명이 금속 촉매 교차결합이다. 싸이올·싸이오에터는 Pd/Cu 촉매에 배위해 활성을 떨어뜨릴 수 있다. 촉매·리간드 선택과 당량 검토가 필요하다.",
+          "severity": "medium"
+        }
+      ],
+      "high_severity_count": 0,
+      "medium_severity_count": 1,
+      "low_severity_count": 0,
+      "condition_prediction_linked": false,
+      "literature_verification_status": "not_performed"
+    },
+    {
+      "reaction_id": "X025",
+      "reaction_smiles": "Cc1ccc(N)c(C)c1.Nc1ccccc1S>>Cc1ccc(Sc2ccccc2N)c(C)c1",
+      "reaction_class": "C-S 결합 형성",
+      "named_reaction_top": "다이아조늄 경유 싸이오에터화 (Sandmeyer 형)",
+      "feasibility_status": "requires_review",
+      "status_reason": "검토가 필요한 중대한 요인이 있다",
+      "structural_support": [
+        {
+          "aspect": "결합 변화 근거",
+          "detail": "원자 매핑으로 형성·절단 결합을 확인했다 (form:C-S|break:-)"
+        },
+        {
+          "aspect": "반응 분류 신뢰도",
+          "detail": "결합 변화 기반 일반 분류의 신뢰도가 high 이다 (C-S 결합 형성)"
+        }
+      ],
+      "review_findings": [
+        {
+          "aspect": "템플릿 선례 부족",
+          "detail": "템플릿 등장 횟수가 25 회로 적다. 일반화하기 어렵다.",
+          "severity": "medium"
+        },
+        {
+          "aspect": "단계 수 과소 표시",
+          "detail": "아릴 아민에서 출발하므로 다이아조화와 치환 두 조작이 필요하다. 템플릿 한 단계가 실제 조작 수보다 적게 보인다. 다이아조늄 중간체의 안정성과 취급도 검토해야 한다.",
+          "severity": "high"
+        }
+      ],
+      "high_severity_count": 1,
+      "medium_severity_count": 1,
+      "low_severity_count": 0,
+      "condition_prediction_linked": false,
+      "literature_verification_status": "not_performed"
+    },
+    {
+      "reaction_id": "X026",
+      "reaction_smiles": "Cc1ccc(S)c(C)c1.Ic1ccccc1N1CCNCC1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+      "reaction_class": "C-S 결합 형성",
+      "named_reaction_top": "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)",
+      "feasibility_status": "requires_review",
+      "status_reason": "검토가 필요한 요인이 있다",
+      "structural_support": [
+        {
+          "aspect": "결합 변화 근거",
+          "detail": "원자 매핑으로 형성·절단 결합을 확인했다 (form:C-S|break:-)"
+        },
+        {
+          "aspect": "반응 분류 신뢰도",
+          "detail": "결합 변화 기반 일반 분류의 신뢰도가 high 이다 (C-S 결합 형성)"
+        },
+        {
+          "aspect": "템플릿 선례",
+          "detail": "USPTO 템플릿 라이브러리 등장 횟수 290 회"
+        }
+      ],
+      "review_findings": [
+        {
+          "aspect": "촉매 피독 가능성",
+          "detail": "기질에 황이 있고 제안된 반응명이 금속 촉매 교차결합이다. 싸이올·싸이오에터는 Pd/Cu 촉매에 배위해 활성을 떨어뜨릴 수 있다. 촉매·리간드 선택과 당량 검토가 필요하다.",
+          "severity": "medium"
+        },
+        {
+          "aspect": "후속 반응과의 양립 가능성",
+          "detail": "생성물에 유리 고리 NH 가 남는다. 이후 금속 촉매 단계에서 배위하거나 추가 반응할 수 있어 단계 순서를 검토해야 한다.",
+          "severity": "low"
+        }
+      ],
+      "high_severity_count": 0,
+      "medium_severity_count": 1,
+      "low_severity_count": 1,
+      "condition_prediction_linked": false,
+      "literature_verification_status": "not_performed"
+    },
+    {
+      "reaction_id": "X027",
+      "reaction_smiles": "ClCCNCCCl.Nc1ccccc1I>>Ic1ccccc1N1CCNCC1",
+      "reaction_class": "고리 형성 (C-N 2개)",
+      "named_reaction_top": "이중 N-알킬화에 의한 피페라진 고리 형성",
+      "feasibility_status": "requires_review",
+      "status_reason": "검토가 필요한 중대한 요인이 있다",
+      "structural_support": [
+        {
+          "aspect": "결합 변화 근거",
+          "detail": "원자 매핑으로 형성·절단 결합을 확인했다 (form:C-N,C-N|break:-)"
+        },
+        {
+          "aspect": "반응 분류 신뢰도",
+          "detail": "결합 변화 기반 일반 분류의 신뢰도가 high 이다 (고리 형성 (C-N 2개))"
+        },
+        {
+          "aspect": "템플릿 선례",
+          "detail": "USPTO 템플릿 라이브러리 등장 횟수 215 회"
+        }
+      ],
+      "review_findings": [
+        {
+          "aspect": "후속 반응과의 양립 가능성",
+          "detail": "생성물에 유리 고리 NH 가 남는다. 이후 금속 촉매 단계에서 배위하거나 추가 반응할 수 있어 단계 순서를 검토해야 한다.",
+          "severity": "low"
+        },
+        {
+          "aspect": "중간체 안정성 / 경쟁 반응",
+          "detail": "이중 N-알킬화로 고리를 만든다. 분자간 과알킬화와 올리고머화가 경쟁하므로 희석 조건과 염기 선택이 중요하다. 4차 암모늄 형성도 가능하다.",
+          "severity": "high"
+        }
+      ],
+      "high_severity_count": 1,
+      "medium_severity_count": 0,
+      "low_severity_count": 1,
+      "condition_prediction_linked": false,
+      "literature_verification_status": "not_performed"
+    },
+    {
+      "reaction_id": "X028",
+      "reaction_smiles": "C1CNCCN1.Fc1ccccc1I>>Ic1ccccc1N1CCNCC1",
+      "reaction_class": "C-N 결합 형성",
+      "named_reaction_top": "SNAr (친핵성 방향족 치환)",
+      "feasibility_status": "requires_review",
+      "status_reason": "검토가 필요한 중대한 요인이 있다",
+      "structural_support": [
+        {
+          "aspect": "결합 변화 근거",
+          "detail": "원자 매핑으로 형성·절단 결합을 확인했다 (form:C-N|break:-)"
+        },
+        {
+          "aspect": "반응 분류 신뢰도",
+          "detail": "결합 변화 기반 일반 분류의 신뢰도가 high 이다 (C-N 결합 형성)"
+        },
+        {
+          "aspect": "템플릿 선례",
+          "detail": "USPTO 템플릿 라이브러리 등장 횟수 3981 회"
+        }
+      ],
+      "review_findings": [
+        {
+          "aspect": "위치선택성 / 과반응",
+          "detail": "친핵체 `C1CNCCN1` 에 반응 가능한 고리 NH 가 2 개 있다. 이중 아릴화(bis-arylation)가 경쟁한다. 당량 조절이나 한쪽 질소의 보호가 필요할 수 있다.",
+          "severity": "high"
+        },
+        {
+          "aspect": "후속 반응과의 양립 가능성",
+          "detail": "생성물에 유리 고리 NH 가 남는다. 이후 금속 촉매 단계에서 배위하거나 추가 반응할 수 있어 단계 순서를 검토해야 한다.",
+          "severity": "low"
+        },
+        {
+          "aspect": "SNAr 활성화 부족",
+          "detail": "SNAr 후보이지만 방향족 고리에서 강한 전자끌개를 확인하지 못했다. 활성화가 없으면 가혹한 조건이나 금속 촉매가 필요하다.",
+          "severity": "high"
+        }
+      ],
+      "high_severity_count": 2,
+      "medium_severity_count": 0,
+      "low_severity_count": 1,
+      "condition_prediction_linked": false,
+      "literature_verification_status": "not_performed"
+    },
+    {
+      "reaction_id": "X029",
+      "reaction_smiles": "C1CNCCN1.Cc1ccc(Sc2ccccc2F)c(C)c1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+      "reaction_class": "C-N 결합 형성",
+      "named_reaction_top": "SNAr (친핵성 방향족 치환)",
+      "feasibility_status": "requires_review",
+      "status_reason": "검토가 필요한 중대한 요인이 있다",
+      "structural_support": [
+        {
+          "aspect": "결합 변화 근거",
+          "detail": "원자 매핑으로 형성·절단 결합을 확인했다 (form:C-N|break:-)"
+        },
+        {
+          "aspect": "반응 분류 신뢰도",
+          "detail": "결합 변화 기반 일반 분류의 신뢰도가 high 이다 (C-N 결합 형성)"
+        },
+        {
+          "aspect": "템플릿 선례",
+          "detail": "USPTO 템플릿 라이브러리 등장 횟수 3981 회"
+        }
+      ],
+      "review_findings": [
+        {
+          "aspect": "위치선택성 / 과반응",
+          "detail": "친핵체 `C1CNCCN1` 에 반응 가능한 고리 NH 가 2 개 있다. 이중 아릴화(bis-arylation)가 경쟁한다. 당량 조절이나 한쪽 질소의 보호가 필요할 수 있다.",
+          "severity": "high"
+        },
+        {
+          "aspect": "후속 반응과의 양립 가능성",
+          "detail": "생성물에 유리 고리 NH 가 남는다. 이후 금속 촉매 단계에서 배위하거나 추가 반응할 수 있어 단계 순서를 검토해야 한다.",
+          "severity": "low"
+        },
+        {
+          "aspect": "SNAr 활성화 부족",
+          "detail": "SNAr 후보이지만 방향족 고리에서 강한 전자끌개를 확인하지 못했다. 활성화가 없으면 가혹한 조건이나 금속 촉매가 필요하다.",
+          "severity": "high"
+        }
+      ],
+      "high_severity_count": 2,
+      "medium_severity_count": 0,
+      "low_severity_count": 1,
+      "condition_prediction_linked": false,
+      "literature_verification_status": "not_performed"
+    },
+    {
+      "reaction_id": "X030",
+      "reaction_smiles": "Cc1ccc(S)c(C)c1.Fc1ccccc1I>>Cc1ccc(Sc2ccccc2F)c(C)c1",
+      "reaction_class": "C-S 결합 형성",
+      "named_reaction_top": "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)",
+      "feasibility_status": "requires_review",
+      "status_reason": "검토가 필요한 요인이 있다",
+      "structural_support": [
+        {
+          "aspect": "결합 변화 근거",
+          "detail": "원자 매핑으로 형성·절단 결합을 확인했다 (form:C-S|break:-)"
+        },
+        {
+          "aspect": "반응 분류 신뢰도",
+          "detail": "결합 변화 기반 일반 분류의 신뢰도가 high 이다 (C-S 결합 형성)"
+        },
+        {
+          "aspect": "템플릿 선례",
+          "detail": "USPTO 템플릿 라이브러리 등장 횟수 290 회"
+        }
+      ],
+      "review_findings": [
+        {
+          "aspect": "촉매 피독 가능성",
+          "detail": "기질에 황이 있고 제안된 반응명이 금속 촉매 교차결합이다. 싸이올·싸이오에터는 Pd/Cu 촉매에 배위해 활성을 떨어뜨릴 수 있다. 촉매·리간드 선택과 당량 검토가 필요하다.",
+          "severity": "medium"
+        }
+      ],
+      "high_severity_count": 0,
+      "medium_severity_count": 1,
+      "low_severity_count": 0,
+      "condition_prediction_linked": false,
+      "literature_verification_status": "not_performed"
+    },
+    {
+      "reaction_id": "X031",
+      "reaction_smiles": "Cc1ccc(S)c(C)c1.Fc1ccccc1Br>>Cc1ccc(Sc2ccccc2F)c(C)c1",
+      "reaction_class": "C-S 결합 형성",
+      "named_reaction_top": "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)",
+      "feasibility_status": "requires_review",
+      "status_reason": "검토가 필요한 요인이 있다",
+      "structural_support": [
+        {
+          "aspect": "결합 변화 근거",
+          "detail": "원자 매핑으로 형성·절단 결합을 확인했다 (form:C-S|break:-)"
+        },
+        {
+          "aspect": "반응 분류 신뢰도",
+          "detail": "결합 변화 기반 일반 분류의 신뢰도가 high 이다 (C-S 결합 형성)"
+        },
+        {
+          "aspect": "템플릿 선례",
+          "detail": "USPTO 템플릿 라이브러리 등장 횟수 204 회"
+        }
+      ],
+      "review_findings": [
+        {
+          "aspect": "촉매 피독 가능성",
+          "detail": "기질에 황이 있고 제안된 반응명이 금속 촉매 교차결합이다. 싸이올·싸이오에터는 Pd/Cu 촉매에 배위해 활성을 떨어뜨릴 수 있다. 촉매·리간드 선택과 당량 검토가 필요하다.",
+          "severity": "medium"
+        }
+      ],
+      "high_severity_count": 0,
+      "medium_severity_count": 1,
+      "low_severity_count": 0,
+      "condition_prediction_linked": false,
+      "literature_verification_status": "not_performed"
+    },
+    {
+      "reaction_id": "X032",
+      "reaction_smiles": "Cc1ccc(F)c(C)c1.Fc1ccccc1S>>Cc1ccc(Sc2ccccc2F)c(C)c1",
+      "reaction_class": "C-S 결합 형성",
+      "named_reaction_top": "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)",
+      "feasibility_status": "requires_review",
+      "status_reason": "검토가 필요한 요인이 있다",
+      "structural_support": [
+        {
+          "aspect": "결합 변화 근거",
+          "detail": "원자 매핑으로 형성·절단 결합을 확인했다 (form:C-S|break:-)"
+        },
+        {
+          "aspect": "반응 분류 신뢰도",
+          "detail": "결합 변화 기반 일반 분류의 신뢰도가 high 이다 (C-S 결합 형성)"
+        },
+        {
+          "aspect": "템플릿 선례",
+          "detail": "USPTO 템플릿 라이브러리 등장 횟수 358 회"
+        }
+      ],
+      "review_findings": [
+        {
+          "aspect": "촉매 피독 가능성",
+          "detail": "기질에 황이 있고 제안된 반응명이 금속 촉매 교차결합이다. 싸이올·싸이오에터는 Pd/Cu 촉매에 배위해 활성을 떨어뜨릴 수 있다. 촉매·리간드 선택과 당량 검토가 필요하다.",
+          "severity": "medium"
+        },
+        {
+          "aspect": "이탈기 적합성",
+          "detail": "아릴 플루오라이드는 금속 촉매 교차결합의 기질로 거의 쓰이지 않는다. 이 결합은 SNAr 쪽이 더 그럴듯하다.",
+          "severity": "medium"
+        }
+      ],
+      "high_severity_count": 0,
+      "medium_severity_count": 2,
+      "low_severity_count": 0,
+      "condition_prediction_linked": false,
+      "literature_verification_status": "not_performed"
+    },
+    {
+      "reaction_id": "X033",
+      "reaction_smiles": "Cc1ccc(S)c(C)c1.Nc1ccccc1F>>Cc1ccc(Sc2ccccc2F)c(C)c1",
+      "reaction_class": "C-S 결합 형성",
+      "named_reaction_top": "다이아조늄 경유 싸이오에터화 (Sandmeyer 형)",
+      "feasibility_status": "requires_review",
+      "status_reason": "검토가 필요한 중대한 요인이 있다",
+      "structural_support": [
+        {
+          "aspect": "결합 변화 근거",
+          "detail": "원자 매핑으로 형성·절단 결합을 확인했다 (form:C-S|break:-)"
+        },
+        {
+          "aspect": "반응 분류 신뢰도",
+          "detail": "결합 변화 기반 일반 분류의 신뢰도가 high 이다 (C-S 결합 형성)"
+        }
+      ],
+      "review_findings": [
+        {
+          "aspect": "템플릿 선례 부족",
+          "detail": "템플릿 등장 횟수가 25 회로 적다. 일반화하기 어렵다.",
+          "severity": "medium"
+        },
+        {
+          "aspect": "단계 수 과소 표시",
+          "detail": "아릴 아민에서 출발하므로 다이아조화와 치환 두 조작이 필요하다. 템플릿 한 단계가 실제 조작 수보다 적게 보인다. 다이아조늄 중간체의 안정성과 취급도 검토해야 한다.",
+          "severity": "high"
+        }
+      ],
+      "high_severity_count": 1,
+      "medium_severity_count": 1,
+      "low_severity_count": 0,
+      "condition_prediction_linked": false,
+      "literature_verification_status": "not_performed"
+    },
+    {
+      "reaction_id": "X034",
+      "reaction_smiles": "Cc1ccc(Cl)c(C)c1.Fc1ccccc1S>>Cc1ccc(Sc2ccccc2F)c(C)c1",
+      "reaction_class": "C-S 결합 형성",
+      "named_reaction_top": "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)",
+      "feasibility_status": "requires_review",
+      "status_reason": "검토가 필요한 요인이 있다",
+      "structural_support": [
+        {
+          "aspect": "결합 변화 근거",
+          "detail": "원자 매핑으로 형성·절단 결합을 확인했다 (form:C-S|break:-)"
+        },
+        {
+          "aspect": "반응 분류 신뢰도",
+          "detail": "결합 변화 기반 일반 분류의 신뢰도가 high 이다 (C-S 결합 형성)"
+        },
+        {
+          "aspect": "템플릿 선례",
+          "detail": "USPTO 템플릿 라이브러리 등장 횟수 275 회"
+        }
+      ],
+      "review_findings": [
+        {
+          "aspect": "촉매 피독 가능성",
+          "detail": "기질에 황이 있고 제안된 반응명이 금속 촉매 교차결합이다. 싸이올·싸이오에터는 Pd/Cu 촉매에 배위해 활성을 떨어뜨릴 수 있다. 촉매·리간드 선택과 당량 검토가 필요하다.",
+          "severity": "medium"
+        },
+        {
+          "aspect": "이탈기 반응성",
+          "detail": "아릴 클로라이드는 브로마이드·아이오다이드보다 산화적 첨가가 느리다. 활성 리간드나 높은 온도가 필요할 수 있다.",
+          "severity": "low"
+        }
+      ],
+      "high_severity_count": 0,
+      "medium_severity_count": 1,
+      "low_severity_count": 1,
+      "condition_prediction_linked": false,
+      "literature_verification_status": "not_performed"
+    },
+    {
+      "reaction_id": "X035",
+      "reaction_smiles": "Cc1ccc(I)c(C)c1.Fc1ccccc1S>>Cc1ccc(Sc2ccccc2F)c(C)c1",
+      "reaction_class": "C-S 결합 형성",
+      "named_reaction_top": "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)",
+      "feasibility_status": "requires_review",
+      "status_reason": "검토가 필요한 요인이 있다",
+      "structural_support": [
+        {
+          "aspect": "결합 변화 근거",
+          "detail": "원자 매핑으로 형성·절단 결합을 확인했다 (form:C-S|break:-)"
+        },
+        {
+          "aspect": "반응 분류 신뢰도",
+          "detail": "결합 변화 기반 일반 분류의 신뢰도가 high 이다 (C-S 결합 형성)"
+        },
+        {
+          "aspect": "템플릿 선례",
+          "detail": "USPTO 템플릿 라이브러리 등장 횟수 290 회"
+        }
+      ],
+      "review_findings": [
+        {
+          "aspect": "촉매 피독 가능성",
+          "detail": "기질에 황이 있고 제안된 반응명이 금속 촉매 교차결합이다. 싸이올·싸이오에터는 Pd/Cu 촉매에 배위해 활성을 떨어뜨릴 수 있다. 촉매·리간드 선택과 당량 검토가 필요하다.",
+          "severity": "medium"
+        }
+      ],
+      "high_severity_count": 0,
+      "medium_severity_count": 1,
+      "low_severity_count": 0,
+      "condition_prediction_linked": false,
+      "literature_verification_status": "not_performed"
+    },
+    {
+      "reaction_id": "X036",
+      "reaction_smiles": "Cc1ccc(Br)c(C)c1.Fc1ccccc1S>>Cc1ccc(Sc2ccccc2F)c(C)c1",
+      "reaction_class": "C-S 결합 형성",
+      "named_reaction_top": "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)",
+      "feasibility_status": "requires_review",
+      "status_reason": "검토가 필요한 요인이 있다",
+      "structural_support": [
+        {
+          "aspect": "결합 변화 근거",
+          "detail": "원자 매핑으로 형성·절단 결합을 확인했다 (form:C-S|break:-)"
+        },
+        {
+          "aspect": "반응 분류 신뢰도",
+          "detail": "결합 변화 기반 일반 분류의 신뢰도가 high 이다 (C-S 결합 형성)"
+        },
+        {
+          "aspect": "템플릿 선례",
+          "detail": "USPTO 템플릿 라이브러리 등장 횟수 204 회"
+        }
+      ],
+      "review_findings": [
+        {
+          "aspect": "촉매 피독 가능성",
+          "detail": "기질에 황이 있고 제안된 반응명이 금속 촉매 교차결합이다. 싸이올·싸이오에터는 Pd/Cu 촉매에 배위해 활성을 떨어뜨릴 수 있다. 촉매·리간드 선택과 당량 검토가 필요하다.",
+          "severity": "medium"
+        }
+      ],
+      "high_severity_count": 0,
+      "medium_severity_count": 1,
+      "low_severity_count": 0,
+      "condition_prediction_linked": false,
+      "literature_verification_status": "not_performed"
+    },
+    {
+      "reaction_id": "X037",
+      "reaction_smiles": "Cc1ccc(S)c(C)c1.Fc1ccccc1F>>Cc1ccc(Sc2ccccc2F)c(C)c1",
+      "reaction_class": "C-S 결합 형성",
+      "named_reaction_top": "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)",
+      "feasibility_status": "requires_review",
+      "status_reason": "검토가 필요한 요인이 있다",
+      "structural_support": [
+        {
+          "aspect": "결합 변화 근거",
+          "detail": "원자 매핑으로 형성·절단 결합을 확인했다 (form:C-S|break:-)"
+        },
+        {
+          "aspect": "반응 분류 신뢰도",
+          "detail": "결합 변화 기반 일반 분류의 신뢰도가 high 이다 (C-S 결합 형성)"
+        },
+        {
+          "aspect": "템플릿 선례",
+          "detail": "USPTO 템플릿 라이브러리 등장 횟수 358 회"
+        }
+      ],
+      "review_findings": [
+        {
+          "aspect": "촉매 피독 가능성",
+          "detail": "기질에 황이 있고 제안된 반응명이 금속 촉매 교차결합이다. 싸이올·싸이오에터는 Pd/Cu 촉매에 배위해 활성을 떨어뜨릴 수 있다. 촉매·리간드 선택과 당량 검토가 필요하다.",
+          "severity": "medium"
+        },
+        {
+          "aspect": "이탈기 적합성",
+          "detail": "아릴 플루오라이드는 금속 촉매 교차결합의 기질로 거의 쓰이지 않는다. 이 결합은 SNAr 쪽이 더 그럴듯하다.",
+          "severity": "medium"
+        }
+      ],
+      "high_severity_count": 0,
+      "medium_severity_count": 2,
+      "low_severity_count": 0,
+      "condition_prediction_linked": false,
+      "literature_verification_status": "not_performed"
+    },
+    {
+      "reaction_id": "X038",
+      "reaction_smiles": "Cc1ccc(N)c(C)c1.Fc1ccccc1S>>Cc1ccc(Sc2ccccc2F)c(C)c1",
+      "reaction_class": "C-S 결합 형성",
+      "named_reaction_top": "다이아조늄 경유 싸이오에터화 (Sandmeyer 형)",
+      "feasibility_status": "requires_review",
+      "status_reason": "검토가 필요한 중대한 요인이 있다",
+      "structural_support": [
+        {
+          "aspect": "결합 변화 근거",
+          "detail": "원자 매핑으로 형성·절단 결합을 확인했다 (form:C-S|break:-)"
+        },
+        {
+          "aspect": "반응 분류 신뢰도",
+          "detail": "결합 변화 기반 일반 분류의 신뢰도가 high 이다 (C-S 결합 형성)"
+        }
+      ],
+      "review_findings": [
+        {
+          "aspect": "템플릿 선례 부족",
+          "detail": "템플릿 등장 횟수가 25 회로 적다. 일반화하기 어렵다.",
+          "severity": "medium"
+        },
+        {
+          "aspect": "단계 수 과소 표시",
+          "detail": "아릴 아민에서 출발하므로 다이아조화와 치환 두 조작이 필요하다. 템플릿 한 단계가 실제 조작 수보다 적게 보인다. 다이아조늄 중간체의 안정성과 취급도 검토해야 한다.",
+          "severity": "high"
+        }
+      ],
+      "high_severity_count": 1,
+      "medium_severity_count": 1,
+      "low_severity_count": 0,
+      "condition_prediction_linked": false,
+      "literature_verification_status": "not_performed"
+    },
+    {
+      "reaction_id": "X039",
+      "reaction_smiles": "Cc1ccc(S)c(C)c1.Fc1ccccc1Cl>>Cc1ccc(Sc2ccccc2F)c(C)c1",
+      "reaction_class": "C-S 결합 형성",
+      "named_reaction_top": "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)",
+      "feasibility_status": "requires_review",
+      "status_reason": "검토가 필요한 요인이 있다",
+      "structural_support": [
+        {
+          "aspect": "결합 변화 근거",
+          "detail": "원자 매핑으로 형성·절단 결합을 확인했다 (form:C-S|break:-)"
+        },
+        {
+          "aspect": "반응 분류 신뢰도",
+          "detail": "결합 변화 기반 일반 분류의 신뢰도가 high 이다 (C-S 결합 형성)"
+        },
+        {
+          "aspect": "템플릿 선례",
+          "detail": "USPTO 템플릿 라이브러리 등장 횟수 275 회"
+        }
+      ],
+      "review_findings": [
+        {
+          "aspect": "촉매 피독 가능성",
+          "detail": "기질에 황이 있고 제안된 반응명이 금속 촉매 교차결합이다. 싸이올·싸이오에터는 Pd/Cu 촉매에 배위해 활성을 떨어뜨릴 수 있다. 촉매·리간드 선택과 당량 검토가 필요하다.",
+          "severity": "medium"
+        },
+        {
+          "aspect": "이탈기 반응성",
+          "detail": "아릴 클로라이드는 브로마이드·아이오다이드보다 산화적 첨가가 느리다. 활성 리간드나 높은 온도가 필요할 수 있다.",
+          "severity": "low"
+        }
+      ],
+      "high_severity_count": 0,
+      "medium_severity_count": 1,
+      "low_severity_count": 1,
+      "condition_prediction_linked": false,
+      "literature_verification_status": "not_performed"
+    },
+    {
+      "reaction_id": "X040",
+      "reaction_smiles": "Cc1ccc(Cl)c(C)c1.Sc1ccccc1N1CCNCC1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+      "reaction_class": "C-S 결합 형성",
+      "named_reaction_top": "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)",
+      "feasibility_status": "requires_review",
+      "status_reason": "검토가 필요한 요인이 있다",
+      "structural_support": [
+        {
+          "aspect": "결합 변화 근거",
+          "detail": "원자 매핑으로 형성·절단 결합을 확인했다 (form:C-S|break:-)"
+        },
+        {
+          "aspect": "반응 분류 신뢰도",
+          "detail": "결합 변화 기반 일반 분류의 신뢰도가 high 이다 (C-S 결합 형성)"
+        },
+        {
+          "aspect": "템플릿 선례",
+          "detail": "USPTO 템플릿 라이브러리 등장 횟수 275 회"
+        }
+      ],
+      "review_findings": [
+        {
+          "aspect": "촉매 피독 가능성",
+          "detail": "기질에 황이 있고 제안된 반응명이 금속 촉매 교차결합이다. 싸이올·싸이오에터는 Pd/Cu 촉매에 배위해 활성을 떨어뜨릴 수 있다. 촉매·리간드 선택과 당량 검토가 필요하다.",
+          "severity": "medium"
+        },
+        {
+          "aspect": "후속 반응과의 양립 가능성",
+          "detail": "생성물에 유리 고리 NH 가 남는다. 이후 금속 촉매 단계에서 배위하거나 추가 반응할 수 있어 단계 순서를 검토해야 한다.",
+          "severity": "low"
+        },
+        {
+          "aspect": "이탈기 반응성",
+          "detail": "아릴 클로라이드는 브로마이드·아이오다이드보다 산화적 첨가가 느리다. 활성 리간드나 높은 온도가 필요할 수 있다.",
+          "severity": "low"
+        }
+      ],
+      "high_severity_count": 0,
+      "medium_severity_count": 1,
+      "low_severity_count": 2,
+      "condition_prediction_linked": false,
+      "literature_verification_status": "not_performed"
+    },
+    {
+      "reaction_id": "X041",
+      "reaction_smiles": "ClCCNCCCl.Nc1ccccc1S>>Sc1ccccc1N1CCNCC1",
+      "reaction_class": "고리 형성 (C-N 2개)",
+      "named_reaction_top": "이중 N-알킬화에 의한 피페라진 고리 형성",
+      "feasibility_status": "requires_review",
+      "status_reason": "검토가 필요한 중대한 요인이 있다",
+      "structural_support": [
+        {
+          "aspect": "결합 변화 근거",
+          "detail": "원자 매핑으로 형성·절단 결합을 확인했다 (form:C-N,C-N|break:-)"
+        },
+        {
+          "aspect": "반응 분류 신뢰도",
+          "detail": "결합 변화 기반 일반 분류의 신뢰도가 high 이다 (고리 형성 (C-N 2개))"
+        },
+        {
+          "aspect": "템플릿 선례",
+          "detail": "USPTO 템플릿 라이브러리 등장 횟수 215 회"
+        }
+      ],
+      "review_findings": [
+        {
+          "aspect": "후속 반응과의 양립 가능성",
+          "detail": "생성물에 유리 고리 NH 가 남는다. 이후 금속 촉매 단계에서 배위하거나 추가 반응할 수 있어 단계 순서를 검토해야 한다.",
+          "severity": "low"
+        },
+        {
+          "aspect": "중간체 안정성 / 경쟁 반응",
+          "detail": "이중 N-알킬화로 고리를 만든다. 분자간 과알킬화와 올리고머화가 경쟁하므로 희석 조건과 염기 선택이 중요하다. 4차 암모늄 형성도 가능하다.",
+          "severity": "high"
+        }
+      ],
+      "high_severity_count": 1,
+      "medium_severity_count": 0,
+      "low_severity_count": 1,
+      "condition_prediction_linked": false,
+      "literature_verification_status": "not_performed"
+    },
+    {
+      "reaction_id": "X042",
+      "reaction_smiles": "C1CNCCN1.Sc1ccccc1Br>>Sc1ccccc1N1CCNCC1",
+      "reaction_class": "C-N 결합 형성",
+      "named_reaction_top": "Buchwald-Hartwig amination (Pd 촉매 C-N 교차결합)",
+      "feasibility_status": "requires_review",
+      "status_reason": "검토가 필요한 중대한 요인이 있다",
+      "structural_support": [
+        {
+          "aspect": "결합 변화 근거",
+          "detail": "원자 매핑으로 형성·절단 결합을 확인했다 (form:C-N|break:-)"
+        },
+        {
+          "aspect": "반응 분류 신뢰도",
+          "detail": "결합 변화 기반 일반 분류의 신뢰도가 high 이다 (C-N 결합 형성)"
+        },
+        {
+          "aspect": "템플릿 선례",
+          "detail": "USPTO 템플릿 라이브러리 등장 횟수 3171 회"
+        }
+      ],
+      "review_findings": [
+        {
+          "aspect": "촉매 피독 가능성",
+          "detail": "기질에 황이 있고 제안된 반응명이 금속 촉매 교차결합이다. 싸이올·싸이오에터는 Pd/Cu 촉매에 배위해 활성을 떨어뜨릴 수 있다. 촉매·리간드 선택과 당량 검토가 필요하다.",
+          "severity": "medium"
+        },
+        {
+          "aspect": "위치선택성 / 과반응",
+          "detail": "친핵체 `C1CNCCN1` 에 반응 가능한 고리 NH 가 2 개 있다. 이중 아릴화(bis-arylation)가 경쟁한다. 당량 조절이나 한쪽 질소의 보호가 필요할 수 있다.",
+          "severity": "high"
+        },
+        {
+          "aspect": "후속 반응과의 양립 가능성",
+          "detail": "생성물에 유리 고리 NH 가 남는다. 이후 금속 촉매 단계에서 배위하거나 추가 반응할 수 있어 단계 순서를 검토해야 한다.",
+          "severity": "low"
+        }
+      ],
+      "high_severity_count": 1,
+      "medium_severity_count": 1,
+      "low_severity_count": 1,
+      "condition_prediction_linked": false,
+      "literature_verification_status": "not_performed"
+    },
+    {
+      "reaction_id": "X043",
+      "reaction_smiles": "C1CNCCN1.Fc1ccccc1S>>Sc1ccccc1N1CCNCC1",
+      "reaction_class": "C-N 결합 형성",
+      "named_reaction_top": "SNAr (친핵성 방향족 치환)",
+      "feasibility_status": "requires_review",
+      "status_reason": "검토가 필요한 중대한 요인이 있다",
+      "structural_support": [
+        {
+          "aspect": "결합 변화 근거",
+          "detail": "원자 매핑으로 형성·절단 결합을 확인했다 (form:C-N|break:-)"
+        },
+        {
+          "aspect": "반응 분류 신뢰도",
+          "detail": "결합 변화 기반 일반 분류의 신뢰도가 high 이다 (C-N 결합 형성)"
+        },
+        {
+          "aspect": "템플릿 선례",
+          "detail": "USPTO 템플릿 라이브러리 등장 횟수 3981 회"
+        }
+      ],
+      "review_findings": [
+        {
+          "aspect": "위치선택성 / 과반응",
+          "detail": "친핵체 `C1CNCCN1` 에 반응 가능한 고리 NH 가 2 개 있다. 이중 아릴화(bis-arylation)가 경쟁한다. 당량 조절이나 한쪽 질소의 보호가 필요할 수 있다.",
+          "severity": "high"
+        },
+        {
+          "aspect": "후속 반응과의 양립 가능성",
+          "detail": "생성물에 유리 고리 NH 가 남는다. 이후 금속 촉매 단계에서 배위하거나 추가 반응할 수 있어 단계 순서를 검토해야 한다.",
+          "severity": "low"
+        },
+        {
+          "aspect": "SNAr 활성화 부족",
+          "detail": "SNAr 후보이지만 방향족 고리에서 강한 전자끌개를 확인하지 못했다. 활성화가 없으면 가혹한 조건이나 금속 촉매가 필요하다.",
+          "severity": "high"
+        }
+      ],
+      "high_severity_count": 2,
+      "medium_severity_count": 0,
+      "low_severity_count": 1,
+      "condition_prediction_linked": false,
+      "literature_verification_status": "not_performed"
+    },
+    {
+      "reaction_id": "X044",
+      "reaction_smiles": "BrCCNCCBr.Cc1ccc(Sc2ccccc2N)c(C)c1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+      "reaction_class": "고리 형성 (C-N 2개)",
+      "named_reaction_top": "이중 N-알킬화에 의한 피페라진 고리 형성",
+      "feasibility_status": "requires_review",
+      "status_reason": "검토가 필요한 중대한 요인이 있다",
+      "structural_support": [
+        {
+          "aspect": "결합 변화 근거",
+          "detail": "원자 매핑으로 형성·절단 결합을 확인했다 (form:C-N,C-N|break:-)"
+        },
+        {
+          "aspect": "반응 분류 신뢰도",
+          "detail": "결합 변화 기반 일반 분류의 신뢰도가 high 이다 (고리 형성 (C-N 2개))"
+        }
+      ],
+      "review_findings": [
+        {
+          "aspect": "템플릿 선례 부족",
+          "detail": "템플릿 등장 횟수가 12 회로 적다. 일반화하기 어렵다.",
+          "severity": "medium"
+        },
+        {
+          "aspect": "후속 반응과의 양립 가능성",
+          "detail": "생성물에 유리 고리 NH 가 남는다. 이후 금속 촉매 단계에서 배위하거나 추가 반응할 수 있어 단계 순서를 검토해야 한다.",
+          "severity": "low"
+        },
+        {
+          "aspect": "중간체 안정성 / 경쟁 반응",
+          "detail": "이중 N-알킬화로 고리를 만든다. 분자간 과알킬화와 올리고머화가 경쟁하므로 희석 조건과 염기 선택이 중요하다. 4차 암모늄 형성도 가능하다.",
+          "severity": "high"
+        }
+      ],
+      "high_severity_count": 1,
+      "medium_severity_count": 1,
+      "low_severity_count": 1,
+      "condition_prediction_linked": false,
+      "literature_verification_status": "not_performed"
+    },
+    {
+      "reaction_id": "X045",
+      "reaction_smiles": "C1CNCCN1.Cc1ccc(Sc2ccccc2Cl)c(C)c1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+      "reaction_class": "C-N 결합 형성",
+      "named_reaction_top": "Buchwald-Hartwig amination (Pd 촉매 C-N 교차결합)",
+      "feasibility_status": "requires_review",
+      "status_reason": "검토가 필요한 중대한 요인이 있다",
+      "structural_support": [
+        {
+          "aspect": "결합 변화 근거",
+          "detail": "원자 매핑으로 형성·절단 결합을 확인했다 (form:C-N|break:-)"
+        },
+        {
+          "aspect": "반응 분류 신뢰도",
+          "detail": "결합 변화 기반 일반 분류의 신뢰도가 high 이다 (C-N 결합 형성)"
+        },
+        {
+          "aspect": "템플릿 선례",
+          "detail": "USPTO 템플릿 라이브러리 등장 횟수 990 회"
+        }
+      ],
+      "review_findings": [
+        {
+          "aspect": "촉매 피독 가능성",
+          "detail": "기질에 황이 있고 제안된 반응명이 금속 촉매 교차결합이다. 싸이올·싸이오에터는 Pd/Cu 촉매에 배위해 활성을 떨어뜨릴 수 있다. 촉매·리간드 선택과 당량 검토가 필요하다.",
+          "severity": "medium"
+        },
+        {
+          "aspect": "위치선택성 / 과반응",
+          "detail": "친핵체 `C1CNCCN1` 에 반응 가능한 고리 NH 가 2 개 있다. 이중 아릴화(bis-arylation)가 경쟁한다. 당량 조절이나 한쪽 질소의 보호가 필요할 수 있다.",
+          "severity": "high"
+        },
+        {
+          "aspect": "후속 반응과의 양립 가능성",
+          "detail": "생성물에 유리 고리 NH 가 남는다. 이후 금속 촉매 단계에서 배위하거나 추가 반응할 수 있어 단계 순서를 검토해야 한다.",
+          "severity": "low"
+        },
+        {
+          "aspect": "이탈기 반응성",
+          "detail": "아릴 클로라이드는 브로마이드·아이오다이드보다 산화적 첨가가 느리다. 활성 리간드나 높은 온도가 필요할 수 있다.",
+          "severity": "low"
+        }
+      ],
+      "high_severity_count": 1,
+      "medium_severity_count": 1,
+      "low_severity_count": 2,
+      "condition_prediction_linked": false,
+      "literature_verification_status": "not_performed"
+    },
+    {
+      "reaction_id": "X046",
+      "reaction_smiles": "Cc1ccc(I)c(C)c1.Sc1ccccc1Cl>>Cc1ccc(Sc2ccccc2Cl)c(C)c1",
+      "reaction_class": "C-S 결합 형성",
+      "named_reaction_top": "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)",
+      "feasibility_status": "requires_review",
+      "status_reason": "검토가 필요한 요인이 있다",
+      "structural_support": [
+        {
+          "aspect": "결합 변화 근거",
+          "detail": "원자 매핑으로 형성·절단 결합을 확인했다 (form:C-S|break:-)"
+        },
+        {
+          "aspect": "반응 분류 신뢰도",
+          "detail": "결합 변화 기반 일반 분류의 신뢰도가 high 이다 (C-S 결합 형성)"
+        },
+        {
+          "aspect": "템플릿 선례",
+          "detail": "USPTO 템플릿 라이브러리 등장 횟수 290 회"
+        }
+      ],
+      "review_findings": [
+        {
+          "aspect": "촉매 피독 가능성",
+          "detail": "기질에 황이 있고 제안된 반응명이 금속 촉매 교차결합이다. 싸이올·싸이오에터는 Pd/Cu 촉매에 배위해 활성을 떨어뜨릴 수 있다. 촉매·리간드 선택과 당량 검토가 필요하다.",
+          "severity": "medium"
+        }
+      ],
+      "high_severity_count": 0,
+      "medium_severity_count": 1,
+      "low_severity_count": 0,
+      "condition_prediction_linked": false,
+      "literature_verification_status": "not_performed"
+    },
+    {
+      "reaction_id": "X047",
+      "reaction_smiles": "Cc1ccc(S)c(C)c1.Fc1ccccc1Cl>>Cc1ccc(Sc2ccccc2Cl)c(C)c1",
+      "reaction_class": "C-S 결합 형성",
+      "named_reaction_top": "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)",
+      "feasibility_status": "requires_review",
+      "status_reason": "검토가 필요한 요인이 있다",
+      "structural_support": [
+        {
+          "aspect": "결합 변화 근거",
+          "detail": "원자 매핑으로 형성·절단 결합을 확인했다 (form:C-S|break:-)"
+        },
+        {
+          "aspect": "반응 분류 신뢰도",
+          "detail": "결합 변화 기반 일반 분류의 신뢰도가 high 이다 (C-S 결합 형성)"
+        },
+        {
+          "aspect": "템플릿 선례",
+          "detail": "USPTO 템플릿 라이브러리 등장 횟수 358 회"
+        }
+      ],
+      "review_findings": [
+        {
+          "aspect": "촉매 피독 가능성",
+          "detail": "기질에 황이 있고 제안된 반응명이 금속 촉매 교차결합이다. 싸이올·싸이오에터는 Pd/Cu 촉매에 배위해 활성을 떨어뜨릴 수 있다. 촉매·리간드 선택과 당량 검토가 필요하다.",
+          "severity": "medium"
+        },
+        {
+          "aspect": "이탈기 적합성",
+          "detail": "아릴 플루오라이드는 금속 촉매 교차결합의 기질로 거의 쓰이지 않는다. 이 결합은 SNAr 쪽이 더 그럴듯하다.",
+          "severity": "medium"
+        }
+      ],
+      "high_severity_count": 0,
+      "medium_severity_count": 2,
+      "low_severity_count": 0,
+      "condition_prediction_linked": false,
+      "literature_verification_status": "not_performed"
+    }
+  ]
+}

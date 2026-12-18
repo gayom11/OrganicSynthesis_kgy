@@ -1,0 +1,245 @@
+[
+ {
+  "id": "X004_orig",
+  "control_kind": "원본",
+  "reactant": "Brc1ccccc1N1CCNCC1.Cc1ccc(S)c(C)c1",
+  "product": "Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+  "rationale": "비교 기준",
+  "reagent": null,
+  "catalyst": null
+ },
+ {
+  "id": "X004_wrongprod",
+  "control_kind": "무관한 생성물",
+  "reactant": "Brc1ccccc1N1CCNCC1.Cc1ccc(S)c(C)c1",
+  "product": "c1ccc2[nH]c3ccccc3c2c1",
+  "rationale": "반응물과 무관한 카바졸을 생성물로 둔다",
+  "reagent": null,
+  "catalyst": null
+ },
+ {
+  "id": "X004_reversed",
+  "control_kind": "역방향",
+  "reactant": "Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+  "product": "Brc1ccccc1N1CCNCC1",
+  "rationale": "생성물을 반응물로, 반응물을 생성물로 뒤집는다",
+  "reagent": null,
+  "catalyst": null
+ },
+ {
+  "id": "X004_identity",
+  "control_kind": "항등",
+  "reactant": "Brc1ccccc1N1CCNCC1",
+  "product": "Brc1ccccc1N1CCNCC1",
+  "rationale": "반응물과 생성물이 같다",
+  "reagent": null,
+  "catalyst": null
+ },
+ {
+  "id": "X019_orig",
+  "control_kind": "원본",
+  "reactant": "Cc1ccc(Sc2ccccc2N)c(C)c1.ClCCNCCCl",
+  "product": "Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+  "rationale": "비교 기준",
+  "reagent": null,
+  "catalyst": null
+ },
+ {
+  "id": "X019_wrongprod",
+  "control_kind": "무관한 생성물",
+  "reactant": "Cc1ccc(Sc2ccccc2N)c(C)c1.ClCCNCCCl",
+  "product": "c1ccc2[nH]c3ccccc3c2c1",
+  "rationale": "반응물과 무관한 카바졸을 생성물로 둔다",
+  "reagent": null,
+  "catalyst": null
+ },
+ {
+  "id": "X019_reversed",
+  "control_kind": "역방향",
+  "reactant": "Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+  "product": "Cc1ccc(Sc2ccccc2N)c(C)c1",
+  "rationale": "생성물을 반응물로, 반응물을 생성물로 뒤집는다",
+  "reagent": null,
+  "catalyst": null
+ },
+ {
+  "id": "X019_identity",
+  "control_kind": "항등",
+  "reactant": "Cc1ccc(Sc2ccccc2N)c(C)c1",
+  "product": "Cc1ccc(Sc2ccccc2N)c(C)c1",
+  "rationale": "반응물과 생성물이 같다",
+  "reagent": null,
+  "catalyst": null
+ },
+ {
+  "id": "X020_orig",
+  "control_kind": "원본",
+  "reactant": "Cc1ccc(S)c(C)c1.Nc1ccccc1I",
+  "product": "Cc1ccc(Sc2ccccc2N)c(C)c1",
+  "rationale": "비교 기준",
+  "reagent": null,
+  "catalyst": null
+ },
+ {
+  "id": "X020_wrongprod",
+  "control_kind": "무관한 생성물",
+  "reactant": "Cc1ccc(S)c(C)c1.Nc1ccccc1I",
+  "product": "c1ccc2[nH]c3ccccc3c2c1",
+  "rationale": "반응물과 무관한 카바졸을 생성물로 둔다",
+  "reagent": null,
+  "catalyst": null
+ },
+ {
+  "id": "X020_reversed",
+  "control_kind": "역방향",
+  "reactant": "Cc1ccc(Sc2ccccc2N)c(C)c1",
+  "product": "Cc1ccc(S)c(C)c1",
+  "rationale": "생성물을 반응물로, 반응물을 생성물로 뒤집는다",
+  "reagent": null,
+  "catalyst": null
+ },
+ {
+  "id": "X020_identity",
+  "control_kind": "항등",
+  "reactant": "Cc1ccc(S)c(C)c1",
+  "product": "Cc1ccc(S)c(C)c1",
+  "rationale": "반응물과 생성물이 같다",
+  "reagent": null,
+  "catalyst": null
+ },
+ {
+  "id": "X005_orig",
+  "control_kind": "원본",
+  "reactant": "Cc1ccc(N)c(C)c1.Sc1ccccc1N1CCNCC1",
+  "product": "Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+  "rationale": "비교 기준",
+  "reagent": null,
+  "catalyst": null
+ },
+ {
+  "id": "X005_wrongprod",
+  "control_kind": "무관한 생성물",
+  "reactant": "Cc1ccc(N)c(C)c1.Sc1ccccc1N1CCNCC1",
+  "product": "c1ccc2[nH]c3ccccc3c2c1",
+  "rationale": "반응물과 무관한 카바졸을 생성물로 둔다",
+  "reagent": null,
+  "catalyst": null
+ },
+ {
+  "id": "X005_reversed",
+  "control_kind": "역방향",
+  "reactant": "Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+  "product": "Cc1ccc(N)c(C)c1",
+  "rationale": "생성물을 반응물로, 반응물을 생성물로 뒤집는다",
+  "reagent": null,
+  "catalyst": null
+ },
+ {
+  "id": "X005_identity",
+  "control_kind": "항등",
+  "reactant": "Cc1ccc(N)c(C)c1",
+  "product": "Cc1ccc(N)c(C)c1",
+  "rationale": "반응물과 생성물이 같다",
+  "reagent": null,
+  "catalyst": null
+ },
+ {
+  "id": "X006_orig",
+  "control_kind": "원본",
+  "reactant": "ClCCNCCCl.Nc1ccccc1S",
+  "product": "Sc1ccccc1N1CCNCC1",
+  "rationale": "비교 기준",
+  "reagent": null,
+  "catalyst": null
+ },
+ {
+  "id": "X006_wrongprod",
+  "control_kind": "무관한 생성물",
+  "reactant": "ClCCNCCCl.Nc1ccccc1S",
+  "product": "c1ccc2[nH]c3ccccc3c2c1",
+  "rationale": "반응물과 무관한 카바졸을 생성물로 둔다",
+  "reagent": null,
+  "catalyst": null
+ },
+ {
+  "id": "X006_reversed",
+  "control_kind": "역방향",
+  "reactant": "Sc1ccccc1N1CCNCC1",
+  "product": "ClCCNCCCl",
+  "rationale": "생성물을 반응물로, 반응물을 생성물로 뒤집는다",
+  "reagent": null,
+  "catalyst": null
+ },
+ {
+  "id": "X006_identity",
+  "control_kind": "항등",
+  "reactant": "ClCCNCCCl",
+  "product": "ClCCNCCCl",
+  "rationale": "반응물과 생성물이 같다",
+  "reagent": null,
+  "catalyst": null
+ },
+ {
+  "id": "CTL_imposs1",
+  "control_kind": "불가능",
+  "reactant": "c1ccccc1.O",
+  "product": "Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+  "rationale": "벤젠과 물에서 보티옥세틴이 생길 수 없다",
+  "reagent": null,
+  "catalyst": null
+ },
+ {
+  "id": "CTL_imposs2",
+  "control_kind": "불가능",
+  "reactant": "C.O",
+  "product": "c1ccc2[nH]c3ccccc3c2c1",
+  "rationale": "메테인과 물에서 카바졸이 생길 수 없다",
+  "reagent": null,
+  "catalyst": null
+ },
+ {
+  "id": "CTL_imposs3",
+  "control_kind": "불가능",
+  "reactant": "CCO",
+  "product": "Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+  "rationale": "에탄올 하나에서 보티옥세틴이 생길 수 없다",
+  "reagent": null,
+  "catalyst": null
+ },
+ {
+  "id": "CTL_massbal",
+  "control_kind": "질량수지 위반",
+  "reactant": "C",
+  "product": "Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+  "rationale": "탄소 1개에서 C18H22N2S 가 생길 수 없다",
+  "reagent": null,
+  "catalyst": null
+ },
+ {
+  "id": "CTL_known1",
+  "control_kind": "잘 알려진 반응",
+  "reactant": "CC(=O)Cl.NCc1ccccc1",
+  "product": "CC(=O)NCc1ccccc1",
+  "rationale": "아실 클로라이드 + 1차 아민 아마이드화",
+  "reagent": null,
+  "catalyst": null
+ },
+ {
+  "id": "CTL_known2",
+  "control_kind": "잘 알려진 반응",
+  "reactant": "OC(=O)c1ccccc1.CO",
+  "product": "COC(=O)c1ccccc1",
+  "rationale": "벤조산 메틸 에스터화",
+  "reagent": null,
+  "catalyst": null
+ },
+ {
+  "id": "CTL_known3",
+  "control_kind": "잘 알려진 반응",
+  "reactant": "Brc1ccccc1.OB(O)c1ccccc1",
+  "product": "c1ccc(-c2ccccc2)cc1",
+  "rationale": "Suzuki 교차결합 (바이페닐)",
+  "reagent": null,
+  "catalyst": null
+ }
+]

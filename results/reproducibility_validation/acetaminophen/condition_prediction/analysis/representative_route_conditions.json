@@ -1,0 +1,342 @@
+{
+  "generated_at": "2026-12-17T11:32:57Z",
+  "route_id": "R009",
+  "selection_source": "Phase 2 selected_routes.json. Phase 3 의 조건 예측만으로 대표 경로를 바꾸지 않았다.",
+  "target_molecule": "CC(=O)Nc1ccc(O)cc1",
+  "step_count": 1,
+  "starting_materials": [
+    null,
+    null
+  ],
+  "condition_coverage": 1.0,
+  "phase2_rank": 1,
+  "in_pareto_front": true,
+  "steps": [
+    {
+      "step_index": 1,
+      "reaction_id": "X009",
+      "forward_reaction_smiles": "CC(=O)O.Nc1ccc(O)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "reactants": [
+        "CC(=O)O",
+        "Nc1ccc(O)cc1"
+      ],
+      "product": "CC(=O)Nc1ccc(O)cc1",
+      "bond_change_signature": "form:C-N|break:-",
+      "formed_bonds": null,
+      "broken_bonds": null,
+      "leaving_group_signature": "O",
+      "reaction_type_candidate": "C-N 결합 형성",
+      "named_reaction_candidate": null,
+      "named_reaction_is_candidate_only": true,
+      "inference_status": "predicted",
+      "condition_source": "Parrot 실제 출력",
+      "model_checkpoint": "outputs/Parrot_train_in_USPTO_Condition_enhance",
+      "predicted_conditions": [
+        {
+          "rank": 1,
+          "components": {
+            "catalyst1": null,
+            "solvent1": "CC(=O)O",
+            "solvent2": null,
+            "reagent1": "CC(=O)OC(C)=O",
+            "reagent2": null
+          },
+          "empty_slots": [
+            "catalyst1",
+            "solvent2",
+            "reagent2"
+          ],
+          "model_score": -0.2393,
+          "temperature_celsius": null,
+          "temperature_status": "not_predicted_by_model"
+        },
+        {
+          "rank": 2,
+          "components": {
+            "catalyst1": null,
+            "solvent1": "CC(=O)OC(C)=O",
+            "solvent2": null,
+            "reagent1": null,
+            "reagent2": null
+          },
+          "empty_slots": [
+            "catalyst1",
+            "solvent2",
+            "reagent1",
+            "reagent2"
+          ],
+          "model_score": -3.2357,
+          "temperature_celsius": null,
+          "temperature_status": "not_predicted_by_model"
+        },
+        {
+          "rank": 3,
+          "components": {
+            "catalyst1": null,
+            "solvent1": "O",
+            "solvent2": null,
+            "reagent1": "CC(=O)OC(C)=O",
+            "reagent2": null
+          },
+          "empty_slots": [
+            "catalyst1",
+            "solvent2",
+            "reagent2"
+          ],
+          "model_score": -3.5454,
+          "temperature_celsius": null,
+          "temperature_status": "not_predicted_by_model"
+        },
+        {
+          "rank": 4,
+          "components": {
+            "catalyst1": null,
+            "solvent1": "CC(=O)OC(C)=O",
+            "solvent2": null,
+            "reagent1": "O",
+            "reagent2": "CC(=O)[O-].[Na+]"
+          },
+          "empty_slots": [
+            "catalyst1",
+            "solvent2"
+          ],
+          "model_score": -4.5076,
+          "temperature_celsius": null,
+          "temperature_status": "not_predicted_by_model"
+        },
+        {
+          "rank": 5,
+          "components": {
+            "catalyst1": null,
+            "solvent1": "CC(=O)OC(C)=O",
+            "solvent2": null,
+            "reagent1": "CC(=O)[O-].[Na+]",
+            "reagent2": null
+          },
+          "empty_slots": [
+            "catalyst1",
+            "solvent2",
+            "reagent2"
+          ],
+          "model_score": -4.5471,
+          "temperature_celsius": null,
+          "temperature_status": "not_predicted_by_model"
+        },
+        {
+          "rank": 6,
+          "components": {
+            "catalyst1": "CN(C)c1ccncc1",
+            "solvent1": "CC(=O)O",
+            "solvent2": null,
+            "reagent1": "CC(=O)OC(C)=O",
+            "reagent2": null
+          },
+          "empty_slots": [
+            "solvent2",
+            "reagent2"
+          ],
+          "model_score": -6.8575,
+          "temperature_celsius": null,
+          "temperature_status": "not_predicted_by_model"
+        },
+        {
+          "rank": 7,
+          "components": {
+            "catalyst1": "CN(C)c1ccncc1",
+            "solvent1": "ClCCl",
+            "solvent2": null,
+            "reagent1": "CC(=O)OC(C)=O",
+            "reagent2": null
+          },
+          "empty_slots": [
+            "solvent2",
+            "reagent2"
+          ],
+          "model_score": -7.0082,
+          "temperature_celsius": null,
+          "temperature_status": "not_predicted_by_model"
+        },
+        {
+          "rank": 8,
+          "components": {
+            "catalyst1": null,
+            "solvent1": "CC(=O)O",
+            "solvent2": null,
+            "reagent1": "CC(=O)[O-].[Na+]",
+            "reagent2": null
+          },
+          "empty_slots": [
+            "catalyst1",
+            "solvent2",
+            "reagent2"
+          ],
+          "model_score": -7.273,
+          "temperature_celsius": null,
+          "temperature_status": "not_predicted_by_model"
+        },
+        {
+          "rank": 9,
+          "components": {
+            "catalyst1": "CN(C)c1ccncc1",
+            "solvent1": "CC#N",
+            "solvent2": null,
+            "reagent1": "CC(=O)OC(C)=O",
+            "reagent2": null
+          },
+          "empty_slots": [
+            "solvent2",
+            "reagent2"
+          ],
+          "model_score": -7.6816,
+          "temperature_celsius": null,
+          "temperature_status": "not_predicted_by_model"
+        },
+        {
+          "rank": 10,
+          "components": {
+            "catalyst1": null,
+            "solvent1": "CC(=O)O",
+            "solvent2": null,
+            "reagent1": "O",
+            "reagent2": "CC(=O)[O-].[Na+]"
+          },
+          "empty_slots": [
+            "catalyst1",
+            "solvent2"
+          ],
+          "model_score": -8.3033,
+          "temperature_celsius": null,
+          "temperature_status": "not_predicted_by_model"
+        },
+        {
+          "rank": 11,
+          "components": {
+            "catalyst1": null,
+            "solvent1": "O",
+            "solvent2": null,
+            "reagent1": "CC(=O)[O-].[Na+]",
+            "reagent2": null
+          },
+          "empty_slots": [
+            "catalyst1",
+            "solvent2",
+            "reagent2"
+          ],
+          "model_score": -9.4473,
+          "temperature_celsius": null,
+          "temperature_status": "not_predicted_by_model"
+        },
+        {
+          "rank": 12,
+          "components": {
+            "catalyst1": null,
+            "solvent1": "O",
+            "solvent2": null,
+            "reagent1": null,
+            "reagent2": null
+          },
+          "empty_slots": [
+            "catalyst1",
+            "solvent2",
+            "reagent1",
+            "reagent2"
+          ],
+          "model_score": -9.6839,
+          "temperature_celsius": null,
+          "temperature_status": "not_predicted_by_model"
+        },
+        {
+          "rank": 13,
+          "components": {
+            "catalyst1": "CN(C)c1ccncc1",
+            "solvent1": "ClCCl",
+            "solvent2": null,
+            "reagent1": "C(=NC1CCCCC1)=NC1CCCCC1",
+            "reagent2": null
+          },
+          "empty_slots": [
+            "solvent2",
+            "reagent2"
+          ],
+          "model_score": -9.6956,
+          "temperature_celsius": null,
+          "temperature_status": "not_predicted_by_model"
+        },
+        {
+          "rank": 14,
+          "components": {
+            "catalyst1": "CN(C)c1ccncc1",
+            "solvent1": "ClCCl",
+            "solvent2": null,
+            "reagent1": "ClCCCl",
+            "reagent2": null
+          },
+          "empty_slots": [
+            "solvent2",
+            "reagent2"
+          ],
+          "model_score": -10.1736,
+          "temperature_celsius": null,
+          "temperature_status": "not_predicted_by_model"
+        },
+        {
+          "rank": 15,
+          "components": {
+            "catalyst1": "CN(C)c1ccncc1",
+            "solvent1": "CC#N",
+            "solvent2": null,
+            "reagent1": "C(=NC1CCCCC1)=NC1CCCCC1",
+            "reagent2": null
+          },
+          "empty_slots": [
+            "solvent2",
+            "reagent2"
+          ],
+          "model_score": -10.9185,
+          "temperature_celsius": null,
+          "temperature_status": "not_predicted_by_model"
+        }
+      ],
+      "plausibility_verdict": "requires_review",
+      "plausibility_findings": [
+        {
+          "aspect": "반응 유형과 조건의 관계",
+          "severity": "medium",
+          "rank": 1,
+          "detail": "C-N 결합 형성 반응인데 top-1 조건에 금속 촉매가 없다",
+          "basis": "촉매 슬롯이 비어 있고 다른 슬롯에도 전이금속이 없다",
+          "limitation": "SNAr 처럼 촉매 없이 진행하는 경로도 있으므로 오류로 단정하지 않는다. 문헌 확인 대상이다"
+        },
+        {
+          "aspect": "반응 유형과 조건의 관계",
+          "severity": "low",
+          "rank": 1,
+          "detail": "C-N 결합 형성 반응인데 top-1 조건에 염기가 없다",
+          "basis": "염기 목록 대조",
+          "limitation": "염기가 반드시 필요하다고 단정할 수 없다"
+        },
+        {
+          "aspect": "문헌 확인 필요",
+          "severity": "low",
+          "detail": "통용 이름을 확인하지 못한 성분 5종 (예: C(=NC1CCCCC1)=NC1CCCCC1, CC(=O)OC(C)=O, CC(=O)[O-].[Na+])",
+          "basis": "내장 시약 사전에 없다",
+          "limitation": "이름을 모른다는 것이지 잘못된 성분이라는 뜻이 아니다"
+        }
+      ],
+      "model_limitations": [
+        "조건 점수는 빔 서치 순위 점수이며 확률도 수율도 아니다.",
+        "모델이 온도·시간·압력·수율을 내놓지 않으므로 해당 값은 없다."
+      ],
+      "literature_verification_needed": true,
+      "literature_verified_conditions": null,
+      "literature_comparison_note": "문헌 조건은 Phase 5 에서 확인한다. 이 필드는 비교용으로 비워 두며, 모델 예측값과 섞지 않는다."
+    }
+  ],
+  "condition_source_policy": "이 경로의 조건은 전부 Parrot 의 실제 출력에서 왔다. 일반 화학 지식이나 특허 문헌의 조건을 섞지 않았다.",
+  "interpretation_limits": [
+    "조건 점수는 빔 서치 순위 점수이며 확률도 수율도 아니다.",
+    "Top-1 조건은 모델이 가장 높은 순위를 준 조합일 뿐 실험적으로 최적화된 조건이 아니다.",
+    "모델이 온도·시간·압력·수율을 내놓지 않으므로 그 값은 없다.",
+    "조건이 예측되었다는 사실이 이 경로로 합성이 가능함을 뜻하지 않는다."
+  ]
+}

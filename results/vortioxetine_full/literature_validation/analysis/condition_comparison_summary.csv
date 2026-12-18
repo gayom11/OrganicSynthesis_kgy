@@ -1,0 +1,7 @@
+﻿reaction_id,route_role,example_id,patent,structural_match_level,condition_evidence_grade,literature_categories,matched_in_top1,matched_in_top15,missing_from_all_15,model_top1_extra,lower_rank_closer_than_top1,literature_temperature,literature_time,model_temperature,model_time,model_yield
+X019,대안,L07-CB,L07,A,verbatim,물; 비극성 방향족; 요오드화물 첨가제; 탄산염,,비극성 방향족; 탄산염,물; 요오드화물 첨가제,염산 / 염산염; 할로겐화 방향족,비극성 방향족; 탄산염,환류 (톨루엔/물 2상),30 h,not_predicted_by_model,,
+X019,대안,L08-DESC,L08,A,verbatim_but_not_an_example,극성 비양성자성 (락탐),,,극성 비양성자성 (락탐),염산 / 염산염; 할로겐화 방향족,,80-180 C (바람직하게는 100-150 C),,not_predicted_by_model,,
+X020,대안,L05-EX2,L05,B,summary_only,구리; 극성 비양성자성 (설폭사이드); 탄산염,구리; 탄산염,구리; 극성 비양성자성 (설폭사이드); 탄산염,,극성 비양성자성 (아마이드),극성 비양성자성 (설폭사이드),120 C,16 h,not_predicted_by_model,,
+X004,대표,L01-EX23,L01,C,verbatim,비극성 방향족; 알콕사이드; 팔라듐 (포스핀 리간드),,팔라듐 (포스핀 리간드),비극성 방향족; 알콕사이드,극성 비양성자성 (락탐); 염산 / 염산염,팔라듐 (포스핀 리간드),환류 (톨루엔),5 h,not_predicted_by_model,,
+X004,대표,L09-EX6,L09,C,verbatim,구리; 극성 비양성자성 (아마이드); 탄산염,,극성 비양성자성 (아마이드); 탄산염,구리,극성 비양성자성 (락탐); 염산 / 염산염,극성 비양성자성 (아마이드); 탄산염,100 C,9 h,not_predicted_by_model,,
+X005,연구용,L05-EX6,L05,C,summary_only,나이트로소화 시약; 나이트릴; 수산화물,수산화물,수산화물,나이트로소화 시약; 나이트릴,염소화 알칸,,70 C,16 h,not_predicted_by_model,,

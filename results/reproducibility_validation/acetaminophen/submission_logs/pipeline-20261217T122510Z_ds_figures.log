@@ -1,0 +1,8 @@
+$ <PYTHON_ENV:core>\python.exe <PROJECT_ROOT>\skill\synthesis-report\scripts\make_structure_figures.py --dir results\reproducibility_validation\acetaminophen\structure_visualization --qc-dir results\reproducibility_validation\acetaminophen\quantum_chemistry
+
+--- stdout ---
+그림 2개 생성
+  P9-F1  fig1_reaction_site_accessibility.png, fig1_reaction_site_accessibility.svg  (BIOVIA Discovery Studio Visualizer (수치 계산) + matplotlib (작도))
+  P9-F2  fig2_rdkit_structures.png  (RDKit)
+
+--- stderr ---

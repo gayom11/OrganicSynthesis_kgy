@@ -1,0 +1,23 @@
+{
+  "run_id": "pipeline-20261217T122656Z",
+  "target": "acetaminophen",
+  "smiles": "CC(=O)Nc1ccc(O)cc1",
+  "started_at": "2026-12-17T12:26:56+00:00",
+  "stages": [
+    {
+      "stage": "literature",
+      "env": "core",
+      "status": "success",
+      "exit_code": 0,
+      "seconds": 0.21,
+      "log": "logs\\pipeline-20261217T122656Z_literature.log",
+      "stderr_tail": ""
+    }
+  ],
+  "finished_at": "2026-12-17T12:26:57+00:00",
+  "summary": {
+    "total": 1,
+    "success": 1,
+    "stopped_at": null
+  }
+}

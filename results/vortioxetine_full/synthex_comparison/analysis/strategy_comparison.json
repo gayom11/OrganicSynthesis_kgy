@@ -1,0 +1,39 @@
+{
+  "generated_at": "2026-12-15T14:50:03Z",
+  "method": "두 모델의 반응을 같은 분류기(classify_bond_level)로 분류해 비교한다. 모델 자체 점수는 정의가 달라 직접 비교하지 않는다 (§10).",
+  "aizynthfinder": {
+    "reaction_class_counts": {
+      "C-S 결합 형성": 381,
+      "고리 형성 (C-N 2개)": 153,
+      "C-N 결합 형성": 246,
+      "작용기 변환": 261,
+      "기타 반응": 158,
+      "C-O 결합 형성": 2
+    },
+    "route_count": 359,
+    "note": "359개 경로의 모든 단계를 센 것이다."
+  },
+  "synthex": {
+    "reaction_class_counts": {
+      "C-N 결합 형성": 1
+    },
+    "route_count": 3,
+    "strategy_prompts": [
+      "Palladium- or copper-catalyzed C-S cross-coupling between 2,4-dimethylbenzenethiol and 1-(2-bromophenyl)piperazine.",
+      "Palladium-catalyzed Buchwald-Hartwig amination between piperazine and (2-bromophenyl)(2,4-dimethylphenyl)sulfane.",
+      "Piperazine ring construction via double nucleophilic displacement of bis(2-chloroethyl)amine hydrochloride with 2-((2,4-dimethylphenyl)thio)aniline."
+    ]
+  },
+  "shared_classes": [
+    "C-N 결합 형성"
+  ],
+  "synthex_only_classes": [],
+  "aizynth_only_classes": [
+    "C-O 결합 형성",
+    "C-S 결합 형성",
+    "고리 형성 (C-N 2개)",
+    "기타 반응",
+    "작용기 변환"
+  ],
+  "count_comparison_warning": "경로 수를 성능 우열로 읽지 않는다. 두 모델은 탐색 방식과 출력 수 제한이 다르다 (§10)."
+}

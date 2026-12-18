@@ -1,0 +1,222 @@
+{
+ "column_meanings": {
+  "execution_success": "프로그램이 실제로 돌아갔는가",
+  "valid_results_obtained": "쓸 수 있는 결과를 얻었는가",
+  "experimentally_verified": "실험으로 확인했는가 (이 과제에서는 전부 false)"
+ },
+ "note": "실행 성공, 유효 결과 확보, 실험 검증은 서로 다른 것이다. 셋을 하나로 합쳐 쓰지 않는다.",
+ "models": [
+  {
+   "model": "AiZynthFinder",
+   "purpose": "역합성 경로 탐색",
+   "phase": 2,
+   "official_source": "https://github.com/MolecularAI/aizynthfinder",
+   "input_format": "target SMILES",
+   "output_items": [
+    "경로",
+    "반응",
+    "점수"
+   ],
+   "execution_success": true,
+   "valid_results_obtained": true,
+   "targets": "보티옥세틴",
+   "key_findings": "고유 경로 359개, 고유 반응 357개, 전략군 59개 (탐색 중 생성 795개)",
+   "limitations": "예측 경로를 실험으로 확인하지 않았다.",
+   "evidence_files": [
+    "results/vortioxetine_full/route_analysis/phase2_summary.json"
+   ],
+   "experimentally_verified": false
+  },
+  {
+   "model": "SynthEx",
+   "purpose": "역합성 전략 비교",
+   "phase": 6,
+   "official_source": "SynthEx (Gemini API 기반)",
+   "input_format": "target SMILES",
+   "output_items": [
+    "전략",
+    "경로"
+   ],
+   "execution_success": true,
+   "valid_results_obtained": true,
+   "targets": "보티옥세틴",
+   "key_findings": "AiZynthFinder 와 전략·경로를 비교했다.",
+   "limitations": "API 503 오류로 일부만 실행했다.",
+   "evidence_files": [
+    "results/vortioxetine_full/synthex_comparison/phase6_summary.json"
+   ],
+   "experimentally_verified": false
+  },
+  {
+   "model": "ASKCOS Context Recommender",
+   "purpose": "반응 조건 참고",
+   "phase": 1,
+   "official_source": "https://gitlab.com/mlpds_mit/askcosv2/context_recommender",
+   "input_format": "reaction SMILES",
+   "output_items": [
+    "조건 후보",
+    "온도(K)",
+    "시약 역할",
+    "점수"
+   ],
+   "execution_success": true,
+   "valid_results_obtained": true,
+   "targets": "Phase 1 대상 경로 2단계 (실패 0건) + 공식 예제 1건",
+   "key_findings": "v2 FP 모델로 조건 후보를 받았다. 공식 예제에서 후보 10개를 얻었고 대상 2단계 모두 성공했다. Phase 3 의 357개 반응 전체로는 확장하지 않았다.",
+   "limitations": "온도는 켈빈이다. score 는 시약 점수의 곱이며 수율이 아니다. amt 는 단위가 정의돼 있지 않아 해석하지 않는다. 357개 반응 전체 조건은 Parrot 으로 얻었고 ASKCOS 로 교차 검증하지 않았다.",
+   "evidence_files": [
+    "results/vortioxetine/raw/askcos_status.json",
+    "results/vortioxetine/raw/askcos_raw.json"
+   ],
+   "experimentally_verified": false
+  },
+  {
+   "model": "Parrot",
+   "purpose": "반응 조건 예측",
+   "phase": 3,
+   "official_source": "Parrot 반응 조건 예측 모델",
+   "input_format": "reaction SMILES",
+   "output_items": [
+    "촉매",
+    "용매",
+    "염기",
+    "온도"
+   ],
+   "execution_success": true,
+   "valid_results_obtained": true,
+   "targets": "고유 반응 전체",
+   "key_findings": "{\"total_condition_candidates\": 5355, \"candidates_per_reaction\": 15, \"distinct_combinations\": 1432, \"reaction_type_count\": 6, \"small_sample_types\": [\"C-O 결합 형성\"]}",
+   "limitations": "AI 제안 조건이며 실험 조건이 아니다.",
+   "evidence_files": [
+    "results/vortioxetine_full/condition_prediction/phase3_summary.json"
+   ],
+   "experimentally_verified": false
+  },
+  {
+   "model": "Yield-BERT",
+   "purpose": "수율 예측 후보",
+   "phase": 4,
+   "official_source": "rxn4chemistry/yield-bert",
+   "input_format": "reaction SMILES",
+   "output_items": [
+    "수율"
+   ],
+   "execution_success": true,
+   "valid_results_obtained": false,
+   "targets": "-",
+   "key_findings": "설치와 실행은 됐으나 적용 범위 밖으로 판정됐다.",
+   "limitations": "not_applicable",
+   "evidence_files": [
+    "results/vortioxetine_full/yield_prediction/phase4_summary.json"
+   ],
+   "experimentally_verified": false
+  },
+  {
+   "model": "DRFP",
+   "purpose": "수율 예측 후보",
+   "phase": 4,
+   "official_source": "https://github.com/reymond-group/drfp",
+   "input_format": "reaction SMILES",
+   "output_items": [
+    "지문",
+    "수율"
+   ],
+   "execution_success": true,
+   "valid_results_obtained": false,
+   "targets": "-",
+   "key_findings": "설치와 실행은 됐으나 적용 범위 밖으로 판정됐다.",
+   "limitations": "not_applicable",
+   "evidence_files": [
+    "results/vortioxetine_full/yield_prediction/phase4_summary.json"
+   ],
+   "experimentally_verified": false
+  },
+  {
+   "model": "ReactionT5v2-yield",
+   "purpose": "수율 예측",
+   "phase": 4,
+   "official_source": "sagawa/ReactionT5v2-yield",
+   "input_format": "reaction SMILES",
+   "output_items": [
+    "수율"
+   ],
+   "execution_success": true,
+   "valid_results_obtained": false,
+   "targets": "대상 반응 714행",
+   "key_findings": "모델 호출 5910회, 채택된 수율 0건",
+   "limitations": "유효한 수율을 얻지 못했다. accepted_yield_percent 는 전부 null 이다.",
+   "evidence_files": [
+    "results/vortioxetine_full/yield_prediction/phase4_summary.json"
+   ],
+   "experimentally_verified": false
+  },
+  {
+   "model": "MOPAC",
+   "purpose": "반준경험적 양자화학",
+   "phase": 7,
+   "official_source": "https://github.com/openmopac/mopac",
+   "input_format": "좌표 (XYZ/내부좌표)",
+   "output_items": [
+    "생성열",
+    "HOMO",
+    "LUMO",
+    "쌍극자",
+    "부분 전하"
+   ],
+   "execution_success": true,
+   "valid_results_obtained": true,
+   "targets": "분자 13종, 입체구조 24개",
+   "key_findings": "24/24 수렴, 판정 GO",
+   "limitations": "PM7 반준경험적이며 전이 상태를 다루지 않았다.",
+   "evidence_files": [
+    "results/vortioxetine_full/quantum_chemistry/phase7_summary.json"
+   ],
+   "experimentally_verified": false
+  },
+  {
+   "model": "EPI Suite",
+   "purpose": "물리화학적 물성 추정",
+   "phase": 8,
+   "official_source": "https://www.epa.gov/tsca-screening-tools",
+   "input_format": "SMILES 배치 파일",
+   "output_items": [
+    "BP",
+    "MP",
+    "증기압",
+    "log Kow",
+    "물 용해도"
+   ],
+   "execution_success": true,
+   "valid_results_obtained": true,
+   "targets": "유기 분자 11종",
+   "key_findings": "필수 모듈 포함 4개 모듈 성공, 근거 60건",
+   "limitations": "추정값이며 측정값이 아니다. 녹는점 오차가 크다.",
+   "evidence_files": [
+    "results/vortioxetine_full/physicochemical_properties/phase8_summary.json"
+   ],
+   "experimentally_verified": false
+  },
+  {
+   "model": "Discovery Studio Visualizer",
+   "purpose": "3D 구조와 입체 환경",
+   "phase": 9,
+   "official_source": "https://discover.3ds.com/discovery-studio-visualizer-download",
+   "input_format": "SDF / MOL",
+   "output_items": [
+    "좌표",
+    "결합 길이",
+    "원자 사이 거리",
+    "분자 표면적"
+   ],
+   "execution_success": true,
+   "valid_results_obtained": true,
+   "targets": "분자 7종",
+   "key_findings": "구조 검증 7/7 통과",
+   "limitations": "보고서용 3D 화면 이미지는 사용자 조작 항목으로 남았다.",
+   "evidence_files": [
+    "results/vortioxetine_full/structure_visualization/phase9_summary.json"
+   ],
+   "experimentally_verified": false
+  }
+ ]
+}

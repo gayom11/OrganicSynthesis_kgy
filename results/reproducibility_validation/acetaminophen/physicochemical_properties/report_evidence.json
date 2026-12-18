@@ -1,0 +1,699 @@
+{
+ "phase": 8,
+ "count": 40,
+ "evidence_type_note": "estimated_physicochemical_property 와 literature_or_database_experimental_property 를 하나의 수치 유형으로 합치지 않는다.",
+ "evidence": [
+  {
+   "evidence_id": "P8-E001",
+   "evidence_type": "estimated_physicochemical_property",
+   "value": 122.3,
+   "unit": "deg C",
+   "molecule_id": "M01",
+   "reaction_id": null,
+   "actual_tool": "EPI Suite Mpbpwin v1.44",
+   "method": "Adapted Stein and Brown Method",
+   "source_file": "property_registry.csv",
+   "source_locator": "molecule_id=M01, 열 bp_estimated_c",
+   "validation_status": "program_output_parsed",
+   "interpretation_limits": [
+    "EPI Suite 예측값이며 실험 측정값이 아니다.",
+    "정상 끓는점(1 atm)이며 실제 증류 가능 온도가 아니다."
+   ]
+  },
+  {
+   "evidence_id": "P8-E002",
+   "evidence_type": "estimated_physicochemical_property",
+   "value": -21.26,
+   "unit": "deg C",
+   "molecule_id": "M01",
+   "reaction_id": null,
+   "actual_tool": "EPI Suite Mpbpwin v1.44",
+   "method": "Mean Value",
+   "source_file": "property_registry.csv",
+   "source_locator": "molecule_id=M01, 열 mp_estimated_c",
+   "validation_status": "program_output_parsed",
+   "interpretation_limits": [
+    "EPI Suite 예측값이며 실험 측정값이 아니다."
+   ]
+  },
+  {
+   "evidence_id": "P8-E003",
+   "evidence_type": "estimated_physicochemical_property",
+   "value": 17.2,
+   "unit": "mm Hg",
+   "molecule_id": "M01",
+   "reaction_id": null,
+   "actual_tool": "EPI Suite Mpbpwin v1.44",
+   "method": "Mean of Antoine & Grain methods",
+   "source_file": "property_registry.csv",
+   "source_locator": "molecule_id=M01, 열 vp_estimated_mmhg",
+   "validation_status": "program_output_parsed",
+   "interpretation_limits": [
+    "EPI Suite 예측값이며 실험 측정값이 아니다."
+   ]
+  },
+  {
+   "evidence_id": "P8-E004",
+   "evidence_type": "estimated_physicochemical_property",
+   "value": 0.0868,
+   "unit": "무차원",
+   "molecule_id": "M01",
+   "reaction_id": null,
+   "actual_tool": "EPI Suite KOWWIN v1.69",
+   "method": null,
+   "source_file": "property_registry.csv",
+   "source_locator": "molecule_id=M01, 열 log_kow_estimated",
+   "validation_status": "program_output_parsed",
+   "interpretation_limits": [
+    "EPI Suite 예측값이며 실험 측정값이 아니다.",
+    "중성 분자 기준이며 특정 pH 의 log D 가 아니다."
+   ]
+  },
+  {
+   "evidence_id": "P8-E005",
+   "evidence_type": "estimated_physicochemical_property",
+   "value": 475900.0,
+   "unit": "mg/L",
+   "molecule_id": "M01",
+   "reaction_id": null,
+   "actual_tool": "EPI Suite Wskowwin v1.43",
+   "method": null,
+   "source_file": "property_registry.csv",
+   "source_locator": "molecule_id=M01, 열 water_solubility_wskow_mg_l",
+   "validation_status": "program_output_parsed",
+   "interpretation_limits": [
+    "EPI Suite 예측값이며 실험 측정값이 아니다."
+   ]
+  },
+  {
+   "evidence_id": "P8-E006",
+   "evidence_type": "literature_or_database_experimental_property",
+   "value": {
+    "boiling_point_c": 117.9,
+    "melting_point_c": 16.635,
+    "log_kow": -0.17,
+    "water_solubility_mg_l": 1000000.0
+   },
+   "unit": "항목별 상이",
+   "molecule_id": "M01",
+   "reaction_id": null,
+   "actual_tool": "EPI Suite 내장 실험값 데이터베이스",
+   "method": "구조 일치 조회",
+   "source_file": "parsed/phase8_properties.json",
+   "source_locator": "molecules.M01.modules.*.experimental_database",
+   "validation_status": "program_internal_experimental_database",
+   "interpretation_limits": [
+    "예측값이 아니라 데이터베이스에 저장된 실험값이다.",
+    "CAS 번호는 프로그램의 구조 일치 결과다."
+   ]
+  },
+  {
+   "evidence_id": "P8-E007",
+   "evidence_type": "estimated_physicochemical_property",
+   "value": 241.84,
+   "unit": "deg C",
+   "molecule_id": "M02",
+   "reaction_id": null,
+   "actual_tool": "EPI Suite Mpbpwin v1.44",
+   "method": "Adapted Stein and Brown Method",
+   "source_file": "property_registry.csv",
+   "source_locator": "molecule_id=M02, 열 bp_estimated_c",
+   "validation_status": "program_output_parsed",
+   "interpretation_limits": [
+    "EPI Suite 예측값이며 실험 측정값이 아니다.",
+    "정상 끓는점(1 atm)이며 실제 증류 가능 온도가 아니다."
+   ]
+  },
+  {
+   "evidence_id": "P8-E008",
+   "evidence_type": "estimated_physicochemical_property",
+   "value": 53.57,
+   "unit": "deg C",
+   "molecule_id": "M02",
+   "reaction_id": null,
+   "actual_tool": "EPI Suite Mpbpwin v1.44",
+   "method": "Weighted Value",
+   "source_file": "property_registry.csv",
+   "source_locator": "molecule_id=M02, 열 mp_estimated_c",
+   "validation_status": "program_output_parsed",
+   "interpretation_limits": [
+    "EPI Suite 예측값이며 실험 측정값이 아니다.",
+    "내부 두 방법의 차이가 78.1 °C 로 커서 신뢰도가 낮다."
+   ]
+  },
+  {
+   "evidence_id": "P8-E009",
+   "evidence_type": "estimated_physicochemical_property",
+   "value": 3.27e-05,
+   "unit": "mm Hg",
+   "molecule_id": "M02",
+   "reaction_id": null,
+   "actual_tool": "EPI Suite Mpbpwin v1.44",
+   "method": "Modified Grain Method",
+   "source_file": "property_registry.csv",
+   "source_locator": "molecule_id=M02, 열 vp_estimated_mmhg",
+   "validation_status": "program_output_parsed",
+   "interpretation_limits": [
+    "EPI Suite 예측값이며 실험 측정값이 아니다."
+   ]
+  },
+  {
+   "evidence_id": "P8-E010",
+   "evidence_type": "estimated_physicochemical_property",
+   "value": 0.2448,
+   "unit": "무차원",
+   "molecule_id": "M02",
+   "reaction_id": null,
+   "actual_tool": "EPI Suite KOWWIN v1.69",
+   "method": null,
+   "source_file": "property_registry.csv",
+   "source_locator": "molecule_id=M02, 열 log_kow_estimated",
+   "validation_status": "program_output_parsed",
+   "interpretation_limits": [
+    "EPI Suite 예측값이며 실험 측정값이 아니다.",
+    "중성 분자 기준이며 특정 pH 의 log D 가 아니다."
+   ]
+  },
+  {
+   "evidence_id": "P8-E011",
+   "evidence_type": "estimated_physicochemical_property",
+   "value": 101200.0,
+   "unit": "mg/L",
+   "molecule_id": "M02",
+   "reaction_id": null,
+   "actual_tool": "EPI Suite Wskowwin v1.43",
+   "method": null,
+   "source_file": "property_registry.csv",
+   "source_locator": "molecule_id=M02, 열 water_solubility_wskow_mg_l",
+   "validation_status": "program_output_parsed",
+   "interpretation_limits": [
+    "EPI Suite 예측값이며 실험 측정값이 아니다."
+   ]
+  },
+  {
+   "evidence_id": "P8-E012",
+   "evidence_type": "literature_or_database_experimental_property",
+   "value": {
+    "boiling_point_c": 284.0,
+    "melting_point_c": 187.5,
+    "log_kow": 0.04,
+    "water_solubility_mg_l": 16000.0
+   },
+   "unit": "항목별 상이",
+   "molecule_id": "M02",
+   "reaction_id": null,
+   "actual_tool": "EPI Suite 내장 실험값 데이터베이스",
+   "method": "구조 일치 조회",
+   "source_file": "parsed/phase8_properties.json",
+   "source_locator": "molecules.M02.modules.*.experimental_database",
+   "validation_status": "program_internal_experimental_database",
+   "interpretation_limits": [
+    "예측값이 아니라 데이터베이스에 저장된 실험값이다.",
+    "CAS 번호는 프로그램의 구조 일치 결과다."
+   ]
+  },
+  {
+   "evidence_id": "P8-E013",
+   "evidence_type": "estimated_physicochemical_property",
+   "value": 340.65,
+   "unit": "deg C",
+   "molecule_id": "M03",
+   "reaction_id": null,
+   "actual_tool": "EPI Suite Mpbpwin v1.44",
+   "method": "Adapted Stein and Brown Method",
+   "source_file": "property_registry.csv",
+   "source_locator": "molecule_id=M03, 열 bp_estimated_c",
+   "validation_status": "program_output_parsed",
+   "interpretation_limits": [
+    "EPI Suite 예측값이며 실험 측정값이 아니다.",
+    "정상 끓는점(1 atm)이며 실제 증류 가능 온도가 아니다."
+   ]
+  },
+  {
+   "evidence_id": "P8-E014",
+   "evidence_type": "estimated_physicochemical_property",
+   "value": 119.92,
+   "unit": "deg C",
+   "molecule_id": "M03",
+   "reaction_id": null,
+   "actual_tool": "EPI Suite Mpbpwin v1.44",
+   "method": "Weighted Value",
+   "source_file": "property_registry.csv",
+   "source_locator": "molecule_id=M03, 열 mp_estimated_c",
+   "validation_status": "program_output_parsed",
+   "interpretation_limits": [
+    "EPI Suite 예측값이며 실험 측정값이 아니다.",
+    "내부 두 방법의 차이가 173.4 °C 로 커서 신뢰도가 낮다."
+   ]
+  },
+  {
+   "evidence_id": "P8-E015",
+   "evidence_type": "estimated_physicochemical_property",
+   "value": 1.94e-06,
+   "unit": "mm Hg",
+   "molecule_id": "M03",
+   "reaction_id": null,
+   "actual_tool": "EPI Suite Mpbpwin v1.44",
+   "method": "Modified Grain Method",
+   "source_file": "property_registry.csv",
+   "source_locator": "molecule_id=M03, 열 vp_estimated_mmhg",
+   "validation_status": "program_output_parsed",
+   "interpretation_limits": [
+    "EPI Suite 예측값이며 실험 측정값이 아니다.",
+    "예측 끓는점을 입력으로 썼으므로 오차가 전파된다."
+   ]
+  },
+  {
+   "evidence_id": "P8-E016",
+   "evidence_type": "estimated_physicochemical_property",
+   "value": 0.2685,
+   "unit": "무차원",
+   "molecule_id": "M03",
+   "reaction_id": null,
+   "actual_tool": "EPI Suite KOWWIN v1.69",
+   "method": null,
+   "source_file": "property_registry.csv",
+   "source_locator": "molecule_id=M03, 열 log_kow_estimated",
+   "validation_status": "program_output_parsed",
+   "interpretation_limits": [
+    "EPI Suite 예측값이며 실험 측정값이 아니다.",
+    "중성 분자 기준이며 특정 pH 의 log D 가 아니다."
+   ]
+  },
+  {
+   "evidence_id": "P8-E017",
+   "evidence_type": "estimated_physicochemical_property",
+   "value": 30350.0,
+   "unit": "mg/L",
+   "molecule_id": "M03",
+   "reaction_id": null,
+   "actual_tool": "EPI Suite Wskowwin v1.43",
+   "method": null,
+   "source_file": "property_registry.csv",
+   "source_locator": "molecule_id=M03, 열 water_solubility_wskow_mg_l",
+   "validation_status": "program_output_parsed",
+   "interpretation_limits": [
+    "EPI Suite 예측값이며 실험 측정값이 아니다."
+   ]
+  },
+  {
+   "evidence_id": "P8-E018",
+   "evidence_type": "literature_or_database_experimental_property",
+   "value": {
+    "boiling_point_c": null,
+    "melting_point_c": 170.0,
+    "log_kow": 0.46,
+    "water_solubility_mg_l": 14000.0
+   },
+   "unit": "항목별 상이",
+   "molecule_id": "M03",
+   "reaction_id": null,
+   "actual_tool": "EPI Suite 내장 실험값 데이터베이스",
+   "method": "구조 일치 조회",
+   "source_file": "parsed/phase8_properties.json",
+   "source_locator": "molecules.M03.modules.*.experimental_database",
+   "validation_status": "program_internal_experimental_database",
+   "interpretation_limits": [
+    "예측값이 아니라 데이터베이스에 저장된 실험값이다.",
+    "CAS 번호는 프로그램의 구조 일치 결과다."
+   ]
+  },
+  {
+   "evidence_id": "P8-E019",
+   "evidence_type": "estimated_physicochemical_property",
+   "value": 328.74,
+   "unit": "deg C",
+   "molecule_id": "M04",
+   "reaction_id": null,
+   "actual_tool": "EPI Suite Mpbpwin v1.44",
+   "method": "Adapted Stein and Brown Method",
+   "source_file": "property_registry.csv",
+   "source_locator": "molecule_id=M04, 열 bp_estimated_c",
+   "validation_status": "program_output_parsed",
+   "interpretation_limits": [
+    "EPI Suite 예측값이며 실험 측정값이 아니다.",
+    "정상 끓는점(1 atm)이며 실제 증류 가능 온도가 아니다."
+   ]
+  },
+  {
+   "evidence_id": "P8-E020",
+   "evidence_type": "estimated_physicochemical_property",
+   "value": 106.95,
+   "unit": "deg C",
+   "molecule_id": "M04",
+   "reaction_id": null,
+   "actual_tool": "EPI Suite Mpbpwin v1.44",
+   "method": "Weighted Value",
+   "source_file": "property_registry.csv",
+   "source_locator": "molecule_id=M04, 열 mp_estimated_c",
+   "validation_status": "program_output_parsed",
+   "interpretation_limits": [
+    "EPI Suite 예측값이며 실험 측정값이 아니다.",
+    "내부 두 방법의 차이가 114.6 °C 로 커서 신뢰도가 낮다."
+   ]
+  },
+  {
+   "evidence_id": "P8-E021",
+   "evidence_type": "estimated_physicochemical_property",
+   "value": 2.59e-05,
+   "unit": "mm Hg",
+   "molecule_id": "M04",
+   "reaction_id": null,
+   "actual_tool": "EPI Suite Mpbpwin v1.44",
+   "method": "Modified Grain Method",
+   "source_file": "property_registry.csv",
+   "source_locator": "molecule_id=M04, 열 vp_estimated_mmhg",
+   "validation_status": "program_output_parsed",
+   "interpretation_limits": [
+    "EPI Suite 예측값이며 실험 측정값이 아니다."
+   ]
+  },
+  {
+   "evidence_id": "P8-E022",
+   "evidence_type": "estimated_physicochemical_property",
+   "value": 1.1806,
+   "unit": "무차원",
+   "molecule_id": "M04",
+   "reaction_id": null,
+   "actual_tool": "EPI Suite KOWWIN v1.69",
+   "method": null,
+   "source_file": "property_registry.csv",
+   "source_locator": "molecule_id=M04, 열 log_kow_estimated",
+   "validation_status": "program_output_parsed",
+   "interpretation_limits": [
+    "EPI Suite 예측값이며 실험 측정값이 아니다.",
+    "중성 분자 기준이며 특정 pH 의 log D 가 아니다."
+   ]
+  },
+  {
+   "evidence_id": "P8-E023",
+   "evidence_type": "estimated_physicochemical_property",
+   "value": 8546.0,
+   "unit": "mg/L",
+   "molecule_id": "M04",
+   "reaction_id": null,
+   "actual_tool": "EPI Suite Wskowwin v1.43",
+   "method": null,
+   "source_file": "property_registry.csv",
+   "source_locator": "molecule_id=M04, 열 water_solubility_wskow_mg_l",
+   "validation_status": "program_output_parsed",
+   "interpretation_limits": [
+    "EPI Suite 예측값이며 실험 측정값이 아니다."
+   ]
+  },
+  {
+   "evidence_id": "P8-E024",
+   "evidence_type": "literature_or_database_experimental_property",
+   "value": {
+    "boiling_point_c": 335.0,
+    "melting_point_c": 131.0,
+    "log_kow": 1.03,
+    "water_solubility_mg_l": 15100.0
+   },
+   "unit": "항목별 상이",
+   "molecule_id": "M04",
+   "reaction_id": null,
+   "actual_tool": "EPI Suite 내장 실험값 데이터베이스",
+   "method": "구조 일치 조회",
+   "source_file": "parsed/phase8_properties.json",
+   "source_locator": "molecules.M04.modules.*.experimental_database",
+   "validation_status": "program_internal_experimental_database",
+   "interpretation_limits": [
+    "예측값이 아니라 데이터베이스에 저장된 실험값이다.",
+    "CAS 번호는 프로그램의 구조 일치 결과다."
+   ]
+  },
+  {
+   "evidence_id": "P8-E025",
+   "evidence_type": "estimated_physicochemical_property",
+   "value": 52.62,
+   "unit": "deg C",
+   "molecule_id": "M05",
+   "reaction_id": null,
+   "actual_tool": "EPI Suite Mpbpwin v1.44",
+   "method": "Adapted Stein and Brown Method",
+   "source_file": "property_registry.csv",
+   "source_locator": "molecule_id=M05, 열 bp_estimated_c",
+   "validation_status": "program_output_parsed",
+   "interpretation_limits": [
+    "EPI Suite 예측값이며 실험 측정값이 아니다.",
+    "정상 끓는점(1 atm)이며 실제 증류 가능 온도가 아니다."
+   ]
+  },
+  {
+   "evidence_id": "P8-E026",
+   "evidence_type": "estimated_physicochemical_property",
+   "value": -95.1,
+   "unit": "deg C",
+   "molecule_id": "M05",
+   "reaction_id": null,
+   "actual_tool": "EPI Suite Mpbpwin v1.44",
+   "method": "Mean Value",
+   "source_file": "property_registry.csv",
+   "source_locator": "molecule_id=M05, 열 mp_estimated_c",
+   "validation_status": "program_output_parsed",
+   "interpretation_limits": [
+    "EPI Suite 예측값이며 실험 측정값이 아니다."
+   ]
+  },
+  {
+   "evidence_id": "P8-E027",
+   "evidence_type": "estimated_physicochemical_property",
+   "value": 6.5,
+   "unit": "mm Hg",
+   "molecule_id": "M05",
+   "reaction_id": null,
+   "actual_tool": "EPI Suite Mpbpwin v1.44",
+   "method": "Mean of Antoine & Grain methods",
+   "source_file": "property_registry.csv",
+   "source_locator": "molecule_id=M05, 열 vp_estimated_mmhg",
+   "validation_status": "program_output_parsed",
+   "interpretation_limits": [
+    "EPI Suite 예측값이며 실험 측정값이 아니다."
+   ]
+  },
+  {
+   "evidence_id": "P8-E028",
+   "evidence_type": "estimated_physicochemical_property",
+   "value": -0.5774,
+   "unit": "무차원",
+   "molecule_id": "M05",
+   "reaction_id": null,
+   "actual_tool": "EPI Suite KOWWIN v1.69",
+   "method": null,
+   "source_file": "property_registry.csv",
+   "source_locator": "molecule_id=M05, 열 log_kow_estimated",
+   "validation_status": "program_output_parsed",
+   "interpretation_limits": [
+    "EPI Suite 예측값이며 실험 측정값이 아니다.",
+    "중성 분자 기준이며 특정 pH 의 log D 가 아니다."
+   ]
+  },
+  {
+   "evidence_id": "P8-E029",
+   "evidence_type": "estimated_physicochemical_property",
+   "value": 358800.0,
+   "unit": "mg/L",
+   "molecule_id": "M05",
+   "reaction_id": null,
+   "actual_tool": "EPI Suite Wskowwin v1.43",
+   "method": null,
+   "source_file": "property_registry.csv",
+   "source_locator": "molecule_id=M05, 열 water_solubility_wskow_mg_l",
+   "validation_status": "program_output_parsed",
+   "interpretation_limits": [
+    "EPI Suite 예측값이며 실험 측정값이 아니다."
+   ]
+  },
+  {
+   "evidence_id": "P8-E030",
+   "evidence_type": "literature_or_database_experimental_property",
+   "value": {
+    "boiling_point_c": 139.5,
+    "melting_point_c": -73.0,
+    "log_kow": null,
+    "water_solubility_mg_l": 120000.0
+   },
+   "unit": "항목별 상이",
+   "molecule_id": "M05",
+   "reaction_id": null,
+   "actual_tool": "EPI Suite 내장 실험값 데이터베이스",
+   "method": "구조 일치 조회",
+   "source_file": "parsed/phase8_properties.json",
+   "source_locator": "molecules.M05.modules.*.experimental_database",
+   "validation_status": "program_internal_experimental_database",
+   "interpretation_limits": [
+    "예측값이 아니라 데이터베이스에 저장된 실험값이다.",
+    "CAS 번호는 프로그램의 구조 일치 결과다."
+   ]
+  },
+  {
+   "evidence_id": "P8-E031",
+   "evidence_type": "estimated_physicochemical_property",
+   "value": 286.06,
+   "unit": "deg C",
+   "molecule_id": "M06",
+   "reaction_id": null,
+   "actual_tool": "EPI Suite Mpbpwin v1.44",
+   "method": "Adapted Stein and Brown Method",
+   "source_file": "property_registry.csv",
+   "source_locator": "molecule_id=M06, 열 bp_estimated_c",
+   "validation_status": "program_output_parsed",
+   "interpretation_limits": [
+    "EPI Suite 예측값이며 실험 측정값이 아니다.",
+    "정상 끓는점(1 atm)이며 실제 증류 가능 온도가 아니다."
+   ]
+  },
+  {
+   "evidence_id": "P8-E032",
+   "evidence_type": "estimated_physicochemical_property",
+   "value": 84.51,
+   "unit": "deg C",
+   "molecule_id": "M06",
+   "reaction_id": null,
+   "actual_tool": "EPI Suite Mpbpwin v1.44",
+   "method": "Weighted Value",
+   "source_file": "property_registry.csv",
+   "source_locator": "molecule_id=M06, 열 mp_estimated_c",
+   "validation_status": "program_output_parsed",
+   "interpretation_limits": [
+    "EPI Suite 예측값이며 실험 측정값이 아니다.",
+    "내부 두 방법의 차이가 124.6 °C 로 커서 신뢰도가 낮다."
+   ]
+  },
+  {
+   "evidence_id": "P8-E033",
+   "evidence_type": "estimated_physicochemical_property",
+   "value": 0.000392,
+   "unit": "mm Hg",
+   "molecule_id": "M06",
+   "reaction_id": null,
+   "actual_tool": "EPI Suite Mpbpwin v1.44",
+   "method": "Modified Grain Method",
+   "source_file": "property_registry.csv",
+   "source_locator": "molecule_id=M06, 열 vp_estimated_mmhg",
+   "validation_status": "program_output_parsed",
+   "interpretation_limits": [
+    "EPI Suite 예측값이며 실험 측정값이 아니다.",
+    "예측 끓는점을 입력으로 썼으므로 오차가 전파된다."
+   ]
+  },
+  {
+   "evidence_id": "P8-E034",
+   "evidence_type": "estimated_physicochemical_property",
+   "value": 1.1348,
+   "unit": "무차원",
+   "molecule_id": "M06",
+   "reaction_id": null,
+   "actual_tool": "EPI Suite KOWWIN v1.69",
+   "method": null,
+   "source_file": "property_registry.csv",
+   "source_locator": "molecule_id=M06, 열 log_kow_estimated",
+   "validation_status": "program_output_parsed",
+   "interpretation_limits": [
+    "EPI Suite 예측값이며 실험 측정값이 아니다.",
+    "중성 분자 기준이며 특정 pH 의 log D 가 아니다."
+   ]
+  },
+  {
+   "evidence_id": "P8-E035",
+   "evidence_type": "estimated_physicochemical_property",
+   "value": 5399.0,
+   "unit": "mg/L",
+   "molecule_id": "M06",
+   "reaction_id": null,
+   "actual_tool": "EPI Suite Wskowwin v1.43",
+   "method": null,
+   "source_file": "property_registry.csv",
+   "source_locator": "molecule_id=M06, 열 water_solubility_wskow_mg_l",
+   "validation_status": "program_output_parsed",
+   "interpretation_limits": [
+    "EPI Suite 예측값이며 실험 측정값이 아니다."
+   ]
+  },
+  {
+   "evidence_id": "P8-E036",
+   "evidence_type": "estimated_physicochemical_property",
+   "value": 371.48,
+   "unit": "deg C",
+   "molecule_id": "M07",
+   "reaction_id": null,
+   "actual_tool": "EPI Suite Mpbpwin v1.44",
+   "method": "Adapted Stein and Brown Method",
+   "source_file": "property_registry.csv",
+   "source_locator": "molecule_id=M07, 열 bp_estimated_c",
+   "validation_status": "program_output_parsed",
+   "interpretation_limits": [
+    "EPI Suite 예측값이며 실험 측정값이 아니다.",
+    "정상 끓는점(1 atm)이며 실제 증류 가능 온도가 아니다."
+   ]
+  },
+  {
+   "evidence_id": "P8-E037",
+   "evidence_type": "estimated_physicochemical_property",
+   "value": 148.78,
+   "unit": "deg C",
+   "molecule_id": "M07",
+   "reaction_id": null,
+   "actual_tool": "EPI Suite Mpbpwin v1.44",
+   "method": "Weighted Value",
+   "source_file": "property_registry.csv",
+   "source_locator": "molecule_id=M07, 열 mp_estimated_c",
+   "validation_status": "program_output_parsed",
+   "interpretation_limits": [
+    "EPI Suite 예측값이며 실험 측정값이 아니다.",
+    "내부 두 방법의 차이가 227.7 °C 로 커서 신뢰도가 낮다."
+   ]
+  },
+  {
+   "evidence_id": "P8-E038",
+   "evidence_type": "estimated_physicochemical_property",
+   "value": 5.4e-07,
+   "unit": "mm Hg",
+   "molecule_id": "M07",
+   "reaction_id": null,
+   "actual_tool": "EPI Suite Mpbpwin v1.44",
+   "method": "Modified Grain Method",
+   "source_file": "property_registry.csv",
+   "source_locator": "molecule_id=M07, 열 vp_estimated_mmhg",
+   "validation_status": "program_output_parsed",
+   "interpretation_limits": [
+    "EPI Suite 예측값이며 실험 측정값이 아니다.",
+    "예측 끓는점을 입력으로 썼으므로 오차가 전파된다."
+   ]
+  },
+  {
+   "evidence_id": "P8-E039",
+   "evidence_type": "estimated_physicochemical_property",
+   "value": 0.5951,
+   "unit": "무차원",
+   "molecule_id": "M07",
+   "reaction_id": null,
+   "actual_tool": "EPI Suite KOWWIN v1.69",
+   "method": null,
+   "source_file": "property_registry.csv",
+   "source_locator": "molecule_id=M07, 열 log_kow_estimated",
+   "validation_status": "program_output_parsed",
+   "interpretation_limits": [
+    "EPI Suite 예측값이며 실험 측정값이 아니다.",
+    "중성 분자 기준이며 특정 pH 의 log D 가 아니다."
+   ]
+  },
+  {
+   "evidence_id": "P8-E040",
+   "evidence_type": "estimated_physicochemical_property",
+   "value": 9436.0,
+   "unit": "mg/L",
+   "molecule_id": "M07",
+   "reaction_id": null,
+   "actual_tool": "EPI Suite Wskowwin v1.43",
+   "method": null,
+   "source_file": "property_registry.csv",
+   "source_locator": "molecule_id=M07, 열 water_solubility_wskow_mg_l",
+   "validation_status": "program_output_parsed",
+   "interpretation_limits": [
+    "EPI Suite 예측값이며 실험 측정값이 아니다."
+   ]
+  }
+ ]
+}

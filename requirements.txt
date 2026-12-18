@@ -1,0 +1,13 @@
+# 이 파일은 core 환경(검증·정리·그림)만을 위한 것이다.
+# 모델 환경은 서로 판이 충돌해 한곳에 모을 수 없다. environments/ 를 본다.
+#
+#   micromamba create -n core python=3.11
+#   micromamba run -n core pip install -r requirements.txt
+#
+# numpy 2.4 는 matplotlib 이 막대그래프를 그릴 때 C 수준에서 죽는다. 2.2 로 고정한다.
+numpy==2.2.6
+matplotlib==3.9.4
+rdkit==2024.9.6
+Pillow>=10,<14
+python-docx>=1.1
+PyYAML>=6

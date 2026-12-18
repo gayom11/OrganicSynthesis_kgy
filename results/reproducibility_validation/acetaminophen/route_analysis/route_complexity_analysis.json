@@ -1,0 +1,1578 @@
+{
+  "generated_at": "2026-12-17T10:52:33Z",
+  "route_count": 50,
+  "environment": {
+    "python": "3.11.18",
+    "platform": "Windows",
+    "rdkit": "2024.09.6",
+    "numpy": "2.2.6",
+    "scipy": "1.14.1",
+    "networkx": "3.4.2",
+    "matplotlib": "3.9.4",
+    "pandas": "3.1.2"
+  },
+  "metric_scope": {
+    "molecule_level": [
+      "molecular_weight",
+      "heavy_atom_count",
+      "ring_count",
+      "rotatable_bond_count",
+      "fraction_csp3",
+      "tpsa",
+      "clogp",
+      "bertz_complexity",
+      "sa_score"
+    ],
+    "route_level": [
+      "total_reaction_count",
+      "longest_linear_sequence",
+      "branching_count",
+      "maximum_depth",
+      "intermediate_count",
+      "unique_starting_material_count",
+      "core_bond_forming_step_count",
+      "non_core_step_count",
+      "data_completeness_fraction"
+    ]
+  },
+  "degenerate_metrics": [
+    {
+      "metric": "branching_count",
+      "distinct_value_count": 1,
+      "values": [
+        0
+      ],
+      "note": "모든 경로에서 값이 같아 경로를 구분하지 못한다"
+    }
+  ],
+  "notices": [
+    "전체 반응 단계 수와 LLS 는 다른 지표다. 분기 합성에서는 전체 반응 수가 많아도 LLS 가 더 짧을 수 있다.",
+    "Synthetic Accessibility Score 는 경험적 구조 복잡성 지표이며 실제 합성 성공률이나 수율이 아니다.",
+    "ZINC 재고 등재는 실제 구매 가능 여부, 실시간 재고, 가격을 뜻하지 않는다. 확인하지 않았으므로 purchasability_status 와 price_status 는 unknown 이다.",
+    "보호기 집계는 구조 motif 의 등장·소멸로 추정한 값이며 확실하지 않은 변환을 보호기 단계로 단정하지 않았다."
+  ],
+  "routes": [
+    {
+      "route_id": "R001",
+      "reaction_classes": [
+        "C-N 결합 형성"
+      ],
+      "reaction_ids": [
+        "X001"
+      ],
+      "starting_materials": [
+        {
+          "canonical_smiles": "CC(=O)OC(C)=O",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "Nc1ccc(O)cc1",
+          "in_stock": true
+        }
+      ],
+      "intermediates": [],
+      "named_reactions": [
+        null
+      ]
+    },
+    {
+      "route_id": "R002",
+      "reaction_classes": [
+        "C-N 결합 형성"
+      ],
+      "reaction_ids": [
+        "X002"
+      ],
+      "starting_materials": [
+        {
+          "canonical_smiles": "CC(=O)OC(C)=O",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "O=[N+]([O-])c1ccc(O)cc1",
+          "in_stock": true
+        }
+      ],
+      "intermediates": [],
+      "named_reactions": [
+        null
+      ]
+    },
+    {
+      "route_id": "R003",
+      "reaction_classes": [
+        "작용기 변환"
+      ],
+      "reaction_ids": [
+        "X003"
+      ],
+      "starting_materials": [
+        {
+          "canonical_smiles": "COc1ccc(NC(C)=O)cc1",
+          "in_stock": true
+        }
+      ],
+      "intermediates": [],
+      "named_reactions": [
+        null
+      ]
+    },
+    {
+      "route_id": "R004",
+      "reaction_classes": [
+        "C-N 결합 형성"
+      ],
+      "reaction_ids": [
+        "X004"
+      ],
+      "starting_materials": [
+        {
+          "canonical_smiles": "CC(=O)Cl",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "Nc1ccc(O)cc1",
+          "in_stock": true
+        }
+      ],
+      "intermediates": [],
+      "named_reactions": [
+        null
+      ]
+    },
+    {
+      "route_id": "R005",
+      "reaction_classes": [
+        "작용기 변환"
+      ],
+      "reaction_ids": [
+        "X005"
+      ],
+      "starting_materials": [
+        {
+          "canonical_smiles": "CC(=O)Nc1ccc(OC(C)=O)cc1",
+          "in_stock": true
+        }
+      ],
+      "intermediates": [],
+      "named_reactions": [
+        null
+      ]
+    },
+    {
+      "route_id": "R006",
+      "reaction_classes": [
+        "작용기 변환"
+      ],
+      "reaction_ids": [
+        "X006"
+      ],
+      "starting_materials": [
+        {
+          "canonical_smiles": "CC(=O)Nc1ccc(OCc2ccccc2)cc1",
+          "in_stock": true
+        }
+      ],
+      "intermediates": [],
+      "named_reactions": [
+        null
+      ]
+    },
+    {
+      "route_id": "R007",
+      "reaction_classes": [
+        "작용기 변환"
+      ],
+      "reaction_ids": [
+        "X007"
+      ],
+      "starting_materials": [
+        {
+          "canonical_smiles": "COCOc1ccc(NC(C)=O)cc1",
+          "in_stock": true
+        }
+      ],
+      "intermediates": [],
+      "named_reactions": [
+        null
+      ]
+    },
+    {
+      "route_id": "R008",
+      "reaction_classes": [
+        "C-N 결합 형성"
+      ],
+      "reaction_ids": [
+        "X008"
+      ],
+      "starting_materials": [
+        {
+          "canonical_smiles": "CC(=O)O",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "O=[N+]([O-])c1ccc(O)cc1",
+          "in_stock": true
+        }
+      ],
+      "intermediates": [],
+      "named_reactions": [
+        null
+      ]
+    },
+    {
+      "route_id": "R009",
+      "reaction_classes": [
+        "C-N 결합 형성"
+      ],
+      "reaction_ids": [
+        "X009"
+      ],
+      "starting_materials": [
+        {
+          "canonical_smiles": "CC(=O)O",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "Nc1ccc(O)cc1",
+          "in_stock": true
+        }
+      ],
+      "intermediates": [],
+      "named_reactions": [
+        null
+      ]
+    },
+    {
+      "route_id": "R010",
+      "reaction_classes": [
+        "작용기 변환"
+      ],
+      "reaction_ids": [
+        "X010"
+      ],
+      "starting_materials": [
+        {
+          "canonical_smiles": "CC(=O)Nc1ccc(OC(C)(C)C)cc1",
+          "in_stock": true
+        }
+      ],
+      "intermediates": [],
+      "named_reactions": [
+        null
+      ]
+    },
+    {
+      "route_id": "R011",
+      "reaction_classes": [
+        "C-N 결합 형성"
+      ],
+      "reaction_ids": [
+        "X011"
+      ],
+      "starting_materials": [
+        {
+          "canonical_smiles": "CC(N)=O",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "Oc1ccc(Br)cc1",
+          "in_stock": true
+        }
+      ],
+      "intermediates": [],
+      "named_reactions": [
+        "Buchwald-Hartwig amination (Pd 촉매 C-N 교차결합)"
+      ]
+    },
+    {
+      "route_id": "R012",
+      "reaction_classes": [
+        "C-N 결합 형성"
+      ],
+      "reaction_ids": [
+        "X012"
+      ],
+      "starting_materials": [
+        {
+          "canonical_smiles": "CC(=O)Cl",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "O=[N+]([O-])c1ccc(O)cc1",
+          "in_stock": true
+        }
+      ],
+      "intermediates": [],
+      "named_reactions": [
+        null
+      ]
+    },
+    {
+      "route_id": "R013",
+      "reaction_classes": [
+        "작용기 변환"
+      ],
+      "reaction_ids": [
+        "X013"
+      ],
+      "starting_materials": [
+        {
+          "canonical_smiles": "C=CCOc1ccc(NC(C)=O)cc1",
+          "in_stock": true
+        }
+      ],
+      "intermediates": [],
+      "named_reactions": [
+        null
+      ]
+    },
+    {
+      "route_id": "R014",
+      "reaction_classes": [
+        "C-O 결합 형성"
+      ],
+      "reaction_ids": [
+        "X014"
+      ],
+      "starting_materials": [
+        {
+          "canonical_smiles": "NC(N)=O",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "CC(=O)Nc1ccc(N)cc1",
+          "in_stock": true
+        }
+      ],
+      "intermediates": [],
+      "named_reactions": [
+        null
+      ]
+    },
+    {
+      "route_id": "R015",
+      "reaction_classes": [
+        "C-O 결합 형성"
+      ],
+      "reaction_ids": [
+        "X015"
+      ],
+      "starting_materials": [
+        {
+          "canonical_smiles": "CC(=O)Nc1ccc(C=O)cc1",
+          "in_stock": true
+        }
+      ],
+      "intermediates": [],
+      "named_reactions": [
+        null
+      ]
+    },
+    {
+      "route_id": "R016",
+      "reaction_classes": [
+        "C-N 결합 형성"
+      ],
+      "reaction_ids": [
+        "X016"
+      ],
+      "starting_materials": [
+        {
+          "canonical_smiles": "Nc1ccc(O)cc1",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "CC(=O)n1ccnc1",
+          "in_stock": true
+        }
+      ],
+      "intermediates": [],
+      "named_reactions": [
+        null
+      ]
+    },
+    {
+      "route_id": "R017",
+      "reaction_classes": [
+        "작용기 변환"
+      ],
+      "reaction_ids": [
+        "X017"
+      ],
+      "starting_materials": [
+        {
+          "canonical_smiles": "COC(=O)Oc1ccc(NC(C)=O)cc1",
+          "in_stock": true
+        }
+      ],
+      "intermediates": [],
+      "named_reactions": [
+        null
+      ]
+    },
+    {
+      "route_id": "R018",
+      "reaction_classes": [
+        "작용기 변환"
+      ],
+      "reaction_ids": [
+        "X018"
+      ],
+      "starting_materials": [
+        {
+          "canonical_smiles": "CC(=O)Nc1ccc(O)c(Br)c1",
+          "in_stock": true
+        }
+      ],
+      "intermediates": [],
+      "named_reactions": [
+        null
+      ]
+    },
+    {
+      "route_id": "R019",
+      "reaction_classes": [
+        "작용기 변환",
+        "C-N 결합 형성"
+      ],
+      "reaction_ids": [
+        "X019",
+        "X020"
+      ],
+      "starting_materials": [
+        {
+          "canonical_smiles": "CC(=O)OC(C)=O",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "Nc1ccc(O)cc1Br",
+          "in_stock": true
+        }
+      ],
+      "intermediates": [
+        "CC(=O)Nc1ccc(O)cc1Br"
+      ],
+      "named_reactions": [
+        null,
+        null
+      ]
+    },
+    {
+      "route_id": "R020",
+      "reaction_classes": [
+        "작용기 변환",
+        "C-N 결합 형성"
+      ],
+      "reaction_ids": [
+        "X019",
+        "X021"
+      ],
+      "starting_materials": [
+        {
+          "canonical_smiles": "CC(=O)Cl",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "Nc1ccc(O)cc1Br",
+          "in_stock": true
+        }
+      ],
+      "intermediates": [
+        "CC(=O)Nc1ccc(O)cc1Br"
+      ],
+      "named_reactions": [
+        null,
+        null
+      ]
+    },
+    {
+      "route_id": "R021",
+      "reaction_classes": [
+        "작용기 변환",
+        "C-N 결합 형성"
+      ],
+      "reaction_ids": [
+        "X019",
+        "X022"
+      ],
+      "starting_materials": [
+        {
+          "canonical_smiles": "CC(=O)OC(C)=O",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "O=[N+]([O-])c1ccc(O)cc1Br",
+          "in_stock": true
+        }
+      ],
+      "intermediates": [
+        "CC(=O)Nc1ccc(O)cc1Br"
+      ],
+      "named_reactions": [
+        null,
+        null
+      ]
+    },
+    {
+      "route_id": "R022",
+      "reaction_classes": [
+        "작용기 변환",
+        "작용기 변환"
+      ],
+      "reaction_ids": [
+        "X019",
+        "X023"
+      ],
+      "starting_materials": [
+        {
+          "canonical_smiles": "COc1ccc(NC(C)=O)c(Br)c1",
+          "in_stock": true
+        }
+      ],
+      "intermediates": [
+        "CC(=O)Nc1ccc(O)cc1Br"
+      ],
+      "named_reactions": [
+        null,
+        null
+      ]
+    },
+    {
+      "route_id": "R023",
+      "reaction_classes": [
+        "C-O 결합 형성",
+        "작용기 변환"
+      ],
+      "reaction_ids": [
+        "X024",
+        "X025"
+      ],
+      "starting_materials": [
+        {
+          "canonical_smiles": "O=NOCc1ccccc1",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "CC(=O)Nc1ccc(N)cc1",
+          "in_stock": true
+        }
+      ],
+      "intermediates": [
+        "O=NO"
+      ],
+      "named_reactions": [
+        null,
+        null
+      ]
+    },
+    {
+      "route_id": "R024",
+      "reaction_classes": [
+        "작용기 변환",
+        "C-N 결합 형성"
+      ],
+      "reaction_ids": [
+        "X026",
+        "X027"
+      ],
+      "starting_materials": [
+        {
+          "canonical_smiles": "CC(=O)OC(C)=O",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "Nc1ccc(OC(=O)c2ccccc2)cc1",
+          "in_stock": true
+        }
+      ],
+      "intermediates": [
+        "CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1"
+      ],
+      "named_reactions": [
+        null,
+        null
+      ]
+    },
+    {
+      "route_id": "R025",
+      "reaction_classes": [
+        "작용기 변환",
+        "C-N 결합 형성"
+      ],
+      "reaction_ids": [
+        "X026",
+        "X028"
+      ],
+      "starting_materials": [
+        {
+          "canonical_smiles": "CC(=O)Cl",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "Nc1ccc(OC(=O)c2ccccc2)cc1",
+          "in_stock": true
+        }
+      ],
+      "intermediates": [
+        "CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1"
+      ],
+      "named_reactions": [
+        null,
+        null
+      ]
+    },
+    {
+      "route_id": "R026",
+      "reaction_classes": [
+        "작용기 변환",
+        "C-N 결합 형성"
+      ],
+      "reaction_ids": [
+        "X026",
+        "X029"
+      ],
+      "starting_materials": [
+        {
+          "canonical_smiles": "CC(=O)OC(C)=O",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "O=C(Oc1ccc([N+](=O)[O-])cc1)c1ccccc1",
+          "in_stock": true
+        }
+      ],
+      "intermediates": [
+        "CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1"
+      ],
+      "named_reactions": [
+        null,
+        null
+      ]
+    },
+    {
+      "route_id": "R027",
+      "reaction_classes": [
+        "작용기 변환",
+        "C-N 결합 형성",
+        "C-O 결합 형성"
+      ],
+      "reaction_ids": [
+        "X030",
+        "X031",
+        "X032"
+      ],
+      "starting_materials": [
+        {
+          "canonical_smiles": "CC(=O)OC(C)=O",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "C1=COCCC1",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "O=[N+]([O-])c1ccc(O)cc1",
+          "in_stock": true
+        }
+      ],
+      "intermediates": [
+        "CC(=O)Nc1ccc(OC2CCCCO2)cc1",
+        "O=[N+]([O-])c1ccc(OC2CCCCO2)cc1"
+      ],
+      "named_reactions": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "route_id": "R028",
+      "reaction_classes": [
+        "작용기 변환",
+        "C-N 결합 형성",
+        "C-O 결합 형성"
+      ],
+      "reaction_ids": [
+        "X030",
+        "X033",
+        "X032"
+      ],
+      "starting_materials": [
+        {
+          "canonical_smiles": "CC(=O)O",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "C1=COCCC1",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "O=[N+]([O-])c1ccc(O)cc1",
+          "in_stock": true
+        }
+      ],
+      "intermediates": [
+        "CC(=O)Nc1ccc(OC2CCCCO2)cc1",
+        "O=[N+]([O-])c1ccc(OC2CCCCO2)cc1"
+      ],
+      "named_reactions": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "route_id": "R029",
+      "reaction_classes": [
+        "작용기 변환",
+        "C-N 결합 형성",
+        "C-O 결합 형성"
+      ],
+      "reaction_ids": [
+        "X030",
+        "X034",
+        "X032"
+      ],
+      "starting_materials": [
+        {
+          "canonical_smiles": "CC(=O)Cl",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "C1=COCCC1",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "O=[N+]([O-])c1ccc(O)cc1",
+          "in_stock": true
+        }
+      ],
+      "intermediates": [
+        "CC(=O)Nc1ccc(OC2CCCCO2)cc1",
+        "O=[N+]([O-])c1ccc(OC2CCCCO2)cc1"
+      ],
+      "named_reactions": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "route_id": "R030",
+      "reaction_classes": [
+        "작용기 변환",
+        "C-N 결합 형성",
+        "C-O 결합 형성"
+      ],
+      "reaction_ids": [
+        "X026",
+        "X035",
+        "X036"
+      ],
+      "starting_materials": [
+        {
+          "canonical_smiles": "CC(N)=O",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "O=C(Cl)c1ccccc1",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "Oc1ccc(Br)cc1",
+          "in_stock": true
+        }
+      ],
+      "intermediates": [
+        "CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1",
+        "O=C(Oc1ccc(Br)cc1)c1ccccc1"
+      ],
+      "named_reactions": [
+        null,
+        "Buchwald-Hartwig amination (Pd 촉매 C-N 교차결합)",
+        null
+      ]
+    },
+    {
+      "route_id": "R031",
+      "reaction_classes": [
+        "작용기 변환",
+        "C-N 결합 형성",
+        "작용기 변환",
+        "C-O 결합 형성"
+      ],
+      "reaction_ids": [
+        "X030",
+        "X037",
+        "X038",
+        "X032"
+      ],
+      "starting_materials": [
+        {
+          "canonical_smiles": "CC(=O)OC(C)=O",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "C1=COCCC1",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "O=[N+]([O-])c1ccc(O)cc1",
+          "in_stock": true
+        }
+      ],
+      "intermediates": [
+        "CC(=O)Nc1ccc(OC2CCCCO2)cc1",
+        "Nc1ccc(OC2CCCCO2)cc1",
+        "O=[N+]([O-])c1ccc(OC2CCCCO2)cc1"
+      ],
+      "named_reactions": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "route_id": "R032",
+      "reaction_classes": [
+        "작용기 변환",
+        "C-N 결합 형성",
+        "작용기 변환",
+        "C-O 결합 형성"
+      ],
+      "reaction_ids": [
+        "X030",
+        "X039",
+        "X038",
+        "X032"
+      ],
+      "starting_materials": [
+        {
+          "canonical_smiles": "CC(=O)Cl",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "C1=COCCC1",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "O=[N+]([O-])c1ccc(O)cc1",
+          "in_stock": true
+        }
+      ],
+      "intermediates": [
+        "CC(=O)Nc1ccc(OC2CCCCO2)cc1",
+        "Nc1ccc(OC2CCCCO2)cc1",
+        "O=[N+]([O-])c1ccc(OC2CCCCO2)cc1"
+      ],
+      "named_reactions": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "route_id": "R033",
+      "reaction_classes": [
+        "작용기 변환",
+        "C-N 결합 형성",
+        "작용기 변환",
+        "C-O 결합 형성"
+      ],
+      "reaction_ids": [
+        "X030",
+        "X040",
+        "X038",
+        "X032"
+      ],
+      "starting_materials": [
+        {
+          "canonical_smiles": "CC(=O)O",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "C1=COCCC1",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "O=[N+]([O-])c1ccc(O)cc1",
+          "in_stock": true
+        }
+      ],
+      "intermediates": [
+        "CC(=O)Nc1ccc(OC2CCCCO2)cc1",
+        "Nc1ccc(OC2CCCCO2)cc1",
+        "O=[N+]([O-])c1ccc(OC2CCCCO2)cc1"
+      ],
+      "named_reactions": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "route_id": "R034",
+      "reaction_classes": [
+        "작용기 변환",
+        "작용기 변환",
+        "작용기 변환",
+        "C-O 결합 형성"
+      ],
+      "reaction_ids": [
+        "X026",
+        "X041",
+        "X042",
+        "X043"
+      ],
+      "starting_materials": [
+        {
+          "canonical_smiles": "O=C(Cl)c1ccccc1",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "CC(=O)Nc1ccc(O)cc1[N+](=O)[O-]",
+          "in_stock": true
+        }
+      ],
+      "intermediates": [
+        "CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1",
+        "CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1N",
+        "CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1[N+](=O)[O-]"
+      ],
+      "named_reactions": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "route_id": "R035",
+      "reaction_classes": [
+        "작용기 변환",
+        "작용기 변환",
+        "작용기 변환",
+        "C-O 결합 형성"
+      ],
+      "reaction_ids": [
+        "X026",
+        "X044",
+        "X045",
+        "X046"
+      ],
+      "starting_materials": [
+        {
+          "canonical_smiles": "O=C(Cl)c1ccccc1",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "CC(=O)Nc1ccc(O)c([N+](=O)[O-])c1",
+          "in_stock": true
+        }
+      ],
+      "intermediates": [
+        "CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1",
+        "CC(=O)Nc1ccc(OC(=O)c2ccccc2)c(N)c1",
+        "CC(=O)Nc1ccc(OC(=O)c2ccccc2)c([N+](=O)[O-])c1"
+      ],
+      "named_reactions": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "route_id": "R036",
+      "reaction_classes": [
+        "작용기 변환",
+        "작용기 변환",
+        "C-N 결합 형성",
+        "작용기 변환",
+        "C-O 결합 형성"
+      ],
+      "reaction_ids": [
+        "X019",
+        "X047",
+        "X048",
+        "X049",
+        "X050"
+      ],
+      "starting_materials": [
+        {
+          "canonical_smiles": "CC(=O)Cl",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "OCc1ccccc1",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "O=[N+]([O-])c1ccc(F)cc1Br",
+          "in_stock": true
+        }
+      ],
+      "intermediates": [
+        "CC(=O)Nc1ccc(O)cc1Br",
+        "CC(=O)Nc1ccc(OCc2ccccc2)cc1Br",
+        "Nc1ccc(OCc2ccccc2)cc1Br",
+        "O=[N+]([O-])c1ccc(OCc2ccccc2)cc1Br"
+      ],
+      "named_reactions": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "route_id": "R037",
+      "reaction_classes": [
+        "작용기 변환",
+        "작용기 변환",
+        "작용기 변환",
+        "C-N 결합 형성",
+        "C-O 결합 형성"
+      ],
+      "reaction_ids": [
+        "X026",
+        "X051",
+        "X052",
+        "X053",
+        "X054"
+      ],
+      "starting_materials": [
+        {
+          "canonical_smiles": "CC(=O)OC(C)=O",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "Nc1ccc(O)cc1",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "O=C(O)c1ccc([N+](=O)[O-])cc1",
+          "in_stock": true
+        }
+      ],
+      "intermediates": [
+        "CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1",
+        "CC(=O)Nc1ccc(OC(=O)c2ccc(N)cc2)cc1",
+        "CC(=O)Nc1ccc(OC(=O)c2ccc([N+](=O)[O-])cc2)cc1",
+        "Nc1ccc(OC(=O)c2ccc([N+](=O)[O-])cc2)cc1"
+      ],
+      "named_reactions": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "route_id": "R038",
+      "reaction_classes": [
+        "작용기 변환",
+        "작용기 변환",
+        "작용기 변환",
+        "C-N 결합 형성",
+        "C-O 결합 형성"
+      ],
+      "reaction_ids": [
+        "X026",
+        "X055",
+        "X056",
+        "X057",
+        "X058"
+      ],
+      "starting_materials": [
+        {
+          "canonical_smiles": "CC(=O)Cl",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "Nc1ccc(O)cc1",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "O=C(O)c1ccccc1[N+](=O)[O-]",
+          "in_stock": true
+        }
+      ],
+      "intermediates": [
+        "CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1",
+        "CC(=O)Nc1ccc(OC(=O)c2ccccc2N)cc1",
+        "CC(=O)Nc1ccc(OC(=O)c2ccccc2[N+](=O)[O-])cc1",
+        "Nc1ccc(OC(=O)c2ccccc2[N+](=O)[O-])cc1"
+      ],
+      "named_reactions": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "route_id": "R039",
+      "reaction_classes": [
+        "작용기 변환",
+        "작용기 변환",
+        "작용기 변환",
+        "C-N 결합 형성",
+        "C-O 결합 형성"
+      ],
+      "reaction_ids": [
+        "X026",
+        "X059",
+        "X060",
+        "X061",
+        "X062"
+      ],
+      "starting_materials": [
+        {
+          "canonical_smiles": "CC(=O)OC(C)=O",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "Nc1ccc(O)cc1",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "O=C(O)c1cccc([N+](=O)[O-])c1",
+          "in_stock": true
+        }
+      ],
+      "intermediates": [
+        "CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1",
+        "CC(=O)Nc1ccc(OC(=O)c2cccc(N)c2)cc1",
+        "CC(=O)Nc1ccc(OC(=O)c2cccc([N+](=O)[O-])c2)cc1",
+        "Nc1ccc(OC(=O)c2cccc([N+](=O)[O-])c2)cc1"
+      ],
+      "named_reactions": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "route_id": "R040",
+      "reaction_classes": [
+        "C-N 결합 형성",
+        "C-O 결합 형성",
+        "C-O 결합 형성"
+      ],
+      "reaction_ids": [
+        "X063",
+        "X064",
+        "X065"
+      ],
+      "starting_materials": [
+        {
+          "canonical_smiles": "Nc1ccc(O)cc1",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "CC(=O)O",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "BrCc1c2ccccc2c(CBr)c2ccccc12",
+          "in_stock": false
+        }
+      ],
+      "intermediates": [
+        "CC(=O)OCc1c2ccccc2c(COC(C)=O)c2ccccc12",
+        "CC(=O)OCc1c2ccccc2c(CBr)c2ccccc12"
+      ],
+      "named_reactions": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "route_id": "R041",
+      "reaction_classes": [
+        "C-N 결합 형성",
+        "C-O 결합 형성",
+        "작용기 변환",
+        "C-O 결합 형성"
+      ],
+      "reaction_ids": [
+        "X063",
+        "X066",
+        "X067",
+        "X068"
+      ],
+      "starting_materials": [
+        {
+          "canonical_smiles": "Nc1ccc(O)cc1",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "CC(=O)OC(C)=O",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "O=Cc1c2ccccc2c(CO)c2ccccc12",
+          "in_stock": false
+        }
+      ],
+      "intermediates": [
+        "CC(=O)OCc1c2ccccc2c(COC(C)=O)c2ccccc12",
+        "CC(=O)OCc1c2ccccc2c(CO)c2ccccc12",
+        "CC(=O)OCc1c2ccccc2c(C=O)c2ccccc12"
+      ],
+      "named_reactions": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "route_id": "R042",
+      "reaction_classes": [
+        "C-N 결합 형성",
+        "C-O 결합 형성",
+        "작용기 변환",
+        "C-O 결합 형성"
+      ],
+      "reaction_ids": [
+        "X063",
+        "X069",
+        "X067",
+        "X068"
+      ],
+      "starting_materials": [
+        {
+          "canonical_smiles": "Nc1ccc(O)cc1",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "CCOC(C)=O",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "CC(=O)OC(C)=O",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "O=Cc1c2ccccc2c(CO)c2ccccc12",
+          "in_stock": false
+        }
+      ],
+      "intermediates": [
+        "CC(=O)OCc1c2ccccc2c(COC(C)=O)c2ccccc12",
+        "CC(=O)OCc1c2ccccc2c(CO)c2ccccc12",
+        "CC(=O)OCc1c2ccccc2c(C=O)c2ccccc12"
+      ],
+      "named_reactions": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "route_id": "R043",
+      "reaction_classes": [
+        "C-N 결합 형성",
+        "C-O 결합 형성",
+        "작용기 변환",
+        "C-O 결합 형성",
+        "작용기 변환"
+      ],
+      "reaction_ids": [
+        "X063",
+        "X066",
+        "X067",
+        "X068",
+        "X070"
+      ],
+      "starting_materials": [
+        {
+          "canonical_smiles": "Nc1ccc(O)cc1",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "CC(=O)OC(C)=O",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "O=Cc1c2ccccc2c(C=O)c2ccccc12",
+          "in_stock": false
+        }
+      ],
+      "intermediates": [
+        "CC(=O)OCc1c2ccccc2c(COC(C)=O)c2ccccc12",
+        "CC(=O)OCc1c2ccccc2c(CO)c2ccccc12",
+        "CC(=O)OCc1c2ccccc2c(C=O)c2ccccc12",
+        "O=Cc1c2ccccc2c(CO)c2ccccc12"
+      ],
+      "named_reactions": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "route_id": "R044",
+      "reaction_classes": [
+        "C-N 결합 형성",
+        "C-O 결합 형성",
+        "작용기 변환",
+        "C-O 결합 형성",
+        "작용기 변환"
+      ],
+      "reaction_ids": [
+        "X063",
+        "X069",
+        "X067",
+        "X068",
+        "X070"
+      ],
+      "starting_materials": [
+        {
+          "canonical_smiles": "Nc1ccc(O)cc1",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "CCOC(C)=O",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "CC(=O)OC(C)=O",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "O=Cc1c2ccccc2c(C=O)c2ccccc12",
+          "in_stock": false
+        }
+      ],
+      "intermediates": [
+        "CC(=O)OCc1c2ccccc2c(COC(C)=O)c2ccccc12",
+        "CC(=O)OCc1c2ccccc2c(CO)c2ccccc12",
+        "CC(=O)OCc1c2ccccc2c(C=O)c2ccccc12",
+        "O=Cc1c2ccccc2c(CO)c2ccccc12"
+      ],
+      "named_reactions": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "route_id": "R045",
+      "reaction_classes": [
+        "C-N 결합 형성",
+        "C-O 결합 형성"
+      ],
+      "reaction_ids": [
+        "X063",
+        "X066"
+      ],
+      "starting_materials": [
+        {
+          "canonical_smiles": "Nc1ccc(O)cc1",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "CC(=O)OC(C)=O",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "CC(=O)OCc1c2ccccc2c(CO)c2ccccc12",
+          "in_stock": false
+        }
+      ],
+      "intermediates": [
+        "CC(=O)OCc1c2ccccc2c(COC(C)=O)c2ccccc12"
+      ],
+      "named_reactions": [
+        null,
+        null
+      ]
+    },
+    {
+      "route_id": "R046",
+      "reaction_classes": [
+        "C-N 결합 형성",
+        "C-O 결합 형성"
+      ],
+      "reaction_ids": [
+        "X063",
+        "X071"
+      ],
+      "starting_materials": [
+        {
+          "canonical_smiles": "Nc1ccc(O)cc1",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "CC(=O)O",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "CC(=O)OCc1c2ccccc2c(CCl)c2ccccc12",
+          "in_stock": false
+        }
+      ],
+      "intermediates": [
+        "CC(=O)OCc1c2ccccc2c(COC(C)=O)c2ccccc12"
+      ],
+      "named_reactions": [
+        null,
+        null
+      ]
+    },
+    {
+      "route_id": "R047",
+      "reaction_classes": [
+        "C-N 결합 형성",
+        "C-O 결합 형성"
+      ],
+      "reaction_ids": [
+        "X063",
+        "X064"
+      ],
+      "starting_materials": [
+        {
+          "canonical_smiles": "Nc1ccc(O)cc1",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "CC(=O)O",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "CC(=O)OCc1c2ccccc2c(CBr)c2ccccc12",
+          "in_stock": false
+        }
+      ],
+      "intermediates": [
+        "CC(=O)OCc1c2ccccc2c(COC(C)=O)c2ccccc12"
+      ],
+      "named_reactions": [
+        null,
+        null
+      ]
+    },
+    {
+      "route_id": "R048",
+      "reaction_classes": [
+        "C-N 결합 형성",
+        "C-O 결합 형성"
+      ],
+      "reaction_ids": [
+        "X063",
+        "X069"
+      ],
+      "starting_materials": [
+        {
+          "canonical_smiles": "Nc1ccc(O)cc1",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "CCOC(C)=O",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "CC(=O)OCc1c2ccccc2c(CO)c2ccccc12",
+          "in_stock": false
+        }
+      ],
+      "intermediates": [
+        "CC(=O)OCc1c2ccccc2c(COC(C)=O)c2ccccc12"
+      ],
+      "named_reactions": [
+        null,
+        null
+      ]
+    },
+    {
+      "route_id": "R049",
+      "reaction_classes": [
+        "C-N 결합 형성",
+        "C-O 결합 형성",
+        "작용기 변환"
+      ],
+      "reaction_ids": [
+        "X063",
+        "X066",
+        "X067"
+      ],
+      "starting_materials": [
+        {
+          "canonical_smiles": "Nc1ccc(O)cc1",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "CC(=O)OC(C)=O",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "CC(=O)OCc1c2ccccc2c(C=O)c2ccccc12",
+          "in_stock": false
+        }
+      ],
+      "intermediates": [
+        "CC(=O)OCc1c2ccccc2c(COC(C)=O)c2ccccc12",
+        "CC(=O)OCc1c2ccccc2c(CO)c2ccccc12"
+      ],
+      "named_reactions": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "route_id": "R050",
+      "reaction_classes": [
+        "C-N 결합 형성",
+        "C-O 결합 형성",
+        "작용기 변환"
+      ],
+      "reaction_ids": [
+        "X063",
+        "X069",
+        "X067"
+      ],
+      "starting_materials": [
+        {
+          "canonical_smiles": "Nc1ccc(O)cc1",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "CCOC(C)=O",
+          "in_stock": true
+        },
+        {
+          "canonical_smiles": "CC(=O)OCc1c2ccccc2c(C=O)c2ccccc12",
+          "in_stock": false
+        }
+      ],
+      "intermediates": [
+        "CC(=O)OCc1c2ccccc2c(COC(C)=O)c2ccccc12",
+        "CC(=O)OCc1c2ccccc2c(CO)c2ccccc12"
+      ],
+      "named_reactions": [
+        null,
+        null,
+        null
+      ]
+    }
+  ]
+}

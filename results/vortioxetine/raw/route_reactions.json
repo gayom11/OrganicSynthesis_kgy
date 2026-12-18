@@ -1,0 +1,36 @@
+[
+  {
+    "forward_step": 1,
+    "unique_reaction_id": "U2",
+    "forward_reaction_smiles": "Sc1ccccc1Br.Cc1ccc(I)c(C)c1>>Cc1ccc(Sc2ccccc2Br)c(C)c1",
+    "supported_reaction_class": "aryl_thioether_c_s_coupling",
+    "aizynth_template_label": "0.0 Unrecognized",
+    "policy_name": "uspto",
+    "policy_probability": 0.9334999918937683,
+    "template_hash": "4e428eb82ed0428290615289f9a214e559d9b6fb4b4728e3e977da6ce952f992",
+    "retrosynthetic_depth": 2,
+    "reactants": [
+      "Sc1ccccc1Br",
+      "Cc1ccc(I)c(C)c1"
+    ],
+    "product": "Cc1ccc(Sc2ccccc2Br)c(C)c1",
+    "supported_reaction_class_basis": "verify_route.py 의 형식적 결합 변화 계산 결과로 사람이 확인해 붙였다. AiZynthFinder 템플릿 라벨은 '0.0 Unrecognized' 다."
+  },
+  {
+    "forward_step": 2,
+    "unique_reaction_id": "U1",
+    "forward_reaction_smiles": "C1CNCCN1.Cc1ccc(Sc2ccccc2Br)c(C)c1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+    "supported_reaction_class": "buchwald_hartwig_c_n_amination",
+    "aizynth_template_label": "0.0 Unrecognized",
+    "policy_name": "uspto",
+    "policy_probability": 0.09319999814033508,
+    "template_hash": "49f31ca31dd097e43d87899a3976cdfcec8d77ac8f69c7b16a07a0d183b5f742",
+    "retrosynthetic_depth": 1,
+    "reactants": [
+      "C1CNCCN1",
+      "Cc1ccc(Sc2ccccc2Br)c(C)c1"
+    ],
+    "product": "Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+    "supported_reaction_class_basis": "verify_route.py 의 형식적 결합 변화 계산 결과로 사람이 확인해 붙였다. AiZynthFinder 템플릿 라벨은 '0.0 Unrecognized' 다."
+  }
+]

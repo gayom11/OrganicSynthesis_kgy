@@ -1,0 +1,34 @@
+{
+ "conformer_id": "M04_c2",
+ "molecule_id": "M04",
+ "status": "success",
+ "reason": "SCF 와 geometry 가 모두 수렴하고 정상 종료했다 (기준 'GEOMETRY OPTIMISED USING EIGENVECTOR FOLLOWING (EF)', gradient norm 0.04638)",
+ "scf_converged": true,
+ "geometry_converged": true,
+ "convergence_criterion": "GEOMETRY OPTIMISED USING EIGENVECTOR FOLLOWING (EF)",
+ "gradient_norm": 0.04638,
+ "tight_convergence": true,
+ "exit_code": 0,
+ "timed_out": false,
+ "wall_seconds": 0.49,
+ "settings_key": "04640b9626604ec085dc806688821470",
+ "settings": {
+  "method": "PM7",
+  "keywords": "PM7 PRECISE XYZ EF AUX",
+  "charge": 0,
+  "multiplicity": 1,
+  "optimize": true,
+  "environment": "gas phase",
+  "initial_xyz_sha256": "941451c95bd24862a1b4541a80bfbeebc590011a5b57764174398f13119bc706",
+  "mopac_version": "MOPAC version 23.2.6"
+ },
+ "input_file": "M04_c2.mop",
+ "output_files": [
+  "M04_c2.out",
+  "M04_c2.arc",
+  "M04_c2.aux"
+ ],
+ "output_sha256": "f15ca54af6d706aa740236e82bf4ff7baf44bd06fb260d4d9c6925640f5c1058",
+ "reused": false,
+ "ran_at": "2026-12-15T15:11:53Z"
+}

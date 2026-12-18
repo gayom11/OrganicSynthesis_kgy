@@ -1,0 +1,392 @@
+{
+  "generated_at": "2026-12-17T11:21:50+00:00",
+  "label": "ORD test / pz_ring",
+  "model": {
+    "model_id": "sagawa/ReactionT5v2-yield",
+    "repository": "https://github.com/sagawatatsuya/ReactionT5v2",
+    "paper_doi": "10.1186/s13321-025-01075-4",
+    "license": "MIT",
+    "parameter_count": 200414977,
+    "loading_info": {
+      "missing_keys": [
+        "model.lm_head.weight"
+      ],
+      "unexpected_keys": []
+    },
+    "load_seconds": 2.53
+  },
+  "inference_config": {
+    "max_length": 400,
+    "padding": "max_length",
+    "truncation": true,
+    "batch_size": 16,
+    "device": "cpu",
+    "padding_note": "이 구현의 디코더 교차주의는 패딩을 마스킹하지 않는다. 출력이 max_length 에 따라 조금 달라지므로 설정값을 함께 기록한다."
+  },
+  "output_semantics": {
+    "raw_model_output": "모델이 100 을 곱한 값. 0~100 을 벗어날 수 있다.",
+    "clipped_prediction_percent": "공식 스크립트와 같이 [0,100] 으로 자른 값",
+    "yield_definition": "불명확. 학습 데이터(ORD)의 수율 정의가 isolated/assay 중 무엇인지 확인하지 못했다."
+  },
+  "count": 19,
+  "elapsed_seconds": 4.86,
+  "seconds_per_reaction": 0.256,
+  "clipped_count": 0,
+  "truncated_count": 0,
+  "predictions": [
+    {
+      "id": "ord-23b0639d588b4ebca758231262940213",
+      "model_input": "REACTANT:CN.Cc1ccc(S(=O)(=O)N2C[C@@H](Cl)C[C@@H]2CCl)cc1REAGENT: PRODUCT:Cc1ccc(S(=O)(=O)N2C[C@H]3C[C@@H]2CN3C)cc1",
+      "input_token_length": 88,
+      "input_truncated": false,
+      "component_status": {
+        "reactant": "ok",
+        "product": "ok",
+        "catalyst": "blank",
+        "reagent": "blank",
+        "reagent_slot_filled": false
+      },
+      "raw_model_output": 67.213234,
+      "clipped_prediction_percent": 67.213234,
+      "was_clipped": false,
+      "output_unit": "percent (0-100)",
+      "true_yield_percent": 90.0
+    },
+    {
+      "id": "ord-16226fadb74f4ca2baebda3f682e8192",
+      "model_input": "REACTANT:Cl.ClCCNCCCl.N#Cc1cccc(N)c1REAGENT: PRODUCT:N#Cc1cccc(N2CCNCC2)c1",
+      "input_token_length": 41,
+      "input_truncated": false,
+      "component_status": {
+        "reactant": "ok",
+        "product": "ok",
+        "catalyst": "blank",
+        "reagent": "blank",
+        "reagent_slot_filled": false
+      },
+      "raw_model_output": 55.867405,
+      "clipped_prediction_percent": 55.867405,
+      "was_clipped": false,
+      "output_unit": "percent (0-100)",
+      "true_yield_percent": 34.0
+    },
+    {
+      "id": "ord-04c3165ab2714e039ec942b76df7d713",
+      "model_input": "REACTANT:Cl.ClCCNCCCl.Nc1ccc2c(c1)OCCO2.O=C([O-])[O-].[K+].[K+]REAGENT: PRODUCT:c1cc2c(cc1N1CCNCC1)OCCO2",
+      "input_token_length": 73,
+      "input_truncated": false,
+      "component_status": {
+        "reactant": "ok",
+        "product": "ok",
+        "catalyst": "blank",
+        "reagent": "blank",
+        "reagent_slot_filled": false
+      },
+      "raw_model_output": 43.025143,
+      "clipped_prediction_percent": 43.025143,
+      "was_clipped": false,
+      "output_unit": "percent (0-100)",
+      "true_yield_percent": 30.0
+    },
+    {
+      "id": "ord-7a8170ae36ba4354bcf7fbc194836a22",
+      "model_input": "REACTANT:CC(C)(C)N(CCCl)CCCl.Cl.NC(=O)c1cc(-c2cccc(C(F)(F)F)c2)nc2c1[nH]c1cc(N)ccc12.O=C([O-])[O-].[Na+].[Na+]REAGENT: PRODUCT:CC(C)(C)N1CCN(c2ccc3c(c2)[nH]c2c(C(N)=O)cc(-c4cccc(C(F)(F)F)c4)nc23)CC1",
+      "input_token_length": 162,
+      "input_truncated": false,
+      "component_status": {
+        "reactant": "ok",
+        "product": "ok",
+        "catalyst": "blank",
+        "reagent": "blank",
+        "reagent_slot_filled": false
+      },
+      "raw_model_output": 42.856491,
+      "clipped_prediction_percent": 42.856491,
+      "was_clipped": false,
+      "output_unit": "percent (0-100)",
+      "true_yield_percent": 32.0
+    },
+    {
+      "id": "ord-91aefaf25c1d401b938dfae6b7b39f96",
+      "model_input": "REACTANT:COc1ccc(CCN)cc1OC.ClCCN(CCCl)CCOc1ccccc1.O=C([O-])[O-].[I-].[K+].[K+].[Na+]REAGENT: PRODUCT:COc1ccc(CCN2CCN(CCOc3ccccc3)CC2)cc1OC.Cl.Cl",
+      "input_token_length": 106,
+      "input_truncated": false,
+      "component_status": {
+        "reactant": "ok",
+        "product": "ok",
+        "catalyst": "blank",
+        "reagent": "blank",
+        "reagent_slot_filled": false
+      },
+      "raw_model_output": 60.05965,
+      "clipped_prediction_percent": 60.05965,
+      "was_clipped": false,
+      "output_unit": "percent (0-100)",
+      "true_yield_percent": 23.0
+    },
+    {
+      "id": "ord-da59ba815f05457ab6295070a470d7ea",
+      "model_input": "REACTANT:Cl.ClCCNCCCl.Nc1ccc2ccccc2c1REAGENT: PRODUCT:Cl.c1ccc2cc(N3CCNCC3)ccc2c1",
+      "input_token_length": 44,
+      "input_truncated": false,
+      "component_status": {
+        "reactant": "ok",
+        "product": "ok",
+        "catalyst": "blank",
+        "reagent": "blank",
+        "reagent_slot_filled": false
+      },
+      "raw_model_output": 48.216747,
+      "clipped_prediction_percent": 48.216747,
+      "was_clipped": false,
+      "output_unit": "percent (0-100)",
+      "true_yield_percent": 58.0
+    },
+    {
+      "id": "ord-52a4ac6ee2634f0a8cf02df52a8f2c8b",
+      "model_input": "REACTANT:Cc1cc(F)ccc1N.Cl.ClCCNCCClREAGENT: PRODUCT:Cc1cc(F)ccc1N1CCNCC1.Cl.Cl",
+      "input_token_length": 43,
+      "input_truncated": false,
+      "component_status": {
+        "reactant": "ok",
+        "product": "ok",
+        "catalyst": "blank",
+        "reagent": "blank",
+        "reagent_slot_filled": false
+      },
+      "raw_model_output": 48.733376,
+      "clipped_prediction_percent": 48.733376,
+      "was_clipped": false,
+      "output_unit": "percent (0-100)",
+      "true_yield_percent": 6.0
+    },
+    {
+      "id": "ord-a16e7b7768494aeb81a9138676a50b88",
+      "model_input": "REACTANT:Cl.ClCCNCCCl.Nc1ccc2[nH]ccc2c1.O=C([O-])[O-].[Na+].[Na+]REAGENT: PRODUCT:c1cc2cc(N3CCNCC3)ccc2[nH]1",
+      "input_token_length": 77,
+      "input_truncated": false,
+      "component_status": {
+        "reactant": "ok",
+        "product": "ok",
+        "catalyst": "blank",
+        "reagent": "blank",
+        "reagent_slot_filled": false
+      },
+      "raw_model_output": 50.785023,
+      "clipped_prediction_percent": 50.785023,
+      "was_clipped": false,
+      "output_unit": "percent (0-100)",
+      "true_yield_percent": 18.0
+    },
+    {
+      "id": "ord-38cfb5e90a2341bab8cb438e7d52f29b",
+      "model_input": "REACTANT:CCN(CCCl)CCCl.COC(=O)[C@@H](N)CNC(=O)OC(C)(C)C.ClREAGENT: PRODUCT:CCN1CCN([C@@H](CNC(=O)OC(C)(C)C)C(=O)OC)CC1",
+      "input_token_length": 87,
+      "input_truncated": false,
+      "component_status": {
+        "reactant": "ok",
+        "product": "ok",
+        "catalyst": "blank",
+        "reagent": "blank",
+        "reagent_slot_filled": false
+      },
+      "raw_model_output": 63.749672,
+      "clipped_prediction_percent": 63.749672,
+      "was_clipped": false,
+      "output_unit": "percent (0-100)",
+      "true_yield_percent": 40.0
+    },
+    {
+      "id": "ord-4256d83bfabd478e8ecadce94d04572d",
+      "model_input": "REACTANT:CCOC(=O)c1cccc(N)c1.Cl.ClCCNCCClREAGENT: PRODUCT:CCOC(=O)c1cccc(N2CCNCC2)c1",
+      "input_token_length": 43,
+      "input_truncated": false,
+      "component_status": {
+        "reactant": "ok",
+        "product": "ok",
+        "catalyst": "blank",
+        "reagent": "blank",
+        "reagent_slot_filled": false
+      },
+      "raw_model_output": 52.553825,
+      "clipped_prediction_percent": 52.553825,
+      "was_clipped": false,
+      "output_unit": "percent (0-100)",
+      "true_yield_percent": 70.0
+    },
+    {
+      "id": "ord-c557cffd5cd54ab384ce3a75a9b6c4f2",
+      "model_input": "REACTANT:COc1cc(F)ccc1N.Cl.Cl.ClCCNCCCl.OREAGENT: PRODUCT:COc1cc(F)ccc1N1CCNCC1",
+      "input_token_length": 43,
+      "input_truncated": false,
+      "component_status": {
+        "reactant": "ok",
+        "product": "ok",
+        "catalyst": "blank",
+        "reagent": "blank",
+        "reagent_slot_filled": false
+      },
+      "raw_model_output": 50.598572,
+      "clipped_prediction_percent": 50.598572,
+      "was_clipped": false,
+      "output_unit": "percent (0-100)",
+      "true_yield_percent": 25.0
+    },
+    {
+      "id": "ord-0aeb211d43af4706826087252b4e1414",
+      "model_input": "REACTANT:CCN(CC)CC.Cl.ClCCN(CCCl)Cc1ccccc1.Nc1cc(Br)cc2cccnc12REAGENT: PRODUCT:Brc1cc(N2CCN(Cc3ccccc3)CC2)c2ncccc2c1",
+      "input_token_length": 75,
+      "input_truncated": false,
+      "component_status": {
+        "reactant": "ok",
+        "product": "ok",
+        "catalyst": "blank",
+        "reagent": "blank",
+        "reagent_slot_filled": false
+      },
+      "raw_model_output": 56.219589,
+      "clipped_prediction_percent": 56.219589,
+      "was_clipped": false,
+      "output_unit": "percent (0-100)",
+      "true_yield_percent": 33.0
+    },
+    {
+      "id": "ord-dbf3122b191342e9b371a66511cbc5e6",
+      "model_input": "REACTANT:COc1ccc(C(F)(F)F)cc1N.Cl.ClCCNCCCl.O=C([O-])[O-].[I-].[K+].[K+].[K+].[Na+].[OH-]REAGENT: PRODUCT:COc1ccc(C(F)(F)F)cc1N1CCNCC1",
+      "input_token_length": 108,
+      "input_truncated": false,
+      "component_status": {
+        "reactant": "ok",
+        "product": "ok",
+        "catalyst": "blank",
+        "reagent": "blank",
+        "reagent_slot_filled": false
+      },
+      "raw_model_output": 60.026699,
+      "clipped_prediction_percent": 60.026699,
+      "was_clipped": false,
+      "output_unit": "percent (0-100)",
+      "true_yield_percent": 16.0
+    },
+    {
+      "id": "ord-914a6e114dcd4eb185ced59f5a4392f2",
+      "model_input": "REACTANT:CN(CCCl)CCCl.COc1ccc(N)c2c1CCC(C(=O)Nc1ccccc1C(=O)N1CCOCC1)C2.Cl.O=C([O-])O.[NH4+].[Na+].[OH-]REAGENT: PRODUCT:COc1ccc(N2CCN(C)CC2)c2c1CCC(C(=O)Nc1ccccc1C(=O)N1CCOCC1)C2",
+      "input_token_length": 131,
+      "input_truncated": false,
+      "component_status": {
+        "reactant": "ok",
+        "product": "ok",
+        "catalyst": "blank",
+        "reagent": "blank",
+        "reagent_slot_filled": false
+      },
+      "raw_model_output": 44.61908,
+      "clipped_prediction_percent": 44.61908,
+      "was_clipped": false,
+      "output_unit": "percent (0-100)",
+      "true_yield_percent": 18.0
+    },
+    {
+      "id": "ord-1f930b046ee34995affcdae08c368724",
+      "model_input": "REACTANT:CCOC(=O)c1ccc(N)cc1.Cl.ClCCNCCCl.O=C([O-])[O-].[K+].[K+]REAGENT: PRODUCT:CCOC(=O)c1ccc(N2CCNCC2)cc1",
+      "input_token_length": 73,
+      "input_truncated": false,
+      "component_status": {
+        "reactant": "ok",
+        "product": "ok",
+        "catalyst": "blank",
+        "reagent": "blank",
+        "reagent_slot_filled": false
+      },
+      "raw_model_output": 54.509117,
+      "clipped_prediction_percent": 54.509117,
+      "was_clipped": false,
+      "output_unit": "percent (0-100)",
+      "true_yield_percent": 73.0
+    },
+    {
+      "id": "ord-776c85cb0b3c4d8883f6d3c60522dcf2",
+      "model_input": "REACTANT:CCN(C(C)C)C(C)C.C[C@H](N)c1ccc(Br)cc1.Cc1ccc(S(=O)(=O)N(CCCl)CCCl)cc1REAGENT: PRODUCT:Cc1ccc(S(=O)(=O)N2CCN([C@@H](C)c3ccc(Br)cc3)CC2)cc1",
+      "input_token_length": 111,
+      "input_truncated": false,
+      "component_status": {
+        "reactant": "ok",
+        "product": "ok",
+        "catalyst": "blank",
+        "reagent": "blank",
+        "reagent_slot_filled": false
+      },
+      "raw_model_output": 64.870743,
+      "clipped_prediction_percent": 64.870743,
+      "was_clipped": false,
+      "output_unit": "percent (0-100)",
+      "true_yield_percent": 77.0
+    },
+    {
+      "id": "ord-59f239f14eb142fe9f55aca6e1c1e268",
+      "model_input": "REACTANT:Cc1c(C)c(N(CCCl)CCCl)c(C)c2c1OC(C)(C)C2.Cn1ccc(N)n1REAGENT: PRODUCT:Cc1c(C)c(N2CCN(c3ccn(C)n3)CC2)c(C)c2c1OC(C)(C)C2",
+      "input_token_length": 100,
+      "input_truncated": false,
+      "component_status": {
+        "reactant": "ok",
+        "product": "ok",
+        "catalyst": "blank",
+        "reagent": "blank",
+        "reagent_slot_filled": false
+      },
+      "raw_model_output": 35.01786,
+      "clipped_prediction_percent": 35.01786,
+      "was_clipped": false,
+      "output_unit": "percent (0-100)",
+      "true_yield_percent": 48.0
+    },
+    {
+      "id": "ord-8cf4ffe50cfa492fb2b6897936f74fa3",
+      "model_input": "REACTANT:Cc1c(C)c(N(CCCl)CCCl)c(C)c2c1OC(C)(C)C2.Cc1nn(C)c(C)c1N.O=C([O-])O.[I-].[Na+].[Na+]REAGENT: PRODUCT:Cc1nn(C)c(C)c1N1CCN(c2c(C)c(C)c3c(c2C)CC(C)(C)O3)CC1",
+      "input_token_length": 139,
+      "input_truncated": false,
+      "component_status": {
+        "reactant": "ok",
+        "product": "ok",
+        "catalyst": "blank",
+        "reagent": "blank",
+        "reagent_slot_filled": false
+      },
+      "raw_model_output": 57.451271,
+      "clipped_prediction_percent": 57.451271,
+      "was_clipped": false,
+      "output_unit": "percent (0-100)",
+      "true_yield_percent": 42.0
+    },
+    {
+      "id": "ord-5debbb9830f44e03b830c9ce6d9e071d",
+      "model_input": "REACTANT:CN(CCCl)CCCl.COc1ccc(N)c2c1CCC(C(=O)Nc1ccccc1C(=O)N1CCOCC1)C2.Cl.O=C([O-])O.[NH4+].[Na+].[OH-]REAGENT: PRODUCT:COc1ccc(N2CCN(C)CC2)c2c1CCC(C(=O)Nc1ccccc1C(=O)N1CCOCC1)C2",
+      "input_token_length": 131,
+      "input_truncated": false,
+      "component_status": {
+        "reactant": "ok",
+        "product": "ok",
+        "catalyst": "blank",
+        "reagent": "blank",
+        "reagent_slot_filled": false
+      },
+      "raw_model_output": 44.61908,
+      "clipped_prediction_percent": 44.61908,
+      "was_clipped": false,
+      "output_unit": "percent (0-100)",
+      "true_yield_percent": 18.0
+    }
+  ],
+  "evaluation": {
+    "n": 19,
+    "mae_percentage_points": 23.0121,
+    "rmse_percentage_points": 25.0995,
+    "r2": -0.174339,
+    "pearson_r": 0.386132,
+    "pred_mean": 52.6838,
+    "true_mean": 39.5263,
+    "pred_sd": 8.5461,
+    "true_sd": 23.7963,
+    "unit_note": "오차는 0~100 퍼센트 기준의 퍼센트포인트다."
+  }
+}

@@ -1,0 +1,9 @@
+$ <PYTHON_ENV:core>\python.exe <PROJECT_ROOT>\skill\synthesis-report\scripts\build_report_package.py --root <PROJECT_ROOT> --results-dir results/reproducibility_validation/acetaminophen
+
+--- stdout ---
+새로 만든 그림: results\reproducibility_validation\acetaminophen\integrated_analysis\figures\F1_pipeline_overview.png
+보고서 그림 9개 (새로 만든 것 2, 재사용 7) / 파일 없는 것 2
+보고서 표 5개 / 파일 없는 것 1
+보고서 구성: 13개 절, 계획 19쪽 (상한 20쪽)
+
+--- stderr ---

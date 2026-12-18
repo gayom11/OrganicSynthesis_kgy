@@ -1,0 +1,14 @@
+﻿molecule_id,name,canonical_smiles,inchikey,formula,mw,atom_count,heavy_atoms,formal_charge,multiplicity,rotatable_bonds,tier,reactions,role,selection_reason,status
+M01,1-(2-bromophenyl)piperazine,Brc1ccccc1N1CCNCC1,JVTRURBMYILQDA-UHFFFAOYSA-N,C10H13BrN2,241.132,26,13,0,1,1,1,X004,reactant,반응 X004 의 reactant. 기존 reaction registry 의 canonical SMILES 를 그대로 썼다.,ok
+M02,"2,4-dimethylbenzenethiol",Cc1ccc(S)c(C)c1,AMNLXDDJGGTIPL-UHFFFAOYSA-N,C8H10S,138.235,19,9,0,1,0,1,X004,reactant,반응 X004 의 reactant. 기존 reaction registry 의 canonical SMILES 를 그대로 썼다.,ok
+M03,vortioxetine (free base),Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1,YQNWZWMKLDQSAC-UHFFFAOYSA-N,C18H22N2S,298.455,43,21,0,1,3,1,"X004, X009, X019",product,"반응 X004, X009, X019 의 product. 기존 reaction registry 의 canonical SMILES 를 그대로 썼다.",ok
+M04,piperazine,C1CNCCN1,GLUUGHFHXGJENI-UHFFFAOYSA-N,C4H10N2,86.138,16,6,0,1,0,1,X009,reactant,반응 X009 의 reactant. 기존 reaction registry 의 canonical SMILES 를 그대로 썼다.,ok
+M05,"(2-bromophenyl)(2,4-dimethylphenyl)sulfane",Cc1ccc(Sc2ccccc2Br)c(C)c1,FGTISJUBEGSYIP-UHFFFAOYSA-N,C14H13BrS,293.229,29,16,0,1,2,1,X009,reactant,반응 X009 의 reactant. 기존 reaction registry 의 canonical SMILES 를 그대로 썼다.,ok
+M06,"2-((2,4-dimethylphenyl)thio)aniline",Cc1ccc(Sc2ccccc2N)c(C)c1,BJHMYQKFVFJZDC-UHFFFAOYSA-N,C14H15NS,229.348,31,16,0,1,2,1,X019,reactant,반응 X019 의 reactant. 기존 reaction registry 의 canonical SMILES 를 그대로 썼다.,ok
+M07,bis(2-chloroethyl)amine,ClCCNCCCl,TXFLGZOGNOOEFZ-UHFFFAOYSA-N,C4H9Cl2N,142.029,16,7,0,1,4,1,X019,reactant,반응 X019 의 reactant. 기존 reaction registry 의 canonical SMILES 를 그대로 썼다.,ok
+M08,2-iodoaniline,Nc1ccccc1I,UBPDKIDWEADHPP-UHFFFAOYSA-N,C6H6IN,219.025,14,8,0,1,0,2,,선정 경로 R017 의 출발물질,이전 단계가 Phase 7~9 분석 대상으로 지정해 둔 분자다 (선정 경로 R017 의 출발물질). 새로 범위를 넓힌 것이 아니라 기존 인계 목록을 완결한 것이다.,ok
+M09,"2,4-dimethylaniline",Cc1ccc(N)c(C)c1,CZZZABOKJQXEBO-UHFFFAOYSA-N,C8H11N,121.183,20,9,0,1,0,2,,선정 경로 R005 의 출발물질,이전 단계가 Phase 7~9 분석 대상으로 지정해 둔 분자다 (선정 경로 R005 의 출발물질). 새로 범위를 넓힌 것이 아니라 기존 인계 목록을 완결한 것이다.,ok
+M10,2-aminobenzenethiol,Nc1ccccc1S,VRVRGVPWCUEOGV-UHFFFAOYSA-N,C6H7NS,125.196,15,8,0,1,0,2,,선정 경로 R005 의 출발물질,이전 단계가 Phase 7~9 분석 대상으로 지정해 둔 분자다 (선정 경로 R005 의 출발물질). 새로 범위를 넓힌 것이 아니라 기존 인계 목록을 완결한 것이다.,ok
+M11,2-(piperazin-1-yl)benzenethiol,Sc1ccccc1N1CCNCC1,WCHSYALJKNUPHT-UHFFFAOYSA-N,C10H14N2S,194.303,27,13,0,1,1,2,,선정 경로 R005 의 중간체,이전 단계가 Phase 7~9 분석 대상으로 지정해 둔 분자다 (선정 경로 R005 의 중간체). 새로 범위를 넓힌 것이 아니라 기존 인계 목록을 완결한 것이다.,ok
+M12,hydrogen bromide,Br,CPELXLSAUQHCOX-UHFFFAOYSA-N,HBr,80.912,2,1,0,1,0,3,,byproduct,반응식의 원자 균형을 맞추기 위한 부산물이다. 단독 전자구조 비교 대상이 아니라 반응 엔탈피 계산에만 쓴다.,ok
+M13,hydrogen chloride,Cl,VEXZGXHMUGYJMC-UHFFFAOYSA-N,HCl,36.461,2,1,0,1,0,3,,byproduct,반응식의 원자 균형을 맞추기 위한 부산물이다. 단독 전자구조 비교 대상이 아니라 반응 엔탈피 계산에만 쓴다.,ok

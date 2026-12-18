@@ -1,0 +1,337 @@
+{
+ "generated_at": "2026-12-16T02:22:30",
+ "label": "phase8",
+ "platform": {
+  "system": "Windows",
+  "release": "10",
+  "machine": "AMD64",
+  "python": "3.11.18"
+ },
+ "episuite_dir": "C:/Users/KKY/AppData/Local/organic_synthesis_kgy/episuite",
+ "batch_input_file": "logs/phase8_input.smi",
+ "batch_input_staged_path": "C:\\Users\\KKY\\AppData\\Local\\organic_synthesis_kgy\\episuite\\_batch_input\\phase8_input.smi",
+ "batch_input_staged_note": "EPI Suite 파일 대화상자는 절대 경로만 받는다. 한글·공백이 없는 ASCII 경로로 복사해 넣었다. 내용은 logs/ 의 원본과 같다.",
+ "batch_input_lines": 11,
+ "input_format": "StringFormat -- on each line, the SMILES string comes first and ends with the first blank space...name or ID can follow the blank space.",
+ "input_format_source": "MPBPWIN 'Select Batch Text Format:' 대화상자 원문",
+ "molecules": [
+  {
+   "molecule_id": "M01",
+   "smiles": "Brc1ccccc1N1CCNCC1",
+   "name": "1-(2-bromophenyl)piperazine",
+   "formula": "C10H13BrN2",
+   "molecular_weight": 241.132,
+   "formal_charge": 0,
+   "form": "free base / neutral",
+   "inchikey": "JVTRURBMYILQDA-UHFFFAOYSA-N",
+   "tier": 1,
+   "reactions": [
+    "X004"
+   ],
+   "cas_number": null
+  },
+  {
+   "molecule_id": "M02",
+   "smiles": "Cc1ccc(S)c(C)c1",
+   "name": "2,4-dimethylbenzenethiol",
+   "formula": "C8H10S",
+   "molecular_weight": 138.235,
+   "formal_charge": 0,
+   "form": "free base / neutral",
+   "inchikey": "AMNLXDDJGGTIPL-UHFFFAOYSA-N",
+   "tier": 1,
+   "reactions": [
+    "X004"
+   ],
+   "cas_number": null
+  },
+  {
+   "molecule_id": "M03",
+   "smiles": "Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+   "name": "vortioxetine (free base)",
+   "formula": "C18H22N2S",
+   "molecular_weight": 298.455,
+   "formal_charge": 0,
+   "form": "free base / neutral",
+   "inchikey": "YQNWZWMKLDQSAC-UHFFFAOYSA-N",
+   "tier": 1,
+   "reactions": [
+    "X004",
+    "X009",
+    "X019"
+   ],
+   "cas_number": null
+  },
+  {
+   "molecule_id": "M04",
+   "smiles": "C1CNCCN1",
+   "name": "piperazine",
+   "formula": "C4H10N2",
+   "molecular_weight": 86.138,
+   "formal_charge": 0,
+   "form": "free base / neutral",
+   "inchikey": "GLUUGHFHXGJENI-UHFFFAOYSA-N",
+   "tier": 1,
+   "reactions": [
+    "X009"
+   ],
+   "cas_number": null
+  },
+  {
+   "molecule_id": "M05",
+   "smiles": "Cc1ccc(Sc2ccccc2Br)c(C)c1",
+   "name": "(2-bromophenyl)(2,4-dimethylphenyl)sulfane",
+   "formula": "C14H13BrS",
+   "molecular_weight": 293.229,
+   "formal_charge": 0,
+   "form": "free base / neutral",
+   "inchikey": "FGTISJUBEGSYIP-UHFFFAOYSA-N",
+   "tier": 1,
+   "reactions": [
+    "X009"
+   ],
+   "cas_number": null
+  },
+  {
+   "molecule_id": "M06",
+   "smiles": "Cc1ccc(Sc2ccccc2N)c(C)c1",
+   "name": "2-((2,4-dimethylphenyl)thio)aniline",
+   "formula": "C14H15NS",
+   "molecular_weight": 229.348,
+   "formal_charge": 0,
+   "form": "free base / neutral",
+   "inchikey": "BJHMYQKFVFJZDC-UHFFFAOYSA-N",
+   "tier": 1,
+   "reactions": [
+    "X019"
+   ],
+   "cas_number": null
+  },
+  {
+   "molecule_id": "M07",
+   "smiles": "ClCCNCCCl",
+   "name": "bis(2-chloroethyl)amine",
+   "formula": "C4H9Cl2N",
+   "molecular_weight": 142.029,
+   "formal_charge": 0,
+   "form": "free base / neutral",
+   "inchikey": "TXFLGZOGNOOEFZ-UHFFFAOYSA-N",
+   "tier": 1,
+   "reactions": [
+    "X019"
+   ],
+   "cas_number": null
+  },
+  {
+   "molecule_id": "M08",
+   "smiles": "Nc1ccccc1I",
+   "name": "2-iodoaniline",
+   "formula": "C6H6IN",
+   "molecular_weight": 219.025,
+   "formal_charge": 0,
+   "form": "free base / neutral",
+   "inchikey": "UBPDKIDWEADHPP-UHFFFAOYSA-N",
+   "tier": 2,
+   "reactions": [],
+   "cas_number": null
+  },
+  {
+   "molecule_id": "M09",
+   "smiles": "Cc1ccc(N)c(C)c1",
+   "name": "2,4-dimethylaniline",
+   "formula": "C8H11N",
+   "molecular_weight": 121.183,
+   "formal_charge": 0,
+   "form": "free base / neutral",
+   "inchikey": "CZZZABOKJQXEBO-UHFFFAOYSA-N",
+   "tier": 2,
+   "reactions": [],
+   "cas_number": null
+  },
+  {
+   "molecule_id": "M10",
+   "smiles": "Nc1ccccc1S",
+   "name": "2-aminobenzenethiol",
+   "formula": "C6H7NS",
+   "molecular_weight": 125.196,
+   "formal_charge": 0,
+   "form": "free base / neutral",
+   "inchikey": "VRVRGVPWCUEOGV-UHFFFAOYSA-N",
+   "tier": 2,
+   "reactions": [],
+   "cas_number": null
+  },
+  {
+   "molecule_id": "M11",
+   "smiles": "Sc1ccccc1N1CCNCC1",
+   "name": "2-(piperazin-1-yl)benzenethiol",
+   "formula": "C10H14N2S",
+   "molecular_weight": 194.303,
+   "formal_charge": 0,
+   "form": "free base / neutral",
+   "inchikey": "WCHSYALJKNUPHT-UHFFFAOYSA-N",
+   "tier": 2,
+   "reactions": [],
+   "cas_number": null
+  }
+ ],
+ "modules": [
+  {
+   "module": "MPBPWIN",
+   "executable": "MPBPNT.exe",
+   "exe_sha256": "5fe2cc0d624a4572e2bc096fe41847a58b32dfdda25dbcaf54d475ca3c10971a",
+   "properties": [
+    "boiling_point",
+    "melting_point",
+    "vapor_pressure"
+   ],
+   "priority": "required",
+   "invocation": "공식 BatchMode 메뉴 (SMILES 배치, 명령 ID 45)",
+   "status": "success",
+   "window_title": "Mpbpwin v1.44",
+   "batch_options": {
+    "Mark for Batch Output": false,
+    "Boiling Pt (estimated)": true,
+    "Melting Pt (estimated)": true,
+    "Vapor Pressure (estimated)": true,
+    "Boiling Pt (experimental)": true,
+    "Melting Pt (experimental)": true,
+    "Vapor Pressure (experimental)": true,
+    "Full Output": true
+   },
+   "output_files": [
+    {
+     "name": "MPBPWIN_BATCH01.OUT",
+     "relative_path": "raw/MPBPWIN_BATCH01.OUT",
+     "bytes": 28615,
+     "sha256": "be442a30711756e0ee4adeeab73f8ef28404104fbd5a2e8a4aa9ae35588e0394"
+    }
+   ],
+   "steps": [
+    "메인 창 확인: Mpbpwin v1.44",
+    "입력 형식: StringFormat",
+    "입력 파일 지정: True (경로 입력 후 확인)",
+    "배치 진행 확인",
+    "출력 항목 8개 선택",
+    "Start Batch"
+   ],
+   "error": null
+  },
+  {
+   "module": "KOWWIN",
+   "executable": "kowwinnt.exe",
+   "exe_sha256": "0cb61cfe4067fc59a505e8094df13c62905431109e5ed4d74b7aa26a39840887",
+   "properties": [
+    "log_kow"
+   ],
+   "priority": "recommended",
+   "invocation": "공식 BatchMode 메뉴 (SMILES 배치, 명령 ID 45)",
+   "status": "success",
+   "window_title": "KOWWIN v1.69",
+   "batch_options": {
+    "Mark for Batch Output": false,
+    "Estimated log P": true,
+    "Experimental log P": true,
+    "Summary Output": true,
+    "Full Output": true
+   },
+   "output_files": [
+    {
+     "name": "KOWWIN_BATCH01.OUT",
+     "relative_path": "raw/KOWWIN_BATCH01.OUT",
+     "bytes": 10123,
+     "sha256": "317ed6e730c19909e0823da9940e3c2223fab5471deb4f71e1cc06ca23d98f1a"
+    }
+   ],
+   "steps": [
+    "메인 창 확인: KOWWIN v1.69",
+    "입력 형식: StringFormat",
+    "입력 파일 지정: True (경로 입력 후 확인)",
+    "배치 진행 확인",
+    "출력 항목 5개 선택",
+    "Start Batch"
+   ],
+   "error": null
+  },
+  {
+   "module": "WSKOWWIN",
+   "executable": "WSKOWNT.exe",
+   "exe_sha256": "679a0b760da78c39e0ea123e71ecddbbdf0480d96950761f100f87f806efaf43",
+   "properties": [
+    "water_solubility"
+   ],
+   "priority": "recommended",
+   "invocation": "공식 BatchMode 메뉴 (SMILES 배치, 명령 ID 45)",
+   "status": "success",
+   "window_title": "Wskowwin v1.43",
+   "batch_options": {
+    "Mark for Batch Output": false,
+    "WSol (mg/L) estimated": true,
+    "log WSol (moles/L) estimated": true,
+    "log Kow value": true,
+    "Full Output": true,
+    "WSol (mg/L) experimental": true
+   },
+   "output_files": [
+    {
+     "name": "WSKOWWIN_BATCH01.OUT",
+     "relative_path": "raw/WSKOWWIN_BATCH01.OUT",
+     "bytes": 8400,
+     "sha256": "53da352c984035879b7b272960d7fb72c5d01ae61e5fb0c1f1713023033c2236"
+    }
+   ],
+   "steps": [
+    "메인 창 확인: Wskowwin v1.43",
+    "입력 형식: StringFormat",
+    "입력 파일 지정: True (경로 입력 후 확인)",
+    "배치 진행 확인",
+    "출력 항목 6개 선택",
+    "Start Batch"
+   ],
+   "error": null
+  },
+  {
+   "module": "WATERNT",
+   "executable": "WATERNT.exe",
+   "exe_sha256": "f2121f1efda28a4b03c2e5c3971e242c2b3ecae6b455dcb1fc69ba0c3396075e",
+   "properties": [
+    "water_solubility"
+   ],
+   "priority": "optional",
+   "invocation": "공식 BatchMode 메뉴 (SMILES 배치, 명령 ID 45)",
+   "status": "success",
+   "window_title": "WATERNT v1.02",
+   "batch_options": {
+    "Mark for Batch Output": false,
+    "Estimated WatSol": true,
+    "Experimental WatSol": true,
+    "Summary Output": true,
+    "Full Output": true
+   },
+   "output_files": [
+    {
+     "name": "WATERNT_BATCH01.OUT",
+     "relative_path": "raw/WATERNT_BATCH01.OUT",
+     "bytes": 11469,
+     "sha256": "d3f98738a58f924cbba2c3634a06a7a855a6cb9db25b82df79e9cc5cf81f519a"
+    }
+   ],
+   "steps": [
+    "메인 창 확인: WATERNT v1.02",
+    "입력 형식: StringFormat",
+    "입력 파일 지정: True (경로 입력 후 확인)",
+    "배치 진행 확인",
+    "출력 항목 5개 선택",
+    "Start Batch"
+   ],
+   "error": null
+  }
+ ],
+ "success_criterion": "프로그램이 떴다는 사실이나 종료 코드만으로 성공으로 보지 않는다. 실제 출력 파일이 생성되고 내용이 파싱되어야 성공이다.",
+ "installation_status": "available",
+ "summary": {
+  "modules_run": 4,
+  "modules_succeeded": 4,
+  "required_succeeded": true
+ }
+}

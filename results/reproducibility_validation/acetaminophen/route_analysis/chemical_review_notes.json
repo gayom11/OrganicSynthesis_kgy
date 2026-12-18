@@ -1,0 +1,1927 @@
+{
+  "generated_at": "2026-12-17T10:52:33Z",
+  "reaction_count": 71,
+  "status_counts": {
+    "plausible_but_unverified": 63,
+    "requires_review": 8
+  },
+  "review_aspect_counts": {
+    "템플릿 선례 부족": 8
+  },
+  "condition_prediction_linked_reactions": [
+    "X019",
+    "X020"
+  ],
+  "evaluation_rules": [
+    "원자 매핑으로 결합 변화를 확인할 수 있으면 구조적 근거로 삼는다",
+    "템플릿 등장 횟수가 50 회 미만이면 선례 부족으로 본다",
+    "황 함유 기질과 금속 촉매 교차결합이 겹치면 촉매 피독을 검토 요인으로 둔다",
+    "친핵체에 반응 가능한 자리가 둘 이상이면 위치선택성·과반응을 검토 요인으로 둔다",
+    "SNAr 후보인데 강한 전자끌개가 없으면 활성화 부족으로 둔다",
+    "다이아조늄 경유 반응은 조작 수가 과소 표시된 것으로 둔다",
+    "이중 N-알킬화 고리화는 분자간 경쟁 반응을 검토 요인으로 둔다",
+    "아릴 플루오라이드를 금속 촉매 교차결합 기질로 제안하면 적합성을 낮게 본다"
+  ],
+  "notices": [
+    "이 Phase 에서는 supported 상태를 부여하지 않았다. 실험 근거나 문헌 검증을 수행하지 않았기 때문이다.",
+    "ASKCOS·Parrot 에서 조건을 예측할 수 있다는 이유만으로 반응의 타당성이 검증되었다고 표시하지 않았다.",
+    "Phase 1 조건 예측 결과는 정규화된 반응이 정확히 일치하는 단계에만 연결했다. 다른 경로로 옮기지 않았다.",
+    "검토 요인은 구조적 근거에 따른 의견이며 실험 결과가 아니다."
+  ],
+  "reactions": [
+    {
+      "reaction_id": "X001",
+      "reaction_smiles": "CC(=O)OC(C)=O.Nc1ccc(O)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "reaction_class": "C-N 결합 형성",
+      "named_reaction_top": null,
+      "feasibility_status": "plausible_but_unverified",
+      "status_reason": "구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다",
+      "structural_support": [
+        {
+          "aspect": "결합 변화 근거",
+          "detail": "원자 매핑으로 형성·절단 결합을 확인했다 (form:C-N|break:-)"
+        },
+        {
+          "aspect": "반응 분류 신뢰도",
+          "detail": "결합 변화 기반 일반 분류의 신뢰도가 high 이다 (C-N 결합 형성)"
+        },
+        {
+          "aspect": "템플릿 선례",
+          "detail": "USPTO 템플릿 라이브러리 등장 횟수 1706 회"
+        }
+      ],
+      "review_findings": [],
+      "high_severity_count": 0,
+      "medium_severity_count": 0,
+      "low_severity_count": 0,
+      "condition_prediction_linked": false,
+      "literature_verification_status": "not_performed"
+    },
+    {
+      "reaction_id": "X002",
+      "reaction_smiles": "CC(=O)OC(C)=O.O=[N+]([O-])c1ccc(O)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "reaction_class": "C-N 결합 형성",
+      "named_reaction_top": null,
+      "feasibility_status": "plausible_but_unverified",
+      "status_reason": "구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다",
+      "structural_support": [
+        {
+          "aspect": "결합 변화 근거",
+          "detail": "원자 매핑으로 형성·절단 결합을 확인했다 (form:C-N|break:-)"
+        },
+        {
+          "aspect": "반응 분류 신뢰도",
+          "detail": "결합 변화 기반 일반 분류의 신뢰도가 high 이다 (C-N 결합 형성)"
+        },
+        {
+          "aspect": "템플릿 선례",
+          "detail": "USPTO 템플릿 라이브러리 등장 횟수 170 회"
+        }
+      ],
+      "review_findings": [],
+      "high_severity_count": 0,
+      "medium_severity_count": 0,
+      "low_severity_count": 0,
+      "condition_prediction_linked": false,
+      "literature_verification_status": "not_performed"
+    },
+    {
+      "reaction_id": "X003",
+      "reaction_smiles": "COc1ccc(NC(C)=O)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "reaction_class": "작용기 변환",
+      "named_reaction_top": null,
+      "feasibility_status": "plausible_but_unverified",
+      "status_reason": "구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다",
+      "structural_support": [
+        {
+          "aspect": "결합 변화 근거",
+          "detail": "원자 매핑으로 형성·절단 결합을 확인했다 (form:-|break:-)"
+        },
+        {
+          "aspect": "템플릿 선례",
+          "detail": "USPTO 템플릿 라이브러리 등장 횟수 13100 회"
+        }
+      ],
+      "review_findings": [],
+      "high_severity_count": 0,
+      "medium_severity_count": 0,
+      "low_severity_count": 0,
+      "condition_prediction_linked": false,
+      "literature_verification_status": "not_performed"
+    },
+    {
+      "reaction_id": "X004",
+      "reaction_smiles": "CC(=O)Cl.Nc1ccc(O)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "reaction_class": "C-N 결합 형성",
+      "named_reaction_top": null,
+      "feasibility_status": "plausible_but_unverified",
+      "status_reason": "구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다",
+      "structural_support": [
+        {
+          "aspect": "결합 변화 근거",
+          "detail": "원자 매핑으로 형성·절단 결합을 확인했다 (form:C-N|break:-)"
+        },
+        {
+          "aspect": "반응 분류 신뢰도",
+          "detail": "결합 변화 기반 일반 분류의 신뢰도가 high 이다 (C-N 결합 형성)"
+        },
+        {
+          "aspect": "템플릿 선례",
+          "detail": "USPTO 템플릿 라이브러리 등장 횟수 5220 회"
+        }
+      ],
+      "review_findings": [],
+      "high_severity_count": 0,
+      "medium_severity_count": 0,
+      "low_severity_count": 0,
+      "condition_prediction_linked": false,
+      "literature_verification_status": "not_performed"
+    },
+    {
+      "reaction_id": "X005",
+      "reaction_smiles": "CC(=O)Nc1ccc(OC(C)=O)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "reaction_class": "작용기 변환",
+      "named_reaction_top": null,
+      "feasibility_status": "plausible_but_unverified",
+      "status_reason": "구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다",
+      "structural_support": [
+        {
+          "aspect": "결합 변화 근거",
+          "detail": "원자 매핑으로 형성·절단 결합을 확인했다 (form:-|break:-)"
+        },
+        {
+          "aspect": "템플릿 선례",
+          "detail": "USPTO 템플릿 라이브러리 등장 횟수 964 회"
+        }
+      ],
+      "review_findings": [],
+      "high_severity_count": 0,
+      "medium_severity_count": 0,
+      "low_severity_count": 0,
+      "condition_prediction_linked": false,
+      "literature_verification_status": "not_performed"
+    },
+    {
+      "reaction_id": "X006",
+      "reaction_smiles": "CC(=O)Nc1ccc(OCc2ccccc2)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "reaction_class": "작용기 변환",
+      "named_reaction_top": null,
+      "feasibility_status": "plausible_but_unverified",
+      "status_reason": "구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다",
+      "structural_support": [
+        {
+          "aspect": "결합 변화 근거",
+          "detail": "원자 매핑으로 형성·절단 결합을 확인했다 (form:-|break:-)"
+        },
+        {
+          "aspect": "템플릿 선례",
+          "detail": "USPTO 템플릿 라이브러리 등장 횟수 6005 회"
+        }
+      ],
+      "review_findings": [],
+      "high_severity_count": 0,
+      "medium_severity_count": 0,
+      "low_severity_count": 0,
+      "condition_prediction_linked": false,
+      "literature_verification_status": "not_performed"
+    },
+    {
+      "reaction_id": "X007",
+      "reaction_smiles": "COCOc1ccc(NC(C)=O)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "reaction_class": "작용기 변환",
+      "named_reaction_top": null,
+      "feasibility_status": "plausible_but_unverified",
+      "status_reason": "구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다",
+      "structural_support": [
+        {
+          "aspect": "결합 변화 근거",
+          "detail": "원자 매핑으로 형성·절단 결합을 확인했다 (form:-|break:-)"
+        },
+        {
+          "aspect": "템플릿 선례",
+          "detail": "USPTO 템플릿 라이브러리 등장 횟수 634 회"
+        }
+      ],
+      "review_findings": [],
+      "high_severity_count": 0,
+      "medium_severity_count": 0,
+      "low_severity_count": 0,
+      "condition_prediction_linked": false,
+      "literature_verification_status": "not_performed"
+    },
+    {
+      "reaction_id": "X008",
+      "reaction_smiles": "CC(=O)O.O=[N+]([O-])c1ccc(O)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "reaction_class": "C-N 결합 형성",
+      "named_reaction_top": null,
+      "feasibility_status": "requires_review",
+      "status_reason": "검토가 필요한 요인이 있다",
+      "structural_support": [
+        {
+          "aspect": "결합 변화 근거",
+          "detail": "원자 매핑으로 형성·절단 결합을 확인했다 (form:C-N|break:-)"
+        },
+        {
+          "aspect": "반응 분류 신뢰도",
+          "detail": "결합 변화 기반 일반 분류의 신뢰도가 high 이다 (C-N 결합 형성)"
+        }
+      ],
+      "review_findings": [
+        {
+          "aspect": "템플릿 선례 부족",
+          "detail": "템플릿 등장 횟수가 32 회로 적다. 일반화하기 어렵다.",
+          "severity": "medium"
+        }
+      ],
+      "high_severity_count": 0,
+      "medium_severity_count": 1,
+      "low_severity_count": 0,
+      "condition_prediction_linked": false,
+      "literature_verification_status": "not_performed"
+    },
+    {
+      "reaction_id": "X009",
+      "reaction_smiles": "CC(=O)O.Nc1ccc(O)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "reaction_class": "C-N 결합 형성",
+      "named_reaction_top": null,
+      "feasibility_status": "plausible_but_unverified",
+      "status_reason": "구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다",
+      "structural_support": [
+        {
+          "aspect": "결합 변화 근거",
+          "detail": "원자 매핑으로 형성·절단 결합을 확인했다 (form:C-N|break:-)"
+        },
+        {
+          "aspect": "반응 분류 신뢰도",
+          "detail": "결합 변화 기반 일반 분류의 신뢰도가 high 이다 (C-N 결합 형성)"
+        },
+        {
+          "aspect": "템플릿 선례",
+          "detail": "USPTO 템플릿 라이브러리 등장 횟수 5693 회"
+        }
+      ],
+      "review_findings": [],
+      "high_severity_count": 0,
+      "medium_severity_count": 0,
+      "low_severity_count": 0,
+      "condition_prediction_linked": false,
+      "literature_verification_status": "not_performed"
+    },
+    {
+      "reaction_id": "X010",
+      "reaction_smiles": "CC(=O)Nc1ccc(OC(C)(C)C)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "reaction_class": "작용기 변환",
+      "named_reaction_top": null,
+      "feasibility_status": "plausible_but_unverified",
+      "status_reason": "구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다",
+      "structural_support": [
+        {
+          "aspect": "결합 변화 근거",
+          "detail": "원자 매핑으로 형성·절단 결합을 확인했다 (form:-|break:-)"
+        },
+        {
+          "aspect": "템플릿 선례",
+          "detail": "USPTO 템플릿 라이브러리 등장 횟수 61 회"
+        }
+      ],
+      "review_findings": [],
+      "high_severity_count": 0,
+      "medium_severity_count": 0,
+      "low_severity_count": 0,
+      "condition_prediction_linked": false,
+      "literature_verification_status": "not_performed"
+    },
+    {
+      "reaction_id": "X011",
+      "reaction_smiles": "CC(N)=O.Oc1ccc(Br)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "reaction_class": "C-N 결합 형성",
+      "named_reaction_top": "Buchwald-Hartwig amination (Pd 촉매 C-N 교차결합)",
+      "feasibility_status": "plausible_but_unverified",
+      "status_reason": "구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다",
+      "structural_support": [
+        {
+          "aspect": "결합 변화 근거",
+          "detail": "원자 매핑으로 형성·절단 결합을 확인했다 (form:C-N|break:-)"
+        },
+        {
+          "aspect": "반응 분류 신뢰도",
+          "detail": "결합 변화 기반 일반 분류의 신뢰도가 high 이다 (C-N 결합 형성)"
+        },
+        {
+          "aspect": "템플릿 선례",
+          "detail": "USPTO 템플릿 라이브러리 등장 횟수 117 회"
+        }
+      ],
+      "review_findings": [],
+      "high_severity_count": 0,
+      "medium_severity_count": 0,
+      "low_severity_count": 0,
+      "condition_prediction_linked": false,
+      "literature_verification_status": "not_performed"
+    },
+    {
+      "reaction_id": "X012",
+      "reaction_smiles": "CC(=O)Cl.O=[N+]([O-])c1ccc(O)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "reaction_class": "C-N 결합 형성",
+      "named_reaction_top": null,
+      "feasibility_status": "requires_review",
+      "status_reason": "검토가 필요한 요인이 있다",
+      "structural_support": [
+        {
+          "aspect": "결합 변화 근거",
+          "detail": "원자 매핑으로 형성·절단 결합을 확인했다 (form:C-N|break:-)"
+        },
+        {
+          "aspect": "반응 분류 신뢰도",
+          "detail": "결합 변화 기반 일반 분류의 신뢰도가 high 이다 (C-N 결합 형성)"
+        }
+      ],
+      "review_findings": [
+        {
+          "aspect": "템플릿 선례 부족",
+          "detail": "템플릿 등장 횟수가 27 회로 적다. 일반화하기 어렵다.",
+          "severity": "medium"
+        }
+      ],
+      "high_severity_count": 0,
+      "medium_severity_count": 1,
+      "low_severity_count": 0,
+      "condition_prediction_linked": false,
+      "literature_verification_status": "not_performed"
+    },
+    {
+      "reaction_id": "X013",
+      "reaction_smiles": "C=CCOc1ccc(NC(C)=O)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "reaction_class": "작용기 변환",
+      "named_reaction_top": null,
+      "feasibility_status": "plausible_but_unverified",
+      "status_reason": "구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다",
+      "structural_support": [
+        {
+          "aspect": "결합 변화 근거",
+          "detail": "원자 매핑으로 형성·절단 결합을 확인했다 (form:-|break:-)"
+        },
+        {
+          "aspect": "템플릿 선례",
+          "detail": "USPTO 템플릿 라이브러리 등장 횟수 133 회"
+        }
+      ],
+      "review_findings": [],
+      "high_severity_count": 0,
+      "medium_severity_count": 0,
+      "low_severity_count": 0,
+      "condition_prediction_linked": false,
+      "literature_verification_status": "not_performed"
+    },
+    {
+      "reaction_id": "X014",
+      "reaction_smiles": "CC(=O)Nc1ccc(N)cc1.NC(N)=O>>CC(=O)Nc1ccc(O)cc1",
+      "reaction_class": "C-O 결합 형성",
+      "named_reaction_top": null,
+      "feasibility_status": "plausible_but_unverified",
+      "status_reason": "구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다",
+      "structural_support": [
+        {
+          "aspect": "결합 변화 근거",
+          "detail": "원자 매핑으로 형성·절단 결합을 확인했다 (form:C-O|break:-)"
+        },
+        {
+          "aspect": "반응 분류 신뢰도",
+          "detail": "결합 변화 기반 일반 분류의 신뢰도가 high 이다 (C-O 결합 형성)"
+        },
+        {
+          "aspect": "템플릿 선례",
+          "detail": "USPTO 템플릿 라이브러리 등장 횟수 65 회"
+        }
+      ],
+      "review_findings": [],
+      "high_severity_count": 0,
+      "medium_severity_count": 0,
+      "low_severity_count": 0,
+      "condition_prediction_linked": false,
+      "literature_verification_status": "not_performed"
+    },
+    {
+      "reaction_id": "X015",
+      "reaction_smiles": "CC(=O)Nc1ccc(C=O)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "reaction_class": "C-O 결합 형성",
+      "named_reaction_top": null,
+      "feasibility_status": "plausible_but_unverified",
+      "status_reason": "구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다",
+      "structural_support": [
+        {
+          "aspect": "결합 변화 근거",
+          "detail": "원자 매핑으로 형성·절단 결합을 확인했다 (form:C-O|break:-)"
+        },
+        {
+          "aspect": "반응 분류 신뢰도",
+          "detail": "결합 변화 기반 일반 분류의 신뢰도가 high 이다 (C-O 결합 형성)"
+        },
+        {
+          "aspect": "템플릿 선례",
+          "detail": "USPTO 템플릿 라이브러리 등장 횟수 137 회"
+        }
+      ],
+      "review_findings": [],
+      "high_severity_count": 0,
+      "medium_severity_count": 0,
+      "low_severity_count": 0,
+      "condition_prediction_linked": false,
+      "literature_verification_status": "not_performed"
+    },
+    {
+      "reaction_id": "X016",
+      "reaction_smiles": "CC(=O)n1ccnc1.Nc1ccc(O)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "reaction_class": "C-N 결합 형성",
+      "named_reaction_top": null,
+      "feasibility_status": "requires_review",
+      "status_reason": "검토가 필요한 요인이 있다",
+      "structural_support": [
+        {
+          "aspect": "결합 변화 근거",
+          "detail": "원자 매핑으로 형성·절단 결합을 확인했다 (form:C-N|break:-)"
+        },
+        {
+          "aspect": "반응 분류 신뢰도",
+          "detail": "결합 변화 기반 일반 분류의 신뢰도가 high 이다 (C-N 결합 형성)"
+        }
+      ],
+      "review_findings": [
+        {
+          "aspect": "템플릿 선례 부족",
+          "detail": "템플릿 등장 횟수가 4 회로 적다. 일반화하기 어렵다.",
+          "severity": "medium"
+        }
+      ],
+      "high_severity_count": 0,
+      "medium_severity_count": 1,
+      "low_severity_count": 0,
+      "condition_prediction_linked": false,
+      "literature_verification_status": "not_performed"
+    },
+    {
+      "reaction_id": "X017",
+      "reaction_smiles": "COC(=O)Oc1ccc(NC(C)=O)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "reaction_class": "작용기 변환",
+      "named_reaction_top": null,
+      "feasibility_status": "plausible_but_unverified",
+      "status_reason": "구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다",
+      "structural_support": [
+        {
+          "aspect": "결합 변화 근거",
+          "detail": "원자 매핑으로 형성·절단 결합을 확인했다 (form:-|break:-)"
+        },
+        {
+          "aspect": "템플릿 선례",
+          "detail": "USPTO 템플릿 라이브러리 등장 횟수 174 회"
+        }
+      ],
+      "review_findings": [],
+      "high_severity_count": 0,
+      "medium_severity_count": 0,
+      "low_severity_count": 0,
+      "condition_prediction_linked": false,
+      "literature_verification_status": "not_performed"
+    },
+    {
+      "reaction_id": "X018",
+      "reaction_smiles": "CC(=O)Nc1ccc(O)c(Br)c1>>CC(=O)Nc1ccc(O)cc1",
+      "reaction_class": "작용기 변환",
+      "named_reaction_top": null,
+      "feasibility_status": "plausible_but_unverified",
+      "status_reason": "구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다",
+      "structural_support": [
+        {
+          "aspect": "결합 변화 근거",
+          "detail": "원자 매핑으로 형성·절단 결합을 확인했다 (form:-|break:-)"
+        },
+        {
+          "aspect": "템플릿 선례",
+          "detail": "USPTO 템플릿 라이브러리 등장 횟수 433 회"
+        }
+      ],
+      "review_findings": [],
+      "high_severity_count": 0,
+      "medium_severity_count": 0,
+      "low_severity_count": 0,
+      "condition_prediction_linked": false,
+      "literature_verification_status": "not_performed"
+    },
+    {
+      "reaction_id": "X019",
+      "reaction_smiles": "CC(=O)Nc1ccc(O)cc1Br>>CC(=O)Nc1ccc(O)cc1",
+      "reaction_class": "작용기 변환",
+      "named_reaction_top": null,
+      "feasibility_status": "plausible_but_unverified",
+      "status_reason": "구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다",
+      "structural_support": [
+        {
+          "aspect": "결합 변화 근거",
+          "detail": "원자 매핑으로 형성·절단 결합을 확인했다 (form:-|break:-)"
+        },
+        {
+          "aspect": "템플릿 선례",
+          "detail": "USPTO 템플릿 라이브러리 등장 횟수 433 회"
+        }
+      ],
+      "review_findings": [],
+      "high_severity_count": 0,
+      "medium_severity_count": 0,
+      "low_severity_count": 0,
+      "condition_prediction_linked": true,
+      "literature_verification_status": "not_performed",
+      "condition_prediction_note": "Phase 1 에서 이 반응에 대해 ASKCOS·Parrot 조건 예측을 실행했다. 조건을 예측할 수 있다는 사실이 반응의 타당성을 검증하지는 않는다."
+    },
+    {
+      "reaction_id": "X020",
+      "reaction_smiles": "CC(=O)OC(C)=O.Nc1ccc(O)cc1Br>>CC(=O)Nc1ccc(O)cc1Br",
+      "reaction_class": "C-N 결합 형성",
+      "named_reaction_top": null,
+      "feasibility_status": "plausible_but_unverified",
+      "status_reason": "구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다",
+      "structural_support": [
+        {
+          "aspect": "결합 변화 근거",
+          "detail": "원자 매핑으로 형성·절단 결합을 확인했다 (form:C-N|break:-)"
+        },
+        {
+          "aspect": "반응 분류 신뢰도",
+          "detail": "결합 변화 기반 일반 분류의 신뢰도가 high 이다 (C-N 결합 형성)"
+        },
+        {
+          "aspect": "템플릿 선례",
+          "detail": "USPTO 템플릿 라이브러리 등장 횟수 1706 회"
+        }
+      ],
+      "review_findings": [],
+      "high_severity_count": 0,
+      "medium_severity_count": 0,
+      "low_severity_count": 0,
+      "condition_prediction_linked": true,
+      "literature_verification_status": "not_performed",
+      "condition_prediction_note": "Phase 1 에서 이 반응에 대해 ASKCOS·Parrot 조건 예측을 실행했다. 조건을 예측할 수 있다는 사실이 반응의 타당성을 검증하지는 않는다."
+    },
+    {
+      "reaction_id": "X021",
+      "reaction_smiles": "CC(=O)Cl.Nc1ccc(O)cc1Br>>CC(=O)Nc1ccc(O)cc1Br",
+      "reaction_class": "C-N 결합 형성",
+      "named_reaction_top": null,
+      "feasibility_status": "plausible_but_unverified",
+      "status_reason": "구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다",
+      "structural_support": [
+        {
+          "aspect": "결합 변화 근거",
+          "detail": "원자 매핑으로 형성·절단 결합을 확인했다 (form:C-N|break:-)"
+        },
+        {
+          "aspect": "반응 분류 신뢰도",
+          "detail": "결합 변화 기반 일반 분류의 신뢰도가 high 이다 (C-N 결합 형성)"
+        },
+        {
+          "aspect": "템플릿 선례",
+          "detail": "USPTO 템플릿 라이브러리 등장 횟수 5220 회"
+        }
+      ],
+      "review_findings": [],
+      "high_severity_count": 0,
+      "medium_severity_count": 0,
+      "low_severity_count": 0,
+      "condition_prediction_linked": false,
+      "literature_verification_status": "not_performed"
+    },
+    {
+      "reaction_id": "X022",
+      "reaction_smiles": "CC(=O)OC(C)=O.O=[N+]([O-])c1ccc(O)cc1Br>>CC(=O)Nc1ccc(O)cc1Br",
+      "reaction_class": "C-N 결합 형성",
+      "named_reaction_top": null,
+      "feasibility_status": "plausible_but_unverified",
+      "status_reason": "구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다",
+      "structural_support": [
+        {
+          "aspect": "결합 변화 근거",
+          "detail": "원자 매핑으로 형성·절단 결합을 확인했다 (form:C-N|break:-)"
+        },
+        {
+          "aspect": "반응 분류 신뢰도",
+          "detail": "결합 변화 기반 일반 분류의 신뢰도가 high 이다 (C-N 결합 형성)"
+        },
+        {
+          "aspect": "템플릿 선례",
+          "detail": "USPTO 템플릿 라이브러리 등장 횟수 170 회"
+        }
+      ],
+      "review_findings": [],
+      "high_severity_count": 0,
+      "medium_severity_count": 0,
+      "low_severity_count": 0,
+      "condition_prediction_linked": false,
+      "literature_verification_status": "not_performed"
+    },
+    {
+      "reaction_id": "X023",
+      "reaction_smiles": "COc1ccc(NC(C)=O)c(Br)c1>>CC(=O)Nc1ccc(O)cc1Br",
+      "reaction_class": "작용기 변환",
+      "named_reaction_top": null,
+      "feasibility_status": "plausible_but_unverified",
+      "status_reason": "구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다",
+      "structural_support": [
+        {
+          "aspect": "결합 변화 근거",
+          "detail": "원자 매핑으로 형성·절단 결합을 확인했다 (form:-|break:-)"
+        },
+        {
+          "aspect": "템플릿 선례",
+          "detail": "USPTO 템플릿 라이브러리 등장 횟수 13100 회"
+        }
+      ],
+      "review_findings": [],
+      "high_severity_count": 0,
+      "medium_severity_count": 0,
+      "low_severity_count": 0,
+      "condition_prediction_linked": false,
+      "literature_verification_status": "not_performed"
+    },
+    {
+      "reaction_id": "X024",
+      "reaction_smiles": "CC(=O)Nc1ccc(N)cc1.O=NO>>CC(=O)Nc1ccc(O)cc1",
+      "reaction_class": "C-O 결합 형성",
+      "named_reaction_top": null,
+      "feasibility_status": "plausible_but_unverified",
+      "status_reason": "구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다",
+      "structural_support": [
+        {
+          "aspect": "결합 변화 근거",
+          "detail": "원자 매핑으로 형성·절단 결합을 확인했다 (form:C-O|break:-)"
+        },
+        {
+          "aspect": "반응 분류 신뢰도",
+          "detail": "결합 변화 기반 일반 분류의 신뢰도가 high 이다 (C-O 결합 형성)"
+        },
+        {
+          "aspect": "템플릿 선례",
+          "detail": "USPTO 템플릿 라이브러리 등장 횟수 223 회"
+        }
+      ],
+      "review_findings": [],
+      "high_severity_count": 0,
+      "medium_severity_count": 0,
+      "low_severity_count": 0,
+      "condition_prediction_linked": false,
+      "literature_verification_status": "not_performed"
+    },
+    {
+      "reaction_id": "X025",
+      "reaction_smiles": "O=NOCc1ccccc1>>O=NO",
+      "reaction_class": "작용기 변환",
+      "named_reaction_top": null,
+      "feasibility_status": "requires_review",
+      "status_reason": "검토가 필요한 요인이 있다",
+      "structural_support": [
+        {
+          "aspect": "결합 변화 근거",
+          "detail": "원자 매핑으로 형성·절단 결합을 확인했다 (form:-|break:-)"
+        }
+      ],
+      "review_findings": [
+        {
+          "aspect": "템플릿 선례 부족",
+          "detail": "템플릿 등장 횟수가 16 회로 적다. 일반화하기 어렵다.",
+          "severity": "medium"
+        }
+      ],
+      "high_severity_count": 0,
+      "medium_severity_count": 1,
+      "low_severity_count": 0,
+      "condition_prediction_linked": false,
+      "literature_verification_status": "not_performed"
+    },
+    {
+      "reaction_id": "X026",
+      "reaction_smiles": "CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "reaction_class": "작용기 변환",
+      "named_reaction_top": null,
+      "feasibility_status": "plausible_but_unverified",
+      "status_reason": "구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다",
+      "structural_support": [
+        {
+          "aspect": "결합 변화 근거",
+          "detail": "원자 매핑으로 형성·절단 결합을 확인했다 (form:-|break:-)"
+        },
+        {
+          "aspect": "템플릿 선례",
+          "detail": "USPTO 템플릿 라이브러리 등장 횟수 111 회"
+        }
+      ],
+      "review_findings": [],
+      "high_severity_count": 0,
+      "medium_severity_count": 0,
+      "low_severity_count": 0,
+      "condition_prediction_linked": false,
+      "literature_verification_status": "not_performed"
+    },
+    {
+      "reaction_id": "X027",
+      "reaction_smiles": "CC(=O)OC(C)=O.Nc1ccc(OC(=O)c2ccccc2)cc1>>CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1",
+      "reaction_class": "C-N 결합 형성",
+      "named_reaction_top": null,
+      "feasibility_status": "plausible_but_unverified",
+      "status_reason": "구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다",
+      "structural_support": [
+        {
+          "aspect": "결합 변화 근거",
+          "detail": "원자 매핑으로 형성·절단 결합을 확인했다 (form:C-N|break:-)"
+        },
+        {
+          "aspect": "반응 분류 신뢰도",
+          "detail": "결합 변화 기반 일반 분류의 신뢰도가 high 이다 (C-N 결합 형성)"
+        },
+        {
+          "aspect": "템플릿 선례",
+          "detail": "USPTO 템플릿 라이브러리 등장 횟수 1706 회"
+        }
+      ],
+      "review_findings": [],
+      "high_severity_count": 0,
+      "medium_severity_count": 0,
+      "low_severity_count": 0,
+      "condition_prediction_linked": false,
+      "literature_verification_status": "not_performed"
+    },
+    {
+      "reaction_id": "X028",
+      "reaction_smiles": "CC(=O)Cl.Nc1ccc(OC(=O)c2ccccc2)cc1>>CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1",
+      "reaction_class": "C-N 결합 형성",
+      "named_reaction_top": null,
+      "feasibility_status": "plausible_but_unverified",
+      "status_reason": "구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다",
+      "structural_support": [
+        {
+          "aspect": "결합 변화 근거",
+          "detail": "원자 매핑으로 형성·절단 결합을 확인했다 (form:C-N|break:-)"
+        },
+        {
+          "aspect": "반응 분류 신뢰도",
+          "detail": "결합 변화 기반 일반 분류의 신뢰도가 high 이다 (C-N 결합 형성)"
+        },
+        {
+          "aspect": "템플릿 선례",
+          "detail": "USPTO 템플릿 라이브러리 등장 횟수 5220 회"
+        }
+      ],
+      "review_findings": [],
+      "high_severity_count": 0,
+      "medium_severity_count": 0,
+      "low_severity_count": 0,
+      "condition_prediction_linked": false,
+      "literature_verification_status": "not_performed"
+    },
+    {
+      "reaction_id": "X029",
+      "reaction_smiles": "CC(=O)OC(C)=O.O=C(Oc1ccc([N+](=O)[O-])cc1)c1ccccc1>>CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1",
+      "reaction_class": "C-N 결합 형성",
+      "named_reaction_top": null,
+      "feasibility_status": "plausible_but_unverified",
+      "status_reason": "구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다",
+      "structural_support": [
+        {
+          "aspect": "결합 변화 근거",
+          "detail": "원자 매핑으로 형성·절단 결합을 확인했다 (form:C-N|break:-)"
+        },
+        {
+          "aspect": "반응 분류 신뢰도",
+          "detail": "결합 변화 기반 일반 분류의 신뢰도가 high 이다 (C-N 결합 형성)"
+        },
+        {
+          "aspect": "템플릿 선례",
+          "detail": "USPTO 템플릿 라이브러리 등장 횟수 170 회"
+        }
+      ],
+      "review_findings": [],
+      "high_severity_count": 0,
+      "medium_severity_count": 0,
+      "low_severity_count": 0,
+      "condition_prediction_linked": false,
+      "literature_verification_status": "not_performed"
+    },
+    {
+      "reaction_id": "X030",
+      "reaction_smiles": "CC(=O)Nc1ccc(OC2CCCCO2)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "reaction_class": "작용기 변환",
+      "named_reaction_top": null,
+      "feasibility_status": "plausible_but_unverified",
+      "status_reason": "구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다",
+      "structural_support": [
+        {
+          "aspect": "결합 변화 근거",
+          "detail": "원자 매핑으로 형성·절단 결합을 확인했다 (form:-|break:-)"
+        },
+        {
+          "aspect": "템플릿 선례",
+          "detail": "USPTO 템플릿 라이브러리 등장 횟수 176 회"
+        }
+      ],
+      "review_findings": [],
+      "high_severity_count": 0,
+      "medium_severity_count": 0,
+      "low_severity_count": 0,
+      "condition_prediction_linked": false,
+      "literature_verification_status": "not_performed"
+    },
+    {
+      "reaction_id": "X031",
+      "reaction_smiles": "CC(=O)OC(C)=O.O=[N+]([O-])c1ccc(OC2CCCCO2)cc1>>CC(=O)Nc1ccc(OC2CCCCO2)cc1",
+      "reaction_class": "C-N 결합 형성",
+      "named_reaction_top": null,
+      "feasibility_status": "plausible_but_unverified",
+      "status_reason": "구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다",
+      "structural_support": [
+        {
+          "aspect": "결합 변화 근거",
+          "detail": "원자 매핑으로 형성·절단 결합을 확인했다 (form:C-N|break:-)"
+        },
+        {
+          "aspect": "반응 분류 신뢰도",
+          "detail": "결합 변화 기반 일반 분류의 신뢰도가 high 이다 (C-N 결합 형성)"
+        },
+        {
+          "aspect": "템플릿 선례",
+          "detail": "USPTO 템플릿 라이브러리 등장 횟수 170 회"
+        }
+      ],
+      "review_findings": [],
+      "high_severity_count": 0,
+      "medium_severity_count": 0,
+      "low_severity_count": 0,
+      "condition_prediction_linked": false,
+      "literature_verification_status": "not_performed"
+    },
+    {
+      "reaction_id": "X032",
+      "reaction_smiles": "C1=COCCC1.O=[N+]([O-])c1ccc(O)cc1>>O=[N+]([O-])c1ccc(OC2CCCCO2)cc1",
+      "reaction_class": "C-O 결합 형성",
+      "named_reaction_top": null,
+      "feasibility_status": "plausible_but_unverified",
+      "status_reason": "구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다",
+      "structural_support": [
+        {
+          "aspect": "결합 변화 근거",
+          "detail": "원자 매핑으로 형성·절단 결합을 확인했다 (form:C-O|break:-)"
+        },
+        {
+          "aspect": "반응 분류 신뢰도",
+          "detail": "결합 변화 기반 일반 분류의 신뢰도가 high 이다 (C-O 결합 형성)"
+        },
+        {
+          "aspect": "템플릿 선례",
+          "detail": "USPTO 템플릿 라이브러리 등장 횟수 293 회"
+        }
+      ],
+      "review_findings": [],
+      "high_severity_count": 0,
+      "medium_severity_count": 0,
+      "low_severity_count": 0,
+      "condition_prediction_linked": false,
+      "literature_verification_status": "not_performed"
+    },
+    {
+      "reaction_id": "X033",
+      "reaction_smiles": "CC(=O)O.O=[N+]([O-])c1ccc(OC2CCCCO2)cc1>>CC(=O)Nc1ccc(OC2CCCCO2)cc1",
+      "reaction_class": "C-N 결합 형성",
+      "named_reaction_top": null,
+      "feasibility_status": "requires_review",
+      "status_reason": "검토가 필요한 요인이 있다",
+      "structural_support": [
+        {
+          "aspect": "결합 변화 근거",
+          "detail": "원자 매핑으로 형성·절단 결합을 확인했다 (form:C-N|break:-)"
+        },
+        {
+          "aspect": "반응 분류 신뢰도",
+          "detail": "결합 변화 기반 일반 분류의 신뢰도가 high 이다 (C-N 결합 형성)"
+        }
+      ],
+      "review_findings": [
+        {
+          "aspect": "템플릿 선례 부족",
+          "detail": "템플릿 등장 횟수가 7 회로 적다. 일반화하기 어렵다.",
+          "severity": "medium"
+        }
+      ],
+      "high_severity_count": 0,
+      "medium_severity_count": 1,
+      "low_severity_count": 0,
+      "condition_prediction_linked": false,
+      "literature_verification_status": "not_performed"
+    },
+    {
+      "reaction_id": "X034",
+      "reaction_smiles": "CC(=O)Cl.O=[N+]([O-])c1ccc(OC2CCCCO2)cc1>>CC(=O)Nc1ccc(OC2CCCCO2)cc1",
+      "reaction_class": "C-N 결합 형성",
+      "named_reaction_top": null,
+      "feasibility_status": "requires_review",
+      "status_reason": "검토가 필요한 요인이 있다",
+      "structural_support": [
+        {
+          "aspect": "결합 변화 근거",
+          "detail": "원자 매핑으로 형성·절단 결합을 확인했다 (form:C-N|break:-)"
+        },
+        {
+          "aspect": "반응 분류 신뢰도",
+          "detail": "결합 변화 기반 일반 분류의 신뢰도가 high 이다 (C-N 결합 형성)"
+        }
+      ],
+      "review_findings": [
+        {
+          "aspect": "템플릿 선례 부족",
+          "detail": "템플릿 등장 횟수가 27 회로 적다. 일반화하기 어렵다.",
+          "severity": "medium"
+        }
+      ],
+      "high_severity_count": 0,
+      "medium_severity_count": 1,
+      "low_severity_count": 0,
+      "condition_prediction_linked": false,
+      "literature_verification_status": "not_performed"
+    },
+    {
+      "reaction_id": "X035",
+      "reaction_smiles": "CC(N)=O.O=C(Oc1ccc(Br)cc1)c1ccccc1>>CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1",
+      "reaction_class": "C-N 결합 형성",
+      "named_reaction_top": "Buchwald-Hartwig amination (Pd 촉매 C-N 교차결합)",
+      "feasibility_status": "plausible_but_unverified",
+      "status_reason": "구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다",
+      "structural_support": [
+        {
+          "aspect": "결합 변화 근거",
+          "detail": "원자 매핑으로 형성·절단 결합을 확인했다 (form:C-N|break:-)"
+        },
+        {
+          "aspect": "반응 분류 신뢰도",
+          "detail": "결합 변화 기반 일반 분류의 신뢰도가 high 이다 (C-N 결합 형성)"
+        },
+        {
+          "aspect": "템플릿 선례",
+          "detail": "USPTO 템플릿 라이브러리 등장 횟수 117 회"
+        }
+      ],
+      "review_findings": [],
+      "high_severity_count": 0,
+      "medium_severity_count": 0,
+      "low_severity_count": 0,
+      "condition_prediction_linked": false,
+      "literature_verification_status": "not_performed"
+    },
+    {
+      "reaction_id": "X036",
+      "reaction_smiles": "O=C(Cl)c1ccccc1.Oc1ccc(Br)cc1>>O=C(Oc1ccc(Br)cc1)c1ccccc1",
+      "reaction_class": "C-O 결합 형성",
+      "named_reaction_top": null,
+      "feasibility_status": "plausible_but_unverified",
+      "status_reason": "구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다",
+      "structural_support": [
+        {
+          "aspect": "결합 변화 근거",
+          "detail": "원자 매핑으로 형성·절단 결합을 확인했다 (form:C-O|break:-)"
+        },
+        {
+          "aspect": "반응 분류 신뢰도",
+          "detail": "결합 변화 기반 일반 분류의 신뢰도가 high 이다 (C-O 결합 형성)"
+        },
+        {
+          "aspect": "템플릿 선례",
+          "detail": "USPTO 템플릿 라이브러리 등장 횟수 455 회"
+        }
+      ],
+      "review_findings": [],
+      "high_severity_count": 0,
+      "medium_severity_count": 0,
+      "low_severity_count": 0,
+      "condition_prediction_linked": false,
+      "literature_verification_status": "not_performed"
+    },
+    {
+      "reaction_id": "X037",
+      "reaction_smiles": "CC(=O)OC(C)=O.Nc1ccc(OC2CCCCO2)cc1>>CC(=O)Nc1ccc(OC2CCCCO2)cc1",
+      "reaction_class": "C-N 결합 형성",
+      "named_reaction_top": null,
+      "feasibility_status": "plausible_but_unverified",
+      "status_reason": "구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다",
+      "structural_support": [
+        {
+          "aspect": "결합 변화 근거",
+          "detail": "원자 매핑으로 형성·절단 결합을 확인했다 (form:C-N|break:-)"
+        },
+        {
+          "aspect": "반응 분류 신뢰도",
+          "detail": "결합 변화 기반 일반 분류의 신뢰도가 high 이다 (C-N 결합 형성)"
+        },
+        {
+          "aspect": "템플릿 선례",
+          "detail": "USPTO 템플릿 라이브러리 등장 횟수 101 회"
+        }
+      ],
+      "review_findings": [],
+      "high_severity_count": 0,
+      "medium_severity_count": 0,
+      "low_severity_count": 0,
+      "condition_prediction_linked": false,
+      "literature_verification_status": "not_performed"
+    },
+    {
+      "reaction_id": "X038",
+      "reaction_smiles": "O=[N+]([O-])c1ccc(OC2CCCCO2)cc1>>Nc1ccc(OC2CCCCO2)cc1",
+      "reaction_class": "작용기 변환",
+      "named_reaction_top": null,
+      "feasibility_status": "plausible_but_unverified",
+      "status_reason": "구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다",
+      "structural_support": [
+        {
+          "aspect": "결합 변화 근거",
+          "detail": "원자 매핑으로 형성·절단 결합을 확인했다 (form:-|break:-)"
+        },
+        {
+          "aspect": "템플릿 선례",
+          "detail": "USPTO 템플릿 라이브러리 등장 횟수 3763 회"
+        }
+      ],
+      "review_findings": [],
+      "high_severity_count": 0,
+      "medium_severity_count": 0,
+      "low_severity_count": 0,
+      "condition_prediction_linked": false,
+      "literature_verification_status": "not_performed"
+    },
+    {
+      "reaction_id": "X039",
+      "reaction_smiles": "CC(=O)Cl.Nc1ccc(OC2CCCCO2)cc1>>CC(=O)Nc1ccc(OC2CCCCO2)cc1",
+      "reaction_class": "C-N 결합 형성",
+      "named_reaction_top": null,
+      "feasibility_status": "plausible_but_unverified",
+      "status_reason": "구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다",
+      "structural_support": [
+        {
+          "aspect": "결합 변화 근거",
+          "detail": "원자 매핑으로 형성·절단 결합을 확인했다 (form:C-N|break:-)"
+        },
+        {
+          "aspect": "반응 분류 신뢰도",
+          "detail": "결합 변화 기반 일반 분류의 신뢰도가 high 이다 (C-N 결합 형성)"
+        },
+        {
+          "aspect": "템플릿 선례",
+          "detail": "USPTO 템플릿 라이브러리 등장 횟수 5220 회"
+        }
+      ],
+      "review_findings": [],
+      "high_severity_count": 0,
+      "medium_severity_count": 0,
+      "low_severity_count": 0,
+      "condition_prediction_linked": false,
+      "literature_verification_status": "not_performed"
+    },
+    {
+      "reaction_id": "X040",
+      "reaction_smiles": "CC(=O)O.Nc1ccc(OC2CCCCO2)cc1>>CC(=O)Nc1ccc(OC2CCCCO2)cc1",
+      "reaction_class": "C-N 결합 형성",
+      "named_reaction_top": null,
+      "feasibility_status": "plausible_but_unverified",
+      "status_reason": "구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다",
+      "structural_support": [
+        {
+          "aspect": "결합 변화 근거",
+          "detail": "원자 매핑으로 형성·절단 결합을 확인했다 (form:C-N|break:-)"
+        },
+        {
+          "aspect": "반응 분류 신뢰도",
+          "detail": "결합 변화 기반 일반 분류의 신뢰도가 high 이다 (C-N 결합 형성)"
+        },
+        {
+          "aspect": "템플릿 선례",
+          "detail": "USPTO 템플릿 라이브러리 등장 횟수 5693 회"
+        }
+      ],
+      "review_findings": [],
+      "high_severity_count": 0,
+      "medium_severity_count": 0,
+      "low_severity_count": 0,
+      "condition_prediction_linked": false,
+      "literature_verification_status": "not_performed"
+    },
+    {
+      "reaction_id": "X041",
+      "reaction_smiles": "CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1N>>CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1",
+      "reaction_class": "작용기 변환",
+      "named_reaction_top": null,
+      "feasibility_status": "plausible_but_unverified",
+      "status_reason": "구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다",
+      "structural_support": [
+        {
+          "aspect": "결합 변화 근거",
+          "detail": "원자 매핑으로 형성·절단 결합을 확인했다 (form:-|break:-)"
+        },
+        {
+          "aspect": "템플릿 선례",
+          "detail": "USPTO 템플릿 라이브러리 등장 횟수 326 회"
+        }
+      ],
+      "review_findings": [],
+      "high_severity_count": 0,
+      "medium_severity_count": 0,
+      "low_severity_count": 0,
+      "condition_prediction_linked": false,
+      "literature_verification_status": "not_performed"
+    },
+    {
+      "reaction_id": "X042",
+      "reaction_smiles": "CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1[N+](=O)[O-]>>CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1N",
+      "reaction_class": "작용기 변환",
+      "named_reaction_top": null,
+      "feasibility_status": "plausible_but_unverified",
+      "status_reason": "구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다",
+      "structural_support": [
+        {
+          "aspect": "결합 변화 근거",
+          "detail": "원자 매핑으로 형성·절단 결합을 확인했다 (form:-|break:-)"
+        },
+        {
+          "aspect": "템플릿 선례",
+          "detail": "USPTO 템플릿 라이브러리 등장 횟수 33350 회"
+        }
+      ],
+      "review_findings": [],
+      "high_severity_count": 0,
+      "medium_severity_count": 0,
+      "low_severity_count": 0,
+      "condition_prediction_linked": false,
+      "literature_verification_status": "not_performed"
+    },
+    {
+      "reaction_id": "X043",
+      "reaction_smiles": "CC(=O)Nc1ccc(O)cc1[N+](=O)[O-].O=C(Cl)c1ccccc1>>CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1[N+](=O)[O-]",
+      "reaction_class": "C-O 결합 형성",
+      "named_reaction_top": null,
+      "feasibility_status": "plausible_but_unverified",
+      "status_reason": "구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다",
+      "structural_support": [
+        {
+          "aspect": "결합 변화 근거",
+          "detail": "원자 매핑으로 형성·절단 결합을 확인했다 (form:C-O|break:-)"
+        },
+        {
+          "aspect": "반응 분류 신뢰도",
+          "detail": "결합 변화 기반 일반 분류의 신뢰도가 high 이다 (C-O 결합 형성)"
+        },
+        {
+          "aspect": "템플릿 선례",
+          "detail": "USPTO 템플릿 라이브러리 등장 횟수 455 회"
+        }
+      ],
+      "review_findings": [],
+      "high_severity_count": 0,
+      "medium_severity_count": 0,
+      "low_severity_count": 0,
+      "condition_prediction_linked": false,
+      "literature_verification_status": "not_performed"
+    },
+    {
+      "reaction_id": "X044",
+      "reaction_smiles": "CC(=O)Nc1ccc(OC(=O)c2ccccc2)c(N)c1>>CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1",
+      "reaction_class": "작용기 변환",
+      "named_reaction_top": null,
+      "feasibility_status": "plausible_but_unverified",
+      "status_reason": "구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다",
+      "structural_support": [
+        {
+          "aspect": "결합 변화 근거",
+          "detail": "원자 매핑으로 형성·절단 결합을 확인했다 (form:-|break:-)"
+        },
+        {
+          "aspect": "템플릿 선례",
+          "detail": "USPTO 템플릿 라이브러리 등장 횟수 326 회"
+        }
+      ],
+      "review_findings": [],
+      "high_severity_count": 0,
+      "medium_severity_count": 0,
+      "low_severity_count": 0,
+      "condition_prediction_linked": false,
+      "literature_verification_status": "not_performed"
+    },
+    {
+      "reaction_id": "X045",
+      "reaction_smiles": "CC(=O)Nc1ccc(OC(=O)c2ccccc2)c([N+](=O)[O-])c1>>CC(=O)Nc1ccc(OC(=O)c2ccccc2)c(N)c1",
+      "reaction_class": "작용기 변환",
+      "named_reaction_top": null,
+      "feasibility_status": "plausible_but_unverified",
+      "status_reason": "구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다",
+      "structural_support": [
+        {
+          "aspect": "결합 변화 근거",
+          "detail": "원자 매핑으로 형성·절단 결합을 확인했다 (form:-|break:-)"
+        },
+        {
+          "aspect": "템플릿 선례",
+          "detail": "USPTO 템플릿 라이브러리 등장 횟수 33350 회"
+        }
+      ],
+      "review_findings": [],
+      "high_severity_count": 0,
+      "medium_severity_count": 0,
+      "low_severity_count": 0,
+      "condition_prediction_linked": false,
+      "literature_verification_status": "not_performed"
+    },
+    {
+      "reaction_id": "X046",
+      "reaction_smiles": "CC(=O)Nc1ccc(O)c([N+](=O)[O-])c1.O=C(Cl)c1ccccc1>>CC(=O)Nc1ccc(OC(=O)c2ccccc2)c([N+](=O)[O-])c1",
+      "reaction_class": "C-O 결합 형성",
+      "named_reaction_top": null,
+      "feasibility_status": "plausible_but_unverified",
+      "status_reason": "구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다",
+      "structural_support": [
+        {
+          "aspect": "결합 변화 근거",
+          "detail": "원자 매핑으로 형성·절단 결합을 확인했다 (form:C-O|break:-)"
+        },
+        {
+          "aspect": "반응 분류 신뢰도",
+          "detail": "결합 변화 기반 일반 분류의 신뢰도가 high 이다 (C-O 결합 형성)"
+        },
+        {
+          "aspect": "템플릿 선례",
+          "detail": "USPTO 템플릿 라이브러리 등장 횟수 455 회"
+        }
+      ],
+      "review_findings": [],
+      "high_severity_count": 0,
+      "medium_severity_count": 0,
+      "low_severity_count": 0,
+      "condition_prediction_linked": false,
+      "literature_verification_status": "not_performed"
+    },
+    {
+      "reaction_id": "X047",
+      "reaction_smiles": "CC(=O)Nc1ccc(OCc2ccccc2)cc1Br>>CC(=O)Nc1ccc(O)cc1Br",
+      "reaction_class": "작용기 변환",
+      "named_reaction_top": null,
+      "feasibility_status": "plausible_but_unverified",
+      "status_reason": "구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다",
+      "structural_support": [
+        {
+          "aspect": "결합 변화 근거",
+          "detail": "원자 매핑으로 형성·절단 결합을 확인했다 (form:-|break:-)"
+        },
+        {
+          "aspect": "템플릿 선례",
+          "detail": "USPTO 템플릿 라이브러리 등장 횟수 6005 회"
+        }
+      ],
+      "review_findings": [],
+      "high_severity_count": 0,
+      "medium_severity_count": 0,
+      "low_severity_count": 0,
+      "condition_prediction_linked": false,
+      "literature_verification_status": "not_performed"
+    },
+    {
+      "reaction_id": "X048",
+      "reaction_smiles": "CC(=O)Cl.Nc1ccc(OCc2ccccc2)cc1Br>>CC(=O)Nc1ccc(OCc2ccccc2)cc1Br",
+      "reaction_class": "C-N 결합 형성",
+      "named_reaction_top": null,
+      "feasibility_status": "plausible_but_unverified",
+      "status_reason": "구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다",
+      "structural_support": [
+        {
+          "aspect": "결합 변화 근거",
+          "detail": "원자 매핑으로 형성·절단 결합을 확인했다 (form:C-N|break:-)"
+        },
+        {
+          "aspect": "반응 분류 신뢰도",
+          "detail": "결합 변화 기반 일반 분류의 신뢰도가 high 이다 (C-N 결합 형성)"
+        },
+        {
+          "aspect": "템플릿 선례",
+          "detail": "USPTO 템플릿 라이브러리 등장 횟수 5220 회"
+        }
+      ],
+      "review_findings": [],
+      "high_severity_count": 0,
+      "medium_severity_count": 0,
+      "low_severity_count": 0,
+      "condition_prediction_linked": false,
+      "literature_verification_status": "not_performed"
+    },
+    {
+      "reaction_id": "X049",
+      "reaction_smiles": "O=[N+]([O-])c1ccc(OCc2ccccc2)cc1Br>>Nc1ccc(OCc2ccccc2)cc1Br",
+      "reaction_class": "작용기 변환",
+      "named_reaction_top": null,
+      "feasibility_status": "plausible_but_unverified",
+      "status_reason": "구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다",
+      "structural_support": [
+        {
+          "aspect": "결합 변화 근거",
+          "detail": "원자 매핑으로 형성·절단 결합을 확인했다 (form:-|break:-)"
+        },
+        {
+          "aspect": "템플릿 선례",
+          "detail": "USPTO 템플릿 라이브러리 등장 횟수 3763 회"
+        }
+      ],
+      "review_findings": [],
+      "high_severity_count": 0,
+      "medium_severity_count": 0,
+      "low_severity_count": 0,
+      "condition_prediction_linked": false,
+      "literature_verification_status": "not_performed"
+    },
+    {
+      "reaction_id": "X050",
+      "reaction_smiles": "O=[N+]([O-])c1ccc(F)cc1Br.OCc1ccccc1>>O=[N+]([O-])c1ccc(OCc2ccccc2)cc1Br",
+      "reaction_class": "C-O 결합 형성",
+      "named_reaction_top": null,
+      "feasibility_status": "plausible_but_unverified",
+      "status_reason": "구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다",
+      "structural_support": [
+        {
+          "aspect": "결합 변화 근거",
+          "detail": "원자 매핑으로 형성·절단 결합을 확인했다 (form:C-O|break:-)"
+        },
+        {
+          "aspect": "반응 분류 신뢰도",
+          "detail": "결합 변화 기반 일반 분류의 신뢰도가 high 이다 (C-O 결합 형성)"
+        },
+        {
+          "aspect": "템플릿 선례",
+          "detail": "USPTO 템플릿 라이브러리 등장 횟수 4045 회"
+        }
+      ],
+      "review_findings": [],
+      "high_severity_count": 0,
+      "medium_severity_count": 0,
+      "low_severity_count": 0,
+      "condition_prediction_linked": false,
+      "literature_verification_status": "not_performed"
+    },
+    {
+      "reaction_id": "X051",
+      "reaction_smiles": "CC(=O)Nc1ccc(OC(=O)c2ccc(N)cc2)cc1>>CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1",
+      "reaction_class": "작용기 변환",
+      "named_reaction_top": null,
+      "feasibility_status": "plausible_but_unverified",
+      "status_reason": "구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다",
+      "structural_support": [
+        {
+          "aspect": "결합 변화 근거",
+          "detail": "원자 매핑으로 형성·절단 결합을 확인했다 (form:-|break:-)"
+        },
+        {
+          "aspect": "템플릿 선례",
+          "detail": "USPTO 템플릿 라이브러리 등장 횟수 326 회"
+        }
+      ],
+      "review_findings": [],
+      "high_severity_count": 0,
+      "medium_severity_count": 0,
+      "low_severity_count": 0,
+      "condition_prediction_linked": false,
+      "literature_verification_status": "not_performed"
+    },
+    {
+      "reaction_id": "X052",
+      "reaction_smiles": "CC(=O)Nc1ccc(OC(=O)c2ccc([N+](=O)[O-])cc2)cc1>>CC(=O)Nc1ccc(OC(=O)c2ccc(N)cc2)cc1",
+      "reaction_class": "작용기 변환",
+      "named_reaction_top": null,
+      "feasibility_status": "plausible_but_unverified",
+      "status_reason": "구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다",
+      "structural_support": [
+        {
+          "aspect": "결합 변화 근거",
+          "detail": "원자 매핑으로 형성·절단 결합을 확인했다 (form:-|break:-)"
+        },
+        {
+          "aspect": "템플릿 선례",
+          "detail": "USPTO 템플릿 라이브러리 등장 횟수 33350 회"
+        }
+      ],
+      "review_findings": [],
+      "high_severity_count": 0,
+      "medium_severity_count": 0,
+      "low_severity_count": 0,
+      "condition_prediction_linked": false,
+      "literature_verification_status": "not_performed"
+    },
+    {
+      "reaction_id": "X053",
+      "reaction_smiles": "CC(=O)OC(C)=O.Nc1ccc(OC(=O)c2ccc([N+](=O)[O-])cc2)cc1>>CC(=O)Nc1ccc(OC(=O)c2ccc([N+](=O)[O-])cc2)cc1",
+      "reaction_class": "C-N 결합 형성",
+      "named_reaction_top": null,
+      "feasibility_status": "plausible_but_unverified",
+      "status_reason": "구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다",
+      "structural_support": [
+        {
+          "aspect": "결합 변화 근거",
+          "detail": "원자 매핑으로 형성·절단 결합을 확인했다 (form:C-N|break:-)"
+        },
+        {
+          "aspect": "반응 분류 신뢰도",
+          "detail": "결합 변화 기반 일반 분류의 신뢰도가 high 이다 (C-N 결합 형성)"
+        },
+        {
+          "aspect": "템플릿 선례",
+          "detail": "USPTO 템플릿 라이브러리 등장 횟수 1706 회"
+        }
+      ],
+      "review_findings": [],
+      "high_severity_count": 0,
+      "medium_severity_count": 0,
+      "low_severity_count": 0,
+      "condition_prediction_linked": false,
+      "literature_verification_status": "not_performed"
+    },
+    {
+      "reaction_id": "X054",
+      "reaction_smiles": "Nc1ccc(O)cc1.O=C(O)c1ccc([N+](=O)[O-])cc1>>Nc1ccc(OC(=O)c2ccc([N+](=O)[O-])cc2)cc1",
+      "reaction_class": "C-O 결합 형성",
+      "named_reaction_top": null,
+      "feasibility_status": "plausible_but_unverified",
+      "status_reason": "구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다",
+      "structural_support": [
+        {
+          "aspect": "결합 변화 근거",
+          "detail": "원자 매핑으로 형성·절단 결합을 확인했다 (form:C-O|break:-)"
+        },
+        {
+          "aspect": "반응 분류 신뢰도",
+          "detail": "결합 변화 기반 일반 분류의 신뢰도가 high 이다 (C-O 결합 형성)"
+        },
+        {
+          "aspect": "템플릿 선례",
+          "detail": "USPTO 템플릿 라이브러리 등장 횟수 737 회"
+        }
+      ],
+      "review_findings": [],
+      "high_severity_count": 0,
+      "medium_severity_count": 0,
+      "low_severity_count": 0,
+      "condition_prediction_linked": false,
+      "literature_verification_status": "not_performed"
+    },
+    {
+      "reaction_id": "X055",
+      "reaction_smiles": "CC(=O)Nc1ccc(OC(=O)c2ccccc2N)cc1>>CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1",
+      "reaction_class": "작용기 변환",
+      "named_reaction_top": null,
+      "feasibility_status": "plausible_but_unverified",
+      "status_reason": "구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다",
+      "structural_support": [
+        {
+          "aspect": "결합 변화 근거",
+          "detail": "원자 매핑으로 형성·절단 결합을 확인했다 (form:-|break:-)"
+        },
+        {
+          "aspect": "템플릿 선례",
+          "detail": "USPTO 템플릿 라이브러리 등장 횟수 326 회"
+        }
+      ],
+      "review_findings": [],
+      "high_severity_count": 0,
+      "medium_severity_count": 0,
+      "low_severity_count": 0,
+      "condition_prediction_linked": false,
+      "literature_verification_status": "not_performed"
+    },
+    {
+      "reaction_id": "X056",
+      "reaction_smiles": "CC(=O)Nc1ccc(OC(=O)c2ccccc2[N+](=O)[O-])cc1>>CC(=O)Nc1ccc(OC(=O)c2ccccc2N)cc1",
+      "reaction_class": "작용기 변환",
+      "named_reaction_top": null,
+      "feasibility_status": "plausible_but_unverified",
+      "status_reason": "구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다",
+      "structural_support": [
+        {
+          "aspect": "결합 변화 근거",
+          "detail": "원자 매핑으로 형성·절단 결합을 확인했다 (form:-|break:-)"
+        },
+        {
+          "aspect": "템플릿 선례",
+          "detail": "USPTO 템플릿 라이브러리 등장 횟수 33350 회"
+        }
+      ],
+      "review_findings": [],
+      "high_severity_count": 0,
+      "medium_severity_count": 0,
+      "low_severity_count": 0,
+      "condition_prediction_linked": false,
+      "literature_verification_status": "not_performed"
+    },
+    {
+      "reaction_id": "X057",
+      "reaction_smiles": "CC(=O)Cl.Nc1ccc(OC(=O)c2ccccc2[N+](=O)[O-])cc1>>CC(=O)Nc1ccc(OC(=O)c2ccccc2[N+](=O)[O-])cc1",
+      "reaction_class": "C-N 결합 형성",
+      "named_reaction_top": null,
+      "feasibility_status": "plausible_but_unverified",
+      "status_reason": "구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다",
+      "structural_support": [
+        {
+          "aspect": "결합 변화 근거",
+          "detail": "원자 매핑으로 형성·절단 결합을 확인했다 (form:C-N|break:-)"
+        },
+        {
+          "aspect": "반응 분류 신뢰도",
+          "detail": "결합 변화 기반 일반 분류의 신뢰도가 high 이다 (C-N 결합 형성)"
+        },
+        {
+          "aspect": "템플릿 선례",
+          "detail": "USPTO 템플릿 라이브러리 등장 횟수 5220 회"
+        }
+      ],
+      "review_findings": [],
+      "high_severity_count": 0,
+      "medium_severity_count": 0,
+      "low_severity_count": 0,
+      "condition_prediction_linked": false,
+      "literature_verification_status": "not_performed"
+    },
+    {
+      "reaction_id": "X058",
+      "reaction_smiles": "Nc1ccc(O)cc1.O=C(O)c1ccccc1[N+](=O)[O-]>>Nc1ccc(OC(=O)c2ccccc2[N+](=O)[O-])cc1",
+      "reaction_class": "C-O 결합 형성",
+      "named_reaction_top": null,
+      "feasibility_status": "plausible_but_unverified",
+      "status_reason": "구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다",
+      "structural_support": [
+        {
+          "aspect": "결합 변화 근거",
+          "detail": "원자 매핑으로 형성·절단 결합을 확인했다 (form:C-O|break:-)"
+        },
+        {
+          "aspect": "반응 분류 신뢰도",
+          "detail": "결합 변화 기반 일반 분류의 신뢰도가 high 이다 (C-O 결합 형성)"
+        },
+        {
+          "aspect": "템플릿 선례",
+          "detail": "USPTO 템플릿 라이브러리 등장 횟수 737 회"
+        }
+      ],
+      "review_findings": [],
+      "high_severity_count": 0,
+      "medium_severity_count": 0,
+      "low_severity_count": 0,
+      "condition_prediction_linked": false,
+      "literature_verification_status": "not_performed"
+    },
+    {
+      "reaction_id": "X059",
+      "reaction_smiles": "CC(=O)Nc1ccc(OC(=O)c2cccc(N)c2)cc1>>CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1",
+      "reaction_class": "작용기 변환",
+      "named_reaction_top": null,
+      "feasibility_status": "plausible_but_unverified",
+      "status_reason": "구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다",
+      "structural_support": [
+        {
+          "aspect": "결합 변화 근거",
+          "detail": "원자 매핑으로 형성·절단 결합을 확인했다 (form:-|break:-)"
+        },
+        {
+          "aspect": "템플릿 선례",
+          "detail": "USPTO 템플릿 라이브러리 등장 횟수 326 회"
+        }
+      ],
+      "review_findings": [],
+      "high_severity_count": 0,
+      "medium_severity_count": 0,
+      "low_severity_count": 0,
+      "condition_prediction_linked": false,
+      "literature_verification_status": "not_performed"
+    },
+    {
+      "reaction_id": "X060",
+      "reaction_smiles": "CC(=O)Nc1ccc(OC(=O)c2cccc([N+](=O)[O-])c2)cc1>>CC(=O)Nc1ccc(OC(=O)c2cccc(N)c2)cc1",
+      "reaction_class": "작용기 변환",
+      "named_reaction_top": null,
+      "feasibility_status": "plausible_but_unverified",
+      "status_reason": "구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다",
+      "structural_support": [
+        {
+          "aspect": "결합 변화 근거",
+          "detail": "원자 매핑으로 형성·절단 결합을 확인했다 (form:-|break:-)"
+        },
+        {
+          "aspect": "템플릿 선례",
+          "detail": "USPTO 템플릿 라이브러리 등장 횟수 33350 회"
+        }
+      ],
+      "review_findings": [],
+      "high_severity_count": 0,
+      "medium_severity_count": 0,
+      "low_severity_count": 0,
+      "condition_prediction_linked": false,
+      "literature_verification_status": "not_performed"
+    },
+    {
+      "reaction_id": "X061",
+      "reaction_smiles": "CC(=O)OC(C)=O.Nc1ccc(OC(=O)c2cccc([N+](=O)[O-])c2)cc1>>CC(=O)Nc1ccc(OC(=O)c2cccc([N+](=O)[O-])c2)cc1",
+      "reaction_class": "C-N 결합 형성",
+      "named_reaction_top": null,
+      "feasibility_status": "plausible_but_unverified",
+      "status_reason": "구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다",
+      "structural_support": [
+        {
+          "aspect": "결합 변화 근거",
+          "detail": "원자 매핑으로 형성·절단 결합을 확인했다 (form:C-N|break:-)"
+        },
+        {
+          "aspect": "반응 분류 신뢰도",
+          "detail": "결합 변화 기반 일반 분류의 신뢰도가 high 이다 (C-N 결합 형성)"
+        },
+        {
+          "aspect": "템플릿 선례",
+          "detail": "USPTO 템플릿 라이브러리 등장 횟수 1706 회"
+        }
+      ],
+      "review_findings": [],
+      "high_severity_count": 0,
+      "medium_severity_count": 0,
+      "low_severity_count": 0,
+      "condition_prediction_linked": false,
+      "literature_verification_status": "not_performed"
+    },
+    {
+      "reaction_id": "X062",
+      "reaction_smiles": "Nc1ccc(O)cc1.O=C(O)c1cccc([N+](=O)[O-])c1>>Nc1ccc(OC(=O)c2cccc([N+](=O)[O-])c2)cc1",
+      "reaction_class": "C-O 결합 형성",
+      "named_reaction_top": null,
+      "feasibility_status": "plausible_but_unverified",
+      "status_reason": "구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다",
+      "structural_support": [
+        {
+          "aspect": "결합 변화 근거",
+          "detail": "원자 매핑으로 형성·절단 결합을 확인했다 (form:C-O|break:-)"
+        },
+        {
+          "aspect": "반응 분류 신뢰도",
+          "detail": "결합 변화 기반 일반 분류의 신뢰도가 high 이다 (C-O 결합 형성)"
+        },
+        {
+          "aspect": "템플릿 선례",
+          "detail": "USPTO 템플릿 라이브러리 등장 횟수 737 회"
+        }
+      ],
+      "review_findings": [],
+      "high_severity_count": 0,
+      "medium_severity_count": 0,
+      "low_severity_count": 0,
+      "condition_prediction_linked": false,
+      "literature_verification_status": "not_performed"
+    },
+    {
+      "reaction_id": "X063",
+      "reaction_smiles": "CC(=O)OCc1c2ccccc2c(COC(C)=O)c2ccccc12.Nc1ccc(O)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "reaction_class": "C-N 결합 형성",
+      "named_reaction_top": null,
+      "feasibility_status": "requires_review",
+      "status_reason": "검토가 필요한 요인이 있다",
+      "structural_support": [
+        {
+          "aspect": "결합 변화 근거",
+          "detail": "원자 매핑으로 형성·절단 결합을 확인했다 (form:C-N|break:-)"
+        },
+        {
+          "aspect": "반응 분류 신뢰도",
+          "detail": "결합 변화 기반 일반 분류의 신뢰도가 high 이다 (C-N 결합 형성)"
+        }
+      ],
+      "review_findings": [
+        {
+          "aspect": "템플릿 선례 부족",
+          "detail": "템플릿 등장 횟수가 6 회로 적다. 일반화하기 어렵다.",
+          "severity": "medium"
+        }
+      ],
+      "high_severity_count": 0,
+      "medium_severity_count": 1,
+      "low_severity_count": 0,
+      "condition_prediction_linked": false,
+      "literature_verification_status": "not_performed"
+    },
+    {
+      "reaction_id": "X064",
+      "reaction_smiles": "CC(=O)O.CC(=O)OCc1c2ccccc2c(CBr)c2ccccc12>>CC(=O)OCc1c2ccccc2c(COC(C)=O)c2ccccc12",
+      "reaction_class": "C-O 결합 형성",
+      "named_reaction_top": null,
+      "feasibility_status": "plausible_but_unverified",
+      "status_reason": "구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다",
+      "structural_support": [
+        {
+          "aspect": "결합 변화 근거",
+          "detail": "원자 매핑으로 형성·절단 결합을 확인했다 (form:C-O|break:-)"
+        },
+        {
+          "aspect": "반응 분류 신뢰도",
+          "detail": "결합 변화 기반 일반 분류의 신뢰도가 high 이다 (C-O 결합 형성)"
+        },
+        {
+          "aspect": "템플릿 선례",
+          "detail": "USPTO 템플릿 라이브러리 등장 횟수 141 회"
+        }
+      ],
+      "review_findings": [],
+      "high_severity_count": 0,
+      "medium_severity_count": 0,
+      "low_severity_count": 0,
+      "condition_prediction_linked": false,
+      "literature_verification_status": "not_performed"
+    },
+    {
+      "reaction_id": "X065",
+      "reaction_smiles": "BrCc1c2ccccc2c(CBr)c2ccccc12.CC(=O)O>>CC(=O)OCc1c2ccccc2c(CBr)c2ccccc12",
+      "reaction_class": "C-O 결합 형성",
+      "named_reaction_top": null,
+      "feasibility_status": "plausible_but_unverified",
+      "status_reason": "구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다",
+      "structural_support": [
+        {
+          "aspect": "결합 변화 근거",
+          "detail": "원자 매핑으로 형성·절단 결합을 확인했다 (form:C-O|break:-)"
+        },
+        {
+          "aspect": "반응 분류 신뢰도",
+          "detail": "결합 변화 기반 일반 분류의 신뢰도가 high 이다 (C-O 결합 형성)"
+        },
+        {
+          "aspect": "템플릿 선례",
+          "detail": "USPTO 템플릿 라이브러리 등장 횟수 141 회"
+        }
+      ],
+      "review_findings": [],
+      "high_severity_count": 0,
+      "medium_severity_count": 0,
+      "low_severity_count": 0,
+      "condition_prediction_linked": false,
+      "literature_verification_status": "not_performed"
+    },
+    {
+      "reaction_id": "X066",
+      "reaction_smiles": "CC(=O)OC(C)=O.CC(=O)OCc1c2ccccc2c(CO)c2ccccc12>>CC(=O)OCc1c2ccccc2c(COC(C)=O)c2ccccc12",
+      "reaction_class": "C-O 결합 형성",
+      "named_reaction_top": null,
+      "feasibility_status": "plausible_but_unverified",
+      "status_reason": "구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다",
+      "structural_support": [
+        {
+          "aspect": "결합 변화 근거",
+          "detail": "원자 매핑으로 형성·절단 결합을 확인했다 (form:C-O|break:-)"
+        },
+        {
+          "aspect": "반응 분류 신뢰도",
+          "detail": "결합 변화 기반 일반 분류의 신뢰도가 high 이다 (C-O 결합 형성)"
+        },
+        {
+          "aspect": "템플릿 선례",
+          "detail": "USPTO 템플릿 라이브러리 등장 횟수 2220 회"
+        }
+      ],
+      "review_findings": [],
+      "high_severity_count": 0,
+      "medium_severity_count": 0,
+      "low_severity_count": 0,
+      "condition_prediction_linked": false,
+      "literature_verification_status": "not_performed"
+    },
+    {
+      "reaction_id": "X067",
+      "reaction_smiles": "CC(=O)OCc1c2ccccc2c(C=O)c2ccccc12>>CC(=O)OCc1c2ccccc2c(CO)c2ccccc12",
+      "reaction_class": "작용기 변환",
+      "named_reaction_top": null,
+      "feasibility_status": "plausible_but_unverified",
+      "status_reason": "구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다",
+      "structural_support": [
+        {
+          "aspect": "결합 변화 근거",
+          "detail": "원자 매핑으로 형성·절단 결합을 확인했다 (form:-|break:-)"
+        },
+        {
+          "aspect": "템플릿 선례",
+          "detail": "USPTO 템플릿 라이브러리 등장 횟수 3261 회"
+        }
+      ],
+      "review_findings": [],
+      "high_severity_count": 0,
+      "medium_severity_count": 0,
+      "low_severity_count": 0,
+      "condition_prediction_linked": false,
+      "literature_verification_status": "not_performed"
+    },
+    {
+      "reaction_id": "X068",
+      "reaction_smiles": "CC(=O)OC(C)=O.O=Cc1c2ccccc2c(CO)c2ccccc12>>CC(=O)OCc1c2ccccc2c(C=O)c2ccccc12",
+      "reaction_class": "C-O 결합 형성",
+      "named_reaction_top": null,
+      "feasibility_status": "plausible_but_unverified",
+      "status_reason": "구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다",
+      "structural_support": [
+        {
+          "aspect": "결합 변화 근거",
+          "detail": "원자 매핑으로 형성·절단 결합을 확인했다 (form:C-O|break:-)"
+        },
+        {
+          "aspect": "반응 분류 신뢰도",
+          "detail": "결합 변화 기반 일반 분류의 신뢰도가 high 이다 (C-O 결합 형성)"
+        },
+        {
+          "aspect": "템플릿 선례",
+          "detail": "USPTO 템플릿 라이브러리 등장 횟수 2220 회"
+        }
+      ],
+      "review_findings": [],
+      "high_severity_count": 0,
+      "medium_severity_count": 0,
+      "low_severity_count": 0,
+      "condition_prediction_linked": false,
+      "literature_verification_status": "not_performed"
+    },
+    {
+      "reaction_id": "X069",
+      "reaction_smiles": "CC(=O)OCc1c2ccccc2c(CO)c2ccccc12.CCOC(C)=O>>CC(=O)OCc1c2ccccc2c(COC(C)=O)c2ccccc12",
+      "reaction_class": "C-O 결합 형성",
+      "named_reaction_top": null,
+      "feasibility_status": "plausible_but_unverified",
+      "status_reason": "구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다",
+      "structural_support": [
+        {
+          "aspect": "결합 변화 근거",
+          "detail": "원자 매핑으로 형성·절단 결합을 확인했다 (form:C-O|break:-)"
+        },
+        {
+          "aspect": "반응 분류 신뢰도",
+          "detail": "결합 변화 기반 일반 분류의 신뢰도가 high 이다 (C-O 결합 형성)"
+        },
+        {
+          "aspect": "템플릿 선례",
+          "detail": "USPTO 템플릿 라이브러리 등장 횟수 165 회"
+        }
+      ],
+      "review_findings": [],
+      "high_severity_count": 0,
+      "medium_severity_count": 0,
+      "low_severity_count": 0,
+      "condition_prediction_linked": false,
+      "literature_verification_status": "not_performed"
+    },
+    {
+      "reaction_id": "X070",
+      "reaction_smiles": "O=Cc1c2ccccc2c(C=O)c2ccccc12>>O=Cc1c2ccccc2c(CO)c2ccccc12",
+      "reaction_class": "작용기 변환",
+      "named_reaction_top": null,
+      "feasibility_status": "plausible_but_unverified",
+      "status_reason": "구조적 근거는 분명하지만 실험 검증이나 조건 예측 결과가 없다",
+      "structural_support": [
+        {
+          "aspect": "결합 변화 근거",
+          "detail": "원자 매핑으로 형성·절단 결합을 확인했다 (form:-|break:-)"
+        },
+        {
+          "aspect": "템플릿 선례",
+          "detail": "USPTO 템플릿 라이브러리 등장 횟수 3261 회"
+        }
+      ],
+      "review_findings": [],
+      "high_severity_count": 0,
+      "medium_severity_count": 0,
+      "low_severity_count": 0,
+      "condition_prediction_linked": false,
+      "literature_verification_status": "not_performed"
+    },
+    {
+      "reaction_id": "X071",
+      "reaction_smiles": "CC(=O)O.CC(=O)OCc1c2ccccc2c(CCl)c2ccccc12>>CC(=O)OCc1c2ccccc2c(COC(C)=O)c2ccccc12",
+      "reaction_class": "C-O 결합 형성",
+      "named_reaction_top": null,
+      "feasibility_status": "requires_review",
+      "status_reason": "검토가 필요한 요인이 있다",
+      "structural_support": [
+        {
+          "aspect": "결합 변화 근거",
+          "detail": "원자 매핑으로 형성·절단 결합을 확인했다 (form:C-O|break:-)"
+        },
+        {
+          "aspect": "반응 분류 신뢰도",
+          "detail": "결합 변화 기반 일반 분류의 신뢰도가 high 이다 (C-O 결합 형성)"
+        }
+      ],
+      "review_findings": [
+        {
+          "aspect": "템플릿 선례 부족",
+          "detail": "템플릿 등장 횟수가 28 회로 적다. 일반화하기 어렵다.",
+          "severity": "medium"
+        }
+      ],
+      "high_severity_count": 0,
+      "medium_severity_count": 1,
+      "low_severity_count": 0,
+      "condition_prediction_linked": false,
+      "literature_verification_status": "not_performed"
+    }
+  ]
+}

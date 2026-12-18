@@ -1,0 +1,10 @@
+$ <PYTHON_ENV:core>\python.exe <PROJECT_ROOT>\skill\synthesis-report\scripts\parse_episuite.py --run-manifest results\reproducibility_validation\acetaminophen\physicochemical_properties\run_manifest.json --out-dir results\reproducibility_validation\acetaminophen\physicochemical_properties
+
+--- stdout ---
+분자 7종 / 모듈 3개 파싱
+  MPBPWIN    레코드 7개
+  KOWWIN     레코드 7개
+  WSKOWWIN   레코드 7개
+저장: results\reproducibility_validation\acetaminophen\physicochemical_properties\parsed\parsed_properties.json
+
+--- stderr ---

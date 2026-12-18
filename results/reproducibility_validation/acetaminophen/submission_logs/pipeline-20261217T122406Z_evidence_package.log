@@ -1,0 +1,7 @@
+$ <PYTHON_ENV:core>\python.exe <PROJECT_ROOT>\skill\synthesis-report\scripts\build_evidence_package.py --root <PROJECT_ROOT> --results-dir results/reproducibility_validation/acetaminophen
+
+--- stdout ---
+보고서 근거 26건 (값을 못 찾은 항목 5: P10-E13, P10-E14, P10-E15, P10-E16, P10-E17)
+한계 9건, 미해결 항목 6건 (보고서를 막는 항목 0건)
+
+--- stderr ---

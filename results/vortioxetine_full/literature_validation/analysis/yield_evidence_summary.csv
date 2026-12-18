@@ -1,0 +1,6 @@
+﻿reaction_id,route_id,route_role,reaction_class,structural_match_level,level_a_count,independent_families_level_a,model_output_no_reagent,model_output_phase3_top1,accepted_yield_percent,applicability_verdict,experimental_literature_yield,experimental_evidence_status,comparable,comparability_limits
+X004,R004,대표,C-S 결합 형성,C,0,0,63.91251,64.256294,,,,미확보 (Level A 정확 일치 사례 없음. 아래 참고 자료만 존재),False,비교 불가. Level A 정확 일치 + 원문 확인 수율이 없어 대응되는 실험값이 없다.
+X019,R017,대안,고리 형성 (C-N 2개),A,2,2,59.859581,60.401917,,,"50.0% (US9920021B2, 보티옥세틴 4-클로로벤조에이트 제조 절차 (명세서 본문), 4-chlorobenzoate salt)",확보 (Level A 정확 일치 + 원문 확인),True,"비교 가능하나 정량 평가는 불가. 문헌값은 염 형태 기준이고 모델 출력은 유리 염기 기준이며, 반응 조건이 다르고 사례가 1건이다."
+X020,R017,대안,C-S 결합 형성,B,0,0,65.932587,62.053692,,,,미확보 (Level A 정확 일치 사례 없음. 아래 참고 자료만 존재),False,비교 불가. Level A 정확 일치 + 원문 확인 수율이 없어 대응되는 실험값이 없다.
+X005,R005,연구용,C-S 결합 형성,C,0,0,67.020638,63.977146,,,,미확보 (Level A 정확 일치 사례 없음. 아래 참고 자료만 존재),False,비교 불가. Level A 정확 일치 + 원문 확인 수율이 없어 대응되는 실험값이 없다.
+X006,R005,연구용,고리 형성 (C-N 2개),C,0,0,53.82378,59.376587,,,,미확보 (Level A 정확 일치 사례 없음. 아래 참고 자료만 존재),False,비교 불가. Level A 정확 일치 + 원문 확인 수율이 없어 대응되는 실험값이 없다.

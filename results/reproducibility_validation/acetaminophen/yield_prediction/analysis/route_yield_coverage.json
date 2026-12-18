@@ -1,0 +1,12 @@
+{
+  "route_count": 50,
+  "routes_with_any_accepted_yield": 0,
+  "routes_with_full_accepted_coverage": 0,
+  "model_output_coverage_distribution": {
+    "1.0": 50
+  },
+  "accepted_yield_coverage_distribution": {
+    "0.0": 50
+  },
+  "note": "전체 경로 수율은 단계 수율의 곱으로만 계산할 수 있다. 유효한 단계 수율이 없으므로 어떤 경로에 대해서도 전체 수율을 내지 않는다."
+}

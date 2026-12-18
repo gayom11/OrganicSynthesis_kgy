@@ -1,0 +1,13 @@
+{
+ "generated_at": "2026-12-17T15:09:24Z",
+ "phase": "Phase 14 - 이식성 검사",
+ "tool": "skill/synthesis-report/scripts/check_portability.py",
+ "exit_code": 0,
+ "problems": 0,
+ "to_review": 1,
+ "allowed_defaults": 156,
+ "output_tail": [
+  "범용성 검사: 문제 0건, 검토 1건, 허용된 기본값 156건",
+  "  [검토] skill/synthesis-report/scripts/render_integration_summary.py:12  물질_이름  RESULTS_REL = sys.argv[2] if len(sys.argv) > 2 else \"results/vortioxetine_full\""
+ ]
+}

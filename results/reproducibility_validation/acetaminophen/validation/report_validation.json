@@ -1,0 +1,109 @@
+{
+ "generated_at": "2026-12-17T15:09:24Z",
+ "phase": "Phase 14 - 보고서 근거 검증",
+ "how_to_read": "본문은 Solar Pro4 가 쓴다. 여기서는 본문이 쓰일 근거가 실제로 있는지만 센다. 본문 자체의 검증은 Solar Pro4 가 보고서를 낸 뒤에 따로 한다.",
+ "target": "acetaminophen",
+ "target_smiles": "CC(=O)Nc1ccc(O)cc1",
+ "evidence": {
+  "total": 119,
+  "by_type": {
+   "ai_retrosynthesis_prediction": 9,
+   "ai_condition_prediction": 6,
+   "raw_ai_yield_output": 10,
+   "validated_ai_yield_prediction": 0,
+   "literature_reported_experimental_result": 5,
+   "semiempirical_quantum_chemistry_calculation": 46,
+   "estimated_physicochemical_property": 35,
+   "structural_visualization": 7,
+   "qualitative_interpretation": 1
+  },
+  "separation_rule": "AI 예측 수율과 문헌 실험 수율을 하나의 수치 종류로 합치지 않는다."
+ },
+ "figures": {
+  "planned": 9,
+  "file_exists": 7,
+  "missing": [
+   {
+    "id": "F5",
+    "path": "results/reproducibility_validation/acetaminophen/literature_validation/figures/p5_fig03_three_values.png",
+    "why": "해당 단계를 돌리지 않았다"
+   },
+   {
+    "id": "F9",
+    "path": "results/reproducibility_validation/acetaminophen/structure_visualization/figures/fig3_dsv_3d_structures.png",
+    "why": "해당 단계를 돌리지 않았다"
+   }
+  ],
+  "caption_caution": "그림 설명과 한계 문구는 results/vortioxetine_full 의 결과를 보고 쓴 글이다. 지금 분석하는 results/reproducibility_validation/acetaminophen 에는 맞지 않을 수 있다. 본문을 쓰기 전에 설명을 다시 확인한다."
+ },
+ "tables": {
+  "planned": 5
+ },
+ "report_body_author": "Solar Pro4 (upstage/solar-pro4)",
+ "report_body_written_yet": true,
+ "note": "본문은 Solar Pro4 가 썼다. 코딩 에이전트는 수정 요청만 전달했고 본문을 직접 쓰지 않았다.",
+ "written": {
+  "markdown": "report/acetaminophen_validation_report.md",
+  "docx": "report/acetaminophen_validation_report.docx",
+  "pdf": "report/acetaminophen_validation_report.pdf",
+  "pages": 8,
+  "page_limit": "4~8쪽 (Phase 14 §17)",
+  "page_limit_met": true,
+  "words": 4833,
+  "chars": 10473,
+  "sections": 10,
+  "figures_in_body": 7,
+  "tables": 6,
+  "figure_width_cm": 8,
+  "measured_by": "Word COM ComputeStatistics(2) — Repaginate() 뒤 Word 가 직접 센 쪽수다. 어림값이 아니다."
+ },
+ "revisions": {
+  "note": "본문은 Solar Pro4 가 쓰고 고쳤다. 아래는 코딩 에이전트가 전달한 수정 요청과 그 사유다.",
+  "rounds": [
+   {
+    "file": "report/revisions/revision_01.md",
+    "why": "첫 원고에 그림이 한 장도 없었다. 쓸 수 있는 그림 7장이 모두 빠졌다. §9 의 테스트 수치가 '560개(이번 검증 기준 559개 통과)' 로 틀렸고, 오타와 표 참조 불일치가 있었다.",
+    "result": "그림 7장 삽입(번호 1~7), 수치·오타·표 참조 고침"
+   },
+   {
+    "file": "report/revisions/revision_02.md",
+    "why": "Word 로 재니 본문만 7쪽이었다. 그림을 넣으면 9쪽이 되어 상한 8쪽을 넘었다. Solar Pro4 가 보고한 '약 6쪽' 은 틀렸다.",
+    "result": "§5 결함 20건을 글머리표에서 표로(2,638→1,944자), §10 출처 축약(1,255→688자), 그림 너비 11"
+   },
+   {
+    "file": "report/revisions/revision_03.md",
+    "why": "여전히 9쪽. §3 이 §2 를, §8 이 §7 을 되풀이했고, 작성 지시문이 본문에 새어 든 문장 2개와 자료에 없는 단정 1개가 있었다.",
+    "result": "§3 세 문단→한 문단(640→272자), §8 중복 소절 삭제, 지시문 누출 2건 제거, 근거 없는 단정 1건 제거, 그림 너비 9"
+   },
+   {
+    "file": "report/revisions/revision_04.md",
+    "why": "마지막 쪽에 4.5 cm 만 넘쳤다. 넘친 내용은 맺음말과 '분량: 목표 8쪽 미달' 이라는 작업 메모 한 줄뿐이었다. 그 메모는 코딩 에이전트가 요청한 기록이지 보고서 내용이 아니므로 이 파일로 옮겼다.",
+    "result": "그림 너비 8, 작업 메모 줄 삭제 → 8쪽 달성"
+   }
+  ],
+  "shortfall_note_moved_here": "3차 수정 시점에 Solar Pro4 가 본문 끝에 '분량: 목표 8쪽에 도달하지 못함, 사유 §3 압축과 §7·§8 중복 제거로 줄였으나 그림 너비 축소만으로는 부족' 이라고 적었다. 4차에서 8쪽을 달성해 그 줄은 지웠고, 그런 경과가 있었다는 사실은 여기에 남긴다.",
+  "tooling_note": "opencode 실행이 네 번 중 두 번(3차·4차 첫 시도) 멈췄다. 각각 33~35분 동안 CPU 를 8초 남짓만 쓰고 출력이 없었다. 프로세스를 정리하고 같은 명령을 다시 돌리면 2분 안에 끝났다. 원인은 조사하지 않았다 — 보고서 내용과 무관하고 Phase 14 범위 밖이다."
+ },
+ "verification": {
+  "numbers_checked": 21,
+  "numbers_matched": 21,
+  "method": "본문의 수치를 phase7_summary.json, property_registry.json, phase14_summary.json 의 실제 값과 하나씩 대조했다.",
+  "forbidden_content": {
+   "vortioxetine_smiles": 0,
+   "vortioxetine_inchikey": 0,
+   "vortioxetine_mw": 0,
+   "fabricated_doi": 0,
+   "prompt_leakage": 0
+  },
+  "figures_resolve": "7/7 파일 존재, Word 가 InlineShape 7개로 읽음",
+  "figure_pages": {
+   "그림1": 2,
+   "그림2": 3,
+   "그림3": 3,
+   "그림4": 3,
+   "그림5": 5,
+   "그림6": 6,
+   "그림7": 7
+  }
+ }
+}

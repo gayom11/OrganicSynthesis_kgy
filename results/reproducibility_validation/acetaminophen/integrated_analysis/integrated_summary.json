@@ -1,0 +1,114 @@
+{
+ "phase": 10,
+ "data_audit": {
+  "phases_checked": 9,
+  "problems": [
+   "Phase 5: C:/Users/KKY/OneDrive - 덕성여자대학교/바탕 화면/organic_synthesis_kgy/results/reproducibility_validation/acetaminophen/literature_validation/phase5_summary.json 가 없다",
+   "Phase 5: C:/Users/KKY/OneDrive - 덕성여자대학교/바탕 화면/organic_synthesis_kgy/results/reproducibility_validation/acetaminophen/literature_validation/analysis/report_evidence.json 가 없다",
+   "Phase 6: C:/Users/KKY/OneDrive - 덕성여자대학교/바탕 화면/organic_synthesis_kgy/results/reproducibility_validation/acetaminophen/synthex_comparison/phase6_summary.json 가 없다",
+   "Phase 6: C:/Users/KKY/OneDrive - 덕성여자대학교/바탕 화면/organic_synthesis_kgy/results/reproducibility_validation/acetaminophen/synthex_comparison/report_evidence.json 가 없다"
+  ]
+ },
+ "phase_verdicts": {
+  "1": {
+   "technical_implementation": "GO",
+   "objective_achievement": "GO",
+   "verdict_source": "docs/phase1_summary.md · 본문 표기",
+   "note": null
+  },
+  "2": {
+   "technical_implementation": "not_recorded",
+   "objective_achievement": "not_recorded",
+   "verdict_source": "판정이 문서에 명시돼 있지 않다",
+   "note": "작업은 끝났으나 GO/CONDITIONAL GO 판정을 문서에 따로 적지 않은 단계다. 없는 판정을 지어내지 않는다."
+  },
+  "3": {
+   "technical_implementation": "not_recorded",
+   "objective_achievement": "not_recorded",
+   "verdict_source": "판정이 문서에 명시돼 있지 않다",
+   "note": "작업은 끝났으나 GO/CONDITIONAL GO 판정을 문서에 따로 적지 않은 단계다. 없는 판정을 지어내지 않는다."
+  },
+  "4": {
+   "technical_implementation": "GO",
+   "objective_achievement": "CONDITIONAL GO",
+   "verdict_source": "phase4_summary.json · verdict",
+   "note": null
+  },
+  "5": {
+   "technical_implementation": "not_recorded",
+   "objective_achievement": "not_recorded",
+   "verdict_source": "판정이 문서에 명시돼 있지 않다",
+   "note": "작업은 끝났으나 GO/CONDITIONAL GO 판정을 문서에 따로 적지 않은 단계다. 없는 판정을 지어내지 않는다."
+  },
+  "6": {
+   "technical_implementation": "GO",
+   "objective_achievement": "CONDITIONAL GO",
+   "verdict_source": "docs/phase6_summary.md · 본문 표기",
+   "note": null
+  },
+  "7": {
+   "technical_implementation": "GO",
+   "objective_achievement": "GO",
+   "verdict_source": "phase7_summary.json · verdict",
+   "note": null
+  },
+  "8": {
+   "technical_implementation": "GO",
+   "objective_achievement": "GO",
+   "verdict_source": "phase8_summary.json · verdict",
+   "note": null
+  },
+  "9": {
+   "technical_implementation": "GO",
+   "objective_achievement": "CONDITIONAL GO",
+   "verdict_source": "phase9_summary.json · verdict + technical_implementation",
+   "note": null
+  }
+ },
+ "identifiers": {
+  "route_id": 50,
+  "reaction_id": 71,
+  "molecule_id": 7,
+  "conformer_id": 7,
+  "representative_conformer_id": 7,
+  "property_prediction_id": 7,
+  "visualization_id": 4,
+  "literature_evidence_id": 0,
+  "literature_example_id": 0
+ },
+ "key_reactions": [
+  "X009"
+ ],
+ "models": {
+  "total": 10,
+  "execution_success": 9,
+  "valid_results": 6,
+  "experimentally_verified": 0
+ },
+ "evidence": {
+  "total": 119,
+  "by_type": {
+   "ai_retrosynthesis_prediction": 9,
+   "ai_condition_prediction": 6,
+   "raw_ai_yield_output": 10,
+   "validated_ai_yield_prediction": 0,
+   "literature_reported_experimental_result": 5,
+   "semiempirical_quantum_chemistry_calculation": 46,
+   "estimated_physicochemical_property": 35,
+   "structural_visualization": 7,
+   "qualitative_interpretation": 1
+  }
+ },
+ "preserved": {
+  "route_ranking_unchanged": true,
+  "yield_verdict_unchanged": true,
+  "literature_levels_unchanged": true,
+  "accepted_yield_percent": null,
+  "note": "Phase 2 순위, Phase 4 수율 판정, Phase 5 문헌 등급을 바꾸지 않았다."
+ },
+ "tables": [
+  "key_reaction_comparison.csv",
+  "cross_model_comparison.csv",
+  "molecule_properties_comparison.csv"
+ ]
+}

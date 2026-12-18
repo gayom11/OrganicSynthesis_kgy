@@ -1,0 +1,75 @@
+{
+ "generated_at": "2026-12-17T12:24:45Z",
+ "selection": {
+  "M01": {
+   "molecule_id": "M01",
+   "name": "acetic acid",
+   "representative_conformer": "M01_c1",
+   "conformers_compared": 1,
+   "basis": "같은 방법·전하·스핀 상태·계산 환경에서 수렴한 conformer 중 heat of formation 이 가장 낮은 것을 대표로 골랐다.",
+   "conditions_identical": true,
+   "energy_spread_kcal_mol": 0.0,
+   "caveat": "제한된 conformer 탐색 결과다. 전역 최저 에너지 구조라고 단정하지 않는다."
+  },
+  "M02": {
+   "molecule_id": "M02",
+   "name": "4-aminophenol",
+   "representative_conformer": "M02_c1",
+   "conformers_compared": 1,
+   "basis": "같은 방법·전하·스핀 상태·계산 환경에서 수렴한 conformer 중 heat of formation 이 가장 낮은 것을 대표로 골랐다.",
+   "conditions_identical": true,
+   "energy_spread_kcal_mol": 0.0,
+   "caveat": "제한된 conformer 탐색 결과다. 전역 최저 에너지 구조라고 단정하지 않는다."
+  },
+  "M03": {
+   "molecule_id": "M03",
+   "name": "N-(4-hydroxyphenyl)acetamide",
+   "representative_conformer": "M03_c1",
+   "conformers_compared": 1,
+   "basis": "같은 방법·전하·스핀 상태·계산 환경에서 수렴한 conformer 중 heat of formation 이 가장 낮은 것을 대표로 골랐다.",
+   "conditions_identical": true,
+   "energy_spread_kcal_mol": 0.0,
+   "caveat": "제한된 conformer 탐색 결과다. 전역 최저 에너지 구조라고 단정하지 않는다."
+  },
+  "M04": {
+   "molecule_id": "M04",
+   "name": "COc1ccc(NC(C)=O)cc1",
+   "representative_conformer": "M04_c1",
+   "conformers_compared": 1,
+   "basis": "같은 방법·전하·스핀 상태·계산 환경에서 수렴한 conformer 중 heat of formation 이 가장 낮은 것을 대표로 골랐다.",
+   "conditions_identical": true,
+   "energy_spread_kcal_mol": 0.0,
+   "caveat": "제한된 conformer 탐색 결과다. 전역 최저 에너지 구조라고 단정하지 않는다."
+  },
+  "M05": {
+   "molecule_id": "M05",
+   "name": "acetyl acetate",
+   "representative_conformer": "M05_c1",
+   "conformers_compared": 1,
+   "basis": "같은 방법·전하·스핀 상태·계산 환경에서 수렴한 conformer 중 heat of formation 이 가장 낮은 것을 대표로 골랐다.",
+   "conditions_identical": true,
+   "energy_spread_kcal_mol": 0.0,
+   "caveat": "제한된 conformer 탐색 결과다. 전역 최저 에너지 구조라고 단정하지 않는다."
+  },
+  "M06": {
+   "molecule_id": "M06",
+   "name": "4-amino-3-bromophenol",
+   "representative_conformer": "M06_c1",
+   "conformers_compared": 1,
+   "basis": "같은 방법·전하·스핀 상태·계산 환경에서 수렴한 conformer 중 heat of formation 이 가장 낮은 것을 대표로 골랐다.",
+   "conditions_identical": true,
+   "energy_spread_kcal_mol": 0.0,
+   "caveat": "제한된 conformer 탐색 결과다. 전역 최저 에너지 구조라고 단정하지 않는다."
+  },
+  "M07": {
+   "molecule_id": "M07",
+   "name": "N-(2-bromo-4-hydroxyphenyl)acetamide",
+   "representative_conformer": "M07_c1",
+   "conformers_compared": 1,
+   "basis": "같은 방법·전하·스핀 상태·계산 환경에서 수렴한 conformer 중 heat of formation 이 가장 낮은 것을 대표로 골랐다.",
+   "conditions_identical": true,
+   "energy_spread_kcal_mol": 0.0,
+   "caveat": "제한된 conformer 탐색 결과다. 전역 최저 에너지 구조라고 단정하지 않는다."
+  }
+ }
+}

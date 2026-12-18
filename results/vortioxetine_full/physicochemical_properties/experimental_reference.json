@@ -1,0 +1,64 @@
+{
+ "purpose": "EPI Suite 예측값과 비교할 공개 실험 물성 자료. 물질별 결과이므로 results/ 에 둔다.",
+ "scope_note": "§9 에 따라 소규모로만 확인했다. 새로운 대규모 문헌 검색은 수행하지 않았다.",
+ "collected_at": "2026-12-16",
+ "form_warning": "유리 염기와 hydrobromide 염은 서로 다른 물질이다. 두 값을 섞어 비교하지 않는다.",
+ "entries": [
+  {
+   "molecule_id": "M03",
+   "name": "vortioxetine (free base)",
+   "form": "free base",
+   "cas_number": "508233-74-7",
+   "cas_basis": "여러 공개 화학물질 카탈로그가 유리 염기에 같은 번호를 부여한다.",
+   "property": "melting_point",
+   "unit": "deg C",
+   "values": [
+    {"value_range": [115, 117], "source": "ChemicalBook CAS 데이터베이스 항목",
+     "source_type": "상업 카탈로그", "measurement": "experimental"},
+    {"value_range": [117, 119], "source": "Cayman Chemical 분석성적서 (batch 0608176)",
+     "source_type": "공급사 배치 분석성적서", "measurement": "experimental"},
+    {"value_range": [117, 117], "source": "TCI 제품 정보 reference 값",
+     "source_type": "상업 카탈로그", "measurement": "experimental"}
+   ],
+   "consensus_range_c": [115, 119],
+   "reliability_note": "세 출처가 서로 가까운 값을 제시한다. 다만 모두 상업 카탈로그 또는 공급사 성적서이며 동료평가를 거친 1차 문헌이 아니다. 배치 순도와 측정법 차이가 범위의 폭에 반영되었을 수 있다.",
+   "validation_status": "vendor_reported_experimental"
+  },
+  {
+   "molecule_id": "M03",
+   "name": "vortioxetine (free base)",
+   "form": "free base",
+   "property": "boiling_point",
+   "unit": "deg C",
+   "values": [
+    {"value": 424.8, "uncertainty": 45.0, "source": "ChemicalBook 항목",
+     "source_type": "상업 카탈로그", "measurement": "predicted"}
+   ],
+   "validation_status": "not_available",
+   "exclusion_reason": "이 값은 실험값이 아니라 예측값이다. EPI Suite 예측값과 비교해도 예측끼리의 비교일 뿐 검증이 되지 않으므로 검증 근거로 쓰지 않는다."
+  },
+  {
+   "molecule_id": "M03",
+   "name": "vortioxetine (free base)",
+   "form": "free base",
+   "property": "log_kow",
+   "unit": "무차원 (log10)",
+   "values": [
+    {"value": 4.92, "source": "Enamine 항목의 cLogP", "source_type": "상업 카탈로그",
+     "measurement": "calculated"}
+   ],
+   "validation_status": "not_available",
+   "exclusion_reason": "cLogP 는 계산값이다. 측정된 옥탄올-물 분배계수를 찾지 못했으므로 실험 비교값으로 쓰지 않는다."
+  },
+  {
+   "molecule_id": null,
+   "name": "vortioxetine hydrobromide",
+   "form": "hydrobromide salt",
+   "cas_number": "960203-27-4",
+   "property": "identity_only",
+   "note": "시판 의약품 원료는 hydrobromide 염이며 유리 염기와 CAS 번호가 다르다. Phase 7~8 의 계산 대상은 유리 염기다. 염의 실험값을 유리 염기 예측값과 직접 비교해 모델 오차라고 단정하지 않는다.",
+   "validation_status": "reference_only"
+  }
+ ],
+ "episuite_internal_database_note": "EPI Suite 내장 실험값 데이터베이스가 구조 일치로 돌려준 값은 이 파일이 아니라 parsed/phase8_properties.json 의 experimental_database 필드에 있다. 출처가 다르므로 분리해 둔다."
+}

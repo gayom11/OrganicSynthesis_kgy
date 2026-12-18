@@ -1,0 +1,183 @@
+{
+ "generated_at": "2026-12-15T15:37:44Z",
+ "method": "PM7",
+ "environment": "gas phase",
+ "formula": "ΔH = Σν ΔHf(생성물) − Σν ΔHf(반응물)",
+ "precondition": "원자 균형이 확인되고 모든 성분이 같은 방법·환경에서 수렴한 경우에만 계산했다.",
+ "reactions": [
+  {
+   "reaction_id": "X004",
+   "reactant_composition": {
+    "Br": 1,
+    "C": 18,
+    "N": 2,
+    "H": 23,
+    "S": 1
+   },
+   "product_composition": {
+    "C": 18,
+    "S": 1,
+    "N": 2,
+    "H": 23,
+    "Br": 1
+   },
+   "atom_balanced": true,
+   "charge_balanced": true,
+   "equation": "1-(2-bromophenyl)piperazine + 2,4-dimethylbenzenethiol -> vortioxetine + HBr",
+   "status": "computed",
+   "delta_h_kcal_mol": -4.979,
+   "delta_h_kj_mol": -20.832,
+   "components": {
+    "reactants": [
+     {
+      "molecule_id": "M01",
+      "coefficient": 1,
+      "hof_kcal_mol": 35.80574
+     },
+     {
+      "molecule_id": "M02",
+      "coefficient": 1,
+      "hof_kcal_mol": 4.38477
+     }
+    ],
+    "products": [
+     {
+      "molecule_id": "M03",
+      "coefficient": 1,
+      "hof_kcal_mol": 39.289
+     },
+     {
+      "molecule_id": "M12",
+      "coefficient": 1,
+      "hof_kcal_mol": -4.07747
+     }
+    ]
+   },
+   "method": "PM7",
+   "environment": "gas phase",
+   "conditions_identical": true,
+   "limits": [
+    "이것은 기체상 형식 반응 엔탈피(ΔH)다. Gibbs 자유 에너지(ΔG)가 아니며 엔트로피 항을 포함하지 않는다.",
+    "실제 반응은 염기와 촉매를 쓰므로 부산물이 HX 기체가 아니라 염 형태다. 여기서 쓴 균형식은 형식적인 단순화다.",
+    "발열이라는 것이 반응이 빠르거나 수율이 높다는 뜻이 아니다. 활성화 장벽은 계산하지 않았다.",
+    "대표 conformer 의 생성열을 썼다. conformer 탐색은 제한적이다."
+   ]
+  },
+  {
+   "reaction_id": "X009",
+   "reactant_composition": {
+    "C": 18,
+    "N": 2,
+    "H": 23,
+    "S": 1,
+    "Br": 1
+   },
+   "product_composition": {
+    "C": 18,
+    "S": 1,
+    "N": 2,
+    "H": 23,
+    "Br": 1
+   },
+   "atom_balanced": true,
+   "charge_balanced": true,
+   "equation": "piperazine + (2-bromophenyl)(2,4-dimethylphenyl)sulfane -> vortioxetine + HBr",
+   "status": "computed",
+   "delta_h_kcal_mol": -2.81,
+   "delta_h_kj_mol": -11.756,
+   "components": {
+    "reactants": [
+     {
+      "molecule_id": "M04",
+      "coefficient": 1,
+      "hof_kcal_mol": 4.72978
+     },
+     {
+      "molecule_id": "M05",
+      "coefficient": 1,
+      "hof_kcal_mol": 33.29148
+     }
+    ],
+    "products": [
+     {
+      "molecule_id": "M03",
+      "coefficient": 1,
+      "hof_kcal_mol": 39.289
+     },
+     {
+      "molecule_id": "M12",
+      "coefficient": 1,
+      "hof_kcal_mol": -4.07747
+     }
+    ]
+   },
+   "method": "PM7",
+   "environment": "gas phase",
+   "conditions_identical": true,
+   "limits": [
+    "이것은 기체상 형식 반응 엔탈피(ΔH)다. Gibbs 자유 에너지(ΔG)가 아니며 엔트로피 항을 포함하지 않는다.",
+    "실제 반응은 염기와 촉매를 쓰므로 부산물이 HX 기체가 아니라 염 형태다. 여기서 쓴 균형식은 형식적인 단순화다.",
+    "발열이라는 것이 반응이 빠르거나 수율이 높다는 뜻이 아니다. 활성화 장벽은 계산하지 않았다.",
+    "대표 conformer 의 생성열을 썼다. conformer 탐색은 제한적이다."
+   ]
+  },
+  {
+   "reaction_id": "X019",
+   "reactant_composition": {
+    "C": 18,
+    "S": 1,
+    "N": 2,
+    "H": 24,
+    "Cl": 2
+   },
+   "product_composition": {
+    "C": 18,
+    "S": 1,
+    "N": 2,
+    "H": 24,
+    "Cl": 2
+   },
+   "atom_balanced": true,
+   "charge_balanced": true,
+   "equation": "2-((2,4-dimethylphenyl)thio)aniline + bis(2-chloroethyl)amine -> vortioxetine + 2 HCl",
+   "status": "computed",
+   "delta_h_kcal_mol": 2.18,
+   "delta_h_kj_mol": 9.122,
+   "components": {
+    "reactants": [
+     {
+      "molecule_id": "M06",
+      "coefficient": 1,
+      "hof_kcal_mol": 27.47502
+     },
+     {
+      "molecule_id": "M07",
+      "coefficient": 1,
+      "hof_kcal_mol": -31.33852
+     }
+    ],
+    "products": [
+     {
+      "molecule_id": "M03",
+      "coefficient": 1,
+      "hof_kcal_mol": 39.289
+     },
+     {
+      "molecule_id": "M13",
+      "coefficient": 2,
+      "hof_kcal_mol": -20.48616
+     }
+    ]
+   },
+   "method": "PM7",
+   "environment": "gas phase",
+   "conditions_identical": true,
+   "limits": [
+    "이것은 기체상 형식 반응 엔탈피(ΔH)다. Gibbs 자유 에너지(ΔG)가 아니며 엔트로피 항을 포함하지 않는다.",
+    "실제 반응은 염기와 촉매를 쓰므로 부산물이 HX 기체가 아니라 염 형태다. 여기서 쓴 균형식은 형식적인 단순화다.",
+    "발열이라는 것이 반응이 빠르거나 수율이 높다는 뜻이 아니다. 활성화 장벽은 계산하지 않았다.",
+    "대표 conformer 의 생성열을 썼다. conformer 탐색은 제한적이다."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+﻿ambiguous_mapping,atom_map_number,charge_definition,charge_e,conformer_id,element,element_check,homo_contribution_pct,is_reaction_center,lumo_contribution_pct,molecule_id,mopac_index,name,rdkit_index,reaction_id,role
+False,6,"MOPAC NET ATOMIC CHARGE (Coulson/Mulliken 계열, 출력 정의 그대로)",-0.143612,M02_c1,S,True,68.213,True,67.683,M02,6,"2,4-dimethylbenzenethiol",5,X004,reactant
+False,7,"MOPAC NET ATOMIC CHARGE (Coulson/Mulliken 계열, 출력 정의 그대로)",-0.049285,M01_c1,C,True,4.227,True,14.017,M01,2,1-(2-bromophenyl)piperazine,1,X004,reactant
+False,6,"MOPAC NET ATOMIC CHARGE (Coulson/Mulliken 계열, 출력 정의 그대로)",0.048615,M03_c3,S,True,69.343,True,21.016,M03,6,vortioxetine (free base),5,X004,product
+False,7,"MOPAC NET ATOMIC CHARGE (Coulson/Mulliken 계열, 출력 정의 그대로)",-0.19655,M03_c3,C,True,1.848,True,16.513,M03,7,vortioxetine (free base),6,X004,product
+False,12,"MOPAC NET ATOMIC CHARGE (Coulson/Mulliken 계열, 출력 정의 그대로)",-0.03025,M05_c2,C,True,4.863,True,9.873,M05,12,"(2-bromophenyl)(2,4-dimethylphenyl)sulfane",11,X009,reactant
+True,13,"MOPAC NET ATOMIC CHARGE (Coulson/Mulliken 계열, 출력 정의 그대로)",-0.507794,M04_c2,N,True,31.427,True,20.032,M04,3,piperazine,2,X009,reactant
+False,12,"MOPAC NET ATOMIC CHARGE (Coulson/Mulliken 계열, 출력 정의 그대로)",0.201304,M03_c3,C,True,2.3,True,11.019,M03,12,vortioxetine (free base),11,X009,product
+False,13,"MOPAC NET ATOMIC CHARGE (Coulson/Mulliken 계열, 출력 정의 그대로)",-0.449062,M03_c3,N,True,0.073,True,0.547,M03,13,vortioxetine (free base),12,X009,product
+True,14,"MOPAC NET ATOMIC CHARGE (Coulson/Mulliken 계열, 출력 정의 그대로)",-0.183228,M07_c3,C,True,0.31,True,28.55,M07,2,bis(2-chloroethyl)amine,1,X019,reactant
+True,18,"MOPAC NET ATOMIC CHARGE (Coulson/Mulliken 계열, 출력 정의 그대로)",-0.183228,M07_c3,C,True,0.31,True,28.55,M07,2,bis(2-chloroethyl)amine,1,X019,reactant
+False,13,"MOPAC NET ATOMIC CHARGE (Coulson/Mulliken 계열, 출력 정의 그대로)",-0.620855,M06_c2,N,True,2.331,True,1.498,M06,13,"2-((2,4-dimethylphenyl)thio)aniline",12,X019,reactant
+False,13,"MOPAC NET ATOMIC CHARGE (Coulson/Mulliken 계열, 출력 정의 그대로)",-0.449062,M03_c3,N,True,0.073,True,0.547,M03,13,vortioxetine (free base),12,X019,product
+True,14,"MOPAC NET ATOMIC CHARGE (Coulson/Mulliken 계열, 출력 정의 그대로)",-0.147813,M03_c3,C,True,0.164,True,0.693,M03,14,vortioxetine (free base),13,X019,product
+True,18,"MOPAC NET ATOMIC CHARGE (Coulson/Mulliken 계열, 출력 정의 그대로)",-0.147813,M03_c3,C,True,0.164,True,0.693,M03,14,vortioxetine (free base),13,X019,product

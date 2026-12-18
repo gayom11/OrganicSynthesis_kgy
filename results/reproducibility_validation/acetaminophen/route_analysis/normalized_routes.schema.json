@@ -1,0 +1,116 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "normalized_routes",
+  "type": "object",
+  "required": [
+    "generated_at",
+    "source",
+    "routes"
+  ],
+  "properties": {
+    "generated_at": {
+      "type": "string"
+    },
+    "source": {
+      "type": "object"
+    },
+    "routes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "route_id",
+          "original_route_id",
+          "original_rank",
+          "source_model",
+          "model_version",
+          "source_run_id",
+          "target_smiles",
+          "target_canonical_smiles",
+          "route_solved",
+          "total_reaction_count",
+          "longest_linear_sequence",
+          "total_molecule_count",
+          "unique_molecule_count",
+          "intermediate_count",
+          "leaf_count",
+          "unique_starting_material_count",
+          "available_starting_material_count",
+          "unavailable_starting_material_count",
+          "branching_count",
+          "maximum_depth",
+          "original_route_score",
+          "score_type",
+          "validation_status",
+          "warnings",
+          "reactions",
+          "provenance"
+        ],
+        "properties": {
+          "route_id": {
+            "type": "string",
+            "pattern": "^R[0-9]{3,}$"
+          },
+          "original_rank": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "route_solved": {
+            "type": [
+              "boolean",
+              "null"
+            ]
+          },
+          "total_reaction_count": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "longest_linear_sequence": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "original_route_score": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "score_type": {
+            "type": "string"
+          },
+          "validation_status": {
+            "type": "string"
+          },
+          "warnings": {
+            "type": "array"
+          },
+          "reactions": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "step_id",
+                "route_id",
+                "reaction_smiles",
+                "reactant_smiles",
+                "product_smiles",
+                "canonical_reactants",
+                "canonical_product",
+                "reaction_template",
+                "template_identifier",
+                "policy_probability",
+                "reaction_class",
+                "classification_confidence",
+                "bond_change_signature",
+                "atom_mapping_status",
+                "condition_prediction_status",
+                "yield_applicability_status",
+                "warnings"
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}

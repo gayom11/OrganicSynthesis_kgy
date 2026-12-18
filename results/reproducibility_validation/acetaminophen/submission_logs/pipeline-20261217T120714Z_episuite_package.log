@@ -1,0 +1,16 @@
+$ <PYTHON_ENV:core>\python.exe <PROJECT_ROOT>\skill\synthesis-report\scripts\build_phase8_package.py --dir results\reproducibility_validation\acetaminophen\physicochemical_properties --target-molecule CC(=O)Nc1ccc(O)cc1
+
+--- stdout ---
+
+--- stderr ---
+Traceback (most recent call last):
+  File "<PROJECT_ROOT>\skill\synthesis-report\scripts\build_phase8_package.py", line 232, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "<PROJECT_ROOT>\skill\synthesis-report\scripts\build_phase8_package.py", line 32, in main
+    registry = load("property_registry.json")["molecules"]
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<PROJECT_ROOT>\skill\synthesis-report\scripts\build_phase8_package.py", line 29, in <lambda>
+    load = lambda n: json.load(open(os.path.join(D, n), encoding="utf-8"))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'results\\reproducibility_validation\\acetaminophen\\physicochemical_properties\\property_registry.json'

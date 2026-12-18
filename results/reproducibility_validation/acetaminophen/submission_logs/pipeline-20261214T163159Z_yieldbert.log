@@ -1,0 +1,15 @@
+$ <PYTHON_ENV:yieldbert>\python.exe <PROJECT_ROOT>\skill\synthesis-report\scripts\run_yieldbert.py --dir <HOME>\AppData\Local\Temp\claude\s\663405288581\scratchpad\repro\acetaminophen --repo <ORGSYN_DATA>\repos\rxn_yields --seed 42
+
+--- stdout ---
+held-out 1188건 추론 중 ...
+   MAE 4.25 %p, RMSE 6.28 %p, R² 0.9481
+
+경로 단계 판정:
+  U2 1단계 원시출력 34.05% | 반응유형 범위내 False | 입력스키마 일치 False | 최대유사도 0.1150 -> 적용 False
+  U1 2단계 원시출력 38.03% | 반응유형 범위내 False | 입력스키마 일치 False | 최대유사도 0.1441 -> 적용 False
+적용 가능 단계 수: 0 / 2
+저장: <HOME>\AppData\Local\Temp\claude\s\663405288581\scratchpad\repro\acetaminophen\raw\yieldbert_route_results.json
+
+--- stderr ---
+<PYTHON_ENV:yieldbert>\Lib\site-packages\rxnfp\tokenization.py:14: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources

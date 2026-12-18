@@ -1,0 +1,224 @@
+{
+  "_note": "PubChem 조회로 확인한 이름만 넣는다. 조회 근거는 raw/name_lookup.json 에 있다. 확인하지 못한 화합물의 이름은 만들지 않는다.",
+  "compounds": {
+    "Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1": {
+      "ko": "보티옥세틴",
+      "en": "vortioxetine",
+      "iupac_en": "1-[2-(2,4-dimethylphenyl)sulfanylphenyl]piperazine",
+      "pubchem_cid": 9966051,
+      "source": "PubChem CID 9966051"
+    },
+    "Sc1ccccc1Br": {
+      "ko": "2-브로모벤젠싸이올",
+      "en": "2-bromobenzenethiol",
+      "pubchem_cid": 80598,
+      "source": "PubChem CID 80598"
+    },
+    "Cc1ccc(I)c(C)c1": {
+      "ko": "1-아이오도-2,4-다이메틸벤젠",
+      "en": "1-iodo-2,4-dimethylbenzene",
+      "pubchem_cid": 77885,
+      "source": "PubChem CID 77885"
+    },
+    "Cc1ccc(Sc2ccccc2Br)c(C)c1": {
+      "ko": "1-[(2-브로모페닐)설파닐]-2,4-다이메틸벤젠",
+      "en": "1-(2-bromophenyl)sulfanyl-2,4-dimethylbenzene",
+      "pubchem_cid": 58398548,
+      "source": "PubChem CID 58398548",
+      "note": "1단계 생성물이자 2단계 반응물인 중간체"
+    },
+    "C1CNCCN1": {
+      "ko": "피페라진",
+      "en": "piperazine",
+      "pubchem_cid": 4837,
+      "source": "PubChem CID 4837"
+    },
+    "Cc1ccc(S)c(C)c1": {
+      "ko": "2,4-다이메틸벤젠싸이올",
+      "en": "2,4-dimethylbenzenethiol",
+      "pubchem_cid": 83617,
+      "source": "PubChem CID 83617"
+    },
+    "Nc1ccccc1N1CCNCC1": {
+      "ko": "2-(피페라진-1-일)아닐린",
+      "en": "2-piperazin-1-ylaniline",
+      "pubchem_cid": 430956,
+      "source": "PubChem CID 430956"
+    },
+    "Cc1ccccc1": {
+      "ko": "톨루엔",
+      "en": "toluene",
+      "pubchem_cid": 1140,
+      "source": "PubChem CID 1140"
+    },
+    "[Pd]": {
+      "ko": "팔라듐",
+      "en": "palladium",
+      "pubchem_cid": 23938,
+      "source": "PubChem CID 23938"
+    },
+    "CC(=O)[O-].CC(=O)[O-].[Pd+2]": {
+      "ko": "아세트산 팔라듐(II)",
+      "en": "palladium(II) acetate",
+      "pubchem_cid": 167845,
+      "source": "PubChem CID 167845"
+    },
+    "CC(C)(C)O[Na]": {
+      "ko": "소듐 tert-뷰톡사이드",
+      "en": "sodium tert-butoxide",
+      "pubchem_cid": 23676156,
+      "source": "PubChem CID 23676156",
+      "note": "ASKCOS 표기(공유 결합형)"
+    },
+    "CC(C)(C)[O-].[K+]": {
+      "ko": "포타슘 tert-뷰톡사이드",
+      "en": "potassium tert-butoxide",
+      "pubchem_cid": 23665647,
+      "source": "PubChem CID 23665647"
+    },
+    "O=C(O[Cs])O[Cs]": {
+      "ko": "탄산 세슘",
+      "en": "cesium carbonate",
+      "pubchem_cid": 44720997,
+      "source": "PubChem CID 44720997",
+      "note": "ASKCOS 표기(공유 결합형)"
+    },
+    "O=C([O-])[O-].[Cs+].[Cs+]": {
+      "ko": "탄산 세슘",
+      "en": "cesium carbonate",
+      "pubchem_cid": 10796,
+      "source": "PubChem CID 10796",
+      "note": "Parrot 표기(이온 분리형)"
+    },
+    "O=C([O-])[O-].[K+].[K+]": {
+      "ko": "탄산 포타슘",
+      "en": "potassium carbonate",
+      "pubchem_cid": 11430,
+      "source": "PubChem CID 11430"
+    },
+    "O=C([O-])[O-].[Na+].[Na+]": {
+      "ko": "탄산 소듐",
+      "en": "sodium carbonate",
+      "pubchem_cid": 10340,
+      "source": "PubChem CID 10340"
+    },
+    "[Cu]": {
+      "ko": "구리",
+      "en": "copper",
+      "pubchem_cid": 23978,
+      "source": "PubChem CID 23978"
+    },
+    "[Cu]I": {
+      "ko": "아이오딘화 구리(I)",
+      "en": "copper(I) iodide",
+      "pubchem_cid": 24350,
+      "source": "PubChem CID 24350"
+    },
+    "CN(C)C=O": {
+      "ko": "N,N-다이메틸폼아마이드(DMF)",
+      "en": "N,N-dimethylformamide",
+      "pubchem_cid": 6228,
+      "source": "PubChem CID 6228"
+    },
+    "CN1CCCC1=O": {
+      "ko": "N-메틸-2-피롤리돈(NMP)",
+      "en": "1-methylpyrrolidin-2-one",
+      "pubchem_cid": 13387,
+      "source": "PubChem CID 13387"
+    },
+    "CS(C)=O": {
+      "ko": "다이메틸설폭사이드(DMSO)",
+      "en": "dimethyl sulfoxide",
+      "pubchem_cid": 679,
+      "source": "PubChem CID 679"
+    },
+    "[K+].[OH-]": {
+      "ko": "수산화 포타슘",
+      "en": "potassium hydroxide",
+      "pubchem_cid": 14797,
+      "source": "PubChem CID 14797"
+    },
+    "[Na+].[OH-]": {
+      "ko": "수산화 소듐",
+      "en": "sodium hydroxide",
+      "pubchem_cid": 14798,
+      "source": "PubChem CID 14798",
+      "note": "Parrot 표기(이온 분리형)"
+    },
+    "O[Na]": {
+      "ko": "수산화 소듐",
+      "en": "sodium hydroxide",
+      "pubchem_cid": 14798,
+      "source": "PubChem CID 14798",
+      "note": "ASKCOS 표기(공유 결합형)"
+    },
+    "[H-].[Na+]": {
+      "ko": "수소화 소듐",
+      "en": "sodium hydride",
+      "pubchem_cid": 24758,
+      "source": "PubChem CID 24758"
+    },
+    "[NaH]": {
+      "ko": "수소화 소듐",
+      "en": "sodium hydride",
+      "pubchem_cid": 24758,
+      "source": "PubChem CID 24758",
+      "note": "대체 표기"
+    },
+    "CO": {
+      "ko": "메탄올",
+      "en": "methanol",
+      "pubchem_cid": 887,
+      "source": "PubChem CID 887"
+    },
+    "CCO": {
+      "ko": "에탄올",
+      "en": "ethanol",
+      "pubchem_cid": 702,
+      "source": "PubChem CID 702"
+    },
+    "O": {
+      "ko": "물",
+      "en": "water",
+      "pubchem_cid": 962,
+      "source": "PubChem CID 962"
+    },
+    "c1ccncc1": {
+      "ko": "피리딘",
+      "en": "pyridine",
+      "pubchem_cid": 1049,
+      "source": "PubChem CID 1049"
+    },
+    "C1COCCOCCOCCOCCOCCO1": {
+      "ko": "18-크라운-6",
+      "en": "18-crown-6",
+      "pubchem_cid": 28557,
+      "source": "PubChem CID 28557"
+    },
+    "O=C(O)[C@@H]1CCCN1": {
+      "ko": "L-프롤린",
+      "en": "L-proline",
+      "pubchem_cid": 145742,
+      "source": "PubChem CID 145742"
+    },
+    "c1ccc(P(c2ccccc2)c2ccc3ccccc3c2c2c(P(c3ccccc3)c3ccccc3)ccc3ccccc32)cc1": {
+      "ko": "2,2'-비스(다이페닐포스피노)-1,1'-바이나프틸(BINAP)",
+      "en": "BINAP",
+      "pubchem_cid": 634876,
+      "source": "PubChem CID 634876",
+      "note": "ASKCOS 표기"
+    },
+    "c1ccc(P(c2ccccc2)c2ccc3ccccc3c2-c2c(P(c3ccccc3)c3ccccc3)ccc3ccccc23)cc1": {
+      "ko": "2,2'-비스(다이페닐포스피노)-1,1'-바이나프틸(BINAP)",
+      "en": "BINAP",
+      "pubchem_cid": 634876,
+      "source": "PubChem CID 634876",
+      "note": "Parrot 표기(바이아릴 결합을 명시)"
+    }
+  },
+  "reaction_classes": {
+    "aryl_thioether_c_s_coupling": "아릴 싸이오에터 형성(C–S 교차 짝지음)",
+    "buchwald_hartwig_c_n_amination": "Buchwald–Hartwig C–N 아릴 아민화"
+  },
+  "_reaction_class_basis": "반응 유형 이름은 verify_route.py 가 RDKit으로 계산한 형식적 결합 변화에 근거한다. 1단계는 C–I 절단과 C–S 생성, 2단계는 C–Br 절단과 C–N 생성이다. AiZynthFinder의 템플릿 분류 라벨은 두 단계 모두 '0.0 Unrecognized'여서 모델이 붙인 이름이 아니다."
+}

@@ -1,0 +1,7 @@
+$ <PYTHON_ENV:core>\python.exe <PROJECT_ROOT>\skill\synthesis-report\scripts\analyze_routes.py --input-dir results\reproducibility_validation\acetaminophen --output-dir results\reproducibility_validation\acetaminophen\route_analysis --seed 42
+
+--- stdout ---
+출력 폴더에 이미 결과가 있다: <PROJECT_ROOT>\results\reproducibility_validation\acetaminophen\route_analysis
+기존 결과를 덮어쓰려면 --overwrite, 이어서 하려면 --resume 을 준다.
+
+--- stderr ---

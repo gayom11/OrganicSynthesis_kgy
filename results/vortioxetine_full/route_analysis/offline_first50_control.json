@@ -1,0 +1,47 @@
+{
+  "purpose": "Phase 3 §17 사례 A 보조 검증",
+  "method": "AiZynthFinder 를 재실행하지 않고, 359개 컬렉션의 저장 순서에서 앞 50개만 골라 기존 Phase 2 코드로 재분석했다.",
+  "rows": [
+    {
+      "dataset": "기존 50개 (별도 MCTS 실행)",
+      "routes": 50,
+      "unique_reactions": 47,
+      "reaction_types": 3,
+      "strategy_clusters": 5,
+      "step_range": "1~2",
+      "primary_route": "R002"
+    },
+    {
+      "dataset": "동일 컬렉션 앞 50개 (보조 검증)",
+      "routes": 50,
+      "unique_reactions": 44,
+      "reaction_types": 3,
+      "strategy_clusters": 5,
+      "step_range": "1~2",
+      "primary_route": "R004"
+    },
+    {
+      "dataset": "전체 359개",
+      "routes": 359,
+      "unique_reactions": 357,
+      "reaction_types": 6,
+      "strategy_clusters": 59,
+      "step_range": "1~7",
+      "primary_route": "R004"
+    }
+  ],
+  "step_distribution_first50": {
+    "1": 4,
+    "2": 46
+  },
+  "step_distribution_full": {
+    "1": 4,
+    "2": 94,
+    "3": 95,
+    "4": 112,
+    "5": 50,
+    "6": 2,
+    "7": 2
+  },
+  "conclusion": "서로 다른 MCTS 실행이라는 교란 요인을 없애도 앞 50개는 짧은 경로에 치우친다. 절단 편향은 실행 차이가 아니라 저장 순서 때문이다."
+}

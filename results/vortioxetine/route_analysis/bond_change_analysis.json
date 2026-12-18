@@ -1,0 +1,815 @@
+{
+  "generated_at": "2026-12-15T09:37:48Z",
+  "method": "AiZynthFinder metadata.mapped_reaction_smiles 의 원자 매핑 번호를 양쪽에서 비교해 형성·절단 결합을 구한다. 매핑 번호가 없는 원자가 낀 결합은 비교에서 제외하고, 이탈기는 반응 중심의 이웃 중 생성물에 대응이 없는 원자로 따로 찾는다.",
+  "atom_mapping_available_count": 47,
+  "reaction_count": 47,
+  "reactions": [
+    {
+      "reaction_id": "X001",
+      "reaction_smiles": "Cc1ccc(S)c(C)c1.Nc1ccccc1N1CCNCC1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+      "atom_mapping_status": "available",
+      "mapped_reaction_smiles": "[CH3:1][c:2]1[cH:3][cH:4][c:5]([S:6][c:7]2[cH:8][cH:9][cH:10][cH:11][c:12]2[N:13]2[CH2:14][CH2:15][NH:16][CH2:17][CH2:18]2)[c:19]([CH3:20])[cH:21]1>>[CH3:1][c:2]1[cH:3][cH:4][c:5]([SH:6])[c:19]([CH3:20])[cH:21]1.[c:7]1([NH2:22])[cH:8][cH:9][cH:10][cH:11][c:12]1[N:13]1[CH2:14][CH2:15][NH:16][CH2:17][CH2:18]1",
+      "formed_bonds": [
+        "C-S"
+      ],
+      "broken_bonds": [],
+      "bond_change_signature": "form:C-S|break:-",
+      "leaving_group_signature": "N",
+      "reaction_center_atoms": [
+        6,
+        7
+      ],
+      "note": null
+    },
+    {
+      "reaction_id": "X002",
+      "reaction_smiles": "Brc1ccccc1N1CCNCC1.Cc1ccc(S)c(C)c1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+      "atom_mapping_status": "available",
+      "mapped_reaction_smiles": "[CH3:1][c:2]1[cH:3][cH:4][c:5]([S:6][c:7]2[cH:8][cH:9][cH:10][cH:11][c:12]2[N:13]2[CH2:14][CH2:15][NH:16][CH2:17][CH2:18]2)[c:19]([CH3:20])[cH:21]1>>[CH3:1][c:2]1[cH:3][cH:4][c:5]([SH:6])[c:19]([CH3:20])[cH:21]1.[c:7]1([Br:22])[cH:8][cH:9][cH:10][cH:11][c:12]1[N:13]1[CH2:14][CH2:15][NH:16][CH2:17][CH2:18]1",
+      "formed_bonds": [
+        "C-S"
+      ],
+      "broken_bonds": [],
+      "bond_change_signature": "form:C-S|break:-",
+      "leaving_group_signature": "Br",
+      "reaction_center_atoms": [
+        6,
+        7
+      ],
+      "note": null
+    },
+    {
+      "reaction_id": "X003",
+      "reaction_smiles": "Cc1ccc(S)c(C)c1.Clc1ccccc1N1CCNCC1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+      "atom_mapping_status": "available",
+      "mapped_reaction_smiles": "[CH3:1][c:2]1[cH:3][cH:4][c:5]([S:6][c:7]2[cH:8][cH:9][cH:10][cH:11][c:12]2[N:13]2[CH2:14][CH2:15][NH:16][CH2:17][CH2:18]2)[c:19]([CH3:20])[cH:21]1>>[CH3:1][c:2]1[cH:3][cH:4][c:5]([SH:6])[c:19]([CH3:20])[cH:21]1.[c:7]1([Cl:22])[cH:8][cH:9][cH:10][cH:11][c:12]1[N:13]1[CH2:14][CH2:15][NH:16][CH2:17][CH2:18]1",
+      "formed_bonds": [
+        "C-S"
+      ],
+      "broken_bonds": [],
+      "bond_change_signature": "form:C-S|break:-",
+      "leaving_group_signature": "Cl",
+      "reaction_center_atoms": [
+        6,
+        7
+      ],
+      "note": null
+    },
+    {
+      "reaction_id": "X004",
+      "reaction_smiles": "Cc1ccc(S)c(C)c1.Fc1ccccc1N1CCNCC1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+      "atom_mapping_status": "available",
+      "mapped_reaction_smiles": "[CH3:1][c:2]1[cH:3][cH:4][c:5]([S:6][c:7]2[cH:8][cH:9][cH:10][cH:11][c:12]2[N:13]2[CH2:14][CH2:15][NH:16][CH2:17][CH2:18]2)[c:19]([CH3:20])[cH:21]1>>[CH3:1][c:2]1[cH:3][cH:4][c:5]([SH:6])[c:19]([CH3:20])[cH:21]1.[c:7]1([F:22])[cH:8][cH:9][cH:10][cH:11][c:12]1[N:13]1[CH2:14][CH2:15][NH:16][CH2:17][CH2:18]1",
+      "formed_bonds": [
+        "C-S"
+      ],
+      "broken_bonds": [],
+      "bond_change_signature": "form:C-S|break:-",
+      "leaving_group_signature": "F",
+      "reaction_center_atoms": [
+        6,
+        7
+      ],
+      "note": null
+    },
+    {
+      "reaction_id": "X005",
+      "reaction_smiles": "C1CNCCN1.Cc1ccc(Sc2ccccc2Br)c(C)c1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+      "atom_mapping_status": "available",
+      "mapped_reaction_smiles": "[CH3:1][c:2]1[cH:3][cH:4][c:5]([S:6][c:7]2[cH:8][cH:9][cH:10][cH:11][c:12]2[N:13]2[CH2:14][CH2:15][NH:16][CH2:17][CH2:18]2)[c:19]([CH3:20])[cH:21]1>>[CH3:1][c:2]1[cH:3][cH:4][c:5]([S:6][c:7]2[cH:8][cH:9][cH:10][cH:11][c:12]2[Br:22])[c:19]([CH3:20])[cH:21]1.[NH:13]1[CH2:14][CH2:15][NH:16][CH2:17][CH2:18]1",
+      "formed_bonds": [
+        "C-N"
+      ],
+      "broken_bonds": [],
+      "bond_change_signature": "form:C-N|break:-",
+      "leaving_group_signature": "Br",
+      "reaction_center_atoms": [
+        12,
+        13
+      ],
+      "note": null
+    },
+    {
+      "reaction_id": "X006",
+      "reaction_smiles": "Cc1ccc(I)c(C)c1.Sc1ccccc1Br>>Cc1ccc(Sc2ccccc2Br)c(C)c1",
+      "atom_mapping_status": "available",
+      "mapped_reaction_smiles": "[CH3:1][c:2]1[cH:3][cH:4][c:5]([S:6][c:7]2[cH:8][cH:9][cH:10][cH:11][c:12]2[Br:22])[c:19]([CH3:20])[cH:21]1>>[CH3:1][c:2]1[cH:3][cH:4][c:5]([I:23])[c:19]([CH3:20])[cH:21]1.[SH:6][c:7]1[cH:8][cH:9][cH:10][cH:11][c:12]1[Br:22]",
+      "formed_bonds": [
+        "C-S"
+      ],
+      "broken_bonds": [],
+      "bond_change_signature": "form:C-S|break:-",
+      "leaving_group_signature": "I",
+      "reaction_center_atoms": [
+        5,
+        6
+      ],
+      "note": null
+    },
+    {
+      "reaction_id": "X007",
+      "reaction_smiles": "Cc1ccc(N)c(C)c1.Sc1ccccc1Br>>Cc1ccc(Sc2ccccc2Br)c(C)c1",
+      "atom_mapping_status": "available",
+      "mapped_reaction_smiles": "[CH3:1][c:2]1[cH:3][cH:4][c:5]([S:6][c:7]2[cH:8][cH:9][cH:10][cH:11][c:12]2[Br:22])[c:19]([CH3:20])[cH:21]1>>[CH3:1][c:2]1[cH:3][cH:4][c:5]([NH2:23])[c:19]([CH3:20])[cH:21]1.[SH:6][c:7]1[cH:8][cH:9][cH:10][cH:11][c:12]1[Br:22]",
+      "formed_bonds": [
+        "C-S"
+      ],
+      "broken_bonds": [],
+      "bond_change_signature": "form:C-S|break:-",
+      "leaving_group_signature": "N",
+      "reaction_center_atoms": [
+        5,
+        6
+      ],
+      "note": null
+    },
+    {
+      "reaction_id": "X008",
+      "reaction_smiles": "Cc1ccc(Br)c(C)c1.Sc1ccccc1Br>>Cc1ccc(Sc2ccccc2Br)c(C)c1",
+      "atom_mapping_status": "available",
+      "mapped_reaction_smiles": "[CH3:1][c:2]1[cH:3][cH:4][c:5]([S:6][c:7]2[cH:8][cH:9][cH:10][cH:11][c:12]2[Br:22])[c:19]([CH3:20])[cH:21]1>>[CH3:1][c:2]1[cH:3][cH:4][c:5]([Br:23])[c:19]([CH3:20])[cH:21]1.[SH:6][c:7]1[cH:8][cH:9][cH:10][cH:11][c:12]1[Br:22]",
+      "formed_bonds": [
+        "C-S"
+      ],
+      "broken_bonds": [],
+      "bond_change_signature": "form:C-S|break:-",
+      "leaving_group_signature": "Br",
+      "reaction_center_atoms": [
+        5,
+        6
+      ],
+      "note": null
+    },
+    {
+      "reaction_id": "X009",
+      "reaction_smiles": "Cc1ccc(F)c(C)c1.Sc1ccccc1Br>>Cc1ccc(Sc2ccccc2Br)c(C)c1",
+      "atom_mapping_status": "available",
+      "mapped_reaction_smiles": "[CH3:1][c:2]1[cH:3][cH:4][c:5]([S:6][c:7]2[cH:8][cH:9][cH:10][cH:11][c:12]2[Br:22])[c:19]([CH3:20])[cH:21]1>>[CH3:1][c:2]1[cH:3][cH:4][c:5]([F:23])[c:19]([CH3:20])[cH:21]1.[SH:6][c:7]1[cH:8][cH:9][cH:10][cH:11][c:12]1[Br:22]",
+      "formed_bonds": [
+        "C-S"
+      ],
+      "broken_bonds": [],
+      "bond_change_signature": "form:C-S|break:-",
+      "leaving_group_signature": "F",
+      "reaction_center_atoms": [
+        5,
+        6
+      ],
+      "note": null
+    },
+    {
+      "reaction_id": "X010",
+      "reaction_smiles": "Cc1ccc(Cl)c(C)c1.Sc1ccccc1Br>>Cc1ccc(Sc2ccccc2Br)c(C)c1",
+      "atom_mapping_status": "available",
+      "mapped_reaction_smiles": "[CH3:1][c:2]1[cH:3][cH:4][c:5]([S:6][c:7]2[cH:8][cH:9][cH:10][cH:11][c:12]2[Br:22])[c:19]([CH3:20])[cH:21]1>>[CH3:1][c:2]1[cH:3][cH:4][c:5]([Cl:23])[c:19]([CH3:20])[cH:21]1.[SH:6][c:7]1[cH:8][cH:9][cH:10][cH:11][c:12]1[Br:22]",
+      "formed_bonds": [
+        "C-S"
+      ],
+      "broken_bonds": [],
+      "bond_change_signature": "form:C-S|break:-",
+      "leaving_group_signature": "Cl",
+      "reaction_center_atoms": [
+        5,
+        6
+      ],
+      "note": null
+    },
+    {
+      "reaction_id": "X011",
+      "reaction_smiles": "Cc1ccc(S)c(C)c1.Nc1ccccc1Br>>Cc1ccc(Sc2ccccc2Br)c(C)c1",
+      "atom_mapping_status": "available",
+      "mapped_reaction_smiles": "[CH3:1][c:2]1[cH:3][cH:4][c:5]([S:6][c:7]2[cH:8][cH:9][cH:10][cH:11][c:12]2[Br:22])[c:19]([CH3:20])[cH:21]1>>[CH3:1][c:2]1[cH:3][cH:4][c:5]([SH:6])[c:19]([CH3:20])[cH:21]1.[c:7]1([NH2:23])[cH:8][cH:9][cH:10][cH:11][c:12]1[Br:22]",
+      "formed_bonds": [
+        "C-S"
+      ],
+      "broken_bonds": [],
+      "bond_change_signature": "form:C-S|break:-",
+      "leaving_group_signature": "N",
+      "reaction_center_atoms": [
+        6,
+        7
+      ],
+      "note": null
+    },
+    {
+      "reaction_id": "X012",
+      "reaction_smiles": "Brc1ccccc1Br.Cc1ccc(S)c(C)c1>>Cc1ccc(Sc2ccccc2Br)c(C)c1",
+      "atom_mapping_status": "available",
+      "mapped_reaction_smiles": "[CH3:1][c:2]1[cH:3][cH:4][c:5]([S:6][c:7]2[cH:8][cH:9][cH:10][cH:11][c:12]2[Br:22])[c:19]([CH3:20])[cH:21]1>>[CH3:1][c:2]1[cH:3][cH:4][c:5]([SH:6])[c:19]([CH3:20])[cH:21]1.[c:7]1([Br:23])[cH:8][cH:9][cH:10][cH:11][c:12]1[Br:22]",
+      "formed_bonds": [
+        "C-S"
+      ],
+      "broken_bonds": [],
+      "bond_change_signature": "form:C-S|break:-",
+      "leaving_group_signature": "Br",
+      "reaction_center_atoms": [
+        6,
+        7
+      ],
+      "note": null
+    },
+    {
+      "reaction_id": "X013",
+      "reaction_smiles": "Cc1ccc(S)c(C)c1.Fc1ccccc1Br>>Cc1ccc(Sc2ccccc2Br)c(C)c1",
+      "atom_mapping_status": "available",
+      "mapped_reaction_smiles": "[CH3:1][c:2]1[cH:3][cH:4][c:5]([S:6][c:7]2[cH:8][cH:9][cH:10][cH:11][c:12]2[Br:22])[c:19]([CH3:20])[cH:21]1>>[CH3:1][c:2]1[cH:3][cH:4][c:5]([SH:6])[c:19]([CH3:20])[cH:21]1.[c:7]1([F:23])[cH:8][cH:9][cH:10][cH:11][c:12]1[Br:22]",
+      "formed_bonds": [
+        "C-S"
+      ],
+      "broken_bonds": [],
+      "bond_change_signature": "form:C-S|break:-",
+      "leaving_group_signature": "F",
+      "reaction_center_atoms": [
+        6,
+        7
+      ],
+      "note": null
+    },
+    {
+      "reaction_id": "X014",
+      "reaction_smiles": "Cc1ccc(S)c(C)c1.Clc1ccccc1Br>>Cc1ccc(Sc2ccccc2Br)c(C)c1",
+      "atom_mapping_status": "available",
+      "mapped_reaction_smiles": "[CH3:1][c:2]1[cH:3][cH:4][c:5]([S:6][c:7]2[cH:8][cH:9][cH:10][cH:11][c:12]2[Br:22])[c:19]([CH3:20])[cH:21]1>>[CH3:1][c:2]1[cH:3][cH:4][c:5]([SH:6])[c:19]([CH3:20])[cH:21]1.[c:7]1([Cl:23])[cH:8][cH:9][cH:10][cH:11][c:12]1[Br:22]",
+      "formed_bonds": [
+        "C-S"
+      ],
+      "broken_bonds": [],
+      "bond_change_signature": "form:C-S|break:-",
+      "leaving_group_signature": "Cl",
+      "reaction_center_atoms": [
+        6,
+        7
+      ],
+      "note": null
+    },
+    {
+      "reaction_id": "X015",
+      "reaction_smiles": "Cc1ccc(Sc2ccccc2N)c(C)c1.ClCCNCCCl>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+      "atom_mapping_status": "available",
+      "mapped_reaction_smiles": "[CH3:1][c:2]1[cH:3][cH:4][c:5]([S:6][c:7]2[cH:8][cH:9][cH:10][cH:11][c:12]2[N:13]2[CH2:14][CH2:15][NH:16][CH2:17][CH2:18]2)[c:19]([CH3:20])[cH:21]1>>[CH2:14]([CH2:15][NH:16][CH2:17][CH2:18][Cl:22])[Cl:23].[CH3:1][c:2]1[cH:3][cH:4][c:5]([S:6][c:7]2[cH:8][cH:9][cH:10][cH:11][c:12]2[NH2:13])[c:19]([CH3:20])[cH:21]1",
+      "formed_bonds": [
+        "C-N",
+        "C-N"
+      ],
+      "broken_bonds": [],
+      "bond_change_signature": "form:C-N,C-N|break:-",
+      "leaving_group_signature": "Cl,Cl",
+      "reaction_center_atoms": [
+        13,
+        14,
+        18
+      ],
+      "note": null
+    },
+    {
+      "reaction_id": "X016",
+      "reaction_smiles": "Cc1ccc(I)c(C)c1.Nc1ccccc1S>>Cc1ccc(Sc2ccccc2N)c(C)c1",
+      "atom_mapping_status": "available",
+      "mapped_reaction_smiles": "[CH3:1][c:2]1[cH:3][cH:4][c:5]([S:6][c:7]2[cH:8][cH:9][cH:10][cH:11][c:12]2[NH2:13])[c:19]([CH3:20])[cH:21]1>>[CH3:1][c:2]1[cH:3][cH:4][c:5]([I:22])[c:19]([CH3:20])[cH:21]1.[SH:6][c:7]1[cH:8][cH:9][cH:10][cH:11][c:12]1[NH2:13]",
+      "formed_bonds": [
+        "C-S"
+      ],
+      "broken_bonds": [],
+      "bond_change_signature": "form:C-S|break:-",
+      "leaving_group_signature": "I",
+      "reaction_center_atoms": [
+        5,
+        6
+      ],
+      "note": null
+    },
+    {
+      "reaction_id": "X017",
+      "reaction_smiles": "Cc1ccc(Cl)c(C)c1.Nc1ccccc1S>>Cc1ccc(Sc2ccccc2N)c(C)c1",
+      "atom_mapping_status": "available",
+      "mapped_reaction_smiles": "[CH3:1][c:2]1[cH:3][cH:4][c:5]([S:6][c:7]2[cH:8][cH:9][cH:10][cH:11][c:12]2[NH2:13])[c:19]([CH3:20])[cH:21]1>>[CH3:1][c:2]1[cH:3][cH:4][c:5]([Cl:22])[c:19]([CH3:20])[cH:21]1.[SH:6][c:7]1[cH:8][cH:9][cH:10][cH:11][c:12]1[NH2:13]",
+      "formed_bonds": [
+        "C-S"
+      ],
+      "broken_bonds": [],
+      "bond_change_signature": "form:C-S|break:-",
+      "leaving_group_signature": "Cl",
+      "reaction_center_atoms": [
+        5,
+        6
+      ],
+      "note": null
+    },
+    {
+      "reaction_id": "X018",
+      "reaction_smiles": "Cc1ccc(S)c(C)c1.Nc1ccccc1F>>Cc1ccc(Sc2ccccc2N)c(C)c1",
+      "atom_mapping_status": "available",
+      "mapped_reaction_smiles": "[CH3:1][c:2]1[cH:3][cH:4][c:5]([S:6][c:7]2[cH:8][cH:9][cH:10][cH:11][c:12]2[NH2:13])[c:19]([CH3:20])[cH:21]1>>[CH3:1][c:2]1[cH:3][cH:4][c:5]([SH:6])[c:19]([CH3:20])[cH:21]1.[c:7]1([F:14])[cH:8][cH:9][cH:10][cH:11][c:12]1[NH2:13]",
+      "formed_bonds": [
+        "C-S"
+      ],
+      "broken_bonds": [],
+      "bond_change_signature": "form:C-S|break:-",
+      "leaving_group_signature": "F",
+      "reaction_center_atoms": [
+        6,
+        7
+      ],
+      "note": null
+    },
+    {
+      "reaction_id": "X019",
+      "reaction_smiles": "Cc1ccc(Br)c(C)c1.Nc1ccccc1S>>Cc1ccc(Sc2ccccc2N)c(C)c1",
+      "atom_mapping_status": "available",
+      "mapped_reaction_smiles": "[CH3:1][c:2]1[cH:3][cH:4][c:5]([S:6][c:7]2[cH:8][cH:9][cH:10][cH:11][c:12]2[NH2:13])[c:19]([CH3:20])[cH:21]1>>[CH3:1][c:2]1[cH:3][cH:4][c:5]([Br:22])[c:19]([CH3:20])[cH:21]1.[SH:6][c:7]1[cH:8][cH:9][cH:10][cH:11][c:12]1[NH2:13]",
+      "formed_bonds": [
+        "C-S"
+      ],
+      "broken_bonds": [],
+      "bond_change_signature": "form:C-S|break:-",
+      "leaving_group_signature": "Br",
+      "reaction_center_atoms": [
+        5,
+        6
+      ],
+      "note": null
+    },
+    {
+      "reaction_id": "X020",
+      "reaction_smiles": "Cc1ccc(S)c(C)c1.Nc1ccccc1N>>Cc1ccc(Sc2ccccc2N)c(C)c1",
+      "atom_mapping_status": "available",
+      "mapped_reaction_smiles": "[CH3:1][c:2]1[cH:3][cH:4][c:5]([S:6][c:7]2[cH:8][cH:9][cH:10][cH:11][c:12]2[NH2:13])[c:19]([CH3:20])[cH:21]1>>[CH3:1][c:2]1[cH:3][cH:4][c:5]([SH:6])[c:19]([CH3:20])[cH:21]1.[c:7]1([NH2:14])[cH:8][cH:9][cH:10][cH:11][c:12]1[NH2:13]",
+      "formed_bonds": [
+        "C-S"
+      ],
+      "broken_bonds": [],
+      "bond_change_signature": "form:C-S|break:-",
+      "leaving_group_signature": "N",
+      "reaction_center_atoms": [
+        6,
+        7
+      ],
+      "note": null
+    },
+    {
+      "reaction_id": "X021",
+      "reaction_smiles": "Cc1ccc(S)c(C)c1.Nc1ccccc1I>>Cc1ccc(Sc2ccccc2N)c(C)c1",
+      "atom_mapping_status": "available",
+      "mapped_reaction_smiles": "[CH3:1][c:2]1[cH:3][cH:4][c:5]([S:6][c:7]2[cH:8][cH:9][cH:10][cH:11][c:12]2[NH2:13])[c:19]([CH3:20])[cH:21]1>>[CH3:1][c:2]1[cH:3][cH:4][c:5]([SH:6])[c:19]([CH3:20])[cH:21]1.[c:7]1([I:14])[cH:8][cH:9][cH:10][cH:11][c:12]1[NH2:13]",
+      "formed_bonds": [
+        "C-S"
+      ],
+      "broken_bonds": [],
+      "bond_change_signature": "form:C-S|break:-",
+      "leaving_group_signature": "I",
+      "reaction_center_atoms": [
+        6,
+        7
+      ],
+      "note": null
+    },
+    {
+      "reaction_id": "X022",
+      "reaction_smiles": "Cc1ccc(S)c(C)c1.Nc1ccccc1Cl>>Cc1ccc(Sc2ccccc2N)c(C)c1",
+      "atom_mapping_status": "available",
+      "mapped_reaction_smiles": "[CH3:1][c:2]1[cH:3][cH:4][c:5]([S:6][c:7]2[cH:8][cH:9][cH:10][cH:11][c:12]2[NH2:13])[c:19]([CH3:20])[cH:21]1>>[CH3:1][c:2]1[cH:3][cH:4][c:5]([SH:6])[c:19]([CH3:20])[cH:21]1.[c:7]1([Cl:14])[cH:8][cH:9][cH:10][cH:11][c:12]1[NH2:13]",
+      "formed_bonds": [
+        "C-S"
+      ],
+      "broken_bonds": [],
+      "bond_change_signature": "form:C-S|break:-",
+      "leaving_group_signature": "Cl",
+      "reaction_center_atoms": [
+        6,
+        7
+      ],
+      "note": null
+    },
+    {
+      "reaction_id": "X023",
+      "reaction_smiles": "Cc1ccc(F)c(C)c1.Nc1ccccc1S>>Cc1ccc(Sc2ccccc2N)c(C)c1",
+      "atom_mapping_status": "available",
+      "mapped_reaction_smiles": "[CH3:1][c:2]1[cH:3][cH:4][c:5]([S:6][c:7]2[cH:8][cH:9][cH:10][cH:11][c:12]2[NH2:13])[c:19]([CH3:20])[cH:21]1>>[CH3:1][c:2]1[cH:3][cH:4][c:5]([F:22])[c:19]([CH3:20])[cH:21]1.[SH:6][c:7]1[cH:8][cH:9][cH:10][cH:11][c:12]1[NH2:13]",
+      "formed_bonds": [
+        "C-S"
+      ],
+      "broken_bonds": [],
+      "bond_change_signature": "form:C-S|break:-",
+      "leaving_group_signature": "F",
+      "reaction_center_atoms": [
+        5,
+        6
+      ],
+      "note": null
+    },
+    {
+      "reaction_id": "X024",
+      "reaction_smiles": "Cc1ccc(S)c(C)c1.Nc1ccccc1Br>>Cc1ccc(Sc2ccccc2N)c(C)c1",
+      "atom_mapping_status": "available",
+      "mapped_reaction_smiles": "[CH3:1][c:2]1[cH:3][cH:4][c:5]([S:6][c:7]2[cH:8][cH:9][cH:10][cH:11][c:12]2[NH2:13])[c:19]([CH3:20])[cH:21]1>>[CH3:1][c:2]1[cH:3][cH:4][c:5]([SH:6])[c:19]([CH3:20])[cH:21]1.[c:7]1([Br:14])[cH:8][cH:9][cH:10][cH:11][c:12]1[NH2:13]",
+      "formed_bonds": [
+        "C-S"
+      ],
+      "broken_bonds": [],
+      "bond_change_signature": "form:C-S|break:-",
+      "leaving_group_signature": "Br",
+      "reaction_center_atoms": [
+        6,
+        7
+      ],
+      "note": null
+    },
+    {
+      "reaction_id": "X025",
+      "reaction_smiles": "Cc1ccc(N)c(C)c1.Nc1ccccc1S>>Cc1ccc(Sc2ccccc2N)c(C)c1",
+      "atom_mapping_status": "available",
+      "mapped_reaction_smiles": "[CH3:1][c:2]1[cH:3][cH:4][c:5]([S:6][c:7]2[cH:8][cH:9][cH:10][cH:11][c:12]2[NH2:13])[c:19]([CH3:20])[cH:21]1>>[CH3:1][c:2]1[cH:3][cH:4][c:5]([NH2:22])[c:19]([CH3:20])[cH:21]1.[SH:6][c:7]1[cH:8][cH:9][cH:10][cH:11][c:12]1[NH2:13]",
+      "formed_bonds": [
+        "C-S"
+      ],
+      "broken_bonds": [],
+      "bond_change_signature": "form:C-S|break:-",
+      "leaving_group_signature": "N",
+      "reaction_center_atoms": [
+        5,
+        6
+      ],
+      "note": null
+    },
+    {
+      "reaction_id": "X026",
+      "reaction_smiles": "Cc1ccc(S)c(C)c1.Ic1ccccc1N1CCNCC1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+      "atom_mapping_status": "available",
+      "mapped_reaction_smiles": "[CH3:1][c:2]1[cH:3][cH:4][c:5]([S:6][c:7]2[cH:8][cH:9][cH:10][cH:11][c:12]2[N:13]2[CH2:14][CH2:15][NH:16][CH2:17][CH2:18]2)[c:19]([CH3:20])[cH:21]1>>[CH3:1][c:2]1[cH:3][cH:4][c:5]([SH:6])[c:19]([CH3:20])[cH:21]1.[c:7]1([I:22])[cH:8][cH:9][cH:10][cH:11][c:12]1[N:13]1[CH2:14][CH2:15][NH:16][CH2:17][CH2:18]1",
+      "formed_bonds": [
+        "C-S"
+      ],
+      "broken_bonds": [],
+      "bond_change_signature": "form:C-S|break:-",
+      "leaving_group_signature": "I",
+      "reaction_center_atoms": [
+        6,
+        7
+      ],
+      "note": null
+    },
+    {
+      "reaction_id": "X027",
+      "reaction_smiles": "ClCCNCCCl.Nc1ccccc1I>>Ic1ccccc1N1CCNCC1",
+      "atom_mapping_status": "available",
+      "mapped_reaction_smiles": "[c:7]1([I:22])[cH:8][cH:9][cH:10][cH:11][c:12]1[N:13]1[CH2:14][CH2:15][NH:16][CH2:17][CH2:18]1>>[CH2:14]([CH2:15][NH:16][CH2:17][CH2:18][Cl:19])[Cl:20].[c:7]1([I:22])[cH:8][cH:9][cH:10][cH:11][c:12]1[NH2:13]",
+      "formed_bonds": [
+        "C-N",
+        "C-N"
+      ],
+      "broken_bonds": [],
+      "bond_change_signature": "form:C-N,C-N|break:-",
+      "leaving_group_signature": "Cl,Cl",
+      "reaction_center_atoms": [
+        13,
+        14,
+        18
+      ],
+      "note": null
+    },
+    {
+      "reaction_id": "X028",
+      "reaction_smiles": "C1CNCCN1.Fc1ccccc1I>>Ic1ccccc1N1CCNCC1",
+      "atom_mapping_status": "available",
+      "mapped_reaction_smiles": "[c:7]1([I:22])[cH:8][cH:9][cH:10][cH:11][c:12]1[N:13]1[CH2:14][CH2:15][NH:16][CH2:17][CH2:18]1>>[NH:13]1[CH2:14][CH2:15][NH:16][CH2:17][CH2:18]1.[c:7]1([I:22])[cH:8][cH:9][cH:10][cH:11][c:12]1[F:23]",
+      "formed_bonds": [
+        "C-N"
+      ],
+      "broken_bonds": [],
+      "bond_change_signature": "form:C-N|break:-",
+      "leaving_group_signature": "F",
+      "reaction_center_atoms": [
+        12,
+        13
+      ],
+      "note": null
+    },
+    {
+      "reaction_id": "X029",
+      "reaction_smiles": "C1CNCCN1.Cc1ccc(Sc2ccccc2F)c(C)c1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+      "atom_mapping_status": "available",
+      "mapped_reaction_smiles": "[CH3:1][c:2]1[cH:3][cH:4][c:5]([S:6][c:7]2[cH:8][cH:9][cH:10][cH:11][c:12]2[N:13]2[CH2:14][CH2:15][NH:16][CH2:17][CH2:18]2)[c:19]([CH3:20])[cH:21]1>>[CH3:1][c:2]1[cH:3][cH:4][c:5]([S:6][c:7]2[cH:8][cH:9][cH:10][cH:11][c:12]2[F:22])[c:19]([CH3:20])[cH:21]1.[NH:13]1[CH2:14][CH2:15][NH:16][CH2:17][CH2:18]1",
+      "formed_bonds": [
+        "C-N"
+      ],
+      "broken_bonds": [],
+      "bond_change_signature": "form:C-N|break:-",
+      "leaving_group_signature": "F",
+      "reaction_center_atoms": [
+        12,
+        13
+      ],
+      "note": null
+    },
+    {
+      "reaction_id": "X030",
+      "reaction_smiles": "Cc1ccc(S)c(C)c1.Fc1ccccc1I>>Cc1ccc(Sc2ccccc2F)c(C)c1",
+      "atom_mapping_status": "available",
+      "mapped_reaction_smiles": "[CH3:1][c:2]1[cH:3][cH:4][c:5]([S:6][c:7]2[cH:8][cH:9][cH:10][cH:11][c:12]2[F:22])[c:19]([CH3:20])[cH:21]1>>[CH3:1][c:2]1[cH:3][cH:4][c:5]([SH:6])[c:19]([CH3:20])[cH:21]1.[c:7]1([I:23])[cH:8][cH:9][cH:10][cH:11][c:12]1[F:22]",
+      "formed_bonds": [
+        "C-S"
+      ],
+      "broken_bonds": [],
+      "bond_change_signature": "form:C-S|break:-",
+      "leaving_group_signature": "I",
+      "reaction_center_atoms": [
+        6,
+        7
+      ],
+      "note": null
+    },
+    {
+      "reaction_id": "X031",
+      "reaction_smiles": "Cc1ccc(S)c(C)c1.Fc1ccccc1Br>>Cc1ccc(Sc2ccccc2F)c(C)c1",
+      "atom_mapping_status": "available",
+      "mapped_reaction_smiles": "[CH3:1][c:2]1[cH:3][cH:4][c:5]([S:6][c:7]2[cH:8][cH:9][cH:10][cH:11][c:12]2[F:22])[c:19]([CH3:20])[cH:21]1>>[CH3:1][c:2]1[cH:3][cH:4][c:5]([SH:6])[c:19]([CH3:20])[cH:21]1.[c:7]1([Br:23])[cH:8][cH:9][cH:10][cH:11][c:12]1[F:22]",
+      "formed_bonds": [
+        "C-S"
+      ],
+      "broken_bonds": [],
+      "bond_change_signature": "form:C-S|break:-",
+      "leaving_group_signature": "Br",
+      "reaction_center_atoms": [
+        6,
+        7
+      ],
+      "note": null
+    },
+    {
+      "reaction_id": "X032",
+      "reaction_smiles": "Cc1ccc(F)c(C)c1.Fc1ccccc1S>>Cc1ccc(Sc2ccccc2F)c(C)c1",
+      "atom_mapping_status": "available",
+      "mapped_reaction_smiles": "[CH3:1][c:2]1[cH:3][cH:4][c:5]([S:6][c:7]2[cH:8][cH:9][cH:10][cH:11][c:12]2[F:22])[c:19]([CH3:20])[cH:21]1>>[CH3:1][c:2]1[cH:3][cH:4][c:5]([F:23])[c:19]([CH3:20])[cH:21]1.[SH:6][c:7]1[cH:8][cH:9][cH:10][cH:11][c:12]1[F:22]",
+      "formed_bonds": [
+        "C-S"
+      ],
+      "broken_bonds": [],
+      "bond_change_signature": "form:C-S|break:-",
+      "leaving_group_signature": "F",
+      "reaction_center_atoms": [
+        5,
+        6
+      ],
+      "note": null
+    },
+    {
+      "reaction_id": "X033",
+      "reaction_smiles": "Cc1ccc(S)c(C)c1.Nc1ccccc1F>>Cc1ccc(Sc2ccccc2F)c(C)c1",
+      "atom_mapping_status": "available",
+      "mapped_reaction_smiles": "[CH3:1][c:2]1[cH:3][cH:4][c:5]([S:6][c:7]2[cH:8][cH:9][cH:10][cH:11][c:12]2[F:22])[c:19]([CH3:20])[cH:21]1>>[CH3:1][c:2]1[cH:3][cH:4][c:5]([SH:6])[c:19]([CH3:20])[cH:21]1.[c:7]1([NH2:23])[cH:8][cH:9][cH:10][cH:11][c:12]1[F:22]",
+      "formed_bonds": [
+        "C-S"
+      ],
+      "broken_bonds": [],
+      "bond_change_signature": "form:C-S|break:-",
+      "leaving_group_signature": "N",
+      "reaction_center_atoms": [
+        6,
+        7
+      ],
+      "note": null
+    },
+    {
+      "reaction_id": "X034",
+      "reaction_smiles": "Cc1ccc(Cl)c(C)c1.Fc1ccccc1S>>Cc1ccc(Sc2ccccc2F)c(C)c1",
+      "atom_mapping_status": "available",
+      "mapped_reaction_smiles": "[CH3:1][c:2]1[cH:3][cH:4][c:5]([S:6][c:7]2[cH:8][cH:9][cH:10][cH:11][c:12]2[F:22])[c:19]([CH3:20])[cH:21]1>>[CH3:1][c:2]1[cH:3][cH:4][c:5]([Cl:23])[c:19]([CH3:20])[cH:21]1.[SH:6][c:7]1[cH:8][cH:9][cH:10][cH:11][c:12]1[F:22]",
+      "formed_bonds": [
+        "C-S"
+      ],
+      "broken_bonds": [],
+      "bond_change_signature": "form:C-S|break:-",
+      "leaving_group_signature": "Cl",
+      "reaction_center_atoms": [
+        5,
+        6
+      ],
+      "note": null
+    },
+    {
+      "reaction_id": "X035",
+      "reaction_smiles": "Cc1ccc(I)c(C)c1.Fc1ccccc1S>>Cc1ccc(Sc2ccccc2F)c(C)c1",
+      "atom_mapping_status": "available",
+      "mapped_reaction_smiles": "[CH3:1][c:2]1[cH:3][cH:4][c:5]([S:6][c:7]2[cH:8][cH:9][cH:10][cH:11][c:12]2[F:22])[c:19]([CH3:20])[cH:21]1>>[CH3:1][c:2]1[cH:3][cH:4][c:5]([I:23])[c:19]([CH3:20])[cH:21]1.[SH:6][c:7]1[cH:8][cH:9][cH:10][cH:11][c:12]1[F:22]",
+      "formed_bonds": [
+        "C-S"
+      ],
+      "broken_bonds": [],
+      "bond_change_signature": "form:C-S|break:-",
+      "leaving_group_signature": "I",
+      "reaction_center_atoms": [
+        5,
+        6
+      ],
+      "note": null
+    },
+    {
+      "reaction_id": "X036",
+      "reaction_smiles": "Cc1ccc(Br)c(C)c1.Fc1ccccc1S>>Cc1ccc(Sc2ccccc2F)c(C)c1",
+      "atom_mapping_status": "available",
+      "mapped_reaction_smiles": "[CH3:1][c:2]1[cH:3][cH:4][c:5]([S:6][c:7]2[cH:8][cH:9][cH:10][cH:11][c:12]2[F:22])[c:19]([CH3:20])[cH:21]1>>[CH3:1][c:2]1[cH:3][cH:4][c:5]([Br:23])[c:19]([CH3:20])[cH:21]1.[SH:6][c:7]1[cH:8][cH:9][cH:10][cH:11][c:12]1[F:22]",
+      "formed_bonds": [
+        "C-S"
+      ],
+      "broken_bonds": [],
+      "bond_change_signature": "form:C-S|break:-",
+      "leaving_group_signature": "Br",
+      "reaction_center_atoms": [
+        5,
+        6
+      ],
+      "note": null
+    },
+    {
+      "reaction_id": "X037",
+      "reaction_smiles": "Cc1ccc(S)c(C)c1.Fc1ccccc1F>>Cc1ccc(Sc2ccccc2F)c(C)c1",
+      "atom_mapping_status": "available",
+      "mapped_reaction_smiles": "[CH3:1][c:2]1[cH:3][cH:4][c:5]([S:6][c:7]2[cH:8][cH:9][cH:10][cH:11][c:12]2[F:22])[c:19]([CH3:20])[cH:21]1>>[CH3:1][c:2]1[cH:3][cH:4][c:5]([SH:6])[c:19]([CH3:20])[cH:21]1.[c:7]1([F:23])[cH:8][cH:9][cH:10][cH:11][c:12]1[F:22]",
+      "formed_bonds": [
+        "C-S"
+      ],
+      "broken_bonds": [],
+      "bond_change_signature": "form:C-S|break:-",
+      "leaving_group_signature": "F",
+      "reaction_center_atoms": [
+        6,
+        7
+      ],
+      "note": null
+    },
+    {
+      "reaction_id": "X038",
+      "reaction_smiles": "Cc1ccc(N)c(C)c1.Fc1ccccc1S>>Cc1ccc(Sc2ccccc2F)c(C)c1",
+      "atom_mapping_status": "available",
+      "mapped_reaction_smiles": "[CH3:1][c:2]1[cH:3][cH:4][c:5]([S:6][c:7]2[cH:8][cH:9][cH:10][cH:11][c:12]2[F:22])[c:19]([CH3:20])[cH:21]1>>[CH3:1][c:2]1[cH:3][cH:4][c:5]([NH2:23])[c:19]([CH3:20])[cH:21]1.[SH:6][c:7]1[cH:8][cH:9][cH:10][cH:11][c:12]1[F:22]",
+      "formed_bonds": [
+        "C-S"
+      ],
+      "broken_bonds": [],
+      "bond_change_signature": "form:C-S|break:-",
+      "leaving_group_signature": "N",
+      "reaction_center_atoms": [
+        5,
+        6
+      ],
+      "note": null
+    },
+    {
+      "reaction_id": "X039",
+      "reaction_smiles": "Cc1ccc(S)c(C)c1.Fc1ccccc1Cl>>Cc1ccc(Sc2ccccc2F)c(C)c1",
+      "atom_mapping_status": "available",
+      "mapped_reaction_smiles": "[CH3:1][c:2]1[cH:3][cH:4][c:5]([S:6][c:7]2[cH:8][cH:9][cH:10][cH:11][c:12]2[F:22])[c:19]([CH3:20])[cH:21]1>>[CH3:1][c:2]1[cH:3][cH:4][c:5]([SH:6])[c:19]([CH3:20])[cH:21]1.[c:7]1([Cl:23])[cH:8][cH:9][cH:10][cH:11][c:12]1[F:22]",
+      "formed_bonds": [
+        "C-S"
+      ],
+      "broken_bonds": [],
+      "bond_change_signature": "form:C-S|break:-",
+      "leaving_group_signature": "Cl",
+      "reaction_center_atoms": [
+        6,
+        7
+      ],
+      "note": null
+    },
+    {
+      "reaction_id": "X040",
+      "reaction_smiles": "Cc1ccc(Cl)c(C)c1.Sc1ccccc1N1CCNCC1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+      "atom_mapping_status": "available",
+      "mapped_reaction_smiles": "[CH3:1][c:2]1[cH:3][cH:4][c:5]([S:6][c:7]2[cH:8][cH:9][cH:10][cH:11][c:12]2[N:13]2[CH2:14][CH2:15][NH:16][CH2:17][CH2:18]2)[c:19]([CH3:20])[cH:21]1>>[CH3:1][c:2]1[cH:3][cH:4][c:5]([Cl:22])[c:19]([CH3:20])[cH:21]1.[SH:6][c:7]1[cH:8][cH:9][cH:10][cH:11][c:12]1[N:13]1[CH2:14][CH2:15][NH:16][CH2:17][CH2:18]1",
+      "formed_bonds": [
+        "C-S"
+      ],
+      "broken_bonds": [],
+      "bond_change_signature": "form:C-S|break:-",
+      "leaving_group_signature": "Cl",
+      "reaction_center_atoms": [
+        5,
+        6
+      ],
+      "note": null
+    },
+    {
+      "reaction_id": "X041",
+      "reaction_smiles": "ClCCNCCCl.Nc1ccccc1S>>Sc1ccccc1N1CCNCC1",
+      "atom_mapping_status": "available",
+      "mapped_reaction_smiles": "[SH:6][c:7]1[cH:8][cH:9][cH:10][cH:11][c:12]1[N:13]1[CH2:14][CH2:15][NH:16][CH2:17][CH2:18]1>>[CH2:14]([CH2:15][NH:16][CH2:17][CH2:18][Cl:19])[Cl:20].[SH:6][c:7]1[cH:8][cH:9][cH:10][cH:11][c:12]1[NH2:13]",
+      "formed_bonds": [
+        "C-N",
+        "C-N"
+      ],
+      "broken_bonds": [],
+      "bond_change_signature": "form:C-N,C-N|break:-",
+      "leaving_group_signature": "Cl,Cl",
+      "reaction_center_atoms": [
+        13,
+        14,
+        18
+      ],
+      "note": null
+    },
+    {
+      "reaction_id": "X042",
+      "reaction_smiles": "C1CNCCN1.Sc1ccccc1Br>>Sc1ccccc1N1CCNCC1",
+      "atom_mapping_status": "available",
+      "mapped_reaction_smiles": "[SH:6][c:7]1[cH:8][cH:9][cH:10][cH:11][c:12]1[N:13]1[CH2:14][CH2:15][NH:16][CH2:17][CH2:18]1>>[NH:13]1[CH2:14][CH2:15][NH:16][CH2:17][CH2:18]1.[SH:6][c:7]1[cH:8][cH:9][cH:10][cH:11][c:12]1[Br:19]",
+      "formed_bonds": [
+        "C-N"
+      ],
+      "broken_bonds": [],
+      "bond_change_signature": "form:C-N|break:-",
+      "leaving_group_signature": "Br",
+      "reaction_center_atoms": [
+        12,
+        13
+      ],
+      "note": null
+    },
+    {
+      "reaction_id": "X043",
+      "reaction_smiles": "C1CNCCN1.Fc1ccccc1S>>Sc1ccccc1N1CCNCC1",
+      "atom_mapping_status": "available",
+      "mapped_reaction_smiles": "[SH:6][c:7]1[cH:8][cH:9][cH:10][cH:11][c:12]1[N:13]1[CH2:14][CH2:15][NH:16][CH2:17][CH2:18]1>>[NH:13]1[CH2:14][CH2:15][NH:16][CH2:17][CH2:18]1.[SH:6][c:7]1[cH:8][cH:9][cH:10][cH:11][c:12]1[F:19]",
+      "formed_bonds": [
+        "C-N"
+      ],
+      "broken_bonds": [],
+      "bond_change_signature": "form:C-N|break:-",
+      "leaving_group_signature": "F",
+      "reaction_center_atoms": [
+        12,
+        13
+      ],
+      "note": null
+    },
+    {
+      "reaction_id": "X044",
+      "reaction_smiles": "BrCCNCCBr.Cc1ccc(Sc2ccccc2N)c(C)c1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+      "atom_mapping_status": "available",
+      "mapped_reaction_smiles": "[CH3:1][c:2]1[cH:3][cH:4][c:5]([S:6][c:7]2[cH:8][cH:9][cH:10][cH:11][c:12]2[N:13]2[CH2:14][CH2:15][NH:16][CH2:17][CH2:18]2)[c:19]([CH3:20])[cH:21]1>>[CH2:14]([CH2:15][NH:16][CH2:17][CH2:18][Br:22])[Br:23].[CH3:1][c:2]1[cH:3][cH:4][c:5]([S:6][c:7]2[cH:8][cH:9][cH:10][cH:11][c:12]2[NH2:13])[c:19]([CH3:20])[cH:21]1",
+      "formed_bonds": [
+        "C-N",
+        "C-N"
+      ],
+      "broken_bonds": [],
+      "bond_change_signature": "form:C-N,C-N|break:-",
+      "leaving_group_signature": "Br,Br",
+      "reaction_center_atoms": [
+        13,
+        14,
+        18
+      ],
+      "note": null
+    },
+    {
+      "reaction_id": "X045",
+      "reaction_smiles": "C1CNCCN1.Cc1ccc(Sc2ccccc2Cl)c(C)c1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+      "atom_mapping_status": "available",
+      "mapped_reaction_smiles": "[CH3:1][c:2]1[cH:3][cH:4][c:5]([S:6][c:7]2[cH:8][cH:9][cH:10][cH:11][c:12]2[N:13]2[CH2:14][CH2:15][NH:16][CH2:17][CH2:18]2)[c:19]([CH3:20])[cH:21]1>>[CH3:1][c:2]1[cH:3][cH:4][c:5]([S:6][c:7]2[cH:8][cH:9][cH:10][cH:11][c:12]2[Cl:22])[c:19]([CH3:20])[cH:21]1.[NH:13]1[CH2:14][CH2:15][NH:16][CH2:17][CH2:18]1",
+      "formed_bonds": [
+        "C-N"
+      ],
+      "broken_bonds": [],
+      "bond_change_signature": "form:C-N|break:-",
+      "leaving_group_signature": "Cl",
+      "reaction_center_atoms": [
+        12,
+        13
+      ],
+      "note": null
+    },
+    {
+      "reaction_id": "X046",
+      "reaction_smiles": "Cc1ccc(I)c(C)c1.Sc1ccccc1Cl>>Cc1ccc(Sc2ccccc2Cl)c(C)c1",
+      "atom_mapping_status": "available",
+      "mapped_reaction_smiles": "[CH3:1][c:2]1[cH:3][cH:4][c:5]([S:6][c:7]2[cH:8][cH:9][cH:10][cH:11][c:12]2[Cl:22])[c:19]([CH3:20])[cH:21]1>>[CH3:1][c:2]1[cH:3][cH:4][c:5]([I:23])[c:19]([CH3:20])[cH:21]1.[SH:6][c:7]1[cH:8][cH:9][cH:10][cH:11][c:12]1[Cl:22]",
+      "formed_bonds": [
+        "C-S"
+      ],
+      "broken_bonds": [],
+      "bond_change_signature": "form:C-S|break:-",
+      "leaving_group_signature": "I",
+      "reaction_center_atoms": [
+        5,
+        6
+      ],
+      "note": null
+    },
+    {
+      "reaction_id": "X047",
+      "reaction_smiles": "Cc1ccc(S)c(C)c1.Fc1ccccc1Cl>>Cc1ccc(Sc2ccccc2Cl)c(C)c1",
+      "atom_mapping_status": "available",
+      "mapped_reaction_smiles": "[CH3:1][c:2]1[cH:3][cH:4][c:5]([S:6][c:7]2[cH:8][cH:9][cH:10][cH:11][c:12]2[Cl:22])[c:19]([CH3:20])[cH:21]1>>[CH3:1][c:2]1[cH:3][cH:4][c:5]([SH:6])[c:19]([CH3:20])[cH:21]1.[c:7]1([F:23])[cH:8][cH:9][cH:10][cH:11][c:12]1[Cl:22]",
+      "formed_bonds": [
+        "C-S"
+      ],
+      "broken_bonds": [],
+      "bond_change_signature": "form:C-S|break:-",
+      "leaving_group_signature": "F",
+      "reaction_center_atoms": [
+        6,
+        7
+      ],
+      "note": null
+    }
+  ]
+}

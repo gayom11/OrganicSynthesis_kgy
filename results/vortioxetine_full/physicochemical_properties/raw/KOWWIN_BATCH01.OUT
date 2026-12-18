@@ -1,0 +1,198 @@
+SMILES : Brc2ccccc2N1CCNCC1
+CHEM   : M01
+MOL FOR: C10 H13 Br1 N2 
+MOL WT : 241.13
+-------+-----+--------------------------------------------+---------+--------
+ TYPE  | NUM |        LOGKOW FRAGMENT DESCRIPTION         |  COEFF  |  VALUE 
+-------+-----+--------------------------------------------+---------+--------
+ Frag  |  4  |  -CH2-   [aliphatic carbon]                | 0.4911  |  1.9644
+ Frag  |  1  |  -NH-    [aliphatic attach]                |-1.4962  | -1.4962
+ Frag  |  6  |  Aromatic Carbon                           | 0.2940  |  1.7640
+ Frag  |  1  |  -Br     [bromine, aromatic attach]        | 0.8900  |  0.8900
+ Frag  |  1  |  -N    [aliphatic N, one aromatic attach]  |-0.9170  | -0.9170
+ Const |     |  Equation Constant                         |         |  0.2290
+-------+-----+--------------------------------------------+---------+--------
+                                                         Log Kow   =   2.4342
+
+
+SMILES : Cc1ccc(S)c(C)c1
+CHEM   : M02
+MOL FOR: C8 H10 S1 
+MOL WT : 138.23
+-------+-----+--------------------------------------------+---------+--------
+ TYPE  | NUM |        LOGKOW FRAGMENT DESCRIPTION         |  COEFF  |  VALUE 
+-------+-----+--------------------------------------------+---------+--------
+ Frag  |  2  |  -CH3    [aliphatic carbon]                | 0.5473  |  1.0946
+ Frag  |  6  |  Aromatic Carbon                           | 0.2940  |  1.7640
+ Frag  |  1  |  -SH    [thiol, aromatic attach]           | 0.6925  |  0.6925
+ Const |     |  Equation Constant                         |         |  0.2290
+-------+-----+--------------------------------------------+---------+--------
+                                                         Log Kow   =   3.7801
+
+
+SMILES : Cc1ccc(Sc3ccccc3N2CCNCC2)c(C)c1
+CHEM   : M03
+MOL FOR: C18 H22 N2 S1 
+MOL WT : 298.45
+-------+-----+--------------------------------------------+---------+--------
+ TYPE  | NUM |        LOGKOW FRAGMENT DESCRIPTION         |  COEFF  |  VALUE 
+-------+-----+--------------------------------------------+---------+--------
+ Frag  |  2  |  -CH3    [aliphatic carbon]                | 0.5473  |  1.0946
+ Frag  |  4  |  -CH2-   [aliphatic carbon]                | 0.4911  |  1.9644
+ Frag  |  1  |  -NH-    [aliphatic attach]                |-1.4962  | -1.4962
+ Frag  | 12  |  Aromatic Carbon                           | 0.2940  |  3.5280
+ Frag  |  1  |  -N    [aliphatic N, one aromatic attach]  |-0.9170  | -0.9170
+ Frag  |  1  |  -S-   [aliphatic S, two aromatic attach]  | 0.5335  |  0.5335
+ Const |     |  Equation Constant                         |         |  0.2290
+-------+-----+--------------------------------------------+---------+--------
+                                                         Log Kow   =   4.9363
+
+
+Experimental Database Structure Match:
+  Name     :  PIPERAZINE
+  CAS Num  :  000110-85-0
+  Exp Log P:  -1.50 
+  Exp Ref  :  HANSCH,C ET AL. (1995) 
+ 
+SMILES : C1CNCCN1
+CHEM   : M04
+MOL FOR: C4 H10 N2 
+MOL WT : 86.14
+-------+-----+--------------------------------------------+---------+--------
+ TYPE  | NUM |        LOGKOW FRAGMENT DESCRIPTION         |  COEFF  |  VALUE 
+-------+-----+--------------------------------------------+---------+--------
+ Frag  |  4  |  -CH2-   [aliphatic carbon]                | 0.4911  |  1.9644
+ Frag  |  2  |  -NH-    [aliphatic attach]                |-1.4962  | -2.9924
+ Const |     |  Equation Constant                         |         |  0.2290
+-------+-----+--------------------------------------------+---------+--------
+                                                         Log Kow   =  -0.7990
+
+
+SMILES : Cc1ccc(Sc2ccccc2Br)c(C)c1
+CHEM   : M05
+MOL FOR: C14 H13 Br1 S1 
+MOL WT : 293.22
+-------+-----+--------------------------------------------+---------+--------
+ TYPE  | NUM |        LOGKOW FRAGMENT DESCRIPTION         |  COEFF  |  VALUE 
+-------+-----+--------------------------------------------+---------+--------
+ Frag  |  2  |  -CH3    [aliphatic carbon]                | 0.5473  |  1.0946
+ Frag  | 12  |  Aromatic Carbon                           | 0.2940  |  3.5280
+ Frag  |  1  |  -Br     [bromine, aromatic attach]        | 0.8900  |  0.8900
+ Frag  |  1  |  -S-   [aliphatic S, two aromatic attach]  | 0.5335  |  0.5335
+ Const |     |  Equation Constant                         |         |  0.2290
+-------+-----+--------------------------------------------+---------+--------
+                                                         Log Kow   =   6.2751
+
+
+SMILES : Cc1ccc(Sc2ccccc2N)c(C)c1
+CHEM   : M06
+MOL FOR: C14 H15 N1 S1 
+MOL WT : 229.34
+-------+-----+--------------------------------------------+---------+--------
+ TYPE  | NUM |        LOGKOW FRAGMENT DESCRIPTION         |  COEFF  |  VALUE 
+-------+-----+--------------------------------------------+---------+--------
+ Frag  |  2  |  -CH3    [aliphatic carbon]                | 0.5473  |  1.0946
+ Frag  | 12  |  Aromatic Carbon                           | 0.2940  |  3.5280
+ Frag  |  1  |  -N    [aliphatic N, one aromatic attach]  |-0.9170  | -0.9170
+ Frag  |  1  |  -S-   [aliphatic S, two aromatic attach]  | 0.5335  |  0.5335
+ Const |     |  Equation Constant                         |         |  0.2290
+-------+-----+--------------------------------------------+---------+--------
+                                                         Log Kow   =   4.4681
+
+
+SMILES : CLCCNCCCL
+CHEM   : M07
+MOL FOR: C4 H9 CL2 N1 
+MOL WT : 142.03
+-------+-----+--------------------------------------------+---------+--------
+ TYPE  | NUM |        LOGKOW FRAGMENT DESCRIPTION         |  COEFF  |  VALUE 
+-------+-----+--------------------------------------------+---------+--------
+ Frag  |  4  |  -CH2-   [aliphatic carbon]                | 0.4911  |  1.9644
+ Frag  |  1  |  -NH-    [aliphatic attach]                |-1.4962  | -1.4962
+ Frag  |  2  |  -CL     [chlorine, aliphatic attach]      | 0.3102  |  0.6204
+ Factor|  1  |  CL-CH-CH2-N-CH2-CH-CL  correction         |-0.6200  | -0.6200
+ Const |     |  Equation Constant                         |         |  0.2290
+-------+-----+--------------------------------------------+---------+--------
+                                                         Log Kow   =   0.6976
+
+
+Experimental Database Structure Match:
+  Name     :  2-IODOANILINE
+  CAS Num  :  000615-43-0
+  Exp Log P:  2.32 
+  Exp Ref  :  HANSCH,C ET AL. (1995) 
+ 
+SMILES : Nc1ccccc1I
+CHEM   : M08
+MOL FOR: C6 H6 I1 N1 
+MOL WT : 219.03
+-------+-----+--------------------------------------------+---------+--------
+ TYPE  | NUM |        LOGKOW FRAGMENT DESCRIPTION         |  COEFF  |  VALUE 
+-------+-----+--------------------------------------------+---------+--------
+ Frag  |  6  |  Aromatic Carbon                           | 0.2940  |  1.7640
+ Frag  |  1  |  -N    [aliphatic N, one aromatic attach]  |-0.9170  | -0.9170
+ Frag  |  1  |  -I      [aromatic attach]                 | 1.1672  |  1.1672
+ Const |     |  Equation Constant                         |         |  0.2290
+-------+-----+--------------------------------------------+---------+--------
+                                                         Log Kow   =   2.2432
+
+
+Experimental Database Structure Match:
+  Name     :  2,4-DIMETHYLANILINE
+  CAS Num  :  000095-68-1
+  Exp Log P:  1.68 
+  Exp Ref  :  HANSCH,C ET AL. (1995) 
+ 
+SMILES : Cc1ccc(N)c(C)c1
+CHEM   : M09
+MOL FOR: C8 H11 N1 
+MOL WT : 121.18
+-------+-----+--------------------------------------------+---------+--------
+ TYPE  | NUM |        LOGKOW FRAGMENT DESCRIPTION         |  COEFF  |  VALUE 
+-------+-----+--------------------------------------------+---------+--------
+ Frag  |  2  |  -CH3    [aliphatic carbon]                | 0.5473  |  1.0946
+ Frag  |  6  |  Aromatic Carbon                           | 0.2940  |  1.7640
+ Frag  |  1  |  -N    [aliphatic N, one aromatic attach]  |-0.9170  | -0.9170
+ Const |     |  Equation Constant                         |         |  0.2290
+-------+-----+--------------------------------------------+---------+--------
+                                                         Log Kow   =   2.1706
+
+
+Experimental Database Structure Match:
+  Name     :  O-AMINOTHIOPHENOL
+  CAS Num  :  000137-07-5
+  Exp Log P:  1.43 
+  Exp Ref  :  HANSCH,C ET AL. (1995) 
+ 
+SMILES : Nc1ccccc1S
+CHEM   : M10
+MOL FOR: C6 H7 N1 S1 
+MOL WT : 125.19
+-------+-----+--------------------------------------------+---------+--------
+ TYPE  | NUM |        LOGKOW FRAGMENT DESCRIPTION         |  COEFF  |  VALUE 
+-------+-----+--------------------------------------------+---------+--------
+ Frag  |  6  |  Aromatic Carbon                           | 0.2940  |  1.7640
+ Frag  |  1  |  -N    [aliphatic N, one aromatic attach]  |-0.9170  | -0.9170
+ Frag  |  1  |  -SH    [thiol, aromatic attach]           | 0.6925  |  0.6925
+ Const |     |  Equation Constant                         |         |  0.2290
+-------+-----+--------------------------------------------+---------+--------
+                                                         Log Kow   =   1.7685
+
+
+SMILES : Sc2ccccc2N1CCNCC1
+CHEM   : M11
+MOL FOR: C10 H14 N2 S1 
+MOL WT : 194.30
+-------+-----+--------------------------------------------+---------+--------
+ TYPE  | NUM |        LOGKOW FRAGMENT DESCRIPTION         |  COEFF  |  VALUE 
+-------+-----+--------------------------------------------+---------+--------
+ Frag  |  4  |  -CH2-   [aliphatic carbon]                | 0.4911  |  1.9644
+ Frag  |  1  |  -NH-    [aliphatic attach]                |-1.4962  | -1.4962
+ Frag  |  6  |  Aromatic Carbon                           | 0.2940  |  1.7640
+ Frag  |  1  |  -N    [aliphatic N, one aromatic attach]  |-0.9170  | -0.9170
+ Frag  |  1  |  -SH    [thiol, aromatic attach]           | 0.6925  |  0.6925
+ Const |     |  Equation Constant                         |         |  0.2290
+-------+-----+--------------------------------------------+---------+--------
+                                                         Log Kow   =   2.2367
+
+

@@ -1,0 +1,259 @@
+{
+  "generated_at": "2026-12-15T09:37:53Z",
+  "purpose": "Phase 7~9 추가 분석(MOPAC, EPI Suite, DSV) 대상 분자",
+  "molecule_count": 10,
+  "programs_installed": false,
+  "note": "이 파일에는 계산 결과가 없다. 세 프로그램을 설치해 실제로 실행하기 전에는 모든 값이 null 이고 상태는 not_run 이다. 실행하지 않은 결과를 보고서에 적지 않는다.",
+  "molecules": [
+    {
+      "canonical_smiles": "Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+      "inchikey": "YQNWZWMKLDQSAC-UHFFFAOYSA-N",
+      "role": "목표 분자",
+      "molecular_formula": "C18H22N2S",
+      "molecular_weight": 298.455,
+      "heavy_atom_count": 21,
+      "mopac": {
+        "status": "not_run",
+        "heat_of_formation": null,
+        "homo": null,
+        "lumo": null,
+        "dipole": null
+      },
+      "epi_suite": {
+        "status": "not_run",
+        "log_kow": null,
+        "water_solubility": null,
+        "biodegradation": null
+      },
+      "discovery_studio_visualizer": {
+        "status": "not_run",
+        "figure_file": null
+      }
+    },
+    {
+      "canonical_smiles": "Cc1ccc(S)c(C)c1",
+      "inchikey": "AMNLXDDJGGTIPL-UHFFFAOYSA-N",
+      "role": "선정 경로 R002 의 출발물질",
+      "molecular_formula": "C8H10S",
+      "molecular_weight": 138.235,
+      "heavy_atom_count": 9,
+      "mopac": {
+        "status": "not_run",
+        "heat_of_formation": null,
+        "homo": null,
+        "lumo": null,
+        "dipole": null
+      },
+      "epi_suite": {
+        "status": "not_run",
+        "log_kow": null,
+        "water_solubility": null,
+        "biodegradation": null
+      },
+      "discovery_studio_visualizer": {
+        "status": "not_run",
+        "figure_file": null
+      }
+    },
+    {
+      "canonical_smiles": "Brc1ccccc1N1CCNCC1",
+      "inchikey": "JVTRURBMYILQDA-UHFFFAOYSA-N",
+      "role": "선정 경로 R002 의 출발물질",
+      "molecular_formula": "C10H13BrN2",
+      "molecular_weight": 241.132,
+      "heavy_atom_count": 13,
+      "mopac": {
+        "status": "not_run",
+        "heat_of_formation": null,
+        "homo": null,
+        "lumo": null,
+        "dipole": null
+      },
+      "epi_suite": {
+        "status": "not_run",
+        "log_kow": null,
+        "water_solubility": null,
+        "biodegradation": null
+      },
+      "discovery_studio_visualizer": {
+        "status": "not_run",
+        "figure_file": null
+      }
+    },
+    {
+      "canonical_smiles": "ClCCNCCCl",
+      "inchikey": "TXFLGZOGNOOEFZ-UHFFFAOYSA-N",
+      "role": "선정 경로 R014 의 출발물질",
+      "molecular_formula": "C4H9Cl2N",
+      "molecular_weight": 142.029,
+      "heavy_atom_count": 7,
+      "mopac": {
+        "status": "not_run",
+        "heat_of_formation": null,
+        "homo": null,
+        "lumo": null,
+        "dipole": null
+      },
+      "epi_suite": {
+        "status": "not_run",
+        "log_kow": null,
+        "water_solubility": null,
+        "biodegradation": null
+      },
+      "discovery_studio_visualizer": {
+        "status": "not_run",
+        "figure_file": null
+      }
+    },
+    {
+      "canonical_smiles": "Nc1ccccc1S",
+      "inchikey": "VRVRGVPWCUEOGV-UHFFFAOYSA-N",
+      "role": "선정 경로 R014 의 출발물질",
+      "molecular_formula": "C6H7NS",
+      "molecular_weight": 125.196,
+      "heavy_atom_count": 8,
+      "mopac": {
+        "status": "not_run",
+        "heat_of_formation": null,
+        "homo": null,
+        "lumo": null,
+        "dipole": null
+      },
+      "epi_suite": {
+        "status": "not_run",
+        "log_kow": null,
+        "water_solubility": null,
+        "biodegradation": null
+      },
+      "discovery_studio_visualizer": {
+        "status": "not_run",
+        "figure_file": null
+      }
+    },
+    {
+      "canonical_smiles": "Cc1ccc(I)c(C)c1",
+      "inchikey": "BUNKQJAMHYKQIM-UHFFFAOYSA-N",
+      "role": "선정 경로 R014 의 출발물질",
+      "molecular_formula": "C8H9I",
+      "molecular_weight": 232.064,
+      "heavy_atom_count": 9,
+      "mopac": {
+        "status": "not_run",
+        "heat_of_formation": null,
+        "homo": null,
+        "lumo": null,
+        "dipole": null
+      },
+      "epi_suite": {
+        "status": "not_run",
+        "log_kow": null,
+        "water_solubility": null,
+        "biodegradation": null
+      },
+      "discovery_studio_visualizer": {
+        "status": "not_run",
+        "figure_file": null
+      }
+    },
+    {
+      "canonical_smiles": "Cc1ccc(Sc2ccccc2N)c(C)c1",
+      "inchikey": "BJHMYQKFVFJZDC-UHFFFAOYSA-N",
+      "role": "선정 경로 R014 의 중간체",
+      "molecular_formula": "C14H15NS",
+      "molecular_weight": 229.348,
+      "heavy_atom_count": 16,
+      "mopac": {
+        "status": "not_run",
+        "heat_of_formation": null,
+        "homo": null,
+        "lumo": null,
+        "dipole": null
+      },
+      "epi_suite": {
+        "status": "not_run",
+        "log_kow": null,
+        "water_solubility": null,
+        "biodegradation": null
+      },
+      "discovery_studio_visualizer": {
+        "status": "not_run",
+        "figure_file": null
+      }
+    },
+    {
+      "canonical_smiles": "C1CNCCN1",
+      "inchikey": "GLUUGHFHXGJENI-UHFFFAOYSA-N",
+      "role": "선정 경로 R005 의 출발물질",
+      "molecular_formula": "C4H10N2",
+      "molecular_weight": 86.138,
+      "heavy_atom_count": 6,
+      "mopac": {
+        "status": "not_run",
+        "heat_of_formation": null,
+        "homo": null,
+        "lumo": null,
+        "dipole": null
+      },
+      "epi_suite": {
+        "status": "not_run",
+        "log_kow": null,
+        "water_solubility": null,
+        "biodegradation": null
+      },
+      "discovery_studio_visualizer": {
+        "status": "not_run",
+        "figure_file": null
+      }
+    },
+    {
+      "canonical_smiles": "Sc1ccccc1Br",
+      "inchikey": "YUQUNWNSQDULTI-UHFFFAOYSA-N",
+      "role": "선정 경로 R005 의 출발물질",
+      "molecular_formula": "C6H5BrS",
+      "molecular_weight": 189.077,
+      "heavy_atom_count": 8,
+      "mopac": {
+        "status": "not_run",
+        "heat_of_formation": null,
+        "homo": null,
+        "lumo": null,
+        "dipole": null
+      },
+      "epi_suite": {
+        "status": "not_run",
+        "log_kow": null,
+        "water_solubility": null,
+        "biodegradation": null
+      },
+      "discovery_studio_visualizer": {
+        "status": "not_run",
+        "figure_file": null
+      }
+    },
+    {
+      "canonical_smiles": "Cc1ccc(Sc2ccccc2Br)c(C)c1",
+      "inchikey": "FGTISJUBEGSYIP-UHFFFAOYSA-N",
+      "role": "선정 경로 R005 의 중간체",
+      "molecular_formula": "C14H13BrS",
+      "molecular_weight": 293.229,
+      "heavy_atom_count": 16,
+      "mopac": {
+        "status": "not_run",
+        "heat_of_formation": null,
+        "homo": null,
+        "lumo": null,
+        "dipole": null
+      },
+      "epi_suite": {
+        "status": "not_run",
+        "log_kow": null,
+        "water_solubility": null,
+        "biodegradation": null
+      },
+      "discovery_studio_visualizer": {
+        "status": "not_run",
+        "figure_file": null
+      }
+    }
+  ]
+}

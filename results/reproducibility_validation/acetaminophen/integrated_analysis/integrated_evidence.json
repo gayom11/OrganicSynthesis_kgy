@@ -1,0 +1,2698 @@
+{
+ "types": [
+  "ai_retrosynthesis_prediction",
+  "ai_condition_prediction",
+  "raw_ai_yield_output",
+  "validated_ai_yield_prediction",
+  "literature_reported_experimental_result",
+  "semiempirical_quantum_chemistry_calculation",
+  "estimated_physicochemical_property",
+  "structural_visualization",
+  "qualitative_interpretation"
+ ],
+ "counts": {
+  "ai_retrosynthesis_prediction": 9,
+  "ai_condition_prediction": 6,
+  "raw_ai_yield_output": 10,
+  "validated_ai_yield_prediction": 0,
+  "literature_reported_experimental_result": 5,
+  "semiempirical_quantum_chemistry_calculation": 46,
+  "estimated_physicochemical_property": 35,
+  "structural_visualization": 7,
+  "qualitative_interpretation": 1
+ },
+ "total": 119,
+ "separation_rule": "AI 예측 수율과 문헌 실험 수율을 하나의 수치 종류로 합치지 않는다.",
+ "evidence": [
+  {
+   "evidence_id": "INT-0001",
+   "source_phase": 2,
+   "source_evidence_id": "EV001",
+   "evidence_type": "ai_retrosynthesis_prediction",
+   "value": 50,
+   "unit": "경로 수",
+   "molecule_id": null,
+   "reaction_id": null,
+   "route_id": null,
+   "actual_tool": "AiZynthFinder",
+   "method": "route_count",
+   "source_file": "route_analysis/deduplication_summary.json",
+   "source_locator": "original_route_count",
+   "source_url": null,
+   "validation_status": "verified",
+   "interpretation_limits": [
+    "AI 가 예측한 역합성 결과다. 실험으로 확인하지 않았다.",
+    "분석에 입력된 경로 수다. 반응 수가 아니다."
+   ]
+  },
+  {
+   "evidence_id": "INT-0002",
+   "source_phase": 2,
+   "source_evidence_id": "EV002",
+   "evidence_type": "ai_retrosynthesis_prediction",
+   "value": 50,
+   "unit": "경로 수",
+   "molecule_id": null,
+   "reaction_id": null,
+   "route_id": null,
+   "actual_tool": "AiZynthFinder",
+   "method": "route_count",
+   "source_file": "route_analysis/deduplication_summary.json",
+   "source_locator": "unique_route_count",
+   "source_url": null,
+   "validation_status": "verified",
+   "interpretation_limits": [
+    "AI 가 예측한 역합성 결과다. 실험으로 확인하지 않았다.",
+    "구조적 완전 중복을 뺀 고유 경로 수다."
+   ]
+  },
+  {
+   "evidence_id": "INT-0003",
+   "source_phase": 2,
+   "source_evidence_id": "EV003",
+   "evidence_type": "ai_retrosynthesis_prediction",
+   "value": 50,
+   "unit": "경로 수",
+   "molecule_id": null,
+   "reaction_id": null,
+   "route_id": null,
+   "actual_tool": "AiZynthFinder",
+   "method": "route_count",
+   "source_file": "route_analysis/../raw/aizynth_summary.json",
+   "source_locator": "solved_leaf_node_count",
+   "source_url": null,
+   "validation_status": "verified",
+   "interpretation_limits": [
+    "AI 가 예측한 역합성 결과다. 실험으로 확인하지 않았다.",
+    "MCTS 가 재고에서 완성한 말단 노드 수다. 내보낸 경로 수와 다를 수 있다."
+   ]
+  },
+  {
+   "evidence_id": "INT-0004",
+   "source_phase": 2,
+   "source_evidence_id": "EV004",
+   "evidence_type": "ai_retrosynthesis_prediction",
+   "value": 71,
+   "unit": "반응 종류",
+   "molecule_id": null,
+   "reaction_id": null,
+   "route_id": null,
+   "actual_tool": "AiZynthFinder",
+   "method": "reaction_count",
+   "source_file": "route_analysis/reaction_registry.json",
+   "source_locator": "unique_reaction_count",
+   "source_url": null,
+   "validation_status": "verified",
+   "interpretation_limits": [
+    "AI 가 예측한 역합성 결과다. 실험으로 확인하지 않았다.",
+    "고유 반응 수다. 경로 수와 섞어 쓰지 않는다."
+   ]
+  },
+  {
+   "evidence_id": "INT-0005",
+   "source_phase": 2,
+   "source_evidence_id": "EV005",
+   "evidence_type": "ai_retrosynthesis_prediction",
+   "value": 121,
+   "unit": "반응 단계",
+   "molecule_id": null,
+   "reaction_id": null,
+   "route_id": null,
+   "actual_tool": "AiZynthFinder",
+   "method": "reaction_count",
+   "source_file": "route_analysis/reaction_registry.json",
+   "source_locator": "total_step_count",
+   "source_url": null,
+   "validation_status": "verified",
+   "interpretation_limits": [
+    "AI 가 예측한 역합성 결과다. 실험으로 확인하지 않았다.",
+    "모든 경로의 반응 단계를 합한 수다."
+   ]
+  },
+  {
+   "evidence_id": "INT-0006",
+   "source_phase": 2,
+   "source_evidence_id": "EV006",
+   "evidence_type": "ai_retrosynthesis_prediction",
+   "value": 16,
+   "unit": "전략군",
+   "molecule_id": null,
+   "reaction_id": null,
+   "route_id": null,
+   "actual_tool": "AiZynthFinder",
+   "method": "cluster_count",
+   "source_file": "route_analysis/strategy_clusters.json",
+   "source_locator": "strategy_cluster_count",
+   "source_url": null,
+   "validation_status": "verified",
+   "interpretation_limits": [
+    "AI 가 예측한 역합성 결과다. 실험으로 확인하지 않았다.",
+    "구조 서명으로 나눈 합성 전략군 수다."
+   ]
+  },
+  {
+   "evidence_id": "INT-0007",
+   "source_phase": 2,
+   "source_evidence_id": "EV007",
+   "evidence_type": "ai_retrosynthesis_prediction",
+   "value": 13,
+   "unit": "군집",
+   "molecule_id": null,
+   "reaction_id": null,
+   "route_id": null,
+   "actual_tool": "AiZynthFinder",
+   "method": "cluster_count",
+   "source_file": "route_analysis/route_clusters.json",
+   "source_locator": "cluster_count",
+   "source_url": null,
+   "validation_status": "verified",
+   "interpretation_limits": [
+    "AI 가 예측한 역합성 결과다. 실험으로 확인하지 않았다.",
+    "유사도 기반 계층 군집 수다. 전략군 수와 다른 값이다."
+   ]
+  },
+  {
+   "evidence_id": "INT-0008",
+   "source_phase": 2,
+   "source_evidence_id": "EV008",
+   "evidence_type": "ai_retrosynthesis_prediction",
+   "value": 0.991663,
+   "unit": "MCDA 총점",
+   "molecule_id": null,
+   "reaction_id": null,
+   "route_id": "R009",
+   "actual_tool": "AiZynthFinder",
+   "method": "score",
+   "source_file": "route_analysis/route_ranking.csv",
+   "source_locator": "total_score",
+   "source_url": null,
+   "validation_status": "verified",
+   "interpretation_limits": [
+    "AI 가 예측한 역합성 결과다. 실험으로 확인하지 않았다.",
+    "모델 점수와 계산 지표로 매긴 값이다. 수율도 성공 확률도 아니다."
+   ]
+  },
+  {
+   "evidence_id": "INT-0009",
+   "source_phase": 2,
+   "source_evidence_id": "EV009",
+   "evidence_type": "ai_retrosynthesis_prediction",
+   "value": 8,
+   "unit": "반응 수",
+   "molecule_id": null,
+   "reaction_id": null,
+   "route_id": null,
+   "actual_tool": "AiZynthFinder",
+   "method": "count",
+   "source_file": "route_analysis/yield_model_candidate_reactions.json",
+   "source_locator": "candidate_count",
+   "source_url": null,
+   "validation_status": "verified",
+   "interpretation_limits": [
+    "AI 가 예측한 역합성 결과다. 실험으로 확인하지 않았다.",
+    "수율 모델 적용 범위 후보 반응 수다. 수율 값이 아니다."
+   ]
+  },
+  {
+   "evidence_id": "INT-0010",
+   "source_phase": 3,
+   "source_evidence_id": "P3-total_condition_candidates",
+   "evidence_type": "ai_condition_prediction",
+   "value": 1065,
+   "unit": "건",
+   "molecule_id": null,
+   "reaction_id": null,
+   "route_id": null,
+   "actual_tool": "Parrot",
+   "method": "조건 후보 총수",
+   "source_file": "results/reproducibility_validation/acetaminophen/condition_prediction/phase3_summary.json",
+   "source_locator": "conditions.total_condition_candidates",
+   "source_url": null,
+   "validation_status": "model_output",
+   "interpretation_limits": [
+    "AI 가 제안한 조건이며 실험으로 확인한 조건이 아니다.",
+    "조건 후보 수는 반응 수가 아니다."
+   ]
+  },
+  {
+   "evidence_id": "INT-0011",
+   "source_phase": 3,
+   "source_evidence_id": "P3-distinct_combinations",
+   "evidence_type": "ai_condition_prediction",
+   "value": 395,
+   "unit": "건",
+   "molecule_id": null,
+   "reaction_id": null,
+   "route_id": null,
+   "actual_tool": "Parrot",
+   "method": "서로 다른 조건 조합 수",
+   "source_file": "results/reproducibility_validation/acetaminophen/condition_prediction/phase3_summary.json",
+   "source_locator": "conditions.distinct_combinations",
+   "source_url": null,
+   "validation_status": "model_output",
+   "interpretation_limits": [
+    "AI 가 제안한 조건이며 실험으로 확인한 조건이 아니다.",
+    "조건 후보 수는 반응 수가 아니다."
+   ]
+  },
+  {
+   "evidence_id": "INT-0012",
+   "source_phase": 3,
+   "source_evidence_id": "P3-reaction_type_count",
+   "evidence_type": "ai_condition_prediction",
+   "value": 3,
+   "unit": "종",
+   "molecule_id": null,
+   "reaction_id": null,
+   "route_id": null,
+   "actual_tool": "Parrot",
+   "method": "조건을 예측한 반응 유형 수",
+   "source_file": "results/reproducibility_validation/acetaminophen/condition_prediction/phase3_summary.json",
+   "source_locator": "conditions.reaction_type_count",
+   "source_url": null,
+   "validation_status": "model_output",
+   "interpretation_limits": [
+    "AI 가 제안한 조건이며 실험으로 확인한 조건이 아니다.",
+    "조건 후보 수는 반응 수가 아니다."
+   ]
+  },
+  {
+   "evidence_id": "INT-0013",
+   "source_phase": 3,
+   "source_evidence_id": "P3-plausibility-not_contradicted",
+   "evidence_type": "ai_condition_prediction",
+   "value": 7,
+   "unit": "건",
+   "molecule_id": null,
+   "reaction_id": null,
+   "route_id": null,
+   "actual_tool": "Parrot 출력 + 규칙 기반 검토",
+   "method": "화학적 타당성 검토 결과 (not_contradicted)",
+   "source_file": "results/reproducibility_validation/acetaminophen/condition_prediction/phase3_summary.json",
+   "source_locator": "plausibility.verdict_counts.not_contradicted",
+   "source_url": null,
+   "validation_status": "rule_based_review",
+   "interpretation_limits": [
+    "규칙 기반 검토이며 실험 검증이 아니다.",
+    "not_contradicted 는 '맞다'가 아니라 '모순이 발견되지 않았다'는 뜻이다.",
+    "문헌으로 확인된 조건은 0건이다."
+   ]
+  },
+  {
+   "evidence_id": "INT-0014",
+   "source_phase": 3,
+   "source_evidence_id": "P3-plausibility-requires_review",
+   "evidence_type": "ai_condition_prediction",
+   "value": 64,
+   "unit": "건",
+   "molecule_id": null,
+   "reaction_id": null,
+   "route_id": null,
+   "actual_tool": "Parrot 출력 + 규칙 기반 검토",
+   "method": "화학적 타당성 검토 결과 (requires_review)",
+   "source_file": "results/reproducibility_validation/acetaminophen/condition_prediction/phase3_summary.json",
+   "source_locator": "plausibility.verdict_counts.requires_review",
+   "source_url": null,
+   "validation_status": "rule_based_review",
+   "interpretation_limits": [
+    "규칙 기반 검토이며 실험 검증이 아니다.",
+    "not_contradicted 는 '맞다'가 아니라 '모순이 발견되지 않았다'는 뜻이다.",
+    "문헌으로 확인된 조건은 0건이다."
+   ]
+  },
+  {
+   "evidence_id": "INT-0015",
+   "source_phase": 3,
+   "source_evidence_id": "P3-X009-top1",
+   "evidence_type": "ai_condition_prediction",
+   "value": {
+    "catalyst1": null,
+    "solvent1": "CC(=O)O",
+    "solvent2": null,
+    "reagent1": "CC(=O)OC(C)=O",
+    "reagent2": null
+   },
+   "unit": null,
+   "molecule_id": null,
+   "reaction_id": "X009",
+   "route_id": "R009",
+   "actual_tool": "Parrot",
+   "method": "1위 조건 조합 (score -0.2393)",
+   "source_file": "results/reproducibility_validation/acetaminophen/condition_prediction/raw/parrot_full_chunk_001.csv",
+   "source_locator": "rxn_smiles=CC(=O)O.Nc1ccc(O)cc1>>CC(=O)Nc1ccc(O)cc1, top-k=top-1",
+   "source_url": null,
+   "validation_status": "model_output",
+   "interpretation_limits": [
+    "AI 가 제안한 조건이며 실험으로 확인한 조건이 아니다.",
+    "빈 슬롯은 모델이 그 성분을 제안하지 않았다는 뜻이다.",
+    "Parrot 은 온도를 예측하지 않는다 (설정의 use_temperature 가 false)."
+   ]
+  },
+  {
+   "evidence_id": "INT-0016",
+   "source_phase": 4,
+   "source_evidence_id": "inference_performed",
+   "evidence_type": "raw_ai_yield_output",
+   "value": {
+    "runs": 10,
+    "model_calls": 3303,
+    "device": "cpu",
+    "model": "sagawa/ReactionT5v2-yield"
+   },
+   "unit": null,
+   "molecule_id": null,
+   "reaction_id": null,
+   "route_id": null,
+   "actual_tool": "ReactionT5v2-yield",
+   "method": "공개 수율 예측 모델을 실제로 설치해 추론을 수행했다.",
+   "source_file": "C:/Users/KKY/OneDrive - 덕성여자대학교/바탕 화면/organic_synthesis_kgy/results/reproducibility_validation/acetaminophen/yield_prediction/analysis/report_evidence.json",
+   "source_locator": "['manifests/yield_inference_manifest.json']",
+   "source_url": null,
+   "validation_status": "raw_output_only",
+   "interpretation_limits": [
+    "모델의 원시 출력이다. 검증된 수율 예측값이 아니다.",
+    "채택된 수율(accepted_yield_percent)은 없다.",
+    "이렇게 읽으면 틀린다: 추론에 성공했으므로 수율을 예측했다 — 아니다. 추론 성공과 유효한 수율 확보는 다른 문제다."
+   ]
+  },
+  {
+   "evidence_id": "INT-0017",
+   "source_phase": 4,
+   "source_evidence_id": "no_accepted_yield",
+   "evidence_type": "raw_ai_yield_output",
+   "value": {
+    "total_rows": 142,
+    "accepted": 0,
+    "not_applicable": 142,
+    "uncertain": 0
+   },
+   "unit": null,
+   "molecule_id": null,
+   "reaction_id": null,
+   "route_id": null,
+   "actual_tool": "ReactionT5v2-yield",
+   "method": "대상 반응에 대해 유효한 수율 예측값으로 채택한 결과는 없다.",
+   "source_file": "C:/Users/KKY/OneDrive - 덕성여자대학교/바탕 화면/organic_synthesis_kgy/results/reproducibility_validation/acetaminophen/yield_prediction/analysis/report_evidence.json",
+   "source_locator": "['predictions/yield_predictions.csv', 'predictions/accepted_yields.json']",
+   "source_url": null,
+   "validation_status": "raw_output_only",
+   "interpretation_limits": [
+    "모델의 원시 출력이다. 검증된 수율 예측값이 아니다.",
+    "채택된 수율(accepted_yield_percent)은 없다.",
+    "이렇게 읽으면 틀린다: 대표 경로의 예상 수율은 63.9% 이다 — 적용 범위 밖 출력을 수율로 읽은 것이다."
+   ]
+  },
+  {
+   "evidence_id": "INT-0018",
+   "source_phase": 4,
+   "source_evidence_id": "independent_performance",
+   "evidence_type": "raw_ai_yield_output",
+   "value": {
+    "ord_test_aryl_cs": {
+     "n": 1172,
+     "r2": 0.362929,
+     "mae_pp": 16.766
+    },
+    "ord_test_n_aryl_pz": {
+     "n": 946,
+     "r2": 0.305303,
+     "mae_pp": 17.5562
+    },
+    "ord_test_general": {
+     "n": 1000,
+     "r2": 0.329849,
+     "mae_pp": 17.8061
+    },
+    "ord_test_pz_ring": {
+     "n": 19,
+     "r2": -0.174339,
+     "mae_pp": 23.0121
+    }
+   },
+   "unit": null,
+   "molecule_id": null,
+   "reaction_id": null,
+   "route_id": null,
+   "actual_tool": "ReactionT5v2-yield",
+   "method": "학습에 쓰이지 않은 데이터로 모델 성능을 측정했다.",
+   "source_file": "C:/Users/KKY/OneDrive - 덕성여자대학교/바탕 화면/organic_synthesis_kgy/results/reproducibility_validation/acetaminophen/yield_prediction/analysis/report_evidence.json",
+   "source_locator": "['analysis/heldout_metrics.json']",
+   "source_url": null,
+   "validation_status": "raw_output_only",
+   "interpretation_limits": [
+    "모델의 원시 출력이다. 검증된 수율 예측값이 아니다.",
+    "채택된 수율(accepted_yield_percent)은 없다.",
+    "이렇게 읽으면 틀린다: 모델의 R² 는 0.947 이다 — 그것은 Buchwald-Hartwig 로 따로 미세조정한 모델의 값이고 여기서 쓴 범용 체크포인트의 값이 아니다."
+   ]
+  },
+  {
+   "evidence_id": "INT-0019",
+   "source_phase": 4,
+   "source_evidence_id": "contamination",
+   "evidence_type": "raw_ai_yield_output",
+   "value": {
+    "bh_r2": null,
+    "status": "not_run"
+   },
+   "unit": null,
+   "molecule_id": null,
+   "reaction_id": null,
+   "route_id": null,
+   "actual_tool": "ReactionT5v2-yield",
+   "method": "Buchwald-Hartwig 중복 평가를 이번 실행에서는 수행하지 않았다.",
+   "source_file": "C:/Users/KKY/OneDrive - 덕성여자대학교/바탕 화면/organic_synthesis_kgy/results/reproducibility_validation/acetaminophen/yield_prediction/analysis/report_evidence.json",
+   "source_locator": "['analysis/heldout_metrics.json']",
+   "source_url": null,
+   "validation_status": "raw_output_only",
+   "interpretation_limits": [
+    "모델의 원시 출력이다. 검증된 수율 예측값이 아니다.",
+    "채택된 수율(accepted_yield_percent)은 없다.",
+    "이렇게 읽으면 틀린다: BH 평가가 깨끗했다 — 하지 않은 것이지 깨끗한 것이 아니다."
+   ]
+  },
+  {
+   "evidence_id": "INT-0020",
+   "source_phase": 4,
+   "source_evidence_id": "negative_control",
+   "evidence_type": "raw_ai_yield_output",
+   "value": {
+    "original_mean": null,
+    "chemically_invalid_mean": null,
+    "group_means": null,
+    "note": null
+   },
+   "unit": null,
+   "molecule_id": null,
+   "reaction_id": null,
+   "route_id": null,
+   "actual_tool": "ReactionT5v2-yield",
+   "method": "음성 대조군에서 모델 출력이 화학적 성립 여부를 반영하지 않았다.",
+   "source_file": "C:/Users/KKY/OneDrive - 덕성여자대학교/바탕 화면/organic_synthesis_kgy/results/reproducibility_validation/acetaminophen/yield_prediction/analysis/report_evidence.json",
+   "source_locator": "['raw_model_outputs/reactiont5_controls.json']",
+   "source_url": null,
+   "validation_status": "raw_output_only",
+   "interpretation_limits": [
+    "모델의 원시 출력이다. 검증된 수율 예측값이 아니다.",
+    "채택된 수율(accepted_yield_percent)은 없다.",
+    "이렇게 읽으면 틀린다: 모델이 고장났다 — 아니다. 실제 반응만으로 학습된 회귀 모델이므로 성립하지 않는 반응에 낮은 값을 낼 이유가 없다."
+   ]
+  },
+  {
+   "evidence_id": "INT-0021",
+   "source_phase": 4,
+   "source_evidence_id": "training_data_coverage",
+   "evidence_type": "raw_ai_yield_output",
+   "value": {
+    "status": "not_run"
+   },
+   "unit": null,
+   "molecule_id": null,
+   "reaction_id": null,
+   "route_id": null,
+   "actual_tool": "ReactionT5v2-yield",
+   "method": "학습 데이터 전수 조사를 이번 실행에서는 수행하지 않았다.",
+   "source_file": "C:/Users/KKY/OneDrive - 덕성여자대학교/바탕 화면/organic_synthesis_kgy/results/reproducibility_validation/acetaminophen/yield_prediction/analysis/report_evidence.json",
+   "source_locator": "['analysis/dataset_audit.json']",
+   "source_url": null,
+   "validation_status": "raw_output_only",
+   "interpretation_limits": [
+    "모델의 원시 출력이다. 검증된 수율 예측값이 아니다.",
+    "채택된 수율(accepted_yield_percent)은 없다.",
+    "이렇게 읽으면 틀린다: 학습 데이터가 충분했다 — 조사하지 않은 것이지 충분한 것이 아니다."
+   ]
+  },
+  {
+   "evidence_id": "INT-0022",
+   "source_phase": 4,
+   "source_evidence_id": "selected_routes",
+   "evidence_type": "raw_ai_yield_output",
+   "value": {
+    "R009": {
+     "role": "primary_route",
+     "steps": [
+      {
+       "reaction_id": "X009",
+       "model_output_percent": 72.182007,
+       "applicability_status": "not_applicable",
+       "accepted_yield_percent": null
+      }
+     ],
+     "overall_yield_percent": null
+    },
+    "R003": {
+     "role": "alternative_route",
+     "steps": [
+      {
+       "reaction_id": "X003",
+       "model_output_percent": 77.726677,
+       "applicability_status": "not_applicable",
+       "accepted_yield_percent": null
+      }
+     ],
+     "overall_yield_percent": null
+    },
+    "R019": {
+     "role": "research_route",
+     "steps": [
+      {
+       "reaction_id": "X019",
+       "model_output_percent": 73.612282,
+       "applicability_status": "not_applicable",
+       "accepted_yield_percent": null
+      },
+      {
+       "reaction_id": "X020",
+       "model_output_percent": 78.192001,
+       "applicability_status": "not_applicable",
+       "accepted_yield_percent": null
+      }
+     ],
+     "overall_yield_percent": null
+    }
+   },
+   "unit": null,
+   "molecule_id": null,
+   "reaction_id": null,
+   "route_id": null,
+   "actual_tool": "ReactionT5v2-yield",
+   "method": "선정 경로 세 개의 단계별 결과를 정리했다.",
+   "source_file": "C:/Users/KKY/OneDrive - 덕성여자대학교/바탕 화면/organic_synthesis_kgy/results/reproducibility_validation/acetaminophen/yield_prediction/analysis/report_evidence.json",
+   "source_locator": "['analysis/selected_route_yield_results.json']",
+   "source_url": null,
+   "validation_status": "raw_output_only",
+   "interpretation_limits": [
+    "모델의 원시 출력이다. 검증된 수율 예측값이 아니다.",
+    "채택된 수율(accepted_yield_percent)은 없다.",
+    "이렇게 읽으면 틀린다: 세 경로의 전체 수율은 각각 … 이다 — 계산하지 않았고 계산할 근거가 없다."
+   ]
+  },
+  {
+   "evidence_id": "INT-0023",
+   "source_phase": 4,
+   "source_evidence_id": "condition_sensitivity",
+   "evidence_type": "raw_ai_yield_output",
+   "value": {
+    "selected_route_delta_range_pp": [
+     -3.88,
+     5.55
+    ],
+    "solvent_limitation": "ReactionT5v2-yield 입력 형식에 용매 자리가 없어 Phase 3 예측 용매는 모델에 전달되지 않는다."
+   },
+   "unit": null,
+   "molecule_id": null,
+   "reaction_id": null,
+   "route_id": null,
+   "actual_tool": "ReactionT5v2-yield",
+   "method": "조건을 넣어도 예측이 거의 달라지지 않았다.",
+   "source_file": "C:/Users/KKY/OneDrive - 덕성여자대학교/바탕 화면/organic_synthesis_kgy/results/reproducibility_validation/acetaminophen/yield_prediction/analysis/report_evidence.json",
+   "source_locator": "['raw_model_outputs/reactiont5_all_phase3_top1.json']",
+   "source_url": null,
+   "validation_status": "raw_output_only",
+   "interpretation_limits": [
+    "모델의 원시 출력이다. 검증된 수율 예측값이 아니다.",
+    "채택된 수율(accepted_yield_percent)은 없다.",
+    "이렇게 읽으면 틀린다: 조건을 바꿔도 수율이 비슷하다 — 모델이 조건에 둔감한 것이지 실제 반응이 조건에 둔감한 것이 아니다."
+   ]
+  },
+  {
+   "evidence_id": "INT-0024",
+   "source_phase": 4,
+   "source_evidence_id": "yieldbert_uspto",
+   "evidence_type": "raw_ai_yield_output",
+   "value": {
+    "checkpoints_run": 2,
+    "reactions": 357,
+    "unknown_tokens": 0,
+    "author_recorded_r2_range": [
+     0.0953,
+     0.3883
+    ],
+    "randomized_control_r2": [
+     -0.0004,
+     0.0002
+    ]
+   },
+   "unit": null,
+   "molecule_id": null,
+   "reaction_id": null,
+   "route_id": null,
+   "actual_tool": "ReactionT5v2-yield",
+   "method": "Yield-BERT USPTO 체크포인트는 추론은 되지만 수율 단위로 변환할 수 없다.",
+   "source_file": "C:/Users/KKY/OneDrive - 덕성여자대학교/바탕 화면/organic_synthesis_kgy/results/reproducibility_validation/acetaminophen/yield_prediction/analysis/report_evidence.json",
+   "source_locator": "['raw_model_outputs/yieldbert_*.json']",
+   "source_url": null,
+   "validation_status": "raw_output_only",
+   "interpretation_limits": [
+    "모델의 원시 출력이다. 검증된 수율 예측값이 아니다.",
+    "채택된 수율(accepted_yield_percent)은 없다.",
+    "이렇게 읽으면 틀린다: 모델이 낸 z 값을 수율로 읽는 것 — 점수는 수율이 아니다."
+   ]
+  },
+  {
+   "evidence_id": "INT-0025",
+   "source_phase": 4,
+   "source_evidence_id": "verification",
+   "evidence_type": "raw_ai_yield_output",
+   "value": {
+    "internal_checks": "19/22",
+    "phase4_tests": 42,
+    "phase3_tests": 52,
+    "phase2_tests": 59,
+    "baseline_files": null,
+    "baseline_unchanged": null,
+    "baseline_note": "manifests/baseline_manifest.json 이 없어 확인하지 못했다"
+   },
+   "unit": null,
+   "molecule_id": null,
+   "reaction_id": null,
+   "route_id": null,
+   "actual_tool": "ReactionT5v2-yield",
+   "method": "결과의 일관성과 금지 사항 준수를 자동으로 확인했다.",
+   "source_file": "C:/Users/KKY/OneDrive - 덕성여자대학교/바탕 화면/organic_synthesis_kgy/results/reproducibility_validation/acetaminophen/yield_prediction/analysis/report_evidence.json",
+   "source_locator": "['analysis/phase4_verification.json', 'manifests/baseline_manifest.json']",
+   "source_url": null,
+   "validation_status": "raw_output_only",
+   "interpretation_limits": [
+    "모델의 원시 출력이다. 검증된 수율 예측값이 아니다.",
+    "채택된 수율(accepted_yield_percent)은 없다.",
+    "이렇게 읽으면 틀린다: 검증을 통과했으므로 수율 예측이 맞다 — 검증은 일관성과 금지 사항 준수를 본 것이지 예측의 정확도를 보증하지 않는다."
+   ]
+  },
+  {
+   "evidence_id": "INT-0026",
+   "source_phase": 7,
+   "source_evidence_id": "P7-E001",
+   "evidence_type": "semiempirical_quantum_chemistry_calculation",
+   "value": -102.19698,
+   "unit": "kcal/mol",
+   "molecule_id": "M01",
+   "reaction_id": null,
+   "route_id": null,
+   "actual_tool": "MOPAC ",
+   "method": "PM7",
+   "source_file": "raw_outputs/M01_c1.out",
+   "source_locator": "FINAL HEAT OF FORMATION",
+   "source_url": null,
+   "validation_status": "success",
+   "interpretation_limits": [
+    "생성열이며 전자 총에너지가 아니다. 낮다고 무조건 더 안정한 화합물이라는 뜻이 아니다.",
+    "반준경험적 계산값이다. 활성화 에너지가 아니다."
+   ]
+  },
+  {
+   "evidence_id": "INT-0027",
+   "source_phase": 7,
+   "source_evidence_id": "P7-E002",
+   "evidence_type": "semiempirical_quantum_chemistry_calculation",
+   "value": -11.305,
+   "unit": "eV",
+   "molecule_id": "M01",
+   "reaction_id": null,
+   "route_id": null,
+   "actual_tool": "MOPAC ",
+   "method": "PM7",
+   "source_file": "raw_outputs/M01_c1.out",
+   "source_locator": "aux EIGENVALUES + MOLECULAR_ORBITAL_OCCUPANCIES",
+   "source_url": null,
+   "validation_status": "success",
+   "interpretation_limits": [
+    "정성적 전자 주개 지표다. 실제 이온화 에너지와 같지 않다.",
+    "반준경험적 계산값이다. 활성화 에너지가 아니다."
+   ]
+  },
+  {
+   "evidence_id": "INT-0028",
+   "source_phase": 7,
+   "source_evidence_id": "P7-E003",
+   "evidence_type": "semiempirical_quantum_chemistry_calculation",
+   "value": 0.876,
+   "unit": "eV",
+   "molecule_id": "M01",
+   "reaction_id": null,
+   "route_id": null,
+   "actual_tool": "MOPAC ",
+   "method": "PM7",
+   "source_file": "raw_outputs/M01_c1.out",
+   "source_locator": "aux EIGENVALUES + MOLECULAR_ORBITAL_OCCUPANCIES",
+   "source_url": null,
+   "validation_status": "success",
+   "interpretation_limits": [
+    "정성적 전자 받개 지표다. 실제 전자 친화도와 같지 않다.",
+    "반준경험적 계산값이다. 활성화 에너지가 아니다."
+   ]
+  },
+  {
+   "evidence_id": "INT-0029",
+   "source_phase": 7,
+   "source_evidence_id": "P7-E004",
+   "evidence_type": "semiempirical_quantum_chemistry_calculation",
+   "value": 12.181,
+   "unit": "eV",
+   "molecule_id": "M01",
+   "reaction_id": null,
+   "route_id": null,
+   "actual_tool": "MOPAC ",
+   "method": "PM7",
+   "source_file": "raw_outputs/M01_c1.out",
+   "source_locator": "E(LUMO) - E(HOMO)",
+   "source_url": null,
+   "validation_status": "success",
+   "interpretation_limits": [
+    "활성화 에너지가 아니다. 작다고 반응이 빠르거나 수율이 높다는 뜻이 아니다.",
+    "반준경험적 계산값이다. 활성화 에너지가 아니다."
+   ]
+  },
+  {
+   "evidence_id": "INT-0030",
+   "source_phase": 7,
+   "source_evidence_id": "P7-E005",
+   "evidence_type": "semiempirical_quantum_chemistry_calculation",
+   "value": 1.992,
+   "unit": "Debye",
+   "molecule_id": "M01",
+   "reaction_id": null,
+   "route_id": null,
+   "actual_tool": "MOPAC ",
+   "method": "PM7",
+   "source_file": "raw_outputs/M01_c1.out",
+   "source_locator": "DIPOLE ... TOTAL",
+   "source_url": null,
+   "validation_status": "success",
+   "interpretation_limits": [
+    "기체상 값이다. 용매 효과는 반영되어 있지 않다.",
+    "반준경험적 계산값이다. 활성화 에너지가 아니다."
+   ]
+  },
+  {
+   "evidence_id": "INT-0031",
+   "source_phase": 7,
+   "source_evidence_id": "P7-E006",
+   "evidence_type": "semiempirical_quantum_chemistry_calculation",
+   "value": -21.56616,
+   "unit": "kcal/mol",
+   "molecule_id": "M02",
+   "reaction_id": null,
+   "route_id": null,
+   "actual_tool": "MOPAC ",
+   "method": "PM7",
+   "source_file": "raw_outputs/M02_c1.out",
+   "source_locator": "FINAL HEAT OF FORMATION",
+   "source_url": null,
+   "validation_status": "success",
+   "interpretation_limits": [
+    "생성열이며 전자 총에너지가 아니다. 낮다고 무조건 더 안정한 화합물이라는 뜻이 아니다.",
+    "반준경험적 계산값이다. 활성화 에너지가 아니다."
+   ]
+  },
+  {
+   "evidence_id": "INT-0032",
+   "source_phase": 7,
+   "source_evidence_id": "P7-E007",
+   "evidence_type": "semiempirical_quantum_chemistry_calculation",
+   "value": -8.213,
+   "unit": "eV",
+   "molecule_id": "M02",
+   "reaction_id": null,
+   "route_id": null,
+   "actual_tool": "MOPAC ",
+   "method": "PM7",
+   "source_file": "raw_outputs/M02_c1.out",
+   "source_locator": "aux EIGENVALUES + MOLECULAR_ORBITAL_OCCUPANCIES",
+   "source_url": null,
+   "validation_status": "success",
+   "interpretation_limits": [
+    "정성적 전자 주개 지표다. 실제 이온화 에너지와 같지 않다.",
+    "반준경험적 계산값이다. 활성화 에너지가 아니다."
+   ]
+  },
+  {
+   "evidence_id": "INT-0033",
+   "source_phase": 7,
+   "source_evidence_id": "P7-E008",
+   "evidence_type": "semiempirical_quantum_chemistry_calculation",
+   "value": 0.031,
+   "unit": "eV",
+   "molecule_id": "M02",
+   "reaction_id": null,
+   "route_id": null,
+   "actual_tool": "MOPAC ",
+   "method": "PM7",
+   "source_file": "raw_outputs/M02_c1.out",
+   "source_locator": "aux EIGENVALUES + MOLECULAR_ORBITAL_OCCUPANCIES",
+   "source_url": null,
+   "validation_status": "success",
+   "interpretation_limits": [
+    "정성적 전자 받개 지표다. 실제 전자 친화도와 같지 않다.",
+    "반준경험적 계산값이다. 활성화 에너지가 아니다."
+   ]
+  },
+  {
+   "evidence_id": "INT-0034",
+   "source_phase": 7,
+   "source_evidence_id": "P7-E009",
+   "evidence_type": "semiempirical_quantum_chemistry_calculation",
+   "value": 8.244,
+   "unit": "eV",
+   "molecule_id": "M02",
+   "reaction_id": null,
+   "route_id": null,
+   "actual_tool": "MOPAC ",
+   "method": "PM7",
+   "source_file": "raw_outputs/M02_c1.out",
+   "source_locator": "E(LUMO) - E(HOMO)",
+   "source_url": null,
+   "validation_status": "success",
+   "interpretation_limits": [
+    "활성화 에너지가 아니다. 작다고 반응이 빠르거나 수율이 높다는 뜻이 아니다.",
+    "반준경험적 계산값이다. 활성화 에너지가 아니다."
+   ]
+  },
+  {
+   "evidence_id": "INT-0035",
+   "source_phase": 7,
+   "source_evidence_id": "P7-E010",
+   "evidence_type": "semiempirical_quantum_chemistry_calculation",
+   "value": 2.3,
+   "unit": "Debye",
+   "molecule_id": "M02",
+   "reaction_id": null,
+   "route_id": null,
+   "actual_tool": "MOPAC ",
+   "method": "PM7",
+   "source_file": "raw_outputs/M02_c1.out",
+   "source_locator": "DIPOLE ... TOTAL",
+   "source_url": null,
+   "validation_status": "success",
+   "interpretation_limits": [
+    "기체상 값이다. 용매 효과는 반영되어 있지 않다.",
+    "반준경험적 계산값이다. 활성화 에너지가 아니다."
+   ]
+  },
+  {
+   "evidence_id": "INT-0036",
+   "source_phase": 7,
+   "source_evidence_id": "P7-E011",
+   "evidence_type": "semiempirical_quantum_chemistry_calculation",
+   "value": -71.06985,
+   "unit": "kcal/mol",
+   "molecule_id": "M03",
+   "reaction_id": null,
+   "route_id": null,
+   "actual_tool": "MOPAC ",
+   "method": "PM7",
+   "source_file": "raw_outputs/M03_c1.out",
+   "source_locator": "FINAL HEAT OF FORMATION",
+   "source_url": null,
+   "validation_status": "success",
+   "interpretation_limits": [
+    "생성열이며 전자 총에너지가 아니다. 낮다고 무조건 더 안정한 화합물이라는 뜻이 아니다.",
+    "반준경험적 계산값이다. 활성화 에너지가 아니다."
+   ]
+  },
+  {
+   "evidence_id": "INT-0037",
+   "source_phase": 7,
+   "source_evidence_id": "P7-E012",
+   "evidence_type": "semiempirical_quantum_chemistry_calculation",
+   "value": -8.54,
+   "unit": "eV",
+   "molecule_id": "M03",
+   "reaction_id": null,
+   "route_id": null,
+   "actual_tool": "MOPAC ",
+   "method": "PM7",
+   "source_file": "raw_outputs/M03_c1.out",
+   "source_locator": "aux EIGENVALUES + MOLECULAR_ORBITAL_OCCUPANCIES",
+   "source_url": null,
+   "validation_status": "success",
+   "interpretation_limits": [
+    "정성적 전자 주개 지표다. 실제 이온화 에너지와 같지 않다.",
+    "반준경험적 계산값이다. 활성화 에너지가 아니다."
+   ]
+  },
+  {
+   "evidence_id": "INT-0038",
+   "source_phase": 7,
+   "source_evidence_id": "P7-E013",
+   "evidence_type": "semiempirical_quantum_chemistry_calculation",
+   "value": -0.062,
+   "unit": "eV",
+   "molecule_id": "M03",
+   "reaction_id": null,
+   "route_id": null,
+   "actual_tool": "MOPAC ",
+   "method": "PM7",
+   "source_file": "raw_outputs/M03_c1.out",
+   "source_locator": "aux EIGENVALUES + MOLECULAR_ORBITAL_OCCUPANCIES",
+   "source_url": null,
+   "validation_status": "success",
+   "interpretation_limits": [
+    "정성적 전자 받개 지표다. 실제 전자 친화도와 같지 않다.",
+    "반준경험적 계산값이다. 활성화 에너지가 아니다."
+   ]
+  },
+  {
+   "evidence_id": "INT-0039",
+   "source_phase": 7,
+   "source_evidence_id": "P7-E014",
+   "evidence_type": "semiempirical_quantum_chemistry_calculation",
+   "value": 8.478,
+   "unit": "eV",
+   "molecule_id": "M03",
+   "reaction_id": null,
+   "route_id": null,
+   "actual_tool": "MOPAC ",
+   "method": "PM7",
+   "source_file": "raw_outputs/M03_c1.out",
+   "source_locator": "E(LUMO) - E(HOMO)",
+   "source_url": null,
+   "validation_status": "success",
+   "interpretation_limits": [
+    "활성화 에너지가 아니다. 작다고 반응이 빠르거나 수율이 높다는 뜻이 아니다.",
+    "반준경험적 계산값이다. 활성화 에너지가 아니다."
+   ]
+  },
+  {
+   "evidence_id": "INT-0040",
+   "source_phase": 7,
+   "source_evidence_id": "P7-E015",
+   "evidence_type": "semiempirical_quantum_chemistry_calculation",
+   "value": 2.827,
+   "unit": "Debye",
+   "molecule_id": "M03",
+   "reaction_id": null,
+   "route_id": null,
+   "actual_tool": "MOPAC ",
+   "method": "PM7",
+   "source_file": "raw_outputs/M03_c1.out",
+   "source_locator": "DIPOLE ... TOTAL",
+   "source_url": null,
+   "validation_status": "success",
+   "interpretation_limits": [
+    "기체상 값이다. 용매 효과는 반영되어 있지 않다.",
+    "반준경험적 계산값이다. 활성화 에너지가 아니다."
+   ]
+  },
+  {
+   "evidence_id": "INT-0041",
+   "source_phase": 7,
+   "source_evidence_id": "P7-E016",
+   "evidence_type": "semiempirical_quantum_chemistry_calculation",
+   "value": -65.7088,
+   "unit": "kcal/mol",
+   "molecule_id": "M04",
+   "reaction_id": null,
+   "route_id": null,
+   "actual_tool": "MOPAC ",
+   "method": "PM7",
+   "source_file": "raw_outputs/M04_c1.out",
+   "source_locator": "FINAL HEAT OF FORMATION",
+   "source_url": null,
+   "validation_status": "success",
+   "interpretation_limits": [
+    "생성열이며 전자 총에너지가 아니다. 낮다고 무조건 더 안정한 화합물이라는 뜻이 아니다.",
+    "반준경험적 계산값이다. 활성화 에너지가 아니다."
+   ]
+  },
+  {
+   "evidence_id": "INT-0042",
+   "source_phase": 7,
+   "source_evidence_id": "P7-E017",
+   "evidence_type": "semiempirical_quantum_chemistry_calculation",
+   "value": -8.369,
+   "unit": "eV",
+   "molecule_id": "M04",
+   "reaction_id": null,
+   "route_id": null,
+   "actual_tool": "MOPAC ",
+   "method": "PM7",
+   "source_file": "raw_outputs/M04_c1.out",
+   "source_locator": "aux EIGENVALUES + MOLECULAR_ORBITAL_OCCUPANCIES",
+   "source_url": null,
+   "validation_status": "success",
+   "interpretation_limits": [
+    "정성적 전자 주개 지표다. 실제 이온화 에너지와 같지 않다.",
+    "반준경험적 계산값이다. 활성화 에너지가 아니다."
+   ]
+  },
+  {
+   "evidence_id": "INT-0043",
+   "source_phase": 7,
+   "source_evidence_id": "P7-E018",
+   "evidence_type": "semiempirical_quantum_chemistry_calculation",
+   "value": 0.092,
+   "unit": "eV",
+   "molecule_id": "M04",
+   "reaction_id": null,
+   "route_id": null,
+   "actual_tool": "MOPAC ",
+   "method": "PM7",
+   "source_file": "raw_outputs/M04_c1.out",
+   "source_locator": "aux EIGENVALUES + MOLECULAR_ORBITAL_OCCUPANCIES",
+   "source_url": null,
+   "validation_status": "success",
+   "interpretation_limits": [
+    "정성적 전자 받개 지표다. 실제 전자 친화도와 같지 않다.",
+    "반준경험적 계산값이다. 활성화 에너지가 아니다."
+   ]
+  },
+  {
+   "evidence_id": "INT-0044",
+   "source_phase": 7,
+   "source_evidence_id": "P7-E019",
+   "evidence_type": "semiempirical_quantum_chemistry_calculation",
+   "value": 8.461,
+   "unit": "eV",
+   "molecule_id": "M04",
+   "reaction_id": null,
+   "route_id": null,
+   "actual_tool": "MOPAC ",
+   "method": "PM7",
+   "source_file": "raw_outputs/M04_c1.out",
+   "source_locator": "E(LUMO) - E(HOMO)",
+   "source_url": null,
+   "validation_status": "success",
+   "interpretation_limits": [
+    "활성화 에너지가 아니다. 작다고 반응이 빠르거나 수율이 높다는 뜻이 아니다.",
+    "반준경험적 계산값이다. 활성화 에너지가 아니다."
+   ]
+  },
+  {
+   "evidence_id": "INT-0045",
+   "source_phase": 7,
+   "source_evidence_id": "P7-E020",
+   "evidence_type": "semiempirical_quantum_chemistry_calculation",
+   "value": 4.676,
+   "unit": "Debye",
+   "molecule_id": "M04",
+   "reaction_id": null,
+   "route_id": null,
+   "actual_tool": "MOPAC ",
+   "method": "PM7",
+   "source_file": "raw_outputs/M04_c1.out",
+   "source_locator": "DIPOLE ... TOTAL",
+   "source_url": null,
+   "validation_status": "success",
+   "interpretation_limits": [
+    "기체상 값이다. 용매 효과는 반영되어 있지 않다.",
+    "반준경험적 계산값이다. 활성화 에너지가 아니다."
+   ]
+  },
+  {
+   "evidence_id": "INT-0046",
+   "source_phase": 7,
+   "source_evidence_id": "P7-E021",
+   "evidence_type": "semiempirical_quantum_chemistry_calculation",
+   "value": -139.90112,
+   "unit": "kcal/mol",
+   "molecule_id": "M05",
+   "reaction_id": null,
+   "route_id": null,
+   "actual_tool": "MOPAC ",
+   "method": "PM7",
+   "source_file": "raw_outputs/M05_c1.out",
+   "source_locator": "FINAL HEAT OF FORMATION",
+   "source_url": null,
+   "validation_status": "success",
+   "interpretation_limits": [
+    "생성열이며 전자 총에너지가 아니다. 낮다고 무조건 더 안정한 화합물이라는 뜻이 아니다.",
+    "반준경험적 계산값이다. 활성화 에너지가 아니다."
+   ]
+  },
+  {
+   "evidence_id": "INT-0047",
+   "source_phase": 7,
+   "source_evidence_id": "P7-E022",
+   "evidence_type": "semiempirical_quantum_chemistry_calculation",
+   "value": -10.732,
+   "unit": "eV",
+   "molecule_id": "M05",
+   "reaction_id": null,
+   "route_id": null,
+   "actual_tool": "MOPAC ",
+   "method": "PM7",
+   "source_file": "raw_outputs/M05_c1.out",
+   "source_locator": "aux EIGENVALUES + MOLECULAR_ORBITAL_OCCUPANCIES",
+   "source_url": null,
+   "validation_status": "success",
+   "interpretation_limits": [
+    "정성적 전자 주개 지표다. 실제 이온화 에너지와 같지 않다.",
+    "반준경험적 계산값이다. 활성화 에너지가 아니다."
+   ]
+  },
+  {
+   "evidence_id": "INT-0048",
+   "source_phase": 7,
+   "source_evidence_id": "P7-E023",
+   "evidence_type": "semiempirical_quantum_chemistry_calculation",
+   "value": 0.534,
+   "unit": "eV",
+   "molecule_id": "M05",
+   "reaction_id": null,
+   "route_id": null,
+   "actual_tool": "MOPAC ",
+   "method": "PM7",
+   "source_file": "raw_outputs/M05_c1.out",
+   "source_locator": "aux EIGENVALUES + MOLECULAR_ORBITAL_OCCUPANCIES",
+   "source_url": null,
+   "validation_status": "success",
+   "interpretation_limits": [
+    "정성적 전자 받개 지표다. 실제 전자 친화도와 같지 않다.",
+    "반준경험적 계산값이다. 활성화 에너지가 아니다."
+   ]
+  },
+  {
+   "evidence_id": "INT-0049",
+   "source_phase": 7,
+   "source_evidence_id": "P7-E024",
+   "evidence_type": "semiempirical_quantum_chemistry_calculation",
+   "value": 11.266,
+   "unit": "eV",
+   "molecule_id": "M05",
+   "reaction_id": null,
+   "route_id": null,
+   "actual_tool": "MOPAC ",
+   "method": "PM7",
+   "source_file": "raw_outputs/M05_c1.out",
+   "source_locator": "E(LUMO) - E(HOMO)",
+   "source_url": null,
+   "validation_status": "success",
+   "interpretation_limits": [
+    "활성화 에너지가 아니다. 작다고 반응이 빠르거나 수율이 높다는 뜻이 아니다.",
+    "반준경험적 계산값이다. 활성화 에너지가 아니다."
+   ]
+  },
+  {
+   "evidence_id": "INT-0050",
+   "source_phase": 7,
+   "source_evidence_id": "P7-E025",
+   "evidence_type": "semiempirical_quantum_chemistry_calculation",
+   "value": 4.853,
+   "unit": "Debye",
+   "molecule_id": "M05",
+   "reaction_id": null,
+   "route_id": null,
+   "actual_tool": "MOPAC ",
+   "method": "PM7",
+   "source_file": "raw_outputs/M05_c1.out",
+   "source_locator": "DIPOLE ... TOTAL",
+   "source_url": null,
+   "validation_status": "success",
+   "interpretation_limits": [
+    "기체상 값이다. 용매 효과는 반영되어 있지 않다.",
+    "반준경험적 계산값이다. 활성화 에너지가 아니다."
+   ]
+  },
+  {
+   "evidence_id": "INT-0051",
+   "source_phase": 7,
+   "source_evidence_id": "P7-E026",
+   "evidence_type": "semiempirical_quantum_chemistry_calculation",
+   "value": -17.56997,
+   "unit": "kcal/mol",
+   "molecule_id": "M06",
+   "reaction_id": null,
+   "route_id": null,
+   "actual_tool": "MOPAC ",
+   "method": "PM7",
+   "source_file": "raw_outputs/M06_c1.out",
+   "source_locator": "FINAL HEAT OF FORMATION",
+   "source_url": null,
+   "validation_status": "success",
+   "interpretation_limits": [
+    "생성열이며 전자 총에너지가 아니다. 낮다고 무조건 더 안정한 화합물이라는 뜻이 아니다.",
+    "반준경험적 계산값이다. 활성화 에너지가 아니다."
+   ]
+  },
+  {
+   "evidence_id": "INT-0052",
+   "source_phase": 7,
+   "source_evidence_id": "P7-E027",
+   "evidence_type": "semiempirical_quantum_chemistry_calculation",
+   "value": -8.385,
+   "unit": "eV",
+   "molecule_id": "M06",
+   "reaction_id": null,
+   "route_id": null,
+   "actual_tool": "MOPAC ",
+   "method": "PM7",
+   "source_file": "raw_outputs/M06_c1.out",
+   "source_locator": "aux EIGENVALUES + MOLECULAR_ORBITAL_OCCUPANCIES",
+   "source_url": null,
+   "validation_status": "success",
+   "interpretation_limits": [
+    "정성적 전자 주개 지표다. 실제 이온화 에너지와 같지 않다.",
+    "반준경험적 계산값이다. 활성화 에너지가 아니다."
+   ]
+  },
+  {
+   "evidence_id": "INT-0053",
+   "source_phase": 7,
+   "source_evidence_id": "P7-E028",
+   "evidence_type": "semiempirical_quantum_chemistry_calculation",
+   "value": -0.35,
+   "unit": "eV",
+   "molecule_id": "M06",
+   "reaction_id": null,
+   "route_id": null,
+   "actual_tool": "MOPAC ",
+   "method": "PM7",
+   "source_file": "raw_outputs/M06_c1.out",
+   "source_locator": "aux EIGENVALUES + MOLECULAR_ORBITAL_OCCUPANCIES",
+   "source_url": null,
+   "validation_status": "success",
+   "interpretation_limits": [
+    "정성적 전자 받개 지표다. 실제 전자 친화도와 같지 않다.",
+    "반준경험적 계산값이다. 활성화 에너지가 아니다."
+   ]
+  },
+  {
+   "evidence_id": "INT-0054",
+   "source_phase": 7,
+   "source_evidence_id": "P7-E029",
+   "evidence_type": "semiempirical_quantum_chemistry_calculation",
+   "value": 8.035,
+   "unit": "eV",
+   "molecule_id": "M06",
+   "reaction_id": null,
+   "route_id": null,
+   "actual_tool": "MOPAC ",
+   "method": "PM7",
+   "source_file": "raw_outputs/M06_c1.out",
+   "source_locator": "E(LUMO) - E(HOMO)",
+   "source_url": null,
+   "validation_status": "success",
+   "interpretation_limits": [
+    "활성화 에너지가 아니다. 작다고 반응이 빠르거나 수율이 높다는 뜻이 아니다.",
+    "반준경험적 계산값이다. 활성화 에너지가 아니다."
+   ]
+  },
+  {
+   "evidence_id": "INT-0055",
+   "source_phase": 7,
+   "source_evidence_id": "P7-E030",
+   "evidence_type": "semiempirical_quantum_chemistry_calculation",
+   "value": 3.27,
+   "unit": "Debye",
+   "molecule_id": "M06",
+   "reaction_id": null,
+   "route_id": null,
+   "actual_tool": "MOPAC ",
+   "method": "PM7",
+   "source_file": "raw_outputs/M06_c1.out",
+   "source_locator": "DIPOLE ... TOTAL",
+   "source_url": null,
+   "validation_status": "success",
+   "interpretation_limits": [
+    "기체상 값이다. 용매 효과는 반영되어 있지 않다.",
+    "반준경험적 계산값이다. 활성화 에너지가 아니다."
+   ]
+  },
+  {
+   "evidence_id": "INT-0056",
+   "source_phase": 7,
+   "source_evidence_id": "P7-E031",
+   "evidence_type": "semiempirical_quantum_chemistry_calculation",
+   "value": -67.21774,
+   "unit": "kcal/mol",
+   "molecule_id": "M07",
+   "reaction_id": null,
+   "route_id": null,
+   "actual_tool": "MOPAC ",
+   "method": "PM7",
+   "source_file": "raw_outputs/M07_c1.out",
+   "source_locator": "FINAL HEAT OF FORMATION",
+   "source_url": null,
+   "validation_status": "success",
+   "interpretation_limits": [
+    "생성열이며 전자 총에너지가 아니다. 낮다고 무조건 더 안정한 화합물이라는 뜻이 아니다.",
+    "반준경험적 계산값이다. 활성화 에너지가 아니다."
+   ]
+  },
+  {
+   "evidence_id": "INT-0057",
+   "source_phase": 7,
+   "source_evidence_id": "P7-E032",
+   "evidence_type": "semiempirical_quantum_chemistry_calculation",
+   "value": -8.845,
+   "unit": "eV",
+   "molecule_id": "M07",
+   "reaction_id": null,
+   "route_id": null,
+   "actual_tool": "MOPAC ",
+   "method": "PM7",
+   "source_file": "raw_outputs/M07_c1.out",
+   "source_locator": "aux EIGENVALUES + MOLECULAR_ORBITAL_OCCUPANCIES",
+   "source_url": null,
+   "validation_status": "success",
+   "interpretation_limits": [
+    "정성적 전자 주개 지표다. 실제 이온화 에너지와 같지 않다.",
+    "반준경험적 계산값이다. 활성화 에너지가 아니다."
+   ]
+  },
+  {
+   "evidence_id": "INT-0058",
+   "source_phase": 7,
+   "source_evidence_id": "P7-E033",
+   "evidence_type": "semiempirical_quantum_chemistry_calculation",
+   "value": -0.447,
+   "unit": "eV",
+   "molecule_id": "M07",
+   "reaction_id": null,
+   "route_id": null,
+   "actual_tool": "MOPAC ",
+   "method": "PM7",
+   "source_file": "raw_outputs/M07_c1.out",
+   "source_locator": "aux EIGENVALUES + MOLECULAR_ORBITAL_OCCUPANCIES",
+   "source_url": null,
+   "validation_status": "success",
+   "interpretation_limits": [
+    "정성적 전자 받개 지표다. 실제 전자 친화도와 같지 않다.",
+    "반준경험적 계산값이다. 활성화 에너지가 아니다."
+   ]
+  },
+  {
+   "evidence_id": "INT-0059",
+   "source_phase": 7,
+   "source_evidence_id": "P7-E034",
+   "evidence_type": "semiempirical_quantum_chemistry_calculation",
+   "value": 8.398,
+   "unit": "eV",
+   "molecule_id": "M07",
+   "reaction_id": null,
+   "route_id": null,
+   "actual_tool": "MOPAC ",
+   "method": "PM7",
+   "source_file": "raw_outputs/M07_c1.out",
+   "source_locator": "E(LUMO) - E(HOMO)",
+   "source_url": null,
+   "validation_status": "success",
+   "interpretation_limits": [
+    "활성화 에너지가 아니다. 작다고 반응이 빠르거나 수율이 높다는 뜻이 아니다.",
+    "반준경험적 계산값이다. 활성화 에너지가 아니다."
+   ]
+  },
+  {
+   "evidence_id": "INT-0060",
+   "source_phase": 7,
+   "source_evidence_id": "P7-E035",
+   "evidence_type": "semiempirical_quantum_chemistry_calculation",
+   "value": 2.226,
+   "unit": "Debye",
+   "molecule_id": "M07",
+   "reaction_id": null,
+   "route_id": null,
+   "actual_tool": "MOPAC ",
+   "method": "PM7",
+   "source_file": "raw_outputs/M07_c1.out",
+   "source_locator": "DIPOLE ... TOTAL",
+   "source_url": null,
+   "validation_status": "success",
+   "interpretation_limits": [
+    "기체상 값이다. 용매 효과는 반영되어 있지 않다.",
+    "반준경험적 계산값이다. 활성화 에너지가 아니다."
+   ]
+  },
+  {
+   "evidence_id": "INT-0061",
+   "source_phase": 7,
+   "source_evidence_id": "P7-E036",
+   "evidence_type": "semiempirical_quantum_chemistry_calculation",
+   "value": 0.664571,
+   "unit": "e",
+   "molecule_id": "M01",
+   "reaction_id": "X009",
+   "route_id": null,
+   "actual_tool": "MOPAC ",
+   "method": "PM7",
+   "source_file": "analysis/reaction_site_charge_analysis.csv",
+   "source_locator": "NET ATOMIC CHARGES, MOPAC 원자 2",
+   "source_url": null,
+   "validation_status": "success",
+   "interpretation_limits": [
+    "부분 전하는 MOPAC 정의를 따르며 형식 전하가 아니다. 반응 성공이나 촉매 메커니즘의 근거가 아니다.",
+    "반준경험적 계산값이다. 활성화 에너지가 아니다."
+   ]
+  },
+  {
+   "evidence_id": "INT-0062",
+   "source_phase": 7,
+   "source_evidence_id": "P7-E037",
+   "evidence_type": "semiempirical_quantum_chemistry_calculation",
+   "value": -0.623566,
+   "unit": "e",
+   "molecule_id": "M02",
+   "reaction_id": "X009",
+   "route_id": null,
+   "actual_tool": "MOPAC ",
+   "method": "PM7",
+   "source_file": "analysis/reaction_site_charge_analysis.csv",
+   "source_locator": "NET ATOMIC CHARGES, MOPAC 원자 1",
+   "source_url": null,
+   "validation_status": "success",
+   "interpretation_limits": [
+    "부분 전하는 MOPAC 정의를 따르며 형식 전하가 아니다. 반응 성공이나 촉매 메커니즘의 근거가 아니다.",
+    "반준경험적 계산값이다. 활성화 에너지가 아니다."
+   ]
+  },
+  {
+   "evidence_id": "INT-0063",
+   "source_phase": 7,
+   "source_evidence_id": "P7-E038",
+   "evidence_type": "semiempirical_quantum_chemistry_calculation",
+   "value": 0.613833,
+   "unit": "e",
+   "molecule_id": "M03",
+   "reaction_id": "X009",
+   "route_id": null,
+   "actual_tool": "MOPAC ",
+   "method": "PM7",
+   "source_file": "analysis/reaction_site_charge_analysis.csv",
+   "source_locator": "NET ATOMIC CHARGES, MOPAC 원자 2",
+   "source_url": null,
+   "validation_status": "success",
+   "interpretation_limits": [
+    "부분 전하는 MOPAC 정의를 따르며 형식 전하가 아니다. 반응 성공이나 촉매 메커니즘의 근거가 아니다.",
+    "반준경험적 계산값이다. 활성화 에너지가 아니다."
+   ]
+  },
+  {
+   "evidence_id": "INT-0064",
+   "source_phase": 7,
+   "source_evidence_id": "P7-E039",
+   "evidence_type": "semiempirical_quantum_chemistry_calculation",
+   "value": -0.578839,
+   "unit": "e",
+   "molecule_id": "M03",
+   "reaction_id": "X009",
+   "route_id": null,
+   "actual_tool": "MOPAC ",
+   "method": "PM7",
+   "source_file": "analysis/reaction_site_charge_analysis.csv",
+   "source_locator": "NET ATOMIC CHARGES, MOPAC 원자 4",
+   "source_url": null,
+   "validation_status": "success",
+   "interpretation_limits": [
+    "부분 전하는 MOPAC 정의를 따르며 형식 전하가 아니다. 반응 성공이나 촉매 메커니즘의 근거가 아니다.",
+    "반준경험적 계산값이다. 활성화 에너지가 아니다."
+   ]
+  },
+  {
+   "evidence_id": "INT-0065",
+   "source_phase": 7,
+   "source_evidence_id": "P7-E040",
+   "evidence_type": "semiempirical_quantum_chemistry_calculation",
+   "value": 0.646409,
+   "unit": "e",
+   "molecule_id": "M05",
+   "reaction_id": "X020",
+   "route_id": null,
+   "actual_tool": "MOPAC ",
+   "method": "PM7",
+   "source_file": "analysis/reaction_site_charge_analysis.csv",
+   "source_locator": "NET ATOMIC CHARGES, MOPAC 원자 2",
+   "source_url": null,
+   "validation_status": "success",
+   "interpretation_limits": [
+    "부분 전하는 MOPAC 정의를 따르며 형식 전하가 아니다. 반응 성공이나 촉매 메커니즘의 근거가 아니다.",
+    "반준경험적 계산값이다. 활성화 에너지가 아니다."
+   ]
+  },
+  {
+   "evidence_id": "INT-0066",
+   "source_phase": 7,
+   "source_evidence_id": "P7-E041",
+   "evidence_type": "semiempirical_quantum_chemistry_calculation",
+   "value": -0.612476,
+   "unit": "e",
+   "molecule_id": "M06",
+   "reaction_id": "X020",
+   "route_id": null,
+   "actual_tool": "MOPAC ",
+   "method": "PM7",
+   "source_file": "analysis/reaction_site_charge_analysis.csv",
+   "source_locator": "NET ATOMIC CHARGES, MOPAC 원자 1",
+   "source_url": null,
+   "validation_status": "success",
+   "interpretation_limits": [
+    "부분 전하는 MOPAC 정의를 따르며 형식 전하가 아니다. 반응 성공이나 촉매 메커니즘의 근거가 아니다.",
+    "반준경험적 계산값이다. 활성화 에너지가 아니다."
+   ]
+  },
+  {
+   "evidence_id": "INT-0067",
+   "source_phase": 7,
+   "source_evidence_id": "P7-E042",
+   "evidence_type": "semiempirical_quantum_chemistry_calculation",
+   "value": 0.615474,
+   "unit": "e",
+   "molecule_id": "M07",
+   "reaction_id": "X020",
+   "route_id": null,
+   "actual_tool": "MOPAC ",
+   "method": "PM7",
+   "source_file": "analysis/reaction_site_charge_analysis.csv",
+   "source_locator": "NET ATOMIC CHARGES, MOPAC 원자 2",
+   "source_url": null,
+   "validation_status": "success",
+   "interpretation_limits": [
+    "부분 전하는 MOPAC 정의를 따르며 형식 전하가 아니다. 반응 성공이나 촉매 메커니즘의 근거가 아니다.",
+    "반준경험적 계산값이다. 활성화 에너지가 아니다."
+   ]
+  },
+  {
+   "evidence_id": "INT-0068",
+   "source_phase": 7,
+   "source_evidence_id": "P7-E043",
+   "evidence_type": "semiempirical_quantum_chemistry_calculation",
+   "value": -0.582313,
+   "unit": "e",
+   "molecule_id": "M07",
+   "reaction_id": "X020",
+   "route_id": null,
+   "actual_tool": "MOPAC ",
+   "method": "PM7",
+   "source_file": "analysis/reaction_site_charge_analysis.csv",
+   "source_locator": "NET ATOMIC CHARGES, MOPAC 원자 4",
+   "source_url": null,
+   "validation_status": "success",
+   "interpretation_limits": [
+    "부분 전하는 MOPAC 정의를 따르며 형식 전하가 아니다. 반응 성공이나 촉매 메커니즘의 근거가 아니다.",
+    "반준경험적 계산값이다. 활성화 에너지가 아니다."
+   ]
+  },
+  {
+   "evidence_id": "INT-0069",
+   "source_phase": 7,
+   "source_evidence_id": "P7-E044",
+   "evidence_type": "semiempirical_quantum_chemistry_calculation",
+   "value": -57.79986,
+   "unit": "kcal/mol",
+   "molecule_id": null,
+   "reaction_id": null,
+   "route_id": null,
+   "actual_tool": "MOPAC ",
+   "method": "PM7",
+   "source_file": "smoke_test/raw/water.out",
+   "source_locator": "FINAL HEAT OF FORMATION",
+   "source_url": null,
+   "validation_status": "success",
+   "interpretation_limits": [
+    "smoke test 용 참조 분자다. PM7 학습 집합에 포함되므로 일치가 일반적인 예측 정확도를 뜻하지 않는다.",
+    "반준경험적 계산값이다. 활성화 에너지가 아니다."
+   ]
+  },
+  {
+   "evidence_id": "INT-0070",
+   "source_phase": 7,
+   "source_evidence_id": "P7-E045",
+   "evidence_type": "semiempirical_quantum_chemistry_calculation",
+   "value": -14.40441,
+   "unit": "kcal/mol",
+   "molecule_id": null,
+   "reaction_id": null,
+   "route_id": null,
+   "actual_tool": "MOPAC ",
+   "method": "PM7",
+   "source_file": "smoke_test/raw/methane.out",
+   "source_locator": "FINAL HEAT OF FORMATION",
+   "source_url": null,
+   "validation_status": "success",
+   "interpretation_limits": [
+    "smoke test 용 참조 분자다. PM7 학습 집합에 포함되므로 일치가 일반적인 예측 정확도를 뜻하지 않는다.",
+    "반준경험적 계산값이다. 활성화 에너지가 아니다."
+   ]
+  },
+  {
+   "evidence_id": "INT-0071",
+   "source_phase": 7,
+   "source_evidence_id": "P7-E046",
+   "evidence_type": "semiempirical_quantum_chemistry_calculation",
+   "value": 22.95541,
+   "unit": "kcal/mol",
+   "molecule_id": null,
+   "reaction_id": null,
+   "route_id": null,
+   "actual_tool": "MOPAC ",
+   "method": "PM7",
+   "source_file": "smoke_test/raw/benzene.out",
+   "source_locator": "FINAL HEAT OF FORMATION",
+   "source_url": null,
+   "validation_status": "success",
+   "interpretation_limits": [
+    "smoke test 용 참조 분자다. PM7 학습 집합에 포함되므로 일치가 일반적인 예측 정확도를 뜻하지 않는다.",
+    "반준경험적 계산값이다. 활성화 에너지가 아니다."
+   ]
+  },
+  {
+   "evidence_id": "INT-0072",
+   "source_phase": 8,
+   "source_evidence_id": "P8-E001",
+   "evidence_type": "estimated_physicochemical_property",
+   "value": 122.3,
+   "unit": "deg C",
+   "molecule_id": "M01",
+   "reaction_id": null,
+   "route_id": null,
+   "actual_tool": "EPI Suite Mpbpwin v1.44",
+   "method": "Adapted Stein and Brown Method",
+   "source_file": "property_registry.csv",
+   "source_locator": "molecule_id=M01, 열 bp_estimated_c",
+   "source_url": null,
+   "validation_status": "program_output_parsed",
+   "interpretation_limits": [
+    "EPI Suite 예측값이며 실험 측정값이 아니다.",
+    "정상 끓는점(1 atm)이며 실제 증류 가능 온도가 아니다."
+   ]
+  },
+  {
+   "evidence_id": "INT-0073",
+   "source_phase": 8,
+   "source_evidence_id": "P8-E002",
+   "evidence_type": "estimated_physicochemical_property",
+   "value": -21.26,
+   "unit": "deg C",
+   "molecule_id": "M01",
+   "reaction_id": null,
+   "route_id": null,
+   "actual_tool": "EPI Suite Mpbpwin v1.44",
+   "method": "Mean Value",
+   "source_file": "property_registry.csv",
+   "source_locator": "molecule_id=M01, 열 mp_estimated_c",
+   "source_url": null,
+   "validation_status": "program_output_parsed",
+   "interpretation_limits": [
+    "EPI Suite 예측값이며 실험 측정값이 아니다."
+   ]
+  },
+  {
+   "evidence_id": "INT-0074",
+   "source_phase": 8,
+   "source_evidence_id": "P8-E003",
+   "evidence_type": "estimated_physicochemical_property",
+   "value": 17.2,
+   "unit": "mm Hg",
+   "molecule_id": "M01",
+   "reaction_id": null,
+   "route_id": null,
+   "actual_tool": "EPI Suite Mpbpwin v1.44",
+   "method": "Mean of Antoine & Grain methods",
+   "source_file": "property_registry.csv",
+   "source_locator": "molecule_id=M01, 열 vp_estimated_mmhg",
+   "source_url": null,
+   "validation_status": "program_output_parsed",
+   "interpretation_limits": [
+    "EPI Suite 예측값이며 실험 측정값이 아니다."
+   ]
+  },
+  {
+   "evidence_id": "INT-0075",
+   "source_phase": 8,
+   "source_evidence_id": "P8-E004",
+   "evidence_type": "estimated_physicochemical_property",
+   "value": 0.0868,
+   "unit": "무차원",
+   "molecule_id": "M01",
+   "reaction_id": null,
+   "route_id": null,
+   "actual_tool": "EPI Suite KOWWIN v1.69",
+   "method": null,
+   "source_file": "property_registry.csv",
+   "source_locator": "molecule_id=M01, 열 log_kow_estimated",
+   "source_url": null,
+   "validation_status": "program_output_parsed",
+   "interpretation_limits": [
+    "EPI Suite 예측값이며 실험 측정값이 아니다.",
+    "중성 분자 기준이며 특정 pH 의 log D 가 아니다."
+   ]
+  },
+  {
+   "evidence_id": "INT-0076",
+   "source_phase": 8,
+   "source_evidence_id": "P8-E005",
+   "evidence_type": "estimated_physicochemical_property",
+   "value": 475900.0,
+   "unit": "mg/L",
+   "molecule_id": "M01",
+   "reaction_id": null,
+   "route_id": null,
+   "actual_tool": "EPI Suite Wskowwin v1.43",
+   "method": null,
+   "source_file": "property_registry.csv",
+   "source_locator": "molecule_id=M01, 열 water_solubility_wskow_mg_l",
+   "source_url": null,
+   "validation_status": "program_output_parsed",
+   "interpretation_limits": [
+    "EPI Suite 예측값이며 실험 측정값이 아니다."
+   ]
+  },
+  {
+   "evidence_id": "INT-0077",
+   "source_phase": 8,
+   "source_evidence_id": "P8-E006",
+   "evidence_type": "literature_reported_experimental_result",
+   "value": {
+    "boiling_point_c": 117.9,
+    "melting_point_c": 16.635,
+    "log_kow": -0.17,
+    "water_solubility_mg_l": 1000000.0
+   },
+   "unit": "항목별 상이",
+   "molecule_id": "M01",
+   "reaction_id": null,
+   "route_id": null,
+   "actual_tool": "EPI Suite 내장 실험값 데이터베이스",
+   "method": "구조 일치 조회",
+   "source_file": "parsed/phase8_properties.json",
+   "source_locator": "molecules.M01.modules.*.experimental_database",
+   "source_url": null,
+   "validation_status": "program_internal_experimental_database",
+   "interpretation_limits": [
+    "예측값이 아니라 데이터베이스에 저장된 실험값이다.",
+    "CAS 번호는 프로그램의 구조 일치 결과다."
+   ],
+   "subtype": "experimental_property"
+  },
+  {
+   "evidence_id": "INT-0078",
+   "source_phase": 8,
+   "source_evidence_id": "P8-E007",
+   "evidence_type": "estimated_physicochemical_property",
+   "value": 241.84,
+   "unit": "deg C",
+   "molecule_id": "M02",
+   "reaction_id": null,
+   "route_id": null,
+   "actual_tool": "EPI Suite Mpbpwin v1.44",
+   "method": "Adapted Stein and Brown Method",
+   "source_file": "property_registry.csv",
+   "source_locator": "molecule_id=M02, 열 bp_estimated_c",
+   "source_url": null,
+   "validation_status": "program_output_parsed",
+   "interpretation_limits": [
+    "EPI Suite 예측값이며 실험 측정값이 아니다.",
+    "정상 끓는점(1 atm)이며 실제 증류 가능 온도가 아니다."
+   ]
+  },
+  {
+   "evidence_id": "INT-0079",
+   "source_phase": 8,
+   "source_evidence_id": "P8-E008",
+   "evidence_type": "estimated_physicochemical_property",
+   "value": 53.57,
+   "unit": "deg C",
+   "molecule_id": "M02",
+   "reaction_id": null,
+   "route_id": null,
+   "actual_tool": "EPI Suite Mpbpwin v1.44",
+   "method": "Weighted Value",
+   "source_file": "property_registry.csv",
+   "source_locator": "molecule_id=M02, 열 mp_estimated_c",
+   "source_url": null,
+   "validation_status": "program_output_parsed",
+   "interpretation_limits": [
+    "EPI Suite 예측값이며 실험 측정값이 아니다.",
+    "내부 두 방법의 차이가 78.1 °C 로 커서 신뢰도가 낮다."
+   ]
+  },
+  {
+   "evidence_id": "INT-0080",
+   "source_phase": 8,
+   "source_evidence_id": "P8-E009",
+   "evidence_type": "estimated_physicochemical_property",
+   "value": 3.27e-05,
+   "unit": "mm Hg",
+   "molecule_id": "M02",
+   "reaction_id": null,
+   "route_id": null,
+   "actual_tool": "EPI Suite Mpbpwin v1.44",
+   "method": "Modified Grain Method",
+   "source_file": "property_registry.csv",
+   "source_locator": "molecule_id=M02, 열 vp_estimated_mmhg",
+   "source_url": null,
+   "validation_status": "program_output_parsed",
+   "interpretation_limits": [
+    "EPI Suite 예측값이며 실험 측정값이 아니다."
+   ]
+  },
+  {
+   "evidence_id": "INT-0081",
+   "source_phase": 8,
+   "source_evidence_id": "P8-E010",
+   "evidence_type": "estimated_physicochemical_property",
+   "value": 0.2448,
+   "unit": "무차원",
+   "molecule_id": "M02",
+   "reaction_id": null,
+   "route_id": null,
+   "actual_tool": "EPI Suite KOWWIN v1.69",
+   "method": null,
+   "source_file": "property_registry.csv",
+   "source_locator": "molecule_id=M02, 열 log_kow_estimated",
+   "source_url": null,
+   "validation_status": "program_output_parsed",
+   "interpretation_limits": [
+    "EPI Suite 예측값이며 실험 측정값이 아니다.",
+    "중성 분자 기준이며 특정 pH 의 log D 가 아니다."
+   ]
+  },
+  {
+   "evidence_id": "INT-0082",
+   "source_phase": 8,
+   "source_evidence_id": "P8-E011",
+   "evidence_type": "estimated_physicochemical_property",
+   "value": 101200.0,
+   "unit": "mg/L",
+   "molecule_id": "M02",
+   "reaction_id": null,
+   "route_id": null,
+   "actual_tool": "EPI Suite Wskowwin v1.43",
+   "method": null,
+   "source_file": "property_registry.csv",
+   "source_locator": "molecule_id=M02, 열 water_solubility_wskow_mg_l",
+   "source_url": null,
+   "validation_status": "program_output_parsed",
+   "interpretation_limits": [
+    "EPI Suite 예측값이며 실험 측정값이 아니다."
+   ]
+  },
+  {
+   "evidence_id": "INT-0083",
+   "source_phase": 8,
+   "source_evidence_id": "P8-E012",
+   "evidence_type": "literature_reported_experimental_result",
+   "value": {
+    "boiling_point_c": 284.0,
+    "melting_point_c": 187.5,
+    "log_kow": 0.04,
+    "water_solubility_mg_l": 16000.0
+   },
+   "unit": "항목별 상이",
+   "molecule_id": "M02",
+   "reaction_id": null,
+   "route_id": null,
+   "actual_tool": "EPI Suite 내장 실험값 데이터베이스",
+   "method": "구조 일치 조회",
+   "source_file": "parsed/phase8_properties.json",
+   "source_locator": "molecules.M02.modules.*.experimental_database",
+   "source_url": null,
+   "validation_status": "program_internal_experimental_database",
+   "interpretation_limits": [
+    "예측값이 아니라 데이터베이스에 저장된 실험값이다.",
+    "CAS 번호는 프로그램의 구조 일치 결과다."
+   ],
+   "subtype": "experimental_property"
+  },
+  {
+   "evidence_id": "INT-0084",
+   "source_phase": 8,
+   "source_evidence_id": "P8-E013",
+   "evidence_type": "estimated_physicochemical_property",
+   "value": 340.65,
+   "unit": "deg C",
+   "molecule_id": "M03",
+   "reaction_id": null,
+   "route_id": null,
+   "actual_tool": "EPI Suite Mpbpwin v1.44",
+   "method": "Adapted Stein and Brown Method",
+   "source_file": "property_registry.csv",
+   "source_locator": "molecule_id=M03, 열 bp_estimated_c",
+   "source_url": null,
+   "validation_status": "program_output_parsed",
+   "interpretation_limits": [
+    "EPI Suite 예측값이며 실험 측정값이 아니다.",
+    "정상 끓는점(1 atm)이며 실제 증류 가능 온도가 아니다."
+   ]
+  },
+  {
+   "evidence_id": "INT-0085",
+   "source_phase": 8,
+   "source_evidence_id": "P8-E014",
+   "evidence_type": "estimated_physicochemical_property",
+   "value": 119.92,
+   "unit": "deg C",
+   "molecule_id": "M03",
+   "reaction_id": null,
+   "route_id": null,
+   "actual_tool": "EPI Suite Mpbpwin v1.44",
+   "method": "Weighted Value",
+   "source_file": "property_registry.csv",
+   "source_locator": "molecule_id=M03, 열 mp_estimated_c",
+   "source_url": null,
+   "validation_status": "program_output_parsed",
+   "interpretation_limits": [
+    "EPI Suite 예측값이며 실험 측정값이 아니다.",
+    "내부 두 방법의 차이가 173.4 °C 로 커서 신뢰도가 낮다."
+   ]
+  },
+  {
+   "evidence_id": "INT-0086",
+   "source_phase": 8,
+   "source_evidence_id": "P8-E015",
+   "evidence_type": "estimated_physicochemical_property",
+   "value": 1.94e-06,
+   "unit": "mm Hg",
+   "molecule_id": "M03",
+   "reaction_id": null,
+   "route_id": null,
+   "actual_tool": "EPI Suite Mpbpwin v1.44",
+   "method": "Modified Grain Method",
+   "source_file": "property_registry.csv",
+   "source_locator": "molecule_id=M03, 열 vp_estimated_mmhg",
+   "source_url": null,
+   "validation_status": "program_output_parsed",
+   "interpretation_limits": [
+    "EPI Suite 예측값이며 실험 측정값이 아니다.",
+    "예측 끓는점을 입력으로 썼으므로 오차가 전파된다."
+   ]
+  },
+  {
+   "evidence_id": "INT-0087",
+   "source_phase": 8,
+   "source_evidence_id": "P8-E016",
+   "evidence_type": "estimated_physicochemical_property",
+   "value": 0.2685,
+   "unit": "무차원",
+   "molecule_id": "M03",
+   "reaction_id": null,
+   "route_id": null,
+   "actual_tool": "EPI Suite KOWWIN v1.69",
+   "method": null,
+   "source_file": "property_registry.csv",
+   "source_locator": "molecule_id=M03, 열 log_kow_estimated",
+   "source_url": null,
+   "validation_status": "program_output_parsed",
+   "interpretation_limits": [
+    "EPI Suite 예측값이며 실험 측정값이 아니다.",
+    "중성 분자 기준이며 특정 pH 의 log D 가 아니다."
+   ]
+  },
+  {
+   "evidence_id": "INT-0088",
+   "source_phase": 8,
+   "source_evidence_id": "P8-E017",
+   "evidence_type": "estimated_physicochemical_property",
+   "value": 30350.0,
+   "unit": "mg/L",
+   "molecule_id": "M03",
+   "reaction_id": null,
+   "route_id": null,
+   "actual_tool": "EPI Suite Wskowwin v1.43",
+   "method": null,
+   "source_file": "property_registry.csv",
+   "source_locator": "molecule_id=M03, 열 water_solubility_wskow_mg_l",
+   "source_url": null,
+   "validation_status": "program_output_parsed",
+   "interpretation_limits": [
+    "EPI Suite 예측값이며 실험 측정값이 아니다."
+   ]
+  },
+  {
+   "evidence_id": "INT-0089",
+   "source_phase": 8,
+   "source_evidence_id": "P8-E018",
+   "evidence_type": "literature_reported_experimental_result",
+   "value": {
+    "boiling_point_c": null,
+    "melting_point_c": 170.0,
+    "log_kow": 0.46,
+    "water_solubility_mg_l": 14000.0
+   },
+   "unit": "항목별 상이",
+   "molecule_id": "M03",
+   "reaction_id": null,
+   "route_id": null,
+   "actual_tool": "EPI Suite 내장 실험값 데이터베이스",
+   "method": "구조 일치 조회",
+   "source_file": "parsed/phase8_properties.json",
+   "source_locator": "molecules.M03.modules.*.experimental_database",
+   "source_url": null,
+   "validation_status": "program_internal_experimental_database",
+   "interpretation_limits": [
+    "예측값이 아니라 데이터베이스에 저장된 실험값이다.",
+    "CAS 번호는 프로그램의 구조 일치 결과다."
+   ],
+   "subtype": "experimental_property"
+  },
+  {
+   "evidence_id": "INT-0090",
+   "source_phase": 8,
+   "source_evidence_id": "P8-E019",
+   "evidence_type": "estimated_physicochemical_property",
+   "value": 328.74,
+   "unit": "deg C",
+   "molecule_id": "M04",
+   "reaction_id": null,
+   "route_id": null,
+   "actual_tool": "EPI Suite Mpbpwin v1.44",
+   "method": "Adapted Stein and Brown Method",
+   "source_file": "property_registry.csv",
+   "source_locator": "molecule_id=M04, 열 bp_estimated_c",
+   "source_url": null,
+   "validation_status": "program_output_parsed",
+   "interpretation_limits": [
+    "EPI Suite 예측값이며 실험 측정값이 아니다.",
+    "정상 끓는점(1 atm)이며 실제 증류 가능 온도가 아니다."
+   ]
+  },
+  {
+   "evidence_id": "INT-0091",
+   "source_phase": 8,
+   "source_evidence_id": "P8-E020",
+   "evidence_type": "estimated_physicochemical_property",
+   "value": 106.95,
+   "unit": "deg C",
+   "molecule_id": "M04",
+   "reaction_id": null,
+   "route_id": null,
+   "actual_tool": "EPI Suite Mpbpwin v1.44",
+   "method": "Weighted Value",
+   "source_file": "property_registry.csv",
+   "source_locator": "molecule_id=M04, 열 mp_estimated_c",
+   "source_url": null,
+   "validation_status": "program_output_parsed",
+   "interpretation_limits": [
+    "EPI Suite 예측값이며 실험 측정값이 아니다.",
+    "내부 두 방법의 차이가 114.6 °C 로 커서 신뢰도가 낮다."
+   ]
+  },
+  {
+   "evidence_id": "INT-0092",
+   "source_phase": 8,
+   "source_evidence_id": "P8-E021",
+   "evidence_type": "estimated_physicochemical_property",
+   "value": 2.59e-05,
+   "unit": "mm Hg",
+   "molecule_id": "M04",
+   "reaction_id": null,
+   "route_id": null,
+   "actual_tool": "EPI Suite Mpbpwin v1.44",
+   "method": "Modified Grain Method",
+   "source_file": "property_registry.csv",
+   "source_locator": "molecule_id=M04, 열 vp_estimated_mmhg",
+   "source_url": null,
+   "validation_status": "program_output_parsed",
+   "interpretation_limits": [
+    "EPI Suite 예측값이며 실험 측정값이 아니다."
+   ]
+  },
+  {
+   "evidence_id": "INT-0093",
+   "source_phase": 8,
+   "source_evidence_id": "P8-E022",
+   "evidence_type": "estimated_physicochemical_property",
+   "value": 1.1806,
+   "unit": "무차원",
+   "molecule_id": "M04",
+   "reaction_id": null,
+   "route_id": null,
+   "actual_tool": "EPI Suite KOWWIN v1.69",
+   "method": null,
+   "source_file": "property_registry.csv",
+   "source_locator": "molecule_id=M04, 열 log_kow_estimated",
+   "source_url": null,
+   "validation_status": "program_output_parsed",
+   "interpretation_limits": [
+    "EPI Suite 예측값이며 실험 측정값이 아니다.",
+    "중성 분자 기준이며 특정 pH 의 log D 가 아니다."
+   ]
+  },
+  {
+   "evidence_id": "INT-0094",
+   "source_phase": 8,
+   "source_evidence_id": "P8-E023",
+   "evidence_type": "estimated_physicochemical_property",
+   "value": 8546.0,
+   "unit": "mg/L",
+   "molecule_id": "M04",
+   "reaction_id": null,
+   "route_id": null,
+   "actual_tool": "EPI Suite Wskowwin v1.43",
+   "method": null,
+   "source_file": "property_registry.csv",
+   "source_locator": "molecule_id=M04, 열 water_solubility_wskow_mg_l",
+   "source_url": null,
+   "validation_status": "program_output_parsed",
+   "interpretation_limits": [
+    "EPI Suite 예측값이며 실험 측정값이 아니다."
+   ]
+  },
+  {
+   "evidence_id": "INT-0095",
+   "source_phase": 8,
+   "source_evidence_id": "P8-E024",
+   "evidence_type": "literature_reported_experimental_result",
+   "value": {
+    "boiling_point_c": 335.0,
+    "melting_point_c": 131.0,
+    "log_kow": 1.03,
+    "water_solubility_mg_l": 15100.0
+   },
+   "unit": "항목별 상이",
+   "molecule_id": "M04",
+   "reaction_id": null,
+   "route_id": null,
+   "actual_tool": "EPI Suite 내장 실험값 데이터베이스",
+   "method": "구조 일치 조회",
+   "source_file": "parsed/phase8_properties.json",
+   "source_locator": "molecules.M04.modules.*.experimental_database",
+   "source_url": null,
+   "validation_status": "program_internal_experimental_database",
+   "interpretation_limits": [
+    "예측값이 아니라 데이터베이스에 저장된 실험값이다.",
+    "CAS 번호는 프로그램의 구조 일치 결과다."
+   ],
+   "subtype": "experimental_property"
+  },
+  {
+   "evidence_id": "INT-0096",
+   "source_phase": 8,
+   "source_evidence_id": "P8-E025",
+   "evidence_type": "estimated_physicochemical_property",
+   "value": 52.62,
+   "unit": "deg C",
+   "molecule_id": "M05",
+   "reaction_id": null,
+   "route_id": null,
+   "actual_tool": "EPI Suite Mpbpwin v1.44",
+   "method": "Adapted Stein and Brown Method",
+   "source_file": "property_registry.csv",
+   "source_locator": "molecule_id=M05, 열 bp_estimated_c",
+   "source_url": null,
+   "validation_status": "program_output_parsed",
+   "interpretation_limits": [
+    "EPI Suite 예측값이며 실험 측정값이 아니다.",
+    "정상 끓는점(1 atm)이며 실제 증류 가능 온도가 아니다."
+   ]
+  },
+  {
+   "evidence_id": "INT-0097",
+   "source_phase": 8,
+   "source_evidence_id": "P8-E026",
+   "evidence_type": "estimated_physicochemical_property",
+   "value": -95.1,
+   "unit": "deg C",
+   "molecule_id": "M05",
+   "reaction_id": null,
+   "route_id": null,
+   "actual_tool": "EPI Suite Mpbpwin v1.44",
+   "method": "Mean Value",
+   "source_file": "property_registry.csv",
+   "source_locator": "molecule_id=M05, 열 mp_estimated_c",
+   "source_url": null,
+   "validation_status": "program_output_parsed",
+   "interpretation_limits": [
+    "EPI Suite 예측값이며 실험 측정값이 아니다."
+   ]
+  },
+  {
+   "evidence_id": "INT-0098",
+   "source_phase": 8,
+   "source_evidence_id": "P8-E027",
+   "evidence_type": "estimated_physicochemical_property",
+   "value": 6.5,
+   "unit": "mm Hg",
+   "molecule_id": "M05",
+   "reaction_id": null,
+   "route_id": null,
+   "actual_tool": "EPI Suite Mpbpwin v1.44",
+   "method": "Mean of Antoine & Grain methods",
+   "source_file": "property_registry.csv",
+   "source_locator": "molecule_id=M05, 열 vp_estimated_mmhg",
+   "source_url": null,
+   "validation_status": "program_output_parsed",
+   "interpretation_limits": [
+    "EPI Suite 예측값이며 실험 측정값이 아니다."
+   ]
+  },
+  {
+   "evidence_id": "INT-0099",
+   "source_phase": 8,
+   "source_evidence_id": "P8-E028",
+   "evidence_type": "estimated_physicochemical_property",
+   "value": -0.5774,
+   "unit": "무차원",
+   "molecule_id": "M05",
+   "reaction_id": null,
+   "route_id": null,
+   "actual_tool": "EPI Suite KOWWIN v1.69",
+   "method": null,
+   "source_file": "property_registry.csv",
+   "source_locator": "molecule_id=M05, 열 log_kow_estimated",
+   "source_url": null,
+   "validation_status": "program_output_parsed",
+   "interpretation_limits": [
+    "EPI Suite 예측값이며 실험 측정값이 아니다.",
+    "중성 분자 기준이며 특정 pH 의 log D 가 아니다."
+   ]
+  },
+  {
+   "evidence_id": "INT-0100",
+   "source_phase": 8,
+   "source_evidence_id": "P8-E029",
+   "evidence_type": "estimated_physicochemical_property",
+   "value": 358800.0,
+   "unit": "mg/L",
+   "molecule_id": "M05",
+   "reaction_id": null,
+   "route_id": null,
+   "actual_tool": "EPI Suite Wskowwin v1.43",
+   "method": null,
+   "source_file": "property_registry.csv",
+   "source_locator": "molecule_id=M05, 열 water_solubility_wskow_mg_l",
+   "source_url": null,
+   "validation_status": "program_output_parsed",
+   "interpretation_limits": [
+    "EPI Suite 예측값이며 실험 측정값이 아니다."
+   ]
+  },
+  {
+   "evidence_id": "INT-0101",
+   "source_phase": 8,
+   "source_evidence_id": "P8-E030",
+   "evidence_type": "literature_reported_experimental_result",
+   "value": {
+    "boiling_point_c": 139.5,
+    "melting_point_c": -73.0,
+    "log_kow": null,
+    "water_solubility_mg_l": 120000.0
+   },
+   "unit": "항목별 상이",
+   "molecule_id": "M05",
+   "reaction_id": null,
+   "route_id": null,
+   "actual_tool": "EPI Suite 내장 실험값 데이터베이스",
+   "method": "구조 일치 조회",
+   "source_file": "parsed/phase8_properties.json",
+   "source_locator": "molecules.M05.modules.*.experimental_database",
+   "source_url": null,
+   "validation_status": "program_internal_experimental_database",
+   "interpretation_limits": [
+    "예측값이 아니라 데이터베이스에 저장된 실험값이다.",
+    "CAS 번호는 프로그램의 구조 일치 결과다."
+   ],
+   "subtype": "experimental_property"
+  },
+  {
+   "evidence_id": "INT-0102",
+   "source_phase": 8,
+   "source_evidence_id": "P8-E031",
+   "evidence_type": "estimated_physicochemical_property",
+   "value": 286.06,
+   "unit": "deg C",
+   "molecule_id": "M06",
+   "reaction_id": null,
+   "route_id": null,
+   "actual_tool": "EPI Suite Mpbpwin v1.44",
+   "method": "Adapted Stein and Brown Method",
+   "source_file": "property_registry.csv",
+   "source_locator": "molecule_id=M06, 열 bp_estimated_c",
+   "source_url": null,
+   "validation_status": "program_output_parsed",
+   "interpretation_limits": [
+    "EPI Suite 예측값이며 실험 측정값이 아니다.",
+    "정상 끓는점(1 atm)이며 실제 증류 가능 온도가 아니다."
+   ]
+  },
+  {
+   "evidence_id": "INT-0103",
+   "source_phase": 8,
+   "source_evidence_id": "P8-E032",
+   "evidence_type": "estimated_physicochemical_property",
+   "value": 84.51,
+   "unit": "deg C",
+   "molecule_id": "M06",
+   "reaction_id": null,
+   "route_id": null,
+   "actual_tool": "EPI Suite Mpbpwin v1.44",
+   "method": "Weighted Value",
+   "source_file": "property_registry.csv",
+   "source_locator": "molecule_id=M06, 열 mp_estimated_c",
+   "source_url": null,
+   "validation_status": "program_output_parsed",
+   "interpretation_limits": [
+    "EPI Suite 예측값이며 실험 측정값이 아니다.",
+    "내부 두 방법의 차이가 124.6 °C 로 커서 신뢰도가 낮다."
+   ]
+  },
+  {
+   "evidence_id": "INT-0104",
+   "source_phase": 8,
+   "source_evidence_id": "P8-E033",
+   "evidence_type": "estimated_physicochemical_property",
+   "value": 0.000392,
+   "unit": "mm Hg",
+   "molecule_id": "M06",
+   "reaction_id": null,
+   "route_id": null,
+   "actual_tool": "EPI Suite Mpbpwin v1.44",
+   "method": "Modified Grain Method",
+   "source_file": "property_registry.csv",
+   "source_locator": "molecule_id=M06, 열 vp_estimated_mmhg",
+   "source_url": null,
+   "validation_status": "program_output_parsed",
+   "interpretation_limits": [
+    "EPI Suite 예측값이며 실험 측정값이 아니다.",
+    "예측 끓는점을 입력으로 썼으므로 오차가 전파된다."
+   ]
+  },
+  {
+   "evidence_id": "INT-0105",
+   "source_phase": 8,
+   "source_evidence_id": "P8-E034",
+   "evidence_type": "estimated_physicochemical_property",
+   "value": 1.1348,
+   "unit": "무차원",
+   "molecule_id": "M06",
+   "reaction_id": null,
+   "route_id": null,
+   "actual_tool": "EPI Suite KOWWIN v1.69",
+   "method": null,
+   "source_file": "property_registry.csv",
+   "source_locator": "molecule_id=M06, 열 log_kow_estimated",
+   "source_url": null,
+   "validation_status": "program_output_parsed",
+   "interpretation_limits": [
+    "EPI Suite 예측값이며 실험 측정값이 아니다.",
+    "중성 분자 기준이며 특정 pH 의 log D 가 아니다."
+   ]
+  },
+  {
+   "evidence_id": "INT-0106",
+   "source_phase": 8,
+   "source_evidence_id": "P8-E035",
+   "evidence_type": "estimated_physicochemical_property",
+   "value": 5399.0,
+   "unit": "mg/L",
+   "molecule_id": "M06",
+   "reaction_id": null,
+   "route_id": null,
+   "actual_tool": "EPI Suite Wskowwin v1.43",
+   "method": null,
+   "source_file": "property_registry.csv",
+   "source_locator": "molecule_id=M06, 열 water_solubility_wskow_mg_l",
+   "source_url": null,
+   "validation_status": "program_output_parsed",
+   "interpretation_limits": [
+    "EPI Suite 예측값이며 실험 측정값이 아니다."
+   ]
+  },
+  {
+   "evidence_id": "INT-0107",
+   "source_phase": 8,
+   "source_evidence_id": "P8-E036",
+   "evidence_type": "estimated_physicochemical_property",
+   "value": 371.48,
+   "unit": "deg C",
+   "molecule_id": "M07",
+   "reaction_id": null,
+   "route_id": null,
+   "actual_tool": "EPI Suite Mpbpwin v1.44",
+   "method": "Adapted Stein and Brown Method",
+   "source_file": "property_registry.csv",
+   "source_locator": "molecule_id=M07, 열 bp_estimated_c",
+   "source_url": null,
+   "validation_status": "program_output_parsed",
+   "interpretation_limits": [
+    "EPI Suite 예측값이며 실험 측정값이 아니다.",
+    "정상 끓는점(1 atm)이며 실제 증류 가능 온도가 아니다."
+   ]
+  },
+  {
+   "evidence_id": "INT-0108",
+   "source_phase": 8,
+   "source_evidence_id": "P8-E037",
+   "evidence_type": "estimated_physicochemical_property",
+   "value": 148.78,
+   "unit": "deg C",
+   "molecule_id": "M07",
+   "reaction_id": null,
+   "route_id": null,
+   "actual_tool": "EPI Suite Mpbpwin v1.44",
+   "method": "Weighted Value",
+   "source_file": "property_registry.csv",
+   "source_locator": "molecule_id=M07, 열 mp_estimated_c",
+   "source_url": null,
+   "validation_status": "program_output_parsed",
+   "interpretation_limits": [
+    "EPI Suite 예측값이며 실험 측정값이 아니다.",
+    "내부 두 방법의 차이가 227.7 °C 로 커서 신뢰도가 낮다."
+   ]
+  },
+  {
+   "evidence_id": "INT-0109",
+   "source_phase": 8,
+   "source_evidence_id": "P8-E038",
+   "evidence_type": "estimated_physicochemical_property",
+   "value": 5.4e-07,
+   "unit": "mm Hg",
+   "molecule_id": "M07",
+   "reaction_id": null,
+   "route_id": null,
+   "actual_tool": "EPI Suite Mpbpwin v1.44",
+   "method": "Modified Grain Method",
+   "source_file": "property_registry.csv",
+   "source_locator": "molecule_id=M07, 열 vp_estimated_mmhg",
+   "source_url": null,
+   "validation_status": "program_output_parsed",
+   "interpretation_limits": [
+    "EPI Suite 예측값이며 실험 측정값이 아니다.",
+    "예측 끓는점을 입력으로 썼으므로 오차가 전파된다."
+   ]
+  },
+  {
+   "evidence_id": "INT-0110",
+   "source_phase": 8,
+   "source_evidence_id": "P8-E039",
+   "evidence_type": "estimated_physicochemical_property",
+   "value": 0.5951,
+   "unit": "무차원",
+   "molecule_id": "M07",
+   "reaction_id": null,
+   "route_id": null,
+   "actual_tool": "EPI Suite KOWWIN v1.69",
+   "method": null,
+   "source_file": "property_registry.csv",
+   "source_locator": "molecule_id=M07, 열 log_kow_estimated",
+   "source_url": null,
+   "validation_status": "program_output_parsed",
+   "interpretation_limits": [
+    "EPI Suite 예측값이며 실험 측정값이 아니다.",
+    "중성 분자 기준이며 특정 pH 의 log D 가 아니다."
+   ]
+  },
+  {
+   "evidence_id": "INT-0111",
+   "source_phase": 8,
+   "source_evidence_id": "P8-E040",
+   "evidence_type": "estimated_physicochemical_property",
+   "value": 9436.0,
+   "unit": "mg/L",
+   "molecule_id": "M07",
+   "reaction_id": null,
+   "route_id": null,
+   "actual_tool": "EPI Suite Wskowwin v1.43",
+   "method": null,
+   "source_file": "property_registry.csv",
+   "source_locator": "molecule_id=M07, 열 water_solubility_wskow_mg_l",
+   "source_url": null,
+   "validation_status": "program_output_parsed",
+   "interpretation_limits": [
+    "EPI Suite 예측값이며 실험 측정값이 아니다."
+   ]
+  },
+  {
+   "evidence_id": "INT-0112",
+   "source_phase": 9,
+   "source_evidence_id": "P9-E001",
+   "evidence_type": "structural_visualization",
+   "value": "원자 8개, 결합 7개, 좌표 최대 차이 0.00e+00 Å",
+   "unit": null,
+   "molecule_id": "M01",
+   "reaction_id": null,
+   "route_id": null,
+   "actual_tool": "BIOVIA Discovery Studio Visualizer (DiscoveryScript)",
+   "method": "MOPAC PM7 최적화 SDF 를 읽어 원본과 대조",
+   "source_file": "results/reproducibility_validation/acetaminophen/structure_visualization/structure_validation.json",
+   "source_locator": "molecules[molecule_id=M01]",
+   "source_url": null,
+   "validation_status": "verified",
+   "interpretation_limits": [
+    "구조를 올바르게 읽었다는 확인이지 반응성에 대한 근거가 아니다.",
+    "Discovery Studio 는 이 파일의 결합을 방향족으로 다시 인식하지 않고 SDF 의 Kekule 표기를 유지했다."
+   ]
+  },
+  {
+   "evidence_id": "INT-0113",
+   "source_phase": 9,
+   "source_evidence_id": "P9-E002",
+   "evidence_type": "structural_visualization",
+   "value": "원자 15개, 결합 15개, 좌표 최대 차이 0.00e+00 Å",
+   "unit": null,
+   "molecule_id": "M02",
+   "reaction_id": null,
+   "route_id": null,
+   "actual_tool": "BIOVIA Discovery Studio Visualizer (DiscoveryScript)",
+   "method": "MOPAC PM7 최적화 SDF 를 읽어 원본과 대조",
+   "source_file": "results/reproducibility_validation/acetaminophen/structure_visualization/structure_validation.json",
+   "source_locator": "molecules[molecule_id=M02]",
+   "source_url": null,
+   "validation_status": "verified",
+   "interpretation_limits": [
+    "구조를 올바르게 읽었다는 확인이지 반응성에 대한 근거가 아니다.",
+    "Discovery Studio 는 이 파일의 결합을 방향족으로 다시 인식하지 않고 SDF 의 Kekule 표기를 유지했다."
+   ]
+  },
+  {
+   "evidence_id": "INT-0114",
+   "source_phase": 9,
+   "source_evidence_id": "P9-E003",
+   "evidence_type": "structural_visualization",
+   "value": "원자 20개, 결합 20개, 좌표 최대 차이 0.00e+00 Å",
+   "unit": null,
+   "molecule_id": "M03",
+   "reaction_id": null,
+   "route_id": null,
+   "actual_tool": "BIOVIA Discovery Studio Visualizer (DiscoveryScript)",
+   "method": "MOPAC PM7 최적화 SDF 를 읽어 원본과 대조",
+   "source_file": "results/reproducibility_validation/acetaminophen/structure_visualization/structure_validation.json",
+   "source_locator": "molecules[molecule_id=M03]",
+   "source_url": null,
+   "validation_status": "verified",
+   "interpretation_limits": [
+    "구조를 올바르게 읽었다는 확인이지 반응성에 대한 근거가 아니다.",
+    "Discovery Studio 는 이 파일의 결합을 방향족으로 다시 인식하지 않고 SDF 의 Kekule 표기를 유지했다."
+   ]
+  },
+  {
+   "evidence_id": "INT-0115",
+   "source_phase": 9,
+   "source_evidence_id": "P9-E004",
+   "evidence_type": "structural_visualization",
+   "value": "원자 2(C): 결합 3개, 가장 가까운 비결합 중원자 없음, 4.0 Å 안 비결합 중원자 0개, 분자 표면적 76.00 Å^2",
+   "unit": "Å / Å^2",
+   "molecule_id": "M01",
+   "reaction_id": "X009",
+   "route_id": null,
+   "actual_tool": "BIOVIA Discovery Studio Visualizer (CreateDistanceMonitor, Molecule.SurfaceArea)",
+   "method": "MOPAC PM7 대표 입체구조에서 거리와 표면적을 계산",
+   "source_file": "results/reproducibility_validation/acetaminophen/structure_visualization/reaction_site_accessibility.csv",
+   "source_locator": "molecule_id=M01, reaction_id=X009, atom_order=2",
+   "source_url": null,
+   "validation_status": "verified",
+   "interpretation_limits": [
+    "표면적과 거리는 선택한 대표 입체구조 하나에서 계산한 값이다. 분자가 실제로 가질 수 있는 모든 구조를 대표하지 않는다.",
+    "표면 노출이 크다고 해서 반응이 일어난다는 근거가 되지 않는다.",
+    "접근성이 좋다고 해서 수율이 높다는 근거가 되지 않는다.",
+    "원자 사이 거리가 짧다고 해서 활성화 에너지가 낮다는 근거가 되지 않는다.",
+    "촉매가 실제로 어느 방향에서 접근하는지는 확인하지 않았다.",
+    "입체 환경은 정성적 비교이며, 반응 메커니즘을 증명하지 않는다.",
+    "Discovery Studio 가 만든 표면의 이름은 프로그램이 붙인 것을 그대로 옮겼다. 용매 접근 가능 표면(SAS)과 같다고 단정하지 않는다.",
+    "전자적 성질(전하, HOMO/LUMO)과 입체적 성질(거리, 표면)은 서로 다른 종류의 값이다."
+   ]
+  },
+  {
+   "evidence_id": "INT-0116",
+   "source_phase": 9,
+   "source_evidence_id": "P9-E005",
+   "evidence_type": "structural_visualization",
+   "value": "원자 1(N): 결합 3개, 가장 가까운 비결합 중원자 2.4256 Å, 4.0 Å 안 비결합 중원자 4개, 분자 표면적 121.76 Å^2",
+   "unit": "Å / Å^2",
+   "molecule_id": "M02",
+   "reaction_id": "X009",
+   "route_id": null,
+   "actual_tool": "BIOVIA Discovery Studio Visualizer (CreateDistanceMonitor, Molecule.SurfaceArea)",
+   "method": "MOPAC PM7 대표 입체구조에서 거리와 표면적을 계산",
+   "source_file": "results/reproducibility_validation/acetaminophen/structure_visualization/reaction_site_accessibility.csv",
+   "source_locator": "molecule_id=M02, reaction_id=X009, atom_order=1",
+   "source_url": null,
+   "validation_status": "verified",
+   "interpretation_limits": [
+    "표면적과 거리는 선택한 대표 입체구조 하나에서 계산한 값이다. 분자가 실제로 가질 수 있는 모든 구조를 대표하지 않는다.",
+    "표면 노출이 크다고 해서 반응이 일어난다는 근거가 되지 않는다.",
+    "접근성이 좋다고 해서 수율이 높다는 근거가 되지 않는다.",
+    "원자 사이 거리가 짧다고 해서 활성화 에너지가 낮다는 근거가 되지 않는다.",
+    "촉매가 실제로 어느 방향에서 접근하는지는 확인하지 않았다.",
+    "입체 환경은 정성적 비교이며, 반응 메커니즘을 증명하지 않는다.",
+    "Discovery Studio 가 만든 표면의 이름은 프로그램이 붙인 것을 그대로 옮겼다. 용매 접근 가능 표면(SAS)과 같다고 단정하지 않는다.",
+    "전자적 성질(전하, HOMO/LUMO)과 입체적 성질(거리, 표면)은 서로 다른 종류의 값이다."
+   ]
+  },
+  {
+   "evidence_id": "INT-0117",
+   "source_phase": 9,
+   "source_evidence_id": "P9-E006",
+   "evidence_type": "structural_visualization",
+   "value": "원자 2(C): 결합 3개, 가장 가까운 비결합 중원자 2.5057 Å, 4.0 Å 안 비결합 중원자 3개, 분자 표면적 159.81 Å^2",
+   "unit": "Å / Å^2",
+   "molecule_id": "M03",
+   "reaction_id": "X009",
+   "route_id": null,
+   "actual_tool": "BIOVIA Discovery Studio Visualizer (CreateDistanceMonitor, Molecule.SurfaceArea)",
+   "method": "MOPAC PM7 대표 입체구조에서 거리와 표면적을 계산",
+   "source_file": "results/reproducibility_validation/acetaminophen/structure_visualization/reaction_site_accessibility.csv",
+   "source_locator": "molecule_id=M03, reaction_id=X009, atom_order=2",
+   "source_url": null,
+   "validation_status": "verified",
+   "interpretation_limits": [
+    "표면적과 거리는 선택한 대표 입체구조 하나에서 계산한 값이다. 분자가 실제로 가질 수 있는 모든 구조를 대표하지 않는다.",
+    "표면 노출이 크다고 해서 반응이 일어난다는 근거가 되지 않는다.",
+    "접근성이 좋다고 해서 수율이 높다는 근거가 되지 않는다.",
+    "원자 사이 거리가 짧다고 해서 활성화 에너지가 낮다는 근거가 되지 않는다.",
+    "촉매가 실제로 어느 방향에서 접근하는지는 확인하지 않았다.",
+    "입체 환경은 정성적 비교이며, 반응 메커니즘을 증명하지 않는다.",
+    "Discovery Studio 가 만든 표면의 이름은 프로그램이 붙인 것을 그대로 옮겼다. 용매 접근 가능 표면(SAS)과 같다고 단정하지 않는다.",
+    "전자적 성질(전하, HOMO/LUMO)과 입체적 성질(거리, 표면)은 서로 다른 종류의 값이다."
+   ]
+  },
+  {
+   "evidence_id": "INT-0118",
+   "source_phase": 9,
+   "source_evidence_id": "P9-E007",
+   "evidence_type": "structural_visualization",
+   "value": "원자 4(N): 결합 3개, 가장 가까운 비결합 중원자 2.3369 Å, 4.0 Å 안 비결합 중원자 6개, 분자 표면적 159.81 Å^2",
+   "unit": "Å / Å^2",
+   "molecule_id": "M03",
+   "reaction_id": "X009",
+   "route_id": null,
+   "actual_tool": "BIOVIA Discovery Studio Visualizer (CreateDistanceMonitor, Molecule.SurfaceArea)",
+   "method": "MOPAC PM7 대표 입체구조에서 거리와 표면적을 계산",
+   "source_file": "results/reproducibility_validation/acetaminophen/structure_visualization/reaction_site_accessibility.csv",
+   "source_locator": "molecule_id=M03, reaction_id=X009, atom_order=4",
+   "source_url": null,
+   "validation_status": "verified",
+   "interpretation_limits": [
+    "표면적과 거리는 선택한 대표 입체구조 하나에서 계산한 값이다. 분자가 실제로 가질 수 있는 모든 구조를 대표하지 않는다.",
+    "표면 노출이 크다고 해서 반응이 일어난다는 근거가 되지 않는다.",
+    "접근성이 좋다고 해서 수율이 높다는 근거가 되지 않는다.",
+    "원자 사이 거리가 짧다고 해서 활성화 에너지가 낮다는 근거가 되지 않는다.",
+    "촉매가 실제로 어느 방향에서 접근하는지는 확인하지 않았다.",
+    "입체 환경은 정성적 비교이며, 반응 메커니즘을 증명하지 않는다.",
+    "Discovery Studio 가 만든 표면의 이름은 프로그램이 붙인 것을 그대로 옮겼다. 용매 접근 가능 표면(SAS)과 같다고 단정하지 않는다.",
+    "전자적 성질(전하, HOMO/LUMO)과 입체적 성질(거리, 표면)은 서로 다른 종류의 값이다."
+   ]
+  },
+  {
+   "evidence_id": "INT-0119",
+   "source_phase": 9,
+   "source_evidence_id": "P9-E008",
+   "evidence_type": "qualitative_interpretation",
+   "value": "Discovery Studio 가 만든 표면의 이름은 'Soft Interpolated Charge Surface' 였다.",
+   "unit": null,
+   "molecule_id": null,
+   "reaction_id": null,
+   "route_id": null,
+   "actual_tool": "BIOVIA Discovery Studio Visualizer (CreateSolidSurface)",
+   "method": "프로그램이 붙인 표면 이름을 그대로 기록",
+   "source_file": "results/reproducibility_validation/acetaminophen/structure_visualization/analysis/ds_raw_output.json",
+   "source_locator": "molecules[*].surface.name_from_dsv",
+   "source_url": null,
+   "validation_status": "verified",
+   "interpretation_limits": [
+    "이 표면을 용매 접근 가능 표면(SAS)이라고 부르지 않는다.",
+    "실제 전하 데이터를 연결하지 않았으므로 정전기 퍼텐셜 표면이라고 부르지 않는다.",
+    "표면 그림만으로 정량적인 접근성 수치를 주장하지 않는다."
+   ]
+  }
+ ]
+}

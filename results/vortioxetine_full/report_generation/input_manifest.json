@@ -1,0 +1,108 @@
+{
+ "purpose": "OpenCode 에서 Solar Pro4 에 전달할 입력과 그 해시. 보고서가 어느 입력에서 나왔는지 추적하기 위한 것이다.",
+ "model_to_use": {
+  "opencode_id": "upstage/solar-pro4",
+  "upstage_alias": "solar-pro-4",
+  "upstage_snapshot": "solar-pro-4-260806",
+  "base_url": "https://api.upstage.ai/v1",
+  "api_key_env": "UPSTAGE_API_KEY",
+  "context_tokens": 524288,
+  "max_output_tokens": 131072,
+  "cost_usd_per_1m": {
+   "input": 0.3,
+   "output": 1.2,
+   "cache_read": 0.06
+  },
+  "source": "models.dev 레지스트리와 console.upstage.ai 공식 문서. OpenCode 1.18.21 에 이미 등록된 공급자다.",
+  "note": "OpenCode 레지스트리는 solar-pro4, Upstage 문서의 현재 별칭은 solar-pro-4 다. Upstage 문서가 solar-pro4 를 이전 이름이라고 적고 있어 둘 다 같은 모델을 가리킨다."
+ },
+ "written_by_coding_agent": false,
+ "inputs": {
+  "skill": {
+   "path": "skill/synthesis-report/SKILL.md",
+   "sha256": "6a5f04bf2f9381409010cfb1475e8e694bb4bcdb236e1460f9e78f138b44495b",
+   "bytes": 24495,
+   "lines": 511
+  },
+  "prompt": {
+   "path": "results/vortioxetine_full/integrated_analysis/solar_pro4_report_prompt.md",
+   "sha256": "48c7204b8b095f6add7d5da6de4f136525817167737ffbd8b4ab9953571f6d1b",
+   "bytes": 27977,
+   "lines": 498
+  },
+  "combined": {
+   "path": "results/vortioxetine_full/report_generation/solar_pro4_full_prompt.md",
+   "sha256": "6bdd268031b6c7a6624dbd5f1f16d0e2875ca5008b06c669912a3fb08ac89a57",
+   "bytes": 53998,
+   "lines": 1047,
+   "estimated_tokens": 21599
+  }
+ },
+ "evidence_package_hashes": {
+  "results/vortioxetine_full/integrated_analysis/cross_model_comparison.csv": "4c5bae4a95fcd3f993c630e8eb27db8dca8f3b7e1ba4f1d4ceba57d8c2132895",
+  "results/vortioxetine_full/integrated_analysis/figure_manifest.json": "e553364cf932d90221e79e5ea1dc101c05d3c1a743d2fc6f0f93583798c0f20c",
+  "results/vortioxetine_full/integrated_analysis/frozen_baseline_hashes.json": "40da2fc9b47f9f1da2762076c36caf35b168ae0f69118441837cf7e59e898a07",
+  "results/vortioxetine_full/integrated_analysis/integrated_evidence.json": "231f9a8fc8eeae7cf2758b1356ad8e9211cbe487ad005fe3d115552d3b86bdb2",
+  "results/vortioxetine_full/integrated_analysis/integrated_results.json": "473a6222460403ad0c5f4e918ce1c84e6e3b74e32a14a1d177a4c2d3c4dffac2",
+  "results/vortioxetine_full/integrated_analysis/integrated_summary.json": "785d0079f7e81c0d2bffcac4890a58e174bc24da483901b167014fe773de8aa0",
+  "results/vortioxetine_full/integrated_analysis/key_reaction_comparison.csv": "74c998ef47a7adb44679570c6de1e83806d22388e881ef7d0c7b769bbb7fc433",
+  "results/vortioxetine_full/integrated_analysis/limitations_summary.json": "d166b9a6804686b795ac96ddcd28a824b43429e867e37c57645f2594b3f624ff",
+  "results/vortioxetine_full/integrated_analysis/model_execution_manifest.json": "c4bcb2b1cf392dd01d99d5a05f94701dc5e6880e49328e0aef94052f92a79afb",
+  "results/vortioxetine_full/integrated_analysis/molecule_properties_comparison.csv": "4d1a0a299f604e55e506a199fae30c4457d48e95c0a835a492efbe3b4a5876e3",
+  "results/vortioxetine_full/integrated_analysis/phase11_handoff.json": "a15f8aa20cbb281fddfd51c3ad721297ad50f51c154a5934f003dab5a2926710",
+  "results/vortioxetine_full/integrated_analysis/report_evidence.json": "5494f9732047f29a75f8ec332b50a54cb376f68fc6ee66039dd18f9ee8cace11",
+  "results/vortioxetine_full/integrated_analysis/report_generation_readiness.json": "9a27952ac294859aa8adc7c106bfbaf06190e6af53e15dbcb132229d9c91cad4",
+  "results/vortioxetine_full/integrated_analysis/report_outline.json": "18e868dffcac0113eb0fb0d8bd0001210f441d870ddaa18d3c3ce8eb70e33d70",
+  "results/vortioxetine_full/integrated_analysis/solar_pro4_report_prompt.md": "48c7204b8b095f6add7d5da6de4f136525817167737ffbd8b4ab9953571f6d1b",
+  "results/vortioxetine_full/integrated_analysis/table_manifest.json": "6c779eb4de8049beab0e8640c94d9885d5d92e00d2dc5f62ab3f3ba445be9334",
+  "results/vortioxetine_full/integrated_analysis/unresolved_items.json": "efb273ea7ef73f3aa3f64535cee0ac695da26c4c6eb9d74a39af05a1d7a86af5"
+ },
+ "figure_files": {
+  "F1": {
+   "path": "results/vortioxetine_full/integrated_analysis/figures/F1_pipeline_overview.png",
+   "sha256": "9eac5cbf76b9a0ccf41947d13a8228f05c6d109604cb26b89873789d0143498d",
+   "bytes": 152290
+  },
+  "F2": {
+   "path": "results/vortioxetine_full/route_analysis/figures/fig17_representative_route_comparison.png",
+   "sha256": "4fbfc36f44d68f3d78d340fc370f7f35f34de44bf43ff871caf02abc88cb86c1",
+   "bytes": 53210
+  },
+  "F3": {
+   "path": "results/vortioxetine_full/route_analysis/figures/fig06_reaction_class_distribution.png",
+   "sha256": "79a46bd3a9b2690c0b78ef5433cda3609f15091e4f931ea62ef39e5f2e171873",
+   "bytes": 46437
+  },
+  "F4": {
+   "path": "results/vortioxetine_full/condition_prediction/figures/p3_fig10_plausibility.png",
+   "sha256": "109c847ec573fbf8685169fdac5bc58d08f0fd935e56193e0d8742ec3bad03f4",
+   "bytes": 65599
+  },
+  "F5": {
+   "path": "results/vortioxetine_full/literature_validation/figures/p5_fig03_three_values.png",
+   "sha256": "b24e1d857e610c890f9f7f6a9205da2f7f63d2bdb94cb0df36b1c35d4969704e",
+   "bytes": 94009
+  },
+  "F6": {
+   "path": "results/vortioxetine_full/quantum_chemistry/figures/fig3_reaction_site_charges.png",
+   "sha256": "b761fc6a2aac6b2ee2f6e8895de0e1516eec8e1dd62830b4405c75438048f3d0",
+   "bytes": 97590
+  },
+  "F7": {
+   "path": "results/vortioxetine_full/physicochemical_properties/figures/fig1_bp_mp_comparison.png",
+   "sha256": "ca9f3265ba4d64e0887ecf52cf906547d31c3189dede6c7d0bbd18f99d89a1f6",
+   "bytes": 179633
+  },
+  "F8": {
+   "path": "results/vortioxetine_full/structure_visualization/figures/fig1_reaction_site_accessibility.png",
+   "sha256": "2d513b6f1a32d217af39fbd9b4623994f1cb787ef87200c22df35ebf10ffdef7",
+   "bytes": 97638
+  },
+  "F9": {
+   "path": "results/vortioxetine_full/structure_visualization/figures/fig3_dsv_3d_structures.png",
+   "sha256": "06d4f0e204d851978fdd3e1f3e3b97f19b67fde19cebb4db903ab60d1be80b96",
+   "bytes": 590033
+  }
+ },
+ "note": "SKILL.md 를 요약하지 않고 전문을 합쳤다. 하네스의 Skill 로딩 기능을 쓰는 경우에도 같은 파일이 들어가는지 확인한다."
+}

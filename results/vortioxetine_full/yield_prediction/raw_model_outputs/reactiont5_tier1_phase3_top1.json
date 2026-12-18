@@ -1,0 +1,143 @@
+{
+  "generated_at": "2026-12-15T11:52:22+00:00",
+  "label": "tier1/phase3_top1",
+  "model": {
+    "model_id": "sagawa/ReactionT5v2-yield",
+    "repository": "https://github.com/sagawatatsuya/ReactionT5v2",
+    "paper_doi": "10.1186/s13321-025-01075-4",
+    "license": "MIT",
+    "parameter_count": 200414977,
+    "loading_info": {
+      "missing_keys": [
+        "model.lm_head.weight"
+      ],
+      "unexpected_keys": []
+    },
+    "load_seconds": 2.44
+  },
+  "inference_config": {
+    "max_length": 400,
+    "padding": "max_length",
+    "truncation": true,
+    "batch_size": 16,
+    "device": "cpu",
+    "padding_note": "이 구현의 디코더 교차주의는 패딩을 마스킹하지 않는다. 출력이 max_length 에 따라 조금 달라지므로 설정값을 함께 기록한다."
+  },
+  "output_semantics": {
+    "raw_model_output": "모델이 100 을 곱한 값. 0~100 을 벗어날 수 있다.",
+    "clipped_prediction_percent": "공식 스크립트와 같이 [0,100] 으로 자른 값",
+    "yield_definition": "불명확. 학습 데이터(ORD)의 수율 정의가 isolated/assay 중 무엇인지 확인하지 못했다."
+  },
+  "count": 5,
+  "elapsed_seconds": 1.1,
+  "seconds_per_reaction": 0.2192,
+  "clipped_count": 0,
+  "truncated_count": 0,
+  "predictions": [
+    {
+      "id": "X004::phase3_top1",
+      "model_input": "REACTANT:Brc1ccccc1N1CCNCC1.Cc1ccc(S)c(C)c1REAGENT:ClPRODUCT:Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+      "input_token_length": 56,
+      "input_truncated": false,
+      "component_status": {
+        "reactant": "ok",
+        "product": "ok",
+        "catalyst": "blank",
+        "reagent": "ok",
+        "reagent_slot_filled": true
+      },
+      "raw_model_output": 64.256294,
+      "clipped_prediction_percent": 64.256294,
+      "was_clipped": false,
+      "output_unit": "percent (0-100)",
+      "reaction_id": "X004",
+      "route_ids": [
+        "R004"
+      ]
+    },
+    {
+      "id": "X019::phase3_top1",
+      "model_input": "REACTANT:Cc1ccc(Sc2ccccc2N)c(C)c1.ClCCNCCClREAGENT:ClPRODUCT:Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+      "input_token_length": 53,
+      "input_truncated": false,
+      "component_status": {
+        "reactant": "ok",
+        "product": "ok",
+        "catalyst": "blank",
+        "reagent": "ok",
+        "reagent_slot_filled": true
+      },
+      "raw_model_output": 60.401917,
+      "clipped_prediction_percent": 60.401917,
+      "was_clipped": false,
+      "output_unit": "percent (0-100)",
+      "reaction_id": "X019",
+      "route_ids": [
+        "R017"
+      ]
+    },
+    {
+      "id": "X020::phase3_top1",
+      "model_input": "REACTANT:Cc1ccc(S)c(C)c1.Nc1ccccc1IREAGENT:O=C([O-])[O-].[I][Cu][I].[K+].[K+]PRODUCT:Cc1ccc(Sc2ccccc2N)c(C)c1",
+      "input_token_length": 84,
+      "input_truncated": false,
+      "component_status": {
+        "reactant": "ok",
+        "product": "ok",
+        "catalyst": "ok",
+        "reagent": "ok",
+        "reagent_slot_filled": true
+      },
+      "raw_model_output": 62.053692,
+      "clipped_prediction_percent": 62.053692,
+      "was_clipped": false,
+      "output_unit": "percent (0-100)",
+      "reaction_id": "X020",
+      "route_ids": [
+        "R017"
+      ]
+    },
+    {
+      "id": "X005::phase3_top1",
+      "model_input": "REACTANT:Cc1ccc(N)c(C)c1.Sc1ccccc1N1CCNCC1REAGENT:[Na+].[OH-]PRODUCT:Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+      "input_token_length": 68,
+      "input_truncated": false,
+      "component_status": {
+        "reactant": "ok",
+        "product": "ok",
+        "catalyst": "blank",
+        "reagent": "ok",
+        "reagent_slot_filled": true
+      },
+      "raw_model_output": 63.977146,
+      "clipped_prediction_percent": 63.977146,
+      "was_clipped": false,
+      "output_unit": "percent (0-100)",
+      "reaction_id": "X005",
+      "route_ids": [
+        "R005"
+      ]
+    },
+    {
+      "id": "X006::phase3_top1",
+      "model_input": "REACTANT:ClCCNCCCl.Nc1ccccc1SREAGENT:Cl.O=C([O-])[O-].[K+].[K+]PRODUCT:Sc1ccccc1N1CCNCC1",
+      "input_token_length": 59,
+      "input_truncated": false,
+      "component_status": {
+        "reactant": "ok",
+        "product": "ok",
+        "catalyst": "blank",
+        "reagent": "ok",
+        "reagent_slot_filled": true
+      },
+      "raw_model_output": 59.376587,
+      "clipped_prediction_percent": 59.376587,
+      "was_clipped": false,
+      "output_unit": "percent (0-100)",
+      "reaction_id": "X006",
+      "route_ids": [
+        "R005"
+      ]
+    }
+  ]
+}

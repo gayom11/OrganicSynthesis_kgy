@@ -1,0 +1,82 @@
+{
+ "generated_at": "2026-12-15T14:23:43Z",
+ "source": "runs/vortioxetine/strategies.json (실제 gemini-3.7-flash 추론 산출물)",
+ "strategy_origin": "generated",
+ "model": "gemini-3.7-flash",
+ "method": "SynthEx 전략 단계는 자연어 문장을 낸다. 문장에 명시된 화합물명을 사람이 구조로 옮기고 RDKit 정규 SMILES 로 Phase 2 반응 레지스트리(357개)와 대조했다. 이 매핑은 사람의 해석이며 모델 출력 자체가 아니다.",
+ "caveat": "전략 문장은 언어모델의 제안이다. 실험적 타당성이나 수율의 근거가 아니다.",
+ "aizynth_registry_size": 357,
+ "strategies": [
+  {
+   "strategy_index": 1,
+   "strategy_text": "Palladium- or copper-catalyzed C-S cross-coupling between 2,4-dimethylbenzenethiol and 1-(2-bromophenyl)piperazine.",
+   "interpreted_reactants": [
+    {
+     "name": "2,4-dimethylbenzenethiol",
+     "smiles": "Cc1ccc(S)c(C)c1"
+    },
+    {
+     "name": "1-(2-bromophenyl)piperazine",
+     "smiles": "Brc1ccccc1N1CCNCC1"
+    }
+   ],
+   "interpreted_reaction_smiles": "Brc1ccccc1N1CCNCC1.Cc1ccc(S)c(C)c1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+   "matched_aizynth_reaction_ids": [
+    "X004"
+   ],
+   "matched": true,
+   "aizynth_reaction_class": "C-S 결합 형성",
+   "aizynth_named_candidate": "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)",
+   "used_in_route_count": 1,
+   "interpretation_basis": "자연어 전략에 명시된 화합물명을 구조로 옮겨 정규 SMILES 로 대조했다."
+  },
+  {
+   "strategy_index": 2,
+   "strategy_text": "Palladium-catalyzed Buchwald-Hartwig amination between piperazine and (2-bromophenyl)(2,4-dimethylphenyl)sulfane.",
+   "interpreted_reactants": [
+    {
+     "name": "piperazine",
+     "smiles": "C1CNCCN1"
+    },
+    {
+     "name": "(2-bromophenyl)(2,4-dimethylphenyl)sulfane",
+     "smiles": "Cc1ccc(Sc2ccccc2Br)c(C)c1"
+    }
+   ],
+   "interpreted_reaction_smiles": "C1CNCCN1.Cc1ccc(Sc2ccccc2Br)c(C)c1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+   "matched_aizynth_reaction_ids": [
+    "X009"
+   ],
+   "matched": true,
+   "aizynth_reaction_class": "C-N 결합 형성",
+   "aizynth_named_candidate": "Buchwald-Hartwig amination (Pd 촉매 C-N 교차결합)",
+   "used_in_route_count": 16,
+   "interpretation_basis": "자연어 전략에 명시된 화합물명을 구조로 옮겨 정규 SMILES 로 대조했다."
+  },
+  {
+   "strategy_index": 3,
+   "strategy_text": "Piperazine ring construction via double nucleophilic displacement of bis(2-chloroethyl)amine hydrochloride with 2-((2,4-dimethylphenyl)thio)aniline.",
+   "interpreted_reactants": [
+    {
+     "name": "bis(2-chloroethyl)amine (유리염기)",
+     "smiles": "ClCCNCCCl"
+    },
+    {
+     "name": "2-((2,4-dimethylphenyl)thio)aniline",
+     "smiles": "Cc1ccc(Sc2ccccc2N)c(C)c1"
+    }
+   ],
+   "interpreted_reaction_smiles": "Cc1ccc(Sc2ccccc2N)c(C)c1.ClCCNCCCl>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+   "matched_aizynth_reaction_ids": [
+    "X019"
+   ],
+   "matched": true,
+   "aizynth_reaction_class": "고리 형성 (C-N 2개)",
+   "aizynth_named_candidate": "이중 N-알킬화에 의한 피페라진 고리 형성",
+   "used_in_route_count": 16,
+   "interpretation_basis": "자연어 전략에 명시된 화합물명을 구조로 옮겨 정규 SMILES 로 대조했다."
+  }
+ ],
+ "matched_count": 3,
+ "unmatched_count": 0
+}

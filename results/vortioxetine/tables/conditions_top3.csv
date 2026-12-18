@@ -1,0 +1,13 @@
+﻿forward_step,model,rank,components,temperature_C,score,review_flags
+1,ASKCOS,1,"톨루엔 + 팔라듐 + 소듐 tert-뷰톡사이드 + 2,2'-비스(다이페닐포스피노)-1,1'-바이나프틸(BINAP)",30.72,0.07501,
+1,ASKCOS,2,"톨루엔 + 팔라듐 + 탄산 세슘 + 2,2'-비스(다이페닐포스피노)-1,1'-바이나프틸(BINAP)",37.69,0.00336,
+1,ASKCOS,3,"톨루엔 + 소듐 tert-뷰톡사이드 + 2,2'-비스(다이페닐포스피노)-1,1'-바이나프틸(BINAP)",28.10,0.00329,
+1,Parrot,1,"catalyst1: 구리, solvent1: N,N-다이메틸폼아마이드(DMF), reagent1: 수산화 포타슘",,-2.6892,
+1,Parrot,2,"catalyst1: 구리, solvent1: 메탄올, reagent1: 수산화 포타슘",,-3.0974,
+1,Parrot,3,"catalyst1: 구리, reagent1: 수산화 포타슘",,-3.2028,
+2,ASKCOS,1,"톨루엔 + 팔라듐 + 2,2'-비스(다이페닐포스피노)-1,1'-바이나프틸(BINAP)",53.90,0.07829,
+2,ASKCOS,2,"톨루엔 + 아세트산 팔라듐(II) + 2,2'-비스(다이페닐포스피노)-1,1'-바이나프틸(BINAP)",65.09,0.05025,
+2,ASKCOS,3,"톨루엔 + 팔라듐 + 소듐 tert-뷰톡사이드 + 2,2'-비스(다이페닐포스피노)-1,1'-바이나프틸(BINAP)",47.34,0.03766,
+2,Parrot,1,solvent1: 물,,-2.2461,
+2,Parrot,2,solvent1: 피리딘,,-2.928,
+2,Parrot,3,"solvent1: 톨루엔, reagent1: 2,2'-비스(다이페닐포스피노)-1,1'-바이나프틸(BINAP), reagent2: 탄산 세슘",,-3.0377,

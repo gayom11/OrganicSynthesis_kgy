@@ -1,0 +1,90 @@
+{
+ "generated_at": "2026-12-17T12:24:46Z",
+ "files": [
+  {
+   "molecule_id": "M01",
+   "conformer_id": "M01_c1",
+   "name": "acetic acid",
+   "xyz_file": "M01.xyz",
+   "sdf_file": "M01.sdf",
+   "connectivity_preserved": true,
+   "note": null,
+   "graph_bond_count": 7,
+   "distance_bond_count": 7,
+   "bond_orders_from": "기존 분자 그래프(정규 SMILES). XYZ 에는 결합 차수가 없으므로 그래프에서 가져왔다."
+  },
+  {
+   "molecule_id": "M02",
+   "conformer_id": "M02_c1",
+   "name": "4-aminophenol",
+   "xyz_file": "M02.xyz",
+   "sdf_file": "M02.sdf",
+   "connectivity_preserved": true,
+   "note": null,
+   "graph_bond_count": 15,
+   "distance_bond_count": 15,
+   "bond_orders_from": "기존 분자 그래프(정규 SMILES). XYZ 에는 결합 차수가 없으므로 그래프에서 가져왔다."
+  },
+  {
+   "molecule_id": "M03",
+   "conformer_id": "M03_c1",
+   "name": "N-(4-hydroxyphenyl)acetamide",
+   "xyz_file": "M03.xyz",
+   "sdf_file": "M03.sdf",
+   "connectivity_preserved": true,
+   "note": null,
+   "graph_bond_count": 20,
+   "distance_bond_count": 20,
+   "bond_orders_from": "기존 분자 그래프(정규 SMILES). XYZ 에는 결합 차수가 없으므로 그래프에서 가져왔다."
+  },
+  {
+   "molecule_id": "M04",
+   "conformer_id": "M04_c1",
+   "name": "COc1ccc(NC(C)=O)cc1",
+   "xyz_file": "M04.xyz",
+   "sdf_file": "M04.sdf",
+   "connectivity_preserved": true,
+   "note": null,
+   "graph_bond_count": 23,
+   "distance_bond_count": 23,
+   "bond_orders_from": "기존 분자 그래프(정규 SMILES). XYZ 에는 결합 차수가 없으므로 그래프에서 가져왔다."
+  },
+  {
+   "molecule_id": "M05",
+   "conformer_id": "M05_c1",
+   "name": "acetyl acetate",
+   "xyz_file": "M05.xyz",
+   "sdf_file": "M05.sdf",
+   "connectivity_preserved": true,
+   "note": null,
+   "graph_bond_count": 12,
+   "distance_bond_count": 12,
+   "bond_orders_from": "기존 분자 그래프(정규 SMILES). XYZ 에는 결합 차수가 없으므로 그래프에서 가져왔다."
+  },
+  {
+   "molecule_id": "M06",
+   "conformer_id": "M06_c1",
+   "name": "4-amino-3-bromophenol",
+   "xyz_file": "M06.xyz",
+   "sdf_file": "M06.sdf",
+   "connectivity_preserved": true,
+   "note": null,
+   "graph_bond_count": 15,
+   "distance_bond_count": 15,
+   "bond_orders_from": "기존 분자 그래프(정규 SMILES). XYZ 에는 결합 차수가 없으므로 그래프에서 가져왔다."
+  },
+  {
+   "molecule_id": "M07",
+   "conformer_id": "M07_c1",
+   "name": "N-(2-bromo-4-hydroxyphenyl)acetamide",
+   "xyz_file": "M07.xyz",
+   "sdf_file": "M07.sdf",
+   "connectivity_preserved": true,
+   "note": null,
+   "graph_bond_count": 20,
+   "distance_bond_count": 20,
+   "bond_orders_from": "기존 분자 그래프(정규 SMILES). XYZ 에는 결합 차수가 없으므로 그래프에서 가져왔다."
+  }
+ ],
+ "verification": "각 SDF 는 정규 SMILES 그래프의 결합 차수를 유지하고 좌표만 PM7 최적화 결과로 바꿨다. 좌표에서 거리로 판정한 연결성과 그래프 결합을 비교해 변환 중 연결성이 깨지지 않았는지 확인했다."
+}

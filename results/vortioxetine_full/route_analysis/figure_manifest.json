@@ -1,0 +1,1668 @@
+{
+  "generated_at": "2026-12-15T09:36:02Z",
+  "environment": {
+    "python": "3.11.18",
+    "platform": "Windows",
+    "rdkit": "2024.09.6",
+    "numpy": "2.2.6",
+    "scipy": "1.14.1",
+    "networkx": "3.4.2",
+    "matplotlib": "3.9.4",
+    "pandas": "3.1.2"
+  },
+  "generator": "skill/synthesis-report/scripts/make_route_figures.py",
+  "rules": [
+    "분자 구조는 실제 SMILES 로 RDKit 이 그렸다. 이미지 생성형 AI 를 쓰지 않았다.",
+    "결합 변화 강조는 원자 매핑으로 확인된 반응 중심에만 적용했다.",
+    "반응 화살표는 정방향 합성 기준이다.",
+    "실제 결과가 없는 분석의 그림은 만들지 않았다."
+  ],
+  "figure_count": 18,
+  "unparsed_smiles": [],
+  "report_insertion_candidates": [
+    "figure_01",
+    "figure_02",
+    "figure_03",
+    "figure_04",
+    "figure_05",
+    "figure_06",
+    "figure_10",
+    "figure_12",
+    "figure_13",
+    "figure_14",
+    "figure_15",
+    "figure_16",
+    "figure_17"
+  ],
+  "figures": {
+    "figure_01": {
+      "file": "fig01_target_molecule.png",
+      "title": "목표 분자 2D 구조",
+      "data": {
+        "canonical_smiles": "Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+        "molecular_formula": "C18H22N2S",
+        "molecular_weight": 298.455,
+        "inchikey": "YQNWZWMKLDQSAC-UHFFFAOYSA-N"
+      },
+      "units": "분자량 g/mol",
+      "priority": "high",
+      "generated_at": "2026-12-15T09:36:02Z",
+      "generator": "skill/synthesis-report/scripts/make_route_figures.py"
+    },
+    "figure_02": {
+      "file": "fig02_route_analysis_workflow.png",
+      "title": "경로 분석 처리 흐름",
+      "data": {
+        "steps": [
+          {
+            "step": "원본 경로 확보",
+            "result": "359개",
+            "source": "raw/aizynth_routes_all.json"
+          },
+          {
+            "step": "구조 정규화",
+            "result": "359개",
+            "source": "normalized_routes.json"
+          },
+          {
+            "step": "그래프 구조 검증",
+            "result": "유효 345개",
+            "source": "route_validation.json"
+          },
+          {
+            "step": "중복 제거",
+            "result": "고유 359개 (완전 중복 0개)",
+            "source": "deduplication_summary.json"
+          },
+          {
+            "step": "반응 분류",
+            "result": "고유 반응 357종",
+            "source": "reaction_registry.json"
+          },
+          {
+            "step": "전략 분류",
+            "result": "전략군 59개",
+            "source": "strategy_clusters.json"
+          },
+          {
+            "step": "유사도·군집",
+            "result": "군집 38개",
+            "source": "route_clusters.json"
+          },
+          {
+            "step": "정량 지표",
+            "result": "경로별 지표 계산",
+            "source": "route_metrics.csv"
+          },
+          {
+            "step": "타당성 평가",
+            "result": "검토 필요 255종",
+            "source": "chemical_review_notes.json"
+          },
+          {
+            "step": "종합 평가 (MCDA)",
+            "result": "통과 359개",
+            "source": "route_scoring.csv"
+          },
+          {
+            "step": "민감도 분석",
+            "result": "시나리오 5개 + MC 2000표본",
+            "source": "ranking_sensitivity.csv"
+          },
+          {
+            "step": "Pareto 분석",
+            "result": "최적 24개",
+            "source": "pareto_analysis.json"
+          },
+          {
+            "step": "대표 경로 선정",
+            "result": "대표·대안·연구용",
+            "source": "selected_routes.json"
+          }
+        ]
+      },
+      "units": "경로 수 / 반응 수",
+      "priority": "high",
+      "generated_at": "2026-12-15T09:36:02Z",
+      "generator": "skill/synthesis-report/scripts/make_route_figures.py"
+    },
+    "figure_03": {
+      "file": "fig03_route_filtering_summary.png",
+      "svg": "fig03_route_filtering_summary.svg",
+      "title": "경로 선별 집계",
+      "data": {
+        "원본 경로": 359,
+        "구조적으로 유효": 359,
+        "완전 중복": 0,
+        "고유 경로": 359,
+        "최종 평가 대상": 359
+      },
+      "units": "경로 수",
+      "priority": "high",
+      "generated_at": "2026-12-15T09:36:02Z",
+      "generator": "skill/synthesis-report/scripts/make_route_figures.py"
+    },
+    "figure_04": {
+      "file": "fig04_route_length_distribution.png",
+      "svg": "fig04_route_length_distribution.svg",
+      "title": "경로 길이 분포",
+      "data": {
+        "total_reaction_count": {
+          "1": 4,
+          "2": 94,
+          "3": 95,
+          "4": 112,
+          "5": 50,
+          "7": 2,
+          "6": 2
+        },
+        "longest_linear_sequence": {
+          "1": 4,
+          "2": 98,
+          "3": 102,
+          "4": 125,
+          "5": 30
+        },
+        "note": ""
+      },
+      "units": "경로 수",
+      "priority": "high",
+      "generated_at": "2026-12-15T09:36:02Z",
+      "generator": "skill/synthesis-report/scripts/make_route_figures.py"
+    },
+    "figure_05": {
+      "file": "fig05_strategy_distribution.png",
+      "svg": "fig05_strategy_distribution.svg",
+      "title": "합성 전략군별 경로 수",
+      "data": {
+        "C01": {
+          "name": "C-S 먼저 — 티오에터 연결 후 피페라진 도입",
+          "route_count": 55
+        },
+        "C02": {
+          "name": "정방향 순서: 고리 형성 (C-N 2개) → C-N 결합 형성 → C-S 결합 형성 → 작용기 변환 (경로에서 고리 C1CNCCN1 형성)",
+          "route_count": 23
+        },
+        "C03": {
+          "name": "C-S 먼저 — 티오에터 연결 후 피페라진 고리 구축",
+          "route_count": 20
+        },
+        "C04": {
+          "name": "정방향 순서: C-N 결합 형성 → C-S 결합 형성 → 작용기 변환",
+          "route_count": 19
+        },
+        "C05": {
+          "name": "정방향 순서: C-S 결합 형성 → 기타 반응 → C-N 결합 형성",
+          "route_count": 15
+        },
+        "C06": {
+          "name": "정방향 순서: 기타 반응 → C-S 결합 형성 → C-N 결합 형성",
+          "route_count": 15
+        },
+        "C07": {
+          "name": "정방향 순서: C-S 결합 형성 → 작용기 변환 → 기타 반응 → C-N 결합 형성",
+          "route_count": 15
+        },
+        "C08": {
+          "name": "정방향 순서: C-N 결합 형성 → 작용기 변환 → C-S 결합 형성 → 작용기 변환",
+          "route_count": 12
+        },
+        "C09": {
+          "name": "C-N 먼저 — 피페라진 도입 후 티오에터 연결",
+          "route_count": 11
+        },
+        "C10": {
+          "name": "정방향 순서: C-S 결합 형성 → C-N 결합 형성 → 작용기 변환",
+          "route_count": 11
+        },
+        "C11": {
+          "name": "정방향 순서: 기타 반응 → 기타 반응 → 고리 형성 (C-N 2개) → 작용기 변환 → C-S 결합 형성 (경로에서 고리 C1CNCCN1 형성)",
+          "route_count": 9
+        },
+        "C12": {
+          "name": "정방향 순서: C-S 결합 형성 → 작용기 변환 → 고리 형성 (C-N 2개) (경로에서 고리 C1CNCCN1 형성)",
+          "route_count": 8
+        },
+        "C13": {
+          "name": "정방향 순서: 고리 형성 (C-N 2개) → C-N 결합 형성 → 작용기 변환 → C-S 결합 형성 (경로에서 고리 C1CNCCN1 형성)",
+          "route_count": 7
+        },
+        "C14": {
+          "name": "정방향 순서: 기타 반응 → 고리 형성 (C-N 2개) → 작용기 변환 → C-S 결합 형성 (경로에서 고리 C1CNCCN1 형성)",
+          "route_count": 7
+        },
+        "C15": {
+          "name": "피페라진 고리 구축 먼저 — 이후 티오에터 연결",
+          "route_count": 6
+        },
+        "C16": {
+          "name": "정방향 순서: 고리 형성 (C-N 2개) → 작용기 변환 → C-S 결합 형성 (경로에서 고리 C1CNCCN1 형성)",
+          "route_count": 6
+        },
+        "C17": {
+          "name": "정방향 순서: C-N 결합 형성 → 작용기 변환 → C-S 결합 형성",
+          "route_count": 6
+        },
+        "C18": {
+          "name": "정방향 순서: 기타 반응 → 기타 반응 → C-S 결합 형성 → 고리 형성 (C-N 2개) → 작용기 변환 (경로에서 고리 C1CNCCN1 형성)",
+          "route_count": 6
+        },
+        "C19": {
+          "name": "정방향 순서: 기타 반응 → C-S 결합 형성 → 고리 형성 (C-N 2개) → 작용기 변환 (경로에서 고리 C1CNCCN1 형성)",
+          "route_count": 6
+        },
+        "C20": {
+          "name": "정방향 순서: C-N 결합 형성 → 작용기 변환 → 작용기 변환 → C-S 결합 형성",
+          "route_count": 5
+        },
+        "C21": {
+          "name": "정방향 순서: C-S 결합 형성 → 고리 형성 (C-N 2개) → 기타 반응 → C-S 결합 형성 → 작용기 변환 (경로에서 고리 C1CNCCN1 형성)",
+          "route_count": 5
+        },
+        "C22": {
+          "name": "정방향 순서: C-S 결합 형성 → 기타 반응 → C-N 결합 형성 → 작용기 변환 → C-S 결합 형성",
+          "route_count": 5
+        },
+        "C23": {
+          "name": "정방향 순서: 기타 반응 → C-N 결합 형성 → C-S 결합 형성",
+          "route_count": 5
+        },
+        "C24": {
+          "name": "정방향 순서: 작용기 변환 → 고리 형성 (C-N 2개) → C-N 결합 형성 → C-S 결합 형성 → 작용기 변환 (경로에서 고리 C1CNCCN1 형성)",
+          "route_count": 5
+        },
+        "C25": {
+          "name": "1단계 — 고도로 관능화된 출발물질 직접 결합",
+          "route_count": 4
+        },
+        "C26": {
+          "name": "정방향 순서: 고리 형성 (C-N 2개) → C-S 결합 형성 → 작용기 변환 (경로에서 고리 C1CNCCN1 형성)",
+          "route_count": 4
+        },
+        "C27": {
+          "name": "정방향 순서: C-S 결합 형성 → 작용기 변환 → 고리 형성 (C-N 2개) → 작용기 변환 (경로에서 고리 C1CNCCN1 형성)",
+          "route_count": 4
+        },
+        "C28": {
+          "name": "정방향 순서: 고리 형성 (C-N 2개) → C-S 결합 형성 → C-N 결합 형성 → 작용기 변환 (경로에서 고리 C1CNCCN1 형성)",
+          "route_count": 4
+        },
+        "C29": {
+          "name": "정방향 순서: 고리 형성 (C-N 2개) → C-S 결합 형성 → 기타 반응 → C-S 결합 형성 → 작용기 변환 (경로에서 고리 C1CNCCN1 형성)",
+          "route_count": 4
+        },
+        "C30": {
+          "name": "정방향 순서: C-S 결합 형성 → 기타 반응 → C-S 결합 형성 → 작용기 변환",
+          "route_count": 4
+        },
+        "C31": {
+          "name": "정방향 순서: 기타 반응 → 기타 반응 → 고리 형성 (C-N 2개) → C-S 결합 형성 → 작용기 변환 (경로에서 고리 C1CNCCN1 형성)",
+          "route_count": 3
+        },
+        "C32": {
+          "name": "정방향 순서: 작용기 변환 → 고리 형성 (C-N 2개) → 기타 반응 → C-S 결합 형성 (경로에서 고리 C1CNCCN1 형성)",
+          "route_count": 3
+        },
+        "C33": {
+          "name": "정방향 순서: 기타 반응 → C-N 결합 형성 → 작용기 변환 → C-S 결합 형성",
+          "route_count": 3
+        },
+        "C34": {
+          "name": "정방향 순서: 기타 반응 → 고리 형성 (C-N 2개) → C-S 결합 형성 → 작용기 변환 (경로에서 고리 C1CNCCN1 형성)",
+          "route_count": 3
+        },
+        "C35": {
+          "name": "정방향 순서: 기타 반응 → C-S 결합 형성 → C-N 결합 형성 → 작용기 변환",
+          "route_count": 3
+        },
+        "C36": {
+          "name": "정방향 순서: C-S 결합 형성 → 작용기 변환",
+          "route_count": 2
+        },
+        "C37": {
+          "name": "정방향 순서: C-S 결합 형성 → C-N 결합 형성 → 고리 형성 (C-N 2개) (경로에서 고리 C1CNCCN1 형성)",
+          "route_count": 2
+        },
+        "C38": {
+          "name": "정방향 순서: C-N 결합 형성 → C-S 결합 형성 → 작용기 변환 → 고리 형성 (C-N 2개) (경로에서 고리 C1CNCCN1 형성)",
+          "route_count": 2
+        },
+        "C39": {
+          "name": "정방향 순서: C-S 결합 형성 → C-O 결합 형성 → 기타 반응 → C-N 결합 형성",
+          "route_count": 2
+        },
+        "C40": {
+          "name": "정방향 순서: C-N 결합 형성 → C-S 결합 형성 → 작용기 변환 → 작용기 변환",
+          "route_count": 2
+        },
+        "C41": {
+          "name": "정방향 순서: C-S 결합 형성 → 작용기 변환 → 고리 형성 (C-N 2개) → C-N 결합 형성 → 작용기 변환 (경로에서 고리 C1CNCCN1 형성)",
+          "route_count": 2
+        },
+        "C42": {
+          "name": "정방향 순서: C-S 결합 형성 → C-S 결합 형성 → 기타 반응 → 작용기 변환 → 기타 반응 → 고리 형성 (C-N 2개) → 작용기 변환 (경로에서 고리 C1CNCCN1 형성)",
+          "route_count": 2
+        },
+        "C43": {
+          "name": "정방향 순서: C-S 결합 형성 → 기타 반응 → 작용기 변환 → 기타 반응 → 고리 형성 (C-N 2개) → 작용기 변환 (경로에서 고리 C1CNCCN1 형성)",
+          "route_count": 2
+        },
+        "C44": {
+          "name": "정방향 순서: C-S 결합 형성 → C-S 결합 형성 → 기타 반응 → C-N 결합 형성 → 작용기 변환",
+          "route_count": 2
+        },
+        "C45": {
+          "name": "정방향 순서: 고리 형성 (C-N 2개) → 기타 반응 → C-S 결합 형성 (경로에서 고리 C1CNCCN1 형성)",
+          "route_count": 2
+        },
+        "C46": {
+          "name": "정방향 순서: C-N 결합 형성 → 기타 반응 → C-S 결합 형성",
+          "route_count": 2
+        },
+        "C47": {
+          "name": "정방향 순서: C-N 결합 형성 → 기타 반응 → C-S 결합 형성 → 작용기 변환",
+          "route_count": 2
+        },
+        "C48": {
+          "name": "정방향 순서: C-S 결합 형성 → 기타 반응 → C-N 결합 형성 → 작용기 변환",
+          "route_count": 2
+        },
+        "C49": {
+          "name": "정방향 순서: C-S 결합 형성 → 작용기 변환 → 기타 반응 → 고리 형성 (C-N 2개) → 작용기 변환 (경로에서 고리 C1CNCCN1 형성)",
+          "route_count": 2
+        },
+        "C50": {
+          "name": "정방향 순서: 고리 형성 (C-N 2개) → C-N 결합 형성 → C-S 결합 형성 → 작용기 변환 → 작용기 변환 (경로에서 고리 C1CNCCN1 형성)",
+          "route_count": 1
+        },
+        "C51": {
+          "name": "정방향 순서: C-N 결합 형성 → 작용기 변환 → 작용기 변환 → C-S 결합 형성 → 작용기 변환",
+          "route_count": 1
+        },
+        "C52": {
+          "name": "정방향 순서: 고리 형성 (C-N 2개) → C-N 결합 형성 → 작용기 변환 → 기타 반응 → C-S 결합 형성 (경로에서 고리 C1CNCCN1 형성)",
+          "route_count": 1
+        },
+        "C53": {
+          "name": "정방향 순서: 고리 형성 (C-N 2개) → 기타 반응 → C-N 결합 형성 → C-S 결합 형성 → 작용기 변환 (경로에서 고리 C1CNCCN1 형성)",
+          "route_count": 1
+        },
+        "C54": {
+          "name": "정방향 순서: 기타 반응 → 고리 형성 (C-N 2개) → C-N 결합 형성 → 작용기 변환 → C-S 결합 형성 (경로에서 고리 C1CNCCN1 형성)",
+          "route_count": 1
+        },
+        "C55": {
+          "name": "정방향 순서: C-N 결합 형성 → C-S 결합 형성 → C-N 결합 형성 → 작용기 변환",
+          "route_count": 1
+        },
+        "C56": {
+          "name": "정방향 순서: 고리 형성 (C-N 2개) → 작용기 변환 → 기타 반응 → C-S 결합 형성 (경로에서 고리 C1CNCCN1 형성)",
+          "route_count": 1
+        },
+        "C57": {
+          "name": "정방향 순서: 작용기 변환 → 작용기 변환 → 고리 형성 (C-N 2개) → 기타 반응 → C-S 결합 형성 (경로에서 고리 C1CNCCN1 형성)",
+          "route_count": 1
+        },
+        "C58": {
+          "name": "정방향 순서: 작용기 변환 → C-S 결합 형성 → 작용기 변환 → 기타 반응 → C-N 결합 형성",
+          "route_count": 1
+        },
+        "C59": {
+          "name": "정방향 순서: 기타 반응 → C-N 결합 형성 → C-S 결합 형성 → 작용기 변환",
+          "route_count": 1
+        }
+      },
+      "units": "경로 수",
+      "priority": "high",
+      "generated_at": "2026-12-15T09:36:03Z",
+      "generator": "skill/synthesis-report/scripts/make_route_figures.py"
+    },
+    "figure_06": {
+      "file": "fig06_reaction_class_distribution.png",
+      "svg": "fig06_reaction_class_distribution.svg",
+      "title": "반응 유형 분포 (고유 반응 수와 출현 횟수를 구분)",
+      "data": {
+        "unique_reaction_count": {
+          "C-S 결합 형성": 175,
+          "고리 형성 (C-N 2개)": 20,
+          "C-N 결합 형성": 78,
+          "작용기 변환": 45,
+          "기타 반응": 38,
+          "C-O 결합 형성": 1
+        },
+        "step_occurrence_count": {
+          "C-S 결합 형성": 381,
+          "고리 형성 (C-N 2개)": 153,
+          "C-N 결합 형성": 246,
+          "작용기 변환": 261,
+          "기타 반응": 158,
+          "C-O 결합 형성": 2
+        }
+      },
+      "units": "개수",
+      "priority": "high",
+      "generated_at": "2026-12-15T09:36:03Z",
+      "generator": "skill/synthesis-report/scripts/make_route_figures.py"
+    },
+    "figure_07": {
+      "file": "fig07_common_intermediate_network.png",
+      "svg": "fig07_common_intermediate_network.svg",
+      "title": "공통 중간체와 경로의 연결 관계",
+      "data": {
+        "shared_intermediates": [
+          {
+            "intermediate_smiles": "Sc1ccccc1N1CCNCC1",
+            "route_count": 96,
+            "route_ids": [
+              "R005",
+              "R006",
+              "R007",
+              "R027",
+              "R028",
+              "R029",
+              "R078",
+              "R079",
+              "R080",
+              "R092",
+              "R093",
+              "R094",
+              "R095",
+              "R096",
+              "R097",
+              "R099",
+              "R100",
+              "R108",
+              "R109",
+              "R142",
+              "R143",
+              "R154",
+              "R155",
+              "R156",
+              "R157",
+              "R159",
+              "R160",
+              "R162",
+              "R163",
+              "R168",
+              "R170",
+              "R171",
+              "R173",
+              "R175",
+              "R186",
+              "R187",
+              "R189",
+              "R190",
+              "R191",
+              "R192",
+              "R194",
+              "R195",
+              "R197",
+              "R198",
+              "R201",
+              "R202",
+              "R203",
+              "R204",
+              "R219",
+              "R220",
+              "R221",
+              "R224",
+              "R225",
+              "R226",
+              "R230",
+              "R231",
+              "R232",
+              "R233",
+              "R234",
+              "R235",
+              "R236",
+              "R237",
+              "R238",
+              "R247",
+              "R248",
+              "R252",
+              "R253",
+              "R254",
+              "R255",
+              "R256",
+              "R257",
+              "R258",
+              "R259",
+              "R260",
+              "R270",
+              "R271",
+              "R272",
+              "R273",
+              "R303",
+              "R304",
+              "R305",
+              "R308",
+              "R309",
+              "R310",
+              "R327",
+              "R328",
+              "R329",
+              "R330",
+              "R331",
+              "R332",
+              "R333",
+              "R334",
+              "R338",
+              "R346",
+              "R347",
+              "R359"
+            ]
+          },
+          {
+            "intermediate_smiles": "Cc1ccc(Sc2ccccc2N)c(C)c1",
+            "route_count": 56,
+            "route_ids": [
+              "R017",
+              "R018",
+              "R019",
+              "R020",
+              "R021",
+              "R022",
+              "R023",
+              "R024",
+              "R025",
+              "R026",
+              "R040",
+              "R041",
+              "R042",
+              "R043",
+              "R044",
+              "R045",
+              "R046",
+              "R047",
+              "R048",
+              "R049",
+              "R103",
+              "R104",
+              "R105",
+              "R106",
+              "R107",
+              "R120",
+              "R121",
+              "R122",
+              "R123",
+              "R124",
+              "R161",
+              "R164",
+              "R165",
+              "R176",
+              "R184",
+              "R185",
+              "R213",
+              "R214",
+              "R216",
+              "R217",
+              "R222",
+              "R223",
+              "R306",
+              "R307",
+              "R317",
+              "R318",
+              "R319",
+              "R320",
+              "R323",
+              "R324",
+              "R341",
+              "R342",
+              "R343",
+              "R344",
+              "R349",
+              "R350"
+            ]
+          },
+          {
+            "intermediate_smiles": "Cc1ccc(Sc2ccccc2Br)c(C)c1",
+            "route_count": 44,
+            "route_ids": [
+              "R008",
+              "R009",
+              "R010",
+              "R011",
+              "R012",
+              "R013",
+              "R014",
+              "R015",
+              "R016",
+              "R081",
+              "R082",
+              "R083",
+              "R084",
+              "R085",
+              "R086",
+              "R087",
+              "R088",
+              "R089",
+              "R101",
+              "R102",
+              "R111",
+              "R116",
+              "R125",
+              "R126",
+              "R134",
+              "R140",
+              "R144",
+              "R148",
+              "R149",
+              "R150",
+              "R261",
+              "R262",
+              "R263",
+              "R277",
+              "R293",
+              "R294",
+              "R295",
+              "R306",
+              "R307",
+              "R335",
+              "R336",
+              "R349",
+              "R350",
+              "R351"
+            ]
+          },
+          {
+            "intermediate_smiles": "Cc1ccc(Sc2ccccc2[N+](=O)[O-])c(C)c1",
+            "route_count": 28,
+            "route_ids": [
+              "R103",
+              "R104",
+              "R120",
+              "R121",
+              "R164",
+              "R165",
+              "R184",
+              "R185",
+              "R213",
+              "R214",
+              "R216",
+              "R217",
+              "R222",
+              "R223",
+              "R306",
+              "R307",
+              "R317",
+              "R318",
+              "R319",
+              "R320",
+              "R323",
+              "R324",
+              "R341",
+              "R342",
+              "R343",
+              "R344",
+              "R349",
+              "R350"
+            ]
+          },
+          {
+            "intermediate_smiles": "Cc1ccc(Sc2ccccc2N2CCN(Cc3ccccc3)CC2)c(C)c1",
+            "route_count": 22,
+            "route_ids": [
+              "R110",
+              "R111",
+              "R112",
+              "R113",
+              "R114",
+              "R115",
+              "R164",
+              "R165",
+              "R166",
+              "R172",
+              "R212",
+              "R239",
+              "R240",
+              "R241",
+              "R242",
+              "R243",
+              "R311",
+              "R312",
+              "R313",
+              "R314",
+              "R315",
+              "R316"
+            ]
+          },
+          {
+            "intermediate_smiles": "Cc1ccc(Sc2ccccc2)c(C)c1",
+            "route_count": 21,
+            "route_ids": [
+              "R061",
+              "R062",
+              "R063",
+              "R064",
+              "R065",
+              "R066",
+              "R067",
+              "R068",
+              "R069",
+              "R070",
+              "R101",
+              "R102",
+              "R148",
+              "R149",
+              "R261",
+              "R262",
+              "R269",
+              "R275",
+              "R276",
+              "R293",
+              "R294"
+            ]
+          },
+          {
+            "intermediate_smiles": "Ic1ccccc1N1CCNCC1",
+            "route_count": 20,
+            "route_ids": [
+              "R090",
+              "R091",
+              "R152",
+              "R153",
+              "R174",
+              "R180",
+              "R183",
+              "R196",
+              "R200",
+              "R212",
+              "R218",
+              "R227",
+              "R250",
+              "R251",
+              "R298",
+              "R299",
+              "R325",
+              "R326",
+              "R357",
+              "R358"
+            ]
+          },
+          {
+            "intermediate_smiles": "Sc1ccccc1N1CCN(Cc2ccccc2)CC1",
+            "route_count": 20,
+            "route_ids": [
+              "R099",
+              "R108",
+              "R112",
+              "R113",
+              "R114",
+              "R142",
+              "R154",
+              "R156",
+              "R172",
+              "R233",
+              "R236",
+              "R240",
+              "R243",
+              "R254",
+              "R273",
+              "R303",
+              "R308",
+              "R312",
+              "R315",
+              "R316"
+            ]
+          },
+          {
+            "intermediate_smiles": "Cc1ccc(Sc2ccccc2F)c(C)c1",
+            "route_count": 19,
+            "route_ids": [
+              "R030",
+              "R031",
+              "R032",
+              "R033",
+              "R034",
+              "R035",
+              "R036",
+              "R037",
+              "R038",
+              "R039",
+              "R135",
+              "R136",
+              "R228",
+              "R264",
+              "R265",
+              "R268",
+              "R296",
+              "R317",
+              "R318"
+            ]
+          },
+          {
+            "intermediate_smiles": "Cc1ccc(Sc2ccccc2Cl)c(C)c1",
+            "route_count": 17,
+            "route_ids": [
+              "R050",
+              "R051",
+              "R052",
+              "R053",
+              "R054",
+              "R055",
+              "R056",
+              "R057",
+              "R058",
+              "R059",
+              "R177",
+              "R178",
+              "R229",
+              "R266",
+              "R297",
+              "R319",
+              "R320"
+            ]
+          },
+          {
+            "intermediate_smiles": "Cc1ccc(Sc2ccccc2I)c(C)c1",
+            "route_count": 16,
+            "route_ids": [
+              "R071",
+              "R072",
+              "R073",
+              "R074",
+              "R075",
+              "R076",
+              "R077",
+              "R158",
+              "R274",
+              "R275",
+              "R276",
+              "R277",
+              "R341",
+              "R342",
+              "R343",
+              "R344"
+            ]
+          },
+          {
+            "intermediate_smiles": "Cc1ccc(Sc2ccccc2OS(=O)(=O)C(F)(F)F)c(C)c1",
+            "route_count": 16,
+            "route_ids": [
+              "R278",
+              "R279",
+              "R280",
+              "R281",
+              "R282",
+              "R283",
+              "R284",
+              "R285",
+              "R286",
+              "R287",
+              "R288",
+              "R289",
+              "R290",
+              "R291",
+              "R292",
+              "R345"
+            ]
+          },
+          {
+            "intermediate_smiles": "O=[N+]([O-])c1ccc(S(=O)(=O)Cl)cc1",
+            "route_count": 15,
+            "route_ids": [
+              "R226",
+              "R227",
+              "R228",
+              "R229",
+              "R230",
+              "R231",
+              "R232",
+              "R235",
+              "R238",
+              "R248",
+              "R253",
+              "R256",
+              "R354",
+              "R355",
+              "R356"
+            ]
+          },
+          {
+            "intermediate_smiles": "Sc1ccccc1N(CCCl)CCCl",
+            "route_count": 15,
+            "route_ids": [
+              "R233",
+              "R234",
+              "R236",
+              "R240",
+              "R241",
+              "R243",
+              "R245",
+              "R254",
+              "R303",
+              "R304",
+              "R308",
+              "R312",
+              "R313",
+              "R315",
+              "R339"
+            ]
+          },
+          {
+            "intermediate_smiles": "CCOC(=O)N1CCN(c2ccccc2Sc2ccc(C)cc2C)CC1",
+            "route_count": 14,
+            "route_ids": [
+              "R116",
+              "R117",
+              "R118",
+              "R119",
+              "R167",
+              "R168",
+              "R169",
+              "R170",
+              "R171",
+              "R172",
+              "R173",
+              "R174",
+              "R175",
+              "R316"
+            ]
+          },
+          {
+            "intermediate_smiles": "CCCCOC(=O)N1CCN(c2ccccc2Sc2ccc(C)cc2C)CC1",
+            "route_count": 14,
+            "route_ids": [
+              "R140",
+              "R141",
+              "R182",
+              "R183",
+              "R184",
+              "R185",
+              "R186",
+              "R187",
+              "R188",
+              "R189",
+              "R245",
+              "R246",
+              "R339",
+              "R340"
+            ]
+          },
+          {
+            "intermediate_smiles": "Cc1ccc(Sc2ccccc2N2CCN(C(=O)c3ccccc3)CC2)c(C)c1",
+            "route_count": 14,
+            "route_ids": [
+              "R144",
+              "R145",
+              "R146",
+              "R147",
+              "R192",
+              "R193",
+              "R194",
+              "R195",
+              "R196",
+              "R197",
+              "R198",
+              "R212",
+              "R225",
+              "R348"
+            ]
+          },
+          {
+            "intermediate_smiles": "Cc1ccc(OS(=O)(=O)C(F)(F)F)c(C)c1",
+            "route_count": 14,
+            "route_ids": [
+              "R224",
+              "R225",
+              "R257",
+              "R258",
+              "R259",
+              "R260",
+              "R264",
+              "R267",
+              "R269",
+              "R270",
+              "R271",
+              "R272",
+              "R273",
+              "R338"
+            ]
+          },
+          {
+            "intermediate_smiles": "Cc1ccc(Sc2ccccc2N2CCNC(=O)C2)c(C)c1",
+            "route_count": 13,
+            "route_ids": [
+              "R060",
+              "R130",
+              "R131",
+              "R132",
+              "R133",
+              "R134",
+              "R135",
+              "R136",
+              "R137",
+              "R138",
+              "R139",
+              "R267",
+              "R336"
+            ]
+          },
+          {
+            "intermediate_smiles": "Cc1ccc(S(=O)(=O)N2CCN(c3ccccc3Sc3ccc(C)cc3C)CC2)cc1",
+            "route_count": 13,
+            "route_ids": [
+              "R216",
+              "R217",
+              "R218",
+              "R219",
+              "R220",
+              "R221",
+              "R222",
+              "R223",
+              "R244",
+              "R321",
+              "R322",
+              "R323",
+              "R324"
+            ]
+          },
+          {
+            "intermediate_smiles": "Cc1ccc(S(=O)(=O)N(CCCl)CCCl)cc1",
+            "route_count": 13,
+            "route_ids": [
+              "R216",
+              "R217",
+              "R222",
+              "R223",
+              "R237",
+              "R247",
+              "R252",
+              "R255",
+              "R309",
+              "R323",
+              "R324",
+              "R346",
+              "R359"
+            ]
+          },
+          {
+            "intermediate_smiles": "ClCCN(CCCl)c1ccccc1I",
+            "route_count": 13,
+            "route_ids": [
+              "R239",
+              "R242",
+              "R244",
+              "R246",
+              "R249",
+              "R250",
+              "R251",
+              "R311",
+              "R314",
+              "R322",
+              "R340",
+              "R353",
+              "R357"
+            ]
+          },
+          {
+            "intermediate_smiles": "Cc1ccc(Sc2ccccc2N2CCNCC2=O)c(C)c1",
+            "route_count": 12,
+            "route_ids": [
+              "R098",
+              "R158",
+              "R205",
+              "R206",
+              "R207",
+              "R208",
+              "R209",
+              "R210",
+              "R211",
+              "R213",
+              "R214",
+              "R215"
+            ]
+          },
+          {
+            "intermediate_smiles": "Cc1ccc(Sc2ccccc2N2CCN(C=O)CC2)c(C)c1",
+            "route_count": 12,
+            "route_ids": [
+              "R125",
+              "R179",
+              "R325",
+              "R326",
+              "R327",
+              "R328",
+              "R329",
+              "R330",
+              "R331",
+              "R332",
+              "R333",
+              "R334"
+            ]
+          },
+          {
+            "intermediate_smiles": "Cc1ccc(S(=O)(=O)N2CCN(c3ccccc3S)CC2)cc1",
+            "route_count": 12,
+            "route_ids": [
+              "R219",
+              "R220",
+              "R221",
+              "R234",
+              "R237",
+              "R247",
+              "R252",
+              "R255",
+              "R304",
+              "R309",
+              "R346",
+              "R359"
+            ]
+          },
+          {
+            "intermediate_smiles": "Cc1ccc(Sc2ccccc2N2CCN(S(=O)(=O)c3ccc([N+](=O)[O-])cc3)CC2)c(C)c1",
+            "route_count": 12,
+            "route_ids": [
+              "R226",
+              "R227",
+              "R228",
+              "R229",
+              "R230",
+              "R231",
+              "R232",
+              "R296",
+              "R297",
+              "R354",
+              "R355",
+              "R356"
+            ]
+          },
+          {
+            "intermediate_smiles": "O=[N+]([O-])c1ccc(S(=O)(=O)N2CCN(c3ccccc3S)CC2)cc1",
+            "route_count": 12,
+            "route_ids": [
+              "R226",
+              "R230",
+              "R231",
+              "R232",
+              "R235",
+              "R238",
+              "R248",
+              "R253",
+              "R256",
+              "R305",
+              "R310",
+              "R347"
+            ]
+          },
+          {
+            "intermediate_smiles": "O=[N+]([O-])c1ccc(S(=O)(=O)N2CCNCC2)cc1",
+            "route_count": 12,
+            "route_ids": [
+              "R228",
+              "R229",
+              "R235",
+              "R238",
+              "R248",
+              "R253",
+              "R256",
+              "R296",
+              "R297",
+              "R305",
+              "R310",
+              "R347"
+            ]
+          },
+          {
+            "intermediate_smiles": "Cc1ccc(Sc2ccccc2N(CCCl)CCCl)c(C)c1",
+            "route_count": 12,
+            "route_ids": [
+              "R241",
+              "R242",
+              "R244",
+              "R245",
+              "R246",
+              "R249",
+              "R313",
+              "R314",
+              "R322",
+              "R339",
+              "R340",
+              "R353"
+            ]
+          },
+          {
+            "intermediate_smiles": "CCOC(=O)N1CCN(c2ccccc2S)CC1",
+            "route_count": 11,
+            "route_ids": [
+              "R159",
+              "R162",
+              "R168",
+              "R170",
+              "R171",
+              "R173",
+              "R175",
+              "R190",
+              "R201",
+              "R203",
+              "R224"
+            ]
+          },
+          {
+            "intermediate_smiles": "O=C1CN(c2ccccc2S)CCN1",
+            "route_count": 10,
+            "route_ids": [
+              "R100",
+              "R109",
+              "R130",
+              "R131",
+              "R133",
+              "R138",
+              "R143",
+              "R155",
+              "R157",
+              "R267"
+            ]
+          },
+          {
+            "intermediate_smiles": "CC(C)(C)OC(=O)N1CCN(c2ccccc2S)C(=O)C1",
+            "route_count": 10,
+            "route_ids": [
+              "R160",
+              "R163",
+              "R191",
+              "R202",
+              "R204",
+              "R205",
+              "R206",
+              "R207",
+              "R208",
+              "R209"
+            ]
+          },
+          {
+            "intermediate_smiles": "Cc1ccc(Sc2ccccc2O)c(C)c1",
+            "route_count": 10,
+            "route_ids": [
+              "R177",
+              "R178",
+              "R278",
+              "R279",
+              "R280",
+              "R281",
+              "R282",
+              "R283",
+              "R284",
+              "R345"
+            ]
+          },
+          {
+            "intermediate_smiles": "Ic1ccccc1N1CCN(Cc2ccccc2)CC1",
+            "route_count": 9,
+            "route_ids": [
+              "R110",
+              "R152",
+              "R200",
+              "R239",
+              "R250",
+              "R251",
+              "R311",
+              "R357",
+              "R358"
+            ]
+          },
+          {
+            "intermediate_smiles": "O=C1CNCCN1c1ccccc1S",
+            "route_count": 9,
+            "route_ids": [
+              "R160",
+              "R163",
+              "R191",
+              "R202",
+              "R204",
+              "R205",
+              "R206",
+              "R207",
+              "R208"
+            ]
+          },
+          {
+            "intermediate_smiles": "Cc1ccc(S(=O)(=O)N(CCO)CCCl)cc1",
+            "route_count": 8,
+            "route_ids": [
+              "R216",
+              "R217",
+              "R222",
+              "R223",
+              "R237",
+              "R247",
+              "R252",
+              "R255"
+            ]
+          },
+          {
+            "intermediate_smiles": "OCCN(CCCl)c1ccccc1S",
+            "route_count": 8,
+            "route_ids": [
+              "R233",
+              "R234",
+              "R236",
+              "R240",
+              "R241",
+              "R243",
+              "R245",
+              "R254"
+            ]
+          },
+          {
+            "intermediate_smiles": "O=S(=O)(N(c1ccccc1)S(=O)(=O)C(F)(F)F)C(F)(F)F",
+            "route_count": 8,
+            "route_ids": [
+              "R270",
+              "R271",
+              "R272",
+              "R281",
+              "R282",
+              "R283",
+              "R338",
+              "R345"
+            ]
+          },
+          {
+            "intermediate_smiles": "O=CN1CCN(c2ccccc2S)CC1",
+            "route_count": 8,
+            "route_ids": [
+              "R327",
+              "R328",
+              "R329",
+              "R330",
+              "R331",
+              "R332",
+              "R333",
+              "R334"
+            ]
+          },
+          {
+            "intermediate_smiles": "Cc1ccc(Sc2ccccc2N2CCN(C(=O)OCc3ccccc3)CC2)c(C)c1",
+            "route_count": 7,
+            "route_ids": [
+              "R126",
+              "R127",
+              "R128",
+              "R129",
+              "R180",
+              "R181",
+              "R335"
+            ]
+          },
+          {
+            "intermediate_smiles": "Cc1ccc(Sc2ccccc2N2CCN(C(=O)O)CC2)c(C)c1",
+            "route_count": 7,
+            "route_ids": [
+              "R150",
+              "R151",
+              "R199",
+              "R249",
+              "R351",
+              "R352",
+              "R353"
+            ]
+          },
+          {
+            "intermediate_smiles": "Cc1ccc(S(=O)(=O)Cl)cc1",
+            "route_count": 7,
+            "route_ids": [
+              "R216",
+              "R217",
+              "R218",
+              "R219",
+              "R220",
+              "R221",
+              "R321"
+            ]
+          },
+          {
+            "intermediate_smiles": "CN1CCN(c2ccccc2S)CC1",
+            "route_count": 6,
+            "route_ids": [
+              "R159",
+              "R162",
+              "R190",
+              "R201",
+              "R203",
+              "R224"
+            ]
+          },
+          {
+            "intermediate_smiles": "O=C(c1ccccc1)N1CCN(c2ccccc2S)CC1",
+            "route_count": 6,
+            "route_ids": [
+              "R192",
+              "R194",
+              "R195",
+              "R197",
+              "R198",
+              "R225"
+            ]
+          },
+          {
+            "intermediate_smiles": "OCCN(CCCl)c1ccccc1I",
+            "route_count": 6,
+            "route_ids": [
+              "R239",
+              "R242",
+              "R244",
+              "R246",
+              "R249",
+              "R250"
+            ]
+          },
+          {
+            "intermediate_smiles": "Brc1ccccc1I",
+            "route_count": 6,
+            "route_ids": [
+              "R263",
+              "R295",
+              "R298",
+              "R335",
+              "R336",
+              "R351"
+            ]
+          },
+          {
+            "intermediate_smiles": "O=CO",
+            "route_count": 5,
+            "route_ids": [
+              "R326",
+              "R328",
+              "R330",
+              "R332",
+              "R334"
+            ]
+          },
+          {
+            "intermediate_smiles": "Cc1ccc(Sc2ccccc2NC(=O)OC(C)(C)C)c(C)c1",
+            "route_count": 4,
+            "route_ids": [
+              "R105",
+              "R122",
+              "R161",
+              "R176"
+            ]
+          },
+          {
+            "intermediate_smiles": "O=C(OCc1ccccc1)N1CCN(c2ccccc2I)CC1",
+            "route_count": 4,
+            "route_ids": [
+              "R180",
+              "R200",
+              "R251",
+              "R358"
+            ]
+          },
+          {
+            "intermediate_smiles": "O=S(=O)(Oc1ccccc1S)C(F)(F)F",
+            "route_count": 4,
+            "route_ids": [
+              "R285",
+              "R288",
+              "R290",
+              "R291"
+            ]
+          }
+        ]
+      },
+      "units": "경로 수",
+      "priority": "medium",
+      "generated_at": "2026-12-15T09:36:04Z",
+      "generator": "skill/synthesis-report/scripts/make_route_figures.py"
+    },
+    "figure_08": {
+      "file": "fig08_route_similarity_heatmap.png",
+      "svg": "fig08_route_similarity_heatmap.svg",
+      "title": "경로 유사도 행렬",
+      "data_file": "route_similarity_matrix.csv",
+      "units": "유사도 0~1",
+      "priority": "medium",
+      "generated_at": "2026-12-15T09:36:07Z",
+      "generator": "skill/synthesis-report/scripts/make_route_figures.py"
+    },
+    "figure_09": {
+      "file": "fig09_hierarchical_clustering.png",
+      "svg": "fig09_hierarchical_clustering.svg",
+      "title": "경로 계층적 군집화 dendrogram",
+      "data_file": "route_clusters.json",
+      "units": "거리 (1 - 유사도)",
+      "priority": "medium",
+      "generated_at": "2026-12-15T09:36:07Z",
+      "generator": "skill/synthesis-report/scripts/make_route_figures.py"
+    },
+    "figure_10": {
+      "file": "fig10_route_ranking.png",
+      "svg": "fig10_route_ranking.svg",
+      "title": "상위 경로의 종합 평가 점수",
+      "data_file": "route_ranking.csv",
+      "units": "점수 0~1",
+      "priority": "high",
+      "generated_at": "2026-12-15T09:36:07Z",
+      "generator": "skill/synthesis-report/scripts/make_route_figures.py"
+    },
+    "figure_11": {
+      "file": "fig11_criteria_breakdown.png",
+      "svg": "fig11_criteria_breakdown.svg",
+      "title": "상위 경로의 평가 기준별 점수",
+      "data_file": "route_scoring.csv",
+      "units": "정규화 점수 0~1",
+      "priority": "medium",
+      "non_contributing_criteria": [],
+      "generated_at": "2026-12-15T09:36:07Z",
+      "generator": "skill/synthesis-report/scripts/make_route_figures.py"
+    },
+    "figure_12": {
+      "file": "fig12_ranking_sensitivity.png",
+      "svg": "fig12_ranking_sensitivity.svg",
+      "title": "시나리오별 순위 변화",
+      "data_file": "ranking_sensitivity.csv",
+      "units": "순위",
+      "priority": "high",
+      "generated_at": "2026-12-15T09:36:07Z",
+      "generator": "skill/synthesis-report/scripts/make_route_figures.py"
+    },
+    "figure_12b": {
+      "file": "fig12b_top_k_frequency.png",
+      "svg": "fig12b_top_k_frequency.svg",
+      "title": "가중치 표본에서의 Top-k 포함 빈도",
+      "data_file": "ranking_sensitivity.csv",
+      "units": "%",
+      "priority": "medium",
+      "generated_at": "2026-12-15T09:36:07Z",
+      "generator": "skill/synthesis-report/scripts/make_route_figures.py"
+    },
+    "figure_13": {
+      "file": "fig13_pareto_front.png",
+      "svg": "fig13_pareto_front.svg",
+      "title": "Pareto front (다목적 경로 비교)",
+      "data_file": "pareto_front.csv",
+      "units": "total_reaction_count, largest_sm_heavy_atom_fraction_of_target, sm_sa_score_max, severity_weighted_findings_per_step",
+      "priority": "high",
+      "generated_at": "2026-12-15T09:36:08Z",
+      "generator": "skill/synthesis-report/scripts/make_route_figures.py"
+    },
+    "figure_14": {
+      "file": "fig14_primary_route.png",
+      "title": "Figure 14. 대표 경로 (정방향 합성)",
+      "data": {
+        "route_id": "R004",
+        "highlight_basis": "강조 표시는 원자 매핑으로 확인한 반응 중심과 새로 형성된 결합이다.",
+        "steps": [
+          {
+            "forward_step": 1,
+            "reaction_smiles": "Brc1ccccc1N1CCNCC1.Cc1ccc(S)c(C)c1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+            "reaction_class": "C-S 결합 형성",
+            "named_reaction_top": "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)",
+            "policy_probability": 0.0005000000237487257
+          }
+        ]
+      },
+      "units": "없음",
+      "priority": "high",
+      "generated_at": "2026-12-15T09:36:08Z",
+      "generator": "skill/synthesis-report/scripts/make_route_figures.py"
+    },
+    "figure_15": {
+      "file": "fig15_alternative_route.png",
+      "title": "Figure 15. 대안 경로 (정방향 합성)",
+      "data": {
+        "route_id": "R017",
+        "highlight_basis": "강조 표시는 원자 매핑으로 확인한 반응 중심과 새로 형성된 결합이다.",
+        "steps": [
+          {
+            "forward_step": 1,
+            "reaction_smiles": "Cc1ccc(S)c(C)c1.Nc1ccccc1I>>Cc1ccc(Sc2ccccc2N)c(C)c1",
+            "reaction_class": "C-S 결합 형성",
+            "named_reaction_top": "Ullmann 형 Cu 촉매 아릴 싸이오에터 형성 (C-S 교차결합)",
+            "policy_probability": 0.1606999933719635
+          },
+          {
+            "forward_step": 2,
+            "reaction_smiles": "Cc1ccc(Sc2ccccc2N)c(C)c1.ClCCNCCCl>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+            "reaction_class": "고리 형성 (C-N 2개)",
+            "named_reaction_top": "이중 N-알킬화에 의한 피페라진 고리 형성",
+            "policy_probability": 0.08619999885559082
+          }
+        ]
+      },
+      "units": "없음",
+      "priority": "high",
+      "generated_at": "2026-12-15T09:36:08Z",
+      "generator": "skill/synthesis-report/scripts/make_route_figures.py"
+    },
+    "figure_16": {
+      "file": "fig16_research_route.png",
+      "title": "Figure 16. 연구용 경로 (정방향 합성)",
+      "data": {
+        "route_id": "R005",
+        "highlight_basis": "강조 표시는 원자 매핑으로 확인한 반응 중심과 새로 형성된 결합이다.",
+        "steps": [
+          {
+            "forward_step": 1,
+            "reaction_smiles": "ClCCNCCCl.Nc1ccccc1S>>Sc1ccccc1N1CCNCC1",
+            "reaction_class": "고리 형성 (C-N 2개)",
+            "named_reaction_top": "이중 N-알킬화에 의한 피페라진 고리 형성",
+            "policy_probability": 0.19660000503063202
+          },
+          {
+            "forward_step": 2,
+            "reaction_smiles": "Cc1ccc(N)c(C)c1.Sc1ccccc1N1CCNCC1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+            "reaction_class": "C-S 결합 형성",
+            "named_reaction_top": "다이아조늄 경유 싸이오에터화 (Sandmeyer 형)",
+            "policy_probability": 0.579200029373169
+          }
+        ]
+      },
+      "units": "없음",
+      "priority": "high",
+      "generated_at": "2026-12-15T09:36:08Z",
+      "generator": "skill/synthesis-report/scripts/make_route_figures.py"
+    },
+    "figure_17": {
+      "file": "fig17_representative_route_comparison.png",
+      "title": "선정 경로의 핵심 합성 전략 비교",
+      "data_file": "top_routes_comparison.csv",
+      "units": "없음",
+      "priority": "high",
+      "generated_at": "2026-12-15T09:36:08Z",
+      "generator": "skill/synthesis-report/scripts/make_route_figures.py"
+    }
+  }
+}

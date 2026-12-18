@@ -1,0 +1,257 @@
+{
+ "policy": "이미 있는 그림 중 읽을 만한 것은 다시 만들지 않았다. 새로 만든 것은 F1 하나다. 실제 자료가 없는 그림은 뺐다.",
+ "report_figure_count": 9,
+ "newly_generated": [
+  "F1",
+  "F9"
+ ],
+ "reused_from_earlier_phases": [
+  "F2",
+  "F3",
+  "F4",
+  "F5",
+  "F6",
+  "F7",
+  "F8"
+ ],
+ "missing_images": [],
+ "figures": [
+  {
+   "figure_id": "F1",
+   "title": "전체 파이프라인과 모델별 실행 결과",
+   "actual_tool": "matplotlib (작도). 내용은 Phase 1~9 실행 기록.",
+   "data_source": [
+    "results/vortioxetine_full/integrated_analysis/model_execution_manifest.json"
+   ],
+   "image_path": "results/vortioxetine_full/integrated_analysis/figures/F1_pipeline_overview.png",
+   "source_phase": 10,
+   "reuse": false,
+   "caption_guidance": "Phase 1~9 에서 쓴 모델 10종과 각 단계의 실행 성공 여부, 유효 결과 확보 여부를 함께 보여 준다. 실행 성공과 유효 결과 확보는 다른 것이다.",
+   "report_priority": "high",
+   "interpretation_limits": [
+    "실행 성공이 예측의 정확성을 뜻하지 않는다.",
+    "어떤 모델도 실험으로 검증되지 않았다."
+   ],
+   "image_exists": true,
+   "alternatives_exist": []
+  },
+  {
+   "figure_id": "F2",
+   "title": "대표 경로와 비교 경로의 2D 구조",
+   "actual_tool": "RDKit",
+   "data_source": [
+    "results/vortioxetine_full/route_analysis/normalized_routes.json"
+   ],
+   "image_path": "results/vortioxetine_full/route_analysis/figures/fig17_representative_route_comparison.png",
+   "alternatives": [
+    "results/vortioxetine_full/route_analysis/figures/fig14_primary_route.png",
+    "results/vortioxetine_full/route_analysis/figures/fig15_alternative_route.png"
+   ],
+   "source_phase": 2,
+   "reuse": true,
+   "caption_guidance": "AiZynthFinder 가 내놓은 대표 경로 R004 와 비교 경로의 구조식이다. AI 예측 경로이며 실험으로 확인한 합성 경로가 아니다.",
+   "report_priority": "high",
+   "interpretation_limits": [
+    "AI 역합성 예측이다. 실험으로 확인하지 않았다.",
+    "경로 순위는 Phase 2 의 MCDA 결과 그대로이며 이후 단계 결과를 점수로 더하지 않았다."
+   ],
+   "image_exists": true,
+   "alternatives_exist": [
+    "results/vortioxetine_full/route_analysis/figures/fig14_primary_route.png",
+    "results/vortioxetine_full/route_analysis/figures/fig15_alternative_route.png"
+   ]
+  },
+  {
+   "figure_id": "F3",
+   "title": "AiZynthFinder 경로 분석 — 길이, 전략, 반응 분류",
+   "actual_tool": "AiZynthFinder 출력 + matplotlib",
+   "data_source": [
+    "results/vortioxetine_full/route_analysis/phase2_summary.json"
+   ],
+   "image_path": "results/vortioxetine_full/route_analysis/figures/fig06_reaction_class_distribution.png",
+   "alternatives": [
+    "results/vortioxetine_full/route_analysis/figures/fig04_route_length_distribution.png",
+    "results/vortioxetine_full/route_analysis/figures/fig13_pareto_front.png",
+    "results/vortioxetine_full/route_analysis/figures/fig03_route_filtering_summary.png"
+   ],
+   "source_phase": 2,
+   "reuse": true,
+   "caption_guidance": "경로 359개와 고유 반응 357개의 분포다. 359 는 경로 수이고 357 은 반응 수다. 두 숫자를 섞어 쓰지 않는다.",
+   "report_priority": "high",
+   "interpretation_limits": [
+    "경로 수와 반응 수는 다른 값이다.",
+    "모델 점수를 합성 성공 확률로 읽지 않는다."
+   ],
+   "image_exists": true,
+   "alternatives_exist": [
+    "results/vortioxetine_full/route_analysis/figures/fig04_route_length_distribution.png",
+    "results/vortioxetine_full/route_analysis/figures/fig13_pareto_front.png",
+    "results/vortioxetine_full/route_analysis/figures/fig03_route_filtering_summary.png"
+   ]
+  },
+  {
+   "figure_id": "F4",
+   "title": "조건 예측 검토와 수율 모델 적용 범위 판정",
+   "actual_tool": "Parrot 출력 + ReactionT5v2-yield 출력 + matplotlib",
+   "data_source": [
+    "results/vortioxetine_full/condition_prediction/phase3_summary.json",
+    "results/vortioxetine_full/yield_prediction/phase4_summary.json"
+   ],
+   "image_path": "results/vortioxetine_full/condition_prediction/figures/p3_fig10_plausibility.png",
+   "alternatives": [
+    "results/vortioxetine_full/yield_prediction/figures/p4_fig01_r2_by_eval_set.png",
+    "results/vortioxetine_full/yield_prediction/figures/p4_fig04_negative_controls.png"
+   ],
+   "source_phase": 3,
+   "reuse": true,
+   "caption_guidance": "조건 후보 5,355개 중 모순이 발견되지 않은 73건과 검토가 필요한 284건을 보여 준다. '모순 없음'은 '맞다'가 아니다.",
+   "report_priority": "high",
+   "interpretation_limits": [
+    "AI 제안 조건이며 실험 조건이 아니다.",
+    "문헌으로 확인된 조건은 0건이다.",
+    "수율 모델은 적용 범위 밖으로 판정됐고 채택된 수율은 없다."
+   ],
+   "image_exists": true,
+   "alternatives_exist": [
+    "results/vortioxetine_full/yield_prediction/figures/p4_fig01_r2_by_eval_set.png",
+    "results/vortioxetine_full/yield_prediction/figures/p4_fig04_negative_controls.png"
+   ]
+  },
+  {
+   "figure_id": "F5",
+   "title": "AI 예측과 문헌 실험 결과의 비교",
+   "actual_tool": "문헌 조사 결과 + RDKit 구조 비교 + matplotlib",
+   "data_source": [
+    "results/vortioxetine_full/literature_validation/analysis/reaction_literature_match.json"
+   ],
+   "image_path": "results/vortioxetine_full/literature_validation/figures/p5_fig03_three_values.png",
+   "alternatives": [
+    "results/vortioxetine_full/literature_validation/figures/p5_fig01_match_level.png"
+   ],
+   "source_phase": 5,
+   "reuse": true,
+   "caption_guidance": "AI 원시 출력, 채택 수율(없음), 문헌 실험 수율을 서로 다른 종류의 값으로 나란히 둔다. 하나의 수치로 합치지 않는다.",
+   "report_priority": "high",
+   "interpretation_limits": [
+    "AI 예측 수율과 문헌 실험 수율은 다른 종류의 값이다.",
+    "Level A 정확 일치는 X019 한 건뿐이다.",
+    "문헌 수율 50% 는 4-클로로벤조산염 기준 분리 수율이며 유리 염기 기준이 아니다.",
+    "이 과제에서 실험으로 재현하지 않았다."
+   ],
+   "image_exists": true,
+   "alternatives_exist": [
+    "results/vortioxetine_full/literature_validation/figures/p5_fig01_match_level.png"
+   ]
+  },
+  {
+   "figure_id": "F6",
+   "title": "MOPAC PM7 전자 구조 — 궤도 에너지와 반응 부위 전하",
+   "actual_tool": "MOPAC 23.2.6 (PM7) + matplotlib",
+   "data_source": [
+    "results/vortioxetine_full/quantum_chemistry/analysis/quantum_properties.csv",
+    "results/vortioxetine_full/quantum_chemistry/analysis/reaction_site_charge_analysis.csv"
+   ],
+   "image_path": "results/vortioxetine_full/quantum_chemistry/figures/fig3_reaction_site_charges.png",
+   "alternatives": [
+    "results/vortioxetine_full/quantum_chemistry/figures/fig2_orbital_diagram.png",
+    "results/vortioxetine_full/quantum_chemistry/figures/fig4_orbital_atom_contribution.png"
+   ],
+   "source_phase": 7,
+   "reuse": true,
+   "caption_guidance": "PM7 로 구한 HOMO/LUMO 와 반응 부위 원자의 부분 전하다. 반준경험적 계산값이며 활성화 에너지가 아니다.",
+   "report_priority": "high",
+   "interpretation_limits": [
+    "PM7 반준경험적 계산값이다.",
+    "전이 상태와 활성화 에너지를 계산하지 않았다.",
+    "전하 값으로 반응 속도나 수율을 말하지 않는다."
+   ],
+   "image_exists": true,
+   "alternatives_exist": [
+    "results/vortioxetine_full/quantum_chemistry/figures/fig2_orbital_diagram.png",
+    "results/vortioxetine_full/quantum_chemistry/figures/fig4_orbital_atom_contribution.png"
+   ]
+  },
+  {
+   "figure_id": "F7",
+   "title": "EPI Suite 추정 물성 — 끓는점과 녹는점",
+   "actual_tool": "US EPA EPI Suite v4.11 (MPBPWIN) + matplotlib",
+   "data_source": [
+    "results/vortioxetine_full/physicochemical_properties/property_registry.json"
+   ],
+   "image_path": "results/vortioxetine_full/physicochemical_properties/figures/fig1_bp_mp_comparison.png",
+   "alternatives": [
+    "results/vortioxetine_full/physicochemical_properties/figures/fig2_prediction_error.png"
+   ],
+   "source_phase": 8,
+   "reuse": true,
+   "caption_guidance": "분자 11종의 끓는점·녹는점 추정값이다. 추정값이며 측정값이 아니다. 유리 염기 기준이고 브로민화수소산염이 아니다.",
+   "report_priority": "high",
+   "interpretation_limits": [
+    "EPI Suite 추정값이며 측정값이 아니다.",
+    "끓는점은 760 mmHg 기준 추정이며 실제 증류 온도가 아니다.",
+    "녹는점은 방법 간 차이가 크다 (M03 은 198 °C 범위).",
+    "유리 염기 기준이며 염 형태의 실험값과 직접 비교하지 않는다."
+   ],
+   "image_exists": true,
+   "alternatives_exist": [
+    "results/vortioxetine_full/physicochemical_properties/figures/fig2_prediction_error.png"
+   ]
+  },
+  {
+   "figure_id": "F8",
+   "title": "반응 부위의 3D 입체 환경",
+   "actual_tool": "BIOVIA Discovery Studio Visualizer (수치 계산) + matplotlib (작도)",
+   "data_source": [
+    "results/vortioxetine_full/structure_visualization/reaction_site_accessibility.csv"
+   ],
+   "image_path": "results/vortioxetine_full/structure_visualization/figures/fig1_reaction_site_accessibility.png",
+   "source_phase": 9,
+   "reuse": true,
+   "caption_guidance": "Discovery Studio 가 MOPAC 최적화 좌표에서 직접 읽은 원자 사이 거리와 분자 표면적이다. 정성적 비교이며 반응성 예측이 아니다.",
+   "report_priority": "high",
+   "interpretation_limits": [
+    "입체 환경의 정성적 비교다.",
+    "표면 노출이 많다고 반응이 잘 되는 것이 아니다.",
+    "접근성이 높다고 수율이 높은 것이 아니다.",
+    "거리가 짧다고 활성화 에너지가 낮은 것이 아니다."
+   ],
+   "image_exists": true,
+   "alternatives_exist": []
+  },
+  {
+   "figure_id": "F9",
+   "title": "Discovery Studio 로 본 3D 구조",
+   "actual_tool": "BIOVIA Discovery Studio Visualizer 2025 Client v25.1.0 (화면 캡처) + matplotlib (배치)",
+   "data_source": [
+    "results/vortioxetine_full/structure_visualization/visualization_manifest.json",
+    "results/vortioxetine_full/structure_visualization/screenshots/"
+   ],
+   "image_path": "results/vortioxetine_full/structure_visualization/figures/fig3_dsv_3d_structures.png",
+   "source_phase": 9,
+   "reuse": false,
+   "caption_guidance": "Discovery Studio Visualizer 가 Phase 7 MOPAC PM7 최적화 좌표로 그린 3D 구조다. 공-막대 모형이며 구조를 다시 최적화하지 않았다. 사용자가 클라이언트 화면을 직접 캡처한 것이고 SaveImage 출력이 아니다.",
+   "report_priority": "high",
+   "interpretation_limits": [
+    "구조를 보여 줄 뿐이며 반응성이나 수율의 근거가 아니다.",
+    "원자 이름표는 붙이지 않았다. 반응 자리 수치는 표에 있다.",
+    "유리 염기 구조이며 염 형태가 아니다.",
+    "기체상 계산 구조이며 용매 안의 구조가 아니다.",
+    "전역 최저 에너지 구조라고 단정하지 않는다."
+   ],
+   "image_exists": true,
+   "alternatives_exist": []
+  }
+ ],
+ "captions_written_for": "results/vortioxetine_full",
+ "captions_match_analyzed_substance": true,
+ "caption_warning": null,
+ "excluded": [
+  {
+   "figure_id": "P9-F3-labels",
+   "title": "반응 자리 원자 이름표를 붙인 3D 화면 이미지",
+   "reason": "3D 구조 이미지는 F9 로 확보했으나 원자 이름표는 붙이지 않았다. 이름표 없는 그림을 이름표가 있는 것처럼 쓰지 않는다. 반응 자리 수치는 표 T5 에 있다.",
+   "status": "not_applicable",
+   "note": "SaveImage 는 형식 인자 8가지로 모두 실패했다(0바이트). 원인은 밝히지 못했다. 사용자가 화면을 직접 캡처해 이미지를 확보했으므로 보고서에는 지장이 없다."
+  }
+ ]
+}

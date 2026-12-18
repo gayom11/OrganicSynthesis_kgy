@@ -1,0 +1,183 @@
+{
+ "phase": 9,
+ "count": 8,
+ "evidence": [
+  {
+   "evidence_type": "structural_visualization",
+   "molecule_id": "M01",
+   "reaction_id": null,
+   "route_id": null,
+   "value": "원자 8개, 결합 7개, 좌표 최대 차이 0.00e+00 Å",
+   "unit": null,
+   "actual_tool": "BIOVIA Discovery Studio Visualizer (DiscoveryScript)",
+   "method": "MOPAC PM7 최적화 SDF 를 읽어 원본과 대조",
+   "source_file": "results/reproducibility_validation/acetaminophen/structure_visualization/structure_validation.json",
+   "source_locator": "molecules[molecule_id=M01]",
+   "source_url": null,
+   "validation_status": "verified",
+   "interpretation_limits": [
+    "구조를 올바르게 읽었다는 확인이지 반응성에 대한 근거가 아니다.",
+    "Discovery Studio 는 이 파일의 결합을 방향족으로 다시 인식하지 않고 SDF 의 Kekule 표기를 유지했다."
+   ],
+   "evidence_id": "P9-E001"
+  },
+  {
+   "evidence_type": "structural_visualization",
+   "molecule_id": "M02",
+   "reaction_id": null,
+   "route_id": null,
+   "value": "원자 15개, 결합 15개, 좌표 최대 차이 0.00e+00 Å",
+   "unit": null,
+   "actual_tool": "BIOVIA Discovery Studio Visualizer (DiscoveryScript)",
+   "method": "MOPAC PM7 최적화 SDF 를 읽어 원본과 대조",
+   "source_file": "results/reproducibility_validation/acetaminophen/structure_visualization/structure_validation.json",
+   "source_locator": "molecules[molecule_id=M02]",
+   "source_url": null,
+   "validation_status": "verified",
+   "interpretation_limits": [
+    "구조를 올바르게 읽었다는 확인이지 반응성에 대한 근거가 아니다.",
+    "Discovery Studio 는 이 파일의 결합을 방향족으로 다시 인식하지 않고 SDF 의 Kekule 표기를 유지했다."
+   ],
+   "evidence_id": "P9-E002"
+  },
+  {
+   "evidence_type": "structural_visualization",
+   "molecule_id": "M03",
+   "reaction_id": null,
+   "route_id": null,
+   "value": "원자 20개, 결합 20개, 좌표 최대 차이 0.00e+00 Å",
+   "unit": null,
+   "actual_tool": "BIOVIA Discovery Studio Visualizer (DiscoveryScript)",
+   "method": "MOPAC PM7 최적화 SDF 를 읽어 원본과 대조",
+   "source_file": "results/reproducibility_validation/acetaminophen/structure_visualization/structure_validation.json",
+   "source_locator": "molecules[molecule_id=M03]",
+   "source_url": null,
+   "validation_status": "verified",
+   "interpretation_limits": [
+    "구조를 올바르게 읽었다는 확인이지 반응성에 대한 근거가 아니다.",
+    "Discovery Studio 는 이 파일의 결합을 방향족으로 다시 인식하지 않고 SDF 의 Kekule 표기를 유지했다."
+   ],
+   "evidence_id": "P9-E003"
+  },
+  {
+   "evidence_type": "structural_visualization",
+   "molecule_id": "M01",
+   "reaction_id": "X009",
+   "route_id": null,
+   "value": "원자 2(C): 결합 3개, 가장 가까운 비결합 중원자 없음, 4.0 Å 안 비결합 중원자 0개, 분자 표면적 76.00 Å^2",
+   "unit": "Å / Å^2",
+   "actual_tool": "BIOVIA Discovery Studio Visualizer (CreateDistanceMonitor, Molecule.SurfaceArea)",
+   "method": "MOPAC PM7 대표 입체구조에서 거리와 표면적을 계산",
+   "source_file": "results/reproducibility_validation/acetaminophen/structure_visualization/reaction_site_accessibility.csv",
+   "source_locator": "molecule_id=M01, reaction_id=X009, atom_order=2",
+   "source_url": null,
+   "validation_status": "verified",
+   "interpretation_limits": [
+    "표면적과 거리는 선택한 대표 입체구조 하나에서 계산한 값이다. 분자가 실제로 가질 수 있는 모든 구조를 대표하지 않는다.",
+    "표면 노출이 크다고 해서 반응이 일어난다는 근거가 되지 않는다.",
+    "접근성이 좋다고 해서 수율이 높다는 근거가 되지 않는다.",
+    "원자 사이 거리가 짧다고 해서 활성화 에너지가 낮다는 근거가 되지 않는다.",
+    "촉매가 실제로 어느 방향에서 접근하는지는 확인하지 않았다.",
+    "입체 환경은 정성적 비교이며, 반응 메커니즘을 증명하지 않는다.",
+    "Discovery Studio 가 만든 표면의 이름은 프로그램이 붙인 것을 그대로 옮겼다. 용매 접근 가능 표면(SAS)과 같다고 단정하지 않는다.",
+    "전자적 성질(전하, HOMO/LUMO)과 입체적 성질(거리, 표면)은 서로 다른 종류의 값이다."
+   ],
+   "evidence_id": "P9-E004"
+  },
+  {
+   "evidence_type": "structural_visualization",
+   "molecule_id": "M02",
+   "reaction_id": "X009",
+   "route_id": null,
+   "value": "원자 1(N): 결합 3개, 가장 가까운 비결합 중원자 2.4256 Å, 4.0 Å 안 비결합 중원자 4개, 분자 표면적 121.76 Å^2",
+   "unit": "Å / Å^2",
+   "actual_tool": "BIOVIA Discovery Studio Visualizer (CreateDistanceMonitor, Molecule.SurfaceArea)",
+   "method": "MOPAC PM7 대표 입체구조에서 거리와 표면적을 계산",
+   "source_file": "results/reproducibility_validation/acetaminophen/structure_visualization/reaction_site_accessibility.csv",
+   "source_locator": "molecule_id=M02, reaction_id=X009, atom_order=1",
+   "source_url": null,
+   "validation_status": "verified",
+   "interpretation_limits": [
+    "표면적과 거리는 선택한 대표 입체구조 하나에서 계산한 값이다. 분자가 실제로 가질 수 있는 모든 구조를 대표하지 않는다.",
+    "표면 노출이 크다고 해서 반응이 일어난다는 근거가 되지 않는다.",
+    "접근성이 좋다고 해서 수율이 높다는 근거가 되지 않는다.",
+    "원자 사이 거리가 짧다고 해서 활성화 에너지가 낮다는 근거가 되지 않는다.",
+    "촉매가 실제로 어느 방향에서 접근하는지는 확인하지 않았다.",
+    "입체 환경은 정성적 비교이며, 반응 메커니즘을 증명하지 않는다.",
+    "Discovery Studio 가 만든 표면의 이름은 프로그램이 붙인 것을 그대로 옮겼다. 용매 접근 가능 표면(SAS)과 같다고 단정하지 않는다.",
+    "전자적 성질(전하, HOMO/LUMO)과 입체적 성질(거리, 표면)은 서로 다른 종류의 값이다."
+   ],
+   "evidence_id": "P9-E005"
+  },
+  {
+   "evidence_type": "structural_visualization",
+   "molecule_id": "M03",
+   "reaction_id": "X009",
+   "route_id": null,
+   "value": "원자 2(C): 결합 3개, 가장 가까운 비결합 중원자 2.5057 Å, 4.0 Å 안 비결합 중원자 3개, 분자 표면적 159.81 Å^2",
+   "unit": "Å / Å^2",
+   "actual_tool": "BIOVIA Discovery Studio Visualizer (CreateDistanceMonitor, Molecule.SurfaceArea)",
+   "method": "MOPAC PM7 대표 입체구조에서 거리와 표면적을 계산",
+   "source_file": "results/reproducibility_validation/acetaminophen/structure_visualization/reaction_site_accessibility.csv",
+   "source_locator": "molecule_id=M03, reaction_id=X009, atom_order=2",
+   "source_url": null,
+   "validation_status": "verified",
+   "interpretation_limits": [
+    "표면적과 거리는 선택한 대표 입체구조 하나에서 계산한 값이다. 분자가 실제로 가질 수 있는 모든 구조를 대표하지 않는다.",
+    "표면 노출이 크다고 해서 반응이 일어난다는 근거가 되지 않는다.",
+    "접근성이 좋다고 해서 수율이 높다는 근거가 되지 않는다.",
+    "원자 사이 거리가 짧다고 해서 활성화 에너지가 낮다는 근거가 되지 않는다.",
+    "촉매가 실제로 어느 방향에서 접근하는지는 확인하지 않았다.",
+    "입체 환경은 정성적 비교이며, 반응 메커니즘을 증명하지 않는다.",
+    "Discovery Studio 가 만든 표면의 이름은 프로그램이 붙인 것을 그대로 옮겼다. 용매 접근 가능 표면(SAS)과 같다고 단정하지 않는다.",
+    "전자적 성질(전하, HOMO/LUMO)과 입체적 성질(거리, 표면)은 서로 다른 종류의 값이다."
+   ],
+   "evidence_id": "P9-E006"
+  },
+  {
+   "evidence_type": "structural_visualization",
+   "molecule_id": "M03",
+   "reaction_id": "X009",
+   "route_id": null,
+   "value": "원자 4(N): 결합 3개, 가장 가까운 비결합 중원자 2.3369 Å, 4.0 Å 안 비결합 중원자 6개, 분자 표면적 159.81 Å^2",
+   "unit": "Å / Å^2",
+   "actual_tool": "BIOVIA Discovery Studio Visualizer (CreateDistanceMonitor, Molecule.SurfaceArea)",
+   "method": "MOPAC PM7 대표 입체구조에서 거리와 표면적을 계산",
+   "source_file": "results/reproducibility_validation/acetaminophen/structure_visualization/reaction_site_accessibility.csv",
+   "source_locator": "molecule_id=M03, reaction_id=X009, atom_order=4",
+   "source_url": null,
+   "validation_status": "verified",
+   "interpretation_limits": [
+    "표면적과 거리는 선택한 대표 입체구조 하나에서 계산한 값이다. 분자가 실제로 가질 수 있는 모든 구조를 대표하지 않는다.",
+    "표면 노출이 크다고 해서 반응이 일어난다는 근거가 되지 않는다.",
+    "접근성이 좋다고 해서 수율이 높다는 근거가 되지 않는다.",
+    "원자 사이 거리가 짧다고 해서 활성화 에너지가 낮다는 근거가 되지 않는다.",
+    "촉매가 실제로 어느 방향에서 접근하는지는 확인하지 않았다.",
+    "입체 환경은 정성적 비교이며, 반응 메커니즘을 증명하지 않는다.",
+    "Discovery Studio 가 만든 표면의 이름은 프로그램이 붙인 것을 그대로 옮겼다. 용매 접근 가능 표면(SAS)과 같다고 단정하지 않는다.",
+    "전자적 성질(전하, HOMO/LUMO)과 입체적 성질(거리, 표면)은 서로 다른 종류의 값이다."
+   ],
+   "evidence_id": "P9-E007"
+  },
+  {
+   "evidence_type": "qualitative_interpretation",
+   "molecule_id": null,
+   "reaction_id": null,
+   "route_id": null,
+   "value": "Discovery Studio 가 만든 표면의 이름은 'Soft Interpolated Charge Surface' 였다.",
+   "unit": null,
+   "actual_tool": "BIOVIA Discovery Studio Visualizer (CreateSolidSurface)",
+   "method": "프로그램이 붙인 표면 이름을 그대로 기록",
+   "source_file": "results/reproducibility_validation/acetaminophen/structure_visualization/analysis/ds_raw_output.json",
+   "source_locator": "molecules[*].surface.name_from_dsv",
+   "source_url": null,
+   "validation_status": "verified",
+   "interpretation_limits": [
+    "이 표면을 용매 접근 가능 표면(SAS)이라고 부르지 않는다.",
+    "실제 전하 데이터를 연결하지 않았으므로 정전기 퍼텐셜 표면이라고 부르지 않는다.",
+    "표면 그림만으로 정량적인 접근성 수치를 주장하지 않는다."
+   ],
+   "evidence_id": "P9-E008"
+  }
+ ]
+}

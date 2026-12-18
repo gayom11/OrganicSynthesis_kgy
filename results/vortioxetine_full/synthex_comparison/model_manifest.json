@@ -1,0 +1,115 @@
+{
+ "generated_at": "2026-12-15T14:17:18Z",
+ "model": {
+  "name": "SynthEx",
+  "version": "0.1.0",
+  "repository": "https://github.com/schwallergroup/synthex",
+  "branch": "submission",
+  "commit": "e4ff392ef0e9bdd58799922444901d6e76e5e6fd",
+  "commit_subject": "Pin compatible CI toolchain",
+  "commit_date": "2026-09-08T09:22:19+02:00",
+  "license": "MIT (Copyright 2025 LIAC@EPFL)",
+  "approach": "LLM 에이전트 기반 strategy-first 합성 계획. 전략 생성 -> 경로 구성 -> Critic/Editor 검토 -> 분석 -> AiZynthFinder stitching",
+  "official_resource": "https://synthatlas.epfl.ch",
+  "installed_from": "교수님이 제공한 submission 브랜치 로컬 작업 사본"
+ },
+ "environment": {
+  "python": "3.11.18",
+  "conda_env": "micromamba 사용자 로컬 env 'synthex' (신규 생성, 기존 env 미변경)",
+  "installer": "uv 0.13.15",
+  "install_command": "uv sync --python 3.11 --frozen --extra manuscript",
+  "lock_mode": "--frozen (uv.lock 고정 설치)",
+  "uv_version_deviation": {
+   "installed": "0.13.15",
+   "readme_validated_range": "0.6.17 ~ 0.12.9",
+   "assessment": "README 가 검증한 범위보다 최신이다. --frozen 이 uv.lock 을 그대로 적용하므로 설치된 패키지 버전은 영향받지 않았고, 실제 설치 버전이 README 기재값과 일치함을 확인했다."
+  }
+ },
+ "installed_versions": {
+  "synthex": "0.1.0",
+  "google-genai": "1.75.0",
+  "aizynthfinder": "4.4.1",
+  "rdkit": "2023.9.6",
+  "pydantic": "2.13.4",
+  "pyyaml": "6.0.3"
+ },
+ "version_match_with_readme": {
+  "google-genai": "일치 (README 1.75.0)",
+  "aizynthfinder": "일치 (pyproject 핀 ==4.4.1)",
+  "rdkit": "일치",
+  "pydantic": "일치",
+  "pyyaml": "일치"
+ },
+ "llm": {
+  "provider": "gemini",
+  "sdk": "google-genai 1.75.0",
+  "api_key_env_var": "GEMINI_API_KEY",
+  "manuscript_default_model": "gemini-3.1-pro-preview",
+  "model_used_for_this_run": "gemini-3.7-flash",
+  "model_choice_reason": "instructions.md §4 가 공식 지원하는 대안 모델이다. 사용자 승인에 따라 비용을 줄이려고 Flash 를 선택했다.",
+  "credential_status": "설정됨 (값은 기록하지 않는다)",
+  "credential_storage": "저장소 바깥 .env (gitignore 11행에서 제외됨), 권한 제한",
+  "model_access_verified": true,
+  "models_listed": 56,
+  "target_models_available": [
+   "gemini-3.7-flash",
+   "gemini-3.1-pro-preview"
+  ]
+ },
+ "leaf_completion": {
+  "enabled": true,
+  "official_licensed_assets_available": false,
+  "official_assets_note": "SynthEx 공식 라이선스 stock/policy 자산은 별도 배포라 보유하지 않는다. SYNTHEX_ASSET_MANIFEST 는 비워 두었다 (선택 항목).",
+  "substitute": "Phase 1 에서 내려받은 AiZynthFinder 4.4.1 자산",
+  "substitute_contents": [
+   "uspto 확장정책 (uspto_model.onnx + uspto_templates.csv.gz)",
+   "ringbreaker 확장정책 (uspto_ringbreaker_model.onnx + uspto_ringbreaker_templates.csv.gz)",
+   "uspto filter 정책 (uspto_filter_model.onnx)",
+   "zinc stock (zinc_stock.hdf5)"
+  ],
+  "version_match": "aizynthfinder 4.4.1 로 SynthEx 요구 버전과 정확히 일치한다.",
+  "config_validation": "valid synthex-config-1.0; 1 asset path(s) found",
+  "limitation": "공식 라이선스 자산이 아니므로 논문 결과와 말단 완성 단계가 완전히 동일하지 않을 수 있다."
+ },
+ "platform_adapter": {
+  "required": true,
+  "script": "skill/synthesis-report/scripts/synthex_win_adapter.py",
+  "upstream_modified": false,
+  "defect": "src/synthex/artifacts.py 의 write_checkpoint 가 LF 기준 텍스트로 sha256 을 계산한 뒤 Path.write_text 로 저장한다. Windows 기본 줄바꿈 변환이 CRLF 로 바꾸는데 read_checkpoint 는 digest_file 로 바이너리 재독해 비교하므로 다이제스트가 어긋난다.",
+  "evidence": {
+   "file": "runs/nature-demo/strategies.json",
+   "lines_with_cr": "6/6",
+   "sha256_disk_bytes": "f52704c4b09258223168...",
+   "sha256_lf_normalized": "7f62c2cb943e20ee4d3e...",
+   "manifest_expected": "7f62c2cb943e20ee4d3e...",
+   "conclusion": "LF 정규화 해시가 매니페스트 기대값과 정확히 일치하고 디스크 원본 바이트 해시는 일치하지 않는다."
+  },
+  "upstream_platform_scope": "README 의 참조 플랫폼은 macOS 26.5.1 arm64 와 Ubuntu 24.04 x86_64 뿐이다. Windows 는 검증 대상이 아니었다.",
+  "fix": "어댑터에서 pathlib.Path.write_text 의 줄바꿈만 LF 로 고정한다. 파일 내용 자체는 바꾸지 않는다.",
+  "applies_only_on": "win32"
+ },
+ "cli_subcommands": [
+  "reaction",
+  "route",
+  "schema",
+  "config",
+  "plan",
+  "batch",
+  "stage",
+  "complete",
+  "show",
+  "validate-run",
+  "import-legacy"
+ ],
+ "official_commands_used": [
+  "uv sync --python 3.11 --frozen --extra manuscript",
+  "uv run synthex reaction validate examples/reactionjson/bond-break.json",
+  "uv run synthex route validate examples/routejson/two-step-route.json",
+  "uv run python demo/run_demo.py  (어댑터 경유)",
+  "uv run --env-file .env synthex config validate configs/synthex.manuscript.yml --assets",
+  "uv run --env-file .env synthex plan '<SMILES>' --target-id <id> --config configs/synthex.manuscript.yml --output runs/<id> --model gemini-3.7-flash",
+  "uv run synthex validate-run runs/<id>",
+  "uv run synthex show runs/<id>"
+ ],
+ "phase1_record_check": "Phase 1 은 SynthEx 를 not_run 으로 기록했다. 당시 .venv 와 uv 가 모두 없었고 runs/ 가 비어 있었으며 자격증명도 없었다. Phase 1 기록은 정확했다."
+}

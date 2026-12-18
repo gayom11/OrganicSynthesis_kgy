@@ -1,0 +1,79 @@
+{
+  "generated_at": "2026-12-15T12:20:57+00:00",
+  "model": "sagawa/ReactionT5v2-yield",
+  "official_example": {
+    "source": "HuggingFace 모델 카드의 'How to Get Started with the Model' 코드",
+    "input": "REACTANT:CC(C)n1ncnc1-c1cn2c(n1)-c1cnc(O)cc1OCC2.CCN(C(C)C)C(C)C.Cl.NC(=O)[C@@H]1C[C@H](F)CN1REAGENT: PRODUCT:O=C(NNC(=O)C(F)(F)F)C(F)(F)F",
+    "card_stated_output": 19.1666,
+    "observed_output_no_padding": 64.0757,
+    "observed_output_max_length_400": 65.9249,
+    "reproduced": false,
+    "status": "mismatch_investigated"
+  },
+  "investigation": {
+    "weight_loading": {
+      "method": "from_pretrained(output_loading_info=True) 와 수동 load_state_dict 둘 다 시도",
+      "missing_keys": [
+        "model.lm_head.weight"
+      ],
+      "missing_key_note": "T5 에서 입력 임베딩과 묶인 가중치다. 이 모델의 추론 경로(인코더+디코더 1스텝+fc1~fc5)는 lm_head 를 쓰지 않는다.",
+      "unexpected_keys": [],
+      "fc5_bias_in_checkpoint": 0.562,
+      "fc5_bias_in_loaded_model": 0.562,
+      "conclusion": "가중치는 정상적으로 적재되었다. 값 차이의 원인이 아니다."
+    },
+    "padding_dependence": {
+      "finding": "이 구현의 디코더 교차주의가 패딩을 마스킹하지 않아 출력이 패딩 길이에 따라 변한다.",
+      "measured": {
+        "no_padding_110": 64.0757,
+        "150": 65.0902,
+        "200": 65.5737,
+        "256": 65.7268,
+        "300": 65.8068,
+        "350": 65.8739,
+        "400": 65.9249,
+        "512": 66.0054
+      },
+      "conclusion": "패딩 길이는 출력을 64~66 사이에서 움직일 뿐 19.17 을 설명하지 못한다. 다만 추론 설정을 결과에 반드시 기록해야 하는 이유가 된다."
+    },
+    "tokenizer": {
+      "class": "T5TokenizerFast (tokenizer.json 기반, sentencepiece 불필요)",
+      "unknown_tokens_in_example": 0,
+      "token_count": 110,
+      "conclusion": "토큰화는 정상이다."
+    },
+    "remaining_hypothesis": "모델 카드가 권장하는 transformers 4.40.2 와 이 작업에서 쓴 4.46.3 사이의 T5 동작 차이로 보인다. 확인하지 못했다.",
+    "why_not_pursued": "동작하던 환경의 transformers 버전을 바꾸면 Phase 1~3 에서 쓰던 다른 모델 실행에 영향을 줄 수 있다 (§25.13). 아래의 기능 검증으로 모델이 올바르게 동작함을 따로 확인했으므로 버전 변경을 하지 않았다."
+  },
+  "functional_validation": {
+    "rationale": "모델 카드의 주석 한 줄을 재현하는 것보다, 라벨이 있는 데이터에서 예측이 실제 수율을 따라가는지가 모델이 제대로 적재되었는지를 더 확실히 말해 준다.",
+    "evidence": [
+      {
+        "set": "ORD test 아릴 C-S 결합 (n=1172, 독립)",
+        "r2": 0.362929,
+        "mae_pp": 16.766
+      },
+      {
+        "set": "ORD test 무작위 (n=1000, 독립)",
+        "r2": 0.329849,
+        "mae_pp": 17.8061
+      },
+      {
+        "set": "Dreher-Doyle BH Test1 (n=898, 학습 중복 확인됨)",
+        "r2": 0.722453,
+        "mae_pp": 10.8187
+      }
+    ],
+    "authors_own_training_log": {
+      "source": "체크포인트와 함께 배포된 train.log",
+      "best_validation_r2": 0.2479,
+      "note": "저자들의 검증 R2 도 0.17~0.25 수준이다. 이 작업에서 측정한 독립 R2 0.31~0.36 과 어긋나지 않는다."
+    },
+    "conclusion": "모델은 올바르게 적재되어 의미 있는 예측을 낸다. 카드 주석값 불일치는 모델 결함이 아니라 버전 차이로 판단한다."
+  },
+  "determinism": {
+    "same_input_repeated": "동일",
+    "note": "같은 입력, 같은 설정이면 출력이 완전히 같다."
+  },
+  "verdict": "모델 적재 및 추론 정상. 단, 모델 카드에 적힌 예시 출력값은 재현되지 않았으며 이를 숨기지 않고 기록한다."
+}

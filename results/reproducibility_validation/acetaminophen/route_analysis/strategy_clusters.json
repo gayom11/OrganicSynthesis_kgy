@@ -1,0 +1,1589 @@
+{
+  "generated_at": "2026-12-17T10:52:33Z",
+  "target_canonical_smiles": "CC(=O)Nc1ccc(O)cc1",
+  "target_inchikey": "RZVAJINKPMORJF-UHFFFAOYSA-N",
+  "target_specific_module": null,
+  "target_structure_notes": null,
+  "clustering_basis": "정방향 반응 유형 순서 + 경로에서 형성되는 고리 계. 반응 유형은 원자 매핑 기반 결합 변화에서 얻었다.",
+  "strategy_cluster_count": 16,
+  "route_count": 50,
+  "clusters": [
+    {
+      "cluster_id": "C01",
+      "strategy_name": "단일 단계: C-N 결합 형성",
+      "generic_strategy_name": "단일 단계: C-N 결합 형성",
+      "strategy_name_source": "generic_algorithm",
+      "description": "한 단계로 목표를 만든다",
+      "route_count": 8,
+      "route_ids": [
+        "R001",
+        "R002",
+        "R004",
+        "R008",
+        "R009",
+        "R011",
+        "R012",
+        "R016"
+      ],
+      "forward_class_sequence": [
+        "C-N 결합 형성"
+      ],
+      "common_core_reactions": [],
+      "common_intermediates": [],
+      "ring_systems_constructed_in_route": [],
+      "ring_systems_present_in_starting_materials": [
+        "c1ccccc1"
+      ],
+      "representative_starting_materials": [
+        {
+          "canonical_smiles": "Nc1ccc(O)cc1",
+          "route_count": 4
+        },
+        {
+          "canonical_smiles": "O=[N+]([O-])c1ccc(O)cc1",
+          "route_count": 3
+        },
+        {
+          "canonical_smiles": "CC(=O)OC(C)=O",
+          "route_count": 2
+        },
+        {
+          "canonical_smiles": "CC(=O)Cl",
+          "route_count": 2
+        },
+        {
+          "canonical_smiles": "CC(=O)O",
+          "route_count": 2
+        },
+        {
+          "canonical_smiles": "CC(N)=O",
+          "route_count": 1
+        }
+      ],
+      "route_length_distribution": {
+        "1단계": 8
+      },
+      "starting_material_count_distribution": {
+        "2종": 8
+      },
+      "potential_advantages": [],
+      "identified_limits": [],
+      "evidence": "정방향 반응 유형 순서와 경로에서 형성되는 고리 계로 묶었다",
+      "uncertainty": "반응 유형은 원자 매핑 기반 결합 변화에서 얻었다. 전략의 장점과 한계는 구조적 근거에 따른 검토 의견이며 실험 결과가 아니다."
+    },
+    {
+      "cluster_id": "C02",
+      "strategy_name": "단일 단계: 작용기 변환",
+      "generic_strategy_name": "단일 단계: 작용기 변환",
+      "strategy_name_source": "generic_algorithm",
+      "description": "한 단계로 목표를 만든다",
+      "route_count": 8,
+      "route_ids": [
+        "R003",
+        "R005",
+        "R006",
+        "R007",
+        "R010",
+        "R013",
+        "R017",
+        "R018"
+      ],
+      "forward_class_sequence": [
+        "작용기 변환"
+      ],
+      "common_core_reactions": [],
+      "common_intermediates": [],
+      "ring_systems_constructed_in_route": [],
+      "ring_systems_present_in_starting_materials": [
+        "c1ccccc1"
+      ],
+      "representative_starting_materials": [
+        {
+          "canonical_smiles": "COc1ccc(NC(C)=O)cc1",
+          "route_count": 1
+        },
+        {
+          "canonical_smiles": "CC(=O)Nc1ccc(OC(C)=O)cc1",
+          "route_count": 1
+        },
+        {
+          "canonical_smiles": "CC(=O)Nc1ccc(OCc2ccccc2)cc1",
+          "route_count": 1
+        },
+        {
+          "canonical_smiles": "COCOc1ccc(NC(C)=O)cc1",
+          "route_count": 1
+        },
+        {
+          "canonical_smiles": "CC(=O)Nc1ccc(OC(C)(C)C)cc1",
+          "route_count": 1
+        },
+        {
+          "canonical_smiles": "C=CCOc1ccc(NC(C)=O)cc1",
+          "route_count": 1
+        }
+      ],
+      "route_length_distribution": {
+        "1단계": 8
+      },
+      "starting_material_count_distribution": {
+        "1종": 8
+      },
+      "potential_advantages": [],
+      "identified_limits": [],
+      "evidence": "정방향 반응 유형 순서와 경로에서 형성되는 고리 계로 묶었다",
+      "uncertainty": "반응 유형은 원자 매핑 기반 결합 변화에서 얻었다. 전략의 장점과 한계는 구조적 근거에 따른 검토 의견이며 실험 결과가 아니다."
+    },
+    {
+      "cluster_id": "C03",
+      "strategy_name": "정방향 순서: C-N 결합 형성 → 작용기 변환",
+      "generic_strategy_name": "정방향 순서: C-N 결합 형성 → 작용기 변환",
+      "strategy_name_source": "generic_algorithm",
+      "description": "정방향 반응 유형 순서로 구분한 전략군",
+      "route_count": 6,
+      "route_ids": [
+        "R019",
+        "R020",
+        "R021",
+        "R024",
+        "R025",
+        "R026"
+      ],
+      "forward_class_sequence": [
+        "C-N 결합 형성",
+        "작용기 변환"
+      ],
+      "common_core_reactions": [],
+      "common_intermediates": [],
+      "ring_systems_constructed_in_route": [],
+      "ring_systems_present_in_starting_materials": [
+        "c1ccccc1"
+      ],
+      "representative_starting_materials": [
+        {
+          "canonical_smiles": "CC(=O)OC(C)=O",
+          "route_count": 4
+        },
+        {
+          "canonical_smiles": "Nc1ccc(O)cc1Br",
+          "route_count": 2
+        },
+        {
+          "canonical_smiles": "CC(=O)Cl",
+          "route_count": 2
+        },
+        {
+          "canonical_smiles": "Nc1ccc(OC(=O)c2ccccc2)cc1",
+          "route_count": 2
+        },
+        {
+          "canonical_smiles": "O=[N+]([O-])c1ccc(O)cc1Br",
+          "route_count": 1
+        },
+        {
+          "canonical_smiles": "O=C(Oc1ccc([N+](=O)[O-])cc1)c1ccccc1",
+          "route_count": 1
+        }
+      ],
+      "route_length_distribution": {
+        "2단계": 6
+      },
+      "starting_material_count_distribution": {
+        "2종": 6
+      },
+      "potential_advantages": [],
+      "identified_limits": [],
+      "evidence": "정방향 반응 유형 순서와 경로에서 형성되는 고리 계로 묶었다",
+      "uncertainty": "반응 유형은 원자 매핑 기반 결합 변화에서 얻었다. 전략의 장점과 한계는 구조적 근거에 따른 검토 의견이며 실험 결과가 아니다."
+    },
+    {
+      "cluster_id": "C04",
+      "strategy_name": "정방향 순서: C-O 결합 형성 → C-N 결합 형성 → 작용기 변환",
+      "generic_strategy_name": "정방향 순서: C-O 결합 형성 → C-N 결합 형성 → 작용기 변환",
+      "strategy_name_source": "generic_algorithm",
+      "description": "정방향 반응 유형 순서로 구분한 전략군",
+      "route_count": 4,
+      "route_ids": [
+        "R027",
+        "R028",
+        "R029",
+        "R030"
+      ],
+      "forward_class_sequence": [
+        "C-O 결합 형성",
+        "C-N 결합 형성",
+        "작용기 변환"
+      ],
+      "common_core_reactions": [],
+      "common_intermediates": [],
+      "ring_systems_constructed_in_route": [],
+      "ring_systems_present_in_starting_materials": [
+        "c1ccccc1"
+      ],
+      "representative_starting_materials": [
+        {
+          "canonical_smiles": "C1=COCCC1",
+          "route_count": 3
+        },
+        {
+          "canonical_smiles": "O=[N+]([O-])c1ccc(O)cc1",
+          "route_count": 3
+        },
+        {
+          "canonical_smiles": "CC(=O)OC(C)=O",
+          "route_count": 1
+        },
+        {
+          "canonical_smiles": "CC(=O)O",
+          "route_count": 1
+        },
+        {
+          "canonical_smiles": "CC(=O)Cl",
+          "route_count": 1
+        },
+        {
+          "canonical_smiles": "CC(N)=O",
+          "route_count": 1
+        }
+      ],
+      "route_length_distribution": {
+        "3단계": 4
+      },
+      "starting_material_count_distribution": {
+        "3종": 4
+      },
+      "potential_advantages": [],
+      "identified_limits": [],
+      "evidence": "정방향 반응 유형 순서와 경로에서 형성되는 고리 계로 묶었다",
+      "uncertainty": "반응 유형은 원자 매핑 기반 결합 변화에서 얻었다. 전략의 장점과 한계는 구조적 근거에 따른 검토 의견이며 실험 결과가 아니다."
+    },
+    {
+      "cluster_id": "C05",
+      "strategy_name": "정방향 순서: C-O 결합 형성 → C-N 결합 형성",
+      "generic_strategy_name": "정방향 순서: C-O 결합 형성 → C-N 결합 형성",
+      "strategy_name_source": "generic_algorithm",
+      "description": "정방향 반응 유형 순서로 구분한 전략군",
+      "route_count": 4,
+      "route_ids": [
+        "R045",
+        "R046",
+        "R047",
+        "R048"
+      ],
+      "forward_class_sequence": [
+        "C-O 결합 형성",
+        "C-N 결합 형성"
+      ],
+      "common_core_reactions": [
+        "X063"
+      ],
+      "common_intermediates": [
+        "CC(=O)OCc1c2ccccc2c(COC(C)=O)c2ccccc12"
+      ],
+      "ring_systems_constructed_in_route": [],
+      "ring_systems_present_in_starting_materials": [
+        "c1ccccc1"
+      ],
+      "representative_starting_materials": [
+        {
+          "canonical_smiles": "Nc1ccc(O)cc1",
+          "route_count": 4
+        },
+        {
+          "canonical_smiles": "CC(=O)OCc1c2ccccc2c(CO)c2ccccc12",
+          "route_count": 2
+        },
+        {
+          "canonical_smiles": "CC(=O)O",
+          "route_count": 2
+        },
+        {
+          "canonical_smiles": "CC(=O)OC(C)=O",
+          "route_count": 1
+        },
+        {
+          "canonical_smiles": "CC(=O)OCc1c2ccccc2c(CCl)c2ccccc12",
+          "route_count": 1
+        },
+        {
+          "canonical_smiles": "CC(=O)OCc1c2ccccc2c(CBr)c2ccccc12",
+          "route_count": 1
+        }
+      ],
+      "route_length_distribution": {
+        "2단계": 4
+      },
+      "starting_material_count_distribution": {
+        "3종": 4
+      },
+      "potential_advantages": [],
+      "identified_limits": [],
+      "evidence": "정방향 반응 유형 순서와 경로에서 형성되는 고리 계로 묶었다",
+      "uncertainty": "반응 유형은 원자 매핑 기반 결합 변화에서 얻었다. 전략의 장점과 한계는 구조적 근거에 따른 검토 의견이며 실험 결과가 아니다."
+    },
+    {
+      "cluster_id": "C06",
+      "strategy_name": "정방향 순서: C-O 결합 형성 → 작용기 변환 → C-N 결합 형성 → 작용기 변환",
+      "generic_strategy_name": "정방향 순서: C-O 결합 형성 → 작용기 변환 → C-N 결합 형성 → 작용기 변환",
+      "strategy_name_source": "generic_algorithm",
+      "description": "정방향 반응 유형 순서로 구분한 전략군",
+      "route_count": 3,
+      "route_ids": [
+        "R031",
+        "R032",
+        "R033"
+      ],
+      "forward_class_sequence": [
+        "C-O 결합 형성",
+        "작용기 변환",
+        "C-N 결합 형성",
+        "작용기 변환"
+      ],
+      "common_core_reactions": [
+        "X030",
+        "X032",
+        "X038"
+      ],
+      "common_intermediates": [
+        "CC(=O)Nc1ccc(OC2CCCCO2)cc1",
+        "Nc1ccc(OC2CCCCO2)cc1",
+        "O=[N+]([O-])c1ccc(OC2CCCCO2)cc1"
+      ],
+      "ring_systems_constructed_in_route": [],
+      "ring_systems_present_in_starting_materials": [
+        "c1ccccc1"
+      ],
+      "representative_starting_materials": [
+        {
+          "canonical_smiles": "C1=COCCC1",
+          "route_count": 3
+        },
+        {
+          "canonical_smiles": "O=[N+]([O-])c1ccc(O)cc1",
+          "route_count": 3
+        },
+        {
+          "canonical_smiles": "CC(=O)OC(C)=O",
+          "route_count": 1
+        },
+        {
+          "canonical_smiles": "CC(=O)Cl",
+          "route_count": 1
+        },
+        {
+          "canonical_smiles": "CC(=O)O",
+          "route_count": 1
+        }
+      ],
+      "route_length_distribution": {
+        "4단계": 3
+      },
+      "starting_material_count_distribution": {
+        "3종": 3
+      },
+      "potential_advantages": [],
+      "identified_limits": [],
+      "evidence": "정방향 반응 유형 순서와 경로에서 형성되는 고리 계로 묶었다",
+      "uncertainty": "반응 유형은 원자 매핑 기반 결합 변화에서 얻었다. 전략의 장점과 한계는 구조적 근거에 따른 검토 의견이며 실험 결과가 아니다."
+    },
+    {
+      "cluster_id": "C07",
+      "strategy_name": "정방향 순서: C-O 결합 형성 → C-N 결합 형성 → 작용기 변환 → 작용기 변환 → 작용기 변환",
+      "generic_strategy_name": "정방향 순서: C-O 결합 형성 → C-N 결합 형성 → 작용기 변환 → 작용기 변환 → 작용기 변환",
+      "strategy_name_source": "generic_algorithm",
+      "description": "정방향 반응 유형 순서로 구분한 전략군",
+      "route_count": 3,
+      "route_ids": [
+        "R037",
+        "R038",
+        "R039"
+      ],
+      "forward_class_sequence": [
+        "C-O 결합 형성",
+        "C-N 결합 형성",
+        "작용기 변환",
+        "작용기 변환",
+        "작용기 변환"
+      ],
+      "common_core_reactions": [
+        "X026"
+      ],
+      "common_intermediates": [
+        "CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1"
+      ],
+      "ring_systems_constructed_in_route": [],
+      "ring_systems_present_in_starting_materials": [
+        "c1ccccc1"
+      ],
+      "representative_starting_materials": [
+        {
+          "canonical_smiles": "Nc1ccc(O)cc1",
+          "route_count": 3
+        },
+        {
+          "canonical_smiles": "CC(=O)OC(C)=O",
+          "route_count": 2
+        },
+        {
+          "canonical_smiles": "O=C(O)c1ccc([N+](=O)[O-])cc1",
+          "route_count": 1
+        },
+        {
+          "canonical_smiles": "CC(=O)Cl",
+          "route_count": 1
+        },
+        {
+          "canonical_smiles": "O=C(O)c1ccccc1[N+](=O)[O-]",
+          "route_count": 1
+        },
+        {
+          "canonical_smiles": "O=C(O)c1cccc([N+](=O)[O-])c1",
+          "route_count": 1
+        }
+      ],
+      "route_length_distribution": {
+        "5단계": 3
+      },
+      "starting_material_count_distribution": {
+        "3종": 3
+      },
+      "potential_advantages": [],
+      "identified_limits": [],
+      "evidence": "정방향 반응 유형 순서와 경로에서 형성되는 고리 계로 묶었다",
+      "uncertainty": "반응 유형은 원자 매핑 기반 결합 변화에서 얻었다. 전략의 장점과 한계는 구조적 근거에 따른 검토 의견이며 실험 결과가 아니다."
+    },
+    {
+      "cluster_id": "C08",
+      "strategy_name": "단일 단계: C-O 결합 형성",
+      "generic_strategy_name": "단일 단계: C-O 결합 형성",
+      "strategy_name_source": "generic_algorithm",
+      "description": "한 단계로 목표를 만든다",
+      "route_count": 2,
+      "route_ids": [
+        "R014",
+        "R015"
+      ],
+      "forward_class_sequence": [
+        "C-O 결합 형성"
+      ],
+      "common_core_reactions": [],
+      "common_intermediates": [],
+      "ring_systems_constructed_in_route": [],
+      "ring_systems_present_in_starting_materials": [
+        "c1ccccc1"
+      ],
+      "representative_starting_materials": [
+        {
+          "canonical_smiles": "NC(N)=O",
+          "route_count": 1
+        },
+        {
+          "canonical_smiles": "CC(=O)Nc1ccc(N)cc1",
+          "route_count": 1
+        },
+        {
+          "canonical_smiles": "CC(=O)Nc1ccc(C=O)cc1",
+          "route_count": 1
+        }
+      ],
+      "route_length_distribution": {
+        "1단계": 2
+      },
+      "starting_material_count_distribution": {
+        "1종": 1,
+        "2종": 1
+      },
+      "potential_advantages": [],
+      "identified_limits": [],
+      "evidence": "정방향 반응 유형 순서와 경로에서 형성되는 고리 계로 묶었다",
+      "uncertainty": "반응 유형은 원자 매핑 기반 결합 변화에서 얻었다. 전략의 장점과 한계는 구조적 근거에 따른 검토 의견이며 실험 결과가 아니다."
+    },
+    {
+      "cluster_id": "C09",
+      "strategy_name": "정방향 순서: C-O 결합 형성 → 작용기 변환 → 작용기 변환 → 작용기 변환",
+      "generic_strategy_name": "정방향 순서: C-O 결합 형성 → 작용기 변환 → 작용기 변환 → 작용기 변환",
+      "strategy_name_source": "generic_algorithm",
+      "description": "정방향 반응 유형 순서로 구분한 전략군",
+      "route_count": 2,
+      "route_ids": [
+        "R034",
+        "R035"
+      ],
+      "forward_class_sequence": [
+        "C-O 결합 형성",
+        "작용기 변환",
+        "작용기 변환",
+        "작용기 변환"
+      ],
+      "common_core_reactions": [
+        "X026"
+      ],
+      "common_intermediates": [
+        "CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1"
+      ],
+      "ring_systems_constructed_in_route": [],
+      "ring_systems_present_in_starting_materials": [
+        "c1ccccc1"
+      ],
+      "representative_starting_materials": [
+        {
+          "canonical_smiles": "O=C(Cl)c1ccccc1",
+          "route_count": 2
+        },
+        {
+          "canonical_smiles": "CC(=O)Nc1ccc(O)cc1[N+](=O)[O-]",
+          "route_count": 1
+        },
+        {
+          "canonical_smiles": "CC(=O)Nc1ccc(O)c([N+](=O)[O-])c1",
+          "route_count": 1
+        }
+      ],
+      "route_length_distribution": {
+        "4단계": 2
+      },
+      "starting_material_count_distribution": {
+        "2종": 2
+      },
+      "potential_advantages": [],
+      "identified_limits": [],
+      "evidence": "정방향 반응 유형 순서와 경로에서 형성되는 고리 계로 묶었다",
+      "uncertainty": "반응 유형은 원자 매핑 기반 결합 변화에서 얻었다. 전략의 장점과 한계는 구조적 근거에 따른 검토 의견이며 실험 결과가 아니다."
+    },
+    {
+      "cluster_id": "C10",
+      "strategy_name": "정방향 순서: C-O 결합 형성 → 작용기 변환 → C-O 결합 형성 → C-N 결합 형성",
+      "generic_strategy_name": "정방향 순서: C-O 결합 형성 → 작용기 변환 → C-O 결합 형성 → C-N 결합 형성",
+      "strategy_name_source": "generic_algorithm",
+      "description": "정방향 반응 유형 순서로 구분한 전략군",
+      "route_count": 2,
+      "route_ids": [
+        "R041",
+        "R042"
+      ],
+      "forward_class_sequence": [
+        "C-O 결합 형성",
+        "작용기 변환",
+        "C-O 결합 형성",
+        "C-N 결합 형성"
+      ],
+      "common_core_reactions": [
+        "X063",
+        "X067",
+        "X068"
+      ],
+      "common_intermediates": [
+        "CC(=O)OCc1c2ccccc2c(C=O)c2ccccc12",
+        "CC(=O)OCc1c2ccccc2c(CO)c2ccccc12",
+        "CC(=O)OCc1c2ccccc2c(COC(C)=O)c2ccccc12"
+      ],
+      "ring_systems_constructed_in_route": [],
+      "ring_systems_present_in_starting_materials": [
+        "c1ccccc1"
+      ],
+      "representative_starting_materials": [
+        {
+          "canonical_smiles": "Nc1ccc(O)cc1",
+          "route_count": 2
+        },
+        {
+          "canonical_smiles": "CC(=O)OC(C)=O",
+          "route_count": 2
+        },
+        {
+          "canonical_smiles": "O=Cc1c2ccccc2c(CO)c2ccccc12",
+          "route_count": 2
+        },
+        {
+          "canonical_smiles": "CCOC(C)=O",
+          "route_count": 1
+        }
+      ],
+      "route_length_distribution": {
+        "4단계": 2
+      },
+      "starting_material_count_distribution": {
+        "3종": 1,
+        "4종": 1
+      },
+      "potential_advantages": [],
+      "identified_limits": [],
+      "evidence": "정방향 반응 유형 순서와 경로에서 형성되는 고리 계로 묶었다",
+      "uncertainty": "반응 유형은 원자 매핑 기반 결합 변화에서 얻었다. 전략의 장점과 한계는 구조적 근거에 따른 검토 의견이며 실험 결과가 아니다."
+    },
+    {
+      "cluster_id": "C11",
+      "strategy_name": "정방향 순서: 작용기 변환 → C-O 결합 형성 → 작용기 변환 → C-O 결합 형성 → C-N 결합 형성",
+      "generic_strategy_name": "정방향 순서: 작용기 변환 → C-O 결합 형성 → 작용기 변환 → C-O 결합 형성 → C-N 결합 형성",
+      "strategy_name_source": "generic_algorithm",
+      "description": "정방향 반응 유형 순서로 구분한 전략군",
+      "route_count": 2,
+      "route_ids": [
+        "R043",
+        "R044"
+      ],
+      "forward_class_sequence": [
+        "작용기 변환",
+        "C-O 결합 형성",
+        "작용기 변환",
+        "C-O 결합 형성",
+        "C-N 결합 형성"
+      ],
+      "common_core_reactions": [
+        "X063",
+        "X067",
+        "X068",
+        "X070"
+      ],
+      "common_intermediates": [
+        "CC(=O)OCc1c2ccccc2c(C=O)c2ccccc12",
+        "CC(=O)OCc1c2ccccc2c(CO)c2ccccc12",
+        "CC(=O)OCc1c2ccccc2c(COC(C)=O)c2ccccc12",
+        "O=Cc1c2ccccc2c(CO)c2ccccc12"
+      ],
+      "ring_systems_constructed_in_route": [],
+      "ring_systems_present_in_starting_materials": [
+        "c1ccccc1"
+      ],
+      "representative_starting_materials": [
+        {
+          "canonical_smiles": "Nc1ccc(O)cc1",
+          "route_count": 2
+        },
+        {
+          "canonical_smiles": "CC(=O)OC(C)=O",
+          "route_count": 2
+        },
+        {
+          "canonical_smiles": "O=Cc1c2ccccc2c(C=O)c2ccccc12",
+          "route_count": 2
+        },
+        {
+          "canonical_smiles": "CCOC(C)=O",
+          "route_count": 1
+        }
+      ],
+      "route_length_distribution": {
+        "5단계": 2
+      },
+      "starting_material_count_distribution": {
+        "3종": 1,
+        "4종": 1
+      },
+      "potential_advantages": [],
+      "identified_limits": [],
+      "evidence": "정방향 반응 유형 순서와 경로에서 형성되는 고리 계로 묶었다",
+      "uncertainty": "반응 유형은 원자 매핑 기반 결합 변화에서 얻었다. 전략의 장점과 한계는 구조적 근거에 따른 검토 의견이며 실험 결과가 아니다."
+    },
+    {
+      "cluster_id": "C12",
+      "strategy_name": "정방향 순서: 작용기 변환 → C-O 결합 형성 → C-N 결합 형성",
+      "generic_strategy_name": "정방향 순서: 작용기 변환 → C-O 결합 형성 → C-N 결합 형성",
+      "strategy_name_source": "generic_algorithm",
+      "description": "정방향 반응 유형 순서로 구분한 전략군",
+      "route_count": 2,
+      "route_ids": [
+        "R049",
+        "R050"
+      ],
+      "forward_class_sequence": [
+        "작용기 변환",
+        "C-O 결합 형성",
+        "C-N 결합 형성"
+      ],
+      "common_core_reactions": [
+        "X063",
+        "X067"
+      ],
+      "common_intermediates": [
+        "CC(=O)OCc1c2ccccc2c(CO)c2ccccc12",
+        "CC(=O)OCc1c2ccccc2c(COC(C)=O)c2ccccc12"
+      ],
+      "ring_systems_constructed_in_route": [],
+      "ring_systems_present_in_starting_materials": [
+        "c1ccccc1"
+      ],
+      "representative_starting_materials": [
+        {
+          "canonical_smiles": "Nc1ccc(O)cc1",
+          "route_count": 2
+        },
+        {
+          "canonical_smiles": "CC(=O)OCc1c2ccccc2c(C=O)c2ccccc12",
+          "route_count": 2
+        },
+        {
+          "canonical_smiles": "CC(=O)OC(C)=O",
+          "route_count": 1
+        },
+        {
+          "canonical_smiles": "CCOC(C)=O",
+          "route_count": 1
+        }
+      ],
+      "route_length_distribution": {
+        "3단계": 2
+      },
+      "starting_material_count_distribution": {
+        "3종": 2
+      },
+      "potential_advantages": [],
+      "identified_limits": [],
+      "evidence": "정방향 반응 유형 순서와 경로에서 형성되는 고리 계로 묶었다",
+      "uncertainty": "반응 유형은 원자 매핑 기반 결합 변화에서 얻었다. 전략의 장점과 한계는 구조적 근거에 따른 검토 의견이며 실험 결과가 아니다."
+    },
+    {
+      "cluster_id": "C13",
+      "strategy_name": "정방향 순서: 작용기 변환 → 작용기 변환",
+      "generic_strategy_name": "정방향 순서: 작용기 변환 → 작용기 변환",
+      "strategy_name_source": "generic_algorithm",
+      "description": "정방향 반응 유형 순서로 구분한 전략군",
+      "route_count": 1,
+      "route_ids": [
+        "R022"
+      ],
+      "forward_class_sequence": [
+        "작용기 변환",
+        "작용기 변환"
+      ],
+      "common_core_reactions": [
+        "X019",
+        "X023"
+      ],
+      "common_intermediates": [
+        "CC(=O)Nc1ccc(O)cc1Br"
+      ],
+      "ring_systems_constructed_in_route": [],
+      "ring_systems_present_in_starting_materials": [
+        "c1ccccc1"
+      ],
+      "representative_starting_materials": [
+        {
+          "canonical_smiles": "COc1ccc(NC(C)=O)c(Br)c1",
+          "route_count": 1
+        }
+      ],
+      "route_length_distribution": {
+        "2단계": 1
+      },
+      "starting_material_count_distribution": {
+        "1종": 1
+      },
+      "potential_advantages": [],
+      "identified_limits": [],
+      "evidence": "정방향 반응 유형 순서와 경로에서 형성되는 고리 계로 묶었다",
+      "uncertainty": "반응 유형은 원자 매핑 기반 결합 변화에서 얻었다. 전략의 장점과 한계는 구조적 근거에 따른 검토 의견이며 실험 결과가 아니다."
+    },
+    {
+      "cluster_id": "C14",
+      "strategy_name": "정방향 순서: 작용기 변환 → C-O 결합 형성",
+      "generic_strategy_name": "정방향 순서: 작용기 변환 → C-O 결합 형성",
+      "strategy_name_source": "generic_algorithm",
+      "description": "정방향 반응 유형 순서로 구분한 전략군",
+      "route_count": 1,
+      "route_ids": [
+        "R023"
+      ],
+      "forward_class_sequence": [
+        "작용기 변환",
+        "C-O 결합 형성"
+      ],
+      "common_core_reactions": [
+        "X024",
+        "X025"
+      ],
+      "common_intermediates": [
+        "O=NO"
+      ],
+      "ring_systems_constructed_in_route": [],
+      "ring_systems_present_in_starting_materials": [
+        "c1ccccc1"
+      ],
+      "representative_starting_materials": [
+        {
+          "canonical_smiles": "O=NOCc1ccccc1",
+          "route_count": 1
+        },
+        {
+          "canonical_smiles": "CC(=O)Nc1ccc(N)cc1",
+          "route_count": 1
+        }
+      ],
+      "route_length_distribution": {
+        "2단계": 1
+      },
+      "starting_material_count_distribution": {
+        "2종": 1
+      },
+      "potential_advantages": [],
+      "identified_limits": [],
+      "evidence": "정방향 반응 유형 순서와 경로에서 형성되는 고리 계로 묶었다",
+      "uncertainty": "반응 유형은 원자 매핑 기반 결합 변화에서 얻었다. 전략의 장점과 한계는 구조적 근거에 따른 검토 의견이며 실험 결과가 아니다."
+    },
+    {
+      "cluster_id": "C15",
+      "strategy_name": "정방향 순서: C-O 결합 형성 → 작용기 변환 → C-N 결합 형성 → 작용기 변환 → 작용기 변환",
+      "generic_strategy_name": "정방향 순서: C-O 결합 형성 → 작용기 변환 → C-N 결합 형성 → 작용기 변환 → 작용기 변환",
+      "strategy_name_source": "generic_algorithm",
+      "description": "정방향 반응 유형 순서로 구분한 전략군",
+      "route_count": 1,
+      "route_ids": [
+        "R036"
+      ],
+      "forward_class_sequence": [
+        "C-O 결합 형성",
+        "작용기 변환",
+        "C-N 결합 형성",
+        "작용기 변환",
+        "작용기 변환"
+      ],
+      "common_core_reactions": [
+        "X019",
+        "X047",
+        "X048",
+        "X049",
+        "X050"
+      ],
+      "common_intermediates": [
+        "CC(=O)Nc1ccc(O)cc1Br",
+        "CC(=O)Nc1ccc(OCc2ccccc2)cc1Br",
+        "Nc1ccc(OCc2ccccc2)cc1Br",
+        "O=[N+]([O-])c1ccc(OCc2ccccc2)cc1Br"
+      ],
+      "ring_systems_constructed_in_route": [],
+      "ring_systems_present_in_starting_materials": [
+        "c1ccccc1"
+      ],
+      "representative_starting_materials": [
+        {
+          "canonical_smiles": "CC(=O)Cl",
+          "route_count": 1
+        },
+        {
+          "canonical_smiles": "OCc1ccccc1",
+          "route_count": 1
+        },
+        {
+          "canonical_smiles": "O=[N+]([O-])c1ccc(F)cc1Br",
+          "route_count": 1
+        }
+      ],
+      "route_length_distribution": {
+        "5단계": 1
+      },
+      "starting_material_count_distribution": {
+        "3종": 1
+      },
+      "potential_advantages": [],
+      "identified_limits": [],
+      "evidence": "정방향 반응 유형 순서와 경로에서 형성되는 고리 계로 묶었다",
+      "uncertainty": "반응 유형은 원자 매핑 기반 결합 변화에서 얻었다. 전략의 장점과 한계는 구조적 근거에 따른 검토 의견이며 실험 결과가 아니다."
+    },
+    {
+      "cluster_id": "C16",
+      "strategy_name": "정방향 순서: C-O 결합 형성 → C-O 결합 형성 → C-N 결합 형성",
+      "generic_strategy_name": "정방향 순서: C-O 결합 형성 → C-O 결합 형성 → C-N 결합 형성",
+      "strategy_name_source": "generic_algorithm",
+      "description": "정방향 반응 유형 순서로 구분한 전략군",
+      "route_count": 1,
+      "route_ids": [
+        "R040"
+      ],
+      "forward_class_sequence": [
+        "C-O 결합 형성",
+        "C-O 결합 형성",
+        "C-N 결합 형성"
+      ],
+      "common_core_reactions": [
+        "X063",
+        "X064",
+        "X065"
+      ],
+      "common_intermediates": [
+        "CC(=O)OCc1c2ccccc2c(CBr)c2ccccc12",
+        "CC(=O)OCc1c2ccccc2c(COC(C)=O)c2ccccc12"
+      ],
+      "ring_systems_constructed_in_route": [],
+      "ring_systems_present_in_starting_materials": [
+        "c1ccccc1"
+      ],
+      "representative_starting_materials": [
+        {
+          "canonical_smiles": "Nc1ccc(O)cc1",
+          "route_count": 1
+        },
+        {
+          "canonical_smiles": "CC(=O)O",
+          "route_count": 1
+        },
+        {
+          "canonical_smiles": "BrCc1c2ccccc2c(CBr)c2ccccc12",
+          "route_count": 1
+        }
+      ],
+      "route_length_distribution": {
+        "3단계": 1
+      },
+      "starting_material_count_distribution": {
+        "3종": 1
+      },
+      "potential_advantages": [],
+      "identified_limits": [],
+      "evidence": "정방향 반응 유형 순서와 경로에서 형성되는 고리 계로 묶었다",
+      "uncertainty": "반응 유형은 원자 매핑 기반 결합 변화에서 얻었다. 전략의 장점과 한계는 구조적 근거에 따른 검토 의견이며 실험 결과가 아니다."
+    }
+  ],
+  "route_assignments": [
+    {
+      "route_id": "R001",
+      "cluster_id": "C01",
+      "strategy_name": "단일 단계: C-N 결합 형성",
+      "strategy_name_source": "generic_algorithm",
+      "forward_class_sequence": "C-N 결합 형성",
+      "forward_leaving_groups": "O",
+      "total_reaction_count": 1,
+      "longest_linear_sequence": 1,
+      "piperazine_ring_constructed": null,
+      "ring_systems_constructed_in_route": "",
+      "starting_material_count": 2
+    },
+    {
+      "route_id": "R002",
+      "cluster_id": "C01",
+      "strategy_name": "단일 단계: C-N 결합 형성",
+      "strategy_name_source": "generic_algorithm",
+      "forward_class_sequence": "C-N 결합 형성",
+      "forward_leaving_groups": "O,O",
+      "total_reaction_count": 1,
+      "longest_linear_sequence": 1,
+      "piperazine_ring_constructed": null,
+      "ring_systems_constructed_in_route": "",
+      "starting_material_count": 2
+    },
+    {
+      "route_id": "R003",
+      "cluster_id": "C02",
+      "strategy_name": "단일 단계: 작용기 변환",
+      "strategy_name_source": "generic_algorithm",
+      "forward_class_sequence": "작용기 변환",
+      "forward_leaving_groups": "unknown",
+      "total_reaction_count": 1,
+      "longest_linear_sequence": 1,
+      "piperazine_ring_constructed": null,
+      "ring_systems_constructed_in_route": "",
+      "starting_material_count": 1
+    },
+    {
+      "route_id": "R004",
+      "cluster_id": "C01",
+      "strategy_name": "단일 단계: C-N 결합 형성",
+      "strategy_name_source": "generic_algorithm",
+      "forward_class_sequence": "C-N 결합 형성",
+      "forward_leaving_groups": "Cl",
+      "total_reaction_count": 1,
+      "longest_linear_sequence": 1,
+      "piperazine_ring_constructed": null,
+      "ring_systems_constructed_in_route": "",
+      "starting_material_count": 2
+    },
+    {
+      "route_id": "R005",
+      "cluster_id": "C02",
+      "strategy_name": "단일 단계: 작용기 변환",
+      "strategy_name_source": "generic_algorithm",
+      "forward_class_sequence": "작용기 변환",
+      "forward_leaving_groups": "unknown",
+      "total_reaction_count": 1,
+      "longest_linear_sequence": 1,
+      "piperazine_ring_constructed": null,
+      "ring_systems_constructed_in_route": "",
+      "starting_material_count": 1
+    },
+    {
+      "route_id": "R006",
+      "cluster_id": "C02",
+      "strategy_name": "단일 단계: 작용기 변환",
+      "strategy_name_source": "generic_algorithm",
+      "forward_class_sequence": "작용기 변환",
+      "forward_leaving_groups": "unknown",
+      "total_reaction_count": 1,
+      "longest_linear_sequence": 1,
+      "piperazine_ring_constructed": null,
+      "ring_systems_constructed_in_route": "",
+      "starting_material_count": 1
+    },
+    {
+      "route_id": "R007",
+      "cluster_id": "C02",
+      "strategy_name": "단일 단계: 작용기 변환",
+      "strategy_name_source": "generic_algorithm",
+      "forward_class_sequence": "작용기 변환",
+      "forward_leaving_groups": "unknown",
+      "total_reaction_count": 1,
+      "longest_linear_sequence": 1,
+      "piperazine_ring_constructed": null,
+      "ring_systems_constructed_in_route": "",
+      "starting_material_count": 1
+    },
+    {
+      "route_id": "R008",
+      "cluster_id": "C01",
+      "strategy_name": "단일 단계: C-N 결합 형성",
+      "strategy_name_source": "generic_algorithm",
+      "forward_class_sequence": "C-N 결합 형성",
+      "forward_leaving_groups": "O,O",
+      "total_reaction_count": 1,
+      "longest_linear_sequence": 1,
+      "piperazine_ring_constructed": null,
+      "ring_systems_constructed_in_route": "",
+      "starting_material_count": 2
+    },
+    {
+      "route_id": "R009",
+      "cluster_id": "C01",
+      "strategy_name": "단일 단계: C-N 결합 형성",
+      "strategy_name_source": "generic_algorithm",
+      "forward_class_sequence": "C-N 결합 형성",
+      "forward_leaving_groups": "O",
+      "total_reaction_count": 1,
+      "longest_linear_sequence": 1,
+      "piperazine_ring_constructed": null,
+      "ring_systems_constructed_in_route": "",
+      "starting_material_count": 2
+    },
+    {
+      "route_id": "R010",
+      "cluster_id": "C02",
+      "strategy_name": "단일 단계: 작용기 변환",
+      "strategy_name_source": "generic_algorithm",
+      "forward_class_sequence": "작용기 변환",
+      "forward_leaving_groups": "unknown",
+      "total_reaction_count": 1,
+      "longest_linear_sequence": 1,
+      "piperazine_ring_constructed": null,
+      "ring_systems_constructed_in_route": "",
+      "starting_material_count": 1
+    },
+    {
+      "route_id": "R011",
+      "cluster_id": "C01",
+      "strategy_name": "단일 단계: C-N 결합 형성",
+      "strategy_name_source": "generic_algorithm",
+      "forward_class_sequence": "C-N 결합 형성",
+      "forward_leaving_groups": "Br",
+      "total_reaction_count": 1,
+      "longest_linear_sequence": 1,
+      "piperazine_ring_constructed": null,
+      "ring_systems_constructed_in_route": "",
+      "starting_material_count": 2
+    },
+    {
+      "route_id": "R012",
+      "cluster_id": "C01",
+      "strategy_name": "단일 단계: C-N 결합 형성",
+      "strategy_name_source": "generic_algorithm",
+      "forward_class_sequence": "C-N 결합 형성",
+      "forward_leaving_groups": "Cl,O",
+      "total_reaction_count": 1,
+      "longest_linear_sequence": 1,
+      "piperazine_ring_constructed": null,
+      "ring_systems_constructed_in_route": "",
+      "starting_material_count": 2
+    },
+    {
+      "route_id": "R013",
+      "cluster_id": "C02",
+      "strategy_name": "단일 단계: 작용기 변환",
+      "strategy_name_source": "generic_algorithm",
+      "forward_class_sequence": "작용기 변환",
+      "forward_leaving_groups": "unknown",
+      "total_reaction_count": 1,
+      "longest_linear_sequence": 1,
+      "piperazine_ring_constructed": null,
+      "ring_systems_constructed_in_route": "",
+      "starting_material_count": 1
+    },
+    {
+      "route_id": "R014",
+      "cluster_id": "C08",
+      "strategy_name": "단일 단계: C-O 결합 형성",
+      "strategy_name_source": "generic_algorithm",
+      "forward_class_sequence": "C-O 결합 형성",
+      "forward_leaving_groups": "C,N",
+      "total_reaction_count": 1,
+      "longest_linear_sequence": 1,
+      "piperazine_ring_constructed": null,
+      "ring_systems_constructed_in_route": "",
+      "starting_material_count": 2
+    },
+    {
+      "route_id": "R015",
+      "cluster_id": "C08",
+      "strategy_name": "단일 단계: C-O 결합 형성",
+      "strategy_name_source": "generic_algorithm",
+      "forward_class_sequence": "C-O 결합 형성",
+      "forward_leaving_groups": "C,C",
+      "total_reaction_count": 1,
+      "longest_linear_sequence": 1,
+      "piperazine_ring_constructed": null,
+      "ring_systems_constructed_in_route": "",
+      "starting_material_count": 1
+    },
+    {
+      "route_id": "R016",
+      "cluster_id": "C01",
+      "strategy_name": "단일 단계: C-N 결합 형성",
+      "strategy_name_source": "generic_algorithm",
+      "forward_class_sequence": "C-N 결합 형성",
+      "forward_leaving_groups": "N",
+      "total_reaction_count": 1,
+      "longest_linear_sequence": 1,
+      "piperazine_ring_constructed": null,
+      "ring_systems_constructed_in_route": "",
+      "starting_material_count": 2
+    },
+    {
+      "route_id": "R017",
+      "cluster_id": "C02",
+      "strategy_name": "단일 단계: 작용기 변환",
+      "strategy_name_source": "generic_algorithm",
+      "forward_class_sequence": "작용기 변환",
+      "forward_leaving_groups": "unknown",
+      "total_reaction_count": 1,
+      "longest_linear_sequence": 1,
+      "piperazine_ring_constructed": null,
+      "ring_systems_constructed_in_route": "",
+      "starting_material_count": 1
+    },
+    {
+      "route_id": "R018",
+      "cluster_id": "C02",
+      "strategy_name": "단일 단계: 작용기 변환",
+      "strategy_name_source": "generic_algorithm",
+      "forward_class_sequence": "작용기 변환",
+      "forward_leaving_groups": "unknown",
+      "total_reaction_count": 1,
+      "longest_linear_sequence": 1,
+      "piperazine_ring_constructed": null,
+      "ring_systems_constructed_in_route": "",
+      "starting_material_count": 1
+    },
+    {
+      "route_id": "R019",
+      "cluster_id": "C03",
+      "strategy_name": "정방향 순서: C-N 결합 형성 → 작용기 변환",
+      "strategy_name_source": "generic_algorithm",
+      "forward_class_sequence": "C-N 결합 형성 → 작용기 변환",
+      "forward_leaving_groups": "O,unknown",
+      "total_reaction_count": 2,
+      "longest_linear_sequence": 2,
+      "piperazine_ring_constructed": null,
+      "ring_systems_constructed_in_route": "",
+      "starting_material_count": 2
+    },
+    {
+      "route_id": "R020",
+      "cluster_id": "C03",
+      "strategy_name": "정방향 순서: C-N 결합 형성 → 작용기 변환",
+      "strategy_name_source": "generic_algorithm",
+      "forward_class_sequence": "C-N 결합 형성 → 작용기 변환",
+      "forward_leaving_groups": "Cl,unknown",
+      "total_reaction_count": 2,
+      "longest_linear_sequence": 2,
+      "piperazine_ring_constructed": null,
+      "ring_systems_constructed_in_route": "",
+      "starting_material_count": 2
+    },
+    {
+      "route_id": "R021",
+      "cluster_id": "C03",
+      "strategy_name": "정방향 순서: C-N 결합 형성 → 작용기 변환",
+      "strategy_name_source": "generic_algorithm",
+      "forward_class_sequence": "C-N 결합 형성 → 작용기 변환",
+      "forward_leaving_groups": "O,O,unknown",
+      "total_reaction_count": 2,
+      "longest_linear_sequence": 2,
+      "piperazine_ring_constructed": null,
+      "ring_systems_constructed_in_route": "",
+      "starting_material_count": 2
+    },
+    {
+      "route_id": "R022",
+      "cluster_id": "C13",
+      "strategy_name": "정방향 순서: 작용기 변환 → 작용기 변환",
+      "strategy_name_source": "generic_algorithm",
+      "forward_class_sequence": "작용기 변환 → 작용기 변환",
+      "forward_leaving_groups": "unknown,unknown",
+      "total_reaction_count": 2,
+      "longest_linear_sequence": 2,
+      "piperazine_ring_constructed": null,
+      "ring_systems_constructed_in_route": "",
+      "starting_material_count": 1
+    },
+    {
+      "route_id": "R023",
+      "cluster_id": "C14",
+      "strategy_name": "정방향 순서: 작용기 변환 → C-O 결합 형성",
+      "strategy_name_source": "generic_algorithm",
+      "forward_class_sequence": "작용기 변환 → C-O 결합 형성",
+      "forward_leaving_groups": "unknown,N,N",
+      "total_reaction_count": 2,
+      "longest_linear_sequence": 2,
+      "piperazine_ring_constructed": null,
+      "ring_systems_constructed_in_route": "",
+      "starting_material_count": 2
+    },
+    {
+      "route_id": "R024",
+      "cluster_id": "C03",
+      "strategy_name": "정방향 순서: C-N 결합 형성 → 작용기 변환",
+      "strategy_name_source": "generic_algorithm",
+      "forward_class_sequence": "C-N 결합 형성 → 작용기 변환",
+      "forward_leaving_groups": "O,unknown",
+      "total_reaction_count": 2,
+      "longest_linear_sequence": 2,
+      "piperazine_ring_constructed": null,
+      "ring_systems_constructed_in_route": "",
+      "starting_material_count": 2
+    },
+    {
+      "route_id": "R025",
+      "cluster_id": "C03",
+      "strategy_name": "정방향 순서: C-N 결합 형성 → 작용기 변환",
+      "strategy_name_source": "generic_algorithm",
+      "forward_class_sequence": "C-N 결합 형성 → 작용기 변환",
+      "forward_leaving_groups": "Cl,unknown",
+      "total_reaction_count": 2,
+      "longest_linear_sequence": 2,
+      "piperazine_ring_constructed": null,
+      "ring_systems_constructed_in_route": "",
+      "starting_material_count": 2
+    },
+    {
+      "route_id": "R026",
+      "cluster_id": "C03",
+      "strategy_name": "정방향 순서: C-N 결합 형성 → 작용기 변환",
+      "strategy_name_source": "generic_algorithm",
+      "forward_class_sequence": "C-N 결합 형성 → 작용기 변환",
+      "forward_leaving_groups": "O,O,unknown",
+      "total_reaction_count": 2,
+      "longest_linear_sequence": 2,
+      "piperazine_ring_constructed": null,
+      "ring_systems_constructed_in_route": "",
+      "starting_material_count": 2
+    },
+    {
+      "route_id": "R027",
+      "cluster_id": "C04",
+      "strategy_name": "정방향 순서: C-O 결합 형성 → C-N 결합 형성 → 작용기 변환",
+      "strategy_name_source": "generic_algorithm",
+      "forward_class_sequence": "C-O 결합 형성 → C-N 결합 형성 → 작용기 변환",
+      "forward_leaving_groups": "-,O,O,unknown",
+      "total_reaction_count": 3,
+      "longest_linear_sequence": 3,
+      "piperazine_ring_constructed": null,
+      "ring_systems_constructed_in_route": "",
+      "starting_material_count": 3
+    },
+    {
+      "route_id": "R028",
+      "cluster_id": "C04",
+      "strategy_name": "정방향 순서: C-O 결합 형성 → C-N 결합 형성 → 작용기 변환",
+      "strategy_name_source": "generic_algorithm",
+      "forward_class_sequence": "C-O 결합 형성 → C-N 결합 형성 → 작용기 변환",
+      "forward_leaving_groups": "-,O,O,unknown",
+      "total_reaction_count": 3,
+      "longest_linear_sequence": 3,
+      "piperazine_ring_constructed": null,
+      "ring_systems_constructed_in_route": "",
+      "starting_material_count": 3
+    },
+    {
+      "route_id": "R029",
+      "cluster_id": "C04",
+      "strategy_name": "정방향 순서: C-O 결합 형성 → C-N 결합 형성 → 작용기 변환",
+      "strategy_name_source": "generic_algorithm",
+      "forward_class_sequence": "C-O 결합 형성 → C-N 결합 형성 → 작용기 변환",
+      "forward_leaving_groups": "-,Cl,O,unknown",
+      "total_reaction_count": 3,
+      "longest_linear_sequence": 3,
+      "piperazine_ring_constructed": null,
+      "ring_systems_constructed_in_route": "",
+      "starting_material_count": 3
+    },
+    {
+      "route_id": "R030",
+      "cluster_id": "C04",
+      "strategy_name": "정방향 순서: C-O 결합 형성 → C-N 결합 형성 → 작용기 변환",
+      "strategy_name_source": "generic_algorithm",
+      "forward_class_sequence": "C-O 결합 형성 → C-N 결합 형성 → 작용기 변환",
+      "forward_leaving_groups": "Cl,Br,unknown",
+      "total_reaction_count": 3,
+      "longest_linear_sequence": 3,
+      "piperazine_ring_constructed": null,
+      "ring_systems_constructed_in_route": "",
+      "starting_material_count": 3
+    },
+    {
+      "route_id": "R031",
+      "cluster_id": "C06",
+      "strategy_name": "정방향 순서: C-O 결합 형성 → 작용기 변환 → C-N 결합 형성 → 작용기 변환",
+      "strategy_name_source": "generic_algorithm",
+      "forward_class_sequence": "C-O 결합 형성 → 작용기 변환 → C-N 결합 형성 → 작용기 변환",
+      "forward_leaving_groups": "-,unknown,O,unknown",
+      "total_reaction_count": 4,
+      "longest_linear_sequence": 4,
+      "piperazine_ring_constructed": null,
+      "ring_systems_constructed_in_route": "",
+      "starting_material_count": 3
+    },
+    {
+      "route_id": "R032",
+      "cluster_id": "C06",
+      "strategy_name": "정방향 순서: C-O 결합 형성 → 작용기 변환 → C-N 결합 형성 → 작용기 변환",
+      "strategy_name_source": "generic_algorithm",
+      "forward_class_sequence": "C-O 결합 형성 → 작용기 변환 → C-N 결합 형성 → 작용기 변환",
+      "forward_leaving_groups": "-,unknown,Cl,unknown",
+      "total_reaction_count": 4,
+      "longest_linear_sequence": 4,
+      "piperazine_ring_constructed": null,
+      "ring_systems_constructed_in_route": "",
+      "starting_material_count": 3
+    },
+    {
+      "route_id": "R033",
+      "cluster_id": "C06",
+      "strategy_name": "정방향 순서: C-O 결합 형성 → 작용기 변환 → C-N 결합 형성 → 작용기 변환",
+      "strategy_name_source": "generic_algorithm",
+      "forward_class_sequence": "C-O 결합 형성 → 작용기 변환 → C-N 결합 형성 → 작용기 변환",
+      "forward_leaving_groups": "-,unknown,O,unknown",
+      "total_reaction_count": 4,
+      "longest_linear_sequence": 4,
+      "piperazine_ring_constructed": null,
+      "ring_systems_constructed_in_route": "",
+      "starting_material_count": 3
+    },
+    {
+      "route_id": "R034",
+      "cluster_id": "C09",
+      "strategy_name": "정방향 순서: C-O 결합 형성 → 작용기 변환 → 작용기 변환 → 작용기 변환",
+      "strategy_name_source": "generic_algorithm",
+      "forward_class_sequence": "C-O 결합 형성 → 작용기 변환 → 작용기 변환 → 작용기 변환",
+      "forward_leaving_groups": "Cl,unknown,unknown,unknown",
+      "total_reaction_count": 4,
+      "longest_linear_sequence": 4,
+      "piperazine_ring_constructed": null,
+      "ring_systems_constructed_in_route": "",
+      "starting_material_count": 2
+    },
+    {
+      "route_id": "R035",
+      "cluster_id": "C09",
+      "strategy_name": "정방향 순서: C-O 결합 형성 → 작용기 변환 → 작용기 변환 → 작용기 변환",
+      "strategy_name_source": "generic_algorithm",
+      "forward_class_sequence": "C-O 결합 형성 → 작용기 변환 → 작용기 변환 → 작용기 변환",
+      "forward_leaving_groups": "Cl,unknown,unknown,unknown",
+      "total_reaction_count": 4,
+      "longest_linear_sequence": 4,
+      "piperazine_ring_constructed": null,
+      "ring_systems_constructed_in_route": "",
+      "starting_material_count": 2
+    },
+    {
+      "route_id": "R036",
+      "cluster_id": "C15",
+      "strategy_name": "정방향 순서: C-O 결합 형성 → 작용기 변환 → C-N 결합 형성 → 작용기 변환 → 작용기 변환",
+      "strategy_name_source": "generic_algorithm",
+      "forward_class_sequence": "C-O 결합 형성 → 작용기 변환 → C-N 결합 형성 → 작용기 변환 → 작용기 변환",
+      "forward_leaving_groups": "F,unknown,Cl,unknown,unknown",
+      "total_reaction_count": 5,
+      "longest_linear_sequence": 5,
+      "piperazine_ring_constructed": null,
+      "ring_systems_constructed_in_route": "",
+      "starting_material_count": 3
+    },
+    {
+      "route_id": "R037",
+      "cluster_id": "C07",
+      "strategy_name": "정방향 순서: C-O 결합 형성 → C-N 결합 형성 → 작용기 변환 → 작용기 변환 → 작용기 변환",
+      "strategy_name_source": "generic_algorithm",
+      "forward_class_sequence": "C-O 결합 형성 → C-N 결합 형성 → 작용기 변환 → 작용기 변환 → 작용기 변환",
+      "forward_leaving_groups": "O,O,unknown,unknown,unknown",
+      "total_reaction_count": 5,
+      "longest_linear_sequence": 5,
+      "piperazine_ring_constructed": null,
+      "ring_systems_constructed_in_route": "",
+      "starting_material_count": 3
+    },
+    {
+      "route_id": "R038",
+      "cluster_id": "C07",
+      "strategy_name": "정방향 순서: C-O 결합 형성 → C-N 결합 형성 → 작용기 변환 → 작용기 변환 → 작용기 변환",
+      "strategy_name_source": "generic_algorithm",
+      "forward_class_sequence": "C-O 결합 형성 → C-N 결합 형성 → 작용기 변환 → 작용기 변환 → 작용기 변환",
+      "forward_leaving_groups": "O,Cl,unknown,unknown,unknown",
+      "total_reaction_count": 5,
+      "longest_linear_sequence": 5,
+      "piperazine_ring_constructed": null,
+      "ring_systems_constructed_in_route": "",
+      "starting_material_count": 3
+    },
+    {
+      "route_id": "R039",
+      "cluster_id": "C07",
+      "strategy_name": "정방향 순서: C-O 결합 형성 → C-N 결합 형성 → 작용기 변환 → 작용기 변환 → 작용기 변환",
+      "strategy_name_source": "generic_algorithm",
+      "forward_class_sequence": "C-O 결합 형성 → C-N 결합 형성 → 작용기 변환 → 작용기 변환 → 작용기 변환",
+      "forward_leaving_groups": "O,O,unknown,unknown,unknown",
+      "total_reaction_count": 5,
+      "longest_linear_sequence": 5,
+      "piperazine_ring_constructed": null,
+      "ring_systems_constructed_in_route": "",
+      "starting_material_count": 3
+    },
+    {
+      "route_id": "R040",
+      "cluster_id": "C16",
+      "strategy_name": "정방향 순서: C-O 결합 형성 → C-O 결합 형성 → C-N 결합 형성",
+      "strategy_name_source": "generic_algorithm",
+      "forward_class_sequence": "C-O 결합 형성 → C-O 결합 형성 → C-N 결합 형성",
+      "forward_leaving_groups": "Br,Br,O",
+      "total_reaction_count": 3,
+      "longest_linear_sequence": 3,
+      "piperazine_ring_constructed": null,
+      "ring_systems_constructed_in_route": "",
+      "starting_material_count": 3
+    },
+    {
+      "route_id": "R041",
+      "cluster_id": "C10",
+      "strategy_name": "정방향 순서: C-O 결합 형성 → 작용기 변환 → C-O 결합 형성 → C-N 결합 형성",
+      "strategy_name_source": "generic_algorithm",
+      "forward_class_sequence": "C-O 결합 형성 → 작용기 변환 → C-O 결합 형성 → C-N 결합 형성",
+      "forward_leaving_groups": "O,-,O,O",
+      "total_reaction_count": 4,
+      "longest_linear_sequence": 4,
+      "piperazine_ring_constructed": null,
+      "ring_systems_constructed_in_route": "",
+      "starting_material_count": 3
+    },
+    {
+      "route_id": "R042",
+      "cluster_id": "C10",
+      "strategy_name": "정방향 순서: C-O 결합 형성 → 작용기 변환 → C-O 결합 형성 → C-N 결합 형성",
+      "strategy_name_source": "generic_algorithm",
+      "forward_class_sequence": "C-O 결합 형성 → 작용기 변환 → C-O 결합 형성 → C-N 결합 형성",
+      "forward_leaving_groups": "O,-,O,O",
+      "total_reaction_count": 4,
+      "longest_linear_sequence": 4,
+      "piperazine_ring_constructed": null,
+      "ring_systems_constructed_in_route": "",
+      "starting_material_count": 4
+    },
+    {
+      "route_id": "R043",
+      "cluster_id": "C11",
+      "strategy_name": "정방향 순서: 작용기 변환 → C-O 결합 형성 → 작용기 변환 → C-O 결합 형성 → C-N 결합 형성",
+      "strategy_name_source": "generic_algorithm",
+      "forward_class_sequence": "작용기 변환 → C-O 결합 형성 → 작용기 변환 → C-O 결합 형성 → C-N 결합 형성",
+      "forward_leaving_groups": "-,O,-,O,O",
+      "total_reaction_count": 5,
+      "longest_linear_sequence": 5,
+      "piperazine_ring_constructed": null,
+      "ring_systems_constructed_in_route": "",
+      "starting_material_count": 3
+    },
+    {
+      "route_id": "R044",
+      "cluster_id": "C11",
+      "strategy_name": "정방향 순서: 작용기 변환 → C-O 결합 형성 → 작용기 변환 → C-O 결합 형성 → C-N 결합 형성",
+      "strategy_name_source": "generic_algorithm",
+      "forward_class_sequence": "작용기 변환 → C-O 결합 형성 → 작용기 변환 → C-O 결합 형성 → C-N 결합 형성",
+      "forward_leaving_groups": "-,O,-,O,O",
+      "total_reaction_count": 5,
+      "longest_linear_sequence": 5,
+      "piperazine_ring_constructed": null,
+      "ring_systems_constructed_in_route": "",
+      "starting_material_count": 4
+    },
+    {
+      "route_id": "R045",
+      "cluster_id": "C05",
+      "strategy_name": "정방향 순서: C-O 결합 형성 → C-N 결합 형성",
+      "strategy_name_source": "generic_algorithm",
+      "forward_class_sequence": "C-O 결합 형성 → C-N 결합 형성",
+      "forward_leaving_groups": "O,O",
+      "total_reaction_count": 2,
+      "longest_linear_sequence": 2,
+      "piperazine_ring_constructed": null,
+      "ring_systems_constructed_in_route": "",
+      "starting_material_count": 3
+    },
+    {
+      "route_id": "R046",
+      "cluster_id": "C05",
+      "strategy_name": "정방향 순서: C-O 결합 형성 → C-N 결합 형성",
+      "strategy_name_source": "generic_algorithm",
+      "forward_class_sequence": "C-O 결합 형성 → C-N 결합 형성",
+      "forward_leaving_groups": "Cl,O",
+      "total_reaction_count": 2,
+      "longest_linear_sequence": 2,
+      "piperazine_ring_constructed": null,
+      "ring_systems_constructed_in_route": "",
+      "starting_material_count": 3
+    },
+    {
+      "route_id": "R047",
+      "cluster_id": "C05",
+      "strategy_name": "정방향 순서: C-O 결합 형성 → C-N 결합 형성",
+      "strategy_name_source": "generic_algorithm",
+      "forward_class_sequence": "C-O 결합 형성 → C-N 결합 형성",
+      "forward_leaving_groups": "Br,O",
+      "total_reaction_count": 2,
+      "longest_linear_sequence": 2,
+      "piperazine_ring_constructed": null,
+      "ring_systems_constructed_in_route": "",
+      "starting_material_count": 3
+    },
+    {
+      "route_id": "R048",
+      "cluster_id": "C05",
+      "strategy_name": "정방향 순서: C-O 결합 형성 → C-N 결합 형성",
+      "strategy_name_source": "generic_algorithm",
+      "forward_class_sequence": "C-O 결합 형성 → C-N 결합 형성",
+      "forward_leaving_groups": "O,O",
+      "total_reaction_count": 2,
+      "longest_linear_sequence": 2,
+      "piperazine_ring_constructed": null,
+      "ring_systems_constructed_in_route": "",
+      "starting_material_count": 3
+    },
+    {
+      "route_id": "R049",
+      "cluster_id": "C12",
+      "strategy_name": "정방향 순서: 작용기 변환 → C-O 결합 형성 → C-N 결합 형성",
+      "strategy_name_source": "generic_algorithm",
+      "forward_class_sequence": "작용기 변환 → C-O 결합 형성 → C-N 결합 형성",
+      "forward_leaving_groups": "-,O,O",
+      "total_reaction_count": 3,
+      "longest_linear_sequence": 3,
+      "piperazine_ring_constructed": null,
+      "ring_systems_constructed_in_route": "",
+      "starting_material_count": 3
+    },
+    {
+      "route_id": "R050",
+      "cluster_id": "C12",
+      "strategy_name": "정방향 순서: 작용기 변환 → C-O 결합 형성 → C-N 결합 형성",
+      "strategy_name_source": "generic_algorithm",
+      "forward_class_sequence": "작용기 변환 → C-O 결합 형성 → C-N 결합 형성",
+      "forward_leaving_groups": "-,O,O",
+      "total_reaction_count": 3,
+      "longest_linear_sequence": 3,
+      "piperazine_ring_constructed": null,
+      "ring_systems_constructed_in_route": "",
+      "starting_material_count": 3
+    }
+  ],
+  "notice": "전략군의 장점과 한계는 구조적 근거에 따른 검토 의견이며 실험으로 검증된 결과가 아니다."
+}

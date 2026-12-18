@@ -1,0 +1,210 @@
+{
+  "format_version": "run-manifest-1.0",
+  "run_id": "cc71da87ffa47473",
+  "target": "Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+  "target_id": "vortioxetine",
+  "constraint": null,
+  "input_sha256": "a6ada1d0417ae045a8810d7df24aeefad7a49aa4dfc19c23eca7facdd5959623",
+  "config": {
+    "format_version": "synthex-config-1.0",
+    "profile": "manuscript",
+    "llm": {
+      "provider": "gemini",
+      "model": "gemini-3.7-flash",
+      "use_vertex_ai": false,
+      "timeout_seconds": 600.0,
+      "max_attempts": 3,
+      "thinking_level": null
+    },
+    "agents": {
+      "strategy_count": 3,
+      "route_step_limit": 25,
+      "route_proposal_attempts": 3,
+      "edit_iteration_limit": 6,
+      "editor_turn_limit": 60,
+      "strategy_temperature": 0.1,
+      "route_temperature": 0.3,
+      "critic_temperature": 0.1,
+      "editor_temperature": 0.3,
+      "analyst_temperature": 0.3,
+      "strategy_thinking_level": null,
+      "route_thinking_level": "medium",
+      "critic_thinking_level": "medium",
+      "editor_thinking_level": "medium",
+      "analyst_thinking_level": null
+    },
+    "completion": {
+      "enabled": true,
+      "aizynthfinder_config": "C:\\Users\\KKY\\AppData\\Local\\organic_synthesis_kgy\\models\\aizynthfinder\\config.yml",
+      "stocks": null,
+      "expansion_policies": null,
+      "filter_policies": null,
+      "budget": {
+        "max_transforms": 6,
+        "iteration_limit": 500,
+        "time_limit": 1200,
+        "return_first": true
+      }
+    },
+    "external_asset_manifest": null
+  },
+  "config_sha256": "6d0fbff5161de29dcf6093e151c4f1eb6085fa0883c9515d7b564c2f3073b6b5",
+  "code_revision": "e4ff392ef0e9bdd58799922444901d6e76e5e6fd",
+  "dependency_versions": {
+    "synthex": "0.1.0",
+    "aizynthfinder": "4.4.1",
+    "google-genai": "1.75.0",
+    "pydantic": "2.13.4",
+    "rdkit": "2023.9.6"
+  },
+  "dependency_lock_sha256": "73279d5062067ab4c36eeb665882128fac1351a0a43bba3b3accfc53c5d4fc3f",
+  "provider": "gemini",
+  "model": "gemini-3.7-flash",
+  "prompt_versions": {
+    "strategy_generator": "strategy-generator-v1",
+    "route_builder": "route-builder-reactionjson-v2",
+    "critic": "critic-v2-atom-accounting",
+    "editor": "editor-v1",
+    "analyst": "analyst-v1"
+  },
+  "prompt_sha256": {
+    "strategy_generator": "7d1576d28634c7ec5f2b6fa8965d3b0dcbb2f981a25674a0437ce73cc10370ec",
+    "route_builder": "30964ffc3e4e4f8012dc6dff32f538ba243c1a4b011f991014fa3627b142e48f",
+    "critic": "7a22d3f990d6973926d4daf6f0bffed06197a1c5ac72025c9ebd728c83513f9d",
+    "editor": "071f9055b023b0f2443f59d36ada60819841e923f1102a7710675059ed28b023",
+    "analyst": "66287e23f36fa03d13839cbd0a81046fb820f6772321a0105b141e0e03ea6d5d"
+  },
+  "external_assets": {
+    "aizynthfinder_config": "2f98a38aa971b26ef58157d0a46e5ff04e0ea016933755e34226c79aa7862369"
+  },
+  "stage_configs": {
+    "strategies": {
+      "format_version": "synthex-config-1.0",
+      "profile": "manuscript",
+      "llm": {
+        "provider": "gemini",
+        "model": "gemini-3.7-flash",
+        "use_vertex_ai": false,
+        "timeout_seconds": 600.0,
+        "max_attempts": 3,
+        "thinking_level": null
+      },
+      "agents": {
+        "strategy_count": 3,
+        "route_step_limit": 25,
+        "route_proposal_attempts": 3,
+        "edit_iteration_limit": 6,
+        "editor_turn_limit": 60,
+        "strategy_temperature": 0.1,
+        "route_temperature": 0.3,
+        "critic_temperature": 0.1,
+        "editor_temperature": 0.3,
+        "analyst_temperature": 0.3,
+        "strategy_thinking_level": null,
+        "route_thinking_level": "medium",
+        "critic_thinking_level": "medium",
+        "editor_thinking_level": "medium",
+        "analyst_thinking_level": null
+      },
+      "completion": {
+        "enabled": true,
+        "aizynthfinder_config": "C:\\Users\\KKY\\AppData\\Local\\organic_synthesis_kgy\\models\\aizynthfinder\\config.yml",
+        "stocks": null,
+        "expansion_policies": null,
+        "filter_policies": null,
+        "budget": {
+          "max_transforms": 6,
+          "iteration_limit": 500,
+          "time_limit": 1200,
+          "return_first": true
+        }
+      },
+      "external_asset_manifest": null
+    },
+    "routes": {
+      "format_version": "synthex-config-1.0",
+      "profile": "manuscript",
+      "llm": {
+        "provider": "gemini",
+        "model": "gemini-3.7-flash",
+        "use_vertex_ai": false,
+        "timeout_seconds": 600.0,
+        "max_attempts": 3,
+        "thinking_level": null
+      },
+      "agents": {
+        "strategy_count": 3,
+        "route_step_limit": 25,
+        "route_proposal_attempts": 3,
+        "edit_iteration_limit": 6,
+        "editor_turn_limit": 60,
+        "strategy_temperature": 0.1,
+        "route_temperature": 0.3,
+        "critic_temperature": 0.1,
+        "editor_temperature": 0.3,
+        "analyst_temperature": 0.3,
+        "strategy_thinking_level": null,
+        "route_thinking_level": "medium",
+        "critic_thinking_level": "medium",
+        "editor_thinking_level": "medium",
+        "analyst_thinking_level": null
+      },
+      "completion": {
+        "enabled": true,
+        "aizynthfinder_config": "C:\\Users\\KKY\\AppData\\Local\\organic_synthesis_kgy\\models\\aizynthfinder\\config.yml",
+        "stocks": null,
+        "expansion_policies": null,
+        "filter_policies": null,
+        "budget": {
+          "max_transforms": 6,
+          "iteration_limit": 500,
+          "time_limit": 1200,
+          "return_first": true
+        }
+      },
+      "external_asset_manifest": null
+    }
+  },
+  "stage_config_sha256": {
+    "strategies": "6d0fbff5161de29dcf6093e151c4f1eb6085fa0883c9515d7b564c2f3073b6b5",
+    "routes": "6d0fbff5161de29dcf6093e151c4f1eb6085fa0883c9515d7b564c2f3073b6b5"
+  },
+  "llm_usage": {
+    "calls": 3,
+    "input_tokens": 5769,
+    "cached_input_tokens": 0,
+    "output_tokens": 444,
+    "thought_tokens": 2466,
+    "total_tokens": 8679
+  },
+  "stage_durations_seconds": {
+    "strategies": 930.695705,
+    "routes": 1153.541483,
+    "reviewed_routes": 407.796551
+  },
+  "status": "failed",
+  "current_stage": "reviewed_routes",
+  "completed_stages": [
+    "strategies",
+    "routes"
+  ],
+  "artifacts": {
+    "strategies": {
+      "path": "strategies.json",
+      "sha256": "edc88c2c4f6ee658a7ef3715e6f8bc87e32c652c0c612db2d21419779296745f",
+      "parent_sha256": null
+    },
+    "routes": {
+      "path": "routes.json",
+      "sha256": "fa0e7a897c57784c90484ab47b556dc89c2758bb307d8b06335f71f9faf1dca1",
+      "parent_sha256": "edc88c2c4f6ee658a7ef3715e6f8bc87e32c652c0c612db2d21419779296745f"
+    }
+  },
+  "failure": {
+    "stage": "reviewed_routes",
+    "category": "ValueError",
+    "message": "every item in stage 'reviewed_routes' failed; first failure was ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+  },
+  "created_at": "2026-12-15T14:03:02.005219+00:00",
+  "updated_at": "2026-12-15T14:49:49.199176+00:00"
+}

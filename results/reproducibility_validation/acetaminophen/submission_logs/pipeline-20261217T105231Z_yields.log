@@ -1,0 +1,289 @@
+$ <PYTHON_ENV:core>\python.exe <PROJECT_ROOT>\skill\synthesis-report\scripts\run_phase4.py --yield-dir results\reproducibility_validation\acetaminophen\yield_prediction --route-analysis results\reproducibility_validation\acetaminophen\route_analysis --conditions results\reproducibility_validation\acetaminophen\condition_prediction --ord-dir <ORGSYN_DATA>\models\ord --repo <ORGSYN_DATA>\repos\ReactionT5
+
+--- stdout ---
+
+======================================================================
+[build_inputs] <PYTHON_ENV:core>\python.exe <PROJECT_ROOT>\skill\synthesis-report\scripts\build_yield_inputs.py --route-analysis
+======================================================================
+[build_inputs] 실패 (종료 코드 1, 0.1초)
+
+======================================================================
+[infer_targets] <PYTHON_ENV:core>\python.exe <PROJECT_ROOT>\skill\synthesis-report\scripts\run_reactiont5.py --input
+======================================================================
+[infer_targets] 실패 (종료 코드 1, 0.1초)
+
+======================================================================
+[infer_targets] <PYTHON_ENV:core>\python.exe <PROJECT_ROOT>\skill\synthesis-report\scripts\run_reactiont5.py --input
+======================================================================
+[infer_targets] 실패 (종료 코드 1, 0.1초)
+
+======================================================================
+[infer_targets] <PYTHON_ENV:core>\python.exe <PROJECT_ROOT>\skill\synthesis-report\scripts\run_reactiont5.py --input
+======================================================================
+[infer_targets] 실패 (종료 코드 1, 0.1초)
+
+======================================================================
+[infer_targets] <PYTHON_ENV:core>\python.exe <PROJECT_ROOT>\skill\synthesis-report\scripts\run_reactiont5.py --input
+======================================================================
+[infer_targets] 실패 (종료 코드 1, 0.1초)
+
+======================================================================
+[infer_targets] <PYTHON_ENV:core>\python.exe <PROJECT_ROOT>\skill\synthesis-report\scripts\run_reactiont5.py --input
+======================================================================
+[infer_targets] 실패 (종료 코드 1, 0.1초)
+
+======================================================================
+[infer_targets] <PYTHON_ENV:core>\python.exe <PROJECT_ROOT>\skill\synthesis-report\scripts\run_reactiont5.py --input
+======================================================================
+[infer_targets] 실패 (종료 코드 1, 0.1초)
+
+======================================================================
+[extract_eval] <PYTHON_ENV:core>\python.exe -I <PROJECT_ROOT>\skill\synthesis-report\scripts\extract_ord_eval_sets.py
+======================================================================
+[extract_eval] 실패 (종료 코드 1, 0.2초)
+
+======================================================================
+[infer_eval] <PYTHON_ENV:core>\python.exe <PROJECT_ROOT>\skill\synthesis-report\scripts\run_reactiont5.py --input
+======================================================================
+[infer_eval] 실패 (종료 코드 1, 0.1초)
+
+======================================================================
+[infer_eval] <PYTHON_ENV:core>\python.exe <PROJECT_ROOT>\skill\synthesis-report\scripts\run_reactiont5.py --input
+======================================================================
+[infer_eval] 실패 (종료 코드 1, 0.1초)
+
+======================================================================
+[infer_eval] <PYTHON_ENV:core>\python.exe <PROJECT_ROOT>\skill\synthesis-report\scripts\run_reactiont5.py --input
+======================================================================
+[infer_eval] 실패 (종료 코드 1, 0.1초)
+
+======================================================================
+[infer_eval] <PYTHON_ENV:core>\python.exe <PROJECT_ROOT>\skill\synthesis-report\scripts\run_reactiont5.py --input
+======================================================================
+[infer_eval] 실패 (종료 코드 1, 0.1초)
+
+======================================================================
+[controls] <PYTHON_ENV:core>\python.exe <PROJECT_ROOT>\skill\synthesis-report\scripts\run_reactiont5.py --input
+======================================================================
+[controls] 실패 (종료 코드 1, 0.1초)
+
+======================================================================
+[controls] <PYTHON_ENV:core>\python.exe <PROJECT_ROOT>\skill\synthesis-report\scripts\run_yieldbert_uspto.py --input
+======================================================================
+[controls] 실패 (종료 코드 1, 0.1초)
+
+======================================================================
+[controls] <PYTHON_ENV:core>\python.exe <PROJECT_ROOT>\skill\synthesis-report\scripts\run_yieldbert_uspto.py --input
+======================================================================
+[controls] 실패 (종료 코드 1, 0.1초)
+
+======================================================================
+[audit] <PYTHON_ENV:core>\python.exe -I <PROJECT_ROOT>\skill\synthesis-report\scripts\audit_yield_dataset.py
+======================================================================
+[audit] 실패 (종료 코드 1, 0.2초)
+
+======================================================================
+[similarity] <PYTHON_ENV:core>\python.exe <PROJECT_ROOT>\skill\synthesis-report\scripts\compute_reaction_similarity.py --targets
+======================================================================
+[similarity] 실패 (종료 코드 1, 0.1초)
+
+======================================================================
+[assess] <PYTHON_ENV:core>\python.exe <PROJECT_ROOT>\skill\synthesis-report\scripts\assess_yield_applicability.py --yield-dir
+======================================================================
+[assess] 실패 (종료 코드 1, 0.1초)
+
+======================================================================
+[consolidate] <PYTHON_ENV:core>\python.exe <PROJECT_ROOT>\skill\synthesis-report\scripts\consolidate_yields.py --yield-dir
+======================================================================
+[consolidate] 실패 (종료 코드 1, 0.1초)
+
+======================================================================
+[figures] <PYTHON_ENV:core>\python.exe <PROJECT_ROOT>\skill\synthesis-report\scripts\make_phase4_figures.py --yield-dir
+======================================================================
+[figures] 실패 (종료 코드 1, 0.5초)
+
+======================================================================
+[verify] <PYTHON_ENV:core>\python.exe <PROJECT_ROOT>\skill\synthesis-report\scripts\verify_phase4.py --yield-dir
+======================================================================
+[verify] 실패 (종료 코드 1, 0.1초)
+
+======================================================================
+성공 0 / 실패 21 / 건너뜀 0
+
+--- stderr ---
+Traceback (most recent call last):
+  File "<PROJECT_ROOT>\skill\synthesis-report\scripts\build_yield_inputs.py", line 183, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "<PROJECT_ROOT>\skill\synthesis-report\scripts\build_yield_inputs.py", line 86, in main
+    rl = load(os.path.join(args.route_analysis,
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<PROJECT_ROOT>\skill\synthesis-report\scripts\build_yield_inputs.py", line 70, in load
+    with open(path, encoding="utf-8") as fh:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'results\\reproducibility_validation\\acetaminophen\\route_analysis\\phase3_reaction_list.json'
+Traceback (most recent call last):
+  File "<PROJECT_ROOT>\skill\synthesis-report\scripts\run_reactiont5.py", line 322, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "<PROJECT_ROOT>\skill\synthesis-report\scripts\run_reactiont5.py", line 219, in main
+    with open(args.input, encoding="utf-8") as fh:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'results\\reproducibility_validation\\acetaminophen\\yield_prediction\\raw\\yield_input_tier1_no_reagent.json'
+Traceback (most recent call last):
+  File "<PROJECT_ROOT>\skill\synthesis-report\scripts\run_reactiont5.py", line 322, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "<PROJECT_ROOT>\skill\synthesis-report\scripts\run_reactiont5.py", line 219, in main
+    with open(args.input, encoding="utf-8") as fh:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'results\\reproducibility_validation\\acetaminophen\\yield_prediction\\raw\\yield_input_tier1_phase3_top1.json'
+Traceback (most recent call last):
+  File "<PROJECT_ROOT>\skill\synthesis-report\scripts\run_reactiont5.py", line 322, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "<PROJECT_ROOT>\skill\synthesis-report\scripts\run_reactiont5.py", line 219, in main
+    with open(args.input, encoding="utf-8") as fh:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'results\\reproducibility_validation\\acetaminophen\\yield_prediction\\raw\\yield_input_tier2_no_reagent.json'
+Traceback (most recent call last):
+  File "<PROJECT_ROOT>\skill\synthesis-report\scripts\run_reactiont5.py", line 322, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "<PROJECT_ROOT>\skill\synthesis-report\scripts\run_reactiont5.py", line 219, in main
+    with open(args.input, encoding="utf-8") as fh:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'results\\reproducibility_validation\\acetaminophen\\yield_prediction\\raw\\yield_input_tier2_phase3_top1.json'
+Traceback (most recent call last):
+  File "<PROJECT_ROOT>\skill\synthesis-report\scripts\run_reactiont5.py", line 322, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "<PROJECT_ROOT>\skill\synthesis-report\scripts\run_reactiont5.py", line 219, in main
+    with open(args.input, encoding="utf-8") as fh:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'results\\reproducibility_validation\\acetaminophen\\yield_prediction\\raw\\yield_input_all_no_reagent.json'
+Traceback (most recent call last):
+  File "<PROJECT_ROOT>\skill\synthesis-report\scripts\run_reactiont5.py", line 322, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "<PROJECT_ROOT>\skill\synthesis-report\scripts\run_reactiont5.py", line 219, in main
+    with open(args.input, encoding="utf-8") as fh:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'results\\reproducibility_validation\\acetaminophen\\yield_prediction\\raw\\yield_input_all_phase3_top1.json'
+Traceback (most recent call last):
+  File "<PROJECT_ROOT>\skill\synthesis-report\scripts\extract_ord_eval_sets.py", line 135, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "<PROJECT_ROOT>\skill\synthesis-report\scripts\extract_ord_eval_sets.py", line 55, in main
+    with open(args.csv, encoding="utf-8", newline="") as fh:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '<ORGSYN_DATA>\\models\\ord\\all_ord_reaction_uniq_with_attr20240506_v3_test.csv'
+Traceback (most recent call last):
+  File "<PROJECT_ROOT>\skill\synthesis-report\scripts\run_reactiont5.py", line 322, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "<PROJECT_ROOT>\skill\synthesis-report\scripts\run_reactiont5.py", line 219, in main
+    with open(args.input, encoding="utf-8") as fh:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'results\\reproducibility_validation\\acetaminophen\\yield_prediction\\raw\\eval_input_ord_test_general.json'
+Traceback (most recent call last):
+  File "<PROJECT_ROOT>\skill\synthesis-report\scripts\run_reactiont5.py", line 322, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "<PROJECT_ROOT>\skill\synthesis-report\scripts\run_reactiont5.py", line 219, in main
+    with open(args.input, encoding="utf-8") as fh:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'results\\reproducibility_validation\\acetaminophen\\yield_prediction\\raw\\eval_input_ord_test_aryl_cs.json'
+Traceback (most recent call last):
+  File "<PROJECT_ROOT>\skill\synthesis-report\scripts\run_reactiont5.py", line 322, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "<PROJECT_ROOT>\skill\synthesis-report\scripts\run_reactiont5.py", line 219, in main
+    with open(args.input, encoding="utf-8") as fh:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'results\\reproducibility_validation\\acetaminophen\\yield_prediction\\raw\\eval_input_ord_test_n_aryl_pz.json'
+Traceback (most recent call last):
+  File "<PROJECT_ROOT>\skill\synthesis-report\scripts\run_reactiont5.py", line 322, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "<PROJECT_ROOT>\skill\synthesis-report\scripts\run_reactiont5.py", line 219, in main
+    with open(args.input, encoding="utf-8") as fh:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'results\\reproducibility_validation\\acetaminophen\\yield_prediction\\raw\\eval_input_ord_test_pz_ring.json'
+Traceback (most recent call last):
+  File "<PROJECT_ROOT>\skill\synthesis-report\scripts\run_reactiont5.py", line 322, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "<PROJECT_ROOT>\skill\synthesis-report\scripts\run_reactiont5.py", line 219, in main
+    with open(args.input, encoding="utf-8") as fh:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'results\\reproducibility_validation\\acetaminophen\\yield_prediction\\raw\\eval_input_controls.json'
+Traceback (most recent call last):
+  File "<PROJECT_ROOT>\skill\synthesis-report\scripts\run_yieldbert_uspto.py", line 188, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "<PROJECT_ROOT>\skill\synthesis-report\scripts\run_yieldbert_uspto.py", line 74, in main
+    import torch
+ModuleNotFoundError: No module named 'torch'
+Traceback (most recent call last):
+  File "<PROJECT_ROOT>\skill\synthesis-report\scripts\run_yieldbert_uspto.py", line 188, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "<PROJECT_ROOT>\skill\synthesis-report\scripts\run_yieldbert_uspto.py", line 74, in main
+    import torch
+ModuleNotFoundError: No module named 'torch'
+Traceback (most recent call last):
+  File "<PROJECT_ROOT>\skill\synthesis-report\scripts\audit_yield_dataset.py", line 272, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "<PROJECT_ROOT>\skill\synthesis-report\scripts\audit_yield_dataset.py", line 94, in main
+    with open(args.targets, encoding="utf-8") as fh:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'results\\reproducibility_validation\\acetaminophen\\yield_prediction\\raw\\yield_input_all_no_reagent.json'
+Traceback (most recent call last):
+  File "<PROJECT_ROOT>\skill\synthesis-report\scripts\compute_reaction_similarity.py", line 157, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "<PROJECT_ROOT>\skill\synthesis-report\scripts\compute_reaction_similarity.py", line 45, in main
+    from drfp import DrfpEncoder
+ModuleNotFoundError: No module named 'drfp'
+Traceback (most recent call last):
+  File "<PROJECT_ROOT>\skill\synthesis-report\scripts\assess_yield_applicability.py", line 368, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "<PROJECT_ROOT>\skill\synthesis-report\scripts\assess_yield_applicability.py", line 93, in main
+    for i in load(args.reaction_list)["reactions"]}
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<PROJECT_ROOT>\skill\synthesis-report\scripts\assess_yield_applicability.py", line 61, in load
+    with open(p, encoding="utf-8") as fh:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'results\\reproducibility_validation\\acetaminophen\\route_analysis\\phase3_reaction_list.json'
+Traceback (most recent call last):
+  File "<PROJECT_ROOT>\skill\synthesis-report\scripts\consolidate_yields.py", line 330, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "<PROJECT_ROOT>\skill\synthesis-report\scripts\consolidate_yields.py", line 38, in main
+    open(os.path.join(AN, "applicability_assessment.csv"),
+FileNotFoundError: [Errno 2] No such file or directory: 'results\\reproducibility_validation\\acetaminophen\\yield_prediction\\analysis\\applicability_assessment.csv'
+Traceback (most recent call last):
+  File "<PROJECT_ROOT>\skill\synthesis-report\scripts\make_phase4_figures.py", line 313, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "<PROJECT_ROOT>\skill\synthesis-report\scripts\make_phase4_figures.py", line 70, in main
+    met = load(os.path.join(AN, "heldout_metrics.json"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<PROJECT_ROOT>\skill\synthesis-report\scripts\make_phase4_figures.py", line 51, in load
+    with open(p, encoding="utf-8") as fh:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'results\\reproducibility_validation\\acetaminophen\\yield_prediction\\analysis\\heldout_metrics.json'
+Traceback (most recent call last):
+  File "<PROJECT_ROOT>\skill\synthesis-report\scripts\verify_phase4.py", line 163, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "<PROJECT_ROOT>\skill\synthesis-report\scripts\verify_phase4.py", line 38, in main
+    pred = rows(PR, "yield_predictions.csv")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<PROJECT_ROOT>\skill\synthesis-report\scripts\verify_phase4.py", line 18, in rows
+    with open(os.path.join(*p), encoding="utf-8-sig", newline="") as fh:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'results\\reproducibility_validation\\acetaminophen\\yield_prediction\\predictions\\yield_predictions.csv'

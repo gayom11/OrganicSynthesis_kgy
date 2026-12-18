@@ -1,0 +1,170 @@
+# 모델 6종의 저장소·버전·체크포인트·실행 환경.
+# 경로는 환경변수로 받는다. 사용자 컴퓨터의 절대 경로를 적지 않는다.
+#   ORGSYN_REPOS_DIR  모델 저장소를 clone 한 상위 폴더
+#   ORGSYN_MODELS_DIR 모델 가중치를 내려받은 상위 폴더
+#   MAMBA_ROOT_PREFIX micromamba 루트(환경별 python 을 찾는 데 쓴다)
+
+defaults:
+  repos_dir_env: ORGSYN_REPOS_DIR
+  models_dir_env: ORGSYN_MODELS_DIR
+  mamba_root_env: MAMBA_ROOT_PREFIX
+  device: cpu                     # 이 PC에는 CUDA GPU가 없다
+
+models:
+
+  aizynthfinder:
+    role: 합성 경로
+    repository: https://github.com/MolecularAI/aizynthfinder
+    install: "pip install aizynthfinder[all]"
+    version: 4.4.1
+    env: aizynth
+    python: 3.11.18
+    key_packages:
+      rdkit: 2023.9.6
+      torch: 2.5.1
+      onnxruntime: 1.19.2        # 1.23 이상은 이 PC에서 DLL 적재 실패. 아래 known_issues 참조
+      pyarrow: 16.1.0           # 26.x 는 numpy 1.26 과 충돌
+    data_subdir: aizynthfinder
+    checkpoints:
+      expansion_policy_model: uspto_model.onnx
+      expansion_policy_templates: uspto_templates.csv.gz
+      filter_policy_model: uspto_filter_model.onnx
+      stock: zinc_stock.hdf5
+    checkpoint_source: "aizynthfinder 패키지의 download_public_data (Zenodo 7797465 / 7341155, figshare 23086469)"
+    training_data: USPTO 반응 템플릿
+    input_schema: "목표 SMILES + 확장 정책·재고 설정"
+    output_schema: "탐색 통계, 경로 트리(JSON), 정방향 반응 목록"
+    cpu_supported: true
+    gpu_supported: true
+    runner: skill/synthesis-report/scripts/run_aizynthfinder.py
+    status: success
+    known_issues:
+      - "onnxruntime 1.26.0 은 onnxruntime_pybind11_state DLL 적재에 실패한다. 1.19.2 로 내려서 해결했다. aizynthfinder 4.4.1 의 선언된 요구사항(>=1.23)보다 낮지만 ONNX 정책 모델 적재와 추론은 정상 동작한다."
+      - "pyarrow 26.x 는 numpy 2.0 이상을 요구해 aizynthfinder 가 고정한 numpy 1.26.4 와 충돌한다. pyarrow<17 로 해결했다."
+
+  synthex:
+    role: 합성 경로
+    repository: https://github.com/schwallergroup/synthex/tree/submission
+    branch: submission
+    commit: e4ff392ef0e9bdd58799922444901d6e76e5e6fd
+    env: null
+    checkpoints: null
+    external_llm_required: true
+    input_schema: "ReactionJSON, RouteJSON"
+    cpu_supported: true
+    runner: skill/synthesis-report/scripts/run_synthex.py
+    status: not_run
+    not_run_reason: "새 목표 물질 경로 생성에 외부 LLM API 키와 호출 비용이 필요하다. 오프라인 데모의 시뮬레이션 응답은 실제 예측이 아니므로 보티옥세틴 결과로 쓰지 않는다."
+
+  askcos_context_recommender:
+    role: 합성 조건
+    repository: https://gitlab.com/mlpds_mit/askcosv2/context_recommender
+    commit: d3422bf7681d6dd62abec214ac2ddbb319d6031f
+    license: MIT
+    env: docker
+    install: "docker build -f Dockerfile -t ${ASKCOS_REGISTRY}/context_recommender:1.0-cpu ."
+    docker_image_tag: context_recommender:1.0-cpu
+    docker_base: docker.io/mambaorg/micromamba:2.9.0-debian13-slim
+    checkpoints:
+      v1: app/resources/models/context/v1
+      v2: app/resources/models/context/v2
+    checkpoint_source: "scripts/download_trained_models.sh (Dropbox)"
+    endpoint: "POST /api/v2/condition/FP"
+    port: 9901
+    health_endpoint: "GET /health"
+    input_schema: '{"smiles": "<reaction_smiles>", "reagents": [], "n_conditions": 3}'
+    output_schema: '[{"agents":[{"smi_or_name","role"}], "temperature": float(K), "score": float}]'
+    temperature_unit: kelvin
+    cpu_supported: true
+    runner: skill/synthesis-report/scripts/run_askcos.py
+    status: pending
+    interpretation_notes:
+      - "temperature 는 켈빈이다. °C = K - 273.15."
+      - "amt 는 단위가 정의되어 있지 않아 쓰지 않는다."
+      - "role 이 REACTANT 인 성분만 반응물이고 추가된 성분에는 역할이 없다."
+      - "score 는 시약 점수의 곱이며 수율이 아니다."
+
+  parrot:
+    role: 합성 조건
+    repository: https://github.com/wangxr0526/Parrot
+    commit: 0fb2325567e21011589641544e32427c8244e2a9
+    env: parrot
+    python: "3.10"
+    key_packages:
+      transformers: 4.18.0       # 저장소가 고정한 버전
+      simpletransformers: 0.63.6
+      torch: 2.5.1+cpu
+    checkpoint: outputs/Parrot_train_in_USPTO_Condition_enhance
+    label_dataset: dataset/source_dataset/USPTO_condition_final
+    checkpoint_source: "preprocess_script/download_data.py (Google Drive)"
+    config: configs/config_inference_use_uspto.yaml
+    predicts_temperature: false   # 공개 USPTO 설정은 use_temperature: false
+    beam: {catalyst1: 2, solvent1: 3, solvent2: 1, reagent1: 3, reagent2: 1}
+    input_schema: "반응 SMILES 를 한 줄씩 적은 텍스트 파일"
+    output_schema: "CSV(rxn_smiles, top-k, catalyst1, solvent1, solvent2, reagent1, reagent2, scores)"
+    cpu_supported: true
+    gpu_flag: "--gpu -1 이면 CPU"
+    runner: skill/synthesis-report/scripts/run_parrot.py
+    status: pending
+    interpretation_notes:
+      - "scores 는 빔 서치 순위 점수이며 수율이나 확률이 아니다."
+      - "빈 칸은 빈 슬롯이다."
+      - "ASKCOS 와 표기가 다를 수 있다(수산화나트륨: O[Na] 대 [Na+].[OH-])."
+
+  yield_bert:
+    role: 산출율
+    repository: https://github.com/rxn4chemistry/rxn_yields
+    commit: d9e6b87ce1b881978490d68bfc00021e3b48127a
+    env: yieldbert
+    python: 3.11.18
+    key_packages:
+      torch: 2.5.1+cpu
+      transformers: 4.46.3
+      rxnfp: 0.1.0               # 토크나이저만 사용 (--no-deps 설치)
+      setuptools: 80.10.2        # 81 이상은 pkg_resources 를 제거해 rxnfp 가 깨진다
+    checkpoint: trained_models/buchwald_hartwig/FullCV_01_split_2768/checkpoint-1730-epoch-10
+    checkpoint_source: "저장소에 포함(git clone 으로 확보)"
+    checkpoint_sha256:
+      config.json: 2e6349a3db30283ec707fbc2b1f6359c04a35530cff2fea38f3b56d48648b777
+      pytorch_model.bin: 3e03bdaaff4b50c38bcdba966447562ebc6db71e747391afaeaa1f58320b4210
+      vocab.txt: 99e9ad4949844c56205ed51dc62edaecb69787d63c6c74d607116c93eb2a5738
+    training_data: data/Buchwald-Hartwig/Dreher_and_Doyle_input_data.xlsx
+    training_data_sha256: d7f318abfbb42eaadca482b1e9aa54540eeed60e0089b6a0eb4e75366c31ee2e
+    training_reaction_class: Buchwald-Hartwig coupling
+    training_input_schema: "아릴 할로젠화물 . 4-메틸아닐린 . 팔라듐 촉매 . 리간드 . 염기 . 첨가제 >> 생성물"
+    training_amine_is_fixed: "Cc1ccc(N)cc1"
+    split: {sheet: FullCV_01, split_index: 2768, train: "iloc[:2767]", heldout: "iloc[2767:]"}
+    label_normalization: "(y - 학습평균) / 학습표준편차. 역변환 pred * std + mean"
+    max_seq_length: 300
+    input_schema: "성분을 모두 넣은 반응 SMILES"
+    output_schema: "반응마다 예측 수율(%) 하나"
+    cpu_supported: true
+    runner: skill/synthesis-report/scripts/run_yieldbert.py
+    status: success
+
+  drfp:
+    role: 산출율
+    repository: https://github.com/reymond-group/drfp
+    commit: f3b713446a3c869d56d1f40ae4884e5ade796c83
+    version: 0.3.7
+    env: drfp
+    python: 3.11.18
+    key_packages:
+      scikit-learn: 1.9.1
+      numpy: "2.x"
+    note: "DRFP 자체는 반응 지문 생성 도구다. 수율 숫자는 이 저장소의 공식 스크립트대로 학습시킨 랜덤 포레스트 회귀가 낸다."
+    dataset: data/az/az-2048-3-true.pkl.gz
+    dataset_sha256: 478a89e504dabe78cc4bc862a1efddb38b47d9bc51fb2f0b5ad342ba02552e50
+    dataset_source: "저장소에 포함"
+    encoding: {n_folded_length: 2048, radius: 3, rings: true, include_hydrogens: true}
+    regressor: {type: RandomForestRegressor, n_estimators: 1000, random_state: 42}
+    official_split_index: 0
+    training_input_schema: "reactant_smiles . solvent_smiles . base_smiles >> product_smiles"
+    input_schema: "반응 SMILES"
+    output_schema: "예측 수율(%), 나무 간 표준편차"
+    cpu_supported: true
+    runner: skill/synthesis-report/scripts/run_drfp.py
+    status: success
+    interpretation_notes:
+      - "나무 간 표준편차는 모델 내부 변동성이며 검증된 신뢰구간이나 실제 수율 오차가 아니다."
+      - "입력 구성이 학습 입력과 다르면 숫자를 수율로 쓰지 않는다."

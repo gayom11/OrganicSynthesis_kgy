@@ -1,0 +1,27 @@
+$ <PYTHON_ENV:core>\python.exe <PROJECT_ROOT>\skill\synthesis-report\scripts\resolve_names.py --dir <HOME>\AppData\Local\Temp\claude\s\663405288581\scratchpad\repro\acetaminophen
+
+--- stdout ---
+O=NOCc1ccccc1                                 CID 136744     benzyl nitrite
+O=NO                                          CID 24529      nitrous acid
+CC(=O)Nc1ccc(N)cc1                            CID 31230      N-(4-aminophenyl)acetamide
+CC(=O)Nc1ccc(O)cc1                            CID 1983       N-(4-hydroxyphenyl)acetamide
+CC(=O)OC(C)=O                                 CID 7918       acetyl acetate
+Nc1ccc(O)cc1                                  CID 403        4-aminophenol
+O                                             CID 962        oxidane
+CC(=O)O                                       CID 176        acetic acid
+Cl                                            CID 313        chlorane
+CCO                                           CID 702        ethanol
+[Pd]                                          CID 23938      palladium
+CO                                            CID 887        methanol
+[H][H]                                        CID 783        molecular hydrogen
+C1CCOC1                                       CID 8028       oxolane
+C                                             CID 297        methane
+C[O-].[Na+]                                   CID 10942334   sodium methanolate
+CCOC(C)=O                                     CID 8857       ethyl acetate
+CC(=O)[O-].[Na+]                              CID 517045     sodium acetate
+[Na+].[OH-]                                   CID 14798      sodium hydroxide
+
+저장: <HOME>\AppData\Local\Temp\claude\s\663405288581\scratchpad\repro\acetaminophen\raw\name_lookup.json
+조회 성공 19 / 19
+
+--- stderr ---

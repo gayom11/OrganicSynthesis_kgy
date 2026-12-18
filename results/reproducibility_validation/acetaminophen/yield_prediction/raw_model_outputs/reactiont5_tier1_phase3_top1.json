@@ -1,0 +1,122 @@
+{
+  "generated_at": "2026-12-17T11:06:55+00:00",
+  "label": "tier1/phase3_top1",
+  "model": {
+    "model_id": "sagawa/ReactionT5v2-yield",
+    "repository": "https://github.com/sagawatatsuya/ReactionT5v2",
+    "paper_doi": "10.1186/s13321-025-01075-4",
+    "license": "MIT",
+    "parameter_count": 200414977,
+    "loading_info": {
+      "missing_keys": [
+        "model.lm_head.weight"
+      ],
+      "unexpected_keys": []
+    },
+    "load_seconds": 2.46
+  },
+  "inference_config": {
+    "max_length": 400,
+    "padding": "max_length",
+    "truncation": true,
+    "batch_size": 16,
+    "device": "cpu",
+    "padding_note": "이 구현의 디코더 교차주의는 패딩을 마스킹하지 않는다. 출력이 max_length 에 따라 조금 달라지므로 설정값을 함께 기록한다."
+  },
+  "output_semantics": {
+    "raw_model_output": "모델이 100 을 곱한 값. 0~100 을 벗어날 수 있다.",
+    "clipped_prediction_percent": "공식 스크립트와 같이 [0,100] 으로 자른 값",
+    "yield_definition": "불명확. 학습 데이터(ORD)의 수율 정의가 isolated/assay 중 무엇인지 확인하지 못했다."
+  },
+  "count": 4,
+  "elapsed_seconds": 1.03,
+  "seconds_per_reaction": 0.258,
+  "clipped_count": 0,
+  "truncated_count": 0,
+  "predictions": [
+    {
+      "id": "X009::phase3_top1",
+      "model_input": "REACTANT:CC(=O)O.Nc1ccc(O)cc1REAGENT:CC(=O)OC(C)=OPRODUCT:CC(=O)Nc1ccc(O)cc1",
+      "input_token_length": 49,
+      "input_truncated": false,
+      "component_status": {
+        "reactant": "ok",
+        "product": "ok",
+        "catalyst": "blank",
+        "reagent": "ok",
+        "reagent_slot_filled": true
+      },
+      "raw_model_output": 78.427521,
+      "clipped_prediction_percent": 78.427521,
+      "was_clipped": false,
+      "output_unit": "percent (0-100)",
+      "reaction_id": "X009",
+      "route_ids": [
+        "R009"
+      ]
+    },
+    {
+      "id": "X003::phase3_top1",
+      "model_input": "REACTANT:COc1ccc(NC(C)=O)cc1REAGENT:BrB(Br)BrPRODUCT:CC(=O)Nc1ccc(O)cc1",
+      "input_token_length": 42,
+      "input_truncated": false,
+      "component_status": {
+        "reactant": "ok",
+        "product": "ok",
+        "catalyst": "blank",
+        "reagent": "ok",
+        "reagent_slot_filled": true
+      },
+      "raw_model_output": 76.935646,
+      "clipped_prediction_percent": 76.935646,
+      "was_clipped": false,
+      "output_unit": "percent (0-100)",
+      "reaction_id": "X003",
+      "route_ids": [
+        "R003"
+      ]
+    },
+    {
+      "id": "X019::phase3_top1",
+      "model_input": "REACTANT:CC(=O)Nc1ccc(O)cc1BrREAGENT:[Pd]PRODUCT:CC(=O)Nc1ccc(O)cc1",
+      "input_token_length": 40,
+      "input_truncated": false,
+      "component_status": {
+        "reactant": "ok",
+        "product": "ok",
+        "catalyst": "ok",
+        "reagent": "blank",
+        "reagent_slot_filled": true
+      },
+      "raw_model_output": 68.662621,
+      "clipped_prediction_percent": 68.662621,
+      "was_clipped": false,
+      "output_unit": "percent (0-100)",
+      "reaction_id": "X019",
+      "route_ids": [
+        "R019"
+      ]
+    },
+    {
+      "id": "X020::phase3_top1",
+      "model_input": "REACTANT:CC(=O)OC(C)=O.Nc1ccc(O)cc1BrREAGENT: PRODUCT:CC(=O)Nc1ccc(O)cc1Br",
+      "input_token_length": 46,
+      "input_truncated": false,
+      "component_status": {
+        "reactant": "ok",
+        "product": "ok",
+        "catalyst": "blank",
+        "reagent": "blank",
+        "reagent_slot_filled": false
+      },
+      "raw_model_output": 78.192001,
+      "clipped_prediction_percent": 78.192001,
+      "was_clipped": false,
+      "output_unit": "percent (0-100)",
+      "reaction_id": "X020",
+      "route_ids": [
+        "R019"
+      ]
+    }
+  ]
+}

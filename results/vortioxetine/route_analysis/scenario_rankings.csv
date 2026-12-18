@@ -1,0 +1,6 @@
+﻿scenario,label,note,weights,top1_route_id,top3_route_ids,top5_route_ids
+balanced,균형형,17절에서 정의한 기본 설정안,route_length=25;starting_materials=20;chemical_feasibility=25;synthetic_strategy=15;model_score=10;data_completeness=5,R002,R002;R003;R004,R002;R003;R004;R001;R014
+efficiency,합성 효율 중심,단계 수를 가장 중요하게 본다,route_length=40;starting_materials=20;chemical_feasibility=20;synthetic_strategy=10;model_score=5;data_completeness=5,R002,R002;R003;R004,R002;R003;R004;R001;R014
+feasibility,타당성 중심,화학적 타당성 근거를 가장 중요하게 본다,route_length=15;starting_materials=15;chemical_feasibility=40;synthetic_strategy=15;model_score=10;data_completeness=5,R002,R002;R003;R004,R002;R003;R004;R001;R014
+starting_material,출발물질 중심,출발물질 확보 난이도를 가장 중요하게 본다,route_length=20;starting_materials=40;chemical_feasibility=20;synthetic_strategy=10;model_score=5;data_completeness=5,R002,R002;R003;R004,R002;R003;R004;R001;R014
+redundancy_corrected,중복 보정형,"AiZynthFinder 원본 점수가 단계 수와 Spearman rho=1.00 으로 완전히 겹치는 것을 확인해, 그 가중치를 0으로 두고 나머지에 비례 배분했다",route_length=30;starting_materials=22;chemical_feasibility=28;synthetic_strategy=15;model_score=0;data_completeness=5,R002,R002;R003;R004,R002;R003;R004;R001;R014

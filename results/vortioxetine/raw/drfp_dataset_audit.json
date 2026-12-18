@@ -1,0 +1,22 @@
+{
+  "source_csv": "data/az/az_no_rdkit.csv",
+  "source_rows": 750,
+  "unique_reaction_smiles": 551,
+  "duplicate_rows": 199,
+  "reactions_appearing_more_than_once": 116,
+  "max_repeats_of_one_reaction": 10,
+  "repeated_reaction_yield_spread": {
+    "mean_std_percentage_points": 11.544454635218136,
+    "max_range_percentage_points": 84.63,
+    "note": "같은 반응 SMILES가 서로 다른 수율로 기록되어 있다. 지문만으로는 이들을 구별할 수 없으므로 회귀 성능에 오차 하한이 생긴다."
+  },
+  "official_split_index": 0,
+  "train_rows": 525,
+  "test_rows": 225,
+  "row_index_overlap": 0,
+  "reaction_smiles_overlap_train_test": 58,
+  "test_rows_whose_reaction_appears_in_train": 74,
+  "validation_is_subsample_of_train": true,
+  "validation_note": "encode_az_reactions.py 는 valid 를 train 에서 frac=0.1 로 다시 뽑는다. 따라서 train+valid 577건에는 train 행의 중복이 들어 있고 고유 학습 행은 525개다.",
+  "interpretation": "행 인덱스는 겹치지 않으나 반응 SMILES 수준에서는 겹친다. 공식 분할을 그대로 쓴 결과이며 분할을 바꾸지 않았다."
+}

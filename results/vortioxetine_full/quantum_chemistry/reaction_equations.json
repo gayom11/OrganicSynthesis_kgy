@@ -1,0 +1,17 @@
+{
+ "X004": {
+  "reactants": [["Brc1ccccc1N1CCNCC1", 1], ["Cc1ccc(S)c(C)c1", 1]],
+  "products": [["Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1", 1], ["Br", 1]],
+  "text": "1-(2-bromophenyl)piperazine + 2,4-dimethylbenzenethiol -> vortioxetine + HBr"
+ },
+ "X009": {
+  "reactants": [["C1CNCCN1", 1], ["Cc1ccc(Sc2ccccc2Br)c(C)c1", 1]],
+  "products": [["Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1", 1], ["Br", 1]],
+  "text": "piperazine + (2-bromophenyl)(2,4-dimethylphenyl)sulfane -> vortioxetine + HBr"
+ },
+ "X019": {
+  "reactants": [["Cc1ccc(Sc2ccccc2N)c(C)c1", 1], ["ClCCNCCCl", 1]],
+  "products": [["Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1", 1], ["Cl", 2]],
+  "text": "2-((2,4-dimethylphenyl)thio)aniline + bis(2-chloroethyl)amine -> vortioxetine + 2 HCl"
+ }
+}

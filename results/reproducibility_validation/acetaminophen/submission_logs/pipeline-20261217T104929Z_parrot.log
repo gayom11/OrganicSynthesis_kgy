@@ -1,0 +1,10 @@
+$ <PYTHON_ENV:core>\python.exe <PROJECT_ROOT>\skill\synthesis-report\scripts\run_parrot.py --dir results\reproducibility_validation\acetaminophen --repo <ORGSYN_DATA>\repos\Parrot --python <PYTHON_ENV:parrot39>\python.exe --adapter <PROJECT_ROOT>\skill\synthesis-report\scripts\parrot_windows_adapter.py
+
+--- stdout ---
+실행: <PYTHON_ENV:parrot39>\python.exe <PROJECT_ROOT>\skill\synthesis-report\scripts\parrot_windows_adapter.py --config_path configs/config_inference_use_uspto.yaml --input_path test_files/_run_parrot-20261217T104933Z/input.txt --output_path test_files/_run_parrot-20261217T104933Z/output.csv --num_workers 1 --inference_batch_size 1 --gpu -1 --repo <ORGSYN_DATA>\repos\Parrot
+반응 2개 중 2개에 출력, 후보 행 30개, 종료 코드 0, 상태 success
+  U2 1단계 top-1: solvent1=O
+  U1 2단계 top-1: catalyst1=[Pd], solvent1=CCO
+저장: results\reproducibility_validation\acetaminophen\raw\parrot_raw.csv
+
+--- stderr ---

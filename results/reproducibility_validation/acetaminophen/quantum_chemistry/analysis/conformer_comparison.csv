@@ -1,0 +1,8 @@
+﻿conformer_id,dipole_total_debye,gradient_norm,heat_of_formation_kcal_mol,homo_ev,homo_lumo_gap_ev,is_representative,lumo_ev,molecule_id,name,relative_kcal_mol,same_conditions
+M01_c1,1.992,0.04592,-102.19698,-11.305,12.181,True,0.876,M01,acetic acid,0.0,True
+M02_c1,2.3,0.02907,-21.56616,-8.213,8.244,True,0.031,M02,4-aminophenol,0.0,True
+M03_c1,2.827,0.01717,-71.06985,-8.54,8.478,True,-0.062,M03,N-(4-hydroxyphenyl)acetamide,0.0,True
+M04_c1,4.676,0.02775,-65.7088,-8.369,8.461,True,0.092,M04,COc1ccc(NC(C)=O)cc1,0.0,True
+M05_c1,4.853,0.02111,-139.90112,-10.732,11.266,True,0.534,M05,acetyl acetate,0.0,True
+M06_c1,3.27,0.0356,-17.56997,-8.385,8.035,True,-0.35,M06,4-amino-3-bromophenol,0.0,True
+M07_c1,2.226,0.04567,-67.21774,-8.845,8.398,True,-0.447,M07,N-(2-bromo-4-hydroxyphenyl)acetamide,0.0,True

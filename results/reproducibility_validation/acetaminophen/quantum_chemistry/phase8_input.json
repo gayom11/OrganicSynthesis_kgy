@@ -1,0 +1,146 @@
+{
+ "generated_at": "2026-12-17T12:24:46Z",
+ "target_program": "EPI Suite",
+ "purpose": "물리화학·환경 거동 추정 입력용 식별자",
+ "status": "prepared_not_run",
+ "note": "Phase 8 분석은 아직 수행하지 않았다. 이 파일은 입력 식별자만 담는다. 추정하지 않은 항목은 null 로 둔다.",
+ "molecule_count": 7,
+ "molecules": [
+  {
+   "molecule_id": "M01",
+   "name": "acetic acid",
+   "canonical_smiles": "CC(=O)O",
+   "isomeric_smiles": "CC(=O)O",
+   "inchikey": "QTBSBXVTEAMEQO-UHFFFAOYSA-N",
+   "formula": "C2H4O2",
+   "molecular_weight": 60.052,
+   "formal_charge": 0,
+   "form": "free base / neutral",
+   "form_basis": "SMILES 에 분리된 성분이 없으므로 염이 아니다.",
+   "cas_number": null,
+   "cas_note": "이전 단계 결과에 검증된 CAS 번호가 없다. 추정하지 않고 비워 둔다.",
+   "tier": 1,
+   "selection_reason": "반응 X009 의 reactant. 기존 reaction registry 의 canonical SMILES 를 그대로 썼다.",
+   "reactions": [
+    "X009"
+   ]
+  },
+  {
+   "molecule_id": "M02",
+   "name": "4-aminophenol",
+   "canonical_smiles": "Nc1ccc(O)cc1",
+   "isomeric_smiles": "Nc1ccc(O)cc1",
+   "inchikey": "PLIKAWJENQZMHA-UHFFFAOYSA-N",
+   "formula": "C6H7NO",
+   "molecular_weight": 109.128,
+   "formal_charge": 0,
+   "form": "free base / neutral",
+   "form_basis": "SMILES 에 분리된 성분이 없으므로 염이 아니다.",
+   "cas_number": null,
+   "cas_note": "이전 단계 결과에 검증된 CAS 번호가 없다. 추정하지 않고 비워 둔다.",
+   "tier": 1,
+   "selection_reason": "반응 X009 의 reactant. 기존 reaction registry 의 canonical SMILES 를 그대로 썼다.",
+   "reactions": [
+    "X009"
+   ]
+  },
+  {
+   "molecule_id": "M03",
+   "name": "N-(4-hydroxyphenyl)acetamide",
+   "canonical_smiles": "CC(=O)Nc1ccc(O)cc1",
+   "isomeric_smiles": "CC(=O)Nc1ccc(O)cc1",
+   "inchikey": "RZVAJINKPMORJF-UHFFFAOYSA-N",
+   "formula": "C8H9NO2",
+   "molecular_weight": 151.165,
+   "formal_charge": 0,
+   "form": "free base / neutral",
+   "form_basis": "SMILES 에 분리된 성분이 없으므로 염이 아니다.",
+   "cas_number": null,
+   "cas_note": "이전 단계 결과에 검증된 CAS 번호가 없다. 추정하지 않고 비워 둔다.",
+   "tier": 1,
+   "selection_reason": "반응 X009, X003, X019 의 product. 기존 reaction registry 의 canonical SMILES 를 그대로 썼다.",
+   "reactions": [
+    "X009",
+    "X003",
+    "X019"
+   ]
+  },
+  {
+   "molecule_id": "M04",
+   "name": "COc1ccc(NC(C)=O)cc1",
+   "canonical_smiles": "COc1ccc(NC(C)=O)cc1",
+   "isomeric_smiles": "COc1ccc(NC(C)=O)cc1",
+   "inchikey": "XVAIDCNLVLTVFM-UHFFFAOYSA-N",
+   "formula": "C9H11NO2",
+   "molecular_weight": 165.192,
+   "formal_charge": 0,
+   "form": "free base / neutral",
+   "form_basis": "SMILES 에 분리된 성분이 없으므로 염이 아니다.",
+   "cas_number": null,
+   "cas_note": "이전 단계 결과에 검증된 CAS 번호가 없다. 추정하지 않고 비워 둔다.",
+   "tier": 1,
+   "selection_reason": "반응 X003 의 reactant. 기존 reaction registry 의 canonical SMILES 를 그대로 썼다.",
+   "reactions": [
+    "X003"
+   ]
+  },
+  {
+   "molecule_id": "M05",
+   "name": "acetyl acetate",
+   "canonical_smiles": "CC(=O)OC(C)=O",
+   "isomeric_smiles": "CC(=O)OC(C)=O",
+   "inchikey": "WFDIJRYMOXRFFG-UHFFFAOYSA-N",
+   "formula": "C4H6O3",
+   "molecular_weight": 102.089,
+   "formal_charge": 0,
+   "form": "free base / neutral",
+   "form_basis": "SMILES 에 분리된 성분이 없으므로 염이 아니다.",
+   "cas_number": null,
+   "cas_note": "이전 단계 결과에 검증된 CAS 번호가 없다. 추정하지 않고 비워 둔다.",
+   "tier": 1,
+   "selection_reason": "반응 X020 의 reactant. 기존 reaction registry 의 canonical SMILES 를 그대로 썼다.",
+   "reactions": [
+    "X020"
+   ]
+  },
+  {
+   "molecule_id": "M06",
+   "name": "4-amino-3-bromophenol",
+   "canonical_smiles": "Nc1ccc(O)cc1Br",
+   "isomeric_smiles": "Nc1ccc(O)cc1Br",
+   "inchikey": "JIRZAMLWKLMYLD-UHFFFAOYSA-N",
+   "formula": "C6H6BrNO",
+   "molecular_weight": 188.024,
+   "formal_charge": 0,
+   "form": "free base / neutral",
+   "form_basis": "SMILES 에 분리된 성분이 없으므로 염이 아니다.",
+   "cas_number": null,
+   "cas_note": "이전 단계 결과에 검증된 CAS 번호가 없다. 추정하지 않고 비워 둔다.",
+   "tier": 1,
+   "selection_reason": "반응 X020 의 reactant. 기존 reaction registry 의 canonical SMILES 를 그대로 썼다.",
+   "reactions": [
+    "X020"
+   ]
+  },
+  {
+   "molecule_id": "M07",
+   "name": "N-(2-bromo-4-hydroxyphenyl)acetamide",
+   "canonical_smiles": "CC(=O)Nc1ccc(O)cc1Br",
+   "isomeric_smiles": "CC(=O)Nc1ccc(O)cc1Br",
+   "inchikey": "UWFVPIONPFBCMV-UHFFFAOYSA-N",
+   "formula": "C8H8BrNO2",
+   "molecular_weight": 230.061,
+   "formal_charge": 0,
+   "form": "free base / neutral",
+   "form_basis": "SMILES 에 분리된 성분이 없으므로 염이 아니다.",
+   "cas_number": null,
+   "cas_note": "이전 단계 결과에 검증된 CAS 번호가 없다. 추정하지 않고 비워 둔다.",
+   "tier": 1,
+   "selection_reason": "반응 X020, X019 의 product/reactant. 기존 reaction registry 의 canonical SMILES 를 그대로 썼다.",
+   "reactions": [
+    "X020",
+    "X019"
+   ]
+  }
+ ]
+}

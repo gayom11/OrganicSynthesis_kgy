@@ -1,0 +1,41 @@
+{
+  "run_id": "parrot-20261214T161940Z",
+  "generated_at": "2026-12-14T16:19:40+00:00",
+  "repository": "https://github.com/wangxr0526/Parrot",
+  "checkpoint": "outputs/Parrot_train_in_USPTO_Condition_enhance",
+  "config": "configs/config_inference_use_uspto.yaml",
+  "checkpoint_present": true,
+  "device": "cpu",
+  "use_temperature": false,
+  "predicts_temperature": false,
+  "staging_directory": "C:\\Users\\KKY\\AppData\\Local\\organic_synthesis_kgy\\repos\\Parrot\\test_files\\_run_parrot-20261214T161940Z",
+  "staging_reason": "inference.py 는 저장소를 작업 폴더로 두고 상대 경로를 쓰도록 만들어져 있다. 입출력을 저장소 안 ASCII 경로에 두고 끝난 뒤 결과 폴더로 복사한다. 예방 조치이며 모델 동작과는 무관하다.",
+  "windows_issues_found": [
+    {
+      "증상": "import 중 프로세스가 접근 위반으로 죽고 출력이 없다",
+      "원인": "sentencepiece import 시 접근 위반. transformers 가 T5 토크나이저를 지연 import 하면서 불린다. bertviz 의 의존성으로 들어와 있었다.",
+      "대응": "Parrot 은 BERT 토크나이저만 쓰므로 그 환경에서 sentencepiece 를 제거했다."
+    },
+    {
+      "증상": "NameError: name 'caonicalize_rxn_smiles' is not defined",
+      "원인": "pandarallel 이 Windows 의 spawn 방식으로 작업자를 만들면 저장소의 전역 함수를 찾지 못한다.",
+      "대응": "parrot_windows_adapter.py 가 parallel_apply 를 같은 함수의 직렬 apply 로 바꾼다. 계산 결과는 같다. 모델·체크포인트·설정은 바꾸지 않았다."
+    }
+  ],
+  "command": "C:\\Users\\KKY\\AppData\\Local/micromamba/envs/parrot39/python.exe C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy\\skill\\synthesis-report\\scripts\\parrot_windows_adapter.py --config_path configs/config_inference_use_uspto.yaml --input_path test_files/_run_parrot-20261214T161940Z/input.txt --output_path test_files/_run_parrot-20261214T161940Z/output.csv --num_workers 1 --inference_batch_size 1 --gpu -1 --repo C:\\Users\\KKY\\AppData\\Local\\organic_synthesis_kgy\\repos\\Parrot",
+  "working_directory": "C:\\Users\\KKY\\AppData\\Local\\organic_synthesis_kgy\\repos\\Parrot",
+  "returncode": 0,
+  "step_map": {
+    "U2": "Cc1ccc(I)c(C)c1.Sc1ccccc1Br>>Cc1ccc(Sc2ccccc2Br)c(C)c1",
+    "U1": "C1CNCCN1.Cc1ccc(Sc2ccccc2Br)c(C)c1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1"
+  },
+  "input_reaction_count": 2,
+  "output_reaction_count": 2,
+  "candidate_row_count": 30,
+  "reactions_without_output": [],
+  "rows_with_temperature_value": 0,
+  "temperature_note": "설정의 use_temperature 가 False 다. 값이 들어 있는 행이 0개 있으나 설정이 온도를 예측하지 않는다고 선언했으므로 이 값을 온도 예측으로 쓰지 않고 누락으로 둔다.",
+  "component_format": "이 체크포인트는 성분을 SMILES 가 아니라 화합물 이름 문자열로 돌려준다. 구조 이미지를 그리려면 이름을 확인된 SMILES 로 옮겨야 한다.",
+  "score_note": "scores 는 빔 서치 순위 점수이며 수율이나 확률이 아니다.",
+  "status": "success"
+}

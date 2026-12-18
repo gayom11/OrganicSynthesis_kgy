@@ -1,0 +1,220 @@
+{
+ "performed_by_agent": [
+  {
+   "visualization_id": "P9-V1",
+   "description": "MOPAC 최적화 구조를 Discovery Studio 로 읽어 원자·결합·좌표·연결을 원본과 대조했다.",
+   "actual_tool": "BIOVIA Discovery Studio Visualizer (DiscoveryScript)",
+   "evidence": "structure_validation.json",
+   "status": "완료"
+  },
+  {
+   "visualization_id": "P9-V2",
+   "description": "분자 표면을 만들고 프로그램이 붙인 표면 이름과 부피를 기록했다.",
+   "actual_tool": "BIOVIA Discovery Studio Visualizer (CreateSolidSurface)",
+   "evidence": "analysis/ds_raw_output.json",
+   "status": "완료",
+   "surface_name_from_dsv": "Soft Interpolated Charge Surface",
+   "caution": "이 이름을 용매 접근 가능 표면이나 정전기 퍼텐셜 표면으로 바꿔 부르지 않는다."
+  },
+  {
+   "visualization_id": "P9-V3",
+   "description": "반응 자리 원자에서 다른 원자까지의 거리를 거리 모니터로 측정했다.",
+   "actual_tool": "BIOVIA Discovery Studio Visualizer (CreateDistanceMonitor)",
+   "evidence": "reaction_site_accessibility.csv",
+   "status": "완료"
+  }
+ ],
+ "requires_user_action": [],
+ "substitutes": [
+  {
+   "figure_id": "P9-F2",
+   "actual_tool": "RDKit",
+   "note": "RDKit 이 그린 2D 구조다. Discovery Studio 결과가 아니다."
+  }
+ ],
+ "user_captured_images": {
+  "visualization_id_prefix": "P9-V4",
+  "description": "보고서용 3D 화면 이미지 (공-막대 모형)",
+  "obtained_on": "2026-12-16",
+  "how": "SaveImage 가 파일을 만들지 못해 사용자가 Discovery Studio 화면을 직접 캡처했다.",
+  "save_image_outcome": "실패. 형식 인자 8가지를 시도했으나 모두 0바이트. 원인 미규명.",
+  "what_is_shown": "Discovery Studio Visualizer 가 MOPAC 최적화 좌표로 그린 3D 구조",
+  "what_is_not_shown": "원자 이름표는 붙이지 않았다. 반응 자리 수치는 reaction_site_accessibility.csv 에 있다.",
+  "items": [
+   {
+    "visualization_id": "P9-V4-M01",
+    "molecule_id": "M01",
+    "molecule_name": "1-(2-bromophenyl)piperazine",
+    "related_reactions": [
+     "X004"
+    ],
+    "conformer_id": "M01_c1",
+    "reaction_site_atoms": [
+     "C2"
+    ],
+    "file": "results/vortioxetine_full/structure_visualization/screenshots/M01.png",
+    "actual_tool": "BIOVIA Discovery Studio Visualizer 2025 Client v25.1.0",
+    "capture_method": "사용자가 클라이언트 화면을 직접 캡처했다 (SaveImage 아님)",
+    "display_style": "Ball and Stick",
+    "coordinate_source": "Phase 7 MOPAC PM7 최적화 좌표 (재최적화 없음)",
+    "labels_applied": false,
+    "image_format": "PNG",
+    "width_px": 1262,
+    "height_px": 971,
+    "bytes": 85712,
+    "sha256": "1b5d88619ee0718a730557f151e63986a2ceded191deca54425e80d9e6ee1e3f",
+    "status": "완료"
+   },
+   {
+    "visualization_id": "P9-V4-M02",
+    "molecule_id": "M02",
+    "molecule_name": "2,4-dimethylbenzenethiol",
+    "related_reactions": [
+     "X004"
+    ],
+    "conformer_id": "M02_c1",
+    "reaction_site_atoms": [
+     "S6"
+    ],
+    "file": "results/vortioxetine_full/structure_visualization/screenshots/M02.png",
+    "actual_tool": "BIOVIA Discovery Studio Visualizer 2025 Client v25.1.0",
+    "capture_method": "사용자가 클라이언트 화면을 직접 캡처했다 (SaveImage 아님)",
+    "display_style": "Ball and Stick",
+    "coordinate_source": "Phase 7 MOPAC PM7 최적화 좌표 (재최적화 없음)",
+    "labels_applied": false,
+    "image_format": "PNG",
+    "width_px": 1262,
+    "height_px": 971,
+    "bytes": 75182,
+    "sha256": "6f2c4d6b22d785e40dc20107b0f4ce0f4aa12e485db3768229cd8d34f46627f6",
+    "status": "완료"
+   },
+   {
+    "visualization_id": "P9-V4-M03",
+    "molecule_id": "M03",
+    "molecule_name": "vortioxetine (free base)",
+    "related_reactions": [
+     "X004",
+     "X009",
+     "X019"
+    ],
+    "conformer_id": "M03_c3",
+    "reaction_site_atoms": [
+     "S6",
+     "C7",
+     "C12",
+     "N13",
+     "C14"
+    ],
+    "file": "results/vortioxetine_full/structure_visualization/screenshots/M03.png",
+    "actual_tool": "BIOVIA Discovery Studio Visualizer 2025 Client v25.1.0",
+    "capture_method": "사용자가 클라이언트 화면을 직접 캡처했다 (SaveImage 아님)",
+    "display_style": "Ball and Stick",
+    "coordinate_source": "Phase 7 MOPAC PM7 최적화 좌표 (재최적화 없음)",
+    "labels_applied": false,
+    "image_format": "PNG",
+    "width_px": 1032,
+    "height_px": 971,
+    "bytes": 125143,
+    "sha256": "12600d8de101bb817885594a738e3a5958467992550eea3e54c5935e4f986008",
+    "status": "완료"
+   },
+   {
+    "visualization_id": "P9-V4-M04",
+    "molecule_id": "M04",
+    "molecule_name": "piperazine",
+    "related_reactions": [
+     "X009"
+    ],
+    "conformer_id": "M04_c2",
+    "reaction_site_atoms": [
+     "N3"
+    ],
+    "file": "results/vortioxetine_full/structure_visualization/screenshots/M04.png",
+    "actual_tool": "BIOVIA Discovery Studio Visualizer 2025 Client v25.1.0",
+    "capture_method": "사용자가 클라이언트 화면을 직접 캡처했다 (SaveImage 아님)",
+    "display_style": "Ball and Stick",
+    "coordinate_source": "Phase 7 MOPAC PM7 최적화 좌표 (재최적화 없음)",
+    "labels_applied": false,
+    "image_format": "PNG",
+    "width_px": 1032,
+    "height_px": 971,
+    "bytes": 76650,
+    "sha256": "5ae49dc5c2082fcd874a036275739f911fb2bed4219c1687e7d678dc6fa04cc4",
+    "status": "완료"
+   },
+   {
+    "visualization_id": "P9-V4-M05",
+    "molecule_id": "M05",
+    "molecule_name": "(2-bromophenyl)(2,4-dimethylphenyl)sulfane",
+    "related_reactions": [
+     "X009"
+    ],
+    "conformer_id": "M05_c2",
+    "reaction_site_atoms": [
+     "C12"
+    ],
+    "file": "results/vortioxetine_full/structure_visualization/screenshots/M05.png",
+    "actual_tool": "BIOVIA Discovery Studio Visualizer 2025 Client v25.1.0",
+    "capture_method": "사용자가 클라이언트 화면을 직접 캡처했다 (SaveImage 아님)",
+    "display_style": "Ball and Stick",
+    "coordinate_source": "Phase 7 MOPAC PM7 최적화 좌표 (재최적화 없음)",
+    "labels_applied": false,
+    "image_format": "PNG",
+    "width_px": 1032,
+    "height_px": 971,
+    "bytes": 87230,
+    "sha256": "c040c26a53d395616ae4b8ddd836f8fac4570a503bc00ad34cad6c19eccb2fde",
+    "status": "완료"
+   },
+   {
+    "visualization_id": "P9-V4-M06",
+    "molecule_id": "M06",
+    "molecule_name": "2-((2,4-dimethylphenyl)thio)aniline",
+    "related_reactions": [
+     "X019"
+    ],
+    "conformer_id": "M06_c2",
+    "reaction_site_atoms": [
+     "N13"
+    ],
+    "file": "results/vortioxetine_full/structure_visualization/screenshots/M06.png",
+    "actual_tool": "BIOVIA Discovery Studio Visualizer 2025 Client v25.1.0",
+    "capture_method": "사용자가 클라이언트 화면을 직접 캡처했다 (SaveImage 아님)",
+    "display_style": "Ball and Stick",
+    "coordinate_source": "Phase 7 MOPAC PM7 최적화 좌표 (재최적화 없음)",
+    "labels_applied": false,
+    "image_format": "PNG",
+    "width_px": 1032,
+    "height_px": 971,
+    "bytes": 86966,
+    "sha256": "7064e4de1b9c211874f015a9dbd40b3cea87c04fcc001e776a4f93e1715e297e",
+    "status": "완료"
+   },
+   {
+    "visualization_id": "P9-V4-M07",
+    "molecule_id": "M07",
+    "molecule_name": "bis(2-chloroethyl)amine",
+    "related_reactions": [
+     "X019"
+    ],
+    "conformer_id": "M07_c3",
+    "reaction_site_atoms": [
+     "C2"
+    ],
+    "file": "results/vortioxetine_full/structure_visualization/screenshots/M07.png",
+    "actual_tool": "BIOVIA Discovery Studio Visualizer 2025 Client v25.1.0",
+    "capture_method": "사용자가 클라이언트 화면을 직접 캡처했다 (SaveImage 아님)",
+    "display_style": "Ball and Stick",
+    "coordinate_source": "Phase 7 MOPAC PM7 최적화 좌표 (재최적화 없음)",
+    "labels_applied": false,
+    "image_format": "PNG",
+    "width_px": 1032,
+    "height_px": 971,
+    "bytes": 61018,
+    "sha256": "4759b5b663137d8e2eff422584fbd7e2677d3eb4b9e69569fb55fc7639a044d7",
+    "status": "완료"
+   }
+  ]
+ }
+}

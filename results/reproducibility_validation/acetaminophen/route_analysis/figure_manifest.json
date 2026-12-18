@@ -1,0 +1,537 @@
+{
+  "generated_at": "2026-12-17T10:52:36Z",
+  "environment": {
+    "python": "3.11.18",
+    "platform": "Windows",
+    "rdkit": "2024.09.6",
+    "numpy": "2.2.6",
+    "scipy": "1.14.1",
+    "networkx": "3.4.2",
+    "matplotlib": "3.9.4",
+    "pandas": "3.1.2"
+  },
+  "generator": "skill/synthesis-report/scripts/make_route_figures.py",
+  "rules": [
+    "분자 구조는 실제 SMILES 로 RDKit 이 그렸다. 이미지 생성형 AI 를 쓰지 않았다.",
+    "결합 변화 강조는 원자 매핑으로 확인된 반응 중심에만 적용했다.",
+    "반응 화살표는 정방향 합성 기준이다.",
+    "실제 결과가 없는 분석의 그림은 만들지 않았다."
+  ],
+  "figure_count": 18,
+  "unparsed_smiles": [],
+  "report_insertion_candidates": [
+    "figure_01",
+    "figure_02",
+    "figure_03",
+    "figure_04",
+    "figure_05",
+    "figure_06",
+    "figure_10",
+    "figure_12",
+    "figure_13",
+    "figure_14",
+    "figure_15",
+    "figure_16",
+    "figure_17"
+  ],
+  "figures": {
+    "figure_01": {
+      "file": "fig01_target_molecule.png",
+      "title": "목표 분자 2D 구조",
+      "data": {
+        "canonical_smiles": "CC(=O)Nc1ccc(O)cc1",
+        "molecular_formula": "C8H9NO2",
+        "molecular_weight": 151.165,
+        "inchikey": "RZVAJINKPMORJF-UHFFFAOYSA-N"
+      },
+      "units": "분자량 g/mol",
+      "priority": "high",
+      "generated_at": "2026-12-17T10:52:37Z",
+      "generator": "skill/synthesis-report/scripts/make_route_figures.py"
+    },
+    "figure_02": {
+      "file": "fig02_route_analysis_workflow.png",
+      "title": "경로 분석 처리 흐름",
+      "data": {
+        "steps": [
+          {
+            "step": "원본 경로 확보",
+            "result": "50개",
+            "source": "raw/aizynth_routes_all.json"
+          },
+          {
+            "step": "구조 정규화",
+            "result": "50개",
+            "source": "normalized_routes.json"
+          },
+          {
+            "step": "그래프 구조 검증",
+            "result": "유효 47개",
+            "source": "route_validation.json"
+          },
+          {
+            "step": "중복 제거",
+            "result": "고유 50개 (완전 중복 0개)",
+            "source": "deduplication_summary.json"
+          },
+          {
+            "step": "반응 분류",
+            "result": "고유 반응 71종",
+            "source": "reaction_registry.json"
+          },
+          {
+            "step": "전략 분류",
+            "result": "전략군 16개",
+            "source": "strategy_clusters.json"
+          },
+          {
+            "step": "유사도·군집",
+            "result": "군집 13개",
+            "source": "route_clusters.json"
+          },
+          {
+            "step": "정량 지표",
+            "result": "경로별 지표 계산",
+            "source": "route_metrics.csv"
+          },
+          {
+            "step": "타당성 평가",
+            "result": "검토 필요 8종",
+            "source": "chemical_review_notes.json"
+          },
+          {
+            "step": "종합 평가 (MCDA)",
+            "result": "통과 50개",
+            "source": "route_scoring.csv"
+          },
+          {
+            "step": "민감도 분석",
+            "result": "시나리오 5개 + MC 2000표본",
+            "source": "ranking_sensitivity.csv"
+          },
+          {
+            "step": "Pareto 분석",
+            "result": "최적 2개",
+            "source": "pareto_analysis.json"
+          },
+          {
+            "step": "대표 경로 선정",
+            "result": "대표·대안·연구용",
+            "source": "selected_routes.json"
+          }
+        ]
+      },
+      "units": "경로 수 / 반응 수",
+      "priority": "high",
+      "generated_at": "2026-12-17T10:52:37Z",
+      "generator": "skill/synthesis-report/scripts/make_route_figures.py"
+    },
+    "figure_03": {
+      "file": "fig03_route_filtering_summary.png",
+      "svg": "fig03_route_filtering_summary.svg",
+      "title": "경로 선별 집계",
+      "data": {
+        "원본 경로": 50,
+        "구조적으로 유효": 50,
+        "완전 중복": 0,
+        "고유 경로": 50,
+        "최종 평가 대상": 50
+      },
+      "units": "경로 수",
+      "priority": "high",
+      "generated_at": "2026-12-17T10:52:37Z",
+      "generator": "skill/synthesis-report/scripts/make_route_figures.py"
+    },
+    "figure_04": {
+      "file": "fig04_route_length_distribution.png",
+      "svg": "fig04_route_length_distribution.svg",
+      "title": "경로 길이 분포",
+      "data": {
+        "total_reaction_count": {
+          "1": 18,
+          "2": 12,
+          "3": 7,
+          "4": 7,
+          "5": 6
+        },
+        "longest_linear_sequence": {
+          "1": 18,
+          "2": 12,
+          "3": 7,
+          "4": 7,
+          "5": 6
+        },
+        "note": "이 데이터에서는 모든 경로가 선형이라 전체 단계 수와 LLS 가 같다."
+      },
+      "units": "경로 수",
+      "priority": "high",
+      "generated_at": "2026-12-17T10:52:37Z",
+      "generator": "skill/synthesis-report/scripts/make_route_figures.py"
+    },
+    "figure_05": {
+      "file": "fig05_strategy_distribution.png",
+      "svg": "fig05_strategy_distribution.svg",
+      "title": "합성 전략군별 경로 수",
+      "data": {
+        "C01": {
+          "name": "단일 단계: C-N 결합 형성",
+          "route_count": 8
+        },
+        "C02": {
+          "name": "단일 단계: 작용기 변환",
+          "route_count": 8
+        },
+        "C03": {
+          "name": "정방향 순서: C-N 결합 형성 → 작용기 변환",
+          "route_count": 6
+        },
+        "C04": {
+          "name": "정방향 순서: C-O 결합 형성 → C-N 결합 형성 → 작용기 변환",
+          "route_count": 4
+        },
+        "C05": {
+          "name": "정방향 순서: C-O 결합 형성 → C-N 결합 형성",
+          "route_count": 4
+        },
+        "C06": {
+          "name": "정방향 순서: C-O 결합 형성 → 작용기 변환 → C-N 결합 형성 → 작용기 변환",
+          "route_count": 3
+        },
+        "C07": {
+          "name": "정방향 순서: C-O 결합 형성 → C-N 결합 형성 → 작용기 변환 → 작용기 변환 → 작용기 변환",
+          "route_count": 3
+        },
+        "C08": {
+          "name": "단일 단계: C-O 결합 형성",
+          "route_count": 2
+        },
+        "C09": {
+          "name": "정방향 순서: C-O 결합 형성 → 작용기 변환 → 작용기 변환 → 작용기 변환",
+          "route_count": 2
+        },
+        "C10": {
+          "name": "정방향 순서: C-O 결합 형성 → 작용기 변환 → C-O 결합 형성 → C-N 결합 형성",
+          "route_count": 2
+        },
+        "C11": {
+          "name": "정방향 순서: 작용기 변환 → C-O 결합 형성 → 작용기 변환 → C-O 결합 형성 → C-N 결합 형성",
+          "route_count": 2
+        },
+        "C12": {
+          "name": "정방향 순서: 작용기 변환 → C-O 결합 형성 → C-N 결합 형성",
+          "route_count": 2
+        },
+        "C13": {
+          "name": "정방향 순서: 작용기 변환 → 작용기 변환",
+          "route_count": 1
+        },
+        "C14": {
+          "name": "정방향 순서: 작용기 변환 → C-O 결합 형성",
+          "route_count": 1
+        },
+        "C15": {
+          "name": "정방향 순서: C-O 결합 형성 → 작용기 변환 → C-N 결합 형성 → 작용기 변환 → 작용기 변환",
+          "route_count": 1
+        },
+        "C16": {
+          "name": "정방향 순서: C-O 결합 형성 → C-O 결합 형성 → C-N 결합 형성",
+          "route_count": 1
+        }
+      },
+      "units": "경로 수",
+      "priority": "high",
+      "generated_at": "2026-12-17T10:52:37Z",
+      "generator": "skill/synthesis-report/scripts/make_route_figures.py"
+    },
+    "figure_06": {
+      "file": "fig06_reaction_class_distribution.png",
+      "svg": "fig06_reaction_class_distribution.svg",
+      "title": "반응 유형 분포 (고유 반응 수와 출현 횟수를 구분)",
+      "data": {
+        "unique_reaction_count": {
+          "C-N 결합 형성": 26,
+          "작용기 변환": 28,
+          "C-O 결합 형성": 17
+        },
+        "step_occurrence_count": {
+          "C-N 결합 형성": 36,
+          "작용기 변환": 53,
+          "C-O 결합 형성": 32
+        }
+      },
+      "units": "개수",
+      "priority": "high",
+      "generated_at": "2026-12-17T10:52:37Z",
+      "generator": "skill/synthesis-report/scripts/make_route_figures.py"
+    },
+    "figure_07": {
+      "file": "fig07_common_intermediate_network.png",
+      "svg": "fig07_common_intermediate_network.svg",
+      "title": "공통 중간체와 경로의 연결 관계",
+      "data": {
+        "shared_intermediates": [
+          {
+            "intermediate_smiles": "CC(=O)OCc1c2ccccc2c(COC(C)=O)c2ccccc12",
+            "route_count": 11,
+            "route_ids": [
+              "R040",
+              "R041",
+              "R042",
+              "R043",
+              "R044",
+              "R045",
+              "R046",
+              "R047",
+              "R048",
+              "R049",
+              "R050"
+            ]
+          },
+          {
+            "intermediate_smiles": "CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1",
+            "route_count": 9,
+            "route_ids": [
+              "R024",
+              "R025",
+              "R026",
+              "R030",
+              "R034",
+              "R035",
+              "R037",
+              "R038",
+              "R039"
+            ]
+          },
+          {
+            "intermediate_smiles": "CC(=O)Nc1ccc(OC2CCCCO2)cc1",
+            "route_count": 6,
+            "route_ids": [
+              "R027",
+              "R028",
+              "R029",
+              "R031",
+              "R032",
+              "R033"
+            ]
+          },
+          {
+            "intermediate_smiles": "O=[N+]([O-])c1ccc(OC2CCCCO2)cc1",
+            "route_count": 6,
+            "route_ids": [
+              "R027",
+              "R028",
+              "R029",
+              "R031",
+              "R032",
+              "R033"
+            ]
+          },
+          {
+            "intermediate_smiles": "CC(=O)OCc1c2ccccc2c(CO)c2ccccc12",
+            "route_count": 6,
+            "route_ids": [
+              "R041",
+              "R042",
+              "R043",
+              "R044",
+              "R049",
+              "R050"
+            ]
+          },
+          {
+            "intermediate_smiles": "CC(=O)Nc1ccc(O)cc1Br",
+            "route_count": 5,
+            "route_ids": [
+              "R019",
+              "R020",
+              "R021",
+              "R022",
+              "R036"
+            ]
+          },
+          {
+            "intermediate_smiles": "CC(=O)OCc1c2ccccc2c(C=O)c2ccccc12",
+            "route_count": 4,
+            "route_ids": [
+              "R041",
+              "R042",
+              "R043",
+              "R044"
+            ]
+          },
+          {
+            "intermediate_smiles": "Nc1ccc(OC2CCCCO2)cc1",
+            "route_count": 3,
+            "route_ids": [
+              "R031",
+              "R032",
+              "R033"
+            ]
+          },
+          {
+            "intermediate_smiles": "O=Cc1c2ccccc2c(CO)c2ccccc12",
+            "route_count": 2,
+            "route_ids": [
+              "R043",
+              "R044"
+            ]
+          }
+        ]
+      },
+      "units": "경로 수",
+      "priority": "medium",
+      "generated_at": "2026-12-17T10:52:37Z",
+      "generator": "skill/synthesis-report/scripts/make_route_figures.py"
+    },
+    "figure_08": {
+      "file": "fig08_route_similarity_heatmap.png",
+      "svg": "fig08_route_similarity_heatmap.svg",
+      "title": "경로 유사도 행렬",
+      "data_file": "route_similarity_matrix.csv",
+      "units": "유사도 0~1",
+      "priority": "medium",
+      "generated_at": "2026-12-17T10:52:38Z",
+      "generator": "skill/synthesis-report/scripts/make_route_figures.py"
+    },
+    "figure_09": {
+      "file": "fig09_hierarchical_clustering.png",
+      "svg": "fig09_hierarchical_clustering.svg",
+      "title": "경로 계층적 군집화 dendrogram",
+      "data_file": "route_clusters.json",
+      "units": "거리 (1 - 유사도)",
+      "priority": "medium",
+      "generated_at": "2026-12-17T10:52:38Z",
+      "generator": "skill/synthesis-report/scripts/make_route_figures.py"
+    },
+    "figure_10": {
+      "file": "fig10_route_ranking.png",
+      "svg": "fig10_route_ranking.svg",
+      "title": "상위 경로의 종합 평가 점수",
+      "data_file": "route_ranking.csv",
+      "units": "점수 0~1",
+      "priority": "high",
+      "generated_at": "2026-12-17T10:52:38Z",
+      "generator": "skill/synthesis-report/scripts/make_route_figures.py"
+    },
+    "figure_11": {
+      "file": "fig11_criteria_breakdown.png",
+      "svg": "fig11_criteria_breakdown.svg",
+      "title": "상위 경로의 평가 기준별 점수",
+      "data_file": "route_scoring.csv",
+      "units": "정규화 점수 0~1",
+      "priority": "medium",
+      "non_contributing_criteria": [],
+      "generated_at": "2026-12-17T10:52:38Z",
+      "generator": "skill/synthesis-report/scripts/make_route_figures.py"
+    },
+    "figure_12": {
+      "file": "fig12_ranking_sensitivity.png",
+      "svg": "fig12_ranking_sensitivity.svg",
+      "title": "시나리오별 순위 변화",
+      "data_file": "ranking_sensitivity.csv",
+      "units": "순위",
+      "priority": "high",
+      "generated_at": "2026-12-17T10:52:39Z",
+      "generator": "skill/synthesis-report/scripts/make_route_figures.py"
+    },
+    "figure_12b": {
+      "file": "fig12b_top_k_frequency.png",
+      "svg": "fig12b_top_k_frequency.svg",
+      "title": "가중치 표본에서의 Top-k 포함 빈도",
+      "data_file": "ranking_sensitivity.csv",
+      "units": "%",
+      "priority": "medium",
+      "generated_at": "2026-12-17T10:52:39Z",
+      "generator": "skill/synthesis-report/scripts/make_route_figures.py"
+    },
+    "figure_13": {
+      "file": "fig13_pareto_front.png",
+      "svg": "fig13_pareto_front.svg",
+      "title": "Pareto front (다목적 경로 비교)",
+      "data_file": "pareto_front.csv",
+      "units": "total_reaction_count, largest_sm_heavy_atom_fraction_of_target, sm_sa_score_max, severity_weighted_findings_per_step, non_core_step_count",
+      "priority": "high",
+      "generated_at": "2026-12-17T10:52:39Z",
+      "generator": "skill/synthesis-report/scripts/make_route_figures.py"
+    },
+    "figure_14": {
+      "file": "fig14_primary_route.png",
+      "title": "Figure 14. 대표 경로 (정방향 합성)",
+      "data": {
+        "route_id": "R009",
+        "highlight_basis": "강조 표시는 원자 매핑으로 확인한 반응 중심과 새로 형성된 결합이다.",
+        "steps": [
+          {
+            "forward_step": 1,
+            "reaction_smiles": "CC(=O)O.Nc1ccc(O)cc1>>CC(=O)Nc1ccc(O)cc1",
+            "reaction_class": "C-N 결합 형성",
+            "named_reaction_top": null,
+            "policy_probability": 0.003100000089034438
+          }
+        ]
+      },
+      "units": "없음",
+      "priority": "high",
+      "generated_at": "2026-12-17T10:52:39Z",
+      "generator": "skill/synthesis-report/scripts/make_route_figures.py"
+    },
+    "figure_15": {
+      "file": "fig15_alternative_route.png",
+      "title": "Figure 15. 대안 경로 (정방향 합성)",
+      "data": {
+        "route_id": "R003",
+        "highlight_basis": "강조 표시는 원자 매핑으로 확인한 반응 중심과 새로 형성된 결합이다.",
+        "steps": [
+          {
+            "forward_step": 1,
+            "reaction_smiles": "COc1ccc(NC(C)=O)cc1>>CC(=O)Nc1ccc(O)cc1",
+            "reaction_class": "작용기 변환",
+            "named_reaction_top": null,
+            "policy_probability": 0.08399999886751175
+          }
+        ]
+      },
+      "units": "없음",
+      "priority": "high",
+      "generated_at": "2026-12-17T10:52:39Z",
+      "generator": "skill/synthesis-report/scripts/make_route_figures.py"
+    },
+    "figure_16": {
+      "file": "fig16_research_route.png",
+      "title": "Figure 16. 연구용 경로 (정방향 합성)",
+      "data": {
+        "route_id": "R019",
+        "highlight_basis": "강조 표시는 원자 매핑으로 확인한 반응 중심과 새로 형성된 결합이다.",
+        "steps": [
+          {
+            "forward_step": 1,
+            "reaction_smiles": "CC(=O)OC(C)=O.Nc1ccc(O)cc1Br>>CC(=O)Nc1ccc(O)cc1Br",
+            "reaction_class": "C-N 결합 형성",
+            "named_reaction_top": null,
+            "policy_probability": 0.30070000886917114
+          },
+          {
+            "forward_step": 2,
+            "reaction_smiles": "CC(=O)Nc1ccc(O)cc1Br>>CC(=O)Nc1ccc(O)cc1",
+            "reaction_class": "작용기 변환",
+            "named_reaction_top": null,
+            "policy_probability": 0.0007999999797903001
+          }
+        ]
+      },
+      "units": "없음",
+      "priority": "high",
+      "generated_at": "2026-12-17T10:52:39Z",
+      "generator": "skill/synthesis-report/scripts/make_route_figures.py"
+    },
+    "figure_17": {
+      "file": "fig17_representative_route_comparison.png",
+      "title": "선정 경로의 핵심 합성 전략 비교",
+      "data_file": "top_routes_comparison.csv",
+      "units": "없음",
+      "priority": "high",
+      "generated_at": "2026-12-17T10:52:39Z",
+      "generator": "skill/synthesis-report/scripts/make_route_figures.py"
+    }
+  }
+}

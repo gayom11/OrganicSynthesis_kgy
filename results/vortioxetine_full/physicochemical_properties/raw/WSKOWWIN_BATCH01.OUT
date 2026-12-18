@@ -1,0 +1,294 @@
+
+
+          Water Sol: 2249 mg/L
+
+SMILES : Brc2ccccc2N1CCNCC1
+CHEM   : M01
+MOL FOR: C10 H13 Br1 N2 
+MOL WT : 241.13
+---------------------------------- WSKOW v1.43 Results ------------------------
+Log Kow  (estimated)  :  2.43 
+Log Kow (experimental):  not available from database
+Log Kow used by Water solubility estimates:  2.43
+
+Equation Used to Make Water Sol estimate:
+   Log S (mol/L) = 0.796 - 0.854 log Kow - 0.00728 MW + Correction
+       (used when Melting Point NOT available)
+
+      Correction(s):         Value
+      --------------------   -----
+       Amine, aliphatic      1.008
+
+   Log Water Solubility  (in moles/L) :  -2.030
+   Water Solubility at 25 deg C (mg/L):  2249
+
+
+
+
+          Water Sol: 50.36 mg/L
+
+SMILES : Cc1ccc(S)c(C)c1
+CHEM   : M02
+MOL FOR: C8 H10 S1 
+MOL WT : 138.23
+---------------------------------- WSKOW v1.43 Results ------------------------
+Log Kow  (estimated)  :  3.78 
+Log Kow (experimental):  not available from database
+Log Kow used by Water solubility estimates:  3.78
+
+Equation Used to Make Water Sol estimate:
+   Log S (mol/L) = 0.796 - 0.854 log Kow - 0.00728 MW + Correction
+       (used when Melting Point NOT available)
+
+      Correction(s):         Value
+      --------------------   -----
+       No Applicable Correction Factors
+
+   Log Water Solubility  (in moles/L) :  -3.439
+   Water Solubility at 25 deg C (mg/L):  50.36
+
+
+
+
+          Water Sol: 7.772 mg/L
+
+SMILES : Cc1ccc(Sc3ccccc3N2CCNCC2)c(C)c1
+CHEM   : M03
+MOL FOR: C18 H22 N2 S1 
+MOL WT : 298.45
+---------------------------------- WSKOW v1.43 Results ------------------------
+Log Kow  (estimated)  :  4.94 
+Log Kow (experimental):  not available from database
+Log Kow used by Water solubility estimates:  4.94
+
+Equation Used to Make Water Sol estimate:
+   Log S (mol/L) = 0.796 - 0.854 log Kow - 0.00728 MW + Correction
+       (used when Melting Point NOT available)
+
+      Correction(s):         Value
+      --------------------   -----
+       Amine, aliphatic      1.008
+
+   Log Water Solubility  (in moles/L) :  -4.584
+   Water Solubility at 25 deg C (mg/L):  7.772
+
+
+
+
+          Water Sol: 1e+006 mg/L
+
+Experimental Water Solubility Database Match:
+  Name     :  PIPERAZINE
+  CAS Num  :  000110-85-0
+  Exp WSol :  1E+006 mg/L (25 deg C)
+  Exp Ref  :  MERCK INDEX (1996) 
+ 
+SMILES : C1CNCCN1
+CHEM   : M04
+MOL FOR: C4 H10 N2 
+MOL WT : 86.14
+---------------------------------- WSKOW v1.43 Results ------------------------
+Log Kow  (estimated)  :  -0.80 
+Log Kow (experimental):  -1.50 
+    Cas No: 000110-85-0
+    Name  : PIPERAZINE
+    Refer : HANSCH,C ET AL. (1995)
+Log Kow used by Water solubility estimates:  -1.50
+
+Equation Used to Make Water Sol estimate:
+   Log S (mol/L) = 0.796 - 0.854 log Kow - 0.00728 MW + Correction
+       (used when Melting Point NOT available)
+
+      Correction(s):         Value
+      --------------------   -----
+       Amine, aliphatic      1.008
+
+   Log Water Solubility  (in moles/L) :  2.458
+   Log Water Solubility  (in moles/L) :  1.065 (Applied Upper Limit)
+   Water Solubility at 25 deg C (mg/L):  1e+006
+
+
+
+
+          Water Sol: 0.05883 mg/L
+
+SMILES : Cc1ccc(Sc2ccccc2Br)c(C)c1
+CHEM   : M05
+MOL FOR: C14 H13 Br1 S1 
+MOL WT : 293.22
+---------------------------------- WSKOW v1.43 Results ------------------------
+Log Kow  (estimated)  :  6.28 
+Log Kow (experimental):  not available from database
+Log Kow used by Water solubility estimates:  6.28
+
+Equation Used to Make Water Sol estimate:
+   Log S (mol/L) = 0.796 - 0.854 log Kow - 0.00728 MW + Correction
+       (used when Melting Point NOT available)
+
+      Correction(s):         Value
+      --------------------   -----
+       No Applicable Correction Factors
+
+   Log Water Solubility  (in moles/L) :  -6.698
+   Water Solubility at 25 deg C (mg/L):  0.05883
+
+
+
+
+          Water Sol: 4.689 mg/L
+
+SMILES : Cc1ccc(Sc2ccccc2N)c(C)c1
+CHEM   : M06
+MOL FOR: C14 H15 N1 S1 
+MOL WT : 229.34
+---------------------------------- WSKOW v1.43 Results ------------------------
+Log Kow  (estimated)  :  4.47 
+Log Kow (experimental):  not available from database
+Log Kow used by Water solubility estimates:  4.47
+
+Equation Used to Make Water Sol estimate:
+   Log S (mol/L) = 0.796 - 0.854 log Kow - 0.00728 MW + Correction
+       (used when Melting Point NOT available)
+
+      Correction(s):         Value
+      --------------------   -----
+       No Applicable Correction Factors
+
+   Log Water Solubility  (in moles/L) :  -4.689
+   Water Solubility at 25 deg C (mg/L):  4.689
+
+
+
+
+          Water Sol: 2.122e+005 mg/L
+
+SMILES : CLCCNCCCL
+CHEM   : M07
+MOL FOR: C4 H9 CL2 N1 
+MOL WT : 142.03
+---------------------------------- WSKOW v1.43 Results ------------------------
+Log Kow  (estimated)  :  0.70 
+Log Kow (experimental):  not available from database
+Log Kow used by Water solubility estimates:  0.70
+
+Equation Used to Make Water Sol estimate:
+   Log S (mol/L) = 0.796 - 0.854 log Kow - 0.00728 MW + Correction
+       (used when Melting Point NOT available)
+
+      Correction(s):         Value
+      --------------------   -----
+       Amine, aliphatic      1.008
+
+   Log Water Solubility  (in moles/L) :  0.174
+   Water Solubility at 25 deg C (mg/L):  2.122e+005
+
+
+
+
+          Water Sol: 363.7 mg/L
+
+SMILES : Nc1ccccc1I
+CHEM   : M08
+MOL FOR: C6 H6 I1 N1 
+MOL WT : 219.03
+---------------------------------- WSKOW v1.43 Results ------------------------
+Log Kow  (estimated)  :  2.24 
+Log Kow (experimental):  2.32 
+    Cas No: 000615-43-0
+    Name  : 2-IODOANILINE
+    Refer : HANSCH,C ET AL. (1995)
+Log Kow used by Water solubility estimates:  2.32
+
+Equation Used to Make Water Sol estimate:
+   Log S (mol/L) = 0.796 - 0.854 log Kow - 0.00728 MW + Correction
+       (used when Melting Point NOT available)
+
+      Correction(s):         Value
+      --------------------   -----
+       No Applicable Correction Factors
+
+   Log Water Solubility  (in moles/L) :  -2.780
+   Water Solubility at 25 deg C (mg/L):  363.7
+
+
+
+
+          Water Sol: 3652 mg/L
+
+SMILES : Cc1ccc(N)c(C)c1
+CHEM   : M09
+MOL FOR: C8 H11 N1 
+MOL WT : 121.18
+---------------------------------- WSKOW v1.43 Results ------------------------
+Log Kow  (estimated)  :  2.17 
+Log Kow (experimental):  1.68 
+    Cas No: 000095-68-1
+    Name  : 2,4-DIMETHYLANILINE
+    Refer : HANSCH,C ET AL. (1995)
+Log Kow used by Water solubility estimates:  1.68
+
+Equation Used to Make Water Sol estimate:
+   Log S (mol/L) = 0.796 - 0.854 log Kow - 0.00728 MW + Correction
+       (used when Melting Point NOT available)
+
+      Correction(s):         Value
+      --------------------   -----
+       No Applicable Correction Factors
+
+   Log Water Solubility  (in moles/L) :  -1.521
+   Water Solubility at 25 deg C (mg/L):  3652
+
+
+
+
+          Water Sol: 5767 mg/L
+
+SMILES : Nc1ccccc1S
+CHEM   : M10
+MOL FOR: C6 H7 N1 S1 
+MOL WT : 125.19
+---------------------------------- WSKOW v1.43 Results ------------------------
+Log Kow  (estimated)  :  1.77 
+Log Kow (experimental):  1.43 
+    Cas No: 000137-07-5
+    Name  : O-AMINOTHIOPHENOL
+    Refer : HANSCH,C ET AL. (1995)
+Log Kow used by Water solubility estimates:  1.43
+
+Equation Used to Make Water Sol estimate:
+   Log S (mol/L) = 0.796 - 0.854 log Kow - 0.00728 MW + Correction
+       (used when Melting Point NOT available)
+
+      Correction(s):         Value
+      --------------------   -----
+       No Applicable Correction Factors
+
+   Log Water Solubility  (in moles/L) :  -1.337
+   Water Solubility at 25 deg C (mg/L):  5767
+
+
+
+
+          Water Sol: 5859 mg/L
+
+SMILES : Sc2ccccc2N1CCNCC1
+CHEM   : M11
+MOL FOR: C10 H14 N2 S1 
+MOL WT : 194.30
+---------------------------------- WSKOW v1.43 Results ------------------------
+Log Kow  (estimated)  :  2.24 
+Log Kow (experimental):  not available from database
+Log Kow used by Water solubility estimates:  2.24
+
+Equation Used to Make Water Sol estimate:
+   Log S (mol/L) = 0.796 - 0.854 log Kow - 0.00728 MW + Correction
+       (used when Melting Point NOT available)
+
+      Correction(s):         Value
+      --------------------   -----
+       Amine, aliphatic      1.008
+
+   Log Water Solubility  (in moles/L) :  -1.521
+   Water Solubility at 25 deg C (mg/L):  5859
+
+

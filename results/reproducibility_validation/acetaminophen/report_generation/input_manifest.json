@@ -1,0 +1,96 @@
+{
+ "purpose": "OpenCode 에서 Solar Pro4 에 전달할 입력과 그 해시. 보고서가 어느 입력에서 나왔는지 추적하기 위한 것이다.",
+ "model_to_use": {
+  "opencode_id": "upstage/solar-pro4",
+  "upstage_alias": "solar-pro-4",
+  "upstage_snapshot": "solar-pro-4-260806",
+  "base_url": "https://api.upstage.ai/v1",
+  "api_key_env": "UPSTAGE_API_KEY",
+  "context_tokens": 524288,
+  "max_output_tokens": 131072,
+  "cost_usd_per_1m": {
+   "input": 0.3,
+   "output": 1.2,
+   "cache_read": 0.06
+  },
+  "source": "models.dev 레지스트리와 console.upstage.ai 공식 문서. OpenCode 1.18.21 에 이미 등록된 공급자다.",
+  "note": "OpenCode 레지스트리는 solar-pro4, Upstage 문서의 현재 별칭은 solar-pro-4 다. Upstage 문서가 solar-pro4 를 이전 이름이라고 적고 있어 둘 다 같은 모델을 가리킨다."
+ },
+ "written_by_coding_agent": false,
+ "inputs": {
+  "skill": {
+   "path": "skill/synthesis-report/SKILL.md",
+   "sha256": "1e90a962567ff494ddba0a85ea137cd604a259db5ca519baff4d7a68ab68c783",
+   "bytes": 24879,
+   "lines": 516
+  },
+  "prompt": {
+   "path": "results/reproducibility_validation/acetaminophen/integrated_analysis/solar_pro4_report_prompt.md",
+   "sha256": "62f28db17772a95a12b5b56f8b61129bfe7786a24692e0e55884ba438c81ed05",
+   "bytes": 29206,
+   "lines": 500
+  },
+  "combined": {
+   "path": "results/reproducibility_validation/acetaminophen/report_generation/solar_pro4_full_prompt.md",
+   "sha256": "ce40b43a114a782ef9332c6c5fbd5329165a139120767c633ee40d6ba033b162",
+   "bytes": 55640,
+   "lines": 1054,
+   "estimated_tokens": 22256
+  }
+ },
+ "evidence_package_hashes": {
+  "results/reproducibility_validation/acetaminophen/integrated_analysis/cross_model_comparison.csv": "8da82004833dd20ce5f8cbdb16b07b512c42261546d526311685ffb930bc1ee0",
+  "results/reproducibility_validation/acetaminophen/integrated_analysis/figure_manifest.json": "135759d8fd49e2ac1c7d9b7e67bf1bb57220a96eb71331ee501e274ac6dedddd",
+  "results/reproducibility_validation/acetaminophen/integrated_analysis/integrated_evidence.json": "4fbbe21a918e5188210dfd6ba4e9d02ecdc1981dd9d5892dbebe4643fe449a9a",
+  "results/reproducibility_validation/acetaminophen/integrated_analysis/integrated_results.json": "e03915fa482ab74733f334eac91f2d1994f3a2b14863ad0b7dba19a9413c0a63",
+  "results/reproducibility_validation/acetaminophen/integrated_analysis/integrated_summary.json": "e2df4c90f1fe071737aa373aa8fe7a4fcfdce72abdde5fcb75cb30567d4cc6d9",
+  "results/reproducibility_validation/acetaminophen/integrated_analysis/key_reaction_comparison.csv": "d4172cc2a4a0063981ac98d750f7644123cc58f296ca445b1567afe0eafb34fb",
+  "results/reproducibility_validation/acetaminophen/integrated_analysis/limitations_summary.json": "d166b9a6804686b795ac96ddcd28a824b43429e867e37c57645f2594b3f624ff",
+  "results/reproducibility_validation/acetaminophen/integrated_analysis/model_execution_manifest.json": "9220094c6b42b17c2805eba23de1120e602bdf3af1b7d7d65661492e49e51192",
+  "results/reproducibility_validation/acetaminophen/integrated_analysis/molecule_properties_comparison.csv": "278f7db910465c3202f5e357fab49357eb38ba43afcdedfcd4d2e89e3bc53955",
+  "results/reproducibility_validation/acetaminophen/integrated_analysis/report_evidence.json": "7f5bbcd003fbb3d0c5634728f023f4e8692caa93b1aec470b3b19c199fde37ea",
+  "results/reproducibility_validation/acetaminophen/integrated_analysis/report_generation_readiness.json": "55ea571c0d9d11e01cc0a6710f02620dacf07e214c4bc0e54c6b7e4e0009c20c",
+  "results/reproducibility_validation/acetaminophen/integrated_analysis/report_outline.json": "0a9db73073e912eee81b99ba954efde017b77ba016712a6c96ba24c7d48c5f8e",
+  "results/reproducibility_validation/acetaminophen/integrated_analysis/solar_pro4_report_prompt.md": "62f28db17772a95a12b5b56f8b61129bfe7786a24692e0e55884ba438c81ed05",
+  "results/reproducibility_validation/acetaminophen/integrated_analysis/table_manifest.json": "360df82ec158690abfce0a27a4702e030d1da23afea6eded3a794d218e587ceb",
+  "results/reproducibility_validation/acetaminophen/integrated_analysis/unresolved_items.json": "3a43e833ad99300c1746ee4e18aa91db39d6182699bbab167ac9355310754d09"
+ },
+ "figure_files": {
+  "F1": {
+   "path": "results/reproducibility_validation/acetaminophen/integrated_analysis/figures/F1_pipeline_overview.png",
+   "sha256": "1f5cced9682be855531264c0723552d79e26f3b51623445e6d2eec796fb7745f",
+   "bytes": 151260
+  },
+  "F2": {
+   "path": "results/reproducibility_validation/acetaminophen/route_analysis/figures/fig17_representative_route_comparison.png",
+   "sha256": "472f7a27cdb829b8cca37dbe1dad75c678437f96f29bfcb26b18c2b43f3d1e0a",
+   "bytes": 51278
+  },
+  "F3": {
+   "path": "results/reproducibility_validation/acetaminophen/route_analysis/figures/fig06_reaction_class_distribution.png",
+   "sha256": "65475028914ce56dbf2c9bfa2acc0f885801deb8424c4ca5ca62c80e55783a41",
+   "bytes": 33427
+  },
+  "F4": {
+   "path": "results/reproducibility_validation/acetaminophen/condition_prediction/figures/p3_fig10_plausibility.png",
+   "sha256": "aaddb26a2499d028f929194d426e592890330a3172a0d4e5b841647ca9905ed4",
+   "bytes": 63894
+  },
+  "F6": {
+   "path": "results/reproducibility_validation/acetaminophen/quantum_chemistry/figures/fig3_reaction_site_charges.png",
+   "sha256": "be26b9c4805a77a16a3dfc7f87a6eb9313d0b5376547d231e376360d49904e96",
+   "bytes": 87073
+  },
+  "F7": {
+   "path": "results/reproducibility_validation/acetaminophen/physicochemical_properties/figures/fig1_bp_mp_comparison.png",
+   "sha256": "31291a4dfc36d4c6b34aa2d24ee9d62908cad95a53ab8f40d97c6074b8154f58",
+   "bytes": 159272
+  },
+  "F8": {
+   "path": "results/reproducibility_validation/acetaminophen/structure_visualization/figures/fig1_reaction_site_accessibility.png",
+   "sha256": "faaaaef5727f1f828bb63b73440a1f3f803523bc40c7eec0e7ec447f4350674b",
+   "bytes": 82454
+  }
+ },
+ "note": "SKILL.md 를 요약하지 않고 전문을 합쳤다. 하네스의 Skill 로딩 기능을 쓰는 경우에도 같은 파일이 들어가는지 확인한다."
+}

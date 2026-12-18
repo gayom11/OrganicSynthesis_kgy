@@ -1,0 +1,13 @@
+$ <PYTHON_ENV:core>\python.exe <PROJECT_ROOT>\skill\synthesis-report\scripts\smoke_test_episuite.py --smoke-dir results\reproducibility_validation\acetaminophen\physicochemical_properties\smoke_test --parsed results\reproducibility_validation\acetaminophen\physicochemical_properties\parsed\parsed_properties.json --run-manifest results\reproducibility_validation\acetaminophen\physicochemical_properties\run_manifest.json --input-smi results\reproducibility_validation\acetaminophen\physicochemical_properties\logs\run_input.smi
+
+--- stdout ---
+
+--- stderr ---
+Traceback (most recent call last):
+  File "<PROJECT_ROOT>\skill\synthesis-report\scripts\smoke_test_episuite.py", line 212, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "<PROJECT_ROOT>\skill\synthesis-report\scripts\smoke_test_episuite.py", line 190, in main
+    out.update(extra_notes)
+               ^^^^^^^^^^^
+NameError: name 'extra_notes' is not defined

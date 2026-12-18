@@ -1,0 +1,13 @@
+$ <PYTHON_ENV:aizynth>\python.exe <PROJECT_ROOT>\skill\synthesis-report\scripts\run_aizynthfinder.py --out results\reproducibility_validation\acetaminophen --name acetaminophen --smiles CC(=O)NC1=CC=C(C=C1)O --data-dir <ORGSYN_DATA>\models\aizynthfinder --seed 42
+
+--- stdout ---
+[1/2] 기본 설정(USPTO + ZINC) 탐색 ...
+    경로 43개, 재고 완성 다단계 경로 15개, 최대 해결 깊이 5
+[2/2] 본 탐색 (반복 300, 제한 120s) ...
+    경로 50개 생성, 재고 완성 다단계 21개
+    목표가 탐색 전 재고에 있었는가: True
+    채택 기준: 재고에서 완성되고 단계 수가 2 이상인 경로 중 점수가 가장 높은 것
+    채택 경로 index 18, 2단계, 점수 0.994039853898894, 재고 완성 True
+저장 위치: results\reproducibility_validation\acetaminophen\raw
+
+--- stderr ---

@@ -1,0 +1,13 @@
+$ <PYTHON_ENV:core>\python.exe <PROJECT_ROOT>\skill\synthesis-report\scripts\build_phase9_package.py --dir results\reproducibility_validation\acetaminophen\structure_visualization --qc-dir results\reproducibility_validation\acetaminophen\quantum_chemistry --ds-root C:/Program Files/BIOVIA/Discovery Studio 2025 --work-dir <ORGSYN_DATA>\ds_work
+
+--- stdout ---
+
+--- stderr ---
+Traceback (most recent call last):
+  File "<PROJECT_ROOT>\skill\synthesis-report\scripts\build_phase9_package.py", line 349, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "<PROJECT_ROOT>\skill\synthesis-report\scripts\build_phase9_package.py", line 236, in main
+    value=("원자 %s(%s): 결합 %s개, 가장 가까운 비결합 중원자 %.4f Å, "
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: must be real number, not NoneType

@@ -1,0 +1,3942 @@
+{
+  "generated_at": "2026-12-17T11:32:57Z",
+  "reaction_count": 71,
+  "verdict_counts": {
+    "not_contradicted": 7,
+    "requires_review": 64
+  },
+  "aspect_counts": {
+    "문헌 확인 필요": 70,
+    "반응 유형과 조건의 관계": 41,
+    "기질 작용기와 조건": 23,
+    "조건 슬롯 간 충돌": 5,
+    "동일 성분 중복": 2
+  },
+  "review_purpose": "실험 성공 여부를 확정하는 것이 아니라 추가 문헌 검증이 필요한 조건을 찾는 것이다.",
+  "prohibited_terms_note": "문헌이나 실험 근거가 없으므로 supported, experimentally_validated, confirmed 같은 표현을 쓰지 않는다.",
+  "verdict_rule": "판정은 화학적 모순 여부로 가른다. 성분의 통용 이름을 사전에서 찾지 못한 것(검토 항목 '문헌 확인 필요')은 표기 문제이므로 판정을 바꾸지 않는다. not_contradicted 는 규칙 검사에서 모순을 찾지 못했다는 뜻이며 실험적 타당성을 뜻하지 않는다.",
+  "blanket_limitation": "반응 71종 전부가 모델 예측 조건이며 문헌으로 확인되지 않았다. 판정과 무관하게 모든 조건이 문헌 검증 대상이다.",
+  "rule_basis": {
+    "known_reagent_dictionary_size": 35,
+    "coupling_types_checked": [
+      "C-N 결합 형성",
+      "C-S 결합 형성",
+      "C-O 결합 형성",
+      "고리 형성 (C-N 2개)"
+    ],
+    "coupling_metals": [
+      "Cu",
+      "Pd",
+      "Ni",
+      "Fe",
+      "Co",
+      "Ru",
+      "Rh",
+      "Ir",
+      "Au",
+      "Ag"
+    ],
+    "substrate_smarts": [
+      "[SX2H1]",
+      "[NX3;H1,H2;!$(NC=O);!$(N[a])]",
+      "[c][F,Cl,Br,I]",
+      "[N+](=O)[O-]",
+      "[CX3]=[OX1]"
+    ]
+  },
+  "reactions": [
+    {
+      "reaction_id": "X001",
+      "reaction_type": "C-N 결합 형성",
+      "inference_status": "predicted",
+      "plausibility_verdict": "requires_review",
+      "verdict_meaning": "추가 검토가 필요한 항목이 있다.",
+      "finding_count": 3,
+      "high_severity": 0,
+      "medium_severity": 1,
+      "low_severity": 2,
+      "aspects": [
+        "문헌 확인 필요",
+        "반응 유형과 조건의 관계"
+      ],
+      "verdict_driving_aspects": [
+        "반응 유형과 조건의 관계"
+      ],
+      "findings": [
+        {
+          "aspect": "반응 유형과 조건의 관계",
+          "severity": "medium",
+          "rank": 1,
+          "detail": "C-N 결합 형성 반응인데 top-1 조건에 금속 촉매가 없다",
+          "basis": "촉매 슬롯이 비어 있고 다른 슬롯에도 전이금속이 없다",
+          "limitation": "SNAr 처럼 촉매 없이 진행하는 경로도 있으므로 오류로 단정하지 않는다. 문헌 확인 대상이다"
+        },
+        {
+          "aspect": "반응 유형과 조건의 관계",
+          "severity": "low",
+          "rank": 1,
+          "detail": "C-N 결합 형성 반응인데 top-1 조건에 염기가 없다",
+          "basis": "염기 목록 대조",
+          "limitation": "염기가 반드시 필요하다고 단정할 수 없다"
+        },
+        {
+          "aspect": "문헌 확인 필요",
+          "severity": "low",
+          "detail": "통용 이름을 확인하지 못한 성분 1종 (예: CN(C)c1ccncc1)",
+          "basis": "내장 시약 사전에 없다",
+          "limitation": "이름을 모른다는 것이지 잘못된 성분이라는 뜻이 아니다"
+        }
+      ],
+      "statistics": {
+        "condition_count": 15,
+        "component_instances": 30,
+        "identified_component_instances": 30,
+        "components_without_known_name": 1,
+        "unparsable_components": 0,
+        "substrate_features": {
+          "free_thiol": false,
+          "free_amine": false,
+          "aryl_halide": false,
+          "nitro": false,
+          "carbonyl": true,
+          "parsed": true
+        }
+      },
+      "literature_verification_status": "not_verified",
+      "literature_note": "이번 단계에서 문헌이나 특허를 확인하지 않았다. 조건은 모델 예측값일 뿐이다."
+    },
+    {
+      "reaction_id": "X002",
+      "reaction_type": "C-N 결합 형성",
+      "inference_status": "predicted",
+      "plausibility_verdict": "requires_review",
+      "verdict_meaning": "추가 검토가 필요한 항목이 있다.",
+      "finding_count": 2,
+      "high_severity": 0,
+      "medium_severity": 0,
+      "low_severity": 2,
+      "aspects": [
+        "문헌 확인 필요",
+        "반응 유형과 조건의 관계"
+      ],
+      "verdict_driving_aspects": [
+        "반응 유형과 조건의 관계"
+      ],
+      "findings": [
+        {
+          "aspect": "반응 유형과 조건의 관계",
+          "severity": "low",
+          "rank": 1,
+          "detail": "C-N 결합 형성 반응인데 top-1 조건에 염기가 없다",
+          "basis": "염기 목록 대조",
+          "limitation": "염기가 반드시 필요하다고 단정할 수 없다"
+        },
+        {
+          "aspect": "문헌 확인 필요",
+          "severity": "low",
+          "detail": "통용 이름을 확인하지 못한 성분 2종 (예: [H][H], [NH4+].[OH-])",
+          "basis": "내장 시약 사전에 없다",
+          "limitation": "이름을 모른다는 것이지 잘못된 성분이라는 뜻이 아니다"
+        }
+      ],
+      "statistics": {
+        "condition_count": 15,
+        "component_instances": 30,
+        "identified_component_instances": 30,
+        "components_without_known_name": 2,
+        "unparsable_components": 0,
+        "substrate_features": {
+          "free_thiol": false,
+          "free_amine": false,
+          "aryl_halide": false,
+          "nitro": true,
+          "carbonyl": true,
+          "parsed": true
+        }
+      },
+      "literature_verification_status": "not_verified",
+      "literature_note": "이번 단계에서 문헌이나 특허를 확인하지 않았다. 조건은 모델 예측값일 뿐이다."
+    },
+    {
+      "reaction_id": "X003",
+      "reaction_type": "작용기 변환",
+      "inference_status": "predicted",
+      "plausibility_verdict": "requires_review",
+      "verdict_meaning": "추가 검토가 필요한 항목이 있다.",
+      "finding_count": 2,
+      "high_severity": 0,
+      "medium_severity": 1,
+      "low_severity": 1,
+      "aspects": [
+        "기질 작용기와 조건",
+        "문헌 확인 필요"
+      ],
+      "verdict_driving_aspects": [
+        "기질 작용기와 조건"
+      ],
+      "findings": [
+        {
+          "aspect": "기질 작용기와 조건",
+          "severity": "medium",
+          "rank": 1,
+          "detail": "카보닐을 포함한 작용기 변환인데 top-1 조건에 환원제가 없다",
+          "basis": "SMARTS [CX3]=[OX1] 검출, 환원제 목록 대조",
+          "limitation": "변환의 종류를 구조만으로 확정할 수 없어 환원제가 필요한지도 단정할 수 없다"
+        },
+        {
+          "aspect": "문헌 확인 필요",
+          "severity": "low",
+          "detail": "통용 이름을 확인하지 못한 성분 4종 (예: Br, BrB(Br)Br, O=C([O-])O.[Na+])",
+          "basis": "내장 시약 사전에 없다",
+          "limitation": "이름을 모른다는 것이지 잘못된 성분이라는 뜻이 아니다"
+        }
+      ],
+      "statistics": {
+        "condition_count": 15,
+        "component_instances": 32,
+        "identified_component_instances": 32,
+        "components_without_known_name": 4,
+        "unparsable_components": 0,
+        "substrate_features": {
+          "free_thiol": false,
+          "free_amine": false,
+          "aryl_halide": false,
+          "nitro": false,
+          "carbonyl": true,
+          "parsed": true
+        }
+      },
+      "literature_verification_status": "not_verified",
+      "literature_note": "이번 단계에서 문헌이나 특허를 확인하지 않았다. 조건은 모델 예측값일 뿐이다."
+    },
+    {
+      "reaction_id": "X004",
+      "reaction_type": "C-N 결합 형성",
+      "inference_status": "predicted",
+      "plausibility_verdict": "requires_review",
+      "verdict_meaning": "추가 검토가 필요한 항목이 있다.",
+      "finding_count": 2,
+      "high_severity": 0,
+      "medium_severity": 1,
+      "low_severity": 1,
+      "aspects": [
+        "문헌 확인 필요",
+        "반응 유형과 조건의 관계"
+      ],
+      "verdict_driving_aspects": [
+        "반응 유형과 조건의 관계"
+      ],
+      "findings": [
+        {
+          "aspect": "반응 유형과 조건의 관계",
+          "severity": "medium",
+          "rank": 1,
+          "detail": "C-N 결합 형성 반응인데 top-1 조건에 금속 촉매가 없다",
+          "basis": "촉매 슬롯이 비어 있고 다른 슬롯에도 전이금속이 없다",
+          "limitation": "SNAr 처럼 촉매 없이 진행하는 경로도 있으므로 오류로 단정하지 않는다. 문헌 확인 대상이다"
+        },
+        {
+          "aspect": "문헌 확인 필요",
+          "severity": "low",
+          "detail": "통용 이름을 확인하지 못한 성분 4종 (예: CCN(C(C)C)C(C)C, CN(C)c1ccncc1, O=C([O-])O.[Na+])",
+          "basis": "내장 시약 사전에 없다",
+          "limitation": "이름을 모른다는 것이지 잘못된 성분이라는 뜻이 아니다"
+        }
+      ],
+      "statistics": {
+        "condition_count": 15,
+        "component_instances": 34,
+        "identified_component_instances": 34,
+        "components_without_known_name": 4,
+        "unparsable_components": 0,
+        "substrate_features": {
+          "free_thiol": false,
+          "free_amine": false,
+          "aryl_halide": false,
+          "nitro": false,
+          "carbonyl": true,
+          "parsed": true
+        }
+      },
+      "literature_verification_status": "not_verified",
+      "literature_note": "이번 단계에서 문헌이나 특허를 확인하지 않았다. 조건은 모델 예측값일 뿐이다."
+    },
+    {
+      "reaction_id": "X005",
+      "reaction_type": "작용기 변환",
+      "inference_status": "predicted",
+      "plausibility_verdict": "requires_review",
+      "verdict_meaning": "추가 검토가 필요한 항목이 있다.",
+      "finding_count": 7,
+      "high_severity": 5,
+      "medium_severity": 1,
+      "low_severity": 1,
+      "aspects": [
+        "기질 작용기와 조건",
+        "문헌 확인 필요",
+        "조건 슬롯 간 충돌"
+      ],
+      "verdict_driving_aspects": [
+        "기질 작용기와 조건",
+        "조건 슬롯 간 충돌"
+      ],
+      "findings": [
+        {
+          "aspect": "조건 슬롯 간 충돌",
+          "severity": "high",
+          "rank": 3,
+          "detail": "강염기와 산이 같은 조건에 함께 있다: [Na+].[OH-] / Cl",
+          "basis": "강염기·산 목록 대조",
+          "limitation": "실제로는 순차 투입이나 후처리 단계일 수 있으므로 문헌 확인이 필요하다"
+        },
+        {
+          "aspect": "조건 슬롯 간 충돌",
+          "severity": "high",
+          "rank": 5,
+          "detail": "강염기와 산이 같은 조건에 함께 있다: [Na+].[OH-] / Cl",
+          "basis": "강염기·산 목록 대조",
+          "limitation": "실제로는 순차 투입이나 후처리 단계일 수 있으므로 문헌 확인이 필요하다"
+        },
+        {
+          "aspect": "조건 슬롯 간 충돌",
+          "severity": "high",
+          "rank": 8,
+          "detail": "강염기와 산이 같은 조건에 함께 있다: [Na+].[OH-] / Cl",
+          "basis": "강염기·산 목록 대조",
+          "limitation": "실제로는 순차 투입이나 후처리 단계일 수 있으므로 문헌 확인이 필요하다"
+        },
+        {
+          "aspect": "조건 슬롯 간 충돌",
+          "severity": "high",
+          "rank": 12,
+          "detail": "강염기와 산이 같은 조건에 함께 있다: [Na+].[OH-] / Cl",
+          "basis": "강염기·산 목록 대조",
+          "limitation": "실제로는 순차 투입이나 후처리 단계일 수 있으므로 문헌 확인이 필요하다"
+        },
+        {
+          "aspect": "조건 슬롯 간 충돌",
+          "severity": "high",
+          "rank": 15,
+          "detail": "강염기와 산이 같은 조건에 함께 있다: [Na+].[OH-] / Cl",
+          "basis": "강염기·산 목록 대조",
+          "limitation": "실제로는 순차 투입이나 후처리 단계일 수 있으므로 문헌 확인이 필요하다"
+        },
+        {
+          "aspect": "기질 작용기와 조건",
+          "severity": "medium",
+          "rank": 1,
+          "detail": "카보닐을 포함한 작용기 변환인데 top-1 조건에 환원제가 없다",
+          "basis": "SMARTS [CX3]=[OX1] 검출, 환원제 목록 대조",
+          "limitation": "변환의 종류를 구조만으로 확정할 수 없어 환원제가 필요한지도 단정할 수 없다"
+        },
+        {
+          "aspect": "문헌 확인 필요",
+          "severity": "low",
+          "detail": "통용 이름을 확인하지 못한 성분 1종 (예: CN(C)c1ccncc1)",
+          "basis": "내장 시약 사전에 없다",
+          "limitation": "이름을 모른다는 것이지 잘못된 성분이라는 뜻이 아니다"
+        }
+      ],
+      "statistics": {
+        "condition_count": 15,
+        "component_instances": 40,
+        "identified_component_instances": 40,
+        "components_without_known_name": 1,
+        "unparsable_components": 0,
+        "substrate_features": {
+          "free_thiol": false,
+          "free_amine": false,
+          "aryl_halide": false,
+          "nitro": false,
+          "carbonyl": true,
+          "parsed": true
+        }
+      },
+      "literature_verification_status": "not_verified",
+      "literature_note": "이번 단계에서 문헌이나 특허를 확인하지 않았다. 조건은 모델 예측값일 뿐이다."
+    },
+    {
+      "reaction_id": "X006",
+      "reaction_type": "작용기 변환",
+      "inference_status": "predicted",
+      "plausibility_verdict": "requires_review",
+      "verdict_meaning": "추가 검토가 필요한 항목이 있다.",
+      "finding_count": 2,
+      "high_severity": 0,
+      "medium_severity": 1,
+      "low_severity": 1,
+      "aspects": [
+        "기질 작용기와 조건",
+        "문헌 확인 필요"
+      ],
+      "verdict_driving_aspects": [
+        "기질 작용기와 조건"
+      ],
+      "findings": [
+        {
+          "aspect": "기질 작용기와 조건",
+          "severity": "medium",
+          "rank": 1,
+          "detail": "카보닐을 포함한 작용기 변환인데 top-1 조건에 환원제가 없다",
+          "basis": "SMARTS [CX3]=[OX1] 검출, 환원제 목록 대조",
+          "limitation": "변환의 종류를 구조만으로 확정할 수 없어 환원제가 필요한지도 단정할 수 없다"
+        },
+        {
+          "aspect": "문헌 확인 필요",
+          "severity": "low",
+          "detail": "통용 이름을 확인하지 못한 성분 3종 (예: C1=CCCCC1, O=C[O-].[NH4+], [H][H])",
+          "basis": "내장 시약 사전에 없다",
+          "limitation": "이름을 모른다는 것이지 잘못된 성분이라는 뜻이 아니다"
+        }
+      ],
+      "statistics": {
+        "condition_count": 15,
+        "component_instances": 33,
+        "identified_component_instances": 33,
+        "components_without_known_name": 3,
+        "unparsable_components": 0,
+        "substrate_features": {
+          "free_thiol": false,
+          "free_amine": false,
+          "aryl_halide": false,
+          "nitro": false,
+          "carbonyl": true,
+          "parsed": true
+        }
+      },
+      "literature_verification_status": "not_verified",
+      "literature_note": "이번 단계에서 문헌이나 특허를 확인하지 않았다. 조건은 모델 예측값일 뿐이다."
+    },
+    {
+      "reaction_id": "X007",
+      "reaction_type": "작용기 변환",
+      "inference_status": "predicted",
+      "plausibility_verdict": "requires_review",
+      "verdict_meaning": "추가 검토가 필요한 항목이 있다.",
+      "finding_count": 2,
+      "high_severity": 0,
+      "medium_severity": 1,
+      "low_severity": 1,
+      "aspects": [
+        "기질 작용기와 조건",
+        "문헌 확인 필요"
+      ],
+      "verdict_driving_aspects": [
+        "기질 작용기와 조건"
+      ],
+      "findings": [
+        {
+          "aspect": "기질 작용기와 조건",
+          "severity": "medium",
+          "rank": 1,
+          "detail": "카보닐을 포함한 작용기 변환인데 top-1 조건에 환원제가 없다",
+          "basis": "SMARTS [CX3]=[OX1] 검출, 환원제 목록 대조",
+          "limitation": "변환의 종류를 구조만으로 확정할 수 없어 환원제가 필요한지도 단정할 수 없다"
+        },
+        {
+          "aspect": "문헌 확인 필요",
+          "severity": "low",
+          "detail": "통용 이름을 확인하지 못한 성분 3종 (예: C1COCCO1, Cc1ccc(S(=O)(=O)O)cc1, O=C([O-])O.[Na+])",
+          "basis": "내장 시약 사전에 없다",
+          "limitation": "이름을 모른다는 것이지 잘못된 성분이라는 뜻이 아니다"
+        }
+      ],
+      "statistics": {
+        "condition_count": 15,
+        "component_instances": 34,
+        "identified_component_instances": 34,
+        "components_without_known_name": 3,
+        "unparsable_components": 0,
+        "substrate_features": {
+          "free_thiol": false,
+          "free_amine": false,
+          "aryl_halide": false,
+          "nitro": false,
+          "carbonyl": true,
+          "parsed": true
+        }
+      },
+      "literature_verification_status": "not_verified",
+      "literature_note": "이번 단계에서 문헌이나 특허를 확인하지 않았다. 조건은 모델 예측값일 뿐이다."
+    },
+    {
+      "reaction_id": "X008",
+      "reaction_type": "C-N 결합 형성",
+      "inference_status": "predicted",
+      "plausibility_verdict": "requires_review",
+      "verdict_meaning": "추가 검토가 필요한 항목이 있다.",
+      "finding_count": 2,
+      "high_severity": 0,
+      "medium_severity": 0,
+      "low_severity": 2,
+      "aspects": [
+        "문헌 확인 필요",
+        "반응 유형과 조건의 관계"
+      ],
+      "verdict_driving_aspects": [
+        "반응 유형과 조건의 관계"
+      ],
+      "findings": [
+        {
+          "aspect": "반응 유형과 조건의 관계",
+          "severity": "low",
+          "rank": 1,
+          "detail": "C-N 결합 형성 반응인데 top-1 조건에 염기가 없다",
+          "basis": "염기 목록 대조",
+          "limitation": "염기가 반드시 필요하다고 단정할 수 없다"
+        },
+        {
+          "aspect": "문헌 확인 필요",
+          "severity": "low",
+          "detail": "통용 이름을 확인하지 못한 성분 4종 (예: CC(=O)OC(C)=O, CC(=O)[O-].[Na+], [Fe])",
+          "basis": "내장 시약 사전에 없다",
+          "limitation": "이름을 모른다는 것이지 잘못된 성분이라는 뜻이 아니다"
+        }
+      ],
+      "statistics": {
+        "condition_count": 15,
+        "component_instances": 35,
+        "identified_component_instances": 35,
+        "components_without_known_name": 4,
+        "unparsable_components": 0,
+        "substrate_features": {
+          "free_thiol": false,
+          "free_amine": false,
+          "aryl_halide": false,
+          "nitro": true,
+          "carbonyl": true,
+          "parsed": true
+        }
+      },
+      "literature_verification_status": "not_verified",
+      "literature_note": "이번 단계에서 문헌이나 특허를 확인하지 않았다. 조건은 모델 예측값일 뿐이다."
+    },
+    {
+      "reaction_id": "X009",
+      "reaction_type": "C-N 결합 형성",
+      "inference_status": "predicted",
+      "plausibility_verdict": "requires_review",
+      "verdict_meaning": "추가 검토가 필요한 항목이 있다.",
+      "finding_count": 3,
+      "high_severity": 0,
+      "medium_severity": 1,
+      "low_severity": 2,
+      "aspects": [
+        "문헌 확인 필요",
+        "반응 유형과 조건의 관계"
+      ],
+      "verdict_driving_aspects": [
+        "반응 유형과 조건의 관계"
+      ],
+      "findings": [
+        {
+          "aspect": "반응 유형과 조건의 관계",
+          "severity": "medium",
+          "rank": 1,
+          "detail": "C-N 결합 형성 반응인데 top-1 조건에 금속 촉매가 없다",
+          "basis": "촉매 슬롯이 비어 있고 다른 슬롯에도 전이금속이 없다",
+          "limitation": "SNAr 처럼 촉매 없이 진행하는 경로도 있으므로 오류로 단정하지 않는다. 문헌 확인 대상이다"
+        },
+        {
+          "aspect": "반응 유형과 조건의 관계",
+          "severity": "low",
+          "rank": 1,
+          "detail": "C-N 결합 형성 반응인데 top-1 조건에 염기가 없다",
+          "basis": "염기 목록 대조",
+          "limitation": "염기가 반드시 필요하다고 단정할 수 없다"
+        },
+        {
+          "aspect": "문헌 확인 필요",
+          "severity": "low",
+          "detail": "통용 이름을 확인하지 못한 성분 5종 (예: C(=NC1CCCCC1)=NC1CCCCC1, CC(=O)OC(C)=O, CC(=O)[O-].[Na+])",
+          "basis": "내장 시약 사전에 없다",
+          "limitation": "이름을 모른다는 것이지 잘못된 성분이라는 뜻이 아니다"
+        }
+      ],
+      "statistics": {
+        "condition_count": 15,
+        "component_instances": 36,
+        "identified_component_instances": 36,
+        "components_without_known_name": 5,
+        "unparsable_components": 0,
+        "substrate_features": {
+          "free_thiol": false,
+          "free_amine": false,
+          "aryl_halide": false,
+          "nitro": false,
+          "carbonyl": true,
+          "parsed": true
+        }
+      },
+      "literature_verification_status": "not_verified",
+      "literature_note": "이번 단계에서 문헌이나 특허를 확인하지 않았다. 조건은 모델 예측값일 뿐이다."
+    },
+    {
+      "reaction_id": "X010",
+      "reaction_type": "작용기 변환",
+      "inference_status": "predicted",
+      "plausibility_verdict": "requires_review",
+      "verdict_meaning": "추가 검토가 필요한 항목이 있다.",
+      "finding_count": 4,
+      "high_severity": 2,
+      "medium_severity": 1,
+      "low_severity": 1,
+      "aspects": [
+        "기질 작용기와 조건",
+        "문헌 확인 필요",
+        "조건 슬롯 간 충돌"
+      ],
+      "verdict_driving_aspects": [
+        "기질 작용기와 조건",
+        "조건 슬롯 간 충돌"
+      ],
+      "findings": [
+        {
+          "aspect": "조건 슬롯 간 충돌",
+          "severity": "high",
+          "rank": 8,
+          "detail": "강염기와 산이 같은 조건에 함께 있다: [Na+].[OH-] / Cl",
+          "basis": "강염기·산 목록 대조",
+          "limitation": "실제로는 순차 투입이나 후처리 단계일 수 있으므로 문헌 확인이 필요하다"
+        },
+        {
+          "aspect": "조건 슬롯 간 충돌",
+          "severity": "high",
+          "rank": 15,
+          "detail": "강염기와 산이 같은 조건에 함께 있다: [Na+].[OH-] / Cl",
+          "basis": "강염기·산 목록 대조",
+          "limitation": "실제로는 순차 투입이나 후처리 단계일 수 있으므로 문헌 확인이 필요하다"
+        },
+        {
+          "aspect": "기질 작용기와 조건",
+          "severity": "medium",
+          "rank": 1,
+          "detail": "카보닐을 포함한 작용기 변환인데 top-1 조건에 환원제가 없다",
+          "basis": "SMARTS [CX3]=[OX1] 검출, 환원제 목록 대조",
+          "limitation": "변환의 종류를 구조만으로 확정할 수 없어 환원제가 필요한지도 단정할 수 없다"
+        },
+        {
+          "aspect": "문헌 확인 필요",
+          "severity": "low",
+          "detail": "통용 이름을 확인하지 못한 성분 3종 (예: C1COCCO1, COc1ccccc1, O=C(O)C(F)(F)F)",
+          "basis": "내장 시약 사전에 없다",
+          "limitation": "이름을 모른다는 것이지 잘못된 성분이라는 뜻이 아니다"
+        }
+      ],
+      "statistics": {
+        "condition_count": 15,
+        "component_instances": 36,
+        "identified_component_instances": 36,
+        "components_without_known_name": 3,
+        "unparsable_components": 0,
+        "substrate_features": {
+          "free_thiol": false,
+          "free_amine": false,
+          "aryl_halide": false,
+          "nitro": false,
+          "carbonyl": true,
+          "parsed": true
+        }
+      },
+      "literature_verification_status": "not_verified",
+      "literature_note": "이번 단계에서 문헌이나 특허를 확인하지 않았다. 조건은 모델 예측값일 뿐이다."
+    },
+    {
+      "reaction_id": "X011",
+      "reaction_type": "C-N 결합 형성",
+      "inference_status": "predicted",
+      "plausibility_verdict": "requires_review",
+      "verdict_meaning": "추가 검토가 필요한 항목이 있다.",
+      "finding_count": 2,
+      "high_severity": 0,
+      "medium_severity": 0,
+      "low_severity": 2,
+      "aspects": [
+        "문헌 확인 필요",
+        "반응 유형과 조건의 관계"
+      ],
+      "verdict_driving_aspects": [
+        "반응 유형과 조건의 관계"
+      ],
+      "findings": [
+        {
+          "aspect": "반응 유형과 조건의 관계",
+          "severity": "low",
+          "rank": 1,
+          "detail": "C-N 결합 형성 반응인데 top-1 조건에 염기가 없다",
+          "basis": "염기 목록 대조",
+          "limitation": "염기가 반드시 필요하다고 단정할 수 없다"
+        },
+        {
+          "aspect": "문헌 확인 필요",
+          "severity": "low",
+          "detail": "통용 이름을 확인하지 못한 성분 7종 (예: C1COCCO1, CC(=O)N(C)C, CNCCNC)",
+          "basis": "내장 시약 사전에 없다",
+          "limitation": "이름을 모른다는 것이지 잘못된 성분이라는 뜻이 아니다"
+        }
+      ],
+      "statistics": {
+        "condition_count": 15,
+        "component_instances": 59,
+        "identified_component_instances": 59,
+        "components_without_known_name": 7,
+        "unparsable_components": 0,
+        "substrate_features": {
+          "free_thiol": false,
+          "free_amine": false,
+          "aryl_halide": true,
+          "nitro": false,
+          "carbonyl": true,
+          "parsed": true
+        }
+      },
+      "literature_verification_status": "not_verified",
+      "literature_note": "이번 단계에서 문헌이나 특허를 확인하지 않았다. 조건은 모델 예측값일 뿐이다."
+    },
+    {
+      "reaction_id": "X012",
+      "reaction_type": "C-N 결합 형성",
+      "inference_status": "predicted",
+      "plausibility_verdict": "not_contradicted",
+      "verdict_meaning": "구조·일반 화학 규칙과 모순되는 점을 찾지 못했다. 실험적으로 타당하다는 뜻이 아니다.",
+      "finding_count": 1,
+      "high_severity": 0,
+      "medium_severity": 0,
+      "low_severity": 1,
+      "aspects": [
+        "문헌 확인 필요"
+      ],
+      "verdict_driving_aspects": [],
+      "findings": [
+        {
+          "aspect": "문헌 확인 필요",
+          "severity": "low",
+          "detail": "통용 이름을 확인하지 못한 성분 1종 (예: [H][H])",
+          "basis": "내장 시약 사전에 없다",
+          "limitation": "이름을 모른다는 것이지 잘못된 성분이라는 뜻이 아니다"
+        }
+      ],
+      "statistics": {
+        "condition_count": 15,
+        "component_instances": 33,
+        "identified_component_instances": 33,
+        "components_without_known_name": 1,
+        "unparsable_components": 0,
+        "substrate_features": {
+          "free_thiol": false,
+          "free_amine": false,
+          "aryl_halide": false,
+          "nitro": true,
+          "carbonyl": true,
+          "parsed": true
+        }
+      },
+      "literature_verification_status": "not_verified",
+      "literature_note": "이번 단계에서 문헌이나 특허를 확인하지 않았다. 조건은 모델 예측값일 뿐이다."
+    },
+    {
+      "reaction_id": "X013",
+      "reaction_type": "작용기 변환",
+      "inference_status": "predicted",
+      "plausibility_verdict": "requires_review",
+      "verdict_meaning": "추가 검토가 필요한 항목이 있다.",
+      "finding_count": 2,
+      "high_severity": 0,
+      "medium_severity": 1,
+      "low_severity": 1,
+      "aspects": [
+        "기질 작용기와 조건",
+        "문헌 확인 필요"
+      ],
+      "verdict_driving_aspects": [
+        "기질 작용기와 조건"
+      ],
+      "findings": [
+        {
+          "aspect": "기질 작용기와 조건",
+          "severity": "medium",
+          "rank": 1,
+          "detail": "카보닐을 포함한 작용기 변환인데 top-1 조건에 환원제가 없다",
+          "basis": "SMARTS [CX3]=[OX1] 검출, 환원제 목록 대조",
+          "limitation": "변환의 종류를 구조만으로 확정할 수 없어 환원제가 필요한지도 단정할 수 없다"
+        },
+        {
+          "aspect": "문헌 확인 필요",
+          "severity": "low",
+          "detail": "통용 이름을 확인하지 못한 성분 8종 (예: BrB(Br)Br, CC(C)(C#N)N=NC(C)(C)C#N, CCCC[SnH](CCCC)CCCC)",
+          "basis": "내장 시약 사전에 없다",
+          "limitation": "이름을 모른다는 것이지 잘못된 성분이라는 뜻이 아니다"
+        }
+      ],
+      "statistics": {
+        "condition_count": 15,
+        "component_instances": 31,
+        "identified_component_instances": 31,
+        "components_without_known_name": 8,
+        "unparsable_components": 0,
+        "substrate_features": {
+          "free_thiol": false,
+          "free_amine": false,
+          "aryl_halide": false,
+          "nitro": false,
+          "carbonyl": true,
+          "parsed": true
+        }
+      },
+      "literature_verification_status": "not_verified",
+      "literature_note": "이번 단계에서 문헌이나 특허를 확인하지 않았다. 조건은 모델 예측값일 뿐이다."
+    },
+    {
+      "reaction_id": "X014",
+      "reaction_type": "C-O 결합 형성",
+      "inference_status": "predicted",
+      "plausibility_verdict": "requires_review",
+      "verdict_meaning": "추가 검토가 필요한 항목이 있다.",
+      "finding_count": 3,
+      "high_severity": 0,
+      "medium_severity": 1,
+      "low_severity": 2,
+      "aspects": [
+        "문헌 확인 필요",
+        "반응 유형과 조건의 관계"
+      ],
+      "verdict_driving_aspects": [
+        "반응 유형과 조건의 관계"
+      ],
+      "findings": [
+        {
+          "aspect": "반응 유형과 조건의 관계",
+          "severity": "medium",
+          "rank": 1,
+          "detail": "C-O 결합 형성 반응인데 top-1 조건에 금속 촉매가 없다",
+          "basis": "촉매 슬롯이 비어 있고 다른 슬롯에도 전이금속이 없다",
+          "limitation": "SNAr 처럼 촉매 없이 진행하는 경로도 있으므로 오류로 단정하지 않는다. 문헌 확인 대상이다"
+        },
+        {
+          "aspect": "반응 유형과 조건의 관계",
+          "severity": "low",
+          "rank": 1,
+          "detail": "C-O 결합 형성 반응인데 top-1 조건에 염기가 없다",
+          "basis": "염기 목록 대조",
+          "limitation": "염기가 반드시 필요하다고 단정할 수 없다"
+        },
+        {
+          "aspect": "문헌 확인 필요",
+          "severity": "low",
+          "detail": "통용 이름을 확인하지 못한 성분 1종 (예: [H][H])",
+          "basis": "내장 시약 사전에 없다",
+          "limitation": "이름을 모른다는 것이지 잘못된 성분이라는 뜻이 아니다"
+        }
+      ],
+      "statistics": {
+        "condition_count": 15,
+        "component_instances": 30,
+        "identified_component_instances": 30,
+        "components_without_known_name": 1,
+        "unparsable_components": 0,
+        "substrate_features": {
+          "free_thiol": false,
+          "free_amine": false,
+          "aryl_halide": false,
+          "nitro": false,
+          "carbonyl": true,
+          "parsed": true
+        }
+      },
+      "literature_verification_status": "not_verified",
+      "literature_note": "이번 단계에서 문헌이나 특허를 확인하지 않았다. 조건은 모델 예측값일 뿐이다."
+    },
+    {
+      "reaction_id": "X015",
+      "reaction_type": "C-O 결합 형성",
+      "inference_status": "predicted",
+      "plausibility_verdict": "requires_review",
+      "verdict_meaning": "추가 검토가 필요한 항목이 있다.",
+      "finding_count": 3,
+      "high_severity": 0,
+      "medium_severity": 1,
+      "low_severity": 2,
+      "aspects": [
+        "문헌 확인 필요",
+        "반응 유형과 조건의 관계"
+      ],
+      "verdict_driving_aspects": [
+        "반응 유형과 조건의 관계"
+      ],
+      "findings": [
+        {
+          "aspect": "반응 유형과 조건의 관계",
+          "severity": "medium",
+          "rank": 1,
+          "detail": "C-O 결합 형성 반응인데 top-1 조건에 금속 촉매가 없다",
+          "basis": "촉매 슬롯이 비어 있고 다른 슬롯에도 전이금속이 없다",
+          "limitation": "SNAr 처럼 촉매 없이 진행하는 경로도 있으므로 오류로 단정하지 않는다. 문헌 확인 대상이다"
+        },
+        {
+          "aspect": "반응 유형과 조건의 관계",
+          "severity": "low",
+          "rank": 1,
+          "detail": "C-O 결합 형성 반응인데 top-1 조건에 염기가 없다",
+          "basis": "염기 목록 대조",
+          "limitation": "염기가 반드시 필요하다고 단정할 수 없다"
+        },
+        {
+          "aspect": "문헌 확인 필요",
+          "severity": "low",
+          "detail": "통용 이름을 확인하지 못한 성분 3종 (예: O=CO, O=C[O-].[NH4+], [H][H])",
+          "basis": "내장 시약 사전에 없다",
+          "limitation": "이름을 모른다는 것이지 잘못된 성분이라는 뜻이 아니다"
+        }
+      ],
+      "statistics": {
+        "condition_count": 15,
+        "component_instances": 32,
+        "identified_component_instances": 32,
+        "components_without_known_name": 3,
+        "unparsable_components": 0,
+        "substrate_features": {
+          "free_thiol": false,
+          "free_amine": false,
+          "aryl_halide": false,
+          "nitro": false,
+          "carbonyl": true,
+          "parsed": true
+        }
+      },
+      "literature_verification_status": "not_verified",
+      "literature_note": "이번 단계에서 문헌이나 특허를 확인하지 않았다. 조건은 모델 예측값일 뿐이다."
+    },
+    {
+      "reaction_id": "X016",
+      "reaction_type": "C-N 결합 형성",
+      "inference_status": "predicted",
+      "plausibility_verdict": "requires_review",
+      "verdict_meaning": "추가 검토가 필요한 항목이 있다.",
+      "finding_count": 3,
+      "high_severity": 0,
+      "medium_severity": 1,
+      "low_severity": 2,
+      "aspects": [
+        "문헌 확인 필요",
+        "반응 유형과 조건의 관계"
+      ],
+      "verdict_driving_aspects": [
+        "반응 유형과 조건의 관계"
+      ],
+      "findings": [
+        {
+          "aspect": "반응 유형과 조건의 관계",
+          "severity": "medium",
+          "rank": 1,
+          "detail": "C-N 결합 형성 반응인데 top-1 조건에 금속 촉매가 없다",
+          "basis": "촉매 슬롯이 비어 있고 다른 슬롯에도 전이금속이 없다",
+          "limitation": "SNAr 처럼 촉매 없이 진행하는 경로도 있으므로 오류로 단정하지 않는다. 문헌 확인 대상이다"
+        },
+        {
+          "aspect": "반응 유형과 조건의 관계",
+          "severity": "low",
+          "rank": 1,
+          "detail": "C-N 결합 형성 반응인데 top-1 조건에 염기가 없다",
+          "basis": "염기 목록 대조",
+          "limitation": "염기가 반드시 필요하다고 단정할 수 없다"
+        },
+        {
+          "aspect": "문헌 확인 필요",
+          "severity": "low",
+          "detail": "통용 이름을 확인하지 못한 성분 1종 (예: CN(C)c1ccncc1)",
+          "basis": "내장 시약 사전에 없다",
+          "limitation": "이름을 모른다는 것이지 잘못된 성분이라는 뜻이 아니다"
+        }
+      ],
+      "statistics": {
+        "condition_count": 15,
+        "component_instances": 30,
+        "identified_component_instances": 30,
+        "components_without_known_name": 1,
+        "unparsable_components": 0,
+        "substrate_features": {
+          "free_thiol": false,
+          "free_amine": false,
+          "aryl_halide": false,
+          "nitro": false,
+          "carbonyl": true,
+          "parsed": true
+        }
+      },
+      "literature_verification_status": "not_verified",
+      "literature_note": "이번 단계에서 문헌이나 특허를 확인하지 않았다. 조건은 모델 예측값일 뿐이다."
+    },
+    {
+      "reaction_id": "X017",
+      "reaction_type": "작용기 변환",
+      "inference_status": "predicted",
+      "plausibility_verdict": "requires_review",
+      "verdict_meaning": "추가 검토가 필요한 항목이 있다.",
+      "finding_count": 6,
+      "high_severity": 4,
+      "medium_severity": 1,
+      "low_severity": 1,
+      "aspects": [
+        "기질 작용기와 조건",
+        "문헌 확인 필요",
+        "조건 슬롯 간 충돌"
+      ],
+      "verdict_driving_aspects": [
+        "기질 작용기와 조건",
+        "조건 슬롯 간 충돌"
+      ],
+      "findings": [
+        {
+          "aspect": "조건 슬롯 간 충돌",
+          "severity": "high",
+          "rank": 2,
+          "detail": "강염기와 산이 같은 조건에 함께 있다: [Na+].[OH-] / Cl",
+          "basis": "강염기·산 목록 대조",
+          "limitation": "실제로는 순차 투입이나 후처리 단계일 수 있으므로 문헌 확인이 필요하다"
+        },
+        {
+          "aspect": "조건 슬롯 간 충돌",
+          "severity": "high",
+          "rank": 5,
+          "detail": "강염기와 산이 같은 조건에 함께 있다: [Na+].[OH-] / Cl",
+          "basis": "강염기·산 목록 대조",
+          "limitation": "실제로는 순차 투입이나 후처리 단계일 수 있으므로 문헌 확인이 필요하다"
+        },
+        {
+          "aspect": "조건 슬롯 간 충돌",
+          "severity": "high",
+          "rank": 7,
+          "detail": "강염기와 산이 같은 조건에 함께 있다: [Na+].[OH-] / Cl",
+          "basis": "강염기·산 목록 대조",
+          "limitation": "실제로는 순차 투입이나 후처리 단계일 수 있으므로 문헌 확인이 필요하다"
+        },
+        {
+          "aspect": "조건 슬롯 간 충돌",
+          "severity": "high",
+          "rank": 14,
+          "detail": "강염기와 산이 같은 조건에 함께 있다: [Na+].[OH-] / Cl",
+          "basis": "강염기·산 목록 대조",
+          "limitation": "실제로는 순차 투입이나 후처리 단계일 수 있으므로 문헌 확인이 필요하다"
+        },
+        {
+          "aspect": "기질 작용기와 조건",
+          "severity": "medium",
+          "rank": 1,
+          "detail": "카보닐을 포함한 작용기 변환인데 top-1 조건에 환원제가 없다",
+          "basis": "SMARTS [CX3]=[OX1] 검출, 환원제 목록 대조",
+          "limitation": "변환의 종류를 구조만으로 확정할 수 없어 환원제가 필요한지도 단정할 수 없다"
+        },
+        {
+          "aspect": "문헌 확인 필요",
+          "severity": "low",
+          "detail": "통용 이름을 확인하지 못한 성분 2종 (예: CN(C)c1ccncc1, C[O-].[Na+])",
+          "basis": "내장 시약 사전에 없다",
+          "limitation": "이름을 모른다는 것이지 잘못된 성분이라는 뜻이 아니다"
+        }
+      ],
+      "statistics": {
+        "condition_count": 15,
+        "component_instances": 37,
+        "identified_component_instances": 37,
+        "components_without_known_name": 2,
+        "unparsable_components": 0,
+        "substrate_features": {
+          "free_thiol": false,
+          "free_amine": false,
+          "aryl_halide": false,
+          "nitro": false,
+          "carbonyl": true,
+          "parsed": true
+        }
+      },
+      "literature_verification_status": "not_verified",
+      "literature_note": "이번 단계에서 문헌이나 특허를 확인하지 않았다. 조건은 모델 예측값일 뿐이다."
+    },
+    {
+      "reaction_id": "X018",
+      "reaction_type": "작용기 변환",
+      "inference_status": "predicted",
+      "plausibility_verdict": "requires_review",
+      "verdict_meaning": "추가 검토가 필요한 항목이 있다.",
+      "finding_count": 2,
+      "high_severity": 0,
+      "medium_severity": 1,
+      "low_severity": 1,
+      "aspects": [
+        "기질 작용기와 조건",
+        "문헌 확인 필요"
+      ],
+      "verdict_driving_aspects": [
+        "기질 작용기와 조건"
+      ],
+      "findings": [
+        {
+          "aspect": "기질 작용기와 조건",
+          "severity": "medium",
+          "rank": 1,
+          "detail": "카보닐을 포함한 작용기 변환인데 top-1 조건에 환원제가 없다",
+          "basis": "SMARTS [CX3]=[OX1] 검출, 환원제 목록 대조",
+          "limitation": "변환의 종류를 구조만으로 확정할 수 없어 환원제가 필요한지도 단정할 수 없다"
+        },
+        {
+          "aspect": "문헌 확인 필요",
+          "severity": "low",
+          "detail": "통용 이름을 확인하지 못한 성분 2종 (예: [H][H], [Li]CCCC)",
+          "basis": "내장 시약 사전에 없다",
+          "limitation": "이름을 모른다는 것이지 잘못된 성분이라는 뜻이 아니다"
+        }
+      ],
+      "statistics": {
+        "condition_count": 15,
+        "component_instances": 33,
+        "identified_component_instances": 33,
+        "components_without_known_name": 2,
+        "unparsable_components": 0,
+        "substrate_features": {
+          "free_thiol": false,
+          "free_amine": false,
+          "aryl_halide": true,
+          "nitro": false,
+          "carbonyl": true,
+          "parsed": true
+        }
+      },
+      "literature_verification_status": "not_verified",
+      "literature_note": "이번 단계에서 문헌이나 특허를 확인하지 않았다. 조건은 모델 예측값일 뿐이다."
+    },
+    {
+      "reaction_id": "X019",
+      "reaction_type": "작용기 변환",
+      "inference_status": "reused",
+      "plausibility_verdict": "requires_review",
+      "verdict_meaning": "추가 검토가 필요한 항목이 있다.",
+      "finding_count": 2,
+      "high_severity": 0,
+      "medium_severity": 1,
+      "low_severity": 1,
+      "aspects": [
+        "기질 작용기와 조건",
+        "문헌 확인 필요"
+      ],
+      "verdict_driving_aspects": [
+        "기질 작용기와 조건"
+      ],
+      "findings": [
+        {
+          "aspect": "기질 작용기와 조건",
+          "severity": "medium",
+          "rank": 1,
+          "detail": "카보닐을 포함한 작용기 변환인데 top-1 조건에 환원제가 없다",
+          "basis": "SMARTS [CX3]=[OX1] 검출, 환원제 목록 대조",
+          "limitation": "변환의 종류를 구조만으로 확정할 수 없어 환원제가 필요한지도 단정할 수 없다"
+        },
+        {
+          "aspect": "문헌 확인 필요",
+          "severity": "low",
+          "detail": "통용 이름을 확인하지 못한 성분 2종 (예: [H][H], [Li]CCCC)",
+          "basis": "내장 시약 사전에 없다",
+          "limitation": "이름을 모른다는 것이지 잘못된 성분이라는 뜻이 아니다"
+        }
+      ],
+      "statistics": {
+        "condition_count": 15,
+        "component_instances": 33,
+        "identified_component_instances": 33,
+        "components_without_known_name": 2,
+        "unparsable_components": 0,
+        "substrate_features": {
+          "free_thiol": false,
+          "free_amine": false,
+          "aryl_halide": true,
+          "nitro": false,
+          "carbonyl": true,
+          "parsed": true
+        }
+      },
+      "literature_verification_status": "not_verified",
+      "literature_note": "이번 단계에서 문헌이나 특허를 확인하지 않았다. 조건은 모델 예측값일 뿐이다."
+    },
+    {
+      "reaction_id": "X020",
+      "reaction_type": "C-N 결합 형성",
+      "inference_status": "reused",
+      "plausibility_verdict": "requires_review",
+      "verdict_meaning": "추가 검토가 필요한 항목이 있다.",
+      "finding_count": 3,
+      "high_severity": 0,
+      "medium_severity": 1,
+      "low_severity": 2,
+      "aspects": [
+        "문헌 확인 필요",
+        "반응 유형과 조건의 관계"
+      ],
+      "verdict_driving_aspects": [
+        "반응 유형과 조건의 관계"
+      ],
+      "findings": [
+        {
+          "aspect": "반응 유형과 조건의 관계",
+          "severity": "medium",
+          "rank": 1,
+          "detail": "C-N 결합 형성 반응인데 top-1 조건에 금속 촉매가 없다",
+          "basis": "촉매 슬롯이 비어 있고 다른 슬롯에도 전이금속이 없다",
+          "limitation": "SNAr 처럼 촉매 없이 진행하는 경로도 있으므로 오류로 단정하지 않는다. 문헌 확인 대상이다"
+        },
+        {
+          "aspect": "반응 유형과 조건의 관계",
+          "severity": "low",
+          "rank": 1,
+          "detail": "C-N 결합 형성 반응인데 top-1 조건에 염기가 없다",
+          "basis": "염기 목록 대조",
+          "limitation": "염기가 반드시 필요하다고 단정할 수 없다"
+        },
+        {
+          "aspect": "문헌 확인 필요",
+          "severity": "low",
+          "detail": "통용 이름을 확인하지 못한 성분 1종 (예: CN(C)c1ccncc1)",
+          "basis": "내장 시약 사전에 없다",
+          "limitation": "이름을 모른다는 것이지 잘못된 성분이라는 뜻이 아니다"
+        }
+      ],
+      "statistics": {
+        "condition_count": 15,
+        "component_instances": 29,
+        "identified_component_instances": 29,
+        "components_without_known_name": 1,
+        "unparsable_components": 0,
+        "substrate_features": {
+          "free_thiol": false,
+          "free_amine": false,
+          "aryl_halide": true,
+          "nitro": false,
+          "carbonyl": true,
+          "parsed": true
+        }
+      },
+      "literature_verification_status": "not_verified",
+      "literature_note": "이번 단계에서 문헌이나 특허를 확인하지 않았다. 조건은 모델 예측값일 뿐이다."
+    },
+    {
+      "reaction_id": "X021",
+      "reaction_type": "C-N 결합 형성",
+      "inference_status": "predicted",
+      "plausibility_verdict": "requires_review",
+      "verdict_meaning": "추가 검토가 필요한 항목이 있다.",
+      "finding_count": 2,
+      "high_severity": 0,
+      "medium_severity": 1,
+      "low_severity": 1,
+      "aspects": [
+        "문헌 확인 필요",
+        "반응 유형과 조건의 관계"
+      ],
+      "verdict_driving_aspects": [
+        "반응 유형과 조건의 관계"
+      ],
+      "findings": [
+        {
+          "aspect": "반응 유형과 조건의 관계",
+          "severity": "medium",
+          "rank": 1,
+          "detail": "C-N 결합 형성 반응인데 top-1 조건에 금속 촉매가 없다",
+          "basis": "촉매 슬롯이 비어 있고 다른 슬롯에도 전이금속이 없다",
+          "limitation": "SNAr 처럼 촉매 없이 진행하는 경로도 있으므로 오류로 단정하지 않는다. 문헌 확인 대상이다"
+        },
+        {
+          "aspect": "문헌 확인 필요",
+          "severity": "low",
+          "detail": "통용 이름을 확인하지 못한 성분 2종 (예: CCN(C(C)C)C(C)C, CN(C)c1ccncc1)",
+          "basis": "내장 시약 사전에 없다",
+          "limitation": "이름을 모른다는 것이지 잘못된 성분이라는 뜻이 아니다"
+        }
+      ],
+      "statistics": {
+        "condition_count": 15,
+        "component_instances": 35,
+        "identified_component_instances": 35,
+        "components_without_known_name": 2,
+        "unparsable_components": 0,
+        "substrate_features": {
+          "free_thiol": false,
+          "free_amine": false,
+          "aryl_halide": true,
+          "nitro": false,
+          "carbonyl": true,
+          "parsed": true
+        }
+      },
+      "literature_verification_status": "not_verified",
+      "literature_note": "이번 단계에서 문헌이나 특허를 확인하지 않았다. 조건은 모델 예측값일 뿐이다."
+    },
+    {
+      "reaction_id": "X022",
+      "reaction_type": "C-N 결합 형성",
+      "inference_status": "predicted",
+      "plausibility_verdict": "requires_review",
+      "verdict_meaning": "추가 검토가 필요한 항목이 있다.",
+      "finding_count": 2,
+      "high_severity": 0,
+      "medium_severity": 0,
+      "low_severity": 2,
+      "aspects": [
+        "문헌 확인 필요",
+        "반응 유형과 조건의 관계"
+      ],
+      "verdict_driving_aspects": [
+        "반응 유형과 조건의 관계"
+      ],
+      "findings": [
+        {
+          "aspect": "반응 유형과 조건의 관계",
+          "severity": "low",
+          "rank": 1,
+          "detail": "C-N 결합 형성 반응인데 top-1 조건에 염기가 없다",
+          "basis": "염기 목록 대조",
+          "limitation": "염기가 반드시 필요하다고 단정할 수 없다"
+        },
+        {
+          "aspect": "문헌 확인 필요",
+          "severity": "low",
+          "detail": "통용 이름을 확인하지 못한 성분 3종 (예: [Cl-].[NH4+], [Fe], [Zn])",
+          "basis": "내장 시약 사전에 없다",
+          "limitation": "이름을 모른다는 것이지 잘못된 성분이라는 뜻이 아니다"
+        }
+      ],
+      "statistics": {
+        "condition_count": 15,
+        "component_instances": 35,
+        "identified_component_instances": 35,
+        "components_without_known_name": 3,
+        "unparsable_components": 0,
+        "substrate_features": {
+          "free_thiol": false,
+          "free_amine": false,
+          "aryl_halide": true,
+          "nitro": true,
+          "carbonyl": true,
+          "parsed": true
+        }
+      },
+      "literature_verification_status": "not_verified",
+      "literature_note": "이번 단계에서 문헌이나 특허를 확인하지 않았다. 조건은 모델 예측값일 뿐이다."
+    },
+    {
+      "reaction_id": "X023",
+      "reaction_type": "작용기 변환",
+      "inference_status": "predicted",
+      "plausibility_verdict": "requires_review",
+      "verdict_meaning": "추가 검토가 필요한 항목이 있다.",
+      "finding_count": 2,
+      "high_severity": 0,
+      "medium_severity": 1,
+      "low_severity": 1,
+      "aspects": [
+        "기질 작용기와 조건",
+        "문헌 확인 필요"
+      ],
+      "verdict_driving_aspects": [
+        "기질 작용기와 조건"
+      ],
+      "findings": [
+        {
+          "aspect": "기질 작용기와 조건",
+          "severity": "medium",
+          "rank": 1,
+          "detail": "카보닐을 포함한 작용기 변환인데 top-1 조건에 환원제가 없다",
+          "basis": "SMARTS [CX3]=[OX1] 검출, 환원제 목록 대조",
+          "limitation": "변환의 종류를 구조만으로 확정할 수 없어 환원제가 필요한지도 단정할 수 없다"
+        },
+        {
+          "aspect": "문헌 확인 필요",
+          "severity": "low",
+          "detail": "통용 이름을 확인하지 못한 성분 4종 (예: Br, BrB(Br)Br, O=C([O-])O.[Na+])",
+          "basis": "내장 시약 사전에 없다",
+          "limitation": "이름을 모른다는 것이지 잘못된 성분이라는 뜻이 아니다"
+        }
+      ],
+      "statistics": {
+        "condition_count": 15,
+        "component_instances": 32,
+        "identified_component_instances": 32,
+        "components_without_known_name": 4,
+        "unparsable_components": 0,
+        "substrate_features": {
+          "free_thiol": false,
+          "free_amine": false,
+          "aryl_halide": true,
+          "nitro": false,
+          "carbonyl": true,
+          "parsed": true
+        }
+      },
+      "literature_verification_status": "not_verified",
+      "literature_note": "이번 단계에서 문헌이나 특허를 확인하지 않았다. 조건은 모델 예측값일 뿐이다."
+    },
+    {
+      "reaction_id": "X024",
+      "reaction_type": "C-O 결합 형성",
+      "inference_status": "predicted",
+      "plausibility_verdict": "requires_review",
+      "verdict_meaning": "추가 검토가 필요한 항목이 있다.",
+      "finding_count": 5,
+      "high_severity": 3,
+      "medium_severity": 0,
+      "low_severity": 2,
+      "aspects": [
+        "문헌 확인 필요",
+        "반응 유형과 조건의 관계",
+        "조건 슬롯 간 충돌"
+      ],
+      "verdict_driving_aspects": [
+        "반응 유형과 조건의 관계",
+        "조건 슬롯 간 충돌"
+      ],
+      "findings": [
+        {
+          "aspect": "조건 슬롯 간 충돌",
+          "severity": "high",
+          "rank": 8,
+          "detail": "강염기와 산이 같은 조건에 함께 있다: [Na+].[OH-] / Cl",
+          "basis": "강염기·산 목록 대조",
+          "limitation": "실제로는 순차 투입이나 후처리 단계일 수 있으므로 문헌 확인이 필요하다"
+        },
+        {
+          "aspect": "조건 슬롯 간 충돌",
+          "severity": "high",
+          "rank": 14,
+          "detail": "강염기와 산이 같은 조건에 함께 있다: [Na+].[OH-] / Cl",
+          "basis": "강염기·산 목록 대조",
+          "limitation": "실제로는 순차 투입이나 후처리 단계일 수 있으므로 문헌 확인이 필요하다"
+        },
+        {
+          "aspect": "조건 슬롯 간 충돌",
+          "severity": "high",
+          "rank": 15,
+          "detail": "강염기와 산이 같은 조건에 함께 있다: [Na+].[OH-] / Cl",
+          "basis": "강염기·산 목록 대조",
+          "limitation": "실제로는 순차 투입이나 후처리 단계일 수 있으므로 문헌 확인이 필요하다"
+        },
+        {
+          "aspect": "반응 유형과 조건의 관계",
+          "severity": "low",
+          "rank": 1,
+          "detail": "C-O 결합 형성 반응인데 top-1 조건에 염기가 없다",
+          "basis": "염기 목록 대조",
+          "limitation": "염기가 반드시 필요하다고 단정할 수 없다"
+        },
+        {
+          "aspect": "문헌 확인 필요",
+          "severity": "low",
+          "detail": "통용 이름을 확인하지 못한 성분 2종 (예: CC(=O)[O-].[Na+], [H][H])",
+          "basis": "내장 시약 사전에 없다",
+          "limitation": "이름을 모른다는 것이지 잘못된 성분이라는 뜻이 아니다"
+        }
+      ],
+      "statistics": {
+        "condition_count": 15,
+        "component_instances": 34,
+        "identified_component_instances": 34,
+        "components_without_known_name": 2,
+        "unparsable_components": 0,
+        "substrate_features": {
+          "free_thiol": false,
+          "free_amine": false,
+          "aryl_halide": false,
+          "nitro": false,
+          "carbonyl": true,
+          "parsed": true
+        }
+      },
+      "literature_verification_status": "not_verified",
+      "literature_note": "이번 단계에서 문헌이나 특허를 확인하지 않았다. 조건은 모델 예측값일 뿐이다."
+    },
+    {
+      "reaction_id": "X025",
+      "reaction_type": "작용기 변환",
+      "inference_status": "predicted",
+      "plausibility_verdict": "not_contradicted",
+      "verdict_meaning": "구조·일반 화학 규칙과 모순되는 점을 찾지 못했다. 실험적으로 타당하다는 뜻이 아니다.",
+      "finding_count": 1,
+      "high_severity": 0,
+      "medium_severity": 0,
+      "low_severity": 1,
+      "aspects": [
+        "문헌 확인 필요"
+      ],
+      "verdict_driving_aspects": [],
+      "findings": [
+        {
+          "aspect": "문헌 확인 필요",
+          "severity": "low",
+          "detail": "통용 이름을 확인하지 못한 성분 3종 (예: C, C[O-].[Na+], [H][H])",
+          "basis": "내장 시약 사전에 없다",
+          "limitation": "이름을 모른다는 것이지 잘못된 성분이라는 뜻이 아니다"
+        }
+      ],
+      "statistics": {
+        "condition_count": 15,
+        "component_instances": 34,
+        "identified_component_instances": 34,
+        "components_without_known_name": 3,
+        "unparsable_components": 0,
+        "substrate_features": {
+          "free_thiol": false,
+          "free_amine": false,
+          "aryl_halide": false,
+          "nitro": false,
+          "carbonyl": false,
+          "parsed": true
+        }
+      },
+      "literature_verification_status": "not_verified",
+      "literature_note": "이번 단계에서 문헌이나 특허를 확인하지 않았다. 조건은 모델 예측값일 뿐이다."
+    },
+    {
+      "reaction_id": "X026",
+      "reaction_type": "작용기 변환",
+      "inference_status": "predicted",
+      "plausibility_verdict": "requires_review",
+      "verdict_meaning": "추가 검토가 필요한 항목이 있다.",
+      "finding_count": 5,
+      "high_severity": 3,
+      "medium_severity": 1,
+      "low_severity": 1,
+      "aspects": [
+        "기질 작용기와 조건",
+        "문헌 확인 필요",
+        "조건 슬롯 간 충돌"
+      ],
+      "verdict_driving_aspects": [
+        "기질 작용기와 조건",
+        "조건 슬롯 간 충돌"
+      ],
+      "findings": [
+        {
+          "aspect": "조건 슬롯 간 충돌",
+          "severity": "high",
+          "rank": 4,
+          "detail": "강염기와 산이 같은 조건에 함께 있다: [Na+].[OH-] / Cl",
+          "basis": "강염기·산 목록 대조",
+          "limitation": "실제로는 순차 투입이나 후처리 단계일 수 있으므로 문헌 확인이 필요하다"
+        },
+        {
+          "aspect": "조건 슬롯 간 충돌",
+          "severity": "high",
+          "rank": 6,
+          "detail": "강염기와 산이 같은 조건에 함께 있다: [Na+].[OH-] / Cl",
+          "basis": "강염기·산 목록 대조",
+          "limitation": "실제로는 순차 투입이나 후처리 단계일 수 있으므로 문헌 확인이 필요하다"
+        },
+        {
+          "aspect": "조건 슬롯 간 충돌",
+          "severity": "high",
+          "rank": 8,
+          "detail": "강염기와 산이 같은 조건에 함께 있다: [Na+].[OH-] / Cl",
+          "basis": "강염기·산 목록 대조",
+          "limitation": "실제로는 순차 투입이나 후처리 단계일 수 있으므로 문헌 확인이 필요하다"
+        },
+        {
+          "aspect": "기질 작용기와 조건",
+          "severity": "medium",
+          "rank": 1,
+          "detail": "카보닐을 포함한 작용기 변환인데 top-1 조건에 환원제가 없다",
+          "basis": "SMARTS [CX3]=[OX1] 검출, 환원제 목록 대조",
+          "limitation": "변환의 종류를 구조만으로 확정할 수 없어 환원제가 필요한지도 단정할 수 없다"
+        },
+        {
+          "aspect": "문헌 확인 필요",
+          "severity": "low",
+          "detail": "통용 이름을 확인하지 못한 성분 1종 (예: [H][H])",
+          "basis": "내장 시약 사전에 없다",
+          "limitation": "이름을 모른다는 것이지 잘못된 성분이라는 뜻이 아니다"
+        }
+      ],
+      "statistics": {
+        "condition_count": 15,
+        "component_instances": 37,
+        "identified_component_instances": 37,
+        "components_without_known_name": 1,
+        "unparsable_components": 0,
+        "substrate_features": {
+          "free_thiol": false,
+          "free_amine": false,
+          "aryl_halide": false,
+          "nitro": false,
+          "carbonyl": true,
+          "parsed": true
+        }
+      },
+      "literature_verification_status": "not_verified",
+      "literature_note": "이번 단계에서 문헌이나 특허를 확인하지 않았다. 조건은 모델 예측값일 뿐이다."
+    },
+    {
+      "reaction_id": "X027",
+      "reaction_type": "C-N 결합 형성",
+      "inference_status": "predicted",
+      "plausibility_verdict": "requires_review",
+      "verdict_meaning": "추가 검토가 필요한 항목이 있다.",
+      "finding_count": 2,
+      "high_severity": 0,
+      "medium_severity": 1,
+      "low_severity": 1,
+      "aspects": [
+        "문헌 확인 필요",
+        "반응 유형과 조건의 관계"
+      ],
+      "verdict_driving_aspects": [
+        "반응 유형과 조건의 관계"
+      ],
+      "findings": [
+        {
+          "aspect": "반응 유형과 조건의 관계",
+          "severity": "medium",
+          "rank": 1,
+          "detail": "C-N 결합 형성 반응인데 top-1 조건에 금속 촉매가 없다",
+          "basis": "촉매 슬롯이 비어 있고 다른 슬롯에도 전이금속이 없다",
+          "limitation": "SNAr 처럼 촉매 없이 진행하는 경로도 있으므로 오류로 단정하지 않는다. 문헌 확인 대상이다"
+        },
+        {
+          "aspect": "문헌 확인 필요",
+          "severity": "low",
+          "detail": "통용 이름을 확인하지 못한 성분 2종 (예: CC(=O)[O-].[Na+], CN(C)c1ccncc1)",
+          "basis": "내장 시약 사전에 없다",
+          "limitation": "이름을 모른다는 것이지 잘못된 성분이라는 뜻이 아니다"
+        }
+      ],
+      "statistics": {
+        "condition_count": 15,
+        "component_instances": 31,
+        "identified_component_instances": 31,
+        "components_without_known_name": 2,
+        "unparsable_components": 0,
+        "substrate_features": {
+          "free_thiol": false,
+          "free_amine": false,
+          "aryl_halide": false,
+          "nitro": false,
+          "carbonyl": true,
+          "parsed": true
+        }
+      },
+      "literature_verification_status": "not_verified",
+      "literature_note": "이번 단계에서 문헌이나 특허를 확인하지 않았다. 조건은 모델 예측값일 뿐이다."
+    },
+    {
+      "reaction_id": "X028",
+      "reaction_type": "C-N 결합 형성",
+      "inference_status": "predicted",
+      "plausibility_verdict": "requires_review",
+      "verdict_meaning": "추가 검토가 필요한 항목이 있다.",
+      "finding_count": 2,
+      "high_severity": 0,
+      "medium_severity": 1,
+      "low_severity": 1,
+      "aspects": [
+        "문헌 확인 필요",
+        "반응 유형과 조건의 관계"
+      ],
+      "verdict_driving_aspects": [
+        "반응 유형과 조건의 관계"
+      ],
+      "findings": [
+        {
+          "aspect": "반응 유형과 조건의 관계",
+          "severity": "medium",
+          "rank": 1,
+          "detail": "C-N 결합 형성 반응인데 top-1 조건에 금속 촉매가 없다",
+          "basis": "촉매 슬롯이 비어 있고 다른 슬롯에도 전이금속이 없다",
+          "limitation": "SNAr 처럼 촉매 없이 진행하는 경로도 있으므로 오류로 단정하지 않는다. 문헌 확인 대상이다"
+        },
+        {
+          "aspect": "문헌 확인 필요",
+          "severity": "low",
+          "detail": "통용 이름을 확인하지 못한 성분 1종 (예: CN(C)c1ccncc1)",
+          "basis": "내장 시약 사전에 없다",
+          "limitation": "이름을 모른다는 것이지 잘못된 성분이라는 뜻이 아니다"
+        }
+      ],
+      "statistics": {
+        "condition_count": 15,
+        "component_instances": 30,
+        "identified_component_instances": 30,
+        "components_without_known_name": 1,
+        "unparsable_components": 0,
+        "substrate_features": {
+          "free_thiol": false,
+          "free_amine": false,
+          "aryl_halide": false,
+          "nitro": false,
+          "carbonyl": true,
+          "parsed": true
+        }
+      },
+      "literature_verification_status": "not_verified",
+      "literature_note": "이번 단계에서 문헌이나 특허를 확인하지 않았다. 조건은 모델 예측값일 뿐이다."
+    },
+    {
+      "reaction_id": "X029",
+      "reaction_type": "C-N 결합 형성",
+      "inference_status": "predicted",
+      "plausibility_verdict": "requires_review",
+      "verdict_meaning": "추가 검토가 필요한 항목이 있다.",
+      "finding_count": 2,
+      "high_severity": 0,
+      "medium_severity": 1,
+      "low_severity": 1,
+      "aspects": [
+        "문헌 확인 필요",
+        "반응 유형과 조건의 관계"
+      ],
+      "verdict_driving_aspects": [
+        "반응 유형과 조건의 관계"
+      ],
+      "findings": [
+        {
+          "aspect": "반응 유형과 조건의 관계",
+          "severity": "medium",
+          "rank": 1,
+          "detail": "C-N 결합 형성 반응인데 top-1 조건에 금속 촉매가 없다",
+          "basis": "촉매 슬롯이 비어 있고 다른 슬롯에도 전이금속이 없다",
+          "limitation": "SNAr 처럼 촉매 없이 진행하는 경로도 있으므로 오류로 단정하지 않는다. 문헌 확인 대상이다"
+        },
+        {
+          "aspect": "문헌 확인 필요",
+          "severity": "low",
+          "detail": "통용 이름을 확인하지 못한 성분 1종 (예: [H][H])",
+          "basis": "내장 시약 사전에 없다",
+          "limitation": "이름을 모른다는 것이지 잘못된 성분이라는 뜻이 아니다"
+        }
+      ],
+      "statistics": {
+        "condition_count": 15,
+        "component_instances": 32,
+        "identified_component_instances": 32,
+        "components_without_known_name": 1,
+        "unparsable_components": 0,
+        "substrate_features": {
+          "free_thiol": false,
+          "free_amine": false,
+          "aryl_halide": false,
+          "nitro": true,
+          "carbonyl": true,
+          "parsed": true
+        }
+      },
+      "literature_verification_status": "not_verified",
+      "literature_note": "이번 단계에서 문헌이나 특허를 확인하지 않았다. 조건은 모델 예측값일 뿐이다."
+    },
+    {
+      "reaction_id": "X030",
+      "reaction_type": "작용기 변환",
+      "inference_status": "predicted",
+      "plausibility_verdict": "requires_review",
+      "verdict_meaning": "추가 검토가 필요한 항목이 있다.",
+      "finding_count": 2,
+      "high_severity": 0,
+      "medium_severity": 1,
+      "low_severity": 1,
+      "aspects": [
+        "기질 작용기와 조건",
+        "문헌 확인 필요"
+      ],
+      "verdict_driving_aspects": [
+        "기질 작용기와 조건"
+      ],
+      "findings": [
+        {
+          "aspect": "기질 작용기와 조건",
+          "severity": "medium",
+          "rank": 1,
+          "detail": "카보닐을 포함한 작용기 변환인데 top-1 조건에 환원제가 없다",
+          "basis": "SMARTS [CX3]=[OX1] 검출, 환원제 목록 대조",
+          "limitation": "변환의 종류를 구조만으로 확정할 수 없어 환원제가 필요한지도 단정할 수 없다"
+        },
+        {
+          "aspect": "문헌 확인 필요",
+          "severity": "low",
+          "detail": "통용 이름을 확인하지 못한 성분 4종 (예: C1COCCO1, Cc1ccc(S(=O)(=O)O)cc1, Cc1ccc(S(=O)(=O)[O-])cc1.c1cc[nH+]cc1)",
+          "basis": "내장 시약 사전에 없다",
+          "limitation": "이름을 모른다는 것이지 잘못된 성분이라는 뜻이 아니다"
+        }
+      ],
+      "statistics": {
+        "condition_count": 15,
+        "component_instances": 34,
+        "identified_component_instances": 34,
+        "components_without_known_name": 4,
+        "unparsable_components": 0,
+        "substrate_features": {
+          "free_thiol": false,
+          "free_amine": false,
+          "aryl_halide": false,
+          "nitro": false,
+          "carbonyl": true,
+          "parsed": true
+        }
+      },
+      "literature_verification_status": "not_verified",
+      "literature_note": "이번 단계에서 문헌이나 특허를 확인하지 않았다. 조건은 모델 예측값일 뿐이다."
+    },
+    {
+      "reaction_id": "X031",
+      "reaction_type": "C-N 결합 형성",
+      "inference_status": "predicted",
+      "plausibility_verdict": "requires_review",
+      "verdict_meaning": "추가 검토가 필요한 항목이 있다.",
+      "finding_count": 2,
+      "high_severity": 0,
+      "medium_severity": 0,
+      "low_severity": 2,
+      "aspects": [
+        "문헌 확인 필요",
+        "반응 유형과 조건의 관계"
+      ],
+      "verdict_driving_aspects": [
+        "반응 유형과 조건의 관계"
+      ],
+      "findings": [
+        {
+          "aspect": "반응 유형과 조건의 관계",
+          "severity": "low",
+          "rank": 1,
+          "detail": "C-N 결합 형성 반응인데 top-1 조건에 염기가 없다",
+          "basis": "염기 목록 대조",
+          "limitation": "염기가 반드시 필요하다고 단정할 수 없다"
+        },
+        {
+          "aspect": "문헌 확인 필요",
+          "severity": "low",
+          "detail": "통용 이름을 확인하지 못한 성분 2종 (예: [H][H], [Ni])",
+          "basis": "내장 시약 사전에 없다",
+          "limitation": "이름을 모른다는 것이지 잘못된 성분이라는 뜻이 아니다"
+        }
+      ],
+      "statistics": {
+        "condition_count": 15,
+        "component_instances": 34,
+        "identified_component_instances": 34,
+        "components_without_known_name": 2,
+        "unparsable_components": 0,
+        "substrate_features": {
+          "free_thiol": false,
+          "free_amine": false,
+          "aryl_halide": false,
+          "nitro": true,
+          "carbonyl": true,
+          "parsed": true
+        }
+      },
+      "literature_verification_status": "not_verified",
+      "literature_note": "이번 단계에서 문헌이나 특허를 확인하지 않았다. 조건은 모델 예측값일 뿐이다."
+    },
+    {
+      "reaction_id": "X032",
+      "reaction_type": "C-O 결합 형성",
+      "inference_status": "predicted",
+      "plausibility_verdict": "requires_review",
+      "verdict_meaning": "추가 검토가 필요한 항목이 있다.",
+      "finding_count": 3,
+      "high_severity": 0,
+      "medium_severity": 1,
+      "low_severity": 2,
+      "aspects": [
+        "문헌 확인 필요",
+        "반응 유형과 조건의 관계"
+      ],
+      "verdict_driving_aspects": [
+        "반응 유형과 조건의 관계"
+      ],
+      "findings": [
+        {
+          "aspect": "반응 유형과 조건의 관계",
+          "severity": "medium",
+          "rank": 1,
+          "detail": "C-O 결합 형성 반응인데 top-1 조건에 금속 촉매가 없다",
+          "basis": "촉매 슬롯이 비어 있고 다른 슬롯에도 전이금속이 없다",
+          "limitation": "SNAr 처럼 촉매 없이 진행하는 경로도 있으므로 오류로 단정하지 않는다. 문헌 확인 대상이다"
+        },
+        {
+          "aspect": "반응 유형과 조건의 관계",
+          "severity": "low",
+          "rank": 1,
+          "detail": "C-O 결합 형성 반응인데 top-1 조건에 염기가 없다",
+          "basis": "염기 목록 대조",
+          "limitation": "염기가 반드시 필요하다고 단정할 수 없다"
+        },
+        {
+          "aspect": "문헌 확인 필요",
+          "severity": "low",
+          "detail": "통용 이름을 확인하지 못한 성분 3종 (예: Cc1ccc(S(=O)(=O)O)cc1, Cc1ccc(S(=O)(=O)[O-])cc1.c1cc[nH+]cc1, O=C([O-])O.[Na+])",
+          "basis": "내장 시약 사전에 없다",
+          "limitation": "이름을 모른다는 것이지 잘못된 성분이라는 뜻이 아니다"
+        }
+      ],
+      "statistics": {
+        "condition_count": 15,
+        "component_instances": 30,
+        "identified_component_instances": 30,
+        "components_without_known_name": 3,
+        "unparsable_components": 0,
+        "substrate_features": {
+          "free_thiol": false,
+          "free_amine": false,
+          "aryl_halide": false,
+          "nitro": true,
+          "carbonyl": false,
+          "parsed": true
+        }
+      },
+      "literature_verification_status": "not_verified",
+      "literature_note": "이번 단계에서 문헌이나 특허를 확인하지 않았다. 조건은 모델 예측값일 뿐이다."
+    },
+    {
+      "reaction_id": "X033",
+      "reaction_type": "C-N 결합 형성",
+      "inference_status": "predicted",
+      "plausibility_verdict": "requires_review",
+      "verdict_meaning": "추가 검토가 필요한 항목이 있다.",
+      "finding_count": 2,
+      "high_severity": 0,
+      "medium_severity": 0,
+      "low_severity": 2,
+      "aspects": [
+        "문헌 확인 필요",
+        "반응 유형과 조건의 관계"
+      ],
+      "verdict_driving_aspects": [
+        "반응 유형과 조건의 관계"
+      ],
+      "findings": [
+        {
+          "aspect": "반응 유형과 조건의 관계",
+          "severity": "low",
+          "rank": 1,
+          "detail": "C-N 결합 형성 반응인데 top-1 조건에 염기가 없다",
+          "basis": "염기 목록 대조",
+          "limitation": "염기가 반드시 필요하다고 단정할 수 없다"
+        },
+        {
+          "aspect": "문헌 확인 필요",
+          "severity": "low",
+          "detail": "통용 이름을 확인하지 못한 성분 5종 (예: CC(=O)OC(C)=O, CC(=O)[O-].[Na+], [Cl-].[NH4+])",
+          "basis": "내장 시약 사전에 없다",
+          "limitation": "이름을 모른다는 것이지 잘못된 성분이라는 뜻이 아니다"
+        }
+      ],
+      "statistics": {
+        "condition_count": 15,
+        "component_instances": 36,
+        "identified_component_instances": 36,
+        "components_without_known_name": 5,
+        "unparsable_components": 0,
+        "substrate_features": {
+          "free_thiol": false,
+          "free_amine": false,
+          "aryl_halide": false,
+          "nitro": true,
+          "carbonyl": true,
+          "parsed": true
+        }
+      },
+      "literature_verification_status": "not_verified",
+      "literature_note": "이번 단계에서 문헌이나 특허를 확인하지 않았다. 조건은 모델 예측값일 뿐이다."
+    },
+    {
+      "reaction_id": "X034",
+      "reaction_type": "C-N 결합 형성",
+      "inference_status": "predicted",
+      "plausibility_verdict": "not_contradicted",
+      "verdict_meaning": "구조·일반 화학 규칙과 모순되는 점을 찾지 못했다. 실험적으로 타당하다는 뜻이 아니다.",
+      "finding_count": 1,
+      "high_severity": 0,
+      "medium_severity": 0,
+      "low_severity": 1,
+      "aspects": [
+        "문헌 확인 필요"
+      ],
+      "verdict_driving_aspects": [],
+      "findings": [
+        {
+          "aspect": "문헌 확인 필요",
+          "severity": "low",
+          "detail": "통용 이름을 확인하지 못한 성분 2종 (예: CCN(C(C)C)C(C)C, [H][H])",
+          "basis": "내장 시약 사전에 없다",
+          "limitation": "이름을 모른다는 것이지 잘못된 성분이라는 뜻이 아니다"
+        }
+      ],
+      "statistics": {
+        "condition_count": 15,
+        "component_instances": 33,
+        "identified_component_instances": 33,
+        "components_without_known_name": 2,
+        "unparsable_components": 0,
+        "substrate_features": {
+          "free_thiol": false,
+          "free_amine": false,
+          "aryl_halide": false,
+          "nitro": true,
+          "carbonyl": true,
+          "parsed": true
+        }
+      },
+      "literature_verification_status": "not_verified",
+      "literature_note": "이번 단계에서 문헌이나 특허를 확인하지 않았다. 조건은 모델 예측값일 뿐이다."
+    },
+    {
+      "reaction_id": "X035",
+      "reaction_type": "C-N 결합 형성",
+      "inference_status": "predicted",
+      "plausibility_verdict": "requires_review",
+      "verdict_meaning": "추가 검토가 필요한 항목이 있다.",
+      "finding_count": 2,
+      "high_severity": 0,
+      "medium_severity": 0,
+      "low_severity": 2,
+      "aspects": [
+        "문헌 확인 필요",
+        "반응 유형과 조건의 관계"
+      ],
+      "verdict_driving_aspects": [
+        "반응 유형과 조건의 관계"
+      ],
+      "findings": [
+        {
+          "aspect": "반응 유형과 조건의 관계",
+          "severity": "low",
+          "rank": 1,
+          "detail": "C-N 결합 형성 반응인데 top-1 조건에 염기가 없다",
+          "basis": "염기 목록 대조",
+          "limitation": "염기가 반드시 필요하다고 단정할 수 없다"
+        },
+        {
+          "aspect": "문헌 확인 필요",
+          "severity": "low",
+          "detail": "통용 이름을 확인하지 못한 성분 6종 (예: C1COCCO1, CNCCNC, CN[C@@H]1CCCC[C@H]1NC)",
+          "basis": "내장 시약 사전에 없다",
+          "limitation": "이름을 모른다는 것이지 잘못된 성분이라는 뜻이 아니다"
+        }
+      ],
+      "statistics": {
+        "condition_count": 15,
+        "component_instances": 59,
+        "identified_component_instances": 59,
+        "components_without_known_name": 6,
+        "unparsable_components": 0,
+        "substrate_features": {
+          "free_thiol": false,
+          "free_amine": false,
+          "aryl_halide": true,
+          "nitro": false,
+          "carbonyl": true,
+          "parsed": true
+        }
+      },
+      "literature_verification_status": "not_verified",
+      "literature_note": "이번 단계에서 문헌이나 특허를 확인하지 않았다. 조건은 모델 예측값일 뿐이다."
+    },
+    {
+      "reaction_id": "X036",
+      "reaction_type": "C-O 결합 형성",
+      "inference_status": "predicted",
+      "plausibility_verdict": "requires_review",
+      "verdict_meaning": "추가 검토가 필요한 항목이 있다.",
+      "finding_count": 2,
+      "high_severity": 0,
+      "medium_severity": 1,
+      "low_severity": 1,
+      "aspects": [
+        "문헌 확인 필요",
+        "반응 유형과 조건의 관계"
+      ],
+      "verdict_driving_aspects": [
+        "반응 유형과 조건의 관계"
+      ],
+      "findings": [
+        {
+          "aspect": "반응 유형과 조건의 관계",
+          "severity": "medium",
+          "rank": 1,
+          "detail": "C-O 결합 형성 반응인데 top-1 조건에 금속 촉매가 없다",
+          "basis": "촉매 슬롯이 비어 있고 다른 슬롯에도 전이금속이 없다",
+          "limitation": "SNAr 처럼 촉매 없이 진행하는 경로도 있으므로 오류로 단정하지 않는다. 문헌 확인 대상이다"
+        },
+        {
+          "aspect": "문헌 확인 필요",
+          "severity": "low",
+          "detail": "통용 이름을 확인하지 못한 성분 2종 (예: CCN(C(C)C)C(C)C, CN(C)c1ccncc1)",
+          "basis": "내장 시약 사전에 없다",
+          "limitation": "이름을 모른다는 것이지 잘못된 성분이라는 뜻이 아니다"
+        }
+      ],
+      "statistics": {
+        "condition_count": 15,
+        "component_instances": 34,
+        "identified_component_instances": 34,
+        "components_without_known_name": 2,
+        "unparsable_components": 0,
+        "substrate_features": {
+          "free_thiol": false,
+          "free_amine": false,
+          "aryl_halide": true,
+          "nitro": false,
+          "carbonyl": true,
+          "parsed": true
+        }
+      },
+      "literature_verification_status": "not_verified",
+      "literature_note": "이번 단계에서 문헌이나 특허를 확인하지 않았다. 조건은 모델 예측값일 뿐이다."
+    },
+    {
+      "reaction_id": "X037",
+      "reaction_type": "C-N 결합 형성",
+      "inference_status": "predicted",
+      "plausibility_verdict": "requires_review",
+      "verdict_meaning": "추가 검토가 필요한 항목이 있다.",
+      "finding_count": 2,
+      "high_severity": 0,
+      "medium_severity": 1,
+      "low_severity": 1,
+      "aspects": [
+        "문헌 확인 필요",
+        "반응 유형과 조건의 관계"
+      ],
+      "verdict_driving_aspects": [
+        "반응 유형과 조건의 관계"
+      ],
+      "findings": [
+        {
+          "aspect": "반응 유형과 조건의 관계",
+          "severity": "medium",
+          "rank": 1,
+          "detail": "C-N 결합 형성 반응인데 top-1 조건에 금속 촉매가 없다",
+          "basis": "촉매 슬롯이 비어 있고 다른 슬롯에도 전이금속이 없다",
+          "limitation": "SNAr 처럼 촉매 없이 진행하는 경로도 있으므로 오류로 단정하지 않는다. 문헌 확인 대상이다"
+        },
+        {
+          "aspect": "문헌 확인 필요",
+          "severity": "low",
+          "detail": "통용 이름을 확인하지 못한 성분 2종 (예: CC(=O)[O-].[Na+], CN(C)c1ccncc1)",
+          "basis": "내장 시약 사전에 없다",
+          "limitation": "이름을 모른다는 것이지 잘못된 성분이라는 뜻이 아니다"
+        }
+      ],
+      "statistics": {
+        "condition_count": 15,
+        "component_instances": 30,
+        "identified_component_instances": 30,
+        "components_without_known_name": 2,
+        "unparsable_components": 0,
+        "substrate_features": {
+          "free_thiol": false,
+          "free_amine": false,
+          "aryl_halide": false,
+          "nitro": false,
+          "carbonyl": true,
+          "parsed": true
+        }
+      },
+      "literature_verification_status": "not_verified",
+      "literature_note": "이번 단계에서 문헌이나 특허를 확인하지 않았다. 조건은 모델 예측값일 뿐이다."
+    },
+    {
+      "reaction_id": "X038",
+      "reaction_type": "작용기 변환",
+      "inference_status": "predicted",
+      "plausibility_verdict": "not_contradicted",
+      "verdict_meaning": "구조·일반 화학 규칙과 모순되는 점을 찾지 못했다. 실험적으로 타당하다는 뜻이 아니다.",
+      "finding_count": 1,
+      "high_severity": 0,
+      "medium_severity": 0,
+      "low_severity": 1,
+      "aspects": [
+        "문헌 확인 필요"
+      ],
+      "verdict_driving_aspects": [],
+      "findings": [
+        {
+          "aspect": "문헌 확인 필요",
+          "severity": "low",
+          "detail": "통용 이름을 확인하지 못한 성분 2종 (예: O=C[O-].[NH4+], [H][H])",
+          "basis": "내장 시약 사전에 없다",
+          "limitation": "이름을 모른다는 것이지 잘못된 성분이라는 뜻이 아니다"
+        }
+      ],
+      "statistics": {
+        "condition_count": 15,
+        "component_instances": 33,
+        "identified_component_instances": 33,
+        "components_without_known_name": 2,
+        "unparsable_components": 0,
+        "substrate_features": {
+          "free_thiol": false,
+          "free_amine": false,
+          "aryl_halide": false,
+          "nitro": true,
+          "carbonyl": false,
+          "parsed": true
+        }
+      },
+      "literature_verification_status": "not_verified",
+      "literature_note": "이번 단계에서 문헌이나 특허를 확인하지 않았다. 조건은 모델 예측값일 뿐이다."
+    },
+    {
+      "reaction_id": "X039",
+      "reaction_type": "C-N 결합 형성",
+      "inference_status": "predicted",
+      "plausibility_verdict": "requires_review",
+      "verdict_meaning": "추가 검토가 필요한 항목이 있다.",
+      "finding_count": 2,
+      "high_severity": 0,
+      "medium_severity": 1,
+      "low_severity": 1,
+      "aspects": [
+        "문헌 확인 필요",
+        "반응 유형과 조건의 관계"
+      ],
+      "verdict_driving_aspects": [
+        "반응 유형과 조건의 관계"
+      ],
+      "findings": [
+        {
+          "aspect": "반응 유형과 조건의 관계",
+          "severity": "medium",
+          "rank": 1,
+          "detail": "C-N 결합 형성 반응인데 top-1 조건에 금속 촉매가 없다",
+          "basis": "촉매 슬롯이 비어 있고 다른 슬롯에도 전이금속이 없다",
+          "limitation": "SNAr 처럼 촉매 없이 진행하는 경로도 있으므로 오류로 단정하지 않는다. 문헌 확인 대상이다"
+        },
+        {
+          "aspect": "문헌 확인 필요",
+          "severity": "low",
+          "detail": "통용 이름을 확인하지 못한 성분 2종 (예: CN(C)c1ccncc1, ClC(Cl)Cl)",
+          "basis": "내장 시약 사전에 없다",
+          "limitation": "이름을 모른다는 것이지 잘못된 성분이라는 뜻이 아니다"
+        }
+      ],
+      "statistics": {
+        "condition_count": 15,
+        "component_instances": 33,
+        "identified_component_instances": 33,
+        "components_without_known_name": 2,
+        "unparsable_components": 0,
+        "substrate_features": {
+          "free_thiol": false,
+          "free_amine": false,
+          "aryl_halide": false,
+          "nitro": false,
+          "carbonyl": true,
+          "parsed": true
+        }
+      },
+      "literature_verification_status": "not_verified",
+      "literature_note": "이번 단계에서 문헌이나 특허를 확인하지 않았다. 조건은 모델 예측값일 뿐이다."
+    },
+    {
+      "reaction_id": "X040",
+      "reaction_type": "C-N 결합 형성",
+      "inference_status": "predicted",
+      "plausibility_verdict": "requires_review",
+      "verdict_meaning": "추가 검토가 필요한 항목이 있다.",
+      "finding_count": 3,
+      "high_severity": 0,
+      "medium_severity": 1,
+      "low_severity": 2,
+      "aspects": [
+        "문헌 확인 필요",
+        "반응 유형과 조건의 관계"
+      ],
+      "verdict_driving_aspects": [
+        "반응 유형과 조건의 관계"
+      ],
+      "findings": [
+        {
+          "aspect": "반응 유형과 조건의 관계",
+          "severity": "medium",
+          "rank": 1,
+          "detail": "C-N 결합 형성 반응인데 top-1 조건에 금속 촉매가 없다",
+          "basis": "촉매 슬롯이 비어 있고 다른 슬롯에도 전이금속이 없다",
+          "limitation": "SNAr 처럼 촉매 없이 진행하는 경로도 있으므로 오류로 단정하지 않는다. 문헌 확인 대상이다"
+        },
+        {
+          "aspect": "반응 유형과 조건의 관계",
+          "severity": "low",
+          "rank": 1,
+          "detail": "C-N 결합 형성 반응인데 top-1 조건에 염기가 없다",
+          "basis": "염기 목록 대조",
+          "limitation": "염기가 반드시 필요하다고 단정할 수 없다"
+        },
+        {
+          "aspect": "문헌 확인 필요",
+          "severity": "low",
+          "detail": "통용 이름을 확인하지 못한 성분 5종 (예: C(=NC1CCCCC1)=NC1CCCCC1, CC(=O)OC(C)=O, CC(=O)[O-].[Na+])",
+          "basis": "내장 시약 사전에 없다",
+          "limitation": "이름을 모른다는 것이지 잘못된 성분이라는 뜻이 아니다"
+        }
+      ],
+      "statistics": {
+        "condition_count": 15,
+        "component_instances": 34,
+        "identified_component_instances": 34,
+        "components_without_known_name": 5,
+        "unparsable_components": 0,
+        "substrate_features": {
+          "free_thiol": false,
+          "free_amine": false,
+          "aryl_halide": false,
+          "nitro": false,
+          "carbonyl": true,
+          "parsed": true
+        }
+      },
+      "literature_verification_status": "not_verified",
+      "literature_note": "이번 단계에서 문헌이나 특허를 확인하지 않았다. 조건은 모델 예측값일 뿐이다."
+    },
+    {
+      "reaction_id": "X041",
+      "reaction_type": "작용기 변환",
+      "inference_status": "predicted",
+      "plausibility_verdict": "requires_review",
+      "verdict_meaning": "추가 검토가 필요한 항목이 있다.",
+      "finding_count": 2,
+      "high_severity": 0,
+      "medium_severity": 1,
+      "low_severity": 1,
+      "aspects": [
+        "기질 작용기와 조건",
+        "문헌 확인 필요"
+      ],
+      "verdict_driving_aspects": [
+        "기질 작용기와 조건"
+      ],
+      "findings": [
+        {
+          "aspect": "기질 작용기와 조건",
+          "severity": "medium",
+          "rank": 1,
+          "detail": "카보닐을 포함한 작용기 변환인데 top-1 조건에 환원제가 없다",
+          "basis": "SMARTS [CX3]=[OX1] 검출, 환원제 목록 대조",
+          "limitation": "변환의 종류를 구조만으로 확정할 수 없어 환원제가 필요한지도 단정할 수 없다"
+        },
+        {
+          "aspect": "문헌 확인 필요",
+          "severity": "low",
+          "detail": "통용 이름을 확인하지 못한 성분 3종 (예: CCN(C(C)C)C(C)C, CN(C)c1ccncc1, O=N[O-].[Na+])",
+          "basis": "내장 시약 사전에 없다",
+          "limitation": "이름을 모른다는 것이지 잘못된 성분이라는 뜻이 아니다"
+        }
+      ],
+      "statistics": {
+        "condition_count": 15,
+        "component_instances": 33,
+        "identified_component_instances": 33,
+        "components_without_known_name": 3,
+        "unparsable_components": 0,
+        "substrate_features": {
+          "free_thiol": false,
+          "free_amine": false,
+          "aryl_halide": false,
+          "nitro": false,
+          "carbonyl": true,
+          "parsed": true
+        }
+      },
+      "literature_verification_status": "not_verified",
+      "literature_note": "이번 단계에서 문헌이나 특허를 확인하지 않았다. 조건은 모델 예측값일 뿐이다."
+    },
+    {
+      "reaction_id": "X042",
+      "reaction_type": "작용기 변환",
+      "inference_status": "predicted",
+      "plausibility_verdict": "requires_review",
+      "verdict_meaning": "추가 검토가 필요한 항목이 있다.",
+      "finding_count": 2,
+      "high_severity": 0,
+      "medium_severity": 1,
+      "low_severity": 1,
+      "aspects": [
+        "기질 작용기와 조건",
+        "문헌 확인 필요"
+      ],
+      "verdict_driving_aspects": [
+        "기질 작용기와 조건"
+      ],
+      "findings": [
+        {
+          "aspect": "기질 작용기와 조건",
+          "severity": "medium",
+          "rank": 1,
+          "detail": "카보닐을 포함한 작용기 변환인데 top-1 조건에 환원제가 없다",
+          "basis": "SMARTS [CX3]=[OX1] 검출, 환원제 목록 대조",
+          "limitation": "변환의 종류를 구조만으로 확정할 수 없어 환원제가 필요한지도 단정할 수 없다"
+        },
+        {
+          "aspect": "문헌 확인 필요",
+          "severity": "low",
+          "detail": "통용 이름을 확인하지 못한 성분 3종 (예: [Cl-].[NH4+], [Fe], [H][H])",
+          "basis": "내장 시약 사전에 없다",
+          "limitation": "이름을 모른다는 것이지 잘못된 성분이라는 뜻이 아니다"
+        }
+      ],
+      "statistics": {
+        "condition_count": 15,
+        "component_instances": 46,
+        "identified_component_instances": 46,
+        "components_without_known_name": 3,
+        "unparsable_components": 0,
+        "substrate_features": {
+          "free_thiol": false,
+          "free_amine": false,
+          "aryl_halide": false,
+          "nitro": true,
+          "carbonyl": true,
+          "parsed": true
+        }
+      },
+      "literature_verification_status": "not_verified",
+      "literature_note": "이번 단계에서 문헌이나 특허를 확인하지 않았다. 조건은 모델 예측값일 뿐이다."
+    },
+    {
+      "reaction_id": "X043",
+      "reaction_type": "C-O 결합 형성",
+      "inference_status": "predicted",
+      "plausibility_verdict": "requires_review",
+      "verdict_meaning": "추가 검토가 필요한 항목이 있다.",
+      "finding_count": 2,
+      "high_severity": 0,
+      "medium_severity": 1,
+      "low_severity": 1,
+      "aspects": [
+        "문헌 확인 필요",
+        "반응 유형과 조건의 관계"
+      ],
+      "verdict_driving_aspects": [
+        "반응 유형과 조건의 관계"
+      ],
+      "findings": [
+        {
+          "aspect": "반응 유형과 조건의 관계",
+          "severity": "medium",
+          "rank": 1,
+          "detail": "C-O 결합 형성 반응인데 top-1 조건에 금속 촉매가 없다",
+          "basis": "촉매 슬롯이 비어 있고 다른 슬롯에도 전이금속이 없다",
+          "limitation": "SNAr 처럼 촉매 없이 진행하는 경로도 있으므로 오류로 단정하지 않는다. 문헌 확인 대상이다"
+        },
+        {
+          "aspect": "문헌 확인 필요",
+          "severity": "low",
+          "detail": "통용 이름을 확인하지 못한 성분 2종 (예: CCN(C(C)C)C(C)C, CN(C)c1ccncc1)",
+          "basis": "내장 시약 사전에 없다",
+          "limitation": "이름을 모른다는 것이지 잘못된 성분이라는 뜻이 아니다"
+        }
+      ],
+      "statistics": {
+        "condition_count": 15,
+        "component_instances": 33,
+        "identified_component_instances": 33,
+        "components_without_known_name": 2,
+        "unparsable_components": 0,
+        "substrate_features": {
+          "free_thiol": false,
+          "free_amine": false,
+          "aryl_halide": false,
+          "nitro": true,
+          "carbonyl": true,
+          "parsed": true
+        }
+      },
+      "literature_verification_status": "not_verified",
+      "literature_note": "이번 단계에서 문헌이나 특허를 확인하지 않았다. 조건은 모델 예측값일 뿐이다."
+    },
+    {
+      "reaction_id": "X044",
+      "reaction_type": "작용기 변환",
+      "inference_status": "predicted",
+      "plausibility_verdict": "requires_review",
+      "verdict_meaning": "추가 검토가 필요한 항목이 있다.",
+      "finding_count": 2,
+      "high_severity": 0,
+      "medium_severity": 1,
+      "low_severity": 1,
+      "aspects": [
+        "기질 작용기와 조건",
+        "문헌 확인 필요"
+      ],
+      "verdict_driving_aspects": [
+        "기질 작용기와 조건"
+      ],
+      "findings": [
+        {
+          "aspect": "기질 작용기와 조건",
+          "severity": "medium",
+          "rank": 1,
+          "detail": "카보닐을 포함한 작용기 변환인데 top-1 조건에 환원제가 없다",
+          "basis": "SMARTS [CX3]=[OX1] 검출, 환원제 목록 대조",
+          "limitation": "변환의 종류를 구조만으로 확정할 수 없어 환원제가 필요한지도 단정할 수 없다"
+        },
+        {
+          "aspect": "문헌 확인 필요",
+          "severity": "low",
+          "detail": "통용 이름을 확인하지 못한 성분 4종 (예: CC(C)(C)ON=O, CCN(C(C)C)C(C)C, CN(C)c1ccncc1)",
+          "basis": "내장 시약 사전에 없다",
+          "limitation": "이름을 모른다는 것이지 잘못된 성분이라는 뜻이 아니다"
+        }
+      ],
+      "statistics": {
+        "condition_count": 15,
+        "component_instances": 37,
+        "identified_component_instances": 37,
+        "components_without_known_name": 4,
+        "unparsable_components": 0,
+        "substrate_features": {
+          "free_thiol": false,
+          "free_amine": false,
+          "aryl_halide": false,
+          "nitro": false,
+          "carbonyl": true,
+          "parsed": true
+        }
+      },
+      "literature_verification_status": "not_verified",
+      "literature_note": "이번 단계에서 문헌이나 특허를 확인하지 않았다. 조건은 모델 예측값일 뿐이다."
+    },
+    {
+      "reaction_id": "X045",
+      "reaction_type": "작용기 변환",
+      "inference_status": "predicted",
+      "plausibility_verdict": "requires_review",
+      "verdict_meaning": "추가 검토가 필요한 항목이 있다.",
+      "finding_count": 2,
+      "high_severity": 0,
+      "medium_severity": 1,
+      "low_severity": 1,
+      "aspects": [
+        "기질 작용기와 조건",
+        "문헌 확인 필요"
+      ],
+      "verdict_driving_aspects": [
+        "기질 작용기와 조건"
+      ],
+      "findings": [
+        {
+          "aspect": "기질 작용기와 조건",
+          "severity": "medium",
+          "rank": 1,
+          "detail": "카보닐을 포함한 작용기 변환인데 top-1 조건에 환원제가 없다",
+          "basis": "SMARTS [CX3]=[OX1] 검출, 환원제 목록 대조",
+          "limitation": "변환의 종류를 구조만으로 확정할 수 없어 환원제가 필요한지도 단정할 수 없다"
+        },
+        {
+          "aspect": "문헌 확인 필요",
+          "severity": "low",
+          "detail": "통용 이름을 확인하지 못한 성분 3종 (예: [Cl-].[NH4+], [Fe], [H][H])",
+          "basis": "내장 시약 사전에 없다",
+          "limitation": "이름을 모른다는 것이지 잘못된 성분이라는 뜻이 아니다"
+        }
+      ],
+      "statistics": {
+        "condition_count": 15,
+        "component_instances": 46,
+        "identified_component_instances": 46,
+        "components_without_known_name": 3,
+        "unparsable_components": 0,
+        "substrate_features": {
+          "free_thiol": false,
+          "free_amine": false,
+          "aryl_halide": false,
+          "nitro": true,
+          "carbonyl": true,
+          "parsed": true
+        }
+      },
+      "literature_verification_status": "not_verified",
+      "literature_note": "이번 단계에서 문헌이나 특허를 확인하지 않았다. 조건은 모델 예측값일 뿐이다."
+    },
+    {
+      "reaction_id": "X046",
+      "reaction_type": "C-O 결합 형성",
+      "inference_status": "predicted",
+      "plausibility_verdict": "requires_review",
+      "verdict_meaning": "추가 검토가 필요한 항목이 있다.",
+      "finding_count": 2,
+      "high_severity": 0,
+      "medium_severity": 1,
+      "low_severity": 1,
+      "aspects": [
+        "문헌 확인 필요",
+        "반응 유형과 조건의 관계"
+      ],
+      "verdict_driving_aspects": [
+        "반응 유형과 조건의 관계"
+      ],
+      "findings": [
+        {
+          "aspect": "반응 유형과 조건의 관계",
+          "severity": "medium",
+          "rank": 1,
+          "detail": "C-O 결합 형성 반응인데 top-1 조건에 금속 촉매가 없다",
+          "basis": "촉매 슬롯이 비어 있고 다른 슬롯에도 전이금속이 없다",
+          "limitation": "SNAr 처럼 촉매 없이 진행하는 경로도 있으므로 오류로 단정하지 않는다. 문헌 확인 대상이다"
+        },
+        {
+          "aspect": "문헌 확인 필요",
+          "severity": "low",
+          "detail": "통용 이름을 확인하지 못한 성분 2종 (예: CCN(C(C)C)C(C)C, CN(C)c1ccncc1)",
+          "basis": "내장 시약 사전에 없다",
+          "limitation": "이름을 모른다는 것이지 잘못된 성분이라는 뜻이 아니다"
+        }
+      ],
+      "statistics": {
+        "condition_count": 15,
+        "component_instances": 34,
+        "identified_component_instances": 34,
+        "components_without_known_name": 2,
+        "unparsable_components": 0,
+        "substrate_features": {
+          "free_thiol": false,
+          "free_amine": false,
+          "aryl_halide": false,
+          "nitro": true,
+          "carbonyl": true,
+          "parsed": true
+        }
+      },
+      "literature_verification_status": "not_verified",
+      "literature_note": "이번 단계에서 문헌이나 특허를 확인하지 않았다. 조건은 모델 예측값일 뿐이다."
+    },
+    {
+      "reaction_id": "X047",
+      "reaction_type": "작용기 변환",
+      "inference_status": "predicted",
+      "plausibility_verdict": "requires_review",
+      "verdict_meaning": "추가 검토가 필요한 항목이 있다.",
+      "finding_count": 2,
+      "high_severity": 0,
+      "medium_severity": 1,
+      "low_severity": 1,
+      "aspects": [
+        "기질 작용기와 조건",
+        "문헌 확인 필요"
+      ],
+      "verdict_driving_aspects": [
+        "기질 작용기와 조건"
+      ],
+      "findings": [
+        {
+          "aspect": "기질 작용기와 조건",
+          "severity": "medium",
+          "rank": 1,
+          "detail": "카보닐을 포함한 작용기 변환인데 top-1 조건에 환원제가 없다",
+          "basis": "SMARTS [CX3]=[OX1] 검출, 환원제 목록 대조",
+          "limitation": "변환의 종류를 구조만으로 확정할 수 없어 환원제가 필요한지도 단정할 수 없다"
+        },
+        {
+          "aspect": "문헌 확인 필요",
+          "severity": "low",
+          "detail": "통용 이름을 확인하지 못한 성분 8종 (예: Br, BrB(Br)Br, CCOCC)",
+          "basis": "내장 시약 사전에 없다",
+          "limitation": "이름을 모른다는 것이지 잘못된 성분이라는 뜻이 아니다"
+        }
+      ],
+      "statistics": {
+        "condition_count": 15,
+        "component_instances": 35,
+        "identified_component_instances": 35,
+        "components_without_known_name": 8,
+        "unparsable_components": 0,
+        "substrate_features": {
+          "free_thiol": false,
+          "free_amine": false,
+          "aryl_halide": true,
+          "nitro": false,
+          "carbonyl": true,
+          "parsed": true
+        }
+      },
+      "literature_verification_status": "not_verified",
+      "literature_note": "이번 단계에서 문헌이나 특허를 확인하지 않았다. 조건은 모델 예측값일 뿐이다."
+    },
+    {
+      "reaction_id": "X048",
+      "reaction_type": "C-N 결합 형성",
+      "inference_status": "predicted",
+      "plausibility_verdict": "requires_review",
+      "verdict_meaning": "추가 검토가 필요한 항목이 있다.",
+      "finding_count": 2,
+      "high_severity": 0,
+      "medium_severity": 1,
+      "low_severity": 1,
+      "aspects": [
+        "문헌 확인 필요",
+        "반응 유형과 조건의 관계"
+      ],
+      "verdict_driving_aspects": [
+        "반응 유형과 조건의 관계"
+      ],
+      "findings": [
+        {
+          "aspect": "반응 유형과 조건의 관계",
+          "severity": "medium",
+          "rank": 1,
+          "detail": "C-N 결합 형성 반응인데 top-1 조건에 금속 촉매가 없다",
+          "basis": "촉매 슬롯이 비어 있고 다른 슬롯에도 전이금속이 없다",
+          "limitation": "SNAr 처럼 촉매 없이 진행하는 경로도 있으므로 오류로 단정하지 않는다. 문헌 확인 대상이다"
+        },
+        {
+          "aspect": "문헌 확인 필요",
+          "severity": "low",
+          "detail": "통용 이름을 확인하지 못한 성분 3종 (예: CCN(C(C)C)C(C)C, CN(C)c1ccncc1, O=C([O-])O.[Na+])",
+          "basis": "내장 시약 사전에 없다",
+          "limitation": "이름을 모른다는 것이지 잘못된 성분이라는 뜻이 아니다"
+        }
+      ],
+      "statistics": {
+        "condition_count": 15,
+        "component_instances": 37,
+        "identified_component_instances": 37,
+        "components_without_known_name": 3,
+        "unparsable_components": 0,
+        "substrate_features": {
+          "free_thiol": false,
+          "free_amine": false,
+          "aryl_halide": true,
+          "nitro": false,
+          "carbonyl": true,
+          "parsed": true
+        }
+      },
+      "literature_verification_status": "not_verified",
+      "literature_note": "이번 단계에서 문헌이나 특허를 확인하지 않았다. 조건은 모델 예측값일 뿐이다."
+    },
+    {
+      "reaction_id": "X049",
+      "reaction_type": "작용기 변환",
+      "inference_status": "predicted",
+      "plausibility_verdict": "not_contradicted",
+      "verdict_meaning": "구조·일반 화학 규칙과 모순되는 점을 찾지 못했다. 실험적으로 타당하다는 뜻이 아니다.",
+      "finding_count": 1,
+      "high_severity": 0,
+      "medium_severity": 0,
+      "low_severity": 1,
+      "aspects": [
+        "문헌 확인 필요"
+      ],
+      "verdict_driving_aspects": [],
+      "findings": [
+        {
+          "aspect": "문헌 확인 필요",
+          "severity": "low",
+          "detail": "통용 이름을 확인하지 못한 성분 3종 (예: Cl[Sn]Cl, [Cl-].[NH4+], [Fe])",
+          "basis": "내장 시약 사전에 없다",
+          "limitation": "이름을 모른다는 것이지 잘못된 성분이라는 뜻이 아니다"
+        }
+      ],
+      "statistics": {
+        "condition_count": 15,
+        "component_instances": 41,
+        "identified_component_instances": 41,
+        "components_without_known_name": 3,
+        "unparsable_components": 0,
+        "substrate_features": {
+          "free_thiol": false,
+          "free_amine": false,
+          "aryl_halide": true,
+          "nitro": true,
+          "carbonyl": false,
+          "parsed": true
+        }
+      },
+      "literature_verification_status": "not_verified",
+      "literature_note": "이번 단계에서 문헌이나 특허를 확인하지 않았다. 조건은 모델 예측값일 뿐이다."
+    },
+    {
+      "reaction_id": "X050",
+      "reaction_type": "C-O 결합 형성",
+      "inference_status": "predicted",
+      "plausibility_verdict": "requires_review",
+      "verdict_meaning": "추가 검토가 필요한 항목이 있다.",
+      "finding_count": 1,
+      "high_severity": 0,
+      "medium_severity": 1,
+      "low_severity": 0,
+      "aspects": [
+        "반응 유형과 조건의 관계"
+      ],
+      "verdict_driving_aspects": [
+        "반응 유형과 조건의 관계"
+      ],
+      "findings": [
+        {
+          "aspect": "반응 유형과 조건의 관계",
+          "severity": "medium",
+          "rank": 1,
+          "detail": "C-O 결합 형성 반응인데 top-1 조건에 금속 촉매가 없다",
+          "basis": "촉매 슬롯이 비어 있고 다른 슬롯에도 전이금속이 없다",
+          "limitation": "SNAr 처럼 촉매 없이 진행하는 경로도 있으므로 오류로 단정하지 않는다. 문헌 확인 대상이다"
+        }
+      ],
+      "statistics": {
+        "condition_count": 15,
+        "component_instances": 43,
+        "identified_component_instances": 43,
+        "components_without_known_name": 0,
+        "unparsable_components": 0,
+        "substrate_features": {
+          "free_thiol": false,
+          "free_amine": false,
+          "aryl_halide": true,
+          "nitro": true,
+          "carbonyl": false,
+          "parsed": true
+        }
+      },
+      "literature_verification_status": "not_verified",
+      "literature_note": "이번 단계에서 문헌이나 특허를 확인하지 않았다. 조건은 모델 예측값일 뿐이다."
+    },
+    {
+      "reaction_id": "X051",
+      "reaction_type": "작용기 변환",
+      "inference_status": "predicted",
+      "plausibility_verdict": "requires_review",
+      "verdict_meaning": "추가 검토가 필요한 항목이 있다.",
+      "finding_count": 2,
+      "high_severity": 0,
+      "medium_severity": 1,
+      "low_severity": 1,
+      "aspects": [
+        "기질 작용기와 조건",
+        "문헌 확인 필요"
+      ],
+      "verdict_driving_aspects": [
+        "기질 작용기와 조건"
+      ],
+      "findings": [
+        {
+          "aspect": "기질 작용기와 조건",
+          "severity": "medium",
+          "rank": 1,
+          "detail": "카보닐을 포함한 작용기 변환인데 top-1 조건에 환원제가 없다",
+          "basis": "SMARTS [CX3]=[OX1] 검출, 환원제 목록 대조",
+          "limitation": "변환의 종류를 구조만으로 확정할 수 없어 환원제가 필요한지도 단정할 수 없다"
+        },
+        {
+          "aspect": "문헌 확인 필요",
+          "severity": "low",
+          "detail": "통용 이름을 확인하지 못한 성분 2종 (예: CCN(C(C)C)C(C)C, CN(C)c1ccncc1)",
+          "basis": "내장 시약 사전에 없다",
+          "limitation": "이름을 모른다는 것이지 잘못된 성분이라는 뜻이 아니다"
+        }
+      ],
+      "statistics": {
+        "condition_count": 15,
+        "component_instances": 37,
+        "identified_component_instances": 37,
+        "components_without_known_name": 2,
+        "unparsable_components": 0,
+        "substrate_features": {
+          "free_thiol": false,
+          "free_amine": false,
+          "aryl_halide": false,
+          "nitro": false,
+          "carbonyl": true,
+          "parsed": true
+        }
+      },
+      "literature_verification_status": "not_verified",
+      "literature_note": "이번 단계에서 문헌이나 특허를 확인하지 않았다. 조건은 모델 예측값일 뿐이다."
+    },
+    {
+      "reaction_id": "X052",
+      "reaction_type": "작용기 변환",
+      "inference_status": "predicted",
+      "plausibility_verdict": "requires_review",
+      "verdict_meaning": "추가 검토가 필요한 항목이 있다.",
+      "finding_count": 2,
+      "high_severity": 0,
+      "medium_severity": 1,
+      "low_severity": 1,
+      "aspects": [
+        "기질 작용기와 조건",
+        "문헌 확인 필요"
+      ],
+      "verdict_driving_aspects": [
+        "기질 작용기와 조건"
+      ],
+      "findings": [
+        {
+          "aspect": "기질 작용기와 조건",
+          "severity": "medium",
+          "rank": 1,
+          "detail": "카보닐을 포함한 작용기 변환인데 top-1 조건에 환원제가 없다",
+          "basis": "SMARTS [CX3]=[OX1] 검출, 환원제 목록 대조",
+          "limitation": "변환의 종류를 구조만으로 확정할 수 없어 환원제가 필요한지도 단정할 수 없다"
+        },
+        {
+          "aspect": "문헌 확인 필요",
+          "severity": "low",
+          "detail": "통용 이름을 확인하지 못한 성분 3종 (예: O=C[O-].[NH4+], [H][H], [Ni])",
+          "basis": "내장 시약 사전에 없다",
+          "limitation": "이름을 모른다는 것이지 잘못된 성분이라는 뜻이 아니다"
+        }
+      ],
+      "statistics": {
+        "condition_count": 15,
+        "component_instances": 39,
+        "identified_component_instances": 39,
+        "components_without_known_name": 3,
+        "unparsable_components": 0,
+        "substrate_features": {
+          "free_thiol": false,
+          "free_amine": false,
+          "aryl_halide": false,
+          "nitro": true,
+          "carbonyl": true,
+          "parsed": true
+        }
+      },
+      "literature_verification_status": "not_verified",
+      "literature_note": "이번 단계에서 문헌이나 특허를 확인하지 않았다. 조건은 모델 예측값일 뿐이다."
+    },
+    {
+      "reaction_id": "X053",
+      "reaction_type": "C-N 결합 형성",
+      "inference_status": "predicted",
+      "plausibility_verdict": "requires_review",
+      "verdict_meaning": "추가 검토가 필요한 항목이 있다.",
+      "finding_count": 2,
+      "high_severity": 0,
+      "medium_severity": 1,
+      "low_severity": 1,
+      "aspects": [
+        "문헌 확인 필요",
+        "반응 유형과 조건의 관계"
+      ],
+      "verdict_driving_aspects": [
+        "반응 유형과 조건의 관계"
+      ],
+      "findings": [
+        {
+          "aspect": "반응 유형과 조건의 관계",
+          "severity": "medium",
+          "rank": 1,
+          "detail": "C-N 결합 형성 반응인데 top-1 조건에 금속 촉매가 없다",
+          "basis": "촉매 슬롯이 비어 있고 다른 슬롯에도 전이금속이 없다",
+          "limitation": "SNAr 처럼 촉매 없이 진행하는 경로도 있으므로 오류로 단정하지 않는다. 문헌 확인 대상이다"
+        },
+        {
+          "aspect": "문헌 확인 필요",
+          "severity": "low",
+          "detail": "통용 이름을 확인하지 못한 성분 1종 (예: CN(C)c1ccncc1)",
+          "basis": "내장 시약 사전에 없다",
+          "limitation": "이름을 모른다는 것이지 잘못된 성분이라는 뜻이 아니다"
+        }
+      ],
+      "statistics": {
+        "condition_count": 15,
+        "component_instances": 30,
+        "identified_component_instances": 30,
+        "components_without_known_name": 1,
+        "unparsable_components": 0,
+        "substrate_features": {
+          "free_thiol": false,
+          "free_amine": false,
+          "aryl_halide": false,
+          "nitro": true,
+          "carbonyl": true,
+          "parsed": true
+        }
+      },
+      "literature_verification_status": "not_verified",
+      "literature_note": "이번 단계에서 문헌이나 특허를 확인하지 않았다. 조건은 모델 예측값일 뿐이다."
+    },
+    {
+      "reaction_id": "X054",
+      "reaction_type": "C-O 결합 형성",
+      "inference_status": "predicted",
+      "plausibility_verdict": "requires_review",
+      "verdict_meaning": "추가 검토가 필요한 항목이 있다.",
+      "finding_count": 2,
+      "high_severity": 0,
+      "medium_severity": 0,
+      "low_severity": 2,
+      "aspects": [
+        "문헌 확인 필요",
+        "반응 유형과 조건의 관계"
+      ],
+      "verdict_driving_aspects": [
+        "반응 유형과 조건의 관계"
+      ],
+      "findings": [
+        {
+          "aspect": "반응 유형과 조건의 관계",
+          "severity": "low",
+          "rank": 1,
+          "detail": "C-O 결합 형성 반응인데 top-1 조건에 염기가 없다",
+          "basis": "염기 목록 대조",
+          "limitation": "염기가 반드시 필요하다고 단정할 수 없다"
+        },
+        {
+          "aspect": "문헌 확인 필요",
+          "severity": "low",
+          "detail": "통용 이름을 확인하지 못한 성분 8종 (예: C(=NC1CCCCC1)=NC1CCCCC1, CCN(C(C)C)C(C)C, CCN=C=NCCCN(C)C)",
+          "basis": "내장 시약 사전에 없다",
+          "limitation": "이름을 모른다는 것이지 잘못된 성분이라는 뜻이 아니다"
+        }
+      ],
+      "statistics": {
+        "condition_count": 15,
+        "component_instances": 40,
+        "identified_component_instances": 40,
+        "components_without_known_name": 8,
+        "unparsable_components": 0,
+        "substrate_features": {
+          "free_thiol": false,
+          "free_amine": false,
+          "aryl_halide": false,
+          "nitro": true,
+          "carbonyl": true,
+          "parsed": true
+        }
+      },
+      "literature_verification_status": "not_verified",
+      "literature_note": "이번 단계에서 문헌이나 특허를 확인하지 않았다. 조건은 모델 예측값일 뿐이다."
+    },
+    {
+      "reaction_id": "X055",
+      "reaction_type": "작용기 변환",
+      "inference_status": "predicted",
+      "plausibility_verdict": "requires_review",
+      "verdict_meaning": "추가 검토가 필요한 항목이 있다.",
+      "finding_count": 2,
+      "high_severity": 0,
+      "medium_severity": 1,
+      "low_severity": 1,
+      "aspects": [
+        "기질 작용기와 조건",
+        "문헌 확인 필요"
+      ],
+      "verdict_driving_aspects": [
+        "기질 작용기와 조건"
+      ],
+      "findings": [
+        {
+          "aspect": "기질 작용기와 조건",
+          "severity": "medium",
+          "rank": 1,
+          "detail": "카보닐을 포함한 작용기 변환인데 top-1 조건에 환원제가 없다",
+          "basis": "SMARTS [CX3]=[OX1] 검출, 환원제 목록 대조",
+          "limitation": "변환의 종류를 구조만으로 확정할 수 없어 환원제가 필요한지도 단정할 수 없다"
+        },
+        {
+          "aspect": "문헌 확인 필요",
+          "severity": "low",
+          "detail": "통용 이름을 확인하지 못한 성분 2종 (예: CCN(C(C)C)C(C)C, CN(C)c1ccncc1)",
+          "basis": "내장 시약 사전에 없다",
+          "limitation": "이름을 모른다는 것이지 잘못된 성분이라는 뜻이 아니다"
+        }
+      ],
+      "statistics": {
+        "condition_count": 15,
+        "component_instances": 34,
+        "identified_component_instances": 34,
+        "components_without_known_name": 2,
+        "unparsable_components": 0,
+        "substrate_features": {
+          "free_thiol": false,
+          "free_amine": false,
+          "aryl_halide": false,
+          "nitro": false,
+          "carbonyl": true,
+          "parsed": true
+        }
+      },
+      "literature_verification_status": "not_verified",
+      "literature_note": "이번 단계에서 문헌이나 특허를 확인하지 않았다. 조건은 모델 예측값일 뿐이다."
+    },
+    {
+      "reaction_id": "X056",
+      "reaction_type": "작용기 변환",
+      "inference_status": "predicted",
+      "plausibility_verdict": "requires_review",
+      "verdict_meaning": "추가 검토가 필요한 항목이 있다.",
+      "finding_count": 2,
+      "high_severity": 0,
+      "medium_severity": 1,
+      "low_severity": 1,
+      "aspects": [
+        "기질 작용기와 조건",
+        "문헌 확인 필요"
+      ],
+      "verdict_driving_aspects": [
+        "기질 작용기와 조건"
+      ],
+      "findings": [
+        {
+          "aspect": "기질 작용기와 조건",
+          "severity": "medium",
+          "rank": 1,
+          "detail": "카보닐을 포함한 작용기 변환인데 top-1 조건에 환원제가 없다",
+          "basis": "SMARTS [CX3]=[OX1] 검출, 환원제 목록 대조",
+          "limitation": "변환의 종류를 구조만으로 확정할 수 없어 환원제가 필요한지도 단정할 수 없다"
+        },
+        {
+          "aspect": "문헌 확인 필요",
+          "severity": "low",
+          "detail": "통용 이름을 확인하지 못한 성분 2종 (예: [H][H], [Ni])",
+          "basis": "내장 시약 사전에 없다",
+          "limitation": "이름을 모른다는 것이지 잘못된 성분이라는 뜻이 아니다"
+        }
+      ],
+      "statistics": {
+        "condition_count": 15,
+        "component_instances": 39,
+        "identified_component_instances": 39,
+        "components_without_known_name": 2,
+        "unparsable_components": 0,
+        "substrate_features": {
+          "free_thiol": false,
+          "free_amine": false,
+          "aryl_halide": false,
+          "nitro": true,
+          "carbonyl": true,
+          "parsed": true
+        }
+      },
+      "literature_verification_status": "not_verified",
+      "literature_note": "이번 단계에서 문헌이나 특허를 확인하지 않았다. 조건은 모델 예측값일 뿐이다."
+    },
+    {
+      "reaction_id": "X057",
+      "reaction_type": "C-N 결합 형성",
+      "inference_status": "predicted",
+      "plausibility_verdict": "requires_review",
+      "verdict_meaning": "추가 검토가 필요한 항목이 있다.",
+      "finding_count": 2,
+      "high_severity": 0,
+      "medium_severity": 1,
+      "low_severity": 1,
+      "aspects": [
+        "문헌 확인 필요",
+        "반응 유형과 조건의 관계"
+      ],
+      "verdict_driving_aspects": [
+        "반응 유형과 조건의 관계"
+      ],
+      "findings": [
+        {
+          "aspect": "반응 유형과 조건의 관계",
+          "severity": "medium",
+          "rank": 1,
+          "detail": "C-N 결합 형성 반응인데 top-1 조건에 금속 촉매가 없다",
+          "basis": "촉매 슬롯이 비어 있고 다른 슬롯에도 전이금속이 없다",
+          "limitation": "SNAr 처럼 촉매 없이 진행하는 경로도 있으므로 오류로 단정하지 않는다. 문헌 확인 대상이다"
+        },
+        {
+          "aspect": "문헌 확인 필요",
+          "severity": "low",
+          "detail": "통용 이름을 확인하지 못한 성분 2종 (예: CCN(C(C)C)C(C)C, CN(C)c1ccncc1)",
+          "basis": "내장 시약 사전에 없다",
+          "limitation": "이름을 모른다는 것이지 잘못된 성분이라는 뜻이 아니다"
+        }
+      ],
+      "statistics": {
+        "condition_count": 15,
+        "component_instances": 31,
+        "identified_component_instances": 31,
+        "components_without_known_name": 2,
+        "unparsable_components": 0,
+        "substrate_features": {
+          "free_thiol": false,
+          "free_amine": false,
+          "aryl_halide": false,
+          "nitro": true,
+          "carbonyl": true,
+          "parsed": true
+        }
+      },
+      "literature_verification_status": "not_verified",
+      "literature_note": "이번 단계에서 문헌이나 특허를 확인하지 않았다. 조건은 모델 예측값일 뿐이다."
+    },
+    {
+      "reaction_id": "X058",
+      "reaction_type": "C-O 결합 형성",
+      "inference_status": "predicted",
+      "plausibility_verdict": "requires_review",
+      "verdict_meaning": "추가 검토가 필요한 항목이 있다.",
+      "finding_count": 2,
+      "high_severity": 0,
+      "medium_severity": 0,
+      "low_severity": 2,
+      "aspects": [
+        "문헌 확인 필요",
+        "반응 유형과 조건의 관계"
+      ],
+      "verdict_driving_aspects": [
+        "반응 유형과 조건의 관계"
+      ],
+      "findings": [
+        {
+          "aspect": "반응 유형과 조건의 관계",
+          "severity": "low",
+          "rank": 1,
+          "detail": "C-O 결합 형성 반응인데 top-1 조건에 염기가 없다",
+          "basis": "염기 목록 대조",
+          "limitation": "염기가 반드시 필요하다고 단정할 수 없다"
+        },
+        {
+          "aspect": "문헌 확인 필요",
+          "severity": "low",
+          "detail": "통용 이름을 확인하지 못한 성분 10종 (예: C(=NC1CCCCC1)=NC1CCCCC1, CC(C)N=C=NC(C)C, CCN(C(C)C)C(C)C)",
+          "basis": "내장 시약 사전에 없다",
+          "limitation": "이름을 모른다는 것이지 잘못된 성분이라는 뜻이 아니다"
+        }
+      ],
+      "statistics": {
+        "condition_count": 15,
+        "component_instances": 44,
+        "identified_component_instances": 44,
+        "components_without_known_name": 10,
+        "unparsable_components": 0,
+        "substrate_features": {
+          "free_thiol": false,
+          "free_amine": false,
+          "aryl_halide": false,
+          "nitro": true,
+          "carbonyl": true,
+          "parsed": true
+        }
+      },
+      "literature_verification_status": "not_verified",
+      "literature_note": "이번 단계에서 문헌이나 특허를 확인하지 않았다. 조건은 모델 예측값일 뿐이다."
+    },
+    {
+      "reaction_id": "X059",
+      "reaction_type": "작용기 변환",
+      "inference_status": "predicted",
+      "plausibility_verdict": "requires_review",
+      "verdict_meaning": "추가 검토가 필요한 항목이 있다.",
+      "finding_count": 2,
+      "high_severity": 0,
+      "medium_severity": 1,
+      "low_severity": 1,
+      "aspects": [
+        "기질 작용기와 조건",
+        "문헌 확인 필요"
+      ],
+      "verdict_driving_aspects": [
+        "기질 작용기와 조건"
+      ],
+      "findings": [
+        {
+          "aspect": "기질 작용기와 조건",
+          "severity": "medium",
+          "rank": 1,
+          "detail": "카보닐을 포함한 작용기 변환인데 top-1 조건에 환원제가 없다",
+          "basis": "SMARTS [CX3]=[OX1] 검출, 환원제 목록 대조",
+          "limitation": "변환의 종류를 구조만으로 확정할 수 없어 환원제가 필요한지도 단정할 수 없다"
+        },
+        {
+          "aspect": "문헌 확인 필요",
+          "severity": "low",
+          "detail": "통용 이름을 확인하지 못한 성분 3종 (예: CCN(C(C)C)C(C)C, CN(C)c1ccncc1, O=N[O-].[Na+])",
+          "basis": "내장 시약 사전에 없다",
+          "limitation": "이름을 모른다는 것이지 잘못된 성분이라는 뜻이 아니다"
+        }
+      ],
+      "statistics": {
+        "condition_count": 15,
+        "component_instances": 37,
+        "identified_component_instances": 37,
+        "components_without_known_name": 3,
+        "unparsable_components": 0,
+        "substrate_features": {
+          "free_thiol": false,
+          "free_amine": false,
+          "aryl_halide": false,
+          "nitro": false,
+          "carbonyl": true,
+          "parsed": true
+        }
+      },
+      "literature_verification_status": "not_verified",
+      "literature_note": "이번 단계에서 문헌이나 특허를 확인하지 않았다. 조건은 모델 예측값일 뿐이다."
+    },
+    {
+      "reaction_id": "X060",
+      "reaction_type": "작용기 변환",
+      "inference_status": "predicted",
+      "plausibility_verdict": "requires_review",
+      "verdict_meaning": "추가 검토가 필요한 항목이 있다.",
+      "finding_count": 2,
+      "high_severity": 0,
+      "medium_severity": 1,
+      "low_severity": 1,
+      "aspects": [
+        "기질 작용기와 조건",
+        "문헌 확인 필요"
+      ],
+      "verdict_driving_aspects": [
+        "기질 작용기와 조건"
+      ],
+      "findings": [
+        {
+          "aspect": "기질 작용기와 조건",
+          "severity": "medium",
+          "rank": 1,
+          "detail": "카보닐을 포함한 작용기 변환인데 top-1 조건에 환원제가 없다",
+          "basis": "SMARTS [CX3]=[OX1] 검출, 환원제 목록 대조",
+          "limitation": "변환의 종류를 구조만으로 확정할 수 없어 환원제가 필요한지도 단정할 수 없다"
+        },
+        {
+          "aspect": "문헌 확인 필요",
+          "severity": "low",
+          "detail": "통용 이름을 확인하지 못한 성분 3종 (예: O=C[O-].[NH4+], [H][H], [Ni])",
+          "basis": "내장 시약 사전에 없다",
+          "limitation": "이름을 모른다는 것이지 잘못된 성분이라는 뜻이 아니다"
+        }
+      ],
+      "statistics": {
+        "condition_count": 15,
+        "component_instances": 39,
+        "identified_component_instances": 39,
+        "components_without_known_name": 3,
+        "unparsable_components": 0,
+        "substrate_features": {
+          "free_thiol": false,
+          "free_amine": false,
+          "aryl_halide": false,
+          "nitro": true,
+          "carbonyl": true,
+          "parsed": true
+        }
+      },
+      "literature_verification_status": "not_verified",
+      "literature_note": "이번 단계에서 문헌이나 특허를 확인하지 않았다. 조건은 모델 예측값일 뿐이다."
+    },
+    {
+      "reaction_id": "X061",
+      "reaction_type": "C-N 결합 형성",
+      "inference_status": "predicted",
+      "plausibility_verdict": "requires_review",
+      "verdict_meaning": "추가 검토가 필요한 항목이 있다.",
+      "finding_count": 2,
+      "high_severity": 0,
+      "medium_severity": 1,
+      "low_severity": 1,
+      "aspects": [
+        "문헌 확인 필요",
+        "반응 유형과 조건의 관계"
+      ],
+      "verdict_driving_aspects": [
+        "반응 유형과 조건의 관계"
+      ],
+      "findings": [
+        {
+          "aspect": "반응 유형과 조건의 관계",
+          "severity": "medium",
+          "rank": 1,
+          "detail": "C-N 결합 형성 반응인데 top-1 조건에 금속 촉매가 없다",
+          "basis": "촉매 슬롯이 비어 있고 다른 슬롯에도 전이금속이 없다",
+          "limitation": "SNAr 처럼 촉매 없이 진행하는 경로도 있으므로 오류로 단정하지 않는다. 문헌 확인 대상이다"
+        },
+        {
+          "aspect": "문헌 확인 필요",
+          "severity": "low",
+          "detail": "통용 이름을 확인하지 못한 성분 1종 (예: CN(C)c1ccncc1)",
+          "basis": "내장 시약 사전에 없다",
+          "limitation": "이름을 모른다는 것이지 잘못된 성분이라는 뜻이 아니다"
+        }
+      ],
+      "statistics": {
+        "condition_count": 15,
+        "component_instances": 30,
+        "identified_component_instances": 30,
+        "components_without_known_name": 1,
+        "unparsable_components": 0,
+        "substrate_features": {
+          "free_thiol": false,
+          "free_amine": false,
+          "aryl_halide": false,
+          "nitro": true,
+          "carbonyl": true,
+          "parsed": true
+        }
+      },
+      "literature_verification_status": "not_verified",
+      "literature_note": "이번 단계에서 문헌이나 특허를 확인하지 않았다. 조건은 모델 예측값일 뿐이다."
+    },
+    {
+      "reaction_id": "X062",
+      "reaction_type": "C-O 결합 형성",
+      "inference_status": "predicted",
+      "plausibility_verdict": "requires_review",
+      "verdict_meaning": "추가 검토가 필요한 항목이 있다.",
+      "finding_count": 2,
+      "high_severity": 0,
+      "medium_severity": 0,
+      "low_severity": 2,
+      "aspects": [
+        "문헌 확인 필요",
+        "반응 유형과 조건의 관계"
+      ],
+      "verdict_driving_aspects": [
+        "반응 유형과 조건의 관계"
+      ],
+      "findings": [
+        {
+          "aspect": "반응 유형과 조건의 관계",
+          "severity": "low",
+          "rank": 1,
+          "detail": "C-O 결합 형성 반응인데 top-1 조건에 염기가 없다",
+          "basis": "염기 목록 대조",
+          "limitation": "염기가 반드시 필요하다고 단정할 수 없다"
+        },
+        {
+          "aspect": "문헌 확인 필요",
+          "severity": "low",
+          "detail": "통용 이름을 확인하지 못한 성분 10종 (예: C(=NC1CCCCC1)=NC1CCCCC1, CCN(C(C)C)C(C)C, CCN=C=NCCCN(C)C)",
+          "basis": "내장 시약 사전에 없다",
+          "limitation": "이름을 모른다는 것이지 잘못된 성분이라는 뜻이 아니다"
+        }
+      ],
+      "statistics": {
+        "condition_count": 15,
+        "component_instances": 44,
+        "identified_component_instances": 44,
+        "components_without_known_name": 10,
+        "unparsable_components": 0,
+        "substrate_features": {
+          "free_thiol": false,
+          "free_amine": false,
+          "aryl_halide": false,
+          "nitro": true,
+          "carbonyl": true,
+          "parsed": true
+        }
+      },
+      "literature_verification_status": "not_verified",
+      "literature_note": "이번 단계에서 문헌이나 특허를 확인하지 않았다. 조건은 모델 예측값일 뿐이다."
+    },
+    {
+      "reaction_id": "X063",
+      "reaction_type": "C-N 결합 형성",
+      "inference_status": "predicted",
+      "plausibility_verdict": "requires_review",
+      "verdict_meaning": "추가 검토가 필요한 항목이 있다.",
+      "finding_count": 2,
+      "high_severity": 0,
+      "medium_severity": 1,
+      "low_severity": 1,
+      "aspects": [
+        "문헌 확인 필요",
+        "반응 유형과 조건의 관계"
+      ],
+      "verdict_driving_aspects": [
+        "반응 유형과 조건의 관계"
+      ],
+      "findings": [
+        {
+          "aspect": "반응 유형과 조건의 관계",
+          "severity": "medium",
+          "rank": 1,
+          "detail": "C-N 결합 형성 반응인데 top-1 조건에 금속 촉매가 없다",
+          "basis": "촉매 슬롯이 비어 있고 다른 슬롯에도 전이금속이 없다",
+          "limitation": "SNAr 처럼 촉매 없이 진행하는 경로도 있으므로 오류로 단정하지 않는다. 문헌 확인 대상이다"
+        },
+        {
+          "aspect": "문헌 확인 필요",
+          "severity": "low",
+          "detail": "통용 이름을 확인하지 못한 성분 1종 (예: CN(C)c1ccncc1)",
+          "basis": "내장 시약 사전에 없다",
+          "limitation": "이름을 모른다는 것이지 잘못된 성분이라는 뜻이 아니다"
+        }
+      ],
+      "statistics": {
+        "condition_count": 15,
+        "component_instances": 31,
+        "identified_component_instances": 31,
+        "components_without_known_name": 1,
+        "unparsable_components": 0,
+        "substrate_features": {
+          "free_thiol": false,
+          "free_amine": false,
+          "aryl_halide": false,
+          "nitro": false,
+          "carbonyl": true,
+          "parsed": true
+        }
+      },
+      "literature_verification_status": "not_verified",
+      "literature_note": "이번 단계에서 문헌이나 특허를 확인하지 않았다. 조건은 모델 예측값일 뿐이다."
+    },
+    {
+      "reaction_id": "X064",
+      "reaction_type": "C-O 결합 형성",
+      "inference_status": "predicted",
+      "plausibility_verdict": "requires_review",
+      "verdict_meaning": "추가 검토가 필요한 항목이 있다.",
+      "finding_count": 5,
+      "high_severity": 0,
+      "medium_severity": 1,
+      "low_severity": 4,
+      "aspects": [
+        "동일 성분 중복",
+        "문헌 확인 필요",
+        "반응 유형과 조건의 관계"
+      ],
+      "verdict_driving_aspects": [
+        "동일 성분 중복",
+        "반응 유형과 조건의 관계"
+      ],
+      "findings": [
+        {
+          "aspect": "동일 성분 중복",
+          "severity": "low",
+          "rank": 9,
+          "detail": "같은 성분이 여러 슬롯에 들어 있다: CC(=O)O",
+          "basis": "슬롯별 성분 SMILES 비교",
+          "limitation": "모델 출력 형식의 문제일 수 있고 실제 조성이 틀렸다고 단정할 수 없다"
+        },
+        {
+          "aspect": "동일 성분 중복",
+          "severity": "low",
+          "rank": 15,
+          "detail": "같은 성분이 여러 슬롯에 들어 있다: CC(=O)O",
+          "basis": "슬롯별 성분 SMILES 비교",
+          "limitation": "모델 출력 형식의 문제일 수 있고 실제 조성이 틀렸다고 단정할 수 없다"
+        },
+        {
+          "aspect": "반응 유형과 조건의 관계",
+          "severity": "medium",
+          "rank": 1,
+          "detail": "C-O 결합 형성 반응인데 top-1 조건에 금속 촉매가 없다",
+          "basis": "촉매 슬롯이 비어 있고 다른 슬롯에도 전이금속이 없다",
+          "limitation": "SNAr 처럼 촉매 없이 진행하는 경로도 있으므로 오류로 단정하지 않는다. 문헌 확인 대상이다"
+        },
+        {
+          "aspect": "반응 유형과 조건의 관계",
+          "severity": "low",
+          "rank": 1,
+          "detail": "C-O 결합 형성 반응인데 top-1 조건에 염기가 없다",
+          "basis": "염기 목록 대조",
+          "limitation": "염기가 반드시 필요하다고 단정할 수 없다"
+        },
+        {
+          "aspect": "문헌 확인 필요",
+          "severity": "low",
+          "detail": "통용 이름을 확인하지 못한 성분 3종 (예: CC(=O)OC(C)=O, CC(=O)[O-].[K+], CC(=O)[O-].[Na+])",
+          "basis": "내장 시약 사전에 없다",
+          "limitation": "이름을 모른다는 것이지 잘못된 성분이라는 뜻이 아니다"
+        }
+      ],
+      "statistics": {
+        "condition_count": 15,
+        "component_instances": 33,
+        "identified_component_instances": 33,
+        "components_without_known_name": 3,
+        "unparsable_components": 0,
+        "substrate_features": {
+          "free_thiol": false,
+          "free_amine": false,
+          "aryl_halide": false,
+          "nitro": false,
+          "carbonyl": true,
+          "parsed": true
+        }
+      },
+      "literature_verification_status": "not_verified",
+      "literature_note": "이번 단계에서 문헌이나 특허를 확인하지 않았다. 조건은 모델 예측값일 뿐이다."
+    },
+    {
+      "reaction_id": "X065",
+      "reaction_type": "C-O 결합 형성",
+      "inference_status": "predicted",
+      "plausibility_verdict": "requires_review",
+      "verdict_meaning": "추가 검토가 필요한 항목이 있다.",
+      "finding_count": 3,
+      "high_severity": 0,
+      "medium_severity": 1,
+      "low_severity": 2,
+      "aspects": [
+        "문헌 확인 필요",
+        "반응 유형과 조건의 관계"
+      ],
+      "verdict_driving_aspects": [
+        "반응 유형과 조건의 관계"
+      ],
+      "findings": [
+        {
+          "aspect": "반응 유형과 조건의 관계",
+          "severity": "medium",
+          "rank": 1,
+          "detail": "C-O 결합 형성 반응인데 top-1 조건에 금속 촉매가 없다",
+          "basis": "촉매 슬롯이 비어 있고 다른 슬롯에도 전이금속이 없다",
+          "limitation": "SNAr 처럼 촉매 없이 진행하는 경로도 있으므로 오류로 단정하지 않는다. 문헌 확인 대상이다"
+        },
+        {
+          "aspect": "반응 유형과 조건의 관계",
+          "severity": "low",
+          "rank": 1,
+          "detail": "C-O 결합 형성 반응인데 top-1 조건에 염기가 없다",
+          "basis": "염기 목록 대조",
+          "limitation": "염기가 반드시 필요하다고 단정할 수 없다"
+        },
+        {
+          "aspect": "문헌 확인 필요",
+          "severity": "low",
+          "detail": "통용 이름을 확인하지 못한 성분 2종 (예: CC(=O)[O-].[K+], [Zn])",
+          "basis": "내장 시약 사전에 없다",
+          "limitation": "이름을 모른다는 것이지 잘못된 성분이라는 뜻이 아니다"
+        }
+      ],
+      "statistics": {
+        "condition_count": 15,
+        "component_instances": 28,
+        "identified_component_instances": 28,
+        "components_without_known_name": 2,
+        "unparsable_components": 0,
+        "substrate_features": {
+          "free_thiol": false,
+          "free_amine": false,
+          "aryl_halide": false,
+          "nitro": false,
+          "carbonyl": true,
+          "parsed": true
+        }
+      },
+      "literature_verification_status": "not_verified",
+      "literature_note": "이번 단계에서 문헌이나 특허를 확인하지 않았다. 조건은 모델 예측값일 뿐이다."
+    },
+    {
+      "reaction_id": "X066",
+      "reaction_type": "C-O 결합 형성",
+      "inference_status": "predicted",
+      "plausibility_verdict": "requires_review",
+      "verdict_meaning": "추가 검토가 필요한 항목이 있다.",
+      "finding_count": 2,
+      "high_severity": 0,
+      "medium_severity": 1,
+      "low_severity": 1,
+      "aspects": [
+        "문헌 확인 필요",
+        "반응 유형과 조건의 관계"
+      ],
+      "verdict_driving_aspects": [
+        "반응 유형과 조건의 관계"
+      ],
+      "findings": [
+        {
+          "aspect": "반응 유형과 조건의 관계",
+          "severity": "medium",
+          "rank": 1,
+          "detail": "C-O 결합 형성 반응인데 top-1 조건에 금속 촉매가 없다",
+          "basis": "촉매 슬롯이 비어 있고 다른 슬롯에도 전이금속이 없다",
+          "limitation": "SNAr 처럼 촉매 없이 진행하는 경로도 있으므로 오류로 단정하지 않는다. 문헌 확인 대상이다"
+        },
+        {
+          "aspect": "문헌 확인 필요",
+          "severity": "low",
+          "detail": "통용 이름을 확인하지 못한 성분 1종 (예: CN(C)c1ccncc1)",
+          "basis": "내장 시약 사전에 없다",
+          "limitation": "이름을 모른다는 것이지 잘못된 성분이라는 뜻이 아니다"
+        }
+      ],
+      "statistics": {
+        "condition_count": 15,
+        "component_instances": 36,
+        "identified_component_instances": 36,
+        "components_without_known_name": 1,
+        "unparsable_components": 0,
+        "substrate_features": {
+          "free_thiol": false,
+          "free_amine": false,
+          "aryl_halide": false,
+          "nitro": false,
+          "carbonyl": true,
+          "parsed": true
+        }
+      },
+      "literature_verification_status": "not_verified",
+      "literature_note": "이번 단계에서 문헌이나 특허를 확인하지 않았다. 조건은 모델 예측값일 뿐이다."
+    },
+    {
+      "reaction_id": "X067",
+      "reaction_type": "작용기 변환",
+      "inference_status": "predicted",
+      "plausibility_verdict": "not_contradicted",
+      "verdict_meaning": "구조·일반 화학 규칙과 모순되는 점을 찾지 못했다. 실험적으로 타당하다는 뜻이 아니다.",
+      "finding_count": 1,
+      "high_severity": 0,
+      "medium_severity": 0,
+      "low_severity": 1,
+      "aspects": [
+        "문헌 확인 필요"
+      ],
+      "verdict_driving_aspects": [],
+      "findings": [
+        {
+          "aspect": "문헌 확인 필요",
+          "severity": "low",
+          "detail": "통용 이름을 확인하지 못한 성분 1종 (예: [H][H])",
+          "basis": "내장 시약 사전에 없다",
+          "limitation": "이름을 모른다는 것이지 잘못된 성분이라는 뜻이 아니다"
+        }
+      ],
+      "statistics": {
+        "condition_count": 15,
+        "component_instances": 39,
+        "identified_component_instances": 39,
+        "components_without_known_name": 1,
+        "unparsable_components": 0,
+        "substrate_features": {
+          "free_thiol": false,
+          "free_amine": false,
+          "aryl_halide": false,
+          "nitro": false,
+          "carbonyl": true,
+          "parsed": true
+        }
+      },
+      "literature_verification_status": "not_verified",
+      "literature_note": "이번 단계에서 문헌이나 특허를 확인하지 않았다. 조건은 모델 예측값일 뿐이다."
+    },
+    {
+      "reaction_id": "X068",
+      "reaction_type": "C-O 결합 형성",
+      "inference_status": "predicted",
+      "plausibility_verdict": "requires_review",
+      "verdict_meaning": "추가 검토가 필요한 항목이 있다.",
+      "finding_count": 2,
+      "high_severity": 0,
+      "medium_severity": 1,
+      "low_severity": 1,
+      "aspects": [
+        "문헌 확인 필요",
+        "반응 유형과 조건의 관계"
+      ],
+      "verdict_driving_aspects": [
+        "반응 유형과 조건의 관계"
+      ],
+      "findings": [
+        {
+          "aspect": "반응 유형과 조건의 관계",
+          "severity": "medium",
+          "rank": 1,
+          "detail": "C-O 결합 형성 반응인데 top-1 조건에 금속 촉매가 없다",
+          "basis": "촉매 슬롯이 비어 있고 다른 슬롯에도 전이금속이 없다",
+          "limitation": "SNAr 처럼 촉매 없이 진행하는 경로도 있으므로 오류로 단정하지 않는다. 문헌 확인 대상이다"
+        },
+        {
+          "aspect": "문헌 확인 필요",
+          "severity": "low",
+          "detail": "통용 이름을 확인하지 못한 성분 1종 (예: CN(C)c1ccncc1)",
+          "basis": "내장 시약 사전에 없다",
+          "limitation": "이름을 모른다는 것이지 잘못된 성분이라는 뜻이 아니다"
+        }
+      ],
+      "statistics": {
+        "condition_count": 15,
+        "component_instances": 31,
+        "identified_component_instances": 31,
+        "components_without_known_name": 1,
+        "unparsable_components": 0,
+        "substrate_features": {
+          "free_thiol": false,
+          "free_amine": false,
+          "aryl_halide": false,
+          "nitro": false,
+          "carbonyl": true,
+          "parsed": true
+        }
+      },
+      "literature_verification_status": "not_verified",
+      "literature_note": "이번 단계에서 문헌이나 특허를 확인하지 않았다. 조건은 모델 예측값일 뿐이다."
+    },
+    {
+      "reaction_id": "X069",
+      "reaction_type": "C-O 결합 형성",
+      "inference_status": "predicted",
+      "plausibility_verdict": "requires_review",
+      "verdict_meaning": "추가 검토가 필요한 항목이 있다.",
+      "finding_count": 3,
+      "high_severity": 0,
+      "medium_severity": 1,
+      "low_severity": 2,
+      "aspects": [
+        "문헌 확인 필요",
+        "반응 유형과 조건의 관계"
+      ],
+      "verdict_driving_aspects": [
+        "반응 유형과 조건의 관계"
+      ],
+      "findings": [
+        {
+          "aspect": "반응 유형과 조건의 관계",
+          "severity": "medium",
+          "rank": 1,
+          "detail": "C-O 결합 형성 반응인데 top-1 조건에 금속 촉매가 없다",
+          "basis": "촉매 슬롯이 비어 있고 다른 슬롯에도 전이금속이 없다",
+          "limitation": "SNAr 처럼 촉매 없이 진행하는 경로도 있으므로 오류로 단정하지 않는다. 문헌 확인 대상이다"
+        },
+        {
+          "aspect": "반응 유형과 조건의 관계",
+          "severity": "low",
+          "rank": 1,
+          "detail": "C-O 결합 형성 반응인데 top-1 조건에 염기가 없다",
+          "basis": "염기 목록 대조",
+          "limitation": "염기가 반드시 필요하다고 단정할 수 없다"
+        },
+        {
+          "aspect": "문헌 확인 필요",
+          "severity": "low",
+          "detail": "통용 이름을 확인하지 못한 성분 1종 (예: CN(C)c1ccncc1)",
+          "basis": "내장 시약 사전에 없다",
+          "limitation": "이름을 모른다는 것이지 잘못된 성분이라는 뜻이 아니다"
+        }
+      ],
+      "statistics": {
+        "condition_count": 15,
+        "component_instances": 29,
+        "identified_component_instances": 29,
+        "components_without_known_name": 1,
+        "unparsable_components": 0,
+        "substrate_features": {
+          "free_thiol": false,
+          "free_amine": false,
+          "aryl_halide": false,
+          "nitro": false,
+          "carbonyl": true,
+          "parsed": true
+        }
+      },
+      "literature_verification_status": "not_verified",
+      "literature_note": "이번 단계에서 문헌이나 특허를 확인하지 않았다. 조건은 모델 예측값일 뿐이다."
+    },
+    {
+      "reaction_id": "X070",
+      "reaction_type": "작용기 변환",
+      "inference_status": "predicted",
+      "plausibility_verdict": "not_contradicted",
+      "verdict_meaning": "구조·일반 화학 규칙과 모순되는 점을 찾지 못했다. 실험적으로 타당하다는 뜻이 아니다.",
+      "finding_count": 1,
+      "high_severity": 0,
+      "medium_severity": 0,
+      "low_severity": 1,
+      "aspects": [
+        "문헌 확인 필요"
+      ],
+      "verdict_driving_aspects": [],
+      "findings": [
+        {
+          "aspect": "문헌 확인 필요",
+          "severity": "low",
+          "detail": "통용 이름을 확인하지 못한 성분 1종 (예: [H][H])",
+          "basis": "내장 시약 사전에 없다",
+          "limitation": "이름을 모른다는 것이지 잘못된 성분이라는 뜻이 아니다"
+        }
+      ],
+      "statistics": {
+        "condition_count": 15,
+        "component_instances": 39,
+        "identified_component_instances": 39,
+        "components_without_known_name": 1,
+        "unparsable_components": 0,
+        "substrate_features": {
+          "free_thiol": false,
+          "free_amine": false,
+          "aryl_halide": false,
+          "nitro": false,
+          "carbonyl": true,
+          "parsed": true
+        }
+      },
+      "literature_verification_status": "not_verified",
+      "literature_note": "이번 단계에서 문헌이나 특허를 확인하지 않았다. 조건은 모델 예측값일 뿐이다."
+    },
+    {
+      "reaction_id": "X071",
+      "reaction_type": "C-O 결합 형성",
+      "inference_status": "predicted",
+      "plausibility_verdict": "requires_review",
+      "verdict_meaning": "추가 검토가 필요한 항목이 있다.",
+      "finding_count": 6,
+      "high_severity": 0,
+      "medium_severity": 1,
+      "low_severity": 5,
+      "aspects": [
+        "동일 성분 중복",
+        "문헌 확인 필요",
+        "반응 유형과 조건의 관계"
+      ],
+      "verdict_driving_aspects": [
+        "동일 성분 중복",
+        "반응 유형과 조건의 관계"
+      ],
+      "findings": [
+        {
+          "aspect": "동일 성분 중복",
+          "severity": "low",
+          "rank": 8,
+          "detail": "같은 성분이 여러 슬롯에 들어 있다: CC(=O)O",
+          "basis": "슬롯별 성분 SMILES 비교",
+          "limitation": "모델 출력 형식의 문제일 수 있고 실제 조성이 틀렸다고 단정할 수 없다"
+        },
+        {
+          "aspect": "동일 성분 중복",
+          "severity": "low",
+          "rank": 10,
+          "detail": "같은 성분이 여러 슬롯에 들어 있다: CC(=O)O",
+          "basis": "슬롯별 성분 SMILES 비교",
+          "limitation": "모델 출력 형식의 문제일 수 있고 실제 조성이 틀렸다고 단정할 수 없다"
+        },
+        {
+          "aspect": "동일 성분 중복",
+          "severity": "low",
+          "rank": 11,
+          "detail": "같은 성분이 여러 슬롯에 들어 있다: CC(=O)O",
+          "basis": "슬롯별 성분 SMILES 비교",
+          "limitation": "모델 출력 형식의 문제일 수 있고 실제 조성이 틀렸다고 단정할 수 없다"
+        },
+        {
+          "aspect": "반응 유형과 조건의 관계",
+          "severity": "medium",
+          "rank": 1,
+          "detail": "C-O 결합 형성 반응인데 top-1 조건에 금속 촉매가 없다",
+          "basis": "촉매 슬롯이 비어 있고 다른 슬롯에도 전이금속이 없다",
+          "limitation": "SNAr 처럼 촉매 없이 진행하는 경로도 있으므로 오류로 단정하지 않는다. 문헌 확인 대상이다"
+        },
+        {
+          "aspect": "반응 유형과 조건의 관계",
+          "severity": "low",
+          "rank": 1,
+          "detail": "C-O 결합 형성 반응인데 top-1 조건에 염기가 없다",
+          "basis": "염기 목록 대조",
+          "limitation": "염기가 반드시 필요하다고 단정할 수 없다"
+        },
+        {
+          "aspect": "문헌 확인 필요",
+          "severity": "low",
+          "detail": "통용 이름을 확인하지 못한 성분 3종 (예: CC(=O)OC(C)=O, CC(=O)[O-].[K+], CC(=O)[O-].[Na+])",
+          "basis": "내장 시약 사전에 없다",
+          "limitation": "이름을 모른다는 것이지 잘못된 성분이라는 뜻이 아니다"
+        }
+      ],
+      "statistics": {
+        "condition_count": 15,
+        "component_instances": 39,
+        "identified_component_instances": 39,
+        "components_without_known_name": 3,
+        "unparsable_components": 0,
+        "substrate_features": {
+          "free_thiol": false,
+          "free_amine": false,
+          "aryl_halide": false,
+          "nitro": false,
+          "carbonyl": true,
+          "parsed": true
+        }
+      },
+      "literature_verification_status": "not_verified",
+      "literature_note": "이번 단계에서 문헌이나 특허를 확인하지 않았다. 조건은 모델 예측값일 뿐이다."
+    }
+  ]
+}

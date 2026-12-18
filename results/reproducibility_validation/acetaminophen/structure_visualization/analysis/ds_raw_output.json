@@ -1,0 +1,1421 @@
+{
+   "image_capability" : "SaveImage 는 클라이언트 내부 전용이라 이 스크립트에서 쓰지 않았다",
+   "interface" : "DiscoveryScript (Perl, headless)",
+   "molecules" : {
+      "M01" : {
+         "aromatic_bond_count" : 0,
+         "atom_count" : 8,
+         "atoms" : [
+            {
+               "atomic_number" : 6,
+               "bond_count" : 4,
+               "charge" : 0,
+               "element" : "C",
+               "hybridization" : "sp3",
+               "id" : 1,
+               "name" : "C1",
+               "order" : 1,
+               "vdw_radius" : 1.7,
+               "x" : -0.9404,
+               "y" : -0.1979,
+               "z" : -0.0683
+            },
+            {
+               "atomic_number" : 6,
+               "bond_count" : 3,
+               "charge" : 0,
+               "element" : "C",
+               "hybridization" : "sp2",
+               "id" : 2,
+               "name" : "C2",
+               "order" : 2,
+               "vdw_radius" : 1.7,
+               "x" : 0.4655,
+               "y" : 0.3004,
+               "z" : -0.1293
+            },
+            {
+               "atomic_number" : 8,
+               "bond_count" : 1,
+               "charge" : 0,
+               "element" : "O",
+               "hybridization" : "sp2",
+               "id" : 3,
+               "name" : "O3",
+               "order" : 3,
+               "vdw_radius" : 1.52,
+               "x" : 0.8745,
+               "y" : 1.2408,
+               "z" : -0.788
+            },
+            {
+               "atomic_number" : 8,
+               "bond_count" : 2,
+               "charge" : 0,
+               "element" : "O",
+               "hybridization" : "sp3",
+               "id" : 4,
+               "name" : "O4",
+               "order" : 4,
+               "vdw_radius" : 1.52,
+               "x" : 1.298,
+               "y" : -0.4153,
+               "z" : 0.649
+            },
+            {
+               "atomic_number" : 1,
+               "bond_count" : 1,
+               "charge" : 0,
+               "element" : "H",
+               "hybridization" : "noHybridization",
+               "id" : 5,
+               "name" : "H5",
+               "order" : 5,
+               "vdw_radius" : 1.09,
+               "x" : -1.5705,
+               "y" : 0.4174,
+               "z" : -0.7168
+            },
+            {
+               "atomic_number" : 1,
+               "bond_count" : 1,
+               "charge" : 0,
+               "element" : "H",
+               "hybridization" : "noHybridization",
+               "id" : 6,
+               "name" : "H6",
+               "order" : 6,
+               "vdw_radius" : 1.09,
+               "x" : -0.9826,
+               "y" : -1.2318,
+               "z" : -0.4196
+            },
+            {
+               "atomic_number" : 1,
+               "bond_count" : 1,
+               "charge" : 0,
+               "element" : "H",
+               "hybridization" : "noHybridization",
+               "id" : 7,
+               "name" : "H7",
+               "order" : 7,
+               "vdw_radius" : 1.09,
+               "x" : -1.3157,
+               "y" : -0.1238,
+               "z" : 0.9553
+            },
+            {
+               "atomic_number" : 1,
+               "bond_count" : 1,
+               "charge" : 0,
+               "element" : "H",
+               "hybridization" : "noHybridization",
+               "id" : 8,
+               "name" : "H8",
+               "order" : 8,
+               "vdw_radius" : 1.09,
+               "x" : 2.1712,
+               "y" : 0.0102,
+               "z" : 0.5177
+            }
+         ],
+         "bond_count" : 7,
+         "bond_type_counts" : {
+            "doubleBond" : 1,
+            "singleBond" : 6
+         },
+         "bonds" : [
+            {
+               "atom1_id" : 1,
+               "atom2_id" : 2,
+               "bond_order" : 1,
+               "bond_type" : "singleBond",
+               "length_a" : 1.49284249001695
+            },
+            {
+               "atom1_id" : 2,
+               "atom2_id" : 3,
+               "bond_order" : 2,
+               "bond_type" : "doubleBond",
+               "length_a" : 1.21881862883696
+            },
+            {
+               "atom1_id" : 2,
+               "atom2_id" : 4,
+               "bond_order" : 1,
+               "bond_type" : "singleBond",
+               "length_a" : 1.34574649544407
+            },
+            {
+               "atom1_id" : 1,
+               "atom2_id" : 5,
+               "bond_order" : 1,
+               "bond_type" : "singleBond",
+               "length_a" : 1.09369664441288
+            },
+            {
+               "atom1_id" : 1,
+               "atom2_id" : 6,
+               "bond_order" : 1,
+               "bond_type" : "singleBond",
+               "length_a" : 1.09276792595683
+            },
+            {
+               "atom1_id" : 1,
+               "atom2_id" : 7,
+               "bond_order" : 1,
+               "bond_type" : "singleBond",
+               "length_a" : 1.09274784831634
+            },
+            {
+               "atom1_id" : 4,
+               "atom2_id" : 8,
+               "bond_order" : 1,
+               "bond_type" : "singleBond",
+               "length_a" : 0.980187828938923
+            }
+         ],
+         "element_composition" : {
+            "C" : 2,
+            "H" : 4,
+            "O" : 2
+         },
+         "file" : "C:/Users/KKY/AppData/Local/organic_synthesis_kgy/ds_work/in/M01.sdf",
+         "formal_charge_sum" : 0,
+         "molecule_count" : 1,
+         "molecule_id" : "M01",
+         "molecule_name" : "M01 acetic acid (M01_c1, PM7)",
+         "site_atoms" : [
+            {
+               "atom_id" : 2,
+               "atom_order" : 2,
+               "bond_count" : 3,
+               "distance_source" : "Mdm::Document->CreateDistanceMonitor (Discovery Studio 계산)",
+               "distances" : [
+                  {
+                     "distance_a" : 1.49284,
+                     "other_element" : "C",
+                     "other_id" : 1,
+                     "other_order" : 1
+                  },
+                  {
+                     "distance_a" : 1.21882,
+                     "other_element" : "O",
+                     "other_id" : 3,
+                     "other_order" : 3
+                  },
+                  {
+                     "distance_a" : 1.34575,
+                     "other_element" : "O",
+                     "other_id" : 4,
+                     "other_order" : 4
+                  },
+                  {
+                     "distance_a" : 2.1223,
+                     "other_element" : "H",
+                     "other_id" : 5,
+                     "other_order" : 5
+                  },
+                  {
+                     "distance_a" : 2.12812,
+                     "other_element" : "H",
+                     "other_id" : 6,
+                     "other_order" : 6
+                  },
+                  {
+                     "distance_a" : 2.12814,
+                     "other_element" : "H",
+                     "other_id" : 7,
+                     "other_order" : 7
+                  },
+                  {
+                     "distance_a" : 1.84722,
+                     "other_element" : "H",
+                     "other_id" : 8,
+                     "other_order" : 8
+                  }
+               ],
+               "element" : "C",
+               "hybridization" : "sp2",
+               "name" : "C2",
+               "reaction_id" : "X009",
+               "status" : "measured",
+               "vdw_radius" : 1.7
+            }
+         ],
+         "status" : "opened",
+         "surface" : {
+            "created" : true,
+            "function_called" : "Mdm::Document->CreateSolidSurface(Atoms)",
+            "name_from_dsv" : "Soft Interpolated Charge Surface",
+            "note" : "이름은 Discovery Studio 가 붙인 것을 그대로 옮겼다. 용매 접근 가능 표면(SAS)과 같다고 단정하지 않는다.",
+            "volume_a3" : 88.1585
+         },
+         "surface_area_a2" : 76.0008926391602,
+         "surface_area_source" : "Mdm::Molecule->SurfaceArea (Discovery Studio 가 계산한 값)"
+      },
+      "M02" : {
+         "aromatic_bond_count" : 0,
+         "atom_count" : 15,
+         "atoms" : [
+            {
+               "atomic_number" : 7,
+               "bond_count" : 3,
+               "charge" : 0,
+               "element" : "N",
+               "hybridization" : "sp2",
+               "id" : 1,
+               "name" : "N1",
+               "order" : 1,
+               "vdw_radius" : 1.55,
+               "x" : 2.4939,
+               "y" : -0.5264,
+               "z" : 0.3684
+            },
+            {
+               "atomic_number" : 6,
+               "bond_count" : 3,
+               "charge" : 0,
+               "element" : "C",
+               "hybridization" : "sp2",
+               "id" : 2,
+               "name" : "C2",
+               "order" : 2,
+               "vdw_radius" : 1.7,
+               "x" : 1.1581,
+               "y" : -0.1958,
+               "z" : 0.113
+            },
+            {
+               "atomic_number" : 6,
+               "bond_count" : 3,
+               "charge" : 0,
+               "element" : "C",
+               "hybridization" : "sp2",
+               "id" : 3,
+               "name" : "C3",
+               "order" : 3,
+               "vdw_radius" : 1.7,
+               "x" : 0.2413,
+               "y" : -1.1916,
+               "z" : -0.2388
+            },
+            {
+               "atomic_number" : 6,
+               "bond_count" : 3,
+               "charge" : 0,
+               "element" : "C",
+               "hybridization" : "sp2",
+               "id" : 4,
+               "name" : "C4",
+               "order" : 4,
+               "vdw_radius" : 1.7,
+               "x" : -1.118,
+               "y" : -0.8961,
+               "z" : -0.3812
+            },
+            {
+               "atomic_number" : 6,
+               "bond_count" : 3,
+               "charge" : 0,
+               "element" : "C",
+               "hybridization" : "sp2",
+               "id" : 5,
+               "name" : "C5",
+               "order" : 5,
+               "vdw_radius" : 1.7,
+               "x" : -1.5649,
+               "y" : 0.3954,
+               "z" : -0.1281
+            },
+            {
+               "atomic_number" : 8,
+               "bond_count" : 2,
+               "charge" : 0,
+               "element" : "O",
+               "hybridization" : "sp3",
+               "id" : 6,
+               "name" : "O6",
+               "order" : 6,
+               "vdw_radius" : 1.52,
+               "x" : -2.8803,
+               "y" : 0.7305,
+               "z" : -0.2512
+            },
+            {
+               "atomic_number" : 6,
+               "bond_count" : 3,
+               "charge" : 0,
+               "element" : "C",
+               "hybridization" : "sp2",
+               "id" : 7,
+               "name" : "C7",
+               "order" : 7,
+               "vdw_radius" : 1.7,
+               "x" : -0.6787,
+               "y" : 1.3839,
+               "z" : 0.2783
+            },
+            {
+               "atomic_number" : 6,
+               "bond_count" : 3,
+               "charge" : 0,
+               "element" : "C",
+               "hybridization" : "sp2",
+               "id" : 8,
+               "name" : "C8",
+               "order" : 8,
+               "vdw_radius" : 1.7,
+               "x" : 0.6776,
+               "y" : 1.0805,
+               "z" : 0.4196
+            },
+            {
+               "atomic_number" : 1,
+               "bond_count" : 1,
+               "charge" : 0,
+               "element" : "H",
+               "hybridization" : "noHybridization",
+               "id" : 9,
+               "name" : "H9",
+               "order" : 9,
+               "vdw_radius" : 1.09,
+               "x" : 2.8269,
+               "y" : -1.3268,
+               "z" : -0.1595
+            },
+            {
+               "atomic_number" : 1,
+               "bond_count" : 1,
+               "charge" : 0,
+               "element" : "H",
+               "hybridization" : "noHybridization",
+               "id" : 10,
+               "name" : "H10",
+               "order" : 10,
+               "vdw_radius" : 1.09,
+               "x" : 3.1283,
+               "y" : 0.2641,
+               "z" : 0.3111
+            },
+            {
+               "atomic_number" : 1,
+               "bond_count" : 1,
+               "charge" : 0,
+               "element" : "H",
+               "hybridization" : "noHybridization",
+               "id" : 11,
+               "name" : "H11",
+               "order" : 11,
+               "vdw_radius" : 1.09,
+               "x" : 0.5806,
+               "y" : -2.2103,
+               "z" : -0.4056
+            },
+            {
+               "atomic_number" : 1,
+               "bond_count" : 1,
+               "charge" : 0,
+               "element" : "H",
+               "hybridization" : "noHybridization",
+               "id" : 12,
+               "name" : "H12",
+               "order" : 12,
+               "vdw_radius" : 1.09,
+               "x" : -1.804,
+               "y" : -1.6841,
+               "z" : -0.6735
+            },
+            {
+               "atomic_number" : 1,
+               "bond_count" : 1,
+               "charge" : 0,
+               "element" : "H",
+               "hybridization" : "noHybridization",
+               "id" : 13,
+               "name" : "H13",
+               "order" : 13,
+               "vdw_radius" : 1.09,
+               "x" : -3.3756,
+               "y" : -0.0594,
+               "z" : -0.5227
+            },
+            {
+               "atomic_number" : 1,
+               "bond_count" : 1,
+               "charge" : 0,
+               "element" : "H",
+               "hybridization" : "noHybridization",
+               "id" : 14,
+               "name" : "H14",
+               "order" : 14,
+               "vdw_radius" : 1.09,
+               "x" : -1.0414,
+               "y" : 2.3832,
+               "z" : 0.4994
+            },
+            {
+               "atomic_number" : 1,
+               "bond_count" : 1,
+               "charge" : 0,
+               "element" : "H",
+               "hybridization" : "noHybridization",
+               "id" : 15,
+               "name" : "H15",
+               "order" : 15,
+               "vdw_radius" : 1.09,
+               "x" : 1.3561,
+               "y" : 1.8528,
+               "z" : 0.7708
+            }
+         ],
+         "bond_count" : 15,
+         "bond_type_counts" : {
+            "doubleBond" : 3,
+            "singleBond" : 12
+         },
+         "bonds" : [
+            {
+               "atom1_id" : 1,
+               "atom2_id" : 2,
+               "bond_order" : 1,
+               "bond_type" : "singleBond",
+               "length_a" : 1.39960250071226
+            },
+            {
+               "atom1_id" : 2,
+               "atom2_id" : 3,
+               "bond_order" : 2,
+               "bond_type" : "doubleBond",
+               "length_a" : 1.39853606317463
+            },
+            {
+               "atom1_id" : 3,
+               "atom2_id" : 4,
+               "bond_order" : 1,
+               "bond_type" : "singleBond",
+               "length_a" : 1.39831845443018
+            },
+            {
+               "atom1_id" : 4,
+               "atom2_id" : 5,
+               "bond_order" : 2,
+               "bond_type" : "doubleBond",
+               "length_a" : 1.38987462384202
+            },
+            {
+               "atom1_id" : 5,
+               "atom2_id" : 6,
+               "bond_order" : 1,
+               "bond_type" : "singleBond",
+               "length_a" : 1.36298304464876
+            },
+            {
+               "atom1_id" : 5,
+               "atom2_id" : 7,
+               "bond_order" : 1,
+               "bond_type" : "singleBond",
+               "length_a" : 1.38839607101144
+            },
+            {
+               "atom1_id" : 7,
+               "atom2_id" : 8,
+               "bond_order" : 2,
+               "bond_type" : "doubleBond",
+               "length_a" : 1.39698494623242
+            },
+            {
+               "atom1_id" : 8,
+               "atom2_id" : 2,
+               "bond_order" : 1,
+               "bond_type" : "singleBond",
+               "length_a" : 1.39779308196886
+            },
+            {
+               "atom1_id" : 1,
+               "atom2_id" : 9,
+               "bond_order" : 1,
+               "bond_type" : "singleBond",
+               "length_a" : 1.01499141375679
+            },
+            {
+               "atom1_id" : 1,
+               "atom2_id" : 10,
+               "bond_order" : 1,
+               "bond_type" : "singleBond",
+               "length_a" : 1.01520288612671
+            },
+            {
+               "atom1_id" : 3,
+               "atom2_id" : 11,
+               "bond_order" : 1,
+               "bond_type" : "singleBond",
+               "length_a" : 1.08659855512512
+            },
+            {
+               "atom1_id" : 4,
+               "atom2_id" : 12,
+               "bond_order" : 1,
+               "bond_type" : "singleBond",
+               "length_a" : 1.08488676367628
+            },
+            {
+               "atom1_id" : 6,
+               "atom2_id" : 13,
+               "bond_order" : 1,
+               "bond_type" : "singleBond",
+               "length_a" : 0.971069693688357
+            },
+            {
+               "atom1_id" : 7,
+               "atom2_id" : 14,
+               "bond_order" : 1,
+               "bond_type" : "singleBond",
+               "length_a" : 1.0858346973642
+            },
+            {
+               "atom1_id" : 8,
+               "atom2_id" : 15,
+               "bond_order" : 1,
+               "bond_type" : "singleBond",
+               "length_a" : 1.08634754107514
+            }
+         ],
+         "element_composition" : {
+            "C" : 6,
+            "H" : 7,
+            "N" : 1,
+            "O" : 1
+         },
+         "file" : "C:/Users/KKY/AppData/Local/organic_synthesis_kgy/ds_work/in/M02.sdf",
+         "formal_charge_sum" : 0,
+         "molecule_count" : 1,
+         "molecule_id" : "M02",
+         "molecule_name" : "M02 4-aminophenol (M02_c1, PM7)",
+         "site_atoms" : [
+            {
+               "atom_id" : 1,
+               "atom_order" : 1,
+               "bond_count" : 3,
+               "distance_source" : "Mdm::Document->CreateDistanceMonitor (Discovery Studio 계산)",
+               "distances" : [
+                  {
+                     "distance_a" : 1.3996,
+                     "other_element" : "C",
+                     "other_id" : 2,
+                     "other_order" : 2
+                  },
+                  {
+                     "distance_a" : 2.42598,
+                     "other_element" : "C",
+                     "other_id" : 3,
+                     "other_order" : 3
+                  },
+                  {
+                     "distance_a" : 3.70734,
+                     "other_element" : "C",
+                     "other_id" : 4,
+                     "other_order" : 4
+                  },
+                  {
+                     "distance_a" : 4.19167,
+                     "other_element" : "C",
+                     "other_id" : 5,
+                     "other_order" : 5
+                  },
+                  {
+                     "distance_a" : 5.55389,
+                     "other_element" : "O",
+                     "other_id" : 6,
+                     "other_order" : 6
+                  },
+                  {
+                     "distance_a" : 3.70442,
+                     "other_element" : "C",
+                     "other_id" : 7,
+                     "other_order" : 7
+                  },
+                  {
+                     "distance_a" : 2.42563,
+                     "other_element" : "C",
+                     "other_id" : 8,
+                     "other_order" : 8
+                  },
+                  {
+                     "distance_a" : 1.01499,
+                     "other_element" : "H",
+                     "other_id" : 9,
+                     "other_order" : 9
+                  },
+                  {
+                     "distance_a" : 1.0152,
+                     "other_element" : "H",
+                     "other_id" : 10,
+                     "other_order" : 10
+                  },
+                  {
+                     "distance_a" : 2.6637,
+                     "other_element" : "H",
+                     "other_id" : 11,
+                     "other_order" : 11
+                  },
+                  {
+                     "distance_a" : 4.57141,
+                     "other_element" : "H",
+                     "other_id" : 12,
+                     "other_order" : 12
+                  },
+                  {
+                     "distance_a" : 5.9551,
+                     "other_element" : "H",
+                     "other_id" : 13,
+                     "other_order" : 13
+                  },
+                  {
+                     "distance_a" : 4.58053,
+                     "other_element" : "H",
+                     "other_id" : 14,
+                     "other_order" : 14
+                  },
+                  {
+                     "distance_a" : 2.66779,
+                     "other_element" : "H",
+                     "other_id" : 15,
+                     "other_order" : 15
+                  }
+               ],
+               "element" : "N",
+               "hybridization" : "sp2",
+               "name" : "N1",
+               "reaction_id" : "X009",
+               "status" : "measured",
+               "vdw_radius" : 1.55
+            }
+         ],
+         "status" : "opened",
+         "surface" : {
+            "created" : true,
+            "function_called" : "Mdm::Document->CreateSolidSurface(Atoms)",
+            "name_from_dsv" : "Soft Interpolated Charge Surface",
+            "note" : "이름은 Discovery Studio 가 붙인 것을 그대로 옮겼다. 용매 접근 가능 표면(SAS)과 같다고 단정하지 않는다.",
+            "volume_a3" : 158.049
+         },
+         "surface_area_a2" : 121.762657165527,
+         "surface_area_source" : "Mdm::Molecule->SurfaceArea (Discovery Studio 가 계산한 값)"
+      },
+      "M03" : {
+         "aromatic_bond_count" : 0,
+         "atom_count" : 20,
+         "atoms" : [
+            {
+               "atomic_number" : 6,
+               "bond_count" : 4,
+               "charge" : 0,
+               "element" : "C",
+               "hybridization" : "sp3",
+               "id" : 1,
+               "name" : "C1",
+               "order" : 1,
+               "vdw_radius" : 1.7,
+               "x" : 3.6845,
+               "y" : -0.3488,
+               "z" : -0.5301
+            },
+            {
+               "atomic_number" : 6,
+               "bond_count" : 3,
+               "charge" : 0,
+               "element" : "C",
+               "hybridization" : "sp2",
+               "id" : 2,
+               "name" : "C2",
+               "order" : 2,
+               "vdw_radius" : 1.7,
+               "x" : 2.3721,
+               "y" : 0.2261,
+               "z" : -0.0575
+            },
+            {
+               "atomic_number" : 8,
+               "bond_count" : 1,
+               "charge" : 0,
+               "element" : "O",
+               "hybridization" : "sp2",
+               "id" : 3,
+               "name" : "O3",
+               "order" : 3,
+               "vdw_radius" : 1.52,
+               "x" : 2.3475,
+               "y" : 1.1485,
+               "z" : 0.7492
+            },
+            {
+               "atomic_number" : 7,
+               "bond_count" : 3,
+               "charge" : 0,
+               "element" : "N",
+               "hybridization" : "sp2",
+               "id" : 4,
+               "name" : "N4",
+               "order" : 4,
+               "vdw_radius" : 1.55,
+               "x" : 1.2861,
+               "y" : -0.425,
+               "z" : -0.6141
+            },
+            {
+               "atomic_number" : 6,
+               "bond_count" : 3,
+               "charge" : 0,
+               "element" : "C",
+               "hybridization" : "sp2",
+               "id" : 5,
+               "name" : "C5",
+               "order" : 5,
+               "vdw_radius" : 1.7,
+               "x" : -0.081,
+               "y" : -0.157,
+               "z" : -0.3956
+            },
+            {
+               "atomic_number" : 6,
+               "bond_count" : 3,
+               "charge" : 0,
+               "element" : "C",
+               "hybridization" : "sp2",
+               "id" : 6,
+               "name" : "C6",
+               "order" : 6,
+               "vdw_radius" : 1.7,
+               "x" : -1.0064,
+               "y" : -0.9656,
+               "z" : -1.0701
+            },
+            {
+               "atomic_number" : 6,
+               "bond_count" : 3,
+               "charge" : 0,
+               "element" : "C",
+               "hybridization" : "sp2",
+               "id" : 7,
+               "name" : "C7",
+               "order" : 7,
+               "vdw_radius" : 1.7,
+               "x" : -2.3794,
+               "y" : -0.7642,
+               "z" : -0.9079
+            },
+            {
+               "atomic_number" : 6,
+               "bond_count" : 3,
+               "charge" : 0,
+               "element" : "C",
+               "hybridization" : "sp2",
+               "id" : 8,
+               "name" : "C8",
+               "order" : 8,
+               "vdw_radius" : 1.7,
+               "x" : -2.8308,
+               "y" : 0.2465,
+               "z" : -0.0711
+            },
+            {
+               "atomic_number" : 8,
+               "bond_count" : 2,
+               "charge" : 0,
+               "element" : "O",
+               "hybridization" : "sp3",
+               "id" : 9,
+               "name" : "O9",
+               "order" : 9,
+               "vdw_radius" : 1.52,
+               "x" : -4.1769,
+               "y" : 0.4109,
+               "z" : 0.0606
+            },
+            {
+               "atomic_number" : 6,
+               "bond_count" : 3,
+               "charge" : 0,
+               "element" : "C",
+               "hybridization" : "sp2",
+               "id" : 10,
+               "name" : "C10",
+               "order" : 10,
+               "vdw_radius" : 1.7,
+               "x" : -1.9302,
+               "y" : 1.0595,
+               "z" : 0.606
+            },
+            {
+               "atomic_number" : 6,
+               "bond_count" : 3,
+               "charge" : 0,
+               "element" : "C",
+               "hybridization" : "sp2",
+               "id" : 11,
+               "name" : "C11",
+               "order" : 11,
+               "vdw_radius" : 1.7,
+               "x" : -0.555,
+               "y" : 0.8559,
+               "z" : 0.442
+            },
+            {
+               "atomic_number" : 1,
+               "bond_count" : 1,
+               "charge" : 0,
+               "element" : "H",
+               "hybridization" : "noHybridization",
+               "id" : 12,
+               "name" : "H12",
+               "order" : 12,
+               "vdw_radius" : 1.09,
+               "x" : 4.4707,
+               "y" : 0.404,
+               "z" : -0.4216
+            },
+            {
+               "atomic_number" : 1,
+               "bond_count" : 1,
+               "charge" : 0,
+               "element" : "H",
+               "hybridization" : "noHybridization",
+               "id" : 13,
+               "name" : "H13",
+               "order" : 13,
+               "vdw_radius" : 1.09,
+               "x" : 3.9345,
+               "y" : -1.2249,
+               "z" : 0.0739
+            },
+            {
+               "atomic_number" : 1,
+               "bond_count" : 1,
+               "charge" : 0,
+               "element" : "H",
+               "hybridization" : "noHybridization",
+               "id" : 14,
+               "name" : "H14",
+               "order" : 14,
+               "vdw_radius" : 1.09,
+               "x" : 3.6306,
+               "y" : -0.6319,
+               "z" : -1.5853
+            },
+            {
+               "atomic_number" : 1,
+               "bond_count" : 1,
+               "charge" : 0,
+               "element" : "H",
+               "hybridization" : "noHybridization",
+               "id" : 15,
+               "name" : "H15",
+               "order" : 15,
+               "vdw_radius" : 1.09,
+               "x" : 1.4892,
+               "y" : -1.1883,
+               "z" : -1.2468
+            },
+            {
+               "atomic_number" : 1,
+               "bond_count" : 1,
+               "charge" : 0,
+               "element" : "H",
+               "hybridization" : "noHybridization",
+               "id" : 16,
+               "name" : "H16",
+               "order" : 16,
+               "vdw_radius" : 1.09,
+               "x" : -0.6762,
+               "y" : -1.7629,
+               "z" : -1.7302
+            },
+            {
+               "atomic_number" : 1,
+               "bond_count" : 1,
+               "charge" : 0,
+               "element" : "H",
+               "hybridization" : "noHybridization",
+               "id" : 17,
+               "name" : "H17",
+               "order" : 17,
+               "vdw_radius" : 1.09,
+               "x" : -3.0923,
+               "y" : -1.3938,
+               "z" : -1.4326
+            },
+            {
+               "atomic_number" : 1,
+               "bond_count" : 1,
+               "charge" : 0,
+               "element" : "H",
+               "hybridization" : "noHybridization",
+               "id" : 18,
+               "name" : "H18",
+               "order" : 18,
+               "vdw_radius" : 1.09,
+               "x" : -4.3389,
+               "y" : 1.1478,
+               "z" : 0.6727
+            },
+            {
+               "atomic_number" : 1,
+               "bond_count" : 1,
+               "charge" : 0,
+               "element" : "H",
+               "hybridization" : "noHybridization",
+               "id" : 19,
+               "name" : "H19",
+               "order" : 19,
+               "vdw_radius" : 1.09,
+               "x" : -2.2691,
+               "y" : 1.854,
+               "z" : 1.2634
+            },
+            {
+               "atomic_number" : 1,
+               "bond_count" : 1,
+               "charge" : 0,
+               "element" : "H",
+               "hybridization" : "noHybridization",
+               "id" : 20,
+               "name" : "H20",
+               "order" : 20,
+               "vdw_radius" : 1.09,
+               "x" : 0.1209,
+               "y" : 1.5092,
+               "z" : 0.9848
+            }
+         ],
+         "bond_count" : 20,
+         "bond_type_counts" : {
+            "doubleBond" : 4,
+            "singleBond" : 16
+         },
+         "bonds" : [
+            {
+               "atom1_id" : 1,
+               "atom2_id" : 2,
+               "bond_order" : 1,
+               "bond_type" : "singleBond",
+               "length_a" : 1.50872612822871
+            },
+            {
+               "atom1_id" : 2,
+               "atom2_id" : 3,
+               "bond_order" : 2,
+               "bond_type" : "doubleBond",
+               "length_a" : 1.22563934744279
+            },
+            {
+               "atom1_id" : 2,
+               "atom2_id" : 4,
+               "bond_order" : 1,
+               "bond_type" : "singleBond",
+               "length_a" : 1.38315970516785
+            },
+            {
+               "atom1_id" : 4,
+               "atom2_id" : 5,
+               "bond_order" : 1,
+               "bond_type" : "singleBond",
+               "length_a" : 1.41015199889941
+            },
+            {
+               "atom1_id" : 5,
+               "atom2_id" : 6,
+               "bond_order" : 2,
+               "bond_type" : "doubleBond",
+               "length_a" : 1.40183785438973
+            },
+            {
+               "atom1_id" : 6,
+               "atom2_id" : 7,
+               "bond_order" : 1,
+               "bond_type" : "singleBond",
+               "length_a" : 1.39713986415104
+            },
+            {
+               "atom1_id" : 7,
+               "atom2_id" : 8,
+               "bond_order" : 2,
+               "bond_type" : "doubleBond",
+               "length_a" : 1.38762772024776
+            },
+            {
+               "atom1_id" : 8,
+               "atom2_id" : 9,
+               "bond_order" : 1,
+               "bond_type" : "singleBond",
+               "length_a" : 1.3624820952952
+            },
+            {
+               "atom1_id" : 8,
+               "atom2_id" : 10,
+               "bond_order" : 1,
+               "bond_type" : "singleBond",
+               "length_a" : 1.3894292965099
+            },
+            {
+               "atom1_id" : 10,
+               "atom2_id" : 11,
+               "bond_order" : 2,
+               "bond_type" : "doubleBond",
+               "length_a" : 1.39982998967732
+            },
+            {
+               "atom1_id" : 11,
+               "atom2_id" : 5,
+               "bond_order" : 1,
+               "bond_type" : "singleBond",
+               "length_a" : 1.39721729519785
+            },
+            {
+               "atom1_id" : 1,
+               "atom2_id" : 12,
+               "bond_order" : 1,
+               "bond_type" : "singleBond",
+               "length_a" : 1.09388780503304
+            },
+            {
+               "atom1_id" : 1,
+               "atom2_id" : 13,
+               "bond_order" : 1,
+               "bond_type" : "singleBond",
+               "length_a" : 1.09309981703411
+            },
+            {
+               "atom1_id" : 1,
+               "atom2_id" : 14,
+               "bond_order" : 1,
+               "bond_type" : "singleBond",
+               "length_a" : 1.09384544612116
+            },
+            {
+               "atom1_id" : 4,
+               "atom2_id" : 15,
+               "bond_order" : 1,
+               "bond_type" : "singleBond",
+               "length_a" : 1.01202064702258
+            },
+            {
+               "atom1_id" : 6,
+               "atom2_id" : 16,
+               "bond_order" : 1,
+               "bond_type" : "singleBond",
+               "length_a" : 1.08648577533256
+            },
+            {
+               "atom1_id" : 7,
+               "atom2_id" : 17,
+               "bond_order" : 1,
+               "bond_type" : "singleBond",
+               "length_a" : 1.08624705293041
+            },
+            {
+               "atom1_id" : 9,
+               "atom2_id" : 18,
+               "bond_order" : 1,
+               "bond_type" : "singleBond",
+               "length_a" : 0.971561639835579
+            },
+            {
+               "atom1_id" : 10,
+               "atom2_id" : 19,
+               "bond_order" : 1,
+               "bond_type" : "singleBond",
+               "length_a" : 1.08547603382111
+            },
+            {
+               "atom1_id" : 11,
+               "atom2_id" : 20,
+               "bond_order" : 1,
+               "bond_type" : "singleBond",
+               "length_a" : 1.08548309060989
+            }
+         ],
+         "element_composition" : {
+            "C" : 8,
+            "H" : 9,
+            "N" : 1,
+            "O" : 2
+         },
+         "file" : "C:/Users/KKY/AppData/Local/organic_synthesis_kgy/ds_work/in/M03.sdf",
+         "formal_charge_sum" : 0,
+         "molecule_count" : 1,
+         "molecule_id" : "M03",
+         "molecule_name" : "M03 N-(4-hydroxyphenyl)acetamide (M03_c1, PM7)",
+         "site_atoms" : [
+            {
+               "atom_id" : 2,
+               "atom_order" : 2,
+               "bond_count" : 3,
+               "distance_source" : "Mdm::Document->CreateDistanceMonitor (Discovery Studio 계산)",
+               "distances" : [
+                  {
+                     "distance_a" : 1.50873,
+                     "other_element" : "C",
+                     "other_id" : 1,
+                     "other_order" : 1
+                  },
+                  {
+                     "distance_a" : 1.22564,
+                     "other_element" : "O",
+                     "other_id" : 3,
+                     "other_order" : 3
+                  },
+                  {
+                     "distance_a" : 1.38316,
+                     "other_element" : "N",
+                     "other_id" : 4,
+                     "other_order" : 4
+                  },
+                  {
+                     "distance_a" : 2.50575,
+                     "other_element" : "C",
+                     "other_id" : 5,
+                     "other_order" : 5
+                  },
+                  {
+                     "distance_a" : 3.72287,
+                     "other_element" : "C",
+                     "other_id" : 6,
+                     "other_order" : 6
+                  },
+                  {
+                     "distance_a" : 4.92754,
+                     "other_element" : "C",
+                     "other_id" : 7,
+                     "other_order" : 7
+                  },
+                  {
+                     "distance_a" : 5.20296,
+                     "other_element" : "C",
+                     "other_id" : 8,
+                     "other_order" : 8
+                  },
+                  {
+                     "distance_a" : 6.55267,
+                     "other_element" : "O",
+                     "other_id" : 9,
+                     "other_order" : 9
+                  },
+                  {
+                     "distance_a" : 4.43222,
+                     "other_element" : "C",
+                     "other_id" : 10,
+                     "other_order" : 10
+                  },
+                  {
+                     "distance_a" : 3.03547,
+                     "other_element" : "C",
+                     "other_id" : 11,
+                     "other_order" : 11
+                  },
+                  {
+                     "distance_a" : 2.13737,
+                     "other_element" : "H",
+                     "other_id" : 12,
+                     "other_order" : 12
+                  },
+                  {
+                     "distance_a" : 2.1363,
+                     "other_element" : "H",
+                     "other_id" : 13,
+                     "other_order" : 13
+                  },
+                  {
+                     "distance_a" : 2.15735,
+                     "other_element" : "H",
+                     "other_id" : 14,
+                     "other_order" : 14
+                  },
+                  {
+                     "distance_a" : 2.04804,
+                     "other_element" : "H",
+                     "other_id" : 15,
+                     "other_order" : 15
+                  },
+                  {
+                     "distance_a" : 4.00577,
+                     "other_element" : "H",
+                     "other_id" : 16,
+                     "other_order" : 16
+                  },
+                  {
+                     "distance_a" : 5.86299,
+                     "other_element" : "H",
+                     "other_id" : 17,
+                     "other_order" : 17
+                  },
+                  {
+                     "distance_a" : 6.81324,
+                     "other_element" : "H",
+                     "other_id" : 18,
+                     "other_order" : 18
+                  },
+                  {
+                     "distance_a" : 5.0927,
+                     "other_element" : "H",
+                     "other_id" : 19,
+                     "other_order" : 19
+                  },
+                  {
+                     "distance_a" : 2.79296,
+                     "other_element" : "H",
+                     "other_id" : 20,
+                     "other_order" : 20
+                  }
+               ],
+               "element" : "C",
+               "hybridization" : "sp2",
+               "name" : "C2",
+               "reaction_id" : "X009",
+               "status" : "measured",
+               "vdw_radius" : 1.7
+            },
+            {
+               "atom_id" : 4,
+               "atom_order" : 4,
+               "bond_count" : 3,
+               "distance_source" : "Mdm::Document->CreateDistanceMonitor (Discovery Studio 계산)",
+               "distances" : [
+                  {
+                     "distance_a" : 2.40108,
+                     "other_element" : "C",
+                     "other_id" : 1,
+                     "other_order" : 1
+                  },
+                  {
+                     "distance_a" : 1.38316,
+                     "other_element" : "C",
+                     "other_id" : 2,
+                     "other_order" : 2
+                  },
+                  {
+                     "distance_a" : 2.33689,
+                     "other_element" : "O",
+                     "other_id" : 3,
+                     "other_order" : 3
+                  },
+                  {
+                     "distance_a" : 1.41015,
+                     "other_element" : "C",
+                     "other_id" : 5,
+                     "other_order" : 5
+                  },
+                  {
+                     "distance_a" : 2.39911,
+                     "other_element" : "C",
+                     "other_id" : 6,
+                     "other_order" : 6
+                  },
+                  {
+                     "distance_a" : 3.69287,
+                     "other_element" : "C",
+                     "other_id" : 7,
+                     "other_order" : 7
+                  },
+                  {
+                     "distance_a" : 4.2065,
+                     "other_element" : "C",
+                     "other_id" : 8,
+                     "other_order" : 8
+                  },
+                  {
+                     "distance_a" : 5.56761,
+                     "other_element" : "O",
+                     "other_id" : 9,
+                     "other_order" : 9
+                  },
+                  {
+                     "distance_a" : 3.74659,
+                     "other_element" : "C",
+                     "other_id" : 10,
+                     "other_order" : 10
+                  },
+                  {
+                     "distance_a" : 2.47905,
+                     "other_element" : "C",
+                     "other_id" : 11,
+                     "other_order" : 11
+                  },
+                  {
+                     "distance_a" : 3.29636,
+                     "other_element" : "H",
+                     "other_id" : 12,
+                     "other_order" : 12
+                  },
+                  {
+                     "distance_a" : 2.85083,
+                     "other_element" : "H",
+                     "other_id" : 13,
+                     "other_order" : 13
+                  },
+                  {
+                     "distance_a" : 2.54612,
+                     "other_element" : "H",
+                     "other_id" : 14,
+                     "other_order" : 14
+                  },
+                  {
+                     "distance_a" : 1.01202,
+                     "other_element" : "H",
+                     "other_id" : 15,
+                     "other_order" : 15
+                  },
+                  {
+                     "distance_a" : 2.62417,
+                     "other_element" : "H",
+                     "other_id" : 16,
+                     "other_order" : 16
+                  },
+                  {
+                     "distance_a" : 4.55839,
+                     "other_element" : "H",
+                     "other_id" : 17,
+                     "other_order" : 17
+                  },
+                  {
+                     "distance_a" : 5.98082,
+                     "other_element" : "H",
+                     "other_id" : 18,
+                     "other_order" : 18
+                  },
+                  {
+                     "distance_a" : 4.6215,
+                     "other_element" : "H",
+                     "other_id" : 19,
+                     "other_order" : 19
+                  },
+                  {
+                     "distance_a" : 2.76682,
+                     "other_element" : "H",
+                     "other_id" : 20,
+                     "other_order" : 20
+                  }
+               ],
+               "element" : "N",
+               "hybridization" : "sp2",
+               "name" : "N4",
+               "reaction_id" : "X009",
+               "status" : "measured",
+               "vdw_radius" : 1.55
+            }
+         ],
+         "status" : "opened",
+         "surface" : {
+            "created" : true,
+            "function_called" : "Mdm::Document->CreateSolidSurface(Atoms)",
+            "name_from_dsv" : "Soft Interpolated Charge Surface",
+            "note" : "이름은 Discovery Studio 가 붙인 것을 그대로 옮겼다. 용매 접근 가능 표면(SAS)과 같다고 단정하지 않는다.",
+            "volume_a3" : 214.019
+         },
+         "surface_area_a2" : 159.808959960938,
+         "surface_area_source" : "Mdm::Molecule->SurfaceArea (Discovery Studio 가 계산한 값)"
+      }
+   },
+   "script" : "ds_analyze.pl",
+   "tool" : "BIOVIA Discovery Studio Visualizer"
+}

@@ -1,0 +1,7 @@
+$ <PYTHON_ENV:core>\python.exe <PROJECT_ROOT>\skill\synthesis-report\scripts\run_askcos.py --dir results\reproducibility_validation\acetaminophen --url http://localhost:9901
+
+--- stdout ---
+
+--- stderr ---
+ASKCOS 서비스에 닿지 못했다: URLError: <urlopen error [WinError 10061] 대상 컴퓨터에서 연결을 거부했으므로 연결하지 못했습니다>
+askcos_raw.json 을 만들지 않았다. 조건 후보를 지어내지 않는다.

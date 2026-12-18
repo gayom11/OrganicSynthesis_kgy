@@ -1,0 +1,358 @@
+﻿reaction_id,reaction_type,plausibility_verdict,finding_count,high_severity,medium_severity,low_severity,aspects,literature_verification_status
+X001,C-S 결합 형성,requires_review,2,0,1,1,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X002,C-S 결합 형성,requires_review,5,1,1,3,기질 작용기와 조건; 동일 성분 중복; 반응 유형과 조건의 관계; 조건 슬롯 간 충돌,not_verified
+X003,C-S 결합 형성,requires_review,5,0,1,4,동일 성분 중복; 문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X004,C-S 결합 형성,requires_review,5,2,1,2,문헌 확인 필요; 반응 유형과 조건의 관계; 조건 슬롯 간 충돌,not_verified
+X005,C-S 결합 형성,requires_review,4,1,1,2,기질 작용기와 조건; 문헌 확인 필요; 반응 유형과 조건의 관계; 조건 슬롯 간 충돌,not_verified
+X006,고리 형성 (C-N 2개),requires_review,2,0,1,1,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X007,C-N 결합 형성,requires_review,3,0,1,2,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X008,C-N 결합 형성,requires_review,3,0,1,2,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X009,C-N 결합 형성,requires_review,3,0,1,2,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X010,C-S 결합 형성,requires_review,1,0,0,1,기질 작용기와 조건,not_verified
+X011,C-S 결합 형성,requires_review,2,0,0,2,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X012,C-S 결합 형성,requires_review,1,0,1,0,반응 유형과 조건의 관계,not_verified
+X013,C-S 결합 형성,requires_review,1,0,1,0,반응 유형과 조건의 관계,not_verified
+X014,C-S 결합 형성,requires_review,2,0,1,1,기질 작용기와 조건; 반응 유형과 조건의 관계,not_verified
+X015,C-S 결합 형성,requires_review,2,0,0,2,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X016,C-S 결합 형성,requires_review,2,0,1,1,기질 작용기와 조건; 반응 유형과 조건의 관계,not_verified
+X017,C-S 결합 형성,requires_review,1,0,1,0,반응 유형과 조건의 관계,not_verified
+X018,C-S 결합 형성,requires_review,1,0,1,0,반응 유형과 조건의 관계,not_verified
+X019,고리 형성 (C-N 2개),requires_review,3,0,1,2,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X020,C-S 결합 형성,not_contradicted,1,0,0,1,문헌 확인 필요,not_verified
+X021,C-S 결합 형성,requires_review,3,1,1,1,문헌 확인 필요; 반응 유형과 조건의 관계; 조건 슬롯 간 충돌,not_verified
+X022,C-S 결합 형성,requires_review,2,0,1,1,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X023,C-S 결합 형성,requires_review,5,2,1,2,기질 작용기와 조건; 문헌 확인 필요; 반응 유형과 조건의 관계; 조건 슬롯 간 충돌,not_verified
+X024,C-S 결합 형성,requires_review,6,3,1,2,동일 성분 중복; 문헌 확인 필요; 반응 유형과 조건의 관계; 조건 슬롯 간 충돌,not_verified
+X025,C-S 결합 형성,not_contradicted,1,0,0,1,문헌 확인 필요,not_verified
+X026,C-S 결합 형성,requires_review,3,1,1,1,문헌 확인 필요; 반응 유형과 조건의 관계; 조건 슬롯 간 충돌,not_verified
+X027,C-S 결합 형성,requires_review,2,0,1,1,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X028,C-S 결합 형성,requires_review,3,2,1,0,반응 유형과 조건의 관계; 조건 슬롯 간 충돌,not_verified
+X029,C-S 결합 형성,requires_review,3,0,1,2,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X030,C-S 결합 형성,requires_review,2,0,0,2,기질 작용기와 조건; 문헌 확인 필요,not_verified
+X031,C-N 결합 형성,requires_review,3,0,1,2,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X032,C-S 결합 형성,requires_review,2,0,0,2,기질 작용기와 조건; 문헌 확인 필요,not_verified
+X033,C-S 결합 형성,requires_review,3,2,0,1,기질 작용기와 조건; 조건 슬롯 간 충돌,not_verified
+X034,C-S 결합 형성,requires_review,2,0,1,1,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X035,C-S 결합 형성,requires_review,3,0,1,2,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X036,C-S 결합 형성,requires_review,2,0,1,1,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X037,C-S 결합 형성,requires_review,2,0,0,2,기질 작용기와 조건; 문헌 확인 필요,not_verified
+X038,C-S 결합 형성,requires_review,1,0,0,1,기질 작용기와 조건,not_verified
+X039,C-S 결합 형성,requires_review,1,0,1,0,반응 유형과 조건의 관계,not_verified
+X040,C-S 결합 형성,requires_review,2,0,0,2,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X041,C-S 결합 형성,requires_review,1,0,1,0,반응 유형과 조건의 관계,not_verified
+X042,고리 형성 (C-N 2개),requires_review,2,0,1,1,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X043,C-N 결합 형성,requires_review,3,0,1,2,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X044,C-S 결합 형성,requires_review,2,0,0,2,기질 작용기와 조건; 문헌 확인 필요,not_verified
+X045,C-S 결합 형성,requires_review,2,0,1,1,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X046,C-S 결합 형성,requires_review,2,0,1,1,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X047,C-S 결합 형성,requires_review,2,0,0,2,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X048,C-S 결합 형성,requires_review,4,2,0,2,기질 작용기와 조건; 문헌 확인 필요; 조건 슬롯 간 충돌,not_verified
+X049,C-S 결합 형성,requires_review,2,0,0,2,기질 작용기와 조건; 문헌 확인 필요,not_verified
+X050,C-S 결합 형성,requires_review,2,0,1,1,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X051,C-S 결합 형성,requires_review,2,0,1,1,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X052,C-S 결합 형성,requires_review,3,0,1,2,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X053,C-S 결합 형성,requires_review,4,2,0,2,기질 작용기와 조건; 문헌 확인 필요; 조건 슬롯 간 충돌,not_verified
+X054,작용기 변환,requires_review,2,1,0,1,문헌 확인 필요; 조건 슬롯 간 충돌,not_verified
+X055,C-S 결합 형성,requires_review,3,0,1,2,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X056,C-N 결합 형성,requires_review,3,0,1,2,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X057,C-S 결합 형성,requires_review,1,0,0,1,기질 작용기와 조건,not_verified
+X058,C-S 결합 형성,requires_review,3,0,1,2,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X059,C-S 결합 형성,requires_review,3,0,1,2,기질 작용기와 조건; 문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X060,C-S 결합 형성,requires_review,3,2,0,1,기질 작용기와 조건; 조건 슬롯 간 충돌,not_verified
+X061,C-S 결합 형성,requires_review,2,0,1,1,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X062,C-S 결합 형성,not_contradicted,1,0,0,1,문헌 확인 필요,not_verified
+X063,C-S 결합 형성,requires_review,2,0,0,2,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X064,C-S 결합 형성,requires_review,2,0,1,1,기질 작용기와 조건; 반응 유형과 조건의 관계,not_verified
+X065,C-S 결합 형성,requires_review,3,2,0,1,기질 작용기와 조건; 조건 슬롯 간 충돌,not_verified
+X066,C-S 결합 형성,requires_review,2,0,1,1,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X067,C-N 결합 형성,not_contradicted,1,0,0,1,문헌 확인 필요,not_verified
+X068,C-S 결합 형성,requires_review,3,0,1,2,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X069,C-S 결합 형성,requires_review,1,0,1,0,반응 유형과 조건의 관계,not_verified
+X070,C-S 결합 형성,requires_review,1,0,1,0,반응 유형과 조건의 관계,not_verified
+X071,C-S 결합 형성,requires_review,1,0,1,0,반응 유형과 조건의 관계,not_verified
+X072,C-S 결합 형성,requires_review,2,0,0,2,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X073,C-S 결합 형성,requires_review,1,0,1,0,반응 유형과 조건의 관계,not_verified
+X074,C-S 결합 형성,requires_review,1,0,1,0,반응 유형과 조건의 관계,not_verified
+X075,C-S 결합 형성,requires_review,2,0,1,1,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X076,C-N 결합 형성,requires_review,2,0,1,1,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X077,C-S 결합 형성,requires_review,2,0,0,2,기질 작용기와 조건; 문헌 확인 필요,not_verified
+X078,고리 형성 (C-N 2개),requires_review,2,0,1,1,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X079,C-N 결합 형성,requires_review,3,0,1,2,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X080,C-S 결합 형성,requires_review,3,1,1,1,문헌 확인 필요; 반응 유형과 조건의 관계; 조건 슬롯 간 충돌,not_verified
+X081,C-S 결합 형성,requires_review,2,0,1,1,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X082,작용기 변환,requires_review,3,2,0,1,문헌 확인 필요; 조건 슬롯 간 충돌,not_verified
+X083,C-S 결합 형성,requires_review,6,3,1,2,기질 작용기와 조건; 문헌 확인 필요; 반응 유형과 조건의 관계; 조건 슬롯 간 충돌,not_verified
+X084,작용기 변환,requires_review,2,1,0,1,문헌 확인 필요; 조건 슬롯 간 충돌,not_verified
+X085,고리 형성 (C-N 2개),requires_review,3,1,1,1,문헌 확인 필요; 반응 유형과 조건의 관계; 조건 슬롯 간 충돌,not_verified
+X086,작용기 변환,requires_review,3,2,0,1,문헌 확인 필요; 조건 슬롯 간 충돌,not_verified
+X087,C-N 결합 형성,requires_review,3,0,1,2,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X088,기타 반응,not_contradicted,1,0,0,1,문헌 확인 필요,not_verified
+X089,작용기 변환,not_contradicted,1,0,0,1,문헌 확인 필요,not_verified
+X090,C-S 결합 형성,requires_review,1,0,1,0,반응 유형과 조건의 관계,not_verified
+X091,C-S 결합 형성,requires_review,1,0,1,0,반응 유형과 조건의 관계,not_verified
+X092,작용기 변환,requires_review,3,1,1,1,기질 작용기와 조건; 문헌 확인 필요; 조건 슬롯 간 충돌,not_verified
+X093,C-S 결합 형성,not_contradicted,1,0,0,1,문헌 확인 필요,not_verified
+X094,작용기 변환,requires_review,3,1,1,1,기질 작용기와 조건; 문헌 확인 필요; 조건 슬롯 간 충돌,not_verified
+X095,C-S 결합 형성,requires_review,2,0,0,2,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X096,C-N 결합 형성,requires_review,2,0,1,1,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X097,C-S 결합 형성,requires_review,2,1,1,0,반응 유형과 조건의 관계; 조건 슬롯 간 충돌,not_verified
+X098,작용기 변환,not_contradicted,1,0,0,1,문헌 확인 필요,not_verified
+X099,C-S 결합 형성,not_contradicted,1,0,0,1,문헌 확인 필요,not_verified
+X100,고리 형성 (C-N 2개),requires_review,2,0,1,1,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X101,C-N 결합 형성,requires_review,2,0,1,1,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X102,C-S 결합 형성,requires_review,3,0,1,2,기질 작용기와 조건; 문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X103,C-S 결합 형성,not_contradicted,1,0,0,1,문헌 확인 필요,not_verified
+X104,C-S 결합 형성,requires_review,3,0,1,2,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X105,C-S 결합 형성,requires_review,5,0,1,4,기질 작용기와 조건; 동일 성분 중복; 문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X106,C-N 결합 형성,requires_review,3,0,1,2,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X107,작용기 변환,requires_review,3,1,1,1,기질 작용기와 조건; 문헌 확인 필요; 조건 슬롯 간 충돌,not_verified
+X108,C-N 결합 형성,requires_review,2,0,1,1,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X109,C-S 결합 형성,requires_review,2,0,0,2,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X110,C-N 결합 형성,requires_review,2,0,1,1,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X111,C-S 결합 형성,requires_review,3,0,1,2,기질 작용기와 조건; 문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X112,C-N 결합 형성,requires_review,2,0,1,1,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X113,C-S 결합 형성,requires_review,3,0,1,2,기질 작용기와 조건; 문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X114,C-N 결합 형성,requires_review,2,0,1,1,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X115,작용기 변환,requires_review,7,6,1,0,기질 작용기와 조건; 조건 슬롯 간 충돌,not_verified
+X116,C-N 결합 형성,requires_review,2,0,1,1,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X117,작용기 변환,requires_review,2,0,1,1,기질 작용기와 조건; 문헌 확인 필요,not_verified
+X118,C-N 결합 형성,requires_review,2,0,1,1,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X119,C-S 결합 형성,requires_review,3,0,1,2,기질 작용기와 조건; 문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X120,C-N 결합 형성,requires_review,2,0,1,1,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X121,C-S 결합 형성,requires_review,3,0,1,2,기질 작용기와 조건; 문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X122,C-N 결합 형성,requires_review,2,0,1,1,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X123,C-S 결합 형성,requires_review,2,0,0,2,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X124,C-N 결합 형성,requires_review,2,0,1,1,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X125,C-S 결합 형성,requires_review,4,1,1,2,문헌 확인 필요; 반응 유형과 조건의 관계; 조건 슬롯 간 충돌,not_verified
+X126,C-S 결합 형성,not_contradicted,1,0,0,1,문헌 확인 필요,not_verified
+X127,C-S 결합 형성,requires_review,3,1,1,1,문헌 확인 필요; 반응 유형과 조건의 관계; 조건 슬롯 간 충돌,not_verified
+X128,C-N 결합 형성,requires_review,2,0,1,1,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X129,C-S 결합 형성,requires_review,3,0,1,2,기질 작용기와 조건; 문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X130,C-N 결합 형성,not_contradicted,1,0,0,1,문헌 확인 필요,not_verified
+X131,C-N 결합 형성,requires_review,3,0,1,2,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X132,C-S 결합 형성,not_contradicted,1,0,0,1,문헌 확인 필요,not_verified
+X133,C-N 결합 형성,requires_review,2,0,1,1,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X134,C-S 결합 형성,requires_review,2,0,1,1,기질 작용기와 조건; 반응 유형과 조건의 관계,not_verified
+X135,C-S 결합 형성,requires_review,4,1,1,2,기질 작용기와 조건; 문헌 확인 필요; 반응 유형과 조건의 관계; 조건 슬롯 간 충돌,not_verified
+X136,C-N 결합 형성,requires_review,2,0,1,1,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X137,작용기 변환,requires_review,2,0,1,1,기질 작용기와 조건; 문헌 확인 필요,not_verified
+X138,C-N 결합 형성,requires_review,2,0,1,1,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X139,C-S 결합 형성,requires_review,2,0,0,2,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X140,C-N 결합 형성,requires_review,2,0,1,1,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X141,작용기 변환,requires_review,2,0,1,1,기질 작용기와 조건; 문헌 확인 필요,not_verified
+X142,C-N 결합 형성,requires_review,4,1,1,2,문헌 확인 필요; 반응 유형과 조건의 관계; 조건 슬롯 간 충돌,not_verified
+X143,C-S 결합 형성,not_contradicted,1,0,0,1,문헌 확인 필요,not_verified
+X144,C-N 결합 형성,requires_review,2,0,1,1,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X145,C-S 결합 형성,requires_review,3,0,1,2,기질 작용기와 조건; 문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X146,C-N 결합 형성,requires_review,2,0,1,1,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X147,C-S 결합 형성,requires_review,2,0,1,1,기질 작용기와 조건; 반응 유형과 조건의 관계,not_verified
+X148,C-N 결합 형성,requires_review,2,0,1,1,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X149,작용기 변환,requires_review,2,0,1,1,기질 작용기와 조건; 문헌 확인 필요,not_verified
+X150,C-N 결합 형성,not_contradicted,1,0,0,1,문헌 확인 필요,not_verified
+X151,C-S 결합 형성,requires_review,3,0,1,2,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X152,C-N 결합 형성,requires_review,2,1,0,1,문헌 확인 필요; 조건 슬롯 간 충돌,not_verified
+X153,작용기 변환,not_contradicted,1,0,0,1,문헌 확인 필요,not_verified
+X154,작용기 변환,requires_review,5,4,1,0,기질 작용기와 조건; 조건 슬롯 간 충돌,not_verified
+X155,C-N 결합 형성,requires_review,2,0,1,1,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X156,C-N 결합 형성,not_contradicted,1,0,0,1,문헌 확인 필요,not_verified
+X157,작용기 변환,requires_review,4,1,1,2,기질 작용기와 조건; 문헌 확인 필요; 조건 슬롯 간 충돌,not_verified
+X158,C-N 결합 형성,requires_review,3,0,1,2,기질 작용기와 조건; 문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X159,고리 형성 (C-N 2개),requires_review,2,0,1,1,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X160,작용기 변환,requires_review,2,1,0,1,문헌 확인 필요; 조건 슬롯 간 충돌,not_verified
+X161,작용기 변환,requires_review,5,3,1,1,기질 작용기와 조건; 문헌 확인 필요; 조건 슬롯 간 충돌,not_verified
+X162,C-N 결합 형성,requires_review,2,0,0,2,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X163,C-S 결합 형성,not_contradicted,1,0,0,1,문헌 확인 필요,not_verified
+X164,C-N 결합 형성,requires_review,3,0,1,2,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X165,고리 형성 (C-N 2개),requires_review,5,0,1,4,동일 성분 중복; 문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X166,C-S 결합 형성,requires_review,3,0,1,2,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X167,작용기 변환,not_contradicted,1,0,0,1,문헌 확인 필요,not_verified
+X168,C-N 결합 형성,requires_review,2,0,1,1,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X169,C-N 결합 형성,requires_review,3,0,1,2,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X170,C-S 결합 형성,requires_review,2,0,0,2,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X171,고리 형성 (C-N 2개),requires_review,4,0,1,3,동일 성분 중복; 문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X172,C-S 결합 형성,requires_review,2,0,0,2,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X173,C-N 결합 형성,requires_review,4,2,1,1,문헌 확인 필요; 반응 유형과 조건의 관계; 조건 슬롯 간 충돌,not_verified
+X174,C-S 결합 형성,requires_review,3,0,1,2,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X175,작용기 변환,requires_review,2,0,1,1,기질 작용기와 조건; 문헌 확인 필요,not_verified
+X176,C-N 결합 형성,requires_review,2,0,1,1,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X177,C-S 결합 형성,requires_review,2,0,0,2,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X178,C-S 결합 형성,requires_review,3,0,1,2,기질 작용기와 조건; 문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X179,C-N 결합 형성,requires_review,3,0,1,2,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X180,C-S 결합 형성,requires_review,3,0,1,2,기질 작용기와 조건; 문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X181,C-S 결합 형성,requires_review,2,0,0,2,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X182,C-N 결합 형성,requires_review,2,0,1,1,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X183,C-S 결합 형성,requires_review,2,0,1,1,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X184,기타 반응,requires_review,4,3,0,1,문헌 확인 필요; 조건 슬롯 간 충돌,not_verified
+X185,C-O 결합 형성,requires_review,2,0,1,1,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X186,C-S 결합 형성,not_contradicted,1,0,0,1,문헌 확인 필요,not_verified
+X187,C-S 결합 형성,requires_review,2,0,0,2,기질 작용기와 조건; 문헌 확인 필요,not_verified
+X188,C-S 결합 형성,requires_review,3,0,1,2,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X189,작용기 변환,requires_review,2,0,1,1,기질 작용기와 조건; 문헌 확인 필요,not_verified
+X190,C-N 결합 형성,requires_review,2,0,1,1,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X191,C-S 결합 형성,requires_review,2,0,0,2,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X192,C-N 결합 형성,requires_review,2,0,1,1,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X193,C-S 결합 형성,requires_review,3,0,1,2,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X194,작용기 변환,requires_review,2,0,1,1,기질 작용기와 조건; 문헌 확인 필요,not_verified
+X195,C-N 결합 형성,requires_review,2,0,1,1,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X196,C-N 결합 형성,requires_review,2,0,1,1,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X197,C-S 결합 형성,requires_review,2,0,0,2,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X198,C-N 결합 형성,requires_review,2,0,1,1,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X199,고리 형성 (C-N 2개),requires_review,2,0,1,1,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X200,C-S 결합 형성,requires_review,3,0,1,2,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X201,C-N 결합 형성,requires_review,3,1,1,1,문헌 확인 필요; 반응 유형과 조건의 관계; 조건 슬롯 간 충돌,not_verified
+X202,C-S 결합 형성,not_contradicted,1,0,0,1,문헌 확인 필요,not_verified
+X203,C-S 결합 형성,requires_review,3,0,1,2,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X204,작용기 변환,requires_review,2,0,1,1,기질 작용기와 조건; 문헌 확인 필요,not_verified
+X205,C-N 결합 형성,requires_review,2,0,1,1,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X206,C-S 결합 형성,requires_review,2,0,0,2,기질 작용기와 조건; 문헌 확인 필요,not_verified
+X207,C-S 결합 형성,not_contradicted,1,0,0,1,문헌 확인 필요,not_verified
+X208,C-N 결합 형성,requires_review,2,0,1,1,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X209,C-S 결합 형성,requires_review,3,0,1,2,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X210,작용기 변환,requires_review,2,0,1,1,기질 작용기와 조건; 문헌 확인 필요,not_verified
+X211,C-N 결합 형성,requires_review,2,0,1,1,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X212,C-S 결합 형성,requires_review,3,0,1,2,기질 작용기와 조건; 문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X213,C-S 결합 형성,requires_review,3,0,1,2,기질 작용기와 조건; 문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X214,C-S 결합 형성,not_contradicted,1,0,0,1,문헌 확인 필요,not_verified
+X215,C-N 결합 형성,requires_review,2,0,1,1,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X216,C-S 결합 형성,requires_review,3,0,1,2,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X217,C-S 결합 형성,not_contradicted,1,0,0,1,문헌 확인 필요,not_verified
+X218,C-S 결합 형성,requires_review,3,0,1,2,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X219,작용기 변환,requires_review,2,0,1,1,기질 작용기와 조건; 문헌 확인 필요,not_verified
+X220,C-N 결합 형성,requires_review,2,0,1,1,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X221,작용기 변환,requires_review,2,0,1,1,기질 작용기와 조건; 문헌 확인 필요,not_verified
+X222,C-N 결합 형성,requires_review,3,0,1,2,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X223,C-S 결합 형성,requires_review,4,0,1,3,동일 성분 중복; 문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X224,C-S 결합 형성,requires_review,7,4,1,2,기질 작용기와 조건; 문헌 확인 필요; 반응 유형과 조건의 관계; 조건 슬롯 간 충돌,not_verified
+X225,C-S 결합 형성,not_contradicted,1,0,0,1,문헌 확인 필요,not_verified
+X226,C-S 결합 형성,requires_review,2,0,1,1,기질 작용기와 조건; 반응 유형과 조건의 관계,not_verified
+X227,작용기 변환,requires_review,2,0,1,1,기질 작용기와 조건; 문헌 확인 필요,not_verified
+X228,C-S 결합 형성,requires_review,2,0,0,2,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X229,C-S 결합 형성,requires_review,3,0,1,2,기질 작용기와 조건; 문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X230,작용기 변환,requires_review,2,0,1,1,기질 작용기와 조건; 문헌 확인 필요,not_verified
+X231,C-N 결합 형성,requires_review,2,0,0,2,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X232,작용기 변환,requires_review,3,2,0,1,문헌 확인 필요; 조건 슬롯 간 충돌,not_verified
+X233,작용기 변환,requires_review,2,0,1,1,기질 작용기와 조건; 문헌 확인 필요,not_verified
+X234,C-S 결합 형성,not_contradicted,1,0,0,1,문헌 확인 필요,not_verified
+X235,C-N 결합 형성,not_contradicted,1,0,0,1,문헌 확인 필요,not_verified
+X236,작용기 변환,requires_review,3,2,0,1,문헌 확인 필요; 조건 슬롯 간 충돌,not_verified
+X237,C-N 결합 형성,requires_review,4,1,1,2,문헌 확인 필요; 반응 유형과 조건의 관계; 조건 슬롯 간 충돌,not_verified
+X238,고리 형성 (C-N 2개),requires_review,2,0,1,1,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X239,C-S 결합 형성,requires_review,4,0,1,3,동일 성분 중복; 문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X240,작용기 변환,requires_review,2,0,1,1,기질 작용기와 조건; 문헌 확인 필요,not_verified
+X241,작용기 변환,requires_review,2,0,1,1,기질 작용기와 조건; 문헌 확인 필요,not_verified
+X242,C-N 결합 형성,requires_review,2,0,0,2,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X243,작용기 변환,not_contradicted,1,0,0,1,문헌 확인 필요,not_verified
+X244,고리 형성 (C-N 2개),requires_review,2,0,1,1,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X245,기타 반응,not_contradicted,1,0,0,1,문헌 확인 필요,not_verified
+X246,기타 반응,requires_review,2,1,0,1,문헌 확인 필요; 조건 슬롯 간 충돌,not_verified
+X247,C-S 결합 형성,requires_review,3,0,1,2,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X248,C-S 결합 형성,not_contradicted,1,0,0,1,문헌 확인 필요,not_verified
+X249,기타 반응,not_contradicted,1,0,0,1,문헌 확인 필요,not_verified
+X250,C-S 결합 형성,not_contradicted,1,0,0,1,문헌 확인 필요,not_verified
+X251,기타 반응,not_contradicted,1,0,0,1,문헌 확인 필요,not_verified
+X252,C-S 결합 형성,requires_review,2,0,1,1,기질 작용기와 조건; 반응 유형과 조건의 관계,not_verified
+X253,C-S 결합 형성,requires_review,3,0,1,2,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X254,C-S 결합 형성,requires_review,2,0,1,1,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X255,기타 반응,not_contradicted,1,0,0,1,문헌 확인 필요,not_verified
+X256,C-S 결합 형성,requires_review,2,0,1,1,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X257,작용기 변환,not_contradicted,1,0,0,1,문헌 확인 필요,not_verified
+X258,C-S 결합 형성,requires_review,2,0,1,1,기질 작용기와 조건; 반응 유형과 조건의 관계,not_verified
+X259,기타 반응,not_contradicted,1,0,0,1,문헌 확인 필요,not_verified
+X260,C-S 결합 형성,requires_review,3,0,1,2,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X261,C-S 결합 형성,not_contradicted,1,0,0,1,문헌 확인 필요,not_verified
+X262,기타 반응,not_contradicted,1,0,0,1,문헌 확인 필요,not_verified
+X263,C-N 결합 형성,requires_review,2,0,1,1,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X264,기타 반응,not_contradicted,1,0,0,1,문헌 확인 필요,not_verified
+X265,C-N 결합 형성,requires_review,3,0,1,2,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X266,C-S 결합 형성,requires_review,3,0,1,2,기질 작용기와 조건; 문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X267,C-S 결합 형성,requires_review,2,0,0,2,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X268,C-S 결합 형성,requires_review,3,0,1,2,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X269,고리 형성 (C-N 2개),requires_review,4,1,1,2,기질 작용기와 조건; 문헌 확인 필요; 반응 유형과 조건의 관계; 조건 슬롯 간 충돌,not_verified
+X270,기타 반응,not_contradicted,1,0,0,1,문헌 확인 필요,not_verified
+X271,기타 반응,not_contradicted,1,0,0,1,문헌 확인 필요,not_verified
+X272,작용기 변환,requires_review,4,3,0,1,문헌 확인 필요; 조건 슬롯 간 충돌,not_verified
+X273,고리 형성 (C-N 2개),requires_review,4,2,1,1,기질 작용기와 조건; 반응 유형과 조건의 관계; 조건 슬롯 간 충돌,not_verified
+X274,작용기 변환,requires_review,5,4,0,1,문헌 확인 필요; 조건 슬롯 간 충돌,not_verified
+X275,C-N 결합 형성,requires_review,2,0,1,1,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X276,고리 형성 (C-N 2개),requires_review,2,0,1,1,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X277,고리 형성 (C-N 2개),requires_review,2,0,1,1,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X278,기타 반응,not_contradicted,1,0,0,1,문헌 확인 필요,not_verified
+X279,기타 반응,not_contradicted,1,0,0,1,문헌 확인 필요,not_verified
+X280,고리 형성 (C-N 2개),requires_review,3,0,1,2,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X281,C-S 결합 형성,requires_review,2,1,1,0,반응 유형과 조건의 관계; 조건 슬롯 간 충돌,not_verified
+X282,C-S 결합 형성,requires_review,4,2,1,1,기질 작용기와 조건; 반응 유형과 조건의 관계; 조건 슬롯 간 충돌,not_verified
+X283,고리 형성 (C-N 2개),requires_review,6,2,1,3,동일 성분 중복; 문헌 확인 필요; 반응 유형과 조건의 관계; 조건 슬롯 간 충돌,not_verified
+X284,고리 형성 (C-N 2개),requires_review,3,1,1,1,문헌 확인 필요; 반응 유형과 조건의 관계; 조건 슬롯 간 충돌,not_verified
+X285,고리 형성 (C-N 2개),requires_review,4,1,1,2,문헌 확인 필요; 반응 유형과 조건의 관계; 조건 슬롯 간 충돌,not_verified
+X286,기타 반응,not_contradicted,1,0,0,1,문헌 확인 필요,not_verified
+X287,기타 반응,not_contradicted,1,0,0,1,문헌 확인 필요,not_verified
+X288,C-S 결합 형성,requires_review,2,0,0,2,기질 작용기와 조건; 문헌 확인 필요,not_verified
+X289,기타 반응,not_contradicted,1,0,0,1,문헌 확인 필요,not_verified
+X290,C-S 결합 형성,requires_review,3,0,1,2,기질 작용기와 조건; 문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X291,C-S 결합 형성,requires_review,2,0,1,1,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X292,기타 반응,not_contradicted,1,0,0,1,문헌 확인 필요,not_verified
+X293,C-S 결합 형성,requires_review,2,0,1,1,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X294,기타 반응,not_contradicted,1,0,0,1,문헌 확인 필요,not_verified
+X295,C-S 결합 형성,requires_review,2,0,1,1,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X296,작용기 변환,requires_review,2,1,0,1,문헌 확인 필요; 조건 슬롯 간 충돌,not_verified
+X297,C-N 결합 형성,requires_review,2,0,1,1,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X298,C-N 결합 형성,requires_review,3,0,1,2,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X299,C-S 결합 형성,requires_review,2,0,1,1,기질 작용기와 조건; 반응 유형과 조건의 관계,not_verified
+X300,작용기 변환,requires_review,2,1,0,1,문헌 확인 필요; 조건 슬롯 간 충돌,not_verified
+X301,작용기 변환,requires_review,2,1,0,1,문헌 확인 필요; 조건 슬롯 간 충돌,not_verified
+X302,작용기 변환,not_contradicted,1,0,0,1,문헌 확인 필요,not_verified
+X303,C-S 결합 형성,requires_review,1,0,1,0,반응 유형과 조건의 관계,not_verified
+X304,기타 반응,not_contradicted,1,0,0,1,문헌 확인 필요,not_verified
+X305,기타 반응,not_contradicted,1,0,0,1,문헌 확인 필요,not_verified
+X306,기타 반응,not_contradicted,1,0,0,1,문헌 확인 필요,not_verified
+X307,C-N 결합 형성,requires_review,3,0,1,2,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X308,기타 반응,not_contradicted,1,0,0,1,문헌 확인 필요,not_verified
+X309,기타 반응,not_contradicted,1,0,0,1,문헌 확인 필요,not_verified
+X310,C-S 결합 형성,requires_review,2,0,1,1,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X311,기타 반응,not_contradicted,1,0,0,1,문헌 확인 필요,not_verified
+X312,C-S 결합 형성,not_contradicted,1,0,0,1,문헌 확인 필요,not_verified
+X313,기타 반응,not_contradicted,1,0,0,1,문헌 확인 필요,not_verified
+X314,C-S 결합 형성,requires_review,3,1,1,1,문헌 확인 필요; 반응 유형과 조건의 관계; 조건 슬롯 간 충돌,not_verified
+X315,C-S 결합 형성,requires_review,2,0,1,1,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X316,C-S 결합 형성,requires_review,2,0,1,1,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X317,C-S 결합 형성,not_contradicted,1,0,0,1,문헌 확인 필요,not_verified
+X318,C-S 결합 형성,requires_review,2,0,1,1,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X319,C-S 결합 형성,requires_review,3,0,1,2,기질 작용기와 조건; 문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X320,기타 반응,not_contradicted,1,0,0,1,문헌 확인 필요,not_verified
+X321,C-N 결합 형성,requires_review,3,0,1,2,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X322,C-N 결합 형성,requires_review,3,0,1,2,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X323,C-S 결합 형성,requires_review,4,1,1,2,기질 작용기와 조건; 동일 성분 중복; 반응 유형과 조건의 관계; 조건 슬롯 간 충돌,not_verified
+X324,C-N 결합 형성,requires_review,3,0,1,2,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X325,C-N 결합 형성,requires_review,3,0,1,2,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X326,C-N 결합 형성,requires_review,3,0,1,2,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X327,기타 반응,not_contradicted,1,0,0,1,문헌 확인 필요,not_verified
+X328,기타 반응,not_contradicted,1,0,0,1,문헌 확인 필요,not_verified
+X329,기타 반응,not_contradicted,1,0,0,1,문헌 확인 필요,not_verified
+X330,C-S 결합 형성,requires_review,3,0,1,2,기질 작용기와 조건; 문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X331,기타 반응,not_contradicted,1,0,0,1,문헌 확인 필요,not_verified
+X332,C-S 결합 형성,not_contradicted,1,0,0,1,문헌 확인 필요,not_verified
+X333,C-N 결합 형성,requires_review,3,0,1,2,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X334,작용기 변환,requires_review,3,1,1,1,기질 작용기와 조건; 문헌 확인 필요; 조건 슬롯 간 충돌,not_verified
+X335,C-S 결합 형성,requires_review,3,0,1,2,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X336,C-N 결합 형성,requires_review,3,0,1,2,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X337,C-S 결합 형성,requires_review,1,0,1,0,반응 유형과 조건의 관계,not_verified
+X338,C-S 결합 형성,not_contradicted,1,0,0,1,문헌 확인 필요,not_verified
+X339,C-S 결합 형성,requires_review,1,0,1,0,반응 유형과 조건의 관계,not_verified
+X340,C-S 결합 형성,not_contradicted,1,0,0,1,문헌 확인 필요,not_verified
+X341,C-N 결합 형성,requires_review,3,0,1,2,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X342,작용기 변환,not_contradicted,1,0,0,1,문헌 확인 필요,not_verified
+X343,기타 반응,not_contradicted,1,0,0,1,문헌 확인 필요,not_verified
+X344,기타 반응,not_contradicted,1,0,0,1,문헌 확인 필요,not_verified
+X345,작용기 변환,requires_review,2,1,0,1,문헌 확인 필요; 조건 슬롯 간 충돌,not_verified
+X346,C-S 결합 형성,requires_review,2,0,1,1,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X347,C-N 결합 형성,requires_review,2,0,1,1,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X348,기타 반응,not_contradicted,1,0,0,1,문헌 확인 필요,not_verified
+X349,C-S 결합 형성,requires_review,1,0,1,0,반응 유형과 조건의 관계,not_verified
+X350,기타 반응,requires_review,2,1,0,1,문헌 확인 필요; 조건 슬롯 간 충돌,not_verified
+X351,C-N 결합 형성,requires_review,3,1,1,1,문헌 확인 필요; 반응 유형과 조건의 관계; 조건 슬롯 간 충돌,not_verified
+X352,C-S 결합 형성,requires_review,3,0,1,2,기질 작용기와 조건; 문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X353,기타 반응,not_contradicted,1,0,0,1,문헌 확인 필요,not_verified
+X354,C-S 결합 형성,requires_review,3,0,1,2,문헌 확인 필요; 반응 유형과 조건의 관계,not_verified
+X355,기타 반응,not_contradicted,1,0,0,1,문헌 확인 필요,not_verified
+X356,C-S 결합 형성,requires_review,2,0,1,1,기질 작용기와 조건; 반응 유형과 조건의 관계,not_verified
+X357,기타 반응,not_contradicted,1,0,0,1,문헌 확인 필요,not_verified

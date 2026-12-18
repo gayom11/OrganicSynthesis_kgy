@@ -1,0 +1,86 @@
+# Phase 4 수율 예측 설정
+#
+# 이 파일은 기록용이다. 스크립트는 명령행 인자로 동작하며, 여기 적힌 값은
+# 실제로 사용한 설정을 한곳에서 확인하기 위한 것이다.
+
+model:
+  primary:
+    name: ReactionT5v2-yield
+    model_id: sagawa/ReactionT5v2-yield
+    repository: https://github.com/sagawatatsuya/ReactionT5v2
+    paper_doi: 10.1186/s13321-025-01075-4
+    license: MIT
+    parameter_count: 200424961
+  secondary:
+    name: Yield-BERT (rxn_yields) USPTO
+    repository: https://github.com/rxn4chemistry/rxn_yields
+    checkpoints:
+      - uspto_gram_smooth_random_test_epochs_2_pretrained
+      - uspto_milligram_smooth_random_test_epochs_2_pretrained
+    produces_percent_scale: false
+    reason: 학습 데이터가 없어 train_mean / train_std 를 알 수 없다
+
+inference:
+  device: cpu
+  max_length: 400          # 공식 prediction_with_PreTrainedModel.py 기본값
+  padding: max_length
+  truncation: true
+  batch_size: 16
+  padding_note: >
+    이 구현의 디코더 교차주의는 패딩을 마스킹하지 않는다. 출력이 max_length 에
+    따라 조금 달라지므로 설정값을 결과에 함께 기록한다.
+
+input_format:
+  template: "REACTANT:{reactant}REAGENT:{reagent}PRODUCT:{product}"
+  catalyst_handling: REAGENT 앞에 '.' 으로 붙인다
+  empty_slot: 공백 한 칸
+  canonicalize: true
+  sort_fragments: true
+  solvent_slot: false      # 이 모델 입력에는 용매 자리가 없다
+
+condition_variants:
+  - no_reagent             # REAGENT 비움
+  - phase3_top1            # Phase 3 Parrot top-1 의 촉매·시약
+
+applicability_criteria:
+  # 판정 전에 정했고 이후 바꾸지 않았다 (§25.8)
+  min_eval_n: 100          # 성능 근거로 인정할 최소 표본 수
+  min_r2: 0.50             # 적용 가능으로 볼 최소 독립 평가 R2
+  spread_ratio_min: 0.70   # 대상 예측 분산 / 평가집합 예측 분산
+  statuses:
+    - applicable
+    - conditional
+    - uncertain
+    - not_applicable
+    - not_evaluated
+
+evaluation_data:
+  ord:
+    source_url: https://drive.google.com/file/d/1JozA2OlByfZ-ILt5H5YrTjLJvSvD8xdL/view
+    archive: ORD.zip
+    archive_bytes: 233136954
+    archive_sha256: 05a999637c9e4a94673a6f8914e1b682cb7d90434fbc9678d296aa9285159c8b
+    prefix: all_ord_reaction_uniq_with_attr20240506_v3
+    split_used_for_evaluation: test
+    independence: 확인되지 않음 (저자 test 분할이지만 배포 체크포인트의 제외 여부는 미기재)
+  buchwald_hartwig:
+    source: rxn_yields/data/Buchwald-Hartwig/Dreher_and_Doyle_input_data.xlsx
+    independence: 중복 확인됨 - 판정 근거로 쓰지 않는다
+    test_split_rows: {Test1: 3058, Test2: 3056, Test3: 3059, Test4: 3056}
+
+targets:
+  tier1:    # 선정 경로 구성 반응
+    X004: {route: R004, role: 대표 경로}
+    X019: {route: R017, role: 대안 경로}
+    X020: {route: R017, role: 대안 경로}
+    X005: {route: R005, role: 연구용 경로}
+    X006: {route: R005, role: 연구용 경로}
+  tier2: [X195, X205, X211, X298, X351]   # Phase 3 가 남긴 후보
+  tier3: 357개 고유 반응 전체 (적용 범위 분석용)
+
+environment:
+  env_name: yieldbert
+  python: 3.11.18
+  torch: 2.5.1+cpu
+  transformers: 4.46.3
+  note: 패키지를 새로 설치하지 않았다. 기존 환경을 바꾸지 않았다 (§25.13).

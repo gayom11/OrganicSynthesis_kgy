@@ -1,0 +1,95 @@
+{
+ "generated_at": "2026-12-15T14:54:47Z",
+ "environment": {
+  "python": "3.11.18",
+  "conda_env": "micromamba 사용자 로컬 env 'synthex' (신규 생성, 기존 env 미변경)",
+  "installer": "uv 0.13.15",
+  "install_command": "uv sync --python 3.11 --frozen --extra manuscript",
+  "lock_mode": "--frozen (uv.lock 고정 설치)",
+  "uv_version_deviation": {
+   "installed": "0.13.15",
+   "readme_validated_range": "0.6.17 ~ 0.12.9",
+   "assessment": "README 가 검증한 범위보다 최신이다. --frozen 이 uv.lock 을 그대로 적용하므로 설치된 패키지 버전은 영향받지 않았고, 실제 설치 버전이 README 기재값과 일치함을 확인했다."
+  }
+ },
+ "installed_versions": {
+  "synthex": "0.1.0",
+  "google-genai": "1.75.0",
+  "aizynthfinder": "4.4.1",
+  "rdkit": "2023.9.6",
+  "pydantic": "2.13.4",
+  "pyyaml": "6.0.3"
+ },
+ "commands": [
+  "uv sync --python 3.11 --frozen --extra manuscript",
+  "uv run synthex reaction validate examples/reactionjson/bond-break.json",
+  "uv run synthex route validate examples/routejson/two-step-route.json",
+  "uv run python demo/run_demo.py  (어댑터 경유)",
+  "uv run --env-file .env synthex config validate configs/synthex.manuscript.yml --assets",
+  "uv run --env-file .env synthex plan '<SMILES>' --target-id <id> --config configs/synthex.manuscript.yml --output runs/<id> --model gemini-3.7-flash",
+  "uv run synthex validate-run runs/<id>",
+  "uv run synthex show runs/<id>"
+ ],
+ "scripts": {
+  "run_synthex.py": "988cb815c352c860ef72c2dbca1106dc3f5d77c0213f9c9439affed0e5065a74",
+  "compare_synthex_routes.py": "b47b3d748f5b0061eb9d796cfc2b56a901a15a6706e2759eff52f972d1d7e3ca",
+  "make_phase6_figures.py": "6f5e0e8d2305e4290c82b02254e919c0901872029e80628cbec98a67f2197e6e",
+  "run_phase6.py": "2445ef2b6782d9b45b274989a372be0176c6a8c3c3bf95c2887dd6ac1a972a29",
+  "synthex_win_adapter.py": "b3915c4c9568cb51e6a7a4c4613d9e3b779063c97fe3c2989df1526fd889c441",
+  "build_phase6_package.py": "3aad849d81a224fbcc77a827428daf7342f0ef8b35cde95e23996e3d443b66b2"
+ },
+ "outputs": {
+  "analysis/analysis_reproducibility.json": "e79f1483731b834a527f85d09cb9b81f1927b263835f3ff36200db1458d522c1",
+  "analysis/cross_model_route_comparison.csv": "eb62c5106bb603bf3a74c374c008ec10e05c99df4b45b7f94c39a34e5fc0242c",
+  "analysis/model_characteristics.csv": "6e31f33aa4cb22cf83aa378496f3e6005250eb3442fb3cb680039d59373aae55",
+  "analysis/model_characteristics.json": "776861da367fe00df98b145e88584c934ca62f05b2219491fe9d7ef1345bddc1",
+  "analysis/phase1to5_integrity.json": "dcdaa13c7289959ce6c1c920f93f076589b2059a10f05746e773d53e1240c4d7",
+  "analysis/route_overlap.json": "54af8dbdc6c92da2fbad43459607d26348465bcf4e986505c659d17b08b6a456",
+  "analysis/route_validation.csv": "2c5317777d1605794f03cce57b520849231f58fc0fa75bf123713405ef309b61",
+  "analysis/strategy_comparison.json": "7673f0f9fec02cc645dc0d645cd49591c56a23cb81f4b9de4a1d25103ae9b566",
+  "analysis/strategy_to_reaction_mapping.json": "4f73043e227573295c1cfa7b72c1335c07bc18eae82bea49fadaebba084660ff",
+  "analysis/validation_summary.json": "c44c84e7210a883d6e426856a0805e8ddc269b42541f8b4940f04bca9eb14202",
+  "figures/fig1_strategy_mapping.png": "38986080379ab678482a436bef2590e40d3167fefbde33c47a1daa77fea6f0e4",
+  "figures/fig3_route_relation.png": "47b50e955ea97af69ead163645ab428257c4b0857e871289edbb0d2be9d14e96",
+  "figures/figure_manifest.json": "f5b3bd79040c6ebd36c19124fc8b374b982a51eef3b4faff1a8ae763de949b81",
+  "logs/synthex_resume.log": "6b5053911794f28e0b3770e498ad39f2fc82e6fc56860966816a1f12c6a21bee",
+  "logs/synthex_resume2.log": "d5d4098c29d1e331ed189c934c6a682e279649d3cda42d43fe9696fd76ddbea0",
+  "logs/synthex_run.log": "568c148e1c4ffbf9a5a3675d54de2b39b0a00eedc19c17d1aac89bedd603ee73",
+  "model_manifest.json": "ca2799c6efb34aed38083aa3d107275389816ad6337577bf3a3c674f3aeab9f4",
+  "normalized/synthex_routes.json": "4e3620653078fb28c12c2d6d003997602436ad673d6c0dcd96db43315f14dfd4",
+  "phase6_summary.json": "0c6800f17bb600280108494a50482d0a4911d2c0b46f7987291dd6639963177a",
+  "raw/execution_metadata.json": "b61fcef3348171b858ad3cd5e55faa5325d734791f9544c5678a18ec033a499b",
+  "raw/strategies_first_attempt.json": "edc88c2c4f6ee658a7ef3715e6f8bc87e32c652c0c612db2d21419779296745f",
+  "raw/synthex_input.json": "eee2f305138d1beaf47952cc968f127e147b01a656136abd0a2884ad1dc8c3fe",
+  "raw/synthex_run/manifest.json": "08c816c5c75eae570b5a1712827650ac4201fe6c68088bd1d3530d38b7574484",
+  "raw/synthex_run/routes.json": "fa0e7a897c57784c90484ab47b556dc89c2758bb307d8b06335f71f9faf1dca1",
+  "raw/synthex_run/routes.tree.json": "99bbfecf32f83c6aca6f17ba3d557f5f1097ee5914ef71843f6a42d4206d3041",
+  "raw/synthex_run/strategies.json": "edc88c2c4f6ee658a7ef3715e6f8bc87e32c652c0c612db2d21419779296745f",
+  "report_evidence.json": "ba5b44ed04c9031628a50c10ed2fbbf147e534976379026865697d85f55f1401",
+  "smoke_test_results.json": "809aef7d2e60970cbbaeffe00d7ba9ad2a8ec66877b4a47f6eb50c1109ecbdd4"
+ },
+ "deterministic_parts": [
+  "전략→반응 매핑 (같은 레지스트리로 조회하므로 결정적)",
+  "경로 구조 검증과 해시 (RDKit 정규화 기반)",
+  "AiZynthFinder 측 집계 (기존 결과를 읽기만 한다)"
+ ],
+ "non_deterministic_parts": [
+  "SynthEx 의 LLM 출력 (온도 0 이 아니고 외부 서비스에 의존한다)"
+ ],
+ "synthex_internal_provenance": {
+  "code_revision": "e4ff392ef0e9bdd58799922444901d6e76e5e6fd",
+  "config_sha256": "6d0fbff5161de29dcf6093e151c4f1eb6085fa0883c9515d7b564c2f3073b6b5",
+  "prompt_sha256": {
+   "strategy_generator": "7d1576d28634c7ec5f2b6fa8965d3b0dcbb2f981a25674a0437ce73cc10370ec",
+   "route_builder": "30964ffc3e4e4f8012dc6dff32f538ba243c1a4b011f991014fa3627b142e48f",
+   "critic": "7a22d3f990d6973926d4daf6f0bffed06197a1c5ac72025c9ebd728c83513f9d",
+   "editor": "071f9055b023b0f2443f59d36ada60819841e923f1102a7710675059ed28b023",
+   "analyst": "66287e23f36fa03d13839cbd0a81046fb820f6772321a0105b141e0e03ea6d5d"
+  },
+  "input_sha256": "a6ada1d0417ae045a8810d7df24aeefad7a49aa4dfc19c23eca7facdd5959623",
+  "dependency_lock_sha256": "73279d5062067ab4c36eeb665882128fac1351a0a43bba3b3accfc53c5d4fc3f",
+  "external_assets": {
+   "aizynthfinder_config": "2f98a38aa971b26ef58157d0a46e5ff04e0ea016933755e34226c79aa7862369"
+  }
+ }
+}

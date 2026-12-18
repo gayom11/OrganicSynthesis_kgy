@@ -1,0 +1,12 @@
+$ <PYTHON_ENV:core>\python.exe <PROJECT_ROOT>\skill\synthesis-report\scripts\write_model_versions.py --dir <HOME>\AppData\Local\Temp\claude\s\663405288581\scratchpad\repro\acetaminophen
+
+--- stdout ---
+model_versions.json 생성: <HOME>\AppData\Local\Temp\claude\s\663405288581\scratchpad\repro\acetaminophen\raw\model_versions.json
+  aizynthfinder                실행 success  적용 applicable
+  synthex                      실행 not_run  적용 not_evaluated
+  askcos_context_recommender   실행 success  적용 applicable
+  parrot                       실행 success  적용 applicable
+  yield_bert                   실행 success  적용 not_applicable
+  drfp                         실행 success  적용 not_applicable
+
+--- stderr ---

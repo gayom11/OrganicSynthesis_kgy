@@ -1,0 +1,71 @@
+{
+ "checked_at": "2026-12-15T14:54:47Z",
+ "phase": "Phase 6 종료 시점",
+ "total": 288,
+ "identical": 285,
+ "modified": 3,
+ "missing": 0,
+ "per_group": {
+  "phase1_raw": {
+   "files": 19,
+   "identical": 19,
+   "modified": 0,
+   "missing": 0
+  },
+  "phase2_full_analysis": {
+   "files": 85,
+   "identical": 85,
+   "modified": 0,
+   "missing": 0
+  },
+  "phase3_condition_prediction": {
+   "files": 56,
+   "identical": 56,
+   "modified": 0,
+   "missing": 0
+  },
+  "phase4_yield_prediction": {
+   "files": 74,
+   "identical": 74,
+   "modified": 0,
+   "missing": 0
+  },
+  "professor_example": {
+   "files": 25,
+   "identical": 25,
+   "modified": 0,
+   "missing": 0
+  },
+  "docs": {
+   "files": 27,
+   "identical": 25,
+   "modified": 2,
+   "missing": 0
+  },
+  "skill": {
+   "files": 2,
+   "identical": 1,
+   "modified": 1,
+   "missing": 0
+  }
+ },
+ "results_and_example_changes": 0,
+ "changed_files": [
+  {
+   "group": "docs",
+   "path": "docs/reuse_log.md",
+   "what": "변경"
+  },
+  {
+   "group": "docs",
+   "path": "docs/validation_and_corrections.md",
+   "what": "변경"
+  },
+  {
+   "group": "skill",
+   "path": "skill/synthesis-report/SKILL.md",
+   "what": "변경"
+  }
+ ],
+ "interpretation": "docs/ 와 skill/ 은 Phase 5~6 에서 의도적으로 갱신했다. results/ 의 Phase 1~5 산출물과 교수님 예제는 변경되지 않았다."
+}

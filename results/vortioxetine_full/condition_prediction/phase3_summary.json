@@ -1,0 +1,158 @@
+{
+  "generated_at": "2026-12-15T10:27:38Z",
+  "phase": 3,
+  "target": "vortioxetine",
+  "analysis_scope": {
+    "source_results_dir": "vortioxetine_full",
+    "unique_reaction_count": 357,
+    "route_count": 359,
+    "note": "Phase 2 전체 경로(359개) 분석 결과를 입력으로 썼다."
+  },
+  "input_validation": {
+    "status_counts": {
+      "reusable": 2,
+      "valid_for_model": 355
+    },
+    "count_identity_expression": "357 (고유 반응) = 2 (재사용) + 355 (신규 추론 대상) + 0 (입력 차단)",
+    "count_identity_holds": true,
+    "unique_model_input_count": 356
+  },
+  "inference": {
+    "model": {
+      "model_name": "Parrot",
+      "repository": "https://github.com/wangxr0526/Parrot",
+      "checkpoint": "outputs/Parrot_train_in_USPTO_Condition_enhance",
+      "config": "configs/config_inference_use_uspto.yaml",
+      "device": "cpu",
+      "beam_widths_per_slot": {
+        "0": 2,
+        "1": 3,
+        "2": 1,
+        "3": 3,
+        "4": 1
+      },
+      "nominal_candidate_upper_bound": 18,
+      "candidate_count_note": "후보 수는 top_k 한 개의 값이 아니라 슬롯별 빔 폭의 곱이 상한이다. 유효하지 않거나 중복된 조합이 빠지므로 실제 후보 수는 더 적을 수 있다. Phase 1 에서 검증된 설정을 그대로 쓰고 빔 폭을 바꾸지 않았다.",
+      "predicts_temperature": false,
+      "temperature_reason": "설정의 dataset_args.use_temperature 가 false 다.",
+      "condition_slots": [
+        "catalyst1",
+        "solvent1",
+        "solvent2",
+        "reagent1",
+        "reagent2"
+      ],
+      "score_definition": "빔 서치 순위 점수. 확률이나 수율이 아니다."
+    },
+    "status_counts": {
+      "predicted": 355,
+      "reused": 2
+    },
+    "count_identity_expression": "357 (전체 고유 반응) = 355 (신규 성공) + 2 (재사용) + 0 (그 밖의 상태)",
+    "count_identity_holds": true,
+    "rates": {
+      "overall_processed_rate": {
+        "value": 1.0,
+        "numerator": 357,
+        "denominator": 357,
+        "definition": "조건 후보를 확보한 반응 / 전체 고유 반응"
+      },
+      "new_inference_success_rate": {
+        "value": 1.0,
+        "numerator": 355,
+        "denominator": 355,
+        "definition": "신규 추론 성공 / 신규 추론을 실제로 시도한 반응"
+      },
+      "valid_condition_output_rate": {
+        "value": 1.0,
+        "numerator": 357,
+        "denominator": 357,
+        "definition": "유효한 조건 후보가 하나 이상 있는 반응 / 전체"
+      }
+    },
+    "actual_elapsed_seconds": 131.31,
+    "seconds_per_model_input": 0.371,
+    "chunks_completed": 0,
+    "chunks_failed": 0
+  },
+  "conditions": {
+    "total_condition_candidates": 5355,
+    "candidates_per_reaction": 15,
+    "distinct_combinations": 1432,
+    "reaction_type_count": 6,
+    "small_sample_types": [
+      "C-O 결합 형성"
+    ]
+  },
+  "plausibility": {
+    "verdict_counts": {
+      "not_contradicted": 73,
+      "requires_review": 284
+    },
+    "aspect_counts": {
+      "문헌 확인 필요": 315,
+      "반응 유형과 조건의 관계": 226,
+      "기질 작용기와 조건": 81,
+      "조건 슬롯 간 충돌": 60,
+      "동일 성분 중복": 10
+    },
+    "literature_verified_count": 0
+  },
+  "route_linkage": {
+    "routes_with_full_coverage": 359,
+    "mean_condition_coverage": 1.0,
+    "coverage_warning": "모든 단계에 조건이 예측되었다는 사실은 합성경로 전체의 실행 가능성을 입증하지 않는다. 각 단계의 조건은 문헌으로 확인되지 않은 모델 예측값이며, 단계 사이의 호환성이나 정제·분리 문제는 검토하지 않았다.",
+    "phase2_rank_policy": "Phase 2 순위는 그대로 두었다. 조건 커버리지는 보조 정보일 뿐이며 대표 경로 선정 기준을 바꾸지 않았다."
+  },
+  "representative_route": {
+    "route_id": "R004",
+    "step_count": 1,
+    "condition_coverage": 1.0,
+    "unchanged_from_phase2": true
+  },
+  "phase4_handoff": {
+    "candidate_count": 5,
+    "all_yield_values_status": "not_run",
+    "preliminary_applicability": [
+      "still_not_applicable"
+    ]
+  },
+  "phase5_handoff": {
+    "target_count": 73,
+    "priority_counts": {
+      "1": 1,
+      "2": 45,
+      "3": 4,
+      "4": 23
+    },
+    "literature_checked": false
+  },
+  "figures": {
+    "count": 12,
+    "priority_high": [
+      "p3_fig01_status.png",
+      "p3_fig02_type_coverage.png",
+      "p3_fig03_top1_catalyst.png",
+      "p3_fig04_top1_solvent.png",
+      "p3_fig05_top1_reagent.png",
+      "p3_fig07_score_distribution.png",
+      "p3_fig09_representative_route.png",
+      "p3_fig10_plausibility.png"
+    ],
+    "skipped": [
+      {
+        "figure": "p3_fig_temperature.png",
+        "reason": "이 체크포인트는 온도를 예측하지 않는다 (config dataset_args.use_temperature = false). 유효 데이터가 없어 그림을 만들지 않았다."
+      }
+    ]
+  },
+  "prohibitions_observed": [
+    "모델 추론 결과를 직접 만들지 않았다.",
+    "누락된 조건을 임의로 채우지 않았다.",
+    "모델 점수를 성공 확률이나 수율로 바꾸지 않았다.",
+    "수율 예측값을 생성하지 않았다.",
+    "논문·특허·DOI 를 기재하지 않았다.",
+    "Phase 2 대표 경로를 바꾸지 않았다.",
+    "실패 사례를 통계에서 빼지 않았다."
+  ]
+}

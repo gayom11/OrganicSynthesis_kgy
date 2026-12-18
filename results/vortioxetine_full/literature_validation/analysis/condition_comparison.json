@@ -1,0 +1,319 @@
+{
+ "generated_at": "2026-12-15T13:42:37Z",
+ "method": "성분을 범주로 환원해 비교한다. 정확한 분자 일치는 exact_molecule_match 로 따로 표시한다.",
+ "model": {
+  "name": {
+   "model_name": "Parrot",
+   "repository": "https://github.com/wangxr0526/Parrot",
+   "checkpoint": "outputs/Parrot_train_in_USPTO_Condition_enhance",
+   "config": "configs/config_inference_use_uspto.yaml",
+   "device": "cpu",
+   "beam_widths_per_slot": {
+    "0": 2,
+    "1": 3,
+    "2": 1,
+    "3": 3,
+    "4": 1
+   },
+   "nominal_candidate_upper_bound": 18,
+   "candidate_count_note": "후보 수는 top_k 한 개의 값이 아니라 슬롯별 빔 폭의 곱이 상한이다. 유효하지 않거나 중복된 조합이 빠지므로 실제 후보 수는 더 적을 수 있다. Phase 1 에서 검증된 설정을 그대로 쓰고 빔 폭을 바꾸지 않았다.",
+   "predicts_temperature": false,
+   "temperature_reason": "설정의 dataset_args.use_temperature 가 false 다.",
+   "condition_slots": [
+    "catalyst1",
+    "solvent1",
+    "solvent2",
+    "reagent1",
+    "reagent2"
+   ],
+   "score_definition": "빔 서치 순위 점수. 확률이나 수율이 아니다."
+  },
+  "candidates_per_reaction": 15
+ },
+ "model_unsupported_fields": [
+  "temperature_celsius",
+  "time_hours",
+  "pressure",
+  "predicted_yield"
+ ],
+ "model_unsupported_note": "사용한 Parrot 체크포인트는 온도, 시간, 압력, 수율을 예측하지 않는다. 문헌에는 이 값들이 있으므로 비교 자체가 불가능한 항목이다. 모델이 틀린 것이 아니라 출력하지 않는 항목이다.",
+ "interpretation_limit": "일부 성분 범주가 일치한다고 해서 전체 조건을 맞혔다는 뜻이 아니다. 당량, 농도, 투입 순서, 온도 프로파일, 후처리는 비교하지 않았고 모델도 출력하지 않는다 (§11).",
+ "comparisons": [
+  {
+   "reaction_id": "X019",
+   "example_id": "L07-CB",
+   "structural_match_level": "A",
+   "condition_evidence_grade": "verbatim",
+   "literature_components": {
+    "비극성 방향족": [
+     {
+      "name": "톨루엔",
+      "smiles": "Cc1ccccc1"
+     }
+    ],
+    "물": [
+     {
+      "name": "물",
+      "smiles": "O"
+     }
+    ],
+    "탄산염": [
+     {
+      "name": "Na2CO3",
+      "smiles": "O=C([O-])[O-].[Na+].[Na+]"
+     }
+    ],
+    "요오드화물 첨가제": [
+     {
+      "name": "KI",
+      "smiles": "[I-].[K+]"
+     }
+    ]
+   },
+   "category_agreement": {
+    "탄산염": {
+     "rank": 5,
+     "model_species": [
+      "K2CO3"
+     ],
+     "literature_species": [
+      "Na2CO3"
+     ],
+     "exact_molecule_match": false
+    },
+    "비극성 방향족": {
+     "rank": 13,
+     "model_species": [
+      "o-자일렌"
+     ],
+     "literature_species": [
+      "톨루엔"
+     ],
+     "exact_molecule_match": false
+    }
+   },
+   "missing_from_all_15": [
+    "물",
+    "요오드화물 첨가제"
+   ],
+   "literature_note": "비스(2-클로로에틸)아민은 염산염으로 투입된다. 즉 HCl 은 시약이 아니라 기질의 짝이온이고, Na2CO3 가 반응 중 생성되는 HCl 을 중화한다."
+  },
+  {
+   "reaction_id": "X019",
+   "example_id": "L08-DESC",
+   "structural_match_level": "A",
+   "condition_evidence_grade": "verbatim_but_not_an_example",
+   "literature_components": {
+    "극성 비양성자성 (락탐)": [
+     {
+      "name": "NMP",
+      "smiles": "CN1CCCC1=O"
+     }
+    ]
+   },
+   "category_agreement": {},
+   "missing_from_all_15": [
+    "극성 비양성자성 (락탐)"
+   ],
+   "literature_note": "명세서의 일반적 서술이며 개별 실시예가 아니다. 용매는 고리형 아마이드(NMP)."
+  },
+  {
+   "reaction_id": "X020",
+   "example_id": "L05-EX2",
+   "structural_match_level": "B",
+   "condition_evidence_grade": "summary_only",
+   "literature_components": {
+    "구리": [
+     {
+      "name": "CuI",
+      "smiles": "[Cu]I"
+     }
+    ],
+    "극성 비양성자성 (설폭사이드)": [
+     {
+      "name": "DMSO",
+      "smiles": "CS(C)=O"
+     }
+    ],
+    "탄산염": [
+     {
+      "name": "K2CO3",
+      "smiles": "O=C([O-])[O-].[K+].[K+]"
+     }
+    ]
+   },
+   "category_agreement": {
+    "구리": {
+     "rank": 1,
+     "model_species": [
+      "CuI2 로 표기된 구리 요오다이드"
+     ],
+     "literature_species": [
+      "CuI"
+     ],
+     "exact_molecule_match": false
+    },
+    "탄산염": {
+     "rank": 1,
+     "model_species": [
+      "K2CO3"
+     ],
+     "literature_species": [
+      "K2CO3"
+     ],
+     "exact_molecule_match": true
+    },
+    "극성 비양성자성 (설폭사이드)": {
+     "rank": 7,
+     "model_species": [
+      "DMSO"
+     ],
+     "literature_species": [
+      "DMSO"
+     ],
+     "exact_molecule_match": true
+    }
+   },
+   "missing_from_all_15": [],
+   "literature_note": "기질 극성이 반대다 (문헌은 2-아미노싸이오페놀 + 아릴 요오다이드, 대상 반응은 싸이오페놀 + 2-아이오도아닐린). 조건 기재는 요약본 경유로 미확인."
+  },
+  {
+   "reaction_id": "X004",
+   "example_id": "L01-EX23",
+   "structural_match_level": "C",
+   "condition_evidence_grade": "verbatim",
+   "literature_components": {
+    "팔라듐 (포스핀 리간드)": [
+     {
+      "name": "Pd(PPh3)4",
+      "smiles": "c1ccc([P](c2ccccc2)(c2ccccc2)[Pd]([P](c2ccccc2)(c2ccccc2)c2ccccc2)([P](c2ccccc2)(c2ccccc2)c2ccccc2)[P](c2ccccc2)(c2ccccc2)c2ccccc2)cc1"
+     }
+    ],
+    "비극성 방향족": [
+     {
+      "name": "톨루엔",
+      "smiles": "Cc1ccccc1"
+     }
+    ],
+    "알콕사이드": [
+     {
+      "name": "NaOtBu",
+      "smiles": "CC(C)(C)[O-].[Na+]"
+     }
+    ]
+   },
+   "category_agreement": {
+    "팔라듐 (포스핀 리간드)": {
+     "rank": 2,
+     "model_species": [
+      "Pd(PPh3)4"
+     ],
+     "literature_species": [
+      "Pd(PPh3)4"
+     ],
+     "exact_molecule_match": true
+    }
+   },
+   "missing_from_all_15": [
+    "비극성 방향족",
+    "알콕사이드"
+   ],
+   "literature_note": "Pd 원은 Pd(dba)2 이고 리간드는 rac-BINAP 이다. 본 사전에 Pd(dba)2/BINAP 항목이 없어 팔라듐 촉매 범주 대표값으로 Pd(PPh3)4 의 SMILES 를 넣었다. 따라서 이 행의 촉매는 '팔라듐 + 포스핀 리간드' 범주 비교로만 읽어야 하고 정확한 분자 일치로 읽으면 안 된다. 구조 일치 수준은 C 이므로 조건 비교도 참고용이다."
+  },
+  {
+   "reaction_id": "X004",
+   "example_id": "L09-EX6",
+   "structural_match_level": "C",
+   "condition_evidence_grade": "verbatim",
+   "literature_components": {
+    "구리": [
+     {
+      "name": "CuCl",
+      "smiles": "Cl[Cu]"
+     }
+    ],
+    "극성 비양성자성 (아마이드)": [
+     {
+      "name": "DMF",
+      "smiles": "CN(C)C=O"
+     }
+    ],
+    "탄산염": [
+     {
+      "name": "K2CO3",
+      "smiles": "O=C([O-])[O-].[K+].[K+]"
+     }
+    ]
+   },
+   "category_agreement": {
+    "극성 비양성자성 (아마이드)": {
+     "rank": 8,
+     "model_species": [
+      "DMF"
+     ],
+     "literature_species": [
+      "DMF"
+     ],
+     "exact_molecule_match": true
+    },
+    "탄산염": {
+     "rank": 11,
+     "model_species": [
+      "K2CO3"
+     ],
+     "literature_species": [
+      "K2CO3"
+     ],
+     "exact_molecule_match": true
+    }
+   },
+   "missing_from_all_15": [
+    "구리"
+   ],
+   "literature_note": "Cu 촉매 원팟. 구조 일치 수준 C (결합 2개를 한 번에 형성)."
+  },
+  {
+   "reaction_id": "X005",
+   "example_id": "L05-EX6",
+   "structural_match_level": "C",
+   "condition_evidence_grade": "summary_only",
+   "literature_components": {
+    "나이트릴": [
+     {
+      "name": "아세토나이트릴",
+      "smiles": "CC#N"
+     }
+    ],
+    "수산화물": [
+     {
+      "name": "KOH",
+      "smiles": "[K+].[OH-]"
+     }
+    ],
+    "나이트로소화 시약": [
+     {
+      "name": "NaNO2",
+      "smiles": "O=[N-]=O.[Na+]"
+     }
+    ]
+   },
+   "category_agreement": {
+    "수산화물": {
+     "rank": 1,
+     "model_species": [
+      "NaOH"
+     ],
+     "literature_species": [
+      "KOH"
+     ],
+     "exact_molecule_match": false
+    }
+   },
+   "missing_from_all_15": [
+    "나이트로소화 시약",
+    "나이트릴"
+   ],
+   "literature_note": "2,4-다이메틸아닐린을 NaNO2 로 다이아조화한 뒤 싸이올과 반응시킨다. 대상 반응 X005 는 아닐린과 싸이올을 직접 결합시키는 것으로 기재되어 있어 생성물이 다르다 (구조 일치 수준 C). 다만 '아닐린을 C-S 결합의 아릴 공여체로 쓰려면 다이아조화가 필요하다' 는 점을 보여주는 사례다."
+  }
+ ]
+}

@@ -1,0 +1,4 @@
+﻿synthex_route_id,validation_status,step_count,relation_to_aizynthfinder,exact_route_match,matched_reaction_count,unmatched_reaction_count,matched_aizynth_reaction_ids,reaction_classes,synthex_feasibility_category
+SX001,not_generated,0,비교 불가,,0,0,,,
+SX002,partial,1,일부 반응 일치,,1,0,X009,C-N 결합 형성,
+SX003,not_generated,0,비교 불가,,0,0,,,

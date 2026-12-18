@@ -1,0 +1,8 @@
+﻿molecule_id,name,canonical_smiles,inchikey,formula,mw,atom_count,heavy_atoms,formal_charge,multiplicity,rotatable_bonds,tier,reactions,role,selection_reason,status
+M01,acetic acid,CC(=O)O,QTBSBXVTEAMEQO-UHFFFAOYSA-N,C2H4O2,60.052,8,4,0,1,0,1,X009,reactant,반응 X009 의 reactant. 기존 reaction registry 의 canonical SMILES 를 그대로 썼다.,ok
+M02,4-aminophenol,Nc1ccc(O)cc1,PLIKAWJENQZMHA-UHFFFAOYSA-N,C6H7NO,109.128,15,8,0,1,0,1,X009,reactant,반응 X009 의 reactant. 기존 reaction registry 의 canonical SMILES 를 그대로 썼다.,ok
+M03,N-(4-hydroxyphenyl)acetamide,CC(=O)Nc1ccc(O)cc1,RZVAJINKPMORJF-UHFFFAOYSA-N,C8H9NO2,151.165,20,11,0,1,1,1,"X009, X003, X019",product,"반응 X009, X003, X019 의 product. 기존 reaction registry 의 canonical SMILES 를 그대로 썼다.",ok
+M04,COc1ccc(NC(C)=O)cc1,COc1ccc(NC(C)=O)cc1,XVAIDCNLVLTVFM-UHFFFAOYSA-N,C9H11NO2,165.192,23,12,0,1,2,1,X003,reactant,반응 X003 의 reactant. 기존 reaction registry 의 canonical SMILES 를 그대로 썼다.,ok
+M05,acetyl acetate,CC(=O)OC(C)=O,WFDIJRYMOXRFFG-UHFFFAOYSA-N,C4H6O3,102.089,13,7,0,1,0,1,X020,reactant,반응 X020 의 reactant. 기존 reaction registry 의 canonical SMILES 를 그대로 썼다.,ok
+M06,4-amino-3-bromophenol,Nc1ccc(O)cc1Br,JIRZAMLWKLMYLD-UHFFFAOYSA-N,C6H6BrNO,188.024,15,9,0,1,0,1,X020,reactant,반응 X020 의 reactant. 기존 reaction registry 의 canonical SMILES 를 그대로 썼다.,ok
+M07,N-(2-bromo-4-hydroxyphenyl)acetamide,CC(=O)Nc1ccc(O)cc1Br,UWFVPIONPFBCMV-UHFFFAOYSA-N,C8H8BrNO2,230.061,20,12,0,1,1,1,"X020, X019",product/reactant,"반응 X020, X019 의 product/reactant. 기존 reaction registry 의 canonical SMILES 를 그대로 썼다.",ok

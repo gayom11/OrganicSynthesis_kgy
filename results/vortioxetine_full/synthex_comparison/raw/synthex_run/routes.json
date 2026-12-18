@@ -1,0 +1,56 @@
+[
+  {
+    "failure": {
+      "category": "ServerError",
+      "message": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+    },
+    "status": "failed",
+    "strategy": "Palladium- or copper-catalyzed C-S cross-coupling between 2,4-dimethylbenzenethiol and 1-(2-bromophenyl)piperazine."
+  },
+  {
+    "route": {
+      "format_version": "routejson-1.0",
+      "metadata": {},
+      "steps": [
+        {
+          "conditions": "Palladium catalyst, phosphine ligand, strong base, elevated temperature in an aprotic solvent under inert atmosphere.",
+          "description": "Buchwald-Hartwig amination of 1-(2-bromophenylthio)-2,4-dimethylbenzene with piperazine",
+          "id": "S1",
+          "kind": "key",
+          "metadata": {},
+          "operations": [
+            {
+              "map_a": 12,
+              "map_b": 13,
+              "op": "break_bond"
+            },
+            {
+              "fragment_smiles": "*Br",
+              "map_idx": 12,
+              "op": "add_group",
+              "order": 1
+            },
+            {
+              "map_idx": 13,
+              "n": 1,
+              "op": "set_explicit_h"
+            }
+          ],
+          "rationale": "Disconnecting the aryl C-N bond via Buchwald-Hartwig amination directly reveals the coupling partners: (2-bromophenyl)(2,4-dimethylphenyl)sulfane and piperazine, as required by the strategy."
+        }
+      ],
+      "target": "[CH3:1][c:2]1[cH:3][cH:4][c:5]([S:6][c:7]2[cH:8][cH:9][cH:10][cH:11][c:12]2[N:13]2[CH2:14][CH2:15][NH:16][CH2:17][CH2:18]2)[c:19]([CH3:20])[cH:21]1"
+    },
+    "status": "ok",
+    "strategy": "Palladium-catalyzed Buchwald-Hartwig amination between piperazine and (2-bromophenyl)(2,4-dimethylphenyl)sulfane.",
+    "termination": "model_finished"
+  },
+  {
+    "failure": {
+      "category": "ServerError",
+      "message": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+    },
+    "status": "failed",
+    "strategy": "Piperazine ring construction via double nucleophilic displacement of bis(2-chloroethyl)amine hydrochloride with 2-((2,4-dimethylphenyl)thio)aniline."
+  }
+]

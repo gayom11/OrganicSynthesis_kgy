@@ -1,0 +1,29 @@
+{
+ "generated_at": "2026-12-17T12:24:45Z",
+ "method": "PM7",
+ "environment": "gas phase",
+ "formula": "ΔH = Σν ΔHf(생성물) − Σν ΔHf(반응물)",
+ "precondition": "원자 균형이 확인되고 모든 성분이 같은 방법·환경에서 수렴한 경우에만 계산했다.",
+ "reactions": [
+  {
+   "reaction_id": "X009",
+   "status": "skipped",
+   "reason": "균형 잡힌 반응식을 정의하지 않았다"
+  },
+  {
+   "reaction_id": "X003",
+   "status": "skipped",
+   "reason": "균형 잡힌 반응식을 정의하지 않았다"
+  },
+  {
+   "reaction_id": "X020",
+   "status": "skipped",
+   "reason": "균형 잡힌 반응식을 정의하지 않았다"
+  },
+  {
+   "reaction_id": "X019",
+   "status": "skipped",
+   "reason": "균형 잡힌 반응식을 정의하지 않았다"
+  }
+ ]
+}

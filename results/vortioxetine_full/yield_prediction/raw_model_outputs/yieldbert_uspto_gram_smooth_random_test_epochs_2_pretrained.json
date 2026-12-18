@@ -1,0 +1,3261 @@
+{
+  "generated_at": "2026-12-15T11:58:06+00:00",
+  "model": {
+    "model_name": "Yield-BERT (rxn_yields)",
+    "repository": "https://github.com/rxn4chemistry/rxn_yields",
+    "checkpoint": "uspto_gram_smooth_random_test_epochs_2_pretrained",
+    "checkpoint_path_relative": "trained_models\\uspto\\uspto_gram_smooth_random_test_epochs_2_pretrained\\checkpoint-19762-epoch-2",
+    "architecture": [
+      "BertForSequenceClassification"
+    ],
+    "num_labels": null,
+    "hidden_size": 256,
+    "num_hidden_layers": 12,
+    "vocab_size": 591,
+    "max_seq_length": 300
+  },
+  "author_recorded_metrics": {
+    "eval_loss": 0.7152796637992933,
+    "r2": 0.27713286996438113
+  },
+  "author_metrics_note": "체크포인트에 함께 저장된 eval_results.txt 의 값이다. 저자들이 USPTO 테스트 분할에서 기록한 성능이며, 이 작업에서 측정한 값이 아니다.",
+  "label_normalization": {
+    "training_formula": "(y - train_mean) / train_std",
+    "train_mean": null,
+    "train_std": null,
+    "constants_available": false,
+    "reason": "rxn_yields/data/uspto 에 README 만 있고 {experiment}_train_{split}.tsv 가 없다. README 는 IBM Box 주소를 가리킨다."
+  },
+  "output_semantics": {
+    "normalized_output_z": "정규화된 공간의 값이다. 수율 퍼센트가 아니다.",
+    "conversion_possible": false
+  },
+  "input_format": "reactants>>products",
+  "used_conditions": false,
+  "count": 357,
+  "elapsed_seconds": 2.23,
+  "z_distribution": {
+    "min": -1.519212,
+    "max": 0.89303,
+    "mean": -0.10712,
+    "sd": 0.516381,
+    "range_in_training_sd_units": 2.412243,
+    "spread_note": "z 는 학습 라벨의 표준편차 단위다. 전체 범위가 1 보다 작으면 모델이 입력을 거의 구분하지 못한다는 뜻이다."
+  },
+  "unknown_token_total": 0,
+  "predictions": [
+    {
+      "id": "X006::no_reagent",
+      "reaction_id": "X006",
+      "model_input": "ClCCNCCCl.Nc1ccccc1S>>Sc1ccccc1N1CCNCC1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -1.40706,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X019::no_reagent",
+      "reaction_id": "X019",
+      "model_input": "Cc1ccc(Sc2ccccc2N)c(C)c1.ClCCNCCCl>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -1.311386,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X005::no_reagent",
+      "reaction_id": "X005",
+      "model_input": "Cc1ccc(N)c(C)c1.Sc1ccccc1N1CCNCC1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.800822,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X020::no_reagent",
+      "reaction_id": "X020",
+      "model_input": "Cc1ccc(S)c(C)c1.Nc1ccccc1I>>Cc1ccc(Sc2ccccc2N)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.33328,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X004::no_reagent",
+      "reaction_id": "X004",
+      "model_input": "Brc1ccccc1N1CCNCC1.Cc1ccc(S)c(C)c1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.702173,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X089::no_reagent",
+      "reaction_id": "X089",
+      "model_input": "Cc1ccc(Sc2ccccc2[N+](=O)[O-])c(C)c1>>Cc1ccc(Sc2ccccc2N)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.637297,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X098::no_reagent",
+      "reaction_id": "X098",
+      "model_input": "Cc1ccc(Sc2ccccc2N2CCN(Cc3ccccc3)CC2)c(C)c1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.509662,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X009::no_reagent",
+      "reaction_id": "X009",
+      "model_input": "C1CNCCN1.Cc1ccc(Sc2ccccc2Br)c(C)c1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.464511,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X042::no_reagent",
+      "reaction_id": "X042",
+      "model_input": "BrCCNCCBr.Cc1ccc(Sc2ccccc2N)c(C)c1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -1.339652,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X076::no_reagent",
+      "reaction_id": "X076",
+      "model_input": "CC(C)(C)OC(=O)N1CCNCC1.Cc1ccc(Sc2ccccc2Br)c(C)c1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.29844,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X307::no_reagent",
+      "reaction_id": "X307",
+      "model_input": "C1CNCCN1.Cc1ccc(Sc2ccccc2OS(=O)(=O)C(F)(F)F)c(C)c1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.477612,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X043::no_reagent",
+      "reaction_id": "X043",
+      "model_input": "C1CNCCN1.Cc1ccc(Sc2ccccc2Cl)c(C)c1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.599451,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X067::no_reagent",
+      "reaction_id": "X067",
+      "model_input": "C1CNCCN1.Cc1ccc(Sc2ccccc2I)c(C)c1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.402265,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X260::no_reagent",
+      "reaction_id": "X260",
+      "model_input": "O=S(=O)(O)Cl.O=[N+]([O-])c1ccccc1>>O=[N+]([O-])c1ccc(S(=O)(=O)Cl)cc1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.460336,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X270::no_reagent",
+      "reaction_id": "X270",
+      "model_input": "O=S(Cl)Cl.OCCN(CCCl)c1ccccc1S>>Sc1ccccc1N(CCCl)CCCl",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.525287,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X031::no_reagent",
+      "reaction_id": "X031",
+      "model_input": "C1CNCCN1.Cc1ccc(Sc2ccccc2F)c(C)c1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.247653,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X090::no_reagent",
+      "reaction_id": "X090",
+      "model_input": "Cc1ccc(Cl)c(C)c1.O=[N+]([O-])c1ccccc1S>>Cc1ccc(Sc2ccccc2[N+](=O)[O-])c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.071023,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X091::no_reagent",
+      "reaction_id": "X091",
+      "model_input": "Cc1ccc(S)c(C)c1.O=[N+]([O-])c1ccccc1Cl>>Cc1ccc(Sc2ccccc2[N+](=O)[O-])c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.121121,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X107::no_reagent",
+      "reaction_id": "X107",
+      "model_input": "CCOC(=O)N1CCN(c2ccccc2Sc2ccc(C)cc2C)CC1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.595068,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X137::no_reagent",
+      "reaction_id": "X137",
+      "model_input": "CCCCOC(=O)N1CCN(c2ccccc2Sc2ccc(C)cc2C)CC1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.542622,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X030::no_reagent",
+      "reaction_id": "X030",
+      "model_input": "Cc1ccc(I)c(C)c1.Sc1ccccc1N1CCNCC1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.395593,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X054::no_reagent",
+      "reaction_id": "X054",
+      "model_input": "Cc1ccc(Sc2ccccc2N2CCNC(=O)C2)c(C)c1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.308899,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X141::no_reagent",
+      "reaction_id": "X141",
+      "model_input": "Cc1ccc(Sc2ccccc2N2CCN(C(=O)c3ccccc3)CC2)c(C)c1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.606254,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X243::no_reagent",
+      "reaction_id": "X243",
+      "model_input": "Cc1ccc(S(=O)(=O)N2CCN(c3ccccc3Sc3ccc(C)cc3C)CC2)cc1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.633641,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X245::no_reagent",
+      "reaction_id": "X245",
+      "model_input": "Cc1ccc(S(=O)(=O)N(CCO)CCCl)cc1.O=S(Cl)Cl>>Cc1ccc(S(=O)(=O)N(CCCl)CCCl)cc1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.762616,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X278::no_reagent",
+      "reaction_id": "X278",
+      "model_input": "O=S(Cl)Cl.OCCN(CCCl)c1ccccc1I>>ClCCN(CCCl)c1ccccc1I",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.338071,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X115::no_reagent",
+      "reaction_id": "X115",
+      "model_input": "Cc1ccc(Sc2ccccc2N2CCN(C=O)CC2)c(C)c1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.229532,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X257::no_reagent",
+      "reaction_id": "X257",
+      "model_input": "Cc1ccc(Sc2ccccc2N2CCN(S(=O)(=O)c3ccc([N+](=O)[O-])cc3)CC2)c(C)c1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.450831,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X264::no_reagent",
+      "reaction_id": "X264",
+      "model_input": "C1CNCCN1.O=[N+]([O-])c1ccc(S(=O)(=O)Cl)cc1>>O=[N+]([O-])c1ccc(S(=O)(=O)N2CCNCC2)cc1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.128227,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X010::no_reagent",
+      "reaction_id": "X010",
+      "model_input": "Cc1ccc(I)c(C)c1.Sc1ccccc1Br>>Cc1ccc(Sc2ccccc2Br)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.369934,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X056::no_reagent",
+      "reaction_id": "X056",
+      "model_input": "C1CNCCN1.Cc1ccc(Sc2ccccc2)c(C)c1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -1.054341,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X075::no_reagent",
+      "reaction_id": "X075",
+      "model_input": "Cc1ccc(Br)c(C)c1.Sc1ccccc1N1CCNCC1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.757243,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X077::no_reagent",
+      "reaction_id": "X077",
+      "model_input": "Cc1ccc(S)c(C)c1.Ic1ccccc1N1CCNCC1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.936141,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X082::no_reagent",
+      "reaction_id": "X082",
+      "model_input": "Cc1ccc(Sc2ccccc2N2CCNCC2=O)c(C)c1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.408287,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X084::no_reagent",
+      "reaction_id": "X084",
+      "model_input": "Sc1ccccc1N1CCN(Cc2ccccc2)CC1>>Sc1ccccc1N1CCNCC1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.158625,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X078::no_reagent",
+      "reaction_id": "X078",
+      "model_input": "ClCCNCCCl.Nc1ccccc1I>>Ic1ccccc1N1CCNCC1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -1.456873,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X080::no_reagent",
+      "reaction_id": "X080",
+      "model_input": "Cc1ccc(Cl)c(C)c1.Sc1ccccc1N1CCNCC1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.700923,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X081::no_reagent",
+      "reaction_id": "X081",
+      "model_input": "Cc1ccc(F)c(C)c1.Sc1ccccc1N1CCNCC1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.298115,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X085::no_reagent",
+      "reaction_id": "X085",
+      "model_input": "ClCCN(CCCl)Cc1ccccc1.Nc1ccccc1S>>Sc1ccccc1N1CCN(Cc2ccccc2)CC1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -1.288944,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X087::no_reagent",
+      "reaction_id": "X087",
+      "model_input": "Fc1ccccc1S.O=C1CNCCN1>>O=C1CN(c2ccccc2S)CCN1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -1.166868,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X162::no_reagent",
+      "reaction_id": "X162",
+      "model_input": "CC(C)(C)OC(=O)N1CCNC(=O)C1.Sc1ccccc1I>>CC(C)(C)OC(=O)N1CCN(c2ccccc2S)C(=O)C1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.745675,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X254::no_reagent",
+      "reaction_id": "X254",
+      "model_input": "Cc1ccc(OS(=O)(=O)C(F)(F)F)c(C)c1.Sc1ccccc1N1CCNCC1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.09492,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X269::no_reagent",
+      "reaction_id": "X269",
+      "model_input": "NCc1ccccc1.Sc1ccccc1N(CCCl)CCCl>>Sc1ccccc1N1CCN(Cc2ccccc2)CC1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -1.168597,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X161::no_reagent",
+      "reaction_id": "X161",
+      "model_input": "CC(C)(C)OC(=O)N1CCN(c2ccccc2S)C(=O)C1>>O=C1CNCCN1c1ccccc1S",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.625851,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X255::no_reagent",
+      "reaction_id": "X255",
+      "model_input": "Cc1ccc(O)c(C)c1.O=S(=O)(OS(=O)(=O)C(F)(F)F)C(F)(F)F>>Cc1ccc(OS(=O)(=O)C(F)(F)F)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.790621,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X272::no_reagent",
+      "reaction_id": "X272",
+      "model_input": "Cc1ccc(S(=O)(=O)N2CCN(c3ccccc3S)CC2)cc1>>Sc1ccccc1N1CCNCC1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.503266,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X246::no_reagent",
+      "reaction_id": "X246",
+      "model_input": "Cc1ccc(S(=O)(=O)Cl)cc1.OCCNCCCl>>Cc1ccc(S(=O)(=O)N(CCO)CCCl)cc1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.015368,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X271::no_reagent",
+      "reaction_id": "X271",
+      "model_input": "O=S(Cl)Cl.OCCN(CCO)c1ccccc1S>>OCCN(CCCl)c1ccccc1S",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.476537,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X274::no_reagent",
+      "reaction_id": "X274",
+      "model_input": "O=[N+]([O-])c1ccc(S(=O)(=O)N2CCN(c3ccccc3S)CC2)cc1>>Sc1ccccc1N1CCNCC1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.528734,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X275::no_reagent",
+      "reaction_id": "X275",
+      "model_input": "Fc1ccccc1S.O=[N+]([O-])c1ccc(S(=O)(=O)N2CCNCC2)cc1>>O=[N+]([O-])c1ccc(S(=O)(=O)N2CCN(c3ccccc3S)CC2)cc1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -1.194432,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X282::no_reagent",
+      "reaction_id": "X282",
+      "model_input": "Cc1ccc(S)c(C)c1.ClCCN(CCCl)c1ccccc1I>>Cc1ccc(Sc2ccccc2N(CCCl)CCCl)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.445635,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X336::no_reagent",
+      "reaction_id": "X336",
+      "model_input": "O=CO.Sc1ccccc1N1CCNCC1>>O=CN1CCN(c2ccccc2S)CC1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.456389,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X117::no_reagent",
+      "reaction_id": "X117",
+      "model_input": "Cc1ccc(Sc2ccccc2N2CCN(C(=O)OCc3ccccc3)CC2)c(C)c1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.645391,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X149::no_reagent",
+      "reaction_id": "X149",
+      "model_input": "Cc1ccc(Sc2ccccc2N2CCN(C(=O)O)CC2)c(C)c1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.289786,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X186::no_reagent",
+      "reaction_id": "X186",
+      "model_input": "Cc1ccc(S)c(C)c1.Oc1ccccc1I>>Cc1ccc(Sc2ccccc2O)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.537719,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X247::no_reagent",
+      "reaction_id": "X247",
+      "model_input": "Cc1ccccc1.O=S(=O)(O)Cl>>Cc1ccc(S(=O)(=O)Cl)cc1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.423591,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X276::no_reagent",
+      "reaction_id": "X276",
+      "model_input": "Cc1ccc(S(=O)(=O)N(CCCl)CCCl)cc1.Nc1ccccc1S>>Cc1ccc(S(=O)(=O)N2CCN(c3ccccc3S)CC2)cc1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -1.425685,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X007::no_reagent",
+      "reaction_id": "X007",
+      "model_input": "C1CNCCN1.Sc1ccccc1Br>>Sc1ccccc1N1CCNCC1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.890423,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X008::no_reagent",
+      "reaction_id": "X008",
+      "model_input": "C1CNCCN1.Fc1ccccc1S>>Sc1ccccc1N1CCNCC1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.782926,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X057::no_reagent",
+      "reaction_id": "X057",
+      "model_input": "Cc1ccc(I)c(C)c1.Sc1ccccc1>>Cc1ccc(Sc2ccccc2)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.202809,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X062::no_reagent",
+      "reaction_id": "X062",
+      "model_input": "Cc1ccc(S)c(C)c1.Ic1ccccc1>>Cc1ccc(Sc2ccccc2)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.155173,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X157::no_reagent",
+      "reaction_id": "X157",
+      "model_input": "CCOC(=O)N1CCN(c2ccccc2S)CC1>>Sc1ccccc1N1CCNCC1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.427145,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X158::no_reagent",
+      "reaction_id": "X158",
+      "model_input": "CCOC(=O)Cl.CN1CCN(c2ccccc2S)CC1>>CCOC(=O)N1CCN(c2ccccc2S)CC1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.176332,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X159::no_reagent",
+      "reaction_id": "X159",
+      "model_input": "CN(CCCl)CCCl.Nc1ccccc1S>>CN1CCN(c2ccccc2S)CC1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -1.519212,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X208::no_reagent",
+      "reaction_id": "X208",
+      "model_input": "O=C(Cl)c1ccccc1.Sc1ccccc1N1CCNCC1>>O=C(c1ccccc1)N1CCN(c2ccccc2S)CC1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.187986,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X244::no_reagent",
+      "reaction_id": "X244",
+      "model_input": "Cc1ccc(S(=O)(=O)N(CCCl)CCCl)cc1.Cc1ccc(Sc2ccccc2N)c(C)c1>>Cc1ccc(S(=O)(=O)N2CCN(c3ccccc3Sc3ccc(C)cc3C)CC2)cc1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -1.378999,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X277::no_reagent",
+      "reaction_id": "X277",
+      "model_input": "ClCCN(CCCl)c1ccccc1I.NCc1ccccc1>>Ic1ccccc1N1CCN(Cc2ccccc2)CC1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.963223,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X279::no_reagent",
+      "reaction_id": "X279",
+      "model_input": "O=S(Cl)Cl.OCCN(CCO)c1ccccc1I>>OCCN(CCCl)c1ccccc1I",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.573209,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X289::no_reagent",
+      "reaction_id": "X289",
+      "model_input": "I.Nc1ccccc1Br>>Brc1ccccc1I",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.135561,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X309::no_reagent",
+      "reaction_id": "X309",
+      "model_input": "Cc1ccc(Sc2ccccc2O)c(C)c1.O=S(=O)(N(c1ccccc1)S(=O)(=O)C(F)(F)F)C(F)(F)F>>Cc1ccc(Sc2ccccc2OS(=O)(=O)C(F)(F)F)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.800747,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X037::no_reagent",
+      "reaction_id": "X037",
+      "model_input": "Cc1ccc(I)c(C)c1.Fc1ccccc1S>>Cc1ccc(Sc2ccccc2F)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.183783,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X086::no_reagent",
+      "reaction_id": "X086",
+      "model_input": "O=C1CN(c2ccccc2S)CCN1>>Sc1ccccc1N1CCNCC1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.22967,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X160::no_reagent",
+      "reaction_id": "X160",
+      "model_input": "O=C1CNCCN1c1ccccc1S>>Sc1ccccc1N1CCNCC1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.185738,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X173::no_reagent",
+      "reaction_id": "X173",
+      "model_input": "CCOC(=O)Cl.Sc1ccccc1N1CCNCC1>>CCOC(=O)N1CCN(c2ccccc2S)CC1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.335947,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X286::no_reagent",
+      "reaction_id": "X286",
+      "model_input": "Cc1ccc(O)c(C)c1.O=S(=O)(N(c1ccccc1)S(=O)(=O)C(F)(F)F)C(F)(F)F>>Cc1ccc(OS(=O)(=O)C(F)(F)F)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.561522,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X288::no_reagent",
+      "reaction_id": "X288",
+      "model_input": "Brc1ccccc1I.Cc1ccc(S)c(C)c1>>Cc1ccc(Sc2ccccc2Br)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.290302,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X334::no_reagent",
+      "reaction_id": "X334",
+      "model_input": "O=COP(=O)(O)O>>O=CO",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.185695,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X088::no_reagent",
+      "reaction_id": "X088",
+      "model_input": "Cc1ccc(Sc2ccccc2)c(C)c1.O=C1CCC(=O)N1Br>>Cc1ccc(Sc2ccccc2Br)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.231615,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X092::no_reagent",
+      "reaction_id": "X092",
+      "model_input": "Cc1ccc(Sc2ccccc2NC(=O)OC(C)(C)C)c(C)c1>>Cc1ccc(Sc2ccccc2N)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.867899,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X259::no_reagent",
+      "reaction_id": "X259",
+      "model_input": "O=[N+]([O-])c1ccc(S(=O)(=O)Cl)cc1.Sc1ccccc1N1CCNCC1>>O=[N+]([O-])c1ccc(S(=O)(=O)N2CCN(c3ccccc3S)CC2)cc1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.206551,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X280::no_reagent",
+      "reaction_id": "X280",
+      "model_input": "Cc1ccc(Sc2ccccc2N(CCCl)CCCl)c(C)c1.NCc1ccccc1>>Cc1ccc(Sc2ccccc2N2CCN(Cc3ccccc3)CC2)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.857825,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X281::no_reagent",
+      "reaction_id": "X281",
+      "model_input": "Cc1ccc(I)c(C)c1.Sc1ccccc1N(CCCl)CCCl>>Cc1ccc(Sc2ccccc2N(CCCl)CCCl)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.182598,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X284::no_reagent",
+      "reaction_id": "X284",
+      "model_input": "CCCCOC(N)=O.Cc1ccc(Sc2ccccc2N(CCCl)CCCl)c(C)c1>>CCCCOC(=O)N1CCN(c2ccccc2Sc2ccc(C)cc2C)CC1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.818483,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X287::no_reagent",
+      "reaction_id": "X287",
+      "model_input": "BrBr.Cc1ccc(Sc2ccccc2)c(C)c1>>Cc1ccc(Sc2ccccc2Br)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.212885,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X311::no_reagent",
+      "reaction_id": "X311",
+      "model_input": "O=S(=O)(OS(=O)(=O)C(F)(F)F)C(F)(F)F.Oc1ccccc1S>>O=S(=O)(Oc1ccccc1S)C(F)(F)F",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.380592,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X327::no_reagent",
+      "reaction_id": "X327",
+      "model_input": "Br.Cc1ccc(Sc2ccccc2N)c(C)c1>>Cc1ccc(Sc2ccccc2Br)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.258652,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X049::no_reagent",
+      "reaction_id": "X049",
+      "model_input": "Cc1ccc(S)c(C)c1.Clc1ccccc1I>>Cc1ccc(Sc2ccccc2Cl)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.124748,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X099::no_reagent",
+      "reaction_id": "X099",
+      "model_input": "Cc1ccc(S)c(C)c1.Ic1ccccc1N1CCN(Cc2ccccc2)CC1>>Cc1ccc(Sc2ccccc2N2CCN(Cc3ccccc3)CC2)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.321031,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X100::no_reagent",
+      "reaction_id": "X100",
+      "model_input": "ClCCN(CCCl)Cc1ccccc1.Nc1ccccc1I>>Ic1ccccc1N1CCN(Cc2ccccc2)CC1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -1.258031,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X102::no_reagent",
+      "reaction_id": "X102",
+      "model_input": "Cc1ccc(F)c(C)c1.Sc1ccccc1N1CCN(Cc2ccccc2)CC1>>Cc1ccc(Sc2ccccc2N2CCN(Cc3ccccc3)CC2)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.114678,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X103::no_reagent",
+      "reaction_id": "X103",
+      "model_input": "Cc1ccc(I)c(C)c1.Sc1ccccc1N1CCN(Cc2ccccc2)CC1>>Cc1ccc(Sc2ccccc2N2CCN(Cc3ccccc3)CC2)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.04311,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X104::no_reagent",
+      "reaction_id": "X104",
+      "model_input": "Cc1ccc(N)c(C)c1.Sc1ccccc1N1CCN(Cc2ccccc2)CC1>>Cc1ccc(Sc2ccccc2N2CCN(Cc3ccccc3)CC2)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.586407,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X153::no_reagent",
+      "reaction_id": "X153",
+      "model_input": "Ic1ccccc1N1CCN(Cc2ccccc2)CC1>>Ic1ccccc1N1CCNCC1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.277437,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X171::no_reagent",
+      "reaction_id": "X171",
+      "model_input": "CN(CCCl)CCCl.Nc1ccccc1I>>CN1CCN(c2ccccc2I)CC1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -1.477911,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X187::no_reagent",
+      "reaction_id": "X187",
+      "model_input": "Cc1ccc(I)c(C)c1.Oc1ccccc1S>>Cc1ccc(Sc2ccccc2O)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.393579,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X201::no_reagent",
+      "reaction_id": "X201",
+      "model_input": "CCCCOC(=O)Cl.Sc1ccccc1N1CCNCC1>>CCCCOC(=O)N1CCN(c2ccccc2S)CC1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.297568,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X221::no_reagent",
+      "reaction_id": "X221",
+      "model_input": "O=C(OCc1ccccc1)N1CCN(c2ccccc2I)CC1>>Ic1ccccc1N1CCNCC1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.658675,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X222::no_reagent",
+      "reaction_id": "X222",
+      "model_input": "Ic1ccccc1N1CCN(Cc2ccccc2)CC1.O=C(Cl)OCc1ccccc1>>O=C(OCc1ccccc1)N1CCN(c2ccccc2I)CC1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.023872,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X251::no_reagent",
+      "reaction_id": "X251",
+      "model_input": "Cc1ccc(S(=O)(=O)Cl)cc1.Sc1ccccc1N1CCNCC1>>Cc1ccc(S(=O)(=O)N2CCN(c3ccccc3S)CC2)cc1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.018683,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X292::no_reagent",
+      "reaction_id": "X292",
+      "model_input": "O=S(=O)(OS(=O)(=O)C(F)(F)F)C(F)(F)F.Oc1ccccc1F>>O=S(=O)(Oc1ccccc1F)C(F)(F)F",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.741525,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X294::no_reagent",
+      "reaction_id": "X294",
+      "model_input": "O=S(=O)(OS(=O)(=O)C(F)(F)F)C(F)(F)F.Oc1ccccc1Cl>>O=S(=O)(Oc1ccccc1Cl)C(F)(F)F",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.76273,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X301::no_reagent",
+      "reaction_id": "X301",
+      "model_input": "Nc1cccc(N(S(=O)(=O)C(F)(F)F)S(=O)(=O)C(F)(F)F)c1>>O=S(=O)(N(c1ccccc1)S(=O)(=O)C(F)(F)F)C(F)(F)F",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.28464,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X302::no_reagent",
+      "reaction_id": "X302",
+      "model_input": "Nc1ccccc1N(S(=O)(=O)C(F)(F)F)S(=O)(=O)C(F)(F)F>>O=S(=O)(N(c1ccccc1)S(=O)(=O)C(F)(F)F)C(F)(F)F",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.062879,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X323::no_reagent",
+      "reaction_id": "X323",
+      "model_input": "Cc1ccc(S)c(C)c1.O=S(=O)(Oc1ccccc1N1CCNCC1)C(F)(F)F>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.612774,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X011::no_reagent",
+      "reaction_id": "X011",
+      "model_input": "Cc1ccc(S)c(C)c1.Nc1ccccc1Br>>Cc1ccc(Sc2ccccc2Br)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.278552,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X012::no_reagent",
+      "reaction_id": "X012",
+      "model_input": "Cc1ccc(Br)c(C)c1.Sc1ccccc1Br>>Cc1ccc(Sc2ccccc2Br)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.004325,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X013::no_reagent",
+      "reaction_id": "X013",
+      "model_input": "Cc1ccc(S)c(C)c1.Fc1ccccc1Br>>Cc1ccc(Sc2ccccc2Br)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.171451,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X014::no_reagent",
+      "reaction_id": "X014",
+      "model_input": "Cc1ccc(S)c(C)c1.Clc1ccccc1Br>>Cc1ccc(Sc2ccccc2Br)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.375437,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X015::no_reagent",
+      "reaction_id": "X015",
+      "model_input": "Cc1ccc(N)c(C)c1.Sc1ccccc1Br>>Cc1ccc(Sc2ccccc2Br)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.404295,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X016::no_reagent",
+      "reaction_id": "X016",
+      "model_input": "Brc1ccccc1Br.Cc1ccc(S)c(C)c1>>Cc1ccc(Sc2ccccc2Br)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.15404,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X017::no_reagent",
+      "reaction_id": "X017",
+      "model_input": "Cc1ccc(F)c(C)c1.Sc1ccccc1Br>>Cc1ccc(Sc2ccccc2Br)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.241709,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X018::no_reagent",
+      "reaction_id": "X018",
+      "model_input": "Cc1ccc(Cl)c(C)c1.Sc1ccccc1Br>>Cc1ccc(Sc2ccccc2Br)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.07451,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X021::no_reagent",
+      "reaction_id": "X021",
+      "model_input": "Cc1ccc(S)c(C)c1.Nc1ccccc1Cl>>Cc1ccc(Sc2ccccc2N)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.699814,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X022::no_reagent",
+      "reaction_id": "X022",
+      "model_input": "Cc1ccc(S)c(C)c1.Nc1ccccc1F>>Cc1ccc(Sc2ccccc2N)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.487091,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X023::no_reagent",
+      "reaction_id": "X023",
+      "model_input": "Cc1ccc(Br)c(C)c1.Nc1ccccc1S>>Cc1ccc(Sc2ccccc2N)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.356485,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X024::no_reagent",
+      "reaction_id": "X024",
+      "model_input": "Cc1ccc(N)c(C)c1.Nc1ccccc1S>>Cc1ccc(Sc2ccccc2N)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.658617,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X025::no_reagent",
+      "reaction_id": "X025",
+      "model_input": "Cc1ccc(I)c(C)c1.Nc1ccccc1S>>Cc1ccc(Sc2ccccc2N)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.062605,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X026::no_reagent",
+      "reaction_id": "X026",
+      "model_input": "Cc1ccc(Cl)c(C)c1.Nc1ccccc1S>>Cc1ccc(Sc2ccccc2N)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.24903,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X027::no_reagent",
+      "reaction_id": "X027",
+      "model_input": "Cc1ccc(F)c(C)c1.Nc1ccccc1S>>Cc1ccc(Sc2ccccc2N)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.074876,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X028::no_reagent",
+      "reaction_id": "X028",
+      "model_input": "Cc1ccc(S)c(C)c1.Nc1ccccc1Br>>Cc1ccc(Sc2ccccc2N)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.549048,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X029::no_reagent",
+      "reaction_id": "X029",
+      "model_input": "Cc1ccc(S)c(C)c1.Nc1ccccc1N>>Cc1ccc(Sc2ccccc2N)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.71924,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X032::no_reagent",
+      "reaction_id": "X032",
+      "model_input": "Cc1ccc(S)c(C)c1.Fc1ccccc1I>>Cc1ccc(Sc2ccccc2F)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.079995,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X071::no_reagent",
+      "reaction_id": "X071",
+      "model_input": "Cc1ccc(I)c(C)c1.Sc1ccccc1I>>Cc1ccc(Sc2ccccc2I)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.271351,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X093::no_reagent",
+      "reaction_id": "X093",
+      "model_input": "CC(C)(C)OC(=O)Nc1ccccc1S.Cc1ccc(I)c(C)c1>>Cc1ccc(Sc2ccccc2NC(=O)OC(C)(C)C)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.318576,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X094::no_reagent",
+      "reaction_id": "X094",
+      "model_input": "CC(=O)Nc1ccccc1Sc1ccc(C)cc1C>>Cc1ccc(Sc2ccccc2N)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.48966,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X095::no_reagent",
+      "reaction_id": "X095",
+      "model_input": "CC(=O)Nc1ccccc1S.Cc1ccc(I)c(C)c1>>CC(=O)Nc1ccccc1Sc1ccc(C)cc1C",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.175425,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X096::no_reagent",
+      "reaction_id": "X096",
+      "model_input": "Cc1ccc(Sc2ccccc2C(=O)O)c(C)c1.[N-]=[N+]=NP(=O)(c1ccccc1)c1ccccc1>>Cc1ccc(Sc2ccccc2N)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.063352,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X097::no_reagent",
+      "reaction_id": "X097",
+      "model_input": "Cc1ccc(S)c(C)c1.O=C(O)c1ccccc1Br>>Cc1ccc(Sc2ccccc2C(=O)O)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.112642,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X118::no_reagent",
+      "reaction_id": "X118",
+      "model_input": "Cc1ccc(Sc2ccccc2Br)c(C)c1.O=C(OCc1ccccc1)N1CCNCC1>>Cc1ccc(Sc2ccccc2N2CCN(C(=O)OCc3ccccc3)CC2)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.205584,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X130::no_reagent",
+      "reaction_id": "X130",
+      "model_input": "Cc1ccc(Sc2ccccc2Br)c(C)c1.O=C1CNCCN1>>Cc1ccc(Sc2ccccc2N2CCNC(=O)C2)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.332372,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X131::no_reagent",
+      "reaction_id": "X131",
+      "model_input": "Cc1ccc(Sc2ccccc2F)c(C)c1.O=C1CNCCN1>>Cc1ccc(Sc2ccccc2N2CCNC(=O)C2)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.281816,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X150::no_reagent",
+      "reaction_id": "X150",
+      "model_input": "Cc1ccc(Sc2ccccc2Br)c(C)c1.O=C(O)N1CCNCC1>>Cc1ccc(Sc2ccccc2N2CCN(C(=O)O)CC2)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.007883,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X163::no_reagent",
+      "reaction_id": "X163",
+      "model_input": "CC(C)(C)OC(=O)Nc1ccccc1I.Cc1ccc(S)c(C)c1>>Cc1ccc(Sc2ccccc2NC(=O)OC(C)(C)C)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.316498,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X164::no_reagent",
+      "reaction_id": "X164",
+      "model_input": "CC(C)(C)OC(=O)OC(=O)OC(C)(C)C.Nc1ccccc1I>>CC(C)(C)OC(=O)Nc1ccccc1I",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.439563,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X165::no_reagent",
+      "reaction_id": "X165",
+      "model_input": "Cc1ccc(Sc2ccccc2N)c(C)c1.ClCCN(CCCl)Cc1ccccc1>>Cc1ccc(Sc2ccccc2N2CCN(Cc3ccccc3)CC2)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -1.115831,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X170::no_reagent",
+      "reaction_id": "X170",
+      "model_input": "CN1CCN(c2ccccc2I)CC1.Cc1ccc(S)c(C)c1>>Cc1ccc(Sc2ccccc2N2CCN(C)CC2)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.160484,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X179::no_reagent",
+      "reaction_id": "X179",
+      "model_input": "CCOC(=O)Cl.Cc1ccc(Sc2ccccc2N2CCN(Cc3ccccc3)CC2)c(C)c1>>CCOC(=O)N1CCN(c2ccccc2Sc2ccc(C)cc2C)CC1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.521433,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X184::no_reagent",
+      "reaction_id": "X184",
+      "model_input": "Cc1ccc(Sc2ccccc2OC(=O)Cl)c(C)c1>>Cc1ccc(Sc2ccccc2Cl)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.476928,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X185::no_reagent",
+      "reaction_id": "X185",
+      "model_input": "Cc1ccc(Sc2ccccc2O)c(C)c1.O=C(Cl)Cl>>Cc1ccc(Sc2ccccc2OC(=O)Cl)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.881088,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X199::no_reagent",
+      "reaction_id": "X199",
+      "model_input": "CCCCOC(=O)N(CCCl)CCCl.Cc1ccc(Sc2ccccc2N)c(C)c1>>CCCCOC(=O)N1CCN(c2ccccc2Sc2ccc(C)cc2C)CC1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -1.47527,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X214::no_reagent",
+      "reaction_id": "X214",
+      "model_input": "Cc1ccc(S)c(C)c1.O=C(c1ccccc1)N1CCN(c2ccccc2I)CC1>>Cc1ccc(Sc2ccccc2N2CCN(C(=O)c3ccccc3)CC2)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.148515,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X215::no_reagent",
+      "reaction_id": "X215",
+      "model_input": "Ic1ccccc1N1CCNCC1.O=C(Cl)c1ccccc1>>O=C(c1ccccc1)N1CCN(c2ccccc2I)CC1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.137524,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X237::no_reagent",
+      "reaction_id": "X237",
+      "model_input": "Cc1ccc(Sc2ccccc2NC(=O)CNCCO)c(C)c1>>Cc1ccc(Sc2ccccc2N2CCNCC2=O)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.436005,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X238::no_reagent",
+      "reaction_id": "X238",
+      "model_input": "Cc1ccc(Sc2ccccc2N)c(C)c1.NCCO.O=C(Cl)CCl>>Cc1ccc(Sc2ccccc2NC(=O)CNCCO)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.921098,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X263::no_reagent",
+      "reaction_id": "X263",
+      "model_input": "Cc1ccc(Sc2ccccc2F)c(C)c1.O=[N+]([O-])c1ccc(S(=O)(=O)N2CCNCC2)cc1>>Cc1ccc(Sc2ccccc2N2CCN(S(=O)(=O)c3ccc([N+](=O)[O-])cc3)CC2)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.476654,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X265::no_reagent",
+      "reaction_id": "X265",
+      "model_input": "Cc1ccc(Sc2ccccc2Cl)c(C)c1.O=[N+]([O-])c1ccc(S(=O)(=O)N2CCNCC2)cc1>>Cc1ccc(Sc2ccccc2N2CCN(S(=O)(=O)c3ccc([N+](=O)[O-])cc3)CC2)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.614921,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X273::no_reagent",
+      "reaction_id": "X273",
+      "model_input": "Cc1ccc(S(N)(=O)=O)cc1.Sc1ccccc1N(CCCl)CCCl>>Cc1ccc(S(=O)(=O)N2CCN(c3ccccc3S)CC2)cc1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -1.449796,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X283::no_reagent",
+      "reaction_id": "X283",
+      "model_input": "Cc1ccc(S(N)(=O)=O)cc1.Cc1ccc(Sc2ccccc2N(CCCl)CCCl)c(C)c1>>Cc1ccc(S(=O)(=O)N2CCN(c3ccccc3Sc3ccc(C)cc3C)CC2)cc1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -1.165306,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X285::no_reagent",
+      "reaction_id": "X285",
+      "model_input": "Cc1ccc(Sc2ccccc2N(CCCl)CCCl)c(C)c1.NC(=O)O>>Cc1ccc(Sc2ccccc2N2CCN(C(=O)O)CC2)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.572993,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X296::no_reagent",
+      "reaction_id": "X296",
+      "model_input": "Cc1ccc(Sc2ccccc2N2CCN(C#N)CC2)c(C)c1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.137087,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X300::no_reagent",
+      "reaction_id": "X300",
+      "model_input": "Nc1ccc(N(S(=O)(=O)C(F)(F)F)S(=O)(=O)C(F)(F)F)cc1>>O=S(=O)(N(c1ccccc1)S(=O)(=O)C(F)(F)F)C(F)(F)F",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.206043,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X304::no_reagent",
+      "reaction_id": "X304",
+      "model_input": "II.Ic1ccccc1>>Ic1ccccc1I",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.082681,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X305::no_reagent",
+      "reaction_id": "X305",
+      "model_input": "Cc1ccc(Sc2ccccc2)c(C)c1.II>>Cc1ccc(Sc2ccccc2I)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.173223,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X308::no_reagent",
+      "reaction_id": "X308",
+      "model_input": "Cc1ccc(Sc2ccccc2O)c(C)c1.O=S(=O)(OS(=O)(=O)C(F)(F)F)C(F)(F)F>>Cc1ccc(Sc2ccccc2OS(=O)(=O)C(F)(F)F)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.89303,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X320::no_reagent",
+      "reaction_id": "X320",
+      "model_input": "O=S(=O)(OS(=O)(=O)C(F)(F)F)C(F)(F)F.Oc1ccccc1Br>>O=S(=O)(Oc1ccccc1Br)C(F)(F)F",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.82173,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X328::no_reagent",
+      "reaction_id": "X328",
+      "model_input": "Cc1ccc(Sc2ccccc2N)c(C)c1.F>>Cc1ccc(Sc2ccccc2F)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.100456,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X329::no_reagent",
+      "reaction_id": "X329",
+      "model_input": "Cc1ccc(Sc2ccccc2N)c(C)c1.Cl>>Cc1ccc(Sc2ccccc2Cl)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.344244,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X332::no_reagent",
+      "reaction_id": "X332",
+      "model_input": "Cc1ccc(S)c(C)c1.O=CN1CCN(c2ccccc2I)CC1>>Cc1ccc(Sc2ccccc2N2CCN(C=O)CC2)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.172191,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X333::no_reagent",
+      "reaction_id": "X333",
+      "model_input": "Ic1ccccc1N1CCNCC1.O=CO>>O=CN1CCN(c2ccccc2I)CC1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.299829,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X335::no_reagent",
+      "reaction_id": "X335",
+      "model_input": "Cc1ccc(N)c(C)c1.O=CN1CCN(c2ccccc2S)CC1>>Cc1ccc(Sc2ccccc2N2CCN(C=O)CC2)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.035405,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X337::no_reagent",
+      "reaction_id": "X337",
+      "model_input": "Cc1ccc(Cl)c(C)c1.O=CN1CCN(c2ccccc2S)CC1>>Cc1ccc(Sc2ccccc2N2CCN(C=O)CC2)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.25875,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X338::no_reagent",
+      "reaction_id": "X338",
+      "model_input": "Cc1ccc(I)c(C)c1.O=CN1CCN(c2ccccc2S)CC1>>Cc1ccc(Sc2ccccc2N2CCN(C=O)CC2)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.329513,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X339::no_reagent",
+      "reaction_id": "X339",
+      "model_input": "Cc1ccc(F)c(C)c1.O=CN1CCN(c2ccccc2S)CC1>>Cc1ccc(Sc2ccccc2N2CCN(C=O)CC2)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.154247,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X343::no_reagent",
+      "reaction_id": "X343",
+      "model_input": "Cc1ccc(Sc2ccccc2N)c(C)c1.I>>Cc1ccc(Sc2ccccc2I)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.165666,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X344::no_reagent",
+      "reaction_id": "X344",
+      "model_input": "Cc1ccc(Sc2ccccc2N)c(C)c1.II>>Cc1ccc(Sc2ccccc2I)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.140311,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X001::no_reagent",
+      "reaction_id": "X001",
+      "model_input": "Cc1ccc(S)c(C)c1.Clc1ccccc1N1CCNCC1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.98571,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X002::no_reagent",
+      "reaction_id": "X002",
+      "model_input": "Cc1ccc(S)c(C)c1.Fc1ccccc1N1CCNCC1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.771686,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X003::no_reagent",
+      "reaction_id": "X003",
+      "model_input": "Cc1ccc(S)c(C)c1.Nc1ccccc1N1CCNCC1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.861635,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X033::no_reagent",
+      "reaction_id": "X033",
+      "model_input": "Cc1ccc(Br)c(C)c1.Fc1ccccc1S>>Cc1ccc(Sc2ccccc2F)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.086979,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X034::no_reagent",
+      "reaction_id": "X034",
+      "model_input": "Cc1ccc(S)c(C)c1.Fc1ccccc1F>>Cc1ccc(Sc2ccccc2F)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.113937,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X035::no_reagent",
+      "reaction_id": "X035",
+      "model_input": "Cc1ccc(N)c(C)c1.Fc1ccccc1S>>Cc1ccc(Sc2ccccc2F)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.456799,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X036::no_reagent",
+      "reaction_id": "X036",
+      "model_input": "Cc1ccc(S)c(C)c1.Fc1ccccc1Cl>>Cc1ccc(Sc2ccccc2F)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.20715,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X038::no_reagent",
+      "reaction_id": "X038",
+      "model_input": "Cc1ccc(S)c(C)c1.Fc1ccccc1Br>>Cc1ccc(Sc2ccccc2F)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.077751,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X039::no_reagent",
+      "reaction_id": "X039",
+      "model_input": "Cc1ccc(F)c(C)c1.Fc1ccccc1S>>Cc1ccc(Sc2ccccc2F)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.107277,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X040::no_reagent",
+      "reaction_id": "X040",
+      "model_input": "Cc1ccc(S)c(C)c1.Nc1ccccc1F>>Cc1ccc(Sc2ccccc2F)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.119165,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X041::no_reagent",
+      "reaction_id": "X041",
+      "model_input": "Cc1ccc(Cl)c(C)c1.Fc1ccccc1S>>Cc1ccc(Sc2ccccc2F)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.059726,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X044::no_reagent",
+      "reaction_id": "X044",
+      "model_input": "Cc1ccc(I)c(C)c1.Sc1ccccc1Cl>>Cc1ccc(Sc2ccccc2Cl)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.278554,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X045::no_reagent",
+      "reaction_id": "X045",
+      "model_input": "Cc1ccc(F)c(C)c1.Sc1ccccc1Cl>>Cc1ccc(Sc2ccccc2Cl)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.272475,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X046::no_reagent",
+      "reaction_id": "X046",
+      "model_input": "Cc1ccc(Cl)c(C)c1.Sc1ccccc1Cl>>Cc1ccc(Sc2ccccc2Cl)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.040256,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X047::no_reagent",
+      "reaction_id": "X047",
+      "model_input": "Cc1ccc(S)c(C)c1.Nc1ccccc1Cl>>Cc1ccc(Sc2ccccc2Cl)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.23447,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X048::no_reagent",
+      "reaction_id": "X048",
+      "model_input": "Cc1ccc(S)c(C)c1.Clc1ccccc1Br>>Cc1ccc(Sc2ccccc2Cl)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.021809,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X050::no_reagent",
+      "reaction_id": "X050",
+      "model_input": "Cc1ccc(S)c(C)c1.Fc1ccccc1Cl>>Cc1ccc(Sc2ccccc2Cl)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.532058,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X051::no_reagent",
+      "reaction_id": "X051",
+      "model_input": "Cc1ccc(S)c(C)c1.Clc1ccccc1Cl>>Cc1ccc(Sc2ccccc2Cl)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.44084,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X052::no_reagent",
+      "reaction_id": "X052",
+      "model_input": "Cc1ccc(N)c(C)c1.Sc1ccccc1Cl>>Cc1ccc(Sc2ccccc2Cl)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.498177,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X053::no_reagent",
+      "reaction_id": "X053",
+      "model_input": "Cc1ccc(Br)c(C)c1.Sc1ccccc1Cl>>Cc1ccc(Sc2ccccc2Cl)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.021068,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X055::no_reagent",
+      "reaction_id": "X055",
+      "model_input": "Cc1ccc(S)c(C)c1.Nc1ccccc1N1CCNC(=O)C1>>Cc1ccc(Sc2ccccc2N2CCNC(=O)C2)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.694762,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X058::no_reagent",
+      "reaction_id": "X058",
+      "model_input": "Cc1ccc(N)c(C)c1.Sc1ccccc1>>Cc1ccc(Sc2ccccc2)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.578251,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X059::no_reagent",
+      "reaction_id": "X059",
+      "model_input": "Cc1ccc(S)c(C)c1.Clc1ccccc1>>Cc1ccc(Sc2ccccc2)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.246363,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X060::no_reagent",
+      "reaction_id": "X060",
+      "model_input": "Brc1ccccc1.Cc1ccc(S)c(C)c1>>Cc1ccc(Sc2ccccc2)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.123824,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X061::no_reagent",
+      "reaction_id": "X061",
+      "model_input": "Cc1ccc(S)c(C)c1.Fc1ccccc1>>Cc1ccc(Sc2ccccc2)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.275281,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X063::no_reagent",
+      "reaction_id": "X063",
+      "model_input": "Cc1ccc(S)c(C)c1.Nc1ccccc1>>Cc1ccc(Sc2ccccc2)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.217925,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X064::no_reagent",
+      "reaction_id": "X064",
+      "model_input": "Cc1ccc(Cl)c(C)c1.Sc1ccccc1>>Cc1ccc(Sc2ccccc2)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.044554,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X065::no_reagent",
+      "reaction_id": "X065",
+      "model_input": "Cc1ccc(Br)c(C)c1.Sc1ccccc1>>Cc1ccc(Sc2ccccc2)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.094464,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X066::no_reagent",
+      "reaction_id": "X066",
+      "model_input": "Cc1ccc(F)c(C)c1.Sc1ccccc1>>Cc1ccc(Sc2ccccc2)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.310117,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X068::no_reagent",
+      "reaction_id": "X068",
+      "model_input": "Cc1ccc(N)c(C)c1.Sc1ccccc1I>>Cc1ccc(Sc2ccccc2I)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.538053,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X069::no_reagent",
+      "reaction_id": "X069",
+      "model_input": "Cc1ccc(Cl)c(C)c1.Sc1ccccc1I>>Cc1ccc(Sc2ccccc2I)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.011565,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X070::no_reagent",
+      "reaction_id": "X070",
+      "model_input": "Cc1ccc(S)c(C)c1.Fc1ccccc1I>>Cc1ccc(Sc2ccccc2I)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.30112,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X072::no_reagent",
+      "reaction_id": "X072",
+      "model_input": "Cc1ccc(S)c(C)c1.Nc1ccccc1I>>Cc1ccc(Sc2ccccc2I)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.436582,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X073::no_reagent",
+      "reaction_id": "X073",
+      "model_input": "Cc1ccc(S)c(C)c1.Clc1ccccc1I>>Cc1ccc(Sc2ccccc2I)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.314395,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X074::no_reagent",
+      "reaction_id": "X074",
+      "model_input": "Cc1ccc(F)c(C)c1.Sc1ccccc1I>>Cc1ccc(Sc2ccccc2I)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.280849,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X079::no_reagent",
+      "reaction_id": "X079",
+      "model_input": "C1CNCCN1.Fc1ccccc1I>>Ic1ccccc1N1CCNCC1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.435911,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X083::no_reagent",
+      "reaction_id": "X083",
+      "model_input": "Cc1ccc(S)c(C)c1.O=C1CNCCN1c1ccccc1Cl>>Cc1ccc(Sc2ccccc2N2CCNCC2=O)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.800517,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X101::no_reagent",
+      "reaction_id": "X101",
+      "model_input": "Cc1ccc(Sc2ccccc2Br)c(C)c1.c1ccc(CN2CCNCC2)cc1>>Cc1ccc(Sc2ccccc2N2CCN(Cc3ccccc3)CC2)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.362302,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X105::no_reagent",
+      "reaction_id": "X105",
+      "model_input": "Cc1ccc(S)c(C)c1.Fc1ccccc1N1CCN(Cc2ccccc2)CC1>>Cc1ccc(Sc2ccccc2N2CCN(Cc3ccccc3)CC2)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.329171,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X106::no_reagent",
+      "reaction_id": "X106",
+      "model_input": "Fc1ccccc1F.c1ccc(CN2CCNCC2)cc1>>Fc1ccccc1N1CCN(Cc2ccccc2)CC1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.372901,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X108::no_reagent",
+      "reaction_id": "X108",
+      "model_input": "CCOC(=O)N1CCNCC1.Cc1ccc(Sc2ccccc2Br)c(C)c1>>CCOC(=O)N1CCN(c2ccccc2Sc2ccc(C)cc2C)CC1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.672852,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X109::no_reagent",
+      "reaction_id": "X109",
+      "model_input": "CCOC(=O)N1CCN(c2ccccc2Br)CC1.Cc1ccc(S)c(C)c1>>CCOC(=O)N1CCN(c2ccccc2Sc2ccc(C)cc2C)CC1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.053006,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X110::no_reagent",
+      "reaction_id": "X110",
+      "model_input": "Brc1ccccc1N1CCNCC1.CCOC(=O)Cl>>CCOC(=O)N1CCN(c2ccccc2Br)CC1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.2065,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X111::no_reagent",
+      "reaction_id": "X111",
+      "model_input": "CCOC(=O)N1CCN(c2ccccc2Cl)CC1.Cc1ccc(S)c(C)c1>>CCOC(=O)N1CCN(c2ccccc2Sc2ccc(C)cc2C)CC1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.202332,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X112::no_reagent",
+      "reaction_id": "X112",
+      "model_input": "CCOC(=O)Cl.Clc1ccccc1N1CCNCC1>>CCOC(=O)N1CCN(c2ccccc2Cl)CC1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.570709,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X113::no_reagent",
+      "reaction_id": "X113",
+      "model_input": "CCOC(=O)N1CCN(c2ccccc2F)CC1.Cc1ccc(S)c(C)c1>>CCOC(=O)N1CCN(c2ccccc2Sc2ccc(C)cc2C)CC1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.012694,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X114::no_reagent",
+      "reaction_id": "X114",
+      "model_input": "CCOC(=O)Cl.Fc1ccccc1N1CCNCC1>>CCOC(=O)N1CCN(c2ccccc2F)CC1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.539187,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X116::no_reagent",
+      "reaction_id": "X116",
+      "model_input": "Cc1ccc(Sc2ccccc2Br)c(C)c1.O=CN1CCNCC1>>Cc1ccc(Sc2ccccc2N2CCN(C=O)CC2)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.059744,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X119::no_reagent",
+      "reaction_id": "X119",
+      "model_input": "Cc1ccc(S)c(C)c1.O=C(OCc1ccccc1)N1CCN(c2ccccc2F)CC1>>Cc1ccc(Sc2ccccc2N2CCN(C(=O)OCc3ccccc3)CC2)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.200097,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X120::no_reagent",
+      "reaction_id": "X120",
+      "model_input": "Fc1ccccc1N1CCNCC1.O=C(Cl)OCc1ccccc1>>O=C(OCc1ccccc1)N1CCN(c2ccccc2F)CC1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.01473,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X121::no_reagent",
+      "reaction_id": "X121",
+      "model_input": "Cc1ccc(S)c(C)c1.O=C(OCc1ccccc1)N1CCN(c2ccccc2Cl)CC1>>Cc1ccc(Sc2ccccc2N2CCN(C(=O)OCc3ccccc3)CC2)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.378191,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X122::no_reagent",
+      "reaction_id": "X122",
+      "model_input": "Clc1ccccc1N1CCNCC1.O=C(Cl)OCc1ccccc1>>O=C(OCc1ccccc1)N1CCN(c2ccccc2Cl)CC1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.075995,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X123::no_reagent",
+      "reaction_id": "X123",
+      "model_input": "Cc1ccc(S)c(C)c1.O=C(OCc1ccccc1)N1CCN(c2ccccc2Br)CC1>>Cc1ccc(Sc2ccccc2N2CCN(C(=O)OCc3ccccc3)CC2)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.312093,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X124::no_reagent",
+      "reaction_id": "X124",
+      "model_input": "Brc1ccccc1N1CCNCC1.O=C(Cl)OCc1ccccc1>>O=C(OCc1ccccc1)N1CCN(c2ccccc2Br)CC1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.292443,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X125::no_reagent",
+      "reaction_id": "X125",
+      "model_input": "Cc1ccc(N)c(C)c1.O=C1CN(c2ccccc2S)CCN1>>Cc1ccc(Sc2ccccc2N2CCNC(=O)C2)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.476685,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X126::no_reagent",
+      "reaction_id": "X126",
+      "model_input": "Cc1ccc(I)c(C)c1.O=C1CN(c2ccccc2S)CCN1>>Cc1ccc(Sc2ccccc2N2CCNC(=O)C2)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.115131,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X127::no_reagent",
+      "reaction_id": "X127",
+      "model_input": "Cc1ccc(S)c(C)c1.O=C1CN(c2ccccc2Cl)CCN1>>Cc1ccc(Sc2ccccc2N2CCNC(=O)C2)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.405701,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X128::no_reagent",
+      "reaction_id": "X128",
+      "model_input": "Fc1ccccc1Cl.O=C1CNCCN1>>O=C1CN(c2ccccc2Cl)CCN1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -1.348981,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X129::no_reagent",
+      "reaction_id": "X129",
+      "model_input": "Cc1ccc(F)c(C)c1.O=C1CN(c2ccccc2S)CCN1>>Cc1ccc(Sc2ccccc2N2CCNC(=O)C2)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.211128,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X132::no_reagent",
+      "reaction_id": "X132",
+      "model_input": "Cc1ccc(S)c(C)c1.O=C1CN(c2ccccc2I)CCN1>>Cc1ccc(Sc2ccccc2N2CCNC(=O)C2)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.28434,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X133::no_reagent",
+      "reaction_id": "X133",
+      "model_input": "Fc1ccccc1I.O=C1CNCCN1>>O=C1CN(c2ccccc2I)CCN1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.966936,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X134::no_reagent",
+      "reaction_id": "X134",
+      "model_input": "Cc1ccc(Cl)c(C)c1.O=C1CN(c2ccccc2S)CCN1>>Cc1ccc(Sc2ccccc2N2CCNC(=O)C2)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.164693,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X135::no_reagent",
+      "reaction_id": "X135",
+      "model_input": "Cc1ccc(S)c(C)c1.O=C1CN(c2ccccc2F)CCN1>>Cc1ccc(Sc2ccccc2N2CCNC(=O)C2)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.240636,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X136::no_reagent",
+      "reaction_id": "X136",
+      "model_input": "Fc1ccccc1F.O=C1CNCCN1>>O=C1CN(c2ccccc2F)CCN1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -1.180073,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X138::no_reagent",
+      "reaction_id": "X138",
+      "model_input": "CCCCOC(=O)N1CCNCC1.Cc1ccc(Sc2ccccc2Br)c(C)c1>>CCCCOC(=O)N1CCN(c2ccccc2Sc2ccc(C)cc2C)CC1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.73333,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X139::no_reagent",
+      "reaction_id": "X139",
+      "model_input": "CCCCOC(=O)N1CCN(c2ccccc2Br)CC1.Cc1ccc(S)c(C)c1>>CCCCOC(=O)N1CCN(c2ccccc2Sc2ccc(C)cc2C)CC1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.061751,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X140::no_reagent",
+      "reaction_id": "X140",
+      "model_input": "Brc1ccccc1N1CCNCC1.CCCCOC(=O)Cl>>CCCCOC(=O)N1CCN(c2ccccc2Br)CC1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.25119,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X142::no_reagent",
+      "reaction_id": "X142",
+      "model_input": "Cc1ccc(Sc2ccccc2Br)c(C)c1.O=C(c1ccccc1)N1CCNCC1>>Cc1ccc(Sc2ccccc2N2CCN(C(=O)c3ccccc3)CC2)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.196406,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X143::no_reagent",
+      "reaction_id": "X143",
+      "model_input": "Cc1ccc(S)c(C)c1.O=C(c1ccccc1)N1CCN(c2ccccc2Br)CC1>>Cc1ccc(Sc2ccccc2N2CCN(C(=O)c3ccccc3)CC2)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.297848,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X144::no_reagent",
+      "reaction_id": "X144",
+      "model_input": "Brc1ccccc1N1CCNCC1.O=C(Cl)c1ccccc1>>O=C(c1ccccc1)N1CCN(c2ccccc2Br)CC1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.205549,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X145::no_reagent",
+      "reaction_id": "X145",
+      "model_input": "Cc1ccc(S)c(C)c1.O=C(c1ccccc1)N1CCN(c2ccccc2F)CC1>>Cc1ccc(Sc2ccccc2N2CCN(C(=O)c3ccccc3)CC2)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.174428,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X146::no_reagent",
+      "reaction_id": "X146",
+      "model_input": "Fc1ccccc1N1CCNCC1.O=C(Cl)c1ccccc1>>O=C(c1ccccc1)N1CCN(c2ccccc2F)CC1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.121747,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X147::no_reagent",
+      "reaction_id": "X147",
+      "model_input": "Cc1ccc(S)c(C)c1.O=C(c1ccccc1)N1CCN(c2ccccc2Cl)CC1>>Cc1ccc(Sc2ccccc2N2CCN(C(=O)c3ccccc3)CC2)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.361172,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X148::no_reagent",
+      "reaction_id": "X148",
+      "model_input": "Clc1ccccc1N1CCNCC1.O=C(Cl)c1ccccc1>>O=C(c1ccccc1)N1CCN(c2ccccc2Cl)CC1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.097643,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X151::no_reagent",
+      "reaction_id": "X151",
+      "model_input": "Cc1ccc(S)c(C)c1.O=C(O)N1CCN(c2ccccc2Cl)CC1>>Cc1ccc(Sc2ccccc2N2CCN(C(=O)O)CC2)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.258256,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X152::no_reagent",
+      "reaction_id": "X152",
+      "model_input": "Clc1ccccc1Br.O=C(O)N1CCNCC1>>O=C(O)N1CCN(c2ccccc2Cl)CC1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -1.233899,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X154::no_reagent",
+      "reaction_id": "X154",
+      "model_input": "O=CN1CCN(c2ccccc2I)CC1>>Ic1ccccc1N1CCNCC1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.328801,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X155::no_reagent",
+      "reaction_id": "X155",
+      "model_input": "Fc1ccccc1I.O=CN1CCNCC1>>O=CN1CCN(c2ccccc2I)CC1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.623535,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X156::no_reagent",
+      "reaction_id": "X156",
+      "model_input": "Cc1ccc(Sc2ccccc2I)c(C)c1.O=C1CNCCN1>>Cc1ccc(Sc2ccccc2N2CCNCC2=O)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.663225,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X166::no_reagent",
+      "reaction_id": "X166",
+      "model_input": "Cc1ccc(S)c(C)c1.Nc1ccccc1N1CCN(Cc2ccccc2)CC1>>Cc1ccc(Sc2ccccc2N2CCN(Cc3ccccc3)CC2)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.423079,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X167::no_reagent",
+      "reaction_id": "X167",
+      "model_input": "O=[N+]([O-])c1ccccc1N1CCN(Cc2ccccc2)CC1>>Nc1ccccc1N1CCN(Cc2ccccc2)CC1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.316203,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X168::no_reagent",
+      "reaction_id": "X168",
+      "model_input": "O=[N+]([O-])c1ccccc1F.c1ccc(CN2CCNCC2)cc1>>O=[N+]([O-])c1ccccc1N1CCN(Cc2ccccc2)CC1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.167857,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X169::no_reagent",
+      "reaction_id": "X169",
+      "model_input": "CCOC(=O)Cl.Cc1ccc(Sc2ccccc2N2CCN(C)CC2)c(C)c1>>CCOC(=O)N1CCN(c2ccccc2Sc2ccc(C)cc2C)CC1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.425566,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X172::no_reagent",
+      "reaction_id": "X172",
+      "model_input": "CCOC(=O)N1CCN(c2ccccc2S)CC1.Cc1ccc(I)c(C)c1>>CCOC(=O)N1CCN(c2ccccc2Sc2ccc(C)cc2C)CC1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.14636,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X174::no_reagent",
+      "reaction_id": "X174",
+      "model_input": "CCOC(=O)N1CCN(c2ccccc2N)CC1.Cc1ccc(S)c(C)c1>>CCOC(=O)N1CCN(c2ccccc2Sc2ccc(C)cc2C)CC1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.041249,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X175::no_reagent",
+      "reaction_id": "X175",
+      "model_input": "CCOC(=O)N1CCN(c2ccccc2[N+](=O)[O-])CC1>>CCOC(=O)N1CCN(c2ccccc2N)CC1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.621421,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X176::no_reagent",
+      "reaction_id": "X176",
+      "model_input": "CCOC(=O)N1CCNCC1.O=[N+]([O-])c1ccccc1F>>CCOC(=O)N1CCN(c2ccccc2[N+](=O)[O-])CC1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.445683,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X177::no_reagent",
+      "reaction_id": "X177",
+      "model_input": "CCOC(=O)N1CCN(c2ccccc2S)CC1.Cc1ccc(Br)c(C)c1>>CCOC(=O)N1CCN(c2ccccc2Sc2ccc(C)cc2C)CC1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.01699,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X178::no_reagent",
+      "reaction_id": "X178",
+      "model_input": "CCOC(=O)N1CCN(c2ccccc2S)CC1.Cc1ccc(Cl)c(C)c1>>CCOC(=O)N1CCN(c2ccccc2Sc2ccc(C)cc2C)CC1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.030463,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X180::no_reagent",
+      "reaction_id": "X180",
+      "model_input": "CCOC(=O)N1CCN(c2ccccc2S)CC1.Cc1ccc(F)c(C)c1>>CCOC(=O)N1CCN(c2ccccc2Sc2ccc(C)cc2C)CC1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.000602,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X181::no_reagent",
+      "reaction_id": "X181",
+      "model_input": "CCOC(=O)N1CCN(c2ccccc2I)CC1.Cc1ccc(S)c(C)c1>>CCOC(=O)N1CCN(c2ccccc2Sc2ccc(C)cc2C)CC1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.111365,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X182::no_reagent",
+      "reaction_id": "X182",
+      "model_input": "CCOC(=O)Cl.Ic1ccccc1N1CCNCC1>>CCOC(=O)N1CCN(c2ccccc2I)CC1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.487072,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X183::no_reagent",
+      "reaction_id": "X183",
+      "model_input": "CCOC(=O)N1CCN(c2ccccc2S)CC1.Cc1ccc(N)c(C)c1>>CCOC(=O)N1CCN(c2ccccc2Sc2ccc(C)cc2C)CC1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.185243,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X188::no_reagent",
+      "reaction_id": "X188",
+      "model_input": "Cc1ccc(S)c(C)c1.Nc1ccccc1N1CCN(C=O)CC1>>Cc1ccc(Sc2ccccc2N2CCN(C=O)CC2)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.473755,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X189::no_reagent",
+      "reaction_id": "X189",
+      "model_input": "O=CN1CCN(c2ccccc2[N+](=O)[O-])CC1>>Nc1ccccc1N1CCN(C=O)CC1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.416574,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X190::no_reagent",
+      "reaction_id": "X190",
+      "model_input": "O=CN1CCNCC1.O=[N+]([O-])c1ccccc1F>>O=CN1CCN(c2ccccc2[N+](=O)[O-])CC1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.364632,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X191::no_reagent",
+      "reaction_id": "X191",
+      "model_input": "Cc1ccc(S)c(C)c1.O=C(OCc1ccccc1)N1CCN(c2ccccc2I)CC1>>Cc1ccc(Sc2ccccc2N2CCN(C(=O)OCc3ccccc3)CC2)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.193524,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X192::no_reagent",
+      "reaction_id": "X192",
+      "model_input": "Ic1ccccc1N1CCNCC1.O=C(Cl)OCc1ccccc1>>O=C(OCc1ccccc1)N1CCN(c2ccccc2I)CC1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.342899,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X193::no_reagent",
+      "reaction_id": "X193",
+      "model_input": "Cc1ccc(S)c(C)c1.Nc1ccccc1N1CCN(C(=O)OCc2ccccc2)CC1>>Cc1ccc(Sc2ccccc2N2CCN(C(=O)OCc3ccccc3)CC2)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.570692,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X194::no_reagent",
+      "reaction_id": "X194",
+      "model_input": "O=C(OCc1ccccc1)N1CCN(c2ccccc2[N+](=O)[O-])CC1>>Nc1ccccc1N1CCN(C(=O)OCc2ccccc2)CC1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.368378,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X195::no_reagent",
+      "reaction_id": "X195",
+      "model_input": "O=C(Cl)OCc1ccccc1.O=[N+]([O-])c1ccccc1N1CCNCC1>>O=C(OCc1ccccc1)N1CCN(c2ccccc2[N+](=O)[O-])CC1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.577885,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X196::no_reagent",
+      "reaction_id": "X196",
+      "model_input": "CCCCOC(=O)Cl.Cc1ccc(Sc2ccccc2N2CCN(C)CC2)c(C)c1>>CCCCOC(=O)N1CCN(c2ccccc2Sc2ccc(C)cc2C)CC1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.298374,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X197::no_reagent",
+      "reaction_id": "X197",
+      "model_input": "CCCCOC(=O)N1CCN(c2ccccc2I)CC1.Cc1ccc(S)c(C)c1>>CCCCOC(=O)N1CCN(c2ccccc2Sc2ccc(C)cc2C)CC1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.119636,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X198::no_reagent",
+      "reaction_id": "X198",
+      "model_input": "CCCCOC(=O)Cl.Ic1ccccc1N1CCNCC1>>CCCCOC(=O)N1CCN(c2ccccc2I)CC1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.459686,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X200::no_reagent",
+      "reaction_id": "X200",
+      "model_input": "CCCCOC(=O)N1CCN(c2ccccc2S)CC1.Cc1ccc(N)c(C)c1>>CCCCOC(=O)N1CCN(c2ccccc2Sc2ccc(C)cc2C)CC1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.081301,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X202::no_reagent",
+      "reaction_id": "X202",
+      "model_input": "CCCCOC(=O)N1CCN(c2ccccc2S)CC1.Cc1ccc(I)c(C)c1>>CCCCOC(=O)N1CCN(c2ccccc2Sc2ccc(C)cc2C)CC1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.085107,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X203::no_reagent",
+      "reaction_id": "X203",
+      "model_input": "CCCCOC(=O)N1CCN(c2ccccc2N)CC1.Cc1ccc(S)c(C)c1>>CCCCOC(=O)N1CCN(c2ccccc2Sc2ccc(C)cc2C)CC1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.013025,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X204::no_reagent",
+      "reaction_id": "X204",
+      "model_input": "CCCCOC(=O)N1CCN(c2ccccc2[N+](=O)[O-])CC1>>CCCCOC(=O)N1CCN(c2ccccc2N)CC1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.656298,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X205::no_reagent",
+      "reaction_id": "X205",
+      "model_input": "CCCCOC(=O)Cl.O=[N+]([O-])c1ccccc1N1CCNCC1>>CCCCOC(=O)N1CCN(c2ccccc2[N+](=O)[O-])CC1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.620824,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X206::no_reagent",
+      "reaction_id": "X206",
+      "model_input": "CCCCOC(=O)N1CCN(c2ccccc2S)CC1.Cc1ccc(Br)c(C)c1>>CCCCOC(=O)N1CCN(c2ccccc2Sc2ccc(C)cc2C)CC1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.035248,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X207::no_reagent",
+      "reaction_id": "X207",
+      "model_input": "Cc1ccc(I)c(C)c1.O=C(c1ccccc1)N1CCN(c2ccccc2S)CC1>>Cc1ccc(Sc2ccccc2N2CCN(C(=O)c3ccccc3)CC2)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.024854,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X209::no_reagent",
+      "reaction_id": "X209",
+      "model_input": "Cc1ccc(S)c(C)c1.Nc1ccccc1N1CCN(C(=O)c2ccccc2)CC1>>Cc1ccc(Sc2ccccc2N2CCN(C(=O)c3ccccc3)CC2)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.527755,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X210::no_reagent",
+      "reaction_id": "X210",
+      "model_input": "O=C(c1ccccc1)N1CCN(c2ccccc2[N+](=O)[O-])CC1>>Nc1ccccc1N1CCN(C(=O)c2ccccc2)CC1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.303035,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X211::no_reagent",
+      "reaction_id": "X211",
+      "model_input": "O=C(Cl)c1ccccc1.O=[N+]([O-])c1ccccc1N1CCNCC1>>O=C(c1ccccc1)N1CCN(c2ccccc2[N+](=O)[O-])CC1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.569984,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X212::no_reagent",
+      "reaction_id": "X212",
+      "model_input": "Cc1ccc(F)c(C)c1.O=C(c1ccccc1)N1CCN(c2ccccc2S)CC1>>Cc1ccc(Sc2ccccc2N2CCN(C(=O)c3ccccc3)CC2)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.077314,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X213::no_reagent",
+      "reaction_id": "X213",
+      "model_input": "Cc1ccc(Cl)c(C)c1.O=C(c1ccccc1)N1CCN(c2ccccc2S)CC1>>Cc1ccc(Sc2ccccc2N2CCN(C(=O)c3ccccc3)CC2)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.008151,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X216::no_reagent",
+      "reaction_id": "X216",
+      "model_input": "Cc1ccc(N)c(C)c1.O=C(c1ccccc1)N1CCN(c2ccccc2S)CC1>>Cc1ccc(Sc2ccccc2N2CCN(C(=O)c3ccccc3)CC2)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.497365,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X217::no_reagent",
+      "reaction_id": "X217",
+      "model_input": "Cc1ccc(Br)c(C)c1.O=C(c1ccccc1)N1CCN(c2ccccc2S)CC1>>Cc1ccc(Sc2ccccc2N2CCN(C(=O)c3ccccc3)CC2)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.157327,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X218::no_reagent",
+      "reaction_id": "X218",
+      "model_input": "Cc1ccc(S)c(C)c1.Nc1ccccc1N1CCN(C(=O)O)CC1>>Cc1ccc(Sc2ccccc2N2CCN(C(=O)O)CC2)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.661964,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X219::no_reagent",
+      "reaction_id": "X219",
+      "model_input": "O=C(O)N1CCN(c2ccccc2[N+](=O)[O-])CC1>>Nc1ccccc1N1CCN(C(=O)O)CC1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.337952,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X220::no_reagent",
+      "reaction_id": "X220",
+      "model_input": "O=C(O)N1CCNCC1.O=[N+]([O-])c1ccccc1F>>O=C(O)N1CCN(c2ccccc2[N+](=O)[O-])CC1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.380086,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X223::no_reagent",
+      "reaction_id": "X223",
+      "model_input": "Cc1ccc(N)c(C)c1.O=C1CNCCN1c1ccccc1S>>Cc1ccc(Sc2ccccc2N2CCNCC2=O)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.646917,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X224::no_reagent",
+      "reaction_id": "X224",
+      "model_input": "Cc1ccc(Cl)c(C)c1.O=C1CNCCN1c1ccccc1S>>Cc1ccc(Sc2ccccc2N2CCNCC2=O)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.508314,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X225::no_reagent",
+      "reaction_id": "X225",
+      "model_input": "Cc1ccc(I)c(C)c1.O=C1CNCCN1c1ccccc1S>>Cc1ccc(Sc2ccccc2N2CCNCC2=O)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.338737,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X226::no_reagent",
+      "reaction_id": "X226",
+      "model_input": "Cc1ccc(F)c(C)c1.O=C1CNCCN1c1ccccc1S>>Cc1ccc(Sc2ccccc2N2CCNCC2=O)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.294149,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X227::no_reagent",
+      "reaction_id": "X227",
+      "model_input": "Cc1ccc(Sc2ccccc2N2CCN(C(=O)OC(C)(C)C)CC2=O)c(C)c1>>Cc1ccc(Sc2ccccc2N2CCNCC2=O)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.773487,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X228::no_reagent",
+      "reaction_id": "X228",
+      "model_input": "CC(C)(C)OC(=O)N1CCN(c2ccccc2S)C(=O)C1.Cc1ccc(I)c(C)c1>>Cc1ccc(Sc2ccccc2N2CCN(C(=O)OC(C)(C)C)CC2=O)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.108888,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X229::no_reagent",
+      "reaction_id": "X229",
+      "model_input": "Cc1ccc(S)c(C)c1.O=C1CNCCN1c1ccccc1F>>Cc1ccc(Sc2ccccc2N2CCNCC2=O)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.512483,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X230::no_reagent",
+      "reaction_id": "X230",
+      "model_input": "CC(C)(C)OC(=O)N1CCN(c2ccccc2F)C(=O)C1>>O=C1CNCCN1c1ccccc1F",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.703243,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X231::no_reagent",
+      "reaction_id": "X231",
+      "model_input": "CC(C)(C)OC(=O)N1CCNC(=O)C1.Fc1ccccc1I>>CC(C)(C)OC(=O)N1CCN(c2ccccc2F)C(=O)C1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.81377,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X232::no_reagent",
+      "reaction_id": "X232",
+      "model_input": "Cc1ccc(Sc2ccccc2N2CCNCC2=O)c(C)c1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.408287,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X233::no_reagent",
+      "reaction_id": "X233",
+      "model_input": "Cc1ccc(Sc2ccccc2N2CCN(Cc3ccccc3)CC2=O)c(C)c1>>Cc1ccc(Sc2ccccc2N2CCNCC2=O)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.460986,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X234::no_reagent",
+      "reaction_id": "X234",
+      "model_input": "Cc1ccc(I)c(C)c1.O=C1CN(Cc2ccccc2)CCN1c1ccccc1S>>Cc1ccc(Sc2ccccc2N2CCN(Cc3ccccc3)CC2=O)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.104998,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X235::no_reagent",
+      "reaction_id": "X235",
+      "model_input": "O=C1CN(Cc2ccccc2)CCN1.Sc1ccccc1I>>O=C1CN(Cc2ccccc2)CCN1c1ccccc1S",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.820045,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X236::no_reagent",
+      "reaction_id": "X236",
+      "model_input": "Cc1ccc(Sc2ccccc2N2CCN(C(=O)c3ccccc3)CC2)c(C)c1>>Cc1ccc(Sc2ccccc2N2CCN(Cc3ccccc3)CC2)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.248477,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X239::no_reagent",
+      "reaction_id": "X239",
+      "model_input": "Cc1ccc(S)c(C)c1.Nc1ccccc1N1CCNCC1=O>>Cc1ccc(Sc2ccccc2N2CCNCC2=O)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -1.063269,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X240::no_reagent",
+      "reaction_id": "X240",
+      "model_input": "CC(C)(C)OC(=O)N1CCN(c2ccccc2N)C(=O)C1>>Nc1ccccc1N1CCNCC1=O",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.774967,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X241::no_reagent",
+      "reaction_id": "X241",
+      "model_input": "CC(C)(C)OC(=O)N1CCN(c2ccccc2[N+](=O)[O-])C(=O)C1>>CC(C)(C)OC(=O)N1CCN(c2ccccc2N)C(=O)C1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.697847,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X242::no_reagent",
+      "reaction_id": "X242",
+      "model_input": "CC(C)(C)OC(=O)N1CCNC(=O)C1.O=[N+]([O-])c1ccccc1Br>>CC(C)(C)OC(=O)N1CCN(c2ccccc2[N+](=O)[O-])C(=O)C1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.88954,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X248::no_reagent",
+      "reaction_id": "X248",
+      "model_input": "Cc1ccc(S(=O)(=O)N2CCN(c3ccccc3I)CC2)cc1.Cc1ccc(S)c(C)c1>>Cc1ccc(S(=O)(=O)N2CCN(c3ccccc3Sc3ccc(C)cc3C)CC2)cc1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.146394,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X249::no_reagent",
+      "reaction_id": "X249",
+      "model_input": "Cc1ccc(S(=O)(=O)Cl)cc1.Ic1ccccc1N1CCNCC1>>Cc1ccc(S(=O)(=O)N2CCN(c3ccccc3I)CC2)cc1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.278777,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X250::no_reagent",
+      "reaction_id": "X250",
+      "model_input": "Cc1ccc(I)c(C)c1.Cc1ccc(S(=O)(=O)N2CCN(c3ccccc3S)CC2)cc1>>Cc1ccc(S(=O)(=O)N2CCN(c3ccccc3Sc3ccc(C)cc3C)CC2)cc1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.032363,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X252::no_reagent",
+      "reaction_id": "X252",
+      "model_input": "Cc1ccc(F)c(C)c1.Cc1ccc(S(=O)(=O)N2CCN(c3ccccc3S)CC2)cc1>>Cc1ccc(S(=O)(=O)N2CCN(c3ccccc3Sc3ccc(C)cc3C)CC2)cc1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.315422,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X253::no_reagent",
+      "reaction_id": "X253",
+      "model_input": "Cc1ccc(N)c(C)c1.Cc1ccc(S(=O)(=O)N2CCN(c3ccccc3S)CC2)cc1>>Cc1ccc(S(=O)(=O)N2CCN(c3ccccc3Sc3ccc(C)cc3C)CC2)cc1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.251661,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X256::no_reagent",
+      "reaction_id": "X256",
+      "model_input": "Cc1ccc(OS(=O)(=O)C(F)(F)F)c(C)c1.O=C(c1ccccc1)N1CCN(c2ccccc2S)CC1>>Cc1ccc(Sc2ccccc2N2CCN(C(=O)c3ccccc3)CC2)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.327402,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X258::no_reagent",
+      "reaction_id": "X258",
+      "model_input": "Cc1ccc(Cl)c(C)c1.O=[N+]([O-])c1ccc(S(=O)(=O)N2CCN(c3ccccc3S)CC2)cc1>>Cc1ccc(Sc2ccccc2N2CCN(S(=O)(=O)c3ccc([N+](=O)[O-])cc3)CC2)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.287592,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X261::no_reagent",
+      "reaction_id": "X261",
+      "model_input": "Cc1ccc(S)c(C)c1.O=[N+]([O-])c1ccc(S(=O)(=O)N2CCN(c3ccccc3I)CC2)cc1>>Cc1ccc(Sc2ccccc2N2CCN(S(=O)(=O)c3ccc([N+](=O)[O-])cc3)CC2)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.087204,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X262::no_reagent",
+      "reaction_id": "X262",
+      "model_input": "Ic1ccccc1N1CCNCC1.O=[N+]([O-])c1ccc(S(=O)(=O)Cl)cc1>>O=[N+]([O-])c1ccc(S(=O)(=O)N2CCN(c3ccccc3I)CC2)cc1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.048161,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X266::no_reagent",
+      "reaction_id": "X266",
+      "model_input": "Cc1ccc(F)c(C)c1.O=[N+]([O-])c1ccc(S(=O)(=O)N2CCN(c3ccccc3S)CC2)cc1>>Cc1ccc(Sc2ccccc2N2CCN(S(=O)(=O)c3ccc([N+](=O)[O-])cc3)CC2)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.055329,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X267::no_reagent",
+      "reaction_id": "X267",
+      "model_input": "Cc1ccc(I)c(C)c1.O=[N+]([O-])c1ccc(S(=O)(=O)N2CCN(c3ccccc3S)CC2)cc1>>Cc1ccc(Sc2ccccc2N2CCN(S(=O)(=O)c3ccc([N+](=O)[O-])cc3)CC2)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.163742,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X268::no_reagent",
+      "reaction_id": "X268",
+      "model_input": "Cc1ccc(N)c(C)c1.O=[N+]([O-])c1ccc(S(=O)(=O)N2CCN(c3ccccc3S)CC2)cc1>>Cc1ccc(Sc2ccccc2N2CCN(S(=O)(=O)c3ccc([N+](=O)[O-])cc3)CC2)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.170998,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X290::no_reagent",
+      "reaction_id": "X290",
+      "model_input": "Cc1ccc(OS(=O)(=O)C(F)(F)F)c(C)c1.Fc1ccccc1S>>Cc1ccc(Sc2ccccc2F)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.511622,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X291::no_reagent",
+      "reaction_id": "X291",
+      "model_input": "Cc1ccc(S)c(C)c1.O=S(=O)(Oc1ccccc1F)C(F)(F)F>>Cc1ccc(Sc2ccccc2F)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.349159,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X293::no_reagent",
+      "reaction_id": "X293",
+      "model_input": "Cc1ccc(S)c(C)c1.O=S(=O)(Oc1ccccc1Cl)C(F)(F)F>>Cc1ccc(Sc2ccccc2Cl)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.360644,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X295::no_reagent",
+      "reaction_id": "X295",
+      "model_input": "Cc1ccc(OS(=O)(=O)C(F)(F)F)c(C)c1.O=C1CN(c2ccccc2S)CCN1>>Cc1ccc(Sc2ccccc2N2CCNC(=O)C2)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.234929,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X297::no_reagent",
+      "reaction_id": "X297",
+      "model_input": "Cc1ccc(Sc2ccccc2F)c(C)c1.N#CN1CCNCC1>>Cc1ccc(Sc2ccccc2N2CCN(C#N)CC2)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.096862,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X298::no_reagent",
+      "reaction_id": "X298",
+      "model_input": "C1CNCCN1.N#CBr>>N#CN1CCNCC1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.371063,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X299::no_reagent",
+      "reaction_id": "X299",
+      "model_input": "Cc1ccc(OS(=O)(=O)C(F)(F)F)c(C)c1.Sc1ccccc1>>Cc1ccc(Sc2ccccc2)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.534881,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X303::no_reagent",
+      "reaction_id": "X303",
+      "model_input": "Cc1ccc(S)c(C)c1.Ic1ccccc1I>>Cc1ccc(Sc2ccccc2I)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.000105,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X306::no_reagent",
+      "reaction_id": "X306",
+      "model_input": "Cc1ccc(Sc2ccccc2Br)c(C)c1.II>>Cc1ccc(Sc2ccccc2I)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.503239,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X310::no_reagent",
+      "reaction_id": "X310",
+      "model_input": "Cc1ccc(F)c(C)c1.O=S(=O)(Oc1ccccc1S)C(F)(F)F>>Cc1ccc(Sc2ccccc2OS(=O)(=O)C(F)(F)F)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.027505,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X312::no_reagent",
+      "reaction_id": "X312",
+      "model_input": "Cc1ccc(S)c(C)c1.O=S(=O)(Oc1ccccc1I)C(F)(F)F>>Cc1ccc(Sc2ccccc2OS(=O)(=O)C(F)(F)F)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.452792,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X313::no_reagent",
+      "reaction_id": "X313",
+      "model_input": "O=S(=O)(OS(=O)(=O)C(F)(F)F)C(F)(F)F.Oc1ccccc1I>>O=S(=O)(Oc1ccccc1I)C(F)(F)F",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.824739,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X314::no_reagent",
+      "reaction_id": "X314",
+      "model_input": "Cc1ccc(S)c(C)c1.O=S(=O)(Oc1ccccc1Cl)C(F)(F)F>>Cc1ccc(Sc2ccccc2OS(=O)(=O)C(F)(F)F)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.379624,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X315::no_reagent",
+      "reaction_id": "X315",
+      "model_input": "Cc1ccc(Br)c(C)c1.O=S(=O)(Oc1ccccc1S)C(F)(F)F>>Cc1ccc(Sc2ccccc2OS(=O)(=O)C(F)(F)F)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.024014,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X316::no_reagent",
+      "reaction_id": "X316",
+      "model_input": "Cc1ccc(S)c(C)c1.O=S(=O)(Oc1ccccc1F)C(F)(F)F>>Cc1ccc(Sc2ccccc2OS(=O)(=O)C(F)(F)F)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.35777,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X317::no_reagent",
+      "reaction_id": "X317",
+      "model_input": "Cc1ccc(I)c(C)c1.O=S(=O)(Oc1ccccc1S)C(F)(F)F>>Cc1ccc(Sc2ccccc2OS(=O)(=O)C(F)(F)F)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.362691,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X318::no_reagent",
+      "reaction_id": "X318",
+      "model_input": "Cc1ccc(Cl)c(C)c1.O=S(=O)(Oc1ccccc1S)C(F)(F)F>>Cc1ccc(Sc2ccccc2OS(=O)(=O)C(F)(F)F)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.055117,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X319::no_reagent",
+      "reaction_id": "X319",
+      "model_input": "Cc1ccc(S)c(C)c1.O=S(=O)(Oc1ccccc1Br)C(F)(F)F>>Cc1ccc(Sc2ccccc2OS(=O)(=O)C(F)(F)F)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.285433,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X321::no_reagent",
+      "reaction_id": "X321",
+      "model_input": "Brc1ccccc1I.C1CNCCN1>>Ic1ccccc1N1CCNCC1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.846835,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X322::no_reagent",
+      "reaction_id": "X322",
+      "model_input": "C1CNCCN1.Ic1ccccc1I>>Ic1ccccc1N1CCNCC1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.551206,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X324::no_reagent",
+      "reaction_id": "X324",
+      "model_input": "C1CNCCN1.O=S(=O)(Oc1ccccc1Br)C(F)(F)F>>O=S(=O)(Oc1ccccc1N1CCNCC1)C(F)(F)F",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.240851,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X325::no_reagent",
+      "reaction_id": "X325",
+      "model_input": "C1CNCCN1.O=S(=O)(Oc1ccccc1F)C(F)(F)F>>O=S(=O)(Oc1ccccc1N1CCNCC1)C(F)(F)F",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.013671,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X326::no_reagent",
+      "reaction_id": "X326",
+      "model_input": "C1CNCCN1.O=S(=O)(Oc1ccccc1Cl)C(F)(F)F>>O=S(=O)(Oc1ccccc1N1CCNCC1)C(F)(F)F",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.241541,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X330::no_reagent",
+      "reaction_id": "X330",
+      "model_input": "Cc1ccc(S(=O)(=O)N2CCN(c3ccccc3F)CC2)cc1.Cc1ccc(S)c(C)c1>>Cc1ccc(S(=O)(=O)N2CCN(c3ccccc3Sc3ccc(C)cc3C)CC2)cc1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.235448,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X331::no_reagent",
+      "reaction_id": "X331",
+      "model_input": "Cc1ccc(S(=O)(=O)Cl)cc1.Fc1ccccc1N1CCNCC1>>Cc1ccc(S(=O)(=O)N2CCN(c3ccccc3F)CC2)cc1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.323739,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X340::no_reagent",
+      "reaction_id": "X340",
+      "model_input": "Cc1ccc(S)c(C)c1.N#CN1CCN(c2ccccc2I)CC1>>Cc1ccc(Sc2ccccc2N2CCN(C#N)CC2)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.091758,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X341::no_reagent",
+      "reaction_id": "X341",
+      "model_input": "CN1CCN(c2ccccc2I)CC1.N#CBr>>N#CN1CCN(c2ccccc2I)CC1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.336992,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X342::no_reagent",
+      "reaction_id": "X342",
+      "model_input": "O=[N+]([O-])c1ccccc1N(S(=O)(=O)C(F)(F)F)S(=O)(=O)C(F)(F)F>>Nc1ccccc1N(S(=O)(=O)C(F)(F)F)S(=O)(=O)C(F)(F)F",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.430814,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X345::no_reagent",
+      "reaction_id": "X345",
+      "model_input": "O=[N+]([O-])c1cccc(N(S(=O)(=O)C(F)(F)F)S(=O)(=O)C(F)(F)F)c1>>Nc1cccc(N(S(=O)(=O)C(F)(F)F)S(=O)(=O)C(F)(F)F)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.506909,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X346::no_reagent",
+      "reaction_id": "X346",
+      "model_input": "Cc1ccc(S)c(C)c1.O=C(c1ccccc1)N1CCN(c2ccccc2OS(=O)(=O)C(F)(F)F)CC1>>Cc1ccc(Sc2ccccc2N2CCN(C(=O)c3ccccc3)CC2)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.058903,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X347::no_reagent",
+      "reaction_id": "X347",
+      "model_input": "O=C(Cl)c1ccccc1.O=S(=O)(Oc1ccccc1N1CCNCC1)C(F)(F)F>>O=C(c1ccccc1)N1CCN(c2ccccc2OS(=O)(=O)C(F)(F)F)CC1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.419879,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X348::no_reagent",
+      "reaction_id": "X348",
+      "model_input": "O=S(=O)(OS(=O)(=O)C(F)(F)F)C(F)(F)F.Oc1ccccc1N1CCNCC1>>O=S(=O)(Oc1ccccc1N1CCNCC1)C(F)(F)F",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.135139,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X349::no_reagent",
+      "reaction_id": "X349",
+      "model_input": "Cc1ccc(S)c(C)c1.O=C(O)N1CCN(c2ccccc2Br)CC1>>Cc1ccc(Sc2ccccc2N2CCN(C(=O)O)CC2)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.238241,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X350::no_reagent",
+      "reaction_id": "X350",
+      "model_input": "BrBr.O=C(O)N1CCN(c2ccccc2)CC1>>O=C(O)N1CCN(c2ccccc2Br)CC1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.439691,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X351::no_reagent",
+      "reaction_id": "X351",
+      "model_input": "Brc1ccccc1.O=C(O)N1CCNCC1>>O=C(O)N1CCN(c2ccccc2)CC1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -1.180104,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X352::no_reagent",
+      "reaction_id": "X352",
+      "model_input": "Cc1ccc(S)c(C)c1.O=[N+]([O-])c1ccc(S(=O)(=O)N2CCN(c3ccccc3F)CC2)cc1>>Cc1ccc(Sc2ccccc2N2CCN(S(=O)(=O)c3ccc([N+](=O)[O-])cc3)CC2)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.17413,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X353::no_reagent",
+      "reaction_id": "X353",
+      "model_input": "Fc1ccccc1N1CCNCC1.O=[N+]([O-])c1ccc(S(=O)(=O)Cl)cc1>>O=[N+]([O-])c1ccc(S(=O)(=O)N2CCN(c3ccccc3F)CC2)cc1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.238204,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X354::no_reagent",
+      "reaction_id": "X354",
+      "model_input": "Cc1ccc(S)c(C)c1.Nc1ccccc1N1CCN(S(=O)(=O)c2ccc([N+](=O)[O-])cc2)CC1>>Cc1ccc(Sc2ccccc2N2CCN(S(=O)(=O)c3ccc([N+](=O)[O-])cc3)CC2)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.623677,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X355::no_reagent",
+      "reaction_id": "X355",
+      "model_input": "Nc1ccccc1N1CCNCC1.O=[N+]([O-])c1ccc(S(=O)(=O)Cl)cc1>>Nc1ccccc1N1CCN(S(=O)(=O)c2ccc([N+](=O)[O-])cc2)CC1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.078,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X356::no_reagent",
+      "reaction_id": "X356",
+      "model_input": "Cc1ccc(S)c(C)c1.O=[N+]([O-])c1ccc(S(=O)(=O)N2CCN(c3ccccc3Cl)CC2)cc1>>Cc1ccc(Sc2ccccc2N2CCN(S(=O)(=O)c3ccc([N+](=O)[O-])cc3)CC2)c(C)c1",
+      "unknown_token_count": 0,
+      "normalized_output_z": -0.30753,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    },
+    {
+      "id": "X357::no_reagent",
+      "reaction_id": "X357",
+      "model_input": "Clc1ccccc1N1CCNCC1.O=[N+]([O-])c1ccc(S(=O)(=O)Cl)cc1>>O=[N+]([O-])c1ccc(S(=O)(=O)N2CCN(c3ccccc3Cl)CC2)cc1",
+      "unknown_token_count": 0,
+      "normalized_output_z": 0.218528,
+      "yield_percent": null,
+      "yield_unavailable_reason": "USPTO 학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없으므로 수율 퍼센트를 내놓지 않는다."
+    }
+  ]
+}

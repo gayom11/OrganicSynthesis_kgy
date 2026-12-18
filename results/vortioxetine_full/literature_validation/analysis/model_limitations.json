@@ -1,0 +1,59 @@
+{
+ "generated_at": "2026-12-15T13:46:29Z",
+ "purpose": "문헌 대조로 확인되거나 새로 드러난 모델 한계를 모은다. 보고서의 '한계' 절은 이 파일만 보고 쓸 수 있어야 한다.",
+ "limitations": [
+  {
+   "limit_id": "P5-L01",
+   "model": "Parrot (조건 예측)",
+   "limitation": "체크포인트가 온도, 시간, 압력, 수율을 출력하지 않는다.",
+   "how_confirmed": "Phase 3 결과의 temperature_status 가 모든 후보에서 not_predicted_by_model 이고 time_hours, pressure, predicted_yield 가 null 이다. 문헌에는 이 값들이 모두 있다.",
+   "consequence": "문헌 조건과 비교할 수 있는 항목이 촉매, 용매, 염기, 첨가제로 한정된다. 실험을 재현하기에는 정보가 부족하다.",
+   "discovered_in": "Phase 3 에서 이미 기록됨. Phase 5 에서 문헌과 대조해 구체적 영향을 확인."
+  },
+  {
+   "limit_id": "P5-L02",
+   "model": "Parrot (조건 예측)",
+   "limitation": "반응의 화학적 성립 여부를 판별하지 못한다.",
+   "how_confirmed": "X005(2,4-다이메틸아닐린 + 싸이올 -> 보티옥세틴)에 대해 후보 15개 전부에 나이트로소화 시약이 없었다. 문헌(EP2930171A1 Ex 6)은 아닐린을 아릴 공여체로 쓰려면 NaNO2 다이아조화를 거친다. 모델은 다이클로로메테인/NaOH 같은 일반 조건을 top-1 으로 출력했다.",
+   "consequence": "조건 출력이 존재한다는 사실이 반응이 성립한다는 뜻이 아니다. 조건 모델을 경로 타당성 검증에 쓸 수 없다.",
+   "discovered_in": "Phase 5 (신규 발견)"
+  },
+  {
+   "limit_id": "P5-L03",
+   "model": "Parrot (조건 예측)",
+   "limitation": "후보 순위가 문헌 근접도를 반영하지 않는다.",
+   "how_confirmed": "Level A 이면서 원문까지 확인된 유일한 대조쌍(X019 vs US9920021B2)에서 top-1 은 문헌 성분 범주와 하나도 겹치지 않았고, 비극성 방향족 용매와 탄산염 염기는 하위 후보에서 나타났다.",
+   "consequence": "top-1 만 보고 조건을 채택하면 안 된다. 다만 대조쌍이 1건뿐이라 이 관찰을 일반적 성질로 주장하지 않는다.",
+   "discovered_in": "Phase 5 (신규 발견)"
+  },
+  {
+   "limit_id": "P5-L04",
+   "model": "ReactionT5v2-yield",
+   "limitation": "문헌 대조로도 적용 불가 판정을 뒤집을 근거를 얻지 못했다.",
+   "how_confirmed": "Level A 정확 일치 + 원문 확인 수율은 1건(X019, 50%)뿐이다. 모델 원시 출력 59.9% 와의 차이로는 어떤 지표도 계산할 수 없다.",
+   "consequence": "Phase 4 의 적용 불가 판정을 유지한다. 이 1건을 근거로 기준을 완화하지 않았다.",
+   "discovered_in": "Phase 5 (Phase 4 판정 재확인)"
+  },
+  {
+   "limit_id": "P5-L05",
+   "model": "AiZynthFinder (경로 탐색)",
+   "limitation": "순위가 문헌 근거의 두께와 반대 방향일 수 있다.",
+   "how_confirmed": "1순위 대표 경로 R004 의 단일 단계는 Level A·B 사례가 없었고, 순위가 낮은 R017 의 X019 는 독립 패밀리 2건에서 Level A 였다.",
+   "consequence": "재고 기준 단계 수가 짧다는 것과 실제로 수행된 적이 있다는 것은 다른 문제다. 경로 순위를 실험적 실현 가능성 순위로 읽으면 안 된다.",
+   "discovered_in": "Phase 5 (신규 발견)"
+  },
+  {
+   "limit_id": "P5-L06",
+   "model": "전체 파이프라인",
+   "limitation": "중간체의 실재 여부를 확인하지 않는다.",
+   "how_confirmed": "X006 의 생성물 2-(피페라진-1-일)벤젠싸이올은 조사한 특허 9건 어디에도 등장하지 않는다. 유리 싸이올과 비스(2-클로로에틸)아민을 함께 두면 S-알킬화가 경쟁할 수 있으나 파이프라인은 이를 평가하지 않는다.",
+   "consequence": "경로에 등장하는 중간체가 알려진 화합물인지는 별도로 확인해야 한다.",
+   "discovered_in": "Phase 5 (신규 발견)"
+  }
+ ],
+ "not_addressed_in_phase5": [
+  "특허 실시예의 재현 가능성 (실험 미수행)",
+  "구매 가능성, 비용, 공정 규모 (§10 에 따라 검증 대상 아님)",
+  "문헌 예시의 ORD 학습 데이터 중복 여부 (unknown)"
+ ]
+}

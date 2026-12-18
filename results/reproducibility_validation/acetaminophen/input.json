@@ -1,0 +1,21 @@
+{
+  "name": "acetaminophen",
+  "name_ko": "아세트아미노펜",
+  "smiles": "CC(=O)NC1=CC=C(C=C1)O",
+  "canonical_smiles": "CC(=O)Nc1ccc(O)cc1",
+  "formula": "C8H9NO2",
+  "molecular_weight": 151.16,
+  "inchikey": "RZVAJINKPMORJF-UHFFFAOYSA-N",
+  "salt_form": "single_component",
+  "fragment_count": 1,
+  "identity_verified_against": [
+    {
+      "source": "pubchem_name_lookup",
+      "pubchem_cid": 1983,
+      "formula_match": true,
+      "inchikey_match": true,
+      "inchikey_skeleton_match": true
+    }
+  ],
+  "validation_record": "validation.json"
+}

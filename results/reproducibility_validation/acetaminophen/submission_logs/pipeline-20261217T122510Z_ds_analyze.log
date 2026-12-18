@@ -1,0 +1,7 @@
+$ <PYTHON_ENV:core>\python.exe <PROJECT_ROOT>\skill\synthesis-report\scripts\analyze_ds_structures.py --dir results\reproducibility_validation\acetaminophen\structure_visualization --qc-dir results\reproducibility_validation\acetaminophen\quantum_chemistry
+
+--- stdout ---
+구조 검증: 3/3 통과
+반응 자리 4건 정리 -> results\reproducibility_validation\acetaminophen\structure_visualization\reaction_site_accessibility.csv
+
+--- stderr ---

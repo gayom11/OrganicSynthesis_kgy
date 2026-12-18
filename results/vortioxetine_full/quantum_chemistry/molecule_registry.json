@@ -1,0 +1,2342 @@
+{
+ "generated_at": "2026-12-15T15:37:43Z",
+ "random_seed": 12648430,
+ "molecules": [
+  {
+   "molecule_id": "M01",
+   "input_smiles": "Brc1ccccc1N1CCNCC1",
+   "canonical_smiles": "Brc1ccccc1N1CCNCC1",
+   "isomeric_smiles": "Brc1ccccc1N1CCNCC1",
+   "inchikey": "JVTRURBMYILQDA-UHFFFAOYSA-N",
+   "formula": "C10H13BrN2",
+   "mw": 241.132,
+   "heavy_atoms": 13,
+   "formal_charge": 0,
+   "rotatable_bonds": 1,
+   "atom_count": 26,
+   "multiplicity": 1,
+   "multiplicity_basis": "홀전자 0개 -> multiplicity 1",
+   "charge_basis": "RDKit formal charge 합 = 0",
+   "conformers_requested": 8,
+   "conformers_embedded": 3,
+   "force_field": "MMFF94",
+   "mmff_supported": true,
+   "force_field_not_converged": [],
+   "force_field_note": "이 에너지는 conformer 선정에만 쓴다. MOPAC heat of formation 과 비교하지 않는다.",
+   "conformers_kept": 2,
+   "selected_conformer_ids": [
+    0,
+    1
+   ],
+   "energy_window_kcal": 5.3354,
+   "global_minimum_claim": "제한된 conformer 탐색 결과다. 전역 최저 에너지 구조라고 단정하지 않는다.",
+   "atom_index_map": [
+    {
+     "rdkit_index": 0,
+     "mopac_index": 1,
+     "element": "Br",
+     "is_hydrogen": false,
+     "heavy_atom_index": 0
+    },
+    {
+     "rdkit_index": 1,
+     "mopac_index": 2,
+     "element": "C",
+     "is_hydrogen": false,
+     "heavy_atom_index": 1
+    },
+    {
+     "rdkit_index": 2,
+     "mopac_index": 3,
+     "element": "C",
+     "is_hydrogen": false,
+     "heavy_atom_index": 2
+    },
+    {
+     "rdkit_index": 3,
+     "mopac_index": 4,
+     "element": "C",
+     "is_hydrogen": false,
+     "heavy_atom_index": 3
+    },
+    {
+     "rdkit_index": 4,
+     "mopac_index": 5,
+     "element": "C",
+     "is_hydrogen": false,
+     "heavy_atom_index": 4
+    },
+    {
+     "rdkit_index": 5,
+     "mopac_index": 6,
+     "element": "C",
+     "is_hydrogen": false,
+     "heavy_atom_index": 5
+    },
+    {
+     "rdkit_index": 6,
+     "mopac_index": 7,
+     "element": "C",
+     "is_hydrogen": false,
+     "heavy_atom_index": 6
+    },
+    {
+     "rdkit_index": 7,
+     "mopac_index": 8,
+     "element": "N",
+     "is_hydrogen": false,
+     "heavy_atom_index": 7
+    },
+    {
+     "rdkit_index": 8,
+     "mopac_index": 9,
+     "element": "C",
+     "is_hydrogen": false,
+     "heavy_atom_index": 8
+    },
+    {
+     "rdkit_index": 9,
+     "mopac_index": 10,
+     "element": "C",
+     "is_hydrogen": false,
+     "heavy_atom_index": 9
+    },
+    {
+     "rdkit_index": 10,
+     "mopac_index": 11,
+     "element": "N",
+     "is_hydrogen": false,
+     "heavy_atom_index": 10
+    },
+    {
+     "rdkit_index": 11,
+     "mopac_index": 12,
+     "element": "C",
+     "is_hydrogen": false,
+     "heavy_atom_index": 11
+    },
+    {
+     "rdkit_index": 12,
+     "mopac_index": 13,
+     "element": "C",
+     "is_hydrogen": false,
+     "heavy_atom_index": 12
+    },
+    {
+     "rdkit_index": 13,
+     "mopac_index": 14,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    },
+    {
+     "rdkit_index": 14,
+     "mopac_index": 15,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    },
+    {
+     "rdkit_index": 15,
+     "mopac_index": 16,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    },
+    {
+     "rdkit_index": 16,
+     "mopac_index": 17,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    },
+    {
+     "rdkit_index": 17,
+     "mopac_index": 18,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    },
+    {
+     "rdkit_index": 18,
+     "mopac_index": 19,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    },
+    {
+     "rdkit_index": 19,
+     "mopac_index": 20,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    },
+    {
+     "rdkit_index": 20,
+     "mopac_index": 21,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    },
+    {
+     "rdkit_index": 21,
+     "mopac_index": 22,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    },
+    {
+     "rdkit_index": 22,
+     "mopac_index": 23,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    },
+    {
+     "rdkit_index": 23,
+     "mopac_index": 24,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    },
+    {
+     "rdkit_index": 24,
+     "mopac_index": 25,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    },
+    {
+     "rdkit_index": 25,
+     "mopac_index": 26,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    }
+   ],
+   "atom_order_note": "AddHs 뒤 RDKit 원자 순서를 그대로 쓴다. 무거운 원자는 입력 SMILES 순서와 같고 수소가 뒤에 붙는다.",
+   "status": "ok",
+   "name": "1-(2-bromophenyl)piperazine",
+   "reactions": [
+    "X004"
+   ],
+   "role": "reactant",
+   "tier": 1,
+   "selection_reason": "반응 X004 의 reactant. 기존 reaction registry 의 canonical SMILES 를 그대로 썼다."
+  },
+  {
+   "molecule_id": "M02",
+   "input_smiles": "Cc1ccc(S)c(C)c1",
+   "canonical_smiles": "Cc1ccc(S)c(C)c1",
+   "isomeric_smiles": "Cc1ccc(S)c(C)c1",
+   "inchikey": "AMNLXDDJGGTIPL-UHFFFAOYSA-N",
+   "formula": "C8H10S",
+   "mw": 138.235,
+   "heavy_atoms": 9,
+   "formal_charge": 0,
+   "rotatable_bonds": 0,
+   "atom_count": 19,
+   "multiplicity": 1,
+   "multiplicity_basis": "홀전자 0개 -> multiplicity 1",
+   "charge_basis": "RDKit formal charge 합 = 0",
+   "conformers_requested": 4,
+   "conformers_embedded": 1,
+   "force_field": "MMFF94",
+   "mmff_supported": true,
+   "force_field_not_converged": [],
+   "force_field_note": "이 에너지는 conformer 선정에만 쓴다. MOPAC heat of formation 과 비교하지 않는다.",
+   "conformers_kept": 1,
+   "selected_conformer_ids": [
+    0
+   ],
+   "energy_window_kcal": 0.0,
+   "global_minimum_claim": "제한된 conformer 탐색 결과다. 전역 최저 에너지 구조라고 단정하지 않는다.",
+   "atom_index_map": [
+    {
+     "rdkit_index": 0,
+     "mopac_index": 1,
+     "element": "C",
+     "is_hydrogen": false,
+     "heavy_atom_index": 0
+    },
+    {
+     "rdkit_index": 1,
+     "mopac_index": 2,
+     "element": "C",
+     "is_hydrogen": false,
+     "heavy_atom_index": 1
+    },
+    {
+     "rdkit_index": 2,
+     "mopac_index": 3,
+     "element": "C",
+     "is_hydrogen": false,
+     "heavy_atom_index": 2
+    },
+    {
+     "rdkit_index": 3,
+     "mopac_index": 4,
+     "element": "C",
+     "is_hydrogen": false,
+     "heavy_atom_index": 3
+    },
+    {
+     "rdkit_index": 4,
+     "mopac_index": 5,
+     "element": "C",
+     "is_hydrogen": false,
+     "heavy_atom_index": 4
+    },
+    {
+     "rdkit_index": 5,
+     "mopac_index": 6,
+     "element": "S",
+     "is_hydrogen": false,
+     "heavy_atom_index": 5
+    },
+    {
+     "rdkit_index": 6,
+     "mopac_index": 7,
+     "element": "C",
+     "is_hydrogen": false,
+     "heavy_atom_index": 6
+    },
+    {
+     "rdkit_index": 7,
+     "mopac_index": 8,
+     "element": "C",
+     "is_hydrogen": false,
+     "heavy_atom_index": 7
+    },
+    {
+     "rdkit_index": 8,
+     "mopac_index": 9,
+     "element": "C",
+     "is_hydrogen": false,
+     "heavy_atom_index": 8
+    },
+    {
+     "rdkit_index": 9,
+     "mopac_index": 10,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    },
+    {
+     "rdkit_index": 10,
+     "mopac_index": 11,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    },
+    {
+     "rdkit_index": 11,
+     "mopac_index": 12,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    },
+    {
+     "rdkit_index": 12,
+     "mopac_index": 13,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    },
+    {
+     "rdkit_index": 13,
+     "mopac_index": 14,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    },
+    {
+     "rdkit_index": 14,
+     "mopac_index": 15,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    },
+    {
+     "rdkit_index": 15,
+     "mopac_index": 16,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    },
+    {
+     "rdkit_index": 16,
+     "mopac_index": 17,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    },
+    {
+     "rdkit_index": 17,
+     "mopac_index": 18,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    },
+    {
+     "rdkit_index": 18,
+     "mopac_index": 19,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    }
+   ],
+   "atom_order_note": "AddHs 뒤 RDKit 원자 순서를 그대로 쓴다. 무거운 원자는 입력 SMILES 순서와 같고 수소가 뒤에 붙는다.",
+   "status": "ok",
+   "name": "2,4-dimethylbenzenethiol",
+   "reactions": [
+    "X004"
+   ],
+   "role": "reactant",
+   "tier": 1,
+   "selection_reason": "반응 X004 의 reactant. 기존 reaction registry 의 canonical SMILES 를 그대로 썼다."
+  },
+  {
+   "molecule_id": "M03",
+   "input_smiles": "Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+   "canonical_smiles": "Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+   "isomeric_smiles": "Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+   "inchikey": "YQNWZWMKLDQSAC-UHFFFAOYSA-N",
+   "formula": "C18H22N2S",
+   "mw": 298.455,
+   "heavy_atoms": 21,
+   "formal_charge": 0,
+   "rotatable_bonds": 3,
+   "atom_count": 43,
+   "multiplicity": 1,
+   "multiplicity_basis": "홀전자 0개 -> multiplicity 1",
+   "charge_basis": "RDKit formal charge 합 = 0",
+   "conformers_requested": 16,
+   "conformers_embedded": 12,
+   "force_field": "MMFF94",
+   "mmff_supported": true,
+   "force_field_not_converged": [],
+   "force_field_note": "이 에너지는 conformer 선정에만 쓴다. MOPAC heat of formation 과 비교하지 않는다.",
+   "conformers_kept": 3,
+   "selected_conformer_ids": [
+    1,
+    2,
+    0
+   ],
+   "energy_window_kcal": 1.0623,
+   "global_minimum_claim": "제한된 conformer 탐색 결과다. 전역 최저 에너지 구조라고 단정하지 않는다.",
+   "atom_index_map": [
+    {
+     "rdkit_index": 0,
+     "mopac_index": 1,
+     "element": "C",
+     "is_hydrogen": false,
+     "heavy_atom_index": 0
+    },
+    {
+     "rdkit_index": 1,
+     "mopac_index": 2,
+     "element": "C",
+     "is_hydrogen": false,
+     "heavy_atom_index": 1
+    },
+    {
+     "rdkit_index": 2,
+     "mopac_index": 3,
+     "element": "C",
+     "is_hydrogen": false,
+     "heavy_atom_index": 2
+    },
+    {
+     "rdkit_index": 3,
+     "mopac_index": 4,
+     "element": "C",
+     "is_hydrogen": false,
+     "heavy_atom_index": 3
+    },
+    {
+     "rdkit_index": 4,
+     "mopac_index": 5,
+     "element": "C",
+     "is_hydrogen": false,
+     "heavy_atom_index": 4
+    },
+    {
+     "rdkit_index": 5,
+     "mopac_index": 6,
+     "element": "S",
+     "is_hydrogen": false,
+     "heavy_atom_index": 5
+    },
+    {
+     "rdkit_index": 6,
+     "mopac_index": 7,
+     "element": "C",
+     "is_hydrogen": false,
+     "heavy_atom_index": 6
+    },
+    {
+     "rdkit_index": 7,
+     "mopac_index": 8,
+     "element": "C",
+     "is_hydrogen": false,
+     "heavy_atom_index": 7
+    },
+    {
+     "rdkit_index": 8,
+     "mopac_index": 9,
+     "element": "C",
+     "is_hydrogen": false,
+     "heavy_atom_index": 8
+    },
+    {
+     "rdkit_index": 9,
+     "mopac_index": 10,
+     "element": "C",
+     "is_hydrogen": false,
+     "heavy_atom_index": 9
+    },
+    {
+     "rdkit_index": 10,
+     "mopac_index": 11,
+     "element": "C",
+     "is_hydrogen": false,
+     "heavy_atom_index": 10
+    },
+    {
+     "rdkit_index": 11,
+     "mopac_index": 12,
+     "element": "C",
+     "is_hydrogen": false,
+     "heavy_atom_index": 11
+    },
+    {
+     "rdkit_index": 12,
+     "mopac_index": 13,
+     "element": "N",
+     "is_hydrogen": false,
+     "heavy_atom_index": 12
+    },
+    {
+     "rdkit_index": 13,
+     "mopac_index": 14,
+     "element": "C",
+     "is_hydrogen": false,
+     "heavy_atom_index": 13
+    },
+    {
+     "rdkit_index": 14,
+     "mopac_index": 15,
+     "element": "C",
+     "is_hydrogen": false,
+     "heavy_atom_index": 14
+    },
+    {
+     "rdkit_index": 15,
+     "mopac_index": 16,
+     "element": "N",
+     "is_hydrogen": false,
+     "heavy_atom_index": 15
+    },
+    {
+     "rdkit_index": 16,
+     "mopac_index": 17,
+     "element": "C",
+     "is_hydrogen": false,
+     "heavy_atom_index": 16
+    },
+    {
+     "rdkit_index": 17,
+     "mopac_index": 18,
+     "element": "C",
+     "is_hydrogen": false,
+     "heavy_atom_index": 17
+    },
+    {
+     "rdkit_index": 18,
+     "mopac_index": 19,
+     "element": "C",
+     "is_hydrogen": false,
+     "heavy_atom_index": 18
+    },
+    {
+     "rdkit_index": 19,
+     "mopac_index": 20,
+     "element": "C",
+     "is_hydrogen": false,
+     "heavy_atom_index": 19
+    },
+    {
+     "rdkit_index": 20,
+     "mopac_index": 21,
+     "element": "C",
+     "is_hydrogen": false,
+     "heavy_atom_index": 20
+    },
+    {
+     "rdkit_index": 21,
+     "mopac_index": 22,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    },
+    {
+     "rdkit_index": 22,
+     "mopac_index": 23,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    },
+    {
+     "rdkit_index": 23,
+     "mopac_index": 24,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    },
+    {
+     "rdkit_index": 24,
+     "mopac_index": 25,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    },
+    {
+     "rdkit_index": 25,
+     "mopac_index": 26,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    },
+    {
+     "rdkit_index": 26,
+     "mopac_index": 27,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    },
+    {
+     "rdkit_index": 27,
+     "mopac_index": 28,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    },
+    {
+     "rdkit_index": 28,
+     "mopac_index": 29,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    },
+    {
+     "rdkit_index": 29,
+     "mopac_index": 30,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    },
+    {
+     "rdkit_index": 30,
+     "mopac_index": 31,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    },
+    {
+     "rdkit_index": 31,
+     "mopac_index": 32,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    },
+    {
+     "rdkit_index": 32,
+     "mopac_index": 33,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    },
+    {
+     "rdkit_index": 33,
+     "mopac_index": 34,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    },
+    {
+     "rdkit_index": 34,
+     "mopac_index": 35,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    },
+    {
+     "rdkit_index": 35,
+     "mopac_index": 36,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    },
+    {
+     "rdkit_index": 36,
+     "mopac_index": 37,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    },
+    {
+     "rdkit_index": 37,
+     "mopac_index": 38,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    },
+    {
+     "rdkit_index": 38,
+     "mopac_index": 39,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    },
+    {
+     "rdkit_index": 39,
+     "mopac_index": 40,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    },
+    {
+     "rdkit_index": 40,
+     "mopac_index": 41,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    },
+    {
+     "rdkit_index": 41,
+     "mopac_index": 42,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    },
+    {
+     "rdkit_index": 42,
+     "mopac_index": 43,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    }
+   ],
+   "atom_order_note": "AddHs 뒤 RDKit 원자 순서를 그대로 쓴다. 무거운 원자는 입력 SMILES 순서와 같고 수소가 뒤에 붙는다.",
+   "status": "ok",
+   "name": "vortioxetine (free base)",
+   "reactions": [
+    "X004",
+    "X009",
+    "X019"
+   ],
+   "role": "product",
+   "tier": 1,
+   "selection_reason": "반응 X004, X009, X019 의 product. 기존 reaction registry 의 canonical SMILES 를 그대로 썼다."
+  },
+  {
+   "molecule_id": "M04",
+   "input_smiles": "C1CNCCN1",
+   "canonical_smiles": "C1CNCCN1",
+   "isomeric_smiles": "C1CNCCN1",
+   "inchikey": "GLUUGHFHXGJENI-UHFFFAOYSA-N",
+   "formula": "C4H10N2",
+   "mw": 86.138,
+   "heavy_atoms": 6,
+   "formal_charge": 0,
+   "rotatable_bonds": 0,
+   "atom_count": 16,
+   "multiplicity": 1,
+   "multiplicity_basis": "홀전자 0개 -> multiplicity 1",
+   "charge_basis": "RDKit formal charge 합 = 0",
+   "conformers_requested": 4,
+   "conformers_embedded": 2,
+   "force_field": "MMFF94",
+   "mmff_supported": true,
+   "force_field_not_converged": [],
+   "force_field_note": "이 에너지는 conformer 선정에만 쓴다. MOPAC heat of formation 과 비교하지 않는다.",
+   "conformers_kept": 2,
+   "selected_conformer_ids": [
+    0,
+    1
+   ],
+   "energy_window_kcal": 0.5847,
+   "global_minimum_claim": "제한된 conformer 탐색 결과다. 전역 최저 에너지 구조라고 단정하지 않는다.",
+   "atom_index_map": [
+    {
+     "rdkit_index": 0,
+     "mopac_index": 1,
+     "element": "C",
+     "is_hydrogen": false,
+     "heavy_atom_index": 0
+    },
+    {
+     "rdkit_index": 1,
+     "mopac_index": 2,
+     "element": "C",
+     "is_hydrogen": false,
+     "heavy_atom_index": 1
+    },
+    {
+     "rdkit_index": 2,
+     "mopac_index": 3,
+     "element": "N",
+     "is_hydrogen": false,
+     "heavy_atom_index": 2
+    },
+    {
+     "rdkit_index": 3,
+     "mopac_index": 4,
+     "element": "C",
+     "is_hydrogen": false,
+     "heavy_atom_index": 3
+    },
+    {
+     "rdkit_index": 4,
+     "mopac_index": 5,
+     "element": "C",
+     "is_hydrogen": false,
+     "heavy_atom_index": 4
+    },
+    {
+     "rdkit_index": 5,
+     "mopac_index": 6,
+     "element": "N",
+     "is_hydrogen": false,
+     "heavy_atom_index": 5
+    },
+    {
+     "rdkit_index": 6,
+     "mopac_index": 7,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    },
+    {
+     "rdkit_index": 7,
+     "mopac_index": 8,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    },
+    {
+     "rdkit_index": 8,
+     "mopac_index": 9,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    },
+    {
+     "rdkit_index": 9,
+     "mopac_index": 10,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    },
+    {
+     "rdkit_index": 10,
+     "mopac_index": 11,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    },
+    {
+     "rdkit_index": 11,
+     "mopac_index": 12,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    },
+    {
+     "rdkit_index": 12,
+     "mopac_index": 13,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    },
+    {
+     "rdkit_index": 13,
+     "mopac_index": 14,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    },
+    {
+     "rdkit_index": 14,
+     "mopac_index": 15,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    },
+    {
+     "rdkit_index": 15,
+     "mopac_index": 16,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    }
+   ],
+   "atom_order_note": "AddHs 뒤 RDKit 원자 순서를 그대로 쓴다. 무거운 원자는 입력 SMILES 순서와 같고 수소가 뒤에 붙는다.",
+   "status": "ok",
+   "name": "piperazine",
+   "reactions": [
+    "X009"
+   ],
+   "role": "reactant",
+   "tier": 1,
+   "selection_reason": "반응 X009 의 reactant. 기존 reaction registry 의 canonical SMILES 를 그대로 썼다."
+  },
+  {
+   "molecule_id": "M05",
+   "input_smiles": "Cc1ccc(Sc2ccccc2Br)c(C)c1",
+   "canonical_smiles": "Cc1ccc(Sc2ccccc2Br)c(C)c1",
+   "isomeric_smiles": "Cc1ccc(Sc2ccccc2Br)c(C)c1",
+   "inchikey": "FGTISJUBEGSYIP-UHFFFAOYSA-N",
+   "formula": "C14H13BrS",
+   "mw": 293.229,
+   "heavy_atoms": 16,
+   "formal_charge": 0,
+   "rotatable_bonds": 2,
+   "atom_count": 29,
+   "multiplicity": 1,
+   "multiplicity_basis": "홀전자 0개 -> multiplicity 1",
+   "charge_basis": "RDKit formal charge 합 = 0",
+   "conformers_requested": 12,
+   "conformers_embedded": 7,
+   "force_field": "MMFF94",
+   "mmff_supported": true,
+   "force_field_not_converged": [],
+   "force_field_note": "이 에너지는 conformer 선정에만 쓴다. MOPAC heat of formation 과 비교하지 않는다.",
+   "conformers_kept": 3,
+   "selected_conformer_ids": [
+    4,
+    3,
+    5
+   ],
+   "energy_window_kcal": 0.3591,
+   "global_minimum_claim": "제한된 conformer 탐색 결과다. 전역 최저 에너지 구조라고 단정하지 않는다.",
+   "atom_index_map": [
+    {
+     "rdkit_index": 0,
+     "mopac_index": 1,
+     "element": "C",
+     "is_hydrogen": false,
+     "heavy_atom_index": 0
+    },
+    {
+     "rdkit_index": 1,
+     "mopac_index": 2,
+     "element": "C",
+     "is_hydrogen": false,
+     "heavy_atom_index": 1
+    },
+    {
+     "rdkit_index": 2,
+     "mopac_index": 3,
+     "element": "C",
+     "is_hydrogen": false,
+     "heavy_atom_index": 2
+    },
+    {
+     "rdkit_index": 3,
+     "mopac_index": 4,
+     "element": "C",
+     "is_hydrogen": false,
+     "heavy_atom_index": 3
+    },
+    {
+     "rdkit_index": 4,
+     "mopac_index": 5,
+     "element": "C",
+     "is_hydrogen": false,
+     "heavy_atom_index": 4
+    },
+    {
+     "rdkit_index": 5,
+     "mopac_index": 6,
+     "element": "S",
+     "is_hydrogen": false,
+     "heavy_atom_index": 5
+    },
+    {
+     "rdkit_index": 6,
+     "mopac_index": 7,
+     "element": "C",
+     "is_hydrogen": false,
+     "heavy_atom_index": 6
+    },
+    {
+     "rdkit_index": 7,
+     "mopac_index": 8,
+     "element": "C",
+     "is_hydrogen": false,
+     "heavy_atom_index": 7
+    },
+    {
+     "rdkit_index": 8,
+     "mopac_index": 9,
+     "element": "C",
+     "is_hydrogen": false,
+     "heavy_atom_index": 8
+    },
+    {
+     "rdkit_index": 9,
+     "mopac_index": 10,
+     "element": "C",
+     "is_hydrogen": false,
+     "heavy_atom_index": 9
+    },
+    {
+     "rdkit_index": 10,
+     "mopac_index": 11,
+     "element": "C",
+     "is_hydrogen": false,
+     "heavy_atom_index": 10
+    },
+    {
+     "rdkit_index": 11,
+     "mopac_index": 12,
+     "element": "C",
+     "is_hydrogen": false,
+     "heavy_atom_index": 11
+    },
+    {
+     "rdkit_index": 12,
+     "mopac_index": 13,
+     "element": "Br",
+     "is_hydrogen": false,
+     "heavy_atom_index": 12
+    },
+    {
+     "rdkit_index": 13,
+     "mopac_index": 14,
+     "element": "C",
+     "is_hydrogen": false,
+     "heavy_atom_index": 13
+    },
+    {
+     "rdkit_index": 14,
+     "mopac_index": 15,
+     "element": "C",
+     "is_hydrogen": false,
+     "heavy_atom_index": 14
+    },
+    {
+     "rdkit_index": 15,
+     "mopac_index": 16,
+     "element": "C",
+     "is_hydrogen": false,
+     "heavy_atom_index": 15
+    },
+    {
+     "rdkit_index": 16,
+     "mopac_index": 17,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    },
+    {
+     "rdkit_index": 17,
+     "mopac_index": 18,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    },
+    {
+     "rdkit_index": 18,
+     "mopac_index": 19,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    },
+    {
+     "rdkit_index": 19,
+     "mopac_index": 20,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    },
+    {
+     "rdkit_index": 20,
+     "mopac_index": 21,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    },
+    {
+     "rdkit_index": 21,
+     "mopac_index": 22,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    },
+    {
+     "rdkit_index": 22,
+     "mopac_index": 23,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    },
+    {
+     "rdkit_index": 23,
+     "mopac_index": 24,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    },
+    {
+     "rdkit_index": 24,
+     "mopac_index": 25,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    },
+    {
+     "rdkit_index": 25,
+     "mopac_index": 26,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    },
+    {
+     "rdkit_index": 26,
+     "mopac_index": 27,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    },
+    {
+     "rdkit_index": 27,
+     "mopac_index": 28,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    },
+    {
+     "rdkit_index": 28,
+     "mopac_index": 29,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    }
+   ],
+   "atom_order_note": "AddHs 뒤 RDKit 원자 순서를 그대로 쓴다. 무거운 원자는 입력 SMILES 순서와 같고 수소가 뒤에 붙는다.",
+   "status": "ok",
+   "name": "(2-bromophenyl)(2,4-dimethylphenyl)sulfane",
+   "reactions": [
+    "X009"
+   ],
+   "role": "reactant",
+   "tier": 1,
+   "selection_reason": "반응 X009 의 reactant. 기존 reaction registry 의 canonical SMILES 를 그대로 썼다."
+  },
+  {
+   "molecule_id": "M06",
+   "input_smiles": "Cc1ccc(Sc2ccccc2N)c(C)c1",
+   "canonical_smiles": "Cc1ccc(Sc2ccccc2N)c(C)c1",
+   "isomeric_smiles": "Cc1ccc(Sc2ccccc2N)c(C)c1",
+   "inchikey": "BJHMYQKFVFJZDC-UHFFFAOYSA-N",
+   "formula": "C14H15NS",
+   "mw": 229.348,
+   "heavy_atoms": 16,
+   "formal_charge": 0,
+   "rotatable_bonds": 2,
+   "atom_count": 31,
+   "multiplicity": 1,
+   "multiplicity_basis": "홀전자 0개 -> multiplicity 1",
+   "charge_basis": "RDKit formal charge 합 = 0",
+   "conformers_requested": 12,
+   "conformers_embedded": 7,
+   "force_field": "MMFF94",
+   "mmff_supported": true,
+   "force_field_not_converged": [],
+   "force_field_note": "이 에너지는 conformer 선정에만 쓴다. MOPAC heat of formation 과 비교하지 않는다.",
+   "conformers_kept": 3,
+   "selected_conformer_ids": [
+    5,
+    6,
+    2
+   ],
+   "energy_window_kcal": 0.5625,
+   "global_minimum_claim": "제한된 conformer 탐색 결과다. 전역 최저 에너지 구조라고 단정하지 않는다.",
+   "atom_index_map": [
+    {
+     "rdkit_index": 0,
+     "mopac_index": 1,
+     "element": "C",
+     "is_hydrogen": false,
+     "heavy_atom_index": 0
+    },
+    {
+     "rdkit_index": 1,
+     "mopac_index": 2,
+     "element": "C",
+     "is_hydrogen": false,
+     "heavy_atom_index": 1
+    },
+    {
+     "rdkit_index": 2,
+     "mopac_index": 3,
+     "element": "C",
+     "is_hydrogen": false,
+     "heavy_atom_index": 2
+    },
+    {
+     "rdkit_index": 3,
+     "mopac_index": 4,
+     "element": "C",
+     "is_hydrogen": false,
+     "heavy_atom_index": 3
+    },
+    {
+     "rdkit_index": 4,
+     "mopac_index": 5,
+     "element": "C",
+     "is_hydrogen": false,
+     "heavy_atom_index": 4
+    },
+    {
+     "rdkit_index": 5,
+     "mopac_index": 6,
+     "element": "S",
+     "is_hydrogen": false,
+     "heavy_atom_index": 5
+    },
+    {
+     "rdkit_index": 6,
+     "mopac_index": 7,
+     "element": "C",
+     "is_hydrogen": false,
+     "heavy_atom_index": 6
+    },
+    {
+     "rdkit_index": 7,
+     "mopac_index": 8,
+     "element": "C",
+     "is_hydrogen": false,
+     "heavy_atom_index": 7
+    },
+    {
+     "rdkit_index": 8,
+     "mopac_index": 9,
+     "element": "C",
+     "is_hydrogen": false,
+     "heavy_atom_index": 8
+    },
+    {
+     "rdkit_index": 9,
+     "mopac_index": 10,
+     "element": "C",
+     "is_hydrogen": false,
+     "heavy_atom_index": 9
+    },
+    {
+     "rdkit_index": 10,
+     "mopac_index": 11,
+     "element": "C",
+     "is_hydrogen": false,
+     "heavy_atom_index": 10
+    },
+    {
+     "rdkit_index": 11,
+     "mopac_index": 12,
+     "element": "C",
+     "is_hydrogen": false,
+     "heavy_atom_index": 11
+    },
+    {
+     "rdkit_index": 12,
+     "mopac_index": 13,
+     "element": "N",
+     "is_hydrogen": false,
+     "heavy_atom_index": 12
+    },
+    {
+     "rdkit_index": 13,
+     "mopac_index": 14,
+     "element": "C",
+     "is_hydrogen": false,
+     "heavy_atom_index": 13
+    },
+    {
+     "rdkit_index": 14,
+     "mopac_index": 15,
+     "element": "C",
+     "is_hydrogen": false,
+     "heavy_atom_index": 14
+    },
+    {
+     "rdkit_index": 15,
+     "mopac_index": 16,
+     "element": "C",
+     "is_hydrogen": false,
+     "heavy_atom_index": 15
+    },
+    {
+     "rdkit_index": 16,
+     "mopac_index": 17,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    },
+    {
+     "rdkit_index": 17,
+     "mopac_index": 18,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    },
+    {
+     "rdkit_index": 18,
+     "mopac_index": 19,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    },
+    {
+     "rdkit_index": 19,
+     "mopac_index": 20,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    },
+    {
+     "rdkit_index": 20,
+     "mopac_index": 21,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    },
+    {
+     "rdkit_index": 21,
+     "mopac_index": 22,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    },
+    {
+     "rdkit_index": 22,
+     "mopac_index": 23,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    },
+    {
+     "rdkit_index": 23,
+     "mopac_index": 24,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    },
+    {
+     "rdkit_index": 24,
+     "mopac_index": 25,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    },
+    {
+     "rdkit_index": 25,
+     "mopac_index": 26,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    },
+    {
+     "rdkit_index": 26,
+     "mopac_index": 27,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    },
+    {
+     "rdkit_index": 27,
+     "mopac_index": 28,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    },
+    {
+     "rdkit_index": 28,
+     "mopac_index": 29,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    },
+    {
+     "rdkit_index": 29,
+     "mopac_index": 30,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    },
+    {
+     "rdkit_index": 30,
+     "mopac_index": 31,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    }
+   ],
+   "atom_order_note": "AddHs 뒤 RDKit 원자 순서를 그대로 쓴다. 무거운 원자는 입력 SMILES 순서와 같고 수소가 뒤에 붙는다.",
+   "status": "ok",
+   "name": "2-((2,4-dimethylphenyl)thio)aniline",
+   "reactions": [
+    "X019"
+   ],
+   "role": "reactant",
+   "tier": 1,
+   "selection_reason": "반응 X019 의 reactant. 기존 reaction registry 의 canonical SMILES 를 그대로 썼다."
+  },
+  {
+   "molecule_id": "M07",
+   "input_smiles": "ClCCNCCCl",
+   "canonical_smiles": "ClCCNCCCl",
+   "isomeric_smiles": "ClCCNCCCl",
+   "inchikey": "TXFLGZOGNOOEFZ-UHFFFAOYSA-N",
+   "formula": "C4H9Cl2N",
+   "mw": 142.029,
+   "heavy_atoms": 7,
+   "formal_charge": 0,
+   "rotatable_bonds": 4,
+   "atom_count": 16,
+   "multiplicity": 1,
+   "multiplicity_basis": "홀전자 0개 -> multiplicity 1",
+   "charge_basis": "RDKit formal charge 합 = 0",
+   "conformers_requested": 20,
+   "conformers_embedded": 16,
+   "force_field": "MMFF94",
+   "mmff_supported": true,
+   "force_field_not_converged": [],
+   "force_field_note": "이 에너지는 conformer 선정에만 쓴다. MOPAC heat of formation 과 비교하지 않는다.",
+   "conformers_kept": 3,
+   "selected_conformer_ids": [
+    10,
+    15,
+    0
+   ],
+   "energy_window_kcal": 0.6411,
+   "global_minimum_claim": "제한된 conformer 탐색 결과다. 전역 최저 에너지 구조라고 단정하지 않는다.",
+   "atom_index_map": [
+    {
+     "rdkit_index": 0,
+     "mopac_index": 1,
+     "element": "Cl",
+     "is_hydrogen": false,
+     "heavy_atom_index": 0
+    },
+    {
+     "rdkit_index": 1,
+     "mopac_index": 2,
+     "element": "C",
+     "is_hydrogen": false,
+     "heavy_atom_index": 1
+    },
+    {
+     "rdkit_index": 2,
+     "mopac_index": 3,
+     "element": "C",
+     "is_hydrogen": false,
+     "heavy_atom_index": 2
+    },
+    {
+     "rdkit_index": 3,
+     "mopac_index": 4,
+     "element": "N",
+     "is_hydrogen": false,
+     "heavy_atom_index": 3
+    },
+    {
+     "rdkit_index": 4,
+     "mopac_index": 5,
+     "element": "C",
+     "is_hydrogen": false,
+     "heavy_atom_index": 4
+    },
+    {
+     "rdkit_index": 5,
+     "mopac_index": 6,
+     "element": "C",
+     "is_hydrogen": false,
+     "heavy_atom_index": 5
+    },
+    {
+     "rdkit_index": 6,
+     "mopac_index": 7,
+     "element": "Cl",
+     "is_hydrogen": false,
+     "heavy_atom_index": 6
+    },
+    {
+     "rdkit_index": 7,
+     "mopac_index": 8,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    },
+    {
+     "rdkit_index": 8,
+     "mopac_index": 9,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    },
+    {
+     "rdkit_index": 9,
+     "mopac_index": 10,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    },
+    {
+     "rdkit_index": 10,
+     "mopac_index": 11,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    },
+    {
+     "rdkit_index": 11,
+     "mopac_index": 12,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    },
+    {
+     "rdkit_index": 12,
+     "mopac_index": 13,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    },
+    {
+     "rdkit_index": 13,
+     "mopac_index": 14,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    },
+    {
+     "rdkit_index": 14,
+     "mopac_index": 15,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    },
+    {
+     "rdkit_index": 15,
+     "mopac_index": 16,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    }
+   ],
+   "atom_order_note": "AddHs 뒤 RDKit 원자 순서를 그대로 쓴다. 무거운 원자는 입력 SMILES 순서와 같고 수소가 뒤에 붙는다.",
+   "status": "ok",
+   "name": "bis(2-chloroethyl)amine",
+   "reactions": [
+    "X019"
+   ],
+   "role": "reactant",
+   "tier": 1,
+   "selection_reason": "반응 X019 의 reactant. 기존 reaction registry 의 canonical SMILES 를 그대로 썼다."
+  },
+  {
+   "molecule_id": "M08",
+   "input_smiles": "Nc1ccccc1I",
+   "canonical_smiles": "Nc1ccccc1I",
+   "isomeric_smiles": "Nc1ccccc1I",
+   "inchikey": "UBPDKIDWEADHPP-UHFFFAOYSA-N",
+   "formula": "C6H6IN",
+   "mw": 219.025,
+   "heavy_atoms": 8,
+   "formal_charge": 0,
+   "rotatable_bonds": 0,
+   "atom_count": 14,
+   "multiplicity": 1,
+   "multiplicity_basis": "홀전자 0개 -> multiplicity 1",
+   "charge_basis": "RDKit formal charge 합 = 0",
+   "conformers_requested": 4,
+   "conformers_embedded": 1,
+   "force_field": "MMFF94",
+   "mmff_supported": true,
+   "force_field_not_converged": [],
+   "force_field_note": "이 에너지는 conformer 선정에만 쓴다. MOPAC heat of formation 과 비교하지 않는다.",
+   "conformers_kept": 1,
+   "selected_conformer_ids": [
+    0
+   ],
+   "energy_window_kcal": 0.0,
+   "global_minimum_claim": "제한된 conformer 탐색 결과다. 전역 최저 에너지 구조라고 단정하지 않는다.",
+   "atom_index_map": [
+    {
+     "rdkit_index": 0,
+     "mopac_index": 1,
+     "element": "N",
+     "is_hydrogen": false,
+     "heavy_atom_index": 0
+    },
+    {
+     "rdkit_index": 1,
+     "mopac_index": 2,
+     "element": "C",
+     "is_hydrogen": false,
+     "heavy_atom_index": 1
+    },
+    {
+     "rdkit_index": 2,
+     "mopac_index": 3,
+     "element": "C",
+     "is_hydrogen": false,
+     "heavy_atom_index": 2
+    },
+    {
+     "rdkit_index": 3,
+     "mopac_index": 4,
+     "element": "C",
+     "is_hydrogen": false,
+     "heavy_atom_index": 3
+    },
+    {
+     "rdkit_index": 4,
+     "mopac_index": 5,
+     "element": "C",
+     "is_hydrogen": false,
+     "heavy_atom_index": 4
+    },
+    {
+     "rdkit_index": 5,
+     "mopac_index": 6,
+     "element": "C",
+     "is_hydrogen": false,
+     "heavy_atom_index": 5
+    },
+    {
+     "rdkit_index": 6,
+     "mopac_index": 7,
+     "element": "C",
+     "is_hydrogen": false,
+     "heavy_atom_index": 6
+    },
+    {
+     "rdkit_index": 7,
+     "mopac_index": 8,
+     "element": "I",
+     "is_hydrogen": false,
+     "heavy_atom_index": 7
+    },
+    {
+     "rdkit_index": 8,
+     "mopac_index": 9,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    },
+    {
+     "rdkit_index": 9,
+     "mopac_index": 10,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    },
+    {
+     "rdkit_index": 10,
+     "mopac_index": 11,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    },
+    {
+     "rdkit_index": 11,
+     "mopac_index": 12,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    },
+    {
+     "rdkit_index": 12,
+     "mopac_index": 13,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    },
+    {
+     "rdkit_index": 13,
+     "mopac_index": 14,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    }
+   ],
+   "atom_order_note": "AddHs 뒤 RDKit 원자 순서를 그대로 쓴다. 무거운 원자는 입력 SMILES 순서와 같고 수소가 뒤에 붙는다.",
+   "status": "ok",
+   "name": "2-iodoaniline",
+   "reactions": [],
+   "role": "선정 경로 R017 의 출발물질",
+   "tier": 2,
+   "selection_reason": "이전 단계가 Phase 7~9 분석 대상으로 지정해 둔 분자다 (선정 경로 R017 의 출발물질). 새로 범위를 넓힌 것이 아니라 기존 인계 목록을 완결한 것이다.",
+   "handoff_source": "results/vortioxetine_full/route_analysis/phase7_9_molecule_list.json",
+   "handoff_role": "선정 경로 R017 의 출발물질"
+  },
+  {
+   "molecule_id": "M09",
+   "input_smiles": "Cc1ccc(N)c(C)c1",
+   "canonical_smiles": "Cc1ccc(N)c(C)c1",
+   "isomeric_smiles": "Cc1ccc(N)c(C)c1",
+   "inchikey": "CZZZABOKJQXEBO-UHFFFAOYSA-N",
+   "formula": "C8H11N",
+   "mw": 121.183,
+   "heavy_atoms": 9,
+   "formal_charge": 0,
+   "rotatable_bonds": 0,
+   "atom_count": 20,
+   "multiplicity": 1,
+   "multiplicity_basis": "홀전자 0개 -> multiplicity 1",
+   "charge_basis": "RDKit formal charge 합 = 0",
+   "conformers_requested": 4,
+   "conformers_embedded": 1,
+   "force_field": "MMFF94",
+   "mmff_supported": true,
+   "force_field_not_converged": [],
+   "force_field_note": "이 에너지는 conformer 선정에만 쓴다. MOPAC heat of formation 과 비교하지 않는다.",
+   "conformers_kept": 1,
+   "selected_conformer_ids": [
+    0
+   ],
+   "energy_window_kcal": 0.0,
+   "global_minimum_claim": "제한된 conformer 탐색 결과다. 전역 최저 에너지 구조라고 단정하지 않는다.",
+   "atom_index_map": [
+    {
+     "rdkit_index": 0,
+     "mopac_index": 1,
+     "element": "C",
+     "is_hydrogen": false,
+     "heavy_atom_index": 0
+    },
+    {
+     "rdkit_index": 1,
+     "mopac_index": 2,
+     "element": "C",
+     "is_hydrogen": false,
+     "heavy_atom_index": 1
+    },
+    {
+     "rdkit_index": 2,
+     "mopac_index": 3,
+     "element": "C",
+     "is_hydrogen": false,
+     "heavy_atom_index": 2
+    },
+    {
+     "rdkit_index": 3,
+     "mopac_index": 4,
+     "element": "C",
+     "is_hydrogen": false,
+     "heavy_atom_index": 3
+    },
+    {
+     "rdkit_index": 4,
+     "mopac_index": 5,
+     "element": "C",
+     "is_hydrogen": false,
+     "heavy_atom_index": 4
+    },
+    {
+     "rdkit_index": 5,
+     "mopac_index": 6,
+     "element": "N",
+     "is_hydrogen": false,
+     "heavy_atom_index": 5
+    },
+    {
+     "rdkit_index": 6,
+     "mopac_index": 7,
+     "element": "C",
+     "is_hydrogen": false,
+     "heavy_atom_index": 6
+    },
+    {
+     "rdkit_index": 7,
+     "mopac_index": 8,
+     "element": "C",
+     "is_hydrogen": false,
+     "heavy_atom_index": 7
+    },
+    {
+     "rdkit_index": 8,
+     "mopac_index": 9,
+     "element": "C",
+     "is_hydrogen": false,
+     "heavy_atom_index": 8
+    },
+    {
+     "rdkit_index": 9,
+     "mopac_index": 10,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    },
+    {
+     "rdkit_index": 10,
+     "mopac_index": 11,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    },
+    {
+     "rdkit_index": 11,
+     "mopac_index": 12,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    },
+    {
+     "rdkit_index": 12,
+     "mopac_index": 13,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    },
+    {
+     "rdkit_index": 13,
+     "mopac_index": 14,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    },
+    {
+     "rdkit_index": 14,
+     "mopac_index": 15,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    },
+    {
+     "rdkit_index": 15,
+     "mopac_index": 16,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    },
+    {
+     "rdkit_index": 16,
+     "mopac_index": 17,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    },
+    {
+     "rdkit_index": 17,
+     "mopac_index": 18,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    },
+    {
+     "rdkit_index": 18,
+     "mopac_index": 19,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    },
+    {
+     "rdkit_index": 19,
+     "mopac_index": 20,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    }
+   ],
+   "atom_order_note": "AddHs 뒤 RDKit 원자 순서를 그대로 쓴다. 무거운 원자는 입력 SMILES 순서와 같고 수소가 뒤에 붙는다.",
+   "status": "ok",
+   "name": "2,4-dimethylaniline",
+   "reactions": [],
+   "role": "선정 경로 R005 의 출발물질",
+   "tier": 2,
+   "selection_reason": "이전 단계가 Phase 7~9 분석 대상으로 지정해 둔 분자다 (선정 경로 R005 의 출발물질). 새로 범위를 넓힌 것이 아니라 기존 인계 목록을 완결한 것이다.",
+   "handoff_source": "results/vortioxetine_full/route_analysis/phase7_9_molecule_list.json",
+   "handoff_role": "선정 경로 R005 의 출발물질"
+  },
+  {
+   "molecule_id": "M10",
+   "input_smiles": "Nc1ccccc1S",
+   "canonical_smiles": "Nc1ccccc1S",
+   "isomeric_smiles": "Nc1ccccc1S",
+   "inchikey": "VRVRGVPWCUEOGV-UHFFFAOYSA-N",
+   "formula": "C6H7NS",
+   "mw": 125.196,
+   "heavy_atoms": 8,
+   "formal_charge": 0,
+   "rotatable_bonds": 0,
+   "atom_count": 15,
+   "multiplicity": 1,
+   "multiplicity_basis": "홀전자 0개 -> multiplicity 1",
+   "charge_basis": "RDKit formal charge 합 = 0",
+   "conformers_requested": 4,
+   "conformers_embedded": 1,
+   "force_field": "MMFF94",
+   "mmff_supported": true,
+   "force_field_not_converged": [],
+   "force_field_note": "이 에너지는 conformer 선정에만 쓴다. MOPAC heat of formation 과 비교하지 않는다.",
+   "conformers_kept": 1,
+   "selected_conformer_ids": [
+    0
+   ],
+   "energy_window_kcal": 0.0,
+   "global_minimum_claim": "제한된 conformer 탐색 결과다. 전역 최저 에너지 구조라고 단정하지 않는다.",
+   "atom_index_map": [
+    {
+     "rdkit_index": 0,
+     "mopac_index": 1,
+     "element": "N",
+     "is_hydrogen": false,
+     "heavy_atom_index": 0
+    },
+    {
+     "rdkit_index": 1,
+     "mopac_index": 2,
+     "element": "C",
+     "is_hydrogen": false,
+     "heavy_atom_index": 1
+    },
+    {
+     "rdkit_index": 2,
+     "mopac_index": 3,
+     "element": "C",
+     "is_hydrogen": false,
+     "heavy_atom_index": 2
+    },
+    {
+     "rdkit_index": 3,
+     "mopac_index": 4,
+     "element": "C",
+     "is_hydrogen": false,
+     "heavy_atom_index": 3
+    },
+    {
+     "rdkit_index": 4,
+     "mopac_index": 5,
+     "element": "C",
+     "is_hydrogen": false,
+     "heavy_atom_index": 4
+    },
+    {
+     "rdkit_index": 5,
+     "mopac_index": 6,
+     "element": "C",
+     "is_hydrogen": false,
+     "heavy_atom_index": 5
+    },
+    {
+     "rdkit_index": 6,
+     "mopac_index": 7,
+     "element": "C",
+     "is_hydrogen": false,
+     "heavy_atom_index": 6
+    },
+    {
+     "rdkit_index": 7,
+     "mopac_index": 8,
+     "element": "S",
+     "is_hydrogen": false,
+     "heavy_atom_index": 7
+    },
+    {
+     "rdkit_index": 8,
+     "mopac_index": 9,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    },
+    {
+     "rdkit_index": 9,
+     "mopac_index": 10,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    },
+    {
+     "rdkit_index": 10,
+     "mopac_index": 11,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    },
+    {
+     "rdkit_index": 11,
+     "mopac_index": 12,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    },
+    {
+     "rdkit_index": 12,
+     "mopac_index": 13,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    },
+    {
+     "rdkit_index": 13,
+     "mopac_index": 14,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    },
+    {
+     "rdkit_index": 14,
+     "mopac_index": 15,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    }
+   ],
+   "atom_order_note": "AddHs 뒤 RDKit 원자 순서를 그대로 쓴다. 무거운 원자는 입력 SMILES 순서와 같고 수소가 뒤에 붙는다.",
+   "status": "ok",
+   "name": "2-aminobenzenethiol",
+   "reactions": [],
+   "role": "선정 경로 R005 의 출발물질",
+   "tier": 2,
+   "selection_reason": "이전 단계가 Phase 7~9 분석 대상으로 지정해 둔 분자다 (선정 경로 R005 의 출발물질). 새로 범위를 넓힌 것이 아니라 기존 인계 목록을 완결한 것이다.",
+   "handoff_source": "results/vortioxetine_full/route_analysis/phase7_9_molecule_list.json",
+   "handoff_role": "선정 경로 R005 의 출발물질"
+  },
+  {
+   "molecule_id": "M11",
+   "input_smiles": "Sc1ccccc1N1CCNCC1",
+   "canonical_smiles": "Sc1ccccc1N1CCNCC1",
+   "isomeric_smiles": "Sc1ccccc1N1CCNCC1",
+   "inchikey": "WCHSYALJKNUPHT-UHFFFAOYSA-N",
+   "formula": "C10H14N2S",
+   "mw": 194.303,
+   "heavy_atoms": 13,
+   "formal_charge": 0,
+   "rotatable_bonds": 1,
+   "atom_count": 27,
+   "multiplicity": 1,
+   "multiplicity_basis": "홀전자 0개 -> multiplicity 1",
+   "charge_basis": "RDKit formal charge 합 = 0",
+   "conformers_requested": 8,
+   "conformers_embedded": 5,
+   "force_field": "MMFF94",
+   "mmff_supported": true,
+   "force_field_not_converged": [],
+   "force_field_note": "이 에너지는 conformer 선정에만 쓴다. MOPAC heat of formation 과 비교하지 않는다.",
+   "conformers_kept": 2,
+   "selected_conformer_ids": [
+    4,
+    2
+   ],
+   "energy_window_kcal": 2.396,
+   "global_minimum_claim": "제한된 conformer 탐색 결과다. 전역 최저 에너지 구조라고 단정하지 않는다.",
+   "atom_index_map": [
+    {
+     "rdkit_index": 0,
+     "mopac_index": 1,
+     "element": "S",
+     "is_hydrogen": false,
+     "heavy_atom_index": 0
+    },
+    {
+     "rdkit_index": 1,
+     "mopac_index": 2,
+     "element": "C",
+     "is_hydrogen": false,
+     "heavy_atom_index": 1
+    },
+    {
+     "rdkit_index": 2,
+     "mopac_index": 3,
+     "element": "C",
+     "is_hydrogen": false,
+     "heavy_atom_index": 2
+    },
+    {
+     "rdkit_index": 3,
+     "mopac_index": 4,
+     "element": "C",
+     "is_hydrogen": false,
+     "heavy_atom_index": 3
+    },
+    {
+     "rdkit_index": 4,
+     "mopac_index": 5,
+     "element": "C",
+     "is_hydrogen": false,
+     "heavy_atom_index": 4
+    },
+    {
+     "rdkit_index": 5,
+     "mopac_index": 6,
+     "element": "C",
+     "is_hydrogen": false,
+     "heavy_atom_index": 5
+    },
+    {
+     "rdkit_index": 6,
+     "mopac_index": 7,
+     "element": "C",
+     "is_hydrogen": false,
+     "heavy_atom_index": 6
+    },
+    {
+     "rdkit_index": 7,
+     "mopac_index": 8,
+     "element": "N",
+     "is_hydrogen": false,
+     "heavy_atom_index": 7
+    },
+    {
+     "rdkit_index": 8,
+     "mopac_index": 9,
+     "element": "C",
+     "is_hydrogen": false,
+     "heavy_atom_index": 8
+    },
+    {
+     "rdkit_index": 9,
+     "mopac_index": 10,
+     "element": "C",
+     "is_hydrogen": false,
+     "heavy_atom_index": 9
+    },
+    {
+     "rdkit_index": 10,
+     "mopac_index": 11,
+     "element": "N",
+     "is_hydrogen": false,
+     "heavy_atom_index": 10
+    },
+    {
+     "rdkit_index": 11,
+     "mopac_index": 12,
+     "element": "C",
+     "is_hydrogen": false,
+     "heavy_atom_index": 11
+    },
+    {
+     "rdkit_index": 12,
+     "mopac_index": 13,
+     "element": "C",
+     "is_hydrogen": false,
+     "heavy_atom_index": 12
+    },
+    {
+     "rdkit_index": 13,
+     "mopac_index": 14,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    },
+    {
+     "rdkit_index": 14,
+     "mopac_index": 15,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    },
+    {
+     "rdkit_index": 15,
+     "mopac_index": 16,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    },
+    {
+     "rdkit_index": 16,
+     "mopac_index": 17,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    },
+    {
+     "rdkit_index": 17,
+     "mopac_index": 18,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    },
+    {
+     "rdkit_index": 18,
+     "mopac_index": 19,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    },
+    {
+     "rdkit_index": 19,
+     "mopac_index": 20,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    },
+    {
+     "rdkit_index": 20,
+     "mopac_index": 21,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    },
+    {
+     "rdkit_index": 21,
+     "mopac_index": 22,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    },
+    {
+     "rdkit_index": 22,
+     "mopac_index": 23,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    },
+    {
+     "rdkit_index": 23,
+     "mopac_index": 24,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    },
+    {
+     "rdkit_index": 24,
+     "mopac_index": 25,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    },
+    {
+     "rdkit_index": 25,
+     "mopac_index": 26,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    },
+    {
+     "rdkit_index": 26,
+     "mopac_index": 27,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    }
+   ],
+   "atom_order_note": "AddHs 뒤 RDKit 원자 순서를 그대로 쓴다. 무거운 원자는 입력 SMILES 순서와 같고 수소가 뒤에 붙는다.",
+   "status": "ok",
+   "name": "2-(piperazin-1-yl)benzenethiol",
+   "reactions": [],
+   "role": "선정 경로 R005 의 중간체",
+   "tier": 2,
+   "selection_reason": "이전 단계가 Phase 7~9 분석 대상으로 지정해 둔 분자다 (선정 경로 R005 의 중간체). 새로 범위를 넓힌 것이 아니라 기존 인계 목록을 완결한 것이다.",
+   "handoff_source": "results/vortioxetine_full/route_analysis/phase7_9_molecule_list.json",
+   "handoff_role": "선정 경로 R005 의 중간체"
+  },
+  {
+   "molecule_id": "M12",
+   "input_smiles": "Br",
+   "canonical_smiles": "Br",
+   "isomeric_smiles": "Br",
+   "inchikey": "CPELXLSAUQHCOX-UHFFFAOYSA-N",
+   "formula": "HBr",
+   "mw": 80.912,
+   "heavy_atoms": 1,
+   "formal_charge": 0,
+   "rotatable_bonds": 0,
+   "atom_count": 2,
+   "multiplicity": 1,
+   "multiplicity_basis": "홀전자 0개 -> multiplicity 1",
+   "charge_basis": "RDKit formal charge 합 = 0",
+   "conformers_requested": 4,
+   "conformers_embedded": 1,
+   "force_field": "UFF",
+   "mmff_supported": false,
+   "force_field_not_converged": [],
+   "force_field_note": "이 에너지는 conformer 선정에만 쓴다. MOPAC heat of formation 과 비교하지 않는다.",
+   "conformers_kept": 1,
+   "selected_conformer_ids": [
+    0
+   ],
+   "energy_window_kcal": 0.0,
+   "global_minimum_claim": "제한된 conformer 탐색 결과다. 전역 최저 에너지 구조라고 단정하지 않는다.",
+   "atom_index_map": [
+    {
+     "rdkit_index": 0,
+     "mopac_index": 1,
+     "element": "Br",
+     "is_hydrogen": false,
+     "heavy_atom_index": 0
+    },
+    {
+     "rdkit_index": 1,
+     "mopac_index": 2,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    }
+   ],
+   "atom_order_note": "AddHs 뒤 RDKit 원자 순서를 그대로 쓴다. 무거운 원자는 입력 SMILES 순서와 같고 수소가 뒤에 붙는다.",
+   "status": "ok",
+   "name": "hydrogen bromide",
+   "reactions": [],
+   "role": "byproduct",
+   "tier": 3,
+   "selection_reason": "반응식의 원자 균형을 맞추기 위한 부산물이다. 단독 전자구조 비교 대상이 아니라 반응 엔탈피 계산에만 쓴다."
+  },
+  {
+   "molecule_id": "M13",
+   "input_smiles": "Cl",
+   "canonical_smiles": "Cl",
+   "isomeric_smiles": "Cl",
+   "inchikey": "VEXZGXHMUGYJMC-UHFFFAOYSA-N",
+   "formula": "HCl",
+   "mw": 36.461,
+   "heavy_atoms": 1,
+   "formal_charge": 0,
+   "rotatable_bonds": 0,
+   "atom_count": 2,
+   "multiplicity": 1,
+   "multiplicity_basis": "홀전자 0개 -> multiplicity 1",
+   "charge_basis": "RDKit formal charge 합 = 0",
+   "conformers_requested": 4,
+   "conformers_embedded": 1,
+   "force_field": "UFF",
+   "mmff_supported": false,
+   "force_field_not_converged": [],
+   "force_field_note": "이 에너지는 conformer 선정에만 쓴다. MOPAC heat of formation 과 비교하지 않는다.",
+   "conformers_kept": 1,
+   "selected_conformer_ids": [
+    0
+   ],
+   "energy_window_kcal": 0.0,
+   "global_minimum_claim": "제한된 conformer 탐색 결과다. 전역 최저 에너지 구조라고 단정하지 않는다.",
+   "atom_index_map": [
+    {
+     "rdkit_index": 0,
+     "mopac_index": 1,
+     "element": "Cl",
+     "is_hydrogen": false,
+     "heavy_atom_index": 0
+    },
+    {
+     "rdkit_index": 1,
+     "mopac_index": 2,
+     "element": "H",
+     "is_hydrogen": true,
+     "heavy_atom_index": null
+    }
+   ],
+   "atom_order_note": "AddHs 뒤 RDKit 원자 순서를 그대로 쓴다. 무거운 원자는 입력 SMILES 순서와 같고 수소가 뒤에 붙는다.",
+   "status": "ok",
+   "name": "hydrogen chloride",
+   "reactions": [],
+   "role": "byproduct",
+   "tier": 3,
+   "selection_reason": "반응식의 원자 균형을 맞추기 위한 부산물이다. 단독 전자구조 비교 대상이 아니라 반응 엔탈피 계산에만 쓴다."
+  }
+ ]
+}

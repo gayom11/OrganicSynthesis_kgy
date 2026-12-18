@@ -1,0 +1,168 @@
+ *******************************************************************************
+ **                                                                           **
+ **                              MOPAC v23.2.6                                **
+ **                                                                           **
+ *******************************************************************************
+ ** MOPAC's Digital Object Identifier: https://doi.org/10.5281/zenodo.6511958 **
+ **                                                                           **
+ ** Please cite the open-source release paper for use of this MOPAC version:  **
+ ** J. E. Moussa and J. J. P. Stewart (2026)                                  **
+ ** MOPAC: An open-source semiempirical molecular orbital program             **
+ ** J. Open Source Softw., 11(119), 8025, https://doi.org/10.21105/joss.08025 **
+ *******************************************************************************
+
+                              PM7 CALCULATION RESULTS
+
+ *******************************************************************************
+ *  CALCULATION DONE: (MAX THREADS = 12)             Wed Dec 16 00:20:13 2026  *
+ *  PM7        - The PM7 Hamiltonian to be used
+ *  PRECISE    - TIGHTER CRITERIA TO BE USED
+ *  XYZ        - CARTESIAN COORDINATE SYSTEM TO BE USED
+ *  EF         - USE EF ROUTINE FOR MINIMUM SEARCH
+ *  T=         - A TIME OF 172800.0 SECONDS REQUESTED
+ *  DUMP=N     - RESTART FILE WRITTEN EVERY 7200.0 SECONDS REQUESTED
+ *  AUX        - OUTPUT AUXILIARY INFORMATION
+ *******************************************************************************
+PM7 PRECISE XYZ EF AUX
+ M12_c1
+
+   ATOM   CHEMICAL          X               Y               Z
+  NUMBER   SYMBOL      (ANGSTROMS)     (ANGSTROMS)     (ANGSTROMS)
+
+     1      Br          0.76447886  *   0.00000000  *   0.00000000  *
+     2       H         -0.76447886  *   0.00000000  *   0.00000000  *
+
+
+
+          CARTESIAN COORDINATES 
+
+    NO.       ATOM           X           Y           Z
+
+     1        Br          0.7645      0.0000      0.0000
+     2         H         -0.7645      0.0000      0.0000
+
+ General Reference for PM7:
+ "Optimization of Parameters for Semiempirical Methods VI: More Modifications to the 
+ NDDO Approximations and Re-optimization of Parameters", J. J. P. Stewart, J. Mol. Mod., 1:32, 19 (2013)
+ https://link.springer.com/article/10.1007/s00894-012-1667-x
+
+           Empirical Formula: H Br  =     2 atoms
+
+
+
+      MOLECULAR POINT GROUP   :   C*v 
+
+
+      RHF CALCULATION, NO. OF DOUBLY OCCUPIED LEVELS = 4
+
+
+          Geometry optimization using EF
+
+          DIAGONAL MATRIX USED AS START HESSIAN
+
+ CYCLE:     1 TIME:   0.005 TIME LEFT:  2.00D  GRAD.:    47.346 HEAT: -2.861153
+ CYCLE:     2 TIME:   0.007 TIME LEFT:  2.00D  GRAD.:     0.863 HEAT: -4.077129
+ CYCLE:     3 TIME:   0.002 TIME LEFT:  2.00D  GRAD.:     0.120 HEAT: -4.077460
+ CYCLE:     4 TIME:   0.002 TIME LEFT:  2.00D  GRAD.:     0.000 HEAT: -4.077467
+
+     GRADIENT =  0.00043 IS LESS THAN CUTOFF =  0.05000
+
+
+
+ -------------------------------------------------------------------------------
+ PM7 PRECISE XYZ EF AUX
+ M12_c1
+
+
+
+     GEOMETRY OPTIMISED USING EIGENVECTOR FOLLOWING (EF).     
+     SCF FIELD WAS ACHIEVED                                   
+
+
+                              PM7 CALCULATION
+                                                       MOPAC v23.2.6 Windows
+                                                       Wed Dec 16 00:20:13 2026
+
+
+
+
+          FINAL HEAT OF FORMATION =         -4.07747 KCAL/MOL =     -17.06012 KJ/MOL
+
+
+          COSMO AREA              =         60.54 SQUARE ANGSTROMS
+          COSMO VOLUME            =         43.93 CUBIC ANGSTROMS
+
+          GRADIENT NORM           =          0.00043          =       0.00031 PER ATOM
+          IONIZATION POTENTIAL    =         10.654940 EV
+          HOMO LUMO ENERGIES (EV) =        -10.655  1.880
+          NO. OF FILLED LEVELS    =          4
+          MOLECULAR WEIGHT        =         80.9119         POINT GROUP:  C*v 
+
+          MOLECULAR DIMENSIONS (Angstroms)
+
+            Atom       Atom       Distance
+            H     2   Br     1     1.45936
+            H     2   Br     1     0.00000
+           Br     1    H     2     0.00000
+
+
+          SCF CALCULATIONS        =          7
+
+          WALL-CLOCK TIME         =      0.031 SECONDS
+          COMPUTATION TIME        =      0.109 SECONDS
+
+
+
+
+   ATOM   CHEMICAL          X               Y               Z
+  NUMBER   SYMBOL      (ANGSTROMS)     (ANGSTROMS)     (ANGSTROMS)
+
+     1      Br          0.72967932  *  -0.00000000  *  -0.00000000  *
+     2       H         -0.72967932  *  -0.00000000  *  -0.00000000  *
+
+                             CARTESIAN COORDINATES
+
+   1   Br        0.729679318    -0.000000000    -0.000000000
+   2    H       -0.729679317    -0.000000000    -0.000000000
+
+
+           Empirical Formula: H Br  =     2 atoms
+
+
+
+      MOLECULAR POINT GROUP   :   C*v 
+
+
+                  EIGENVALUES  
+ -26.02034 -14.15771 -10.65494 -10.65494   1.87965 258.55236 258.66435 258.66435
+ 259.67979 259.67979
+
+
+              NET ATOMIC CHARGES AND DIPOLE CONTRIBUTIONS
+
+  ATOM NO.   TYPE          CHARGE      No. of ELECS.   s-Pop       p-Pop       d-Pop       
+    1         Br          -0.181674        7.1817     1.93808     5.24202     0.00157
+    2          H           0.181674        0.8183     0.81833
+ DIPOLE           X         Y         Z       TOTAL
+ POINT-CHG.    -1.273     0.000     0.000     1.273
+ HYBRID        -0.365    -0.000    -0.000     0.365
+ SUM           -1.638    -0.000    -0.000     1.638
+
+
+          ATOMIC ORBITAL ELECTRON POPULATIONS
+
+     Atom    s        px        py        pz      x^2-y^2     xz        z^2       yz        xy
+    1 Br   1.93808   1.24224   1.99989   1.99989   0.00101   0.00011   0.00034   0.00000   0.00011
+    2  H   0.81833
+
+ **********************
+ *                    *
+ * JOB ENDED NORMALLY *
+ *                    *
+ **********************
+
+
+
+ TOTAL JOB TIME:             0.03 SECONDS
+
+ == MOPAC DONE ==

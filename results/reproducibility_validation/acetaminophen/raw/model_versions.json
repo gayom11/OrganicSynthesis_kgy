@@ -1,0 +1,169 @@
+{
+  "generated_at": "2026-12-17T10:51:51+00:00",
+  "device": "cpu",
+  "status_vocabulary": {
+    "execution": [
+      "success",
+      "partial",
+      "failed",
+      "not_run"
+    ],
+    "applicability": [
+      "applicable",
+      "uncertain",
+      "not_applicable",
+      "not_evaluated"
+    ]
+  },
+  "aizynthfinder": {
+    "role": "합성 경로",
+    "repository": "https://github.com/MolecularAI/aizynthfinder",
+    "version": "4.4.1",
+    "rdkit": "2023.9.6",
+    "onnxruntime": "1.19.2",
+    "python": "3.11.18",
+    "checkpoint": [
+      "uspto_model.onnx",
+      "uspto_templates.csv.gz",
+      "zinc_stock.hdf5"
+    ],
+    "checkpoint_source": "aizynthfinder download_public_data (Zenodo 7797465 / 7341155, figshare 23086469)",
+    "checkpoint_sha256": {
+      "uspto_model.onnx": "bd0a3cb74cd7068de474c8fb789a00a66bc42c75636d66510ccac585ebe928f8",
+      "uspto_templates.csv.gz": "a4f1945e90cfa195538320833d68aed38f14e2fcc2f8afb5d958bc920edcafbe",
+      "zinc_stock.hdf5": "99d39a6f807c3e815487500bafc2b4a9dc66a31af189e3b1776874fb0d4a188d"
+    },
+    "training_data": "USPTO 반응 템플릿",
+    "command": "C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy\\skill\\synthesis-report\\scripts\\run_aizynthfinder.py --out results\\reproducibility_validation\\acetaminophen --name acetaminophen --smiles CC(=O)NC1=CC=C(C=C1)O --data-dir C:\\Users\\KKY\\AppData\\Local\\organic_synthesis_kgy\\models\\aizynthfinder --seed 42",
+    "run_id": "aizynth-20261217T104833Z",
+    "seed": 42,
+    "execution_status": "success",
+    "applicability_status": "applicable",
+    "executed": true
+  },
+  "synthex": {
+    "role": "합성 경로",
+    "repository": "https://github.com/schwallergroup/synthex/tree/submission",
+    "commit": "e4ff392ef0e9bdd58799922444901d6e76e5e6fd",
+    "branch": "submission",
+    "requires_external_llm": true,
+    "external_llm": null,
+    "installation_check": "not_run",
+    "installation_check_meaning": null,
+    "run_id": null,
+    "execution_status": "not_run",
+    "applicability_status": "not_evaluated",
+    "executed": false,
+    "not_run_reason": "새 목표 물질의 경로 생성에 외부 LLM API 키와 호출 비용이 필요하다. 오프라인 데모의 응답은 시뮬레이션이라 실제 예측으로 쓰지 않는다."
+  },
+  "askcos_context_recommender": {
+    "role": "합성 조건",
+    "repository": "https://gitlab.com/mlpds_mit/askcosv2/context_recommender",
+    "commit": "d3422bf7681d6dd62abec214ac2ddbb319d6031f",
+    "model": "v2 FP",
+    "endpoint": "http://localhost:9901/api/v2/condition/FP",
+    "request_fields": [
+      "smiles",
+      "reagents",
+      "n_conditions"
+    ],
+    "temperature_unit": "kelvin",
+    "official_test_status": null,
+    "run_id": "askcos-20261217T104929Z",
+    "execution_status": "unreachable",
+    "applicability_status": "not_evaluated",
+    "executed": false
+  },
+  "parrot": {
+    "role": "합성 조건",
+    "repository": "https://github.com/wangxr0526/Parrot",
+    "commit": "0fb2325567e21011589641544e32427c8244e2a9",
+    "checkpoint": "outputs/Parrot_train_in_USPTO_Condition_enhance",
+    "config": "configs/config_inference_use_uspto.yaml",
+    "predicts_temperature": false,
+    "run_id": "parrot-20261217T104933Z",
+    "command": "C:\\Users\\KKY\\AppData\\Local\\micromamba\\envs\\parrot39\\python.exe C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy\\skill\\synthesis-report\\scripts\\parrot_windows_adapter.py --config_path configs/config_inference_use_uspto.yaml --input_path test_files/_run_parrot-20261217T104933Z/input.txt --output_path test_files/_run_parrot-20261217T104933Z/output.csv --num_workers 1 --inference_batch_size 1 --gpu -1 --repo C:\\Users\\KKY\\AppData\\Local\\organic_synthesis_kgy\\repos\\Parrot",
+    "windows_adaptation": "inference.py 는 저장소를 작업 폴더로 두고 상대 경로를 쓰도록 만들어져 있다. 입출력을 저장소 안 ASCII 경로에 두고 끝난 뒤 결과 폴더로 복사한다. 예방 조치이며 모델 동작과는 무관하다.",
+    "execution_status": "success",
+    "applicability_status": "applicable",
+    "executed": true
+  },
+  "yield_bert": {
+    "role": "산출율",
+    "repository": "https://github.com/rxn4chemistry/rxn_yields",
+    "commit": "d9e6b87ce1b881978490d68bfc00021e3b48127a",
+    "checkpoint": "trained_models/buchwald_hartwig/FullCV_01_split_2768/checkpoint-1730-epoch-10",
+    "checkpoint_sha256": {
+      "config.json": "2e6349a3db30283ec707fbc2b1f6359c04a35530cff2fea38f3b56d48648b777",
+      "pytorch_model.bin": "3e03bdaaff4b50c38bcdba966447562ebc6db71e747391afaeaa1f58320b4210",
+      "vocab.txt": "99e9ad4949844c56205ed51dc62edaecb69787d63c6c74d607116c93eb2a5738"
+    },
+    "training_data": "data/Buchwald-Hartwig/Dreher_and_Doyle_input_data.xlsx",
+    "training_data_sha256": "d7f318abfbb42eaadca482b1e9aa54540eeed60e0089b6a0eb4e75366c31ee2e",
+    "training_reaction_class": "Buchwald-Hartwig coupling",
+    "training_input_schema": "아릴 할로젠화물 . 4-메틸아닐린 . 팔라듐 촉매 . 리간드 . 염기 . 첨가제 >> 생성물",
+    "held_out_evaluation": {
+      "sheet": "FullCV_01",
+      "split_index": 2768,
+      "train_samples": 2767,
+      "heldout_samples": 1188,
+      "train_mean_percent": 32.70961316731369,
+      "train_std_percent": 27.162499161167496,
+      "mae_percentage_points": 4.251022137034291,
+      "rmse_percentage_points": 6.280794938726231,
+      "r2": 0.9480965130605192,
+      "overlap_with_training": 0,
+      "overlap_check": "학습은 iloc[:2767], 평가는 iloc[2767:] 로 행이 겹치지 않는다"
+    },
+    "run_id": "yieldbert-20261217T105140Z",
+    "seed": 42,
+    "versions": {
+      "python": "3.11.18",
+      "platform": "Windows-10-10.0.26300-SP0",
+      "torch": "2.5.1+cpu",
+      "transformers": "4.46.3",
+      "rdkit": "2026.09.3"
+    },
+    "execution_status": "success",
+    "applicability_status": "not_applicable",
+    "applicable_route_step_count": 0,
+    "executed": true
+  },
+  "drfp": {
+    "role": "산출율",
+    "repository": "https://github.com/reymond-group/drfp",
+    "commit": "f3b713446a3c869d56d1f40ae4884e5ade796c83",
+    "note": "DRFP 는 반응 지문 생성 도구이며 수율은 함께 학습시킨 랜덤 포레스트가 낸다.",
+    "dataset": "reymond-group/drfp 에 포함된 AstraZeneca ELN 수율 데이터",
+    "dataset_sha256": "478a89e504dabe78cc4bc862a1efddb38b47d9bc51fb2f0b5ad342ba02552e50",
+    "encoding": {
+      "n_folded_length": 2048,
+      "radius": 3,
+      "rings": true,
+      "include_hydrogens": true
+    },
+    "regressor": {
+      "trees": 1000,
+      "random_state": 42
+    },
+    "training_input_schema": "reactant_smiles . solvent_smiles . base_smiles >> product_smiles",
+    "held_out_control": {
+      "samples": 225,
+      "mae_percentage_points": 20.804731441654567,
+      "rmse_percentage_points": 25.63743640745975,
+      "r2": 0.23152238299185635
+    },
+    "run_id": "drfp-20261217T105151Z",
+    "versions": {
+      "python": "3.11.18",
+      "platform": "Windows-10-10.0.26300-SP0",
+      "drfp": "0.3.7",
+      "scikit_learn": "1.9.1",
+      "numpy": "2.4.6"
+    },
+    "execution_status": "success",
+    "applicability_status": "not_applicable",
+    "applicable_route_step_count": 0,
+    "executed": true
+  }
+}

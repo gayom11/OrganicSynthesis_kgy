@@ -1,0 +1,45 @@
+{
+ "policy": "실제 계산값이 없는 항목은 그리지 않는다. Discovery Studio 가 만들지 않은 그림은 actual_tool 에 실제 도구를 적는다.",
+ "generated": [
+  {
+   "figure_id": "P9-F1",
+   "title": "반응 자리 입체 환경 비교 (X004 / X009 / X019 반응물)",
+   "actual_tool": "BIOVIA Discovery Studio Visualizer (수치 계산) + matplotlib (작도)",
+   "data_source": "results/vortioxetine_full/structure_visualization/reaction_site_accessibility.csv",
+   "files": [
+    "fig1_reaction_site_accessibility.png",
+    "fig1_reaction_site_accessibility.svg"
+   ],
+   "report_priority": "high",
+   "caption_guidance": "Discovery Studio 가 MOPAC PM7 최적화 구조에서 계산한 원자 사이 거리와 분자 표면적이다. 4.0 Å 안의 원자 수는 그 거리에서 산술로 센 값이며 Discovery Studio 의 출력 항목이 아니다.",
+   "interpretation_limits": [
+    "대표 입체구조 하나에서 계산한 값이다.",
+    "접근성이 좋다고 해서 수율이 높거나 반응이 일어난다는 근거가 아니다.",
+    "표면적은 분자 전체 값이며 반응 자리만의 노출 면적이 아니다."
+   ]
+  },
+  {
+   "figure_id": "P9-F2",
+   "title": "분석 대상 분자의 2D 구조 (참고용)",
+   "actual_tool": "RDKit",
+   "data_source": "Phase 7 MOPAC 최적화 구조 SDF",
+   "files": [
+    "fig2_rdkit_structures.png"
+   ],
+   "report_priority": "low",
+   "caption_guidance": "RDKit 이 그린 2D 구조다. Discovery Studio Visualizer 가 만든 그림이 아니다. 분자 확인용 참고 그림으로만 쓴다.",
+   "interpretation_limits": [
+    "Discovery Studio 결과가 아니다.",
+    "2D 구조이므로 입체 배치를 나타내지 않는다."
+   ]
+  }
+ ],
+ "not_generated": [
+  {
+   "figure_id": "P9-F3",
+   "title": "Discovery Studio 3D 화면 이미지",
+   "reason": "SaveImage 는 Discovery Studio 클라이언트의 화면이 실제로 그려져 있을 때만 파일을 만든다. 이 작업 세션에서는 창을 앞으로 가져올 수 없어(SetForegroundWindow 실패) 화면이 그려지지 않았다.",
+   "handoff": "docs/phase9_manual_handoff.md"
+  }
+ ]
+}

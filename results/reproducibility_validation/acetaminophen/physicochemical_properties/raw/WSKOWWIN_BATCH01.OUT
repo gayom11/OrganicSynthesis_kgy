@@ -1,0 +1,217 @@
+
+
+          Water Sol: 4.759e+005 mg/L
+
+Experimental Water Solubility Database Match:
+  Name     :  ACETIC ACID
+  CAS Num  :  000064-19-7
+  Exp WSol :  1E+006 mg/L (25 deg C)
+  Exp Ref  :  MERCK INDEX (2014) 
+ 
+SMILES : CC(=O)O
+CHEM   : M01
+MOL FOR: C2 H4 O2 
+MOL WT : 60.05
+---------------------------------- WSKOW v1.43 Results ------------------------
+Log Kow  (estimated)  :  0.09 
+Log Kow (experimental):  -0.17 
+    Cas No: 000064-19-7
+    Name  : ACETIC ACID
+    Refer : HANSCH,C ET AL. (1995)
+Log Kow used by Water solubility estimates:  -0.17
+
+Equation Used to Make Water Sol estimate:
+   Log S (mol/L) = 0.796 - 0.854 log Kow - 0.00728 MW + Correction
+       (used when Melting Point NOT available)
+
+      Correction(s):         Value
+      --------------------   -----
+       Acid, aliphatic       0.395
+
+   Log Water Solubility  (in moles/L) :  0.899
+   Water Solubility at 25 deg C (mg/L):  4.759e+005
+
+
+
+
+          Water Sol: 1.012e+005 mg/L
+
+Experimental Water Solubility Database Match:
+  Name     :  PHENOL, 4-AMINO-
+  CAS Num  :  000123-30-8
+  Exp WSol :  1.6E+004 mg/L (20 deg C)
+  Exp Ref  :  YALKOWSKY,SH & DANNENFELSER,RM (1992) 
+ 
+SMILES : Nc1ccc(O)cc1
+CHEM   : M02
+MOL FOR: C6 H7 N1 O1 
+MOL WT : 109.13
+---------------------------------- WSKOW v1.43 Results ------------------------
+Log Kow  (estimated)  :  0.24 
+Log Kow (experimental):  0.04 
+    Cas No: 000123-30-8
+    Name  : PHENOL, 4-AMINO-
+    Refer : HANSCH,C ET AL. (1995)
+Log Kow used by Water solubility estimates:  0.04
+
+Equation Used to Make Water Sol estimate:
+   Log S (mol/L) = 0.796 - 0.854 log Kow - 0.00728 MW + Correction
+       (used when Melting Point NOT available)
+
+      Correction(s):         Value
+      --------------------   -----
+       No Applicable Correction Factors
+
+   Log Water Solubility  (in moles/L) :  -0.033
+   Water Solubility at 25 deg C (mg/L):  1.012e+005
+
+
+
+
+          Water Sol: 3.035e+004 mg/L
+
+Experimental Water Solubility Database Match:
+  Name     :  ACETAMIDE, N-(4-HYDROXYPHENYL)
+  CAS Num  :  000103-90-2
+  Exp WSol :  1.4E+004 mg/L (25 deg C)
+  Exp Ref  :  YALKOWSKY,SH & HE,Y (2003) 
+ 
+SMILES : CC(=O)Nc1ccc(O)cc1
+CHEM   : M03
+MOL FOR: C8 H9 N1 O2 
+MOL WT : 151.17
+---------------------------------- WSKOW v1.43 Results ------------------------
+Log Kow  (estimated)  :  0.27 
+Log Kow (experimental):  0.46 
+    Cas No: 000103-90-2
+    Name  : ACETAMIDE, N-(4-HYDROXYPHENYL)
+    Refer : SANGSTER (1994)
+Log Kow used by Water solubility estimates:  0.46
+
+Equation Used to Make Water Sol estimate:
+   Log S (mol/L) = 0.796 - 0.854 log Kow - 0.00728 MW + Correction
+       (used when Melting Point NOT available)
+
+      Correction(s):         Value
+      --------------------   -----
+       No Applicable Correction Factors
+
+   Log Water Solubility  (in moles/L) :  -0.697
+   Water Solubility at 25 deg C (mg/L):  3.035e+004
+
+
+
+
+          Water Sol: 8546 mg/L
+
+Experimental Water Solubility Database Match:
+  Name     :  P-METHOXYACETANILIDE
+  CAS Num  :  000051-66-1
+  Exp WSol :  1.51E+004 mg/L (25 deg C)
+  Exp Ref  :  SUZUKI,T (1991) 
+ 
+SMILES : COc1ccc(NC(=O)(C))cc1
+CHEM   : M04
+MOL FOR: C9 H11 N1 O2 
+MOL WT : 165.19
+---------------------------------- WSKOW v1.43 Results ------------------------
+Log Kow  (estimated)  :  1.18 
+Log Kow (experimental):  1.03 
+    Cas No: 000051-66-1
+    Name  : P-METHOXYACETANILIDE
+    Refer : HANSCH,C ET AL. (1995)
+Log Kow used by Water solubility estimates:  1.03
+
+Equation Used to Make Water Sol estimate:
+   Log S (mol/L) = 0.796 - 0.854 log Kow - 0.00728 MW + Correction
+       (used when Melting Point NOT available)
+
+      Correction(s):         Value
+      --------------------   -----
+       No Applicable Correction Factors
+
+   Log Water Solubility  (in moles/L) :  -1.286
+   Water Solubility at 25 deg C (mg/L):  8546
+
+
+
+
+          Water Sol: 3.588e+005 mg/L
+
+Experimental Water Solubility Database Match:
+  Name     :  ACETIC ANHYDRIDE
+  CAS Num  :  000108-24-7
+  Exp WSol :  1.2E+005 mg/L (20 deg C)
+  Exp Ref  :  YALKOWSKY,SH & HE,Y (2003) 
+ 
+SMILES : CC(=O)OC(=O)(C)
+CHEM   : M05
+MOL FOR: C4 H6 O3 
+MOL WT : 102.09
+---------------------------------- WSKOW v1.43 Results ------------------------
+Log Kow  (estimated)  :  -0.58 
+Log Kow (experimental):  not available from database
+Log Kow used by Water solubility estimates:  -0.58
+
+Equation Used to Make Water Sol estimate:
+   Log S (mol/L) = 0.796 - 0.854 log Kow - 0.00728 MW + Correction
+       (used when Melting Point NOT available)
+
+      Correction(s):         Value
+      --------------------   -----
+       No Applicable Correction Factors
+
+   Log Water Solubility  (in moles/L) :  0.546
+   Water Solubility at 25 deg C (mg/L):  3.588e+005
+
+
+
+
+          Water Sol: 5399 mg/L
+
+SMILES : Nc1ccc(O)cc1Br
+CHEM   : M06
+MOL FOR: C6 H6 Br1 N1 O1 
+MOL WT : 188.02
+---------------------------------- WSKOW v1.43 Results ------------------------
+Log Kow  (estimated)  :  1.13 
+Log Kow (experimental):  not available from database
+Log Kow used by Water solubility estimates:  1.13
+
+Equation Used to Make Water Sol estimate:
+   Log S (mol/L) = 0.796 - 0.854 log Kow - 0.00728 MW + Correction
+       (used when Melting Point NOT available)
+
+      Correction(s):         Value
+      --------------------   -----
+       No Applicable Correction Factors
+
+   Log Water Solubility  (in moles/L) :  -1.542
+   Water Solubility at 25 deg C (mg/L):  5399
+
+
+
+
+          Water Sol: 9436 mg/L
+
+SMILES : CC(=O)Nc1ccc(O)cc1Br
+CHEM   : M07
+MOL FOR: C8 H8 Br1 N1 O2 
+MOL WT : 230.06
+---------------------------------- WSKOW v1.43 Results ------------------------
+Log Kow  (estimated)  :  0.60 
+Log Kow (experimental):  not available from database
+Log Kow used by Water solubility estimates:  0.60
+
+Equation Used to Make Water Sol estimate:
+   Log S (mol/L) = 0.796 - 0.854 log Kow - 0.00728 MW + Correction
+       (used when Melting Point NOT available)
+
+      Correction(s):         Value
+      --------------------   -----
+       No Applicable Correction Factors
+
+   Log Water Solubility  (in moles/L) :  -1.387
+   Water Solubility at 25 deg C (mg/L):  9436
+
+

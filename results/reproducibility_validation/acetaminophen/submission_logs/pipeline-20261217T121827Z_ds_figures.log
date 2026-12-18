@@ -1,0 +1,19 @@
+$ <PYTHON_ENV:core>\python.exe <PROJECT_ROOT>\skill\synthesis-report\scripts\make_structure_figures.py --dir results\reproducibility_validation\acetaminophen\structure_visualization --qc-dir results\reproducibility_validation\acetaminophen\quantum_chemistry
+
+--- stdout ---
+
+--- stderr ---
+Traceback (most recent call last):
+  File "<PROJECT_ROOT>\skill\synthesis-report\scripts\make_structure_figures.py", line 226, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "<PROJECT_ROOT>\skill\synthesis-report\scripts\make_structure_figures.py", line 159, in main
+    files = figure_accessibility(rows, out_dir)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<PROJECT_ROOT>\skill\synthesis-report\scripts\make_structure_figures.py", line 72, in figure_accessibility
+    vals = [float(r["nearest_nonbonded_heavy_a"]) for r in react]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<PROJECT_ROOT>\skill\synthesis-report\scripts\make_structure_figures.py", line 72, in <listcomp>
+    vals = [float(r["nearest_nonbonded_heavy_a"]) for r in react]
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: could not convert string to float: ''

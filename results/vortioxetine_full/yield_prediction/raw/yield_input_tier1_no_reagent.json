@@ -1,0 +1,97 @@
+[
+ {
+  "id": "X004::no_reagent",
+  "reaction_id": "X004",
+  "condition_variant": "no_reagent",
+  "reactant": "Brc1ccccc1N1CCNCC1.Cc1ccc(S)c(C)c1",
+  "product": "Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+  "reaction_class": "C-S 결합 형성",
+  "used_in_selected_route": true,
+  "used_in_route_count": 1,
+  "route_ids": [
+   "R004"
+  ],
+  "route_roles": [
+   "대표 경로"
+  ],
+  "reagent": null,
+  "catalyst": null,
+  "condition_source": "없음 (REAGENT 슬롯 비움)"
+ },
+ {
+  "id": "X019::no_reagent",
+  "reaction_id": "X019",
+  "condition_variant": "no_reagent",
+  "reactant": "Cc1ccc(Sc2ccccc2N)c(C)c1.ClCCNCCCl",
+  "product": "Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+  "reaction_class": "고리 형성 (C-N 2개)",
+  "used_in_selected_route": true,
+  "used_in_route_count": 16,
+  "route_ids": [
+   "R017"
+  ],
+  "route_roles": [
+   "대안 경로"
+  ],
+  "reagent": null,
+  "catalyst": null,
+  "condition_source": "없음 (REAGENT 슬롯 비움)"
+ },
+ {
+  "id": "X020::no_reagent",
+  "reaction_id": "X020",
+  "condition_variant": "no_reagent",
+  "reactant": "Cc1ccc(S)c(C)c1.Nc1ccccc1I",
+  "product": "Cc1ccc(Sc2ccccc2N)c(C)c1",
+  "reaction_class": "C-S 결합 형성",
+  "used_in_selected_route": true,
+  "used_in_route_count": 2,
+  "route_ids": [
+   "R017"
+  ],
+  "route_roles": [
+   "대안 경로"
+  ],
+  "reagent": null,
+  "catalyst": null,
+  "condition_source": "없음 (REAGENT 슬롯 비움)"
+ },
+ {
+  "id": "X005::no_reagent",
+  "reaction_id": "X005",
+  "condition_variant": "no_reagent",
+  "reactant": "Cc1ccc(N)c(C)c1.Sc1ccccc1N1CCNCC1",
+  "product": "Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+  "reaction_class": "C-S 결합 형성",
+  "used_in_selected_route": true,
+  "used_in_route_count": 13,
+  "route_ids": [
+   "R005"
+  ],
+  "route_roles": [
+   "연구용 경로"
+  ],
+  "reagent": null,
+  "catalyst": null,
+  "condition_source": "없음 (REAGENT 슬롯 비움)"
+ },
+ {
+  "id": "X006::no_reagent",
+  "reaction_id": "X006",
+  "condition_variant": "no_reagent",
+  "reactant": "ClCCNCCCl.Nc1ccccc1S",
+  "product": "Sc1ccccc1N1CCNCC1",
+  "reaction_class": "고리 형성 (C-N 2개)",
+  "used_in_selected_route": true,
+  "used_in_route_count": 40,
+  "route_ids": [
+   "R005"
+  ],
+  "route_roles": [
+   "연구용 경로"
+  ],
+  "reagent": null,
+  "catalyst": null,
+  "condition_source": "없음 (REAGENT 슬롯 비움)"
+ }
+]

@@ -1,0 +1,142 @@
+{
+  "generated_at": "2026-12-15T09:36:01Z",
+  "seed": 42,
+  "monte_carlo": {
+    "sample_count": 2000,
+    "sampling_distribution": "각 가중치를 기본값의 ±50% 범위에서 균등분포로 뽑은 뒤 합계 100% 로 재정규화한다",
+    "perturbation_fraction": 0.5,
+    "random_seed": 42,
+    "weight_sum_after_renormalization": 100.0
+  },
+  "scenarios": {
+    "balanced": {
+      "label": "균형형",
+      "note": "17절에서 정의한 기본 설정안",
+      "weights": {
+        "route_length": 25,
+        "starting_materials": 20,
+        "chemical_feasibility": 25,
+        "synthetic_strategy": 15,
+        "model_score": 10,
+        "data_completeness": 5
+      },
+      "weight_sum": 100
+    },
+    "efficiency": {
+      "label": "합성 효율 중심",
+      "note": "단계 수를 가장 중요하게 본다",
+      "weights": {
+        "route_length": 40,
+        "starting_materials": 20,
+        "chemical_feasibility": 20,
+        "synthetic_strategy": 10,
+        "model_score": 5,
+        "data_completeness": 5
+      },
+      "weight_sum": 100
+    },
+    "feasibility": {
+      "label": "타당성 중심",
+      "note": "화학적 타당성 근거를 가장 중요하게 본다",
+      "weights": {
+        "route_length": 15,
+        "starting_materials": 15,
+        "chemical_feasibility": 40,
+        "synthetic_strategy": 15,
+        "model_score": 10,
+        "data_completeness": 5
+      },
+      "weight_sum": 100
+    },
+    "starting_material": {
+      "label": "출발물질 중심",
+      "note": "출발물질 확보 난이도를 가장 중요하게 본다",
+      "weights": {
+        "route_length": 20,
+        "starting_materials": 40,
+        "chemical_feasibility": 20,
+        "synthetic_strategy": 10,
+        "model_score": 5,
+        "data_completeness": 5
+      },
+      "weight_sum": 100
+    },
+    "redundancy_corrected": {
+      "label": "중복 보정형",
+      "note": "AiZynthFinder 원본 점수가 단계 수와 Spearman rho=1.00 으로 완전히 겹치는 것을 확인해, 그 가중치를 0으로 두고 나머지에 비례 배분했다",
+      "weights": {
+        "route_length": 30,
+        "starting_materials": 22,
+        "chemical_feasibility": 28,
+        "synthetic_strategy": 15,
+        "model_score": 0,
+        "data_completeness": 5
+      },
+      "weight_sum": 100
+    }
+  },
+  "baseline_scenario": "balanced",
+  "rank_correlations_vs_baseline": [
+    {
+      "scenario": "efficiency",
+      "label": "합성 효율 중심",
+      "spearman_rho_vs_baseline": 0.9929,
+      "spearman_p": 0.0,
+      "kendall_tau_vs_baseline": 0.9448,
+      "kendall_p": 4.0483200152790434e-156,
+      "top1_route": "R004"
+    },
+    {
+      "scenario": "feasibility",
+      "label": "타당성 중심",
+      "spearman_rho_vs_baseline": 0.978,
+      "spearman_p": 5.869250859290354e-245,
+      "kendall_tau_vs_baseline": 0.8917,
+      "kendall_p": 2.9271215780081834e-139,
+      "top1_route": "R004"
+    },
+    {
+      "scenario": "starting_material",
+      "label": "출발물질 중심",
+      "spearman_rho_vs_baseline": 0.9873,
+      "spearman_p": 2.711449569285343e-287,
+      "kendall_tau_vs_baseline": 0.9145,
+      "kendall_p": 2.1868996291588796e-146,
+      "top1_route": "R004"
+    },
+    {
+      "scenario": "redundancy_corrected",
+      "label": "중복 보정형",
+      "spearman_rho_vs_baseline": 0.9948,
+      "spearman_p": 0.0,
+      "kendall_tau_vs_baseline": 0.9657,
+      "kendall_p": 5.429688381373263e-163,
+      "top1_route": "R004"
+    }
+  ],
+  "top1_frequency": {
+    "R004": {
+      "count": 2000,
+      "fraction": 1.0
+    }
+  },
+  "scenario_top1_routes": {
+    "balanced": "R004",
+    "efficiency": "R004",
+    "feasibility": "R004",
+    "starting_material": "R004",
+    "redundancy_corrected": "R004"
+  },
+  "distinct_scenario_top1_count": 1,
+  "stability_distribution": {
+    "불안정": 331,
+    "보통": 25,
+    "안정적": 2,
+    "매우 안정적": 1
+  },
+  "notices": [
+    "Top-1 선정 빈도는 가중치 표본 중 그 경로가 1위가 된 비율이며 실제 합성 성공 확률이 아니다.",
+    "가중치는 연구자가 정의한 분석 기준이다. 민감도가 크다면 특정 경로가 절대적으로 최적이라고 말할 수 없다.",
+    "순위에 기여하지 못하는 지표(모든 경로에서 값이 같은 지표)가 있으면 해당 기준의 가중치를 바꿔도 순위가 변하지 않는다."
+  ]
+}

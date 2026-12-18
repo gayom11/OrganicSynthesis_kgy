@@ -1,0 +1,33 @@
+{
+ "phase": 14,
+ "when": "작업 시작 전",
+ "files": {
+  "skill/synthesis-report/SKILL.md": "1e90a962567ff494ddba0a85ea137cd604a259db5ca519baff4d7a68ab68c783",
+  "report/vortioxetine_synthesis_report.md": "9d5e38d0f72ddf5d45c92d64e1312b4fb17d16e46a66aa8615634aeffb0b479c",
+  "report/vortioxetine_synthesis_report.docx": "4fc8c81ab6f8b98dda187767a1e8932155075d4c3bf78457299b7a8b7f36374f",
+  "report/vortioxetine_synthesis_report.pdf": "c6b9648084c0288512dbe1dd8638f47d0900b589aa7d198e3a8c1595687a7abe",
+  "README.md": "4b97e1e084c9c6641fa5287e414cedf3fd4bfd1b7ddbf5061377130277c4b178"
+ },
+ "dirs": {
+  "results/vortioxetine": {
+   "files": 140,
+   "bytes": 4346267,
+   "tree_sha256": "d76ca3401a6f48bbf05bfda743be26bb50f31a2ef9641175ab372885a56450c4"
+  },
+  "results/vortioxetine_full": {
+   "files": 701,
+   "bytes": 70742061,
+   "tree_sha256": "8a0546ae7fae13e32cac9d1b6e03087f492941a60b5a71a721620afa365fda6f"
+  },
+  "ai_synthesis_final_project_example": {
+   "files": 31,
+   "bytes": 1062663,
+   "tree_sha256": "1bdcead8dee673173ed40a6d4c1e53ba1a610ba24db1998ce13e393c3be6a2ad"
+  },
+  "tests": {
+   "files": 16,
+   "bytes": 250176,
+   "tree_sha256": "7b16ff686b9ed47007121b5985cabbc9d5a4c4850c4befd00c30042c8c2530bd"
+  }
+ }
+}

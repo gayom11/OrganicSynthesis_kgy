@@ -1,0 +1,104 @@
+{
+ "principle": "한계를 숨기지도 부풀리지도 않는다. 각 단계의 한계 문서에 이미 적은 것을 중복 없이 모았다.",
+ "items": [
+  {
+   "id": "L1",
+   "topic": "역합성 경로",
+   "statement": "AiZynthFinder 가 제안한 경로 359개 가운데 어느 것도 이 과제에서 실험으로 수행되지 않았다.",
+   "phases": [
+    2,
+    6
+   ],
+   "doc": "docs/phase2_limitations.md",
+   "do_not_write": "'합성에 성공한 경로' 또는 '최적 경로'"
+  },
+  {
+   "id": "L2",
+   "topic": "조건 예측 모델",
+   "statement": "Parrot 은 온도를 예측하지 않으며, 조건 후보 5,355개 중 문헌으로 확인된 것은 0건이다. 284건은 추가 검토가 필요하다는 판정이다.",
+   "phases": [
+    3
+   ],
+   "doc": "docs/phase3_limitations.md",
+   "do_not_write": "'검증된 반응 조건'"
+  },
+  {
+   "id": "L3",
+   "topic": "수율 예측",
+   "statement": "수율 모델 3종을 실제로 돌렸으나 적용 범위 판정을 통과한 값이 없어 채택된 수율은 0건이다. 모델의 원시 출력은 보존했으나 수율로 쓰지 않는다. ReactionT5 모델 카드 재현 실패의 근본 원인은 끝내 밝히지 못했다.",
+   "phases": [
+    4
+   ],
+   "doc": "docs/phase4_limitations.md",
+   "do_not_write": "원시 출력 숫자를 '예측 수율'로"
+  },
+  {
+   "id": "L4",
+   "topic": "문헌 일치",
+   "statement": "대표 경로 X004 와 정확히 일치하는 실험 사례를 찾지 못했다. Level A 일치는 X019 한 건이고, 원문 접근에 실패한 출처가 2건 있다.",
+   "phases": [
+    5
+   ],
+   "doc": "docs/phase5_limitations.md",
+   "do_not_write": "'문헌으로 뒷받침된 대표 경로'"
+  },
+  {
+   "id": "L5",
+   "topic": "모델 간 비교",
+   "statement": "SynthEx 는 제공자 쪽 503 오류가 반복되어 전략 비교까지만 수행했고 전체 경로 검증 단계로 넘어가지 못했다.",
+   "phases": [
+    6
+   ],
+   "doc": "docs/phase6_limitations.md",
+   "do_not_write": "'두 모델의 전체 경로를 비교했다'"
+  },
+  {
+   "id": "L6",
+   "topic": "양자화학 계산",
+   "statement": "PM7 반준경험적 방법이며 기체상 단일 구조 기준이다. 입체구조 탐색이 제한적이어서 전역 최저 에너지 구조라고 단정하지 않는다. 전이 상태와 활성화 에너지를 계산하지 않았다.",
+   "phases": [
+    7
+   ],
+   "doc": "docs/phase7_limitations.md",
+   "do_not_write": "계산한 반응 엔탈피를 '활성화 에너지'로"
+  },
+  {
+   "id": "L7",
+   "topic": "물성 추정",
+   "statement": "EPI Suite 값은 추정값이며 측정값이 아니다. 녹는점은 추정 방법 간 차이가 커 분자 6종에서 60 °C 이상 벌어진다. 모두 유리 염기 기준이다.",
+   "phases": [
+    8
+   ],
+   "doc": "docs/phase8_limitations.md",
+   "do_not_write": "추정값을 '실험 물성'으로, 유리 염기 값을 염 형태의 값으로"
+  },
+  {
+   "id": "L8",
+   "topic": "3D 구조 분석",
+   "statement": "Discovery Studio 는 구조를 불러 좌표·결합·거리·표면적을 읽는 데 썼다. 보고서용 3D 화면 이미지는 SaveImage 가 끝내 실패해 사용자가 화면을 직접 캡처해 얻었다. 원자 이름표는 붙이지 않았다. 무료 Visualizer 가 제공하지 않는 정량 지표는 계산하지 않았다.",
+   "phases": [
+    9
+   ],
+   "doc": "docs/phase9_limitations.md",
+   "do_not_write": "대체 그림을 'Discovery Studio 화면'으로"
+  },
+  {
+   "id": "L9",
+   "topic": "실험 검증의 부재",
+   "statement": "이 과제에서 수행한 실험은 없다. 모든 결과는 계산·예측·문헌 조사의 산물이다. 문헌에 실험 결과가 있는 반응도 이 과제에서 재현하지 않았다.",
+   "phases": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "doc": "docs/phase10_limitations.md",
+   "do_not_write": "어떤 숫자든 '실험으로 확인했다'로"
+  }
+ ]
+}

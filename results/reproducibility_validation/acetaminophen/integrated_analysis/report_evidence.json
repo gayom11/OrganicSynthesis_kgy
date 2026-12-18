@@ -1,0 +1,352 @@
+{
+ "phase": 10,
+ "rule": "모든 값은 저장된 원본 파일에서 읽었다. 손으로 적은 값은 없다.",
+ "count": 26,
+ "values_not_found": [
+  "P10-E13",
+  "P10-E14",
+  "P10-E15",
+  "P10-E16",
+  "P10-E17"
+ ],
+ "evidence": [
+  {
+   "evidence_id": "P10-E01",
+   "claim": "분석 대상이 된 고유 합성 경로 수",
+   "value": 50,
+   "unit": "개",
+   "source_file": "results/reproducibility_validation/acetaminophen/route_analysis/phase2_summary.json",
+   "source_locator": "route_counts.unique_route_count",
+   "correct_reading": "중복을 뺀, Phase 2 가 분석한 경로의 수",
+   "incorrect_reading": "실제로 합성에 성공한 경로의 수",
+   "interpretation_limits": [
+    "AI 역합성 예측이며 실험으로 확인하지 않았다.",
+    "탐색 중 만들어진 전체 경로 수와 다른 값이다."
+   ]
+  },
+  {
+   "evidence_id": "P10-E02",
+   "claim": "MCTS 탐색 중 만들어진 전체 경로 수",
+   "value": 221,
+   "unit": "개",
+   "source_file": "results/reproducibility_validation/acetaminophen/route_analysis/phase2_summary.json",
+   "source_locator": "route_counts.mcts_routes_explored",
+   "correct_reading": "탐색 트리에서 생성된 경로의 총수",
+   "incorrect_reading": "보고서가 분석한 경로의 수 (그 값은 따로 있다)",
+   "interpretation_limits": [
+    "탐색 과정의 숫자다. 분석 대상 경로 수와 섞어 쓰지 않는다."
+   ]
+  },
+  {
+   "evidence_id": "P10-E03",
+   "claim": "중복을 뺀 고유 반응 수",
+   "value": 71,
+   "unit": "종",
+   "source_file": "results/reproducibility_validation/acetaminophen/route_analysis/phase2_summary.json",
+   "source_locator": "unique_reaction_count",
+   "correct_reading": "서로 다른 반응의 가짓수",
+   "incorrect_reading": "경로의 수 (그 값은 따로 있다)",
+   "interpretation_limits": [
+    "경로 수와 반응 수는 다른 값이다."
+   ]
+  },
+  {
+   "evidence_id": "P10-E04",
+   "claim": "합성 전략군 수",
+   "value": 16,
+   "unit": "군",
+   "source_file": "results/reproducibility_validation/acetaminophen/route_analysis/phase2_summary.json",
+   "source_locator": "strategy_cluster_count",
+   "correct_reading": null,
+   "incorrect_reading": null,
+   "interpretation_limits": [
+    "군집은 구조 서명 기준이며 화학자의 전략 분류와 다를 수 있다."
+   ]
+  },
+  {
+   "evidence_id": "P10-E05",
+   "claim": "Parrot 조건 후보 총수",
+   "value": 1065,
+   "unit": "건",
+   "source_file": "results/reproducibility_validation/acetaminophen/condition_prediction/phase3_summary.json",
+   "source_locator": "conditions.total_condition_candidates",
+   "correct_reading": "모델이 내놓은 조건 조합 후보의 총 개수",
+   "incorrect_reading": "검증된 반응 조건의 수",
+   "interpretation_limits": [
+    "AI 제안 조건이며 실험 조건이 아니다."
+   ]
+  },
+  {
+   "evidence_id": "P10-E06",
+   "claim": "서로 다른 조건 조합 수",
+   "value": 395,
+   "unit": "건",
+   "source_file": "results/reproducibility_validation/acetaminophen/condition_prediction/phase3_summary.json",
+   "source_locator": "conditions.distinct_combinations",
+   "correct_reading": null,
+   "incorrect_reading": null,
+   "interpretation_limits": [
+    "중복을 뺀 조합 수다."
+   ]
+  },
+  {
+   "evidence_id": "P10-E07",
+   "claim": "모순이 발견되지 않은 조건 수",
+   "value": 7,
+   "unit": "건",
+   "source_file": "results/reproducibility_validation/acetaminophen/condition_prediction/phase3_summary.json",
+   "source_locator": "plausibility.verdict_counts.not_contradicted",
+   "correct_reading": "규칙 검토에서 모순이 드러나지 않은 조건의 수",
+   "incorrect_reading": "타당하다고 확인된 조건의 수",
+   "interpretation_limits": [
+    "규칙 기반 검토 결과다."
+   ]
+  },
+  {
+   "evidence_id": "P10-E08",
+   "claim": "검토가 더 필요한 조건 수",
+   "value": 64,
+   "unit": "건",
+   "source_file": "results/reproducibility_validation/acetaminophen/condition_prediction/phase3_summary.json",
+   "source_locator": "plausibility.verdict_counts.requires_review",
+   "correct_reading": null,
+   "incorrect_reading": null,
+   "interpretation_limits": []
+  },
+  {
+   "evidence_id": "P10-E09",
+   "claim": "문헌으로 확인한 조건 수",
+   "value": 0,
+   "unit": "건",
+   "source_file": "results/reproducibility_validation/acetaminophen/condition_prediction/phase3_summary.json",
+   "source_locator": "plausibility.literature_verified_count",
+   "correct_reading": null,
+   "incorrect_reading": null,
+   "interpretation_limits": [
+    "0 건이다. 조건은 어느 것도 문헌으로 확인되지 않았다."
+   ]
+  },
+  {
+   "evidence_id": "P10-E10",
+   "claim": "수율 모델 호출 횟수",
+   "value": 3303,
+   "unit": "회",
+   "source_file": "results/reproducibility_validation/acetaminophen/yield_prediction/phase4_summary.json",
+   "source_locator": "total_model_calls",
+   "correct_reading": null,
+   "incorrect_reading": null,
+   "interpretation_limits": [
+    "호출 횟수는 유효한 결과의 수가 아니다."
+   ]
+  },
+  {
+   "evidence_id": "P10-E11",
+   "claim": "수율 예측 대상 행 수",
+   "value": 142,
+   "unit": "행",
+   "source_file": "results/reproducibility_validation/acetaminophen/yield_prediction/phase4_summary.json",
+   "source_locator": "prediction_rows",
+   "correct_reading": null,
+   "incorrect_reading": null,
+   "interpretation_limits": []
+  },
+  {
+   "evidence_id": "P10-E12",
+   "claim": "채택된 AI 수율 예측값 수",
+   "value": 0,
+   "unit": "건",
+   "source_file": "results/reproducibility_validation/acetaminophen/yield_prediction/phase4_summary.json",
+   "source_locator": "accepted_yield_count",
+   "correct_reading": "검증을 통과해 쓸 수 있다고 판단한 수율 예측값의 수",
+   "incorrect_reading": "모델이 내놓은 숫자의 수 (그것은 원시 출력이다)",
+   "interpretation_limits": [
+    "0 건이다. 714행 전부 accepted_yield_percent 가 null 이다.",
+    "모델의 원시 출력은 있으나 적용 범위 판정을 통과하지 못했다."
+   ]
+  },
+  {
+   "evidence_id": "P10-E13",
+   "claim": "조사한 문헌·특허 수",
+   "value": null,
+   "unit": "건",
+   "source_file": "results/reproducibility_validation/acetaminophen/literature_validation/phase5_summary.json",
+   "source_locator": "sources_investigated",
+   "correct_reading": null,
+   "incorrect_reading": null,
+   "interpretation_limits": []
+  },
+  {
+   "evidence_id": "P10-E14",
+   "claim": "실존을 확인한 식별자 수",
+   "value": null,
+   "unit": "건",
+   "source_file": "results/reproducibility_validation/acetaminophen/literature_validation/phase5_summary.json",
+   "source_locator": "identifiers_verified_existing",
+   "correct_reading": null,
+   "incorrect_reading": null,
+   "interpretation_limits": [
+    "식별자의 실존 확인이며 내용의 재현 확인이 아니다."
+   ]
+  },
+  {
+   "evidence_id": "P10-E15",
+   "claim": "날조된 식별자 수",
+   "value": null,
+   "unit": "건",
+   "source_file": "results/reproducibility_validation/acetaminophen/literature_validation/phase5_summary.json",
+   "source_locator": "fabricated_identifiers",
+   "correct_reading": null,
+   "incorrect_reading": null,
+   "interpretation_limits": [
+    "0 건이다."
+   ]
+  },
+  {
+   "evidence_id": "P10-E16",
+   "claim": "독립 특허 패밀리 수",
+   "value": null,
+   "unit": "건",
+   "source_file": "results/reproducibility_validation/acetaminophen/literature_validation/phase5_summary.json",
+   "source_locator": "independent_patent_families",
+   "correct_reading": null,
+   "incorrect_reading": null,
+   "interpretation_limits": []
+  },
+  {
+   "evidence_id": "P10-E17",
+   "claim": "문헌 예시 수",
+   "value": null,
+   "unit": "건",
+   "source_file": "results/reproducibility_validation/acetaminophen/literature_validation/phase5_summary.json",
+   "source_locator": "literature_examples",
+   "correct_reading": null,
+   "incorrect_reading": null,
+   "interpretation_limits": []
+  },
+  {
+   "evidence_id": "P10-E18",
+   "claim": "Level A 정확 구조 일치 반응",
+   "value": "없음",
+   "unit": "반응 ID",
+   "source_file": "results/reproducibility_validation/acetaminophen/literature_validation/analysis/reaction_literature_match.json",
+   "source_locator": "per_reaction[].best_structural_match_level",
+   "correct_reading": null,
+   "incorrect_reading": null,
+   "interpretation_limits": [
+    "대표 경로 X004 는 Level A 일치 사례를 찾지 못했다.",
+    "이 과제에서 실험으로 재현하지 않았다."
+   ]
+  },
+  {
+   "evidence_id": "P10-E19",
+   "claim": "SynthEx 가 제시한 전략 수",
+   "value": 0,
+   "unit": "건",
+   "source_file": "results/reproducibility_validation/acetaminophen/synthex_comparison/analysis/strategy_to_reaction_mapping.json",
+   "source_locator": "strategies",
+   "correct_reading": "SynthEx 가 글로 설명한 합성 전략의 가짓수",
+   "incorrect_reading": "SynthEx 가 만들어 낸 완전한 경로의 수",
+   "interpretation_limits": [
+    "전략 수는 경로 수가 아니다.",
+    "제공자 쪽 503 오류로 전체 경로 검증까지 가지 못했다."
+   ]
+  },
+  {
+   "evidence_id": "P10-E20",
+   "claim": "MOPAC 계산 성공 수",
+   "value": "None/7",
+   "unit": "건",
+   "source_file": "results/reproducibility_validation/acetaminophen/quantum_chemistry/phase7_summary.json",
+   "source_locator": "calculations",
+   "correct_reading": null,
+   "incorrect_reading": null,
+   "interpretation_limits": [
+    "PM7 반준경험적 계산이다.",
+    "전이 상태와 활성화 에너지를 계산하지 않았다."
+   ]
+  },
+  {
+   "evidence_id": "P10-E21",
+   "claim": "EPI Suite 물성 분석 분자 수",
+   "value": 7,
+   "unit": "종",
+   "source_file": "results/reproducibility_validation/acetaminophen/physicochemical_properties/phase8_summary.json",
+   "source_locator": "scope.molecules_analyzed",
+   "correct_reading": null,
+   "incorrect_reading": null,
+   "interpretation_limits": [
+    "추정값이며 측정값이 아니다."
+   ]
+  },
+  {
+   "evidence_id": "P10-E22",
+   "claim": "N-(2-bromo-4-hydroxyphenyl)acetamide 추정 끓는점",
+   "value": 371.48,
+   "unit": "°C",
+   "source_file": "results/reproducibility_validation/acetaminophen/physicochemical_properties/property_registry.json",
+   "source_locator": "molecules[M07].bp_estimated_c",
+   "correct_reading": null,
+   "incorrect_reading": null,
+   "interpretation_limits": [
+    "760 mmHg 기준 추정값이다.",
+    "열분해하는 물질의 추정 끓는점을 실제 증류 온도로 읽지 않는다.",
+    "유리 염기 기준이며 염 형태가 아니다."
+   ]
+  },
+  {
+   "evidence_id": "P10-E23",
+   "claim": "N-(2-bromo-4-hydroxyphenyl)acetamide 추정 녹는점",
+   "value": 148.78,
+   "unit": "°C",
+   "source_file": "results/reproducibility_validation/acetaminophen/physicochemical_properties/property_registry.json",
+   "source_locator": "molecules[M07].mp_estimated_c",
+   "correct_reading": null,
+   "incorrect_reading": null,
+   "interpretation_limits": [
+    "추정 방법 간 차이가 크다. 방법별 값을 함께 본다.",
+    "유리 염기 기준이며 염 형태의 실험 녹는점과 직접 비교하지 않는다."
+   ]
+  },
+  {
+   "evidence_id": "P10-E24",
+   "claim": "Discovery Studio 구조 검증 통과",
+   "value": "3/3",
+   "unit": "건",
+   "source_file": "results/reproducibility_validation/acetaminophen/structure_visualization/phase9_summary.json",
+   "source_locator": "structure_validation",
+   "correct_reading": null,
+   "incorrect_reading": null,
+   "interpretation_limits": [
+    "좌표·원자 수·결합을 MOPAC 원본과 대조한 결과다.",
+    "구조를 불러 검증한 결과이며 화면 이미지와는 다른 항목이다."
+   ]
+  },
+  {
+   "evidence_id": "P10-E25",
+   "claim": "반응 부위 접근성 분석 행 수",
+   "value": 4,
+   "unit": "행",
+   "source_file": "results/reproducibility_validation/acetaminophen/structure_visualization/reaction_site_accessibility.csv",
+   "source_locator": "전체 행",
+   "correct_reading": null,
+   "incorrect_reading": null,
+   "interpretation_limits": [
+    "정성적 비교다. 접근성이 높다고 수율이 높은 것이 아니다."
+   ]
+  },
+  {
+   "evidence_id": "P10-E26",
+   "claim": "통합 근거 항목 수",
+   "value": 119,
+   "unit": "건",
+   "source_file": "results/reproducibility_validation/acetaminophen/integrated_analysis/integrated_evidence.json",
+   "source_locator": "total",
+   "correct_reading": null,
+   "incorrect_reading": null,
+   "interpretation_limits": [
+    "아홉 가지 근거 종류로 나누어 저장했다.",
+    "AI 예측 수율과 문헌 실험 수율은 서로 다른 종류다."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+$ <PYTHON_ENV:core>\python.exe <PROJECT_ROOT>\skill\synthesis-report\scripts\run_synthex.py --dir results\reproducibility_validation\acetaminophen --repo <ORGSYN_DATA>\repos\synthex
+
+--- stdout ---
+
+--- stderr ---
+usage: run_synthex.py [-h] --target TARGET --target-id TARGET_ID --output-dir
+                      OUTPUT_DIR [--repo REPO] [--uv UV] [--config CONFIG]
+                      [--model MODEL] [--strategy-count STRATEGY_COUNT]
+                      [--run-subdir RUN_SUBDIR] [--adapter ADAPTER]
+                      [--key-env KEY_ENV] [--timeout TIMEOUT] [--force]
+                      [--resume] [--allow-failure]
+run_synthex.py: error: the following arguments are required: --target, --target-id, --output-dir

@@ -1,0 +1,250 @@
+{
+ "generated_at": "2026-12-17T21:06:07",
+ "label": "run",
+ "platform": {
+  "system": "Windows",
+  "release": "10",
+  "machine": "AMD64",
+  "python": "3.11.18"
+ },
+ "episuite_dir": "C:/Users/KKY/AppData/Local/organic_synthesis_kgy/episuite",
+ "batch_input_file": "logs/run_input.smi",
+ "batch_input_staged_path": "C:\\Users\\KKY\\AppData\\Local\\organic_synthesis_kgy\\episuite\\_batch_input\\run_input.smi",
+ "batch_input_staged_note": "EPI Suite 파일 대화상자는 절대 경로만 받는다. 한글·공백이 없는 ASCII 경로로 복사해 넣었다. 내용은 logs/ 의 원본과 같다.",
+ "batch_input_lines": 7,
+ "input_format": "StringFormat -- on each line, the SMILES string comes first and ends with the first blank space...name or ID can follow the blank space.",
+ "input_format_source": "MPBPWIN 'Select Batch Text Format:' 대화상자 원문",
+ "molecules": [
+  {
+   "molecule_id": "M01",
+   "smiles": "CC(=O)O",
+   "name": "acetic acid",
+   "formula": "C2H4O2",
+   "molecular_weight": 60.052,
+   "formal_charge": 0,
+   "form": "free base / neutral",
+   "inchikey": "QTBSBXVTEAMEQO-UHFFFAOYSA-N",
+   "tier": 1,
+   "reactions": [
+    "X009"
+   ],
+   "cas_number": null
+  },
+  {
+   "molecule_id": "M02",
+   "smiles": "Nc1ccc(O)cc1",
+   "name": "4-aminophenol",
+   "formula": "C6H7NO",
+   "molecular_weight": 109.128,
+   "formal_charge": 0,
+   "form": "free base / neutral",
+   "inchikey": "PLIKAWJENQZMHA-UHFFFAOYSA-N",
+   "tier": 1,
+   "reactions": [
+    "X009"
+   ],
+   "cas_number": null
+  },
+  {
+   "molecule_id": "M03",
+   "smiles": "CC(=O)Nc1ccc(O)cc1",
+   "name": "N-(4-hydroxyphenyl)acetamide",
+   "formula": "C8H9NO2",
+   "molecular_weight": 151.165,
+   "formal_charge": 0,
+   "form": "free base / neutral",
+   "inchikey": "RZVAJINKPMORJF-UHFFFAOYSA-N",
+   "tier": 1,
+   "reactions": [
+    "X009",
+    "X003",
+    "X019"
+   ],
+   "cas_number": null
+  },
+  {
+   "molecule_id": "M04",
+   "smiles": "COc1ccc(NC(C)=O)cc1",
+   "name": "COc1ccc(NC(C)=O)cc1",
+   "formula": "C9H11NO2",
+   "molecular_weight": 165.192,
+   "formal_charge": 0,
+   "form": "free base / neutral",
+   "inchikey": "XVAIDCNLVLTVFM-UHFFFAOYSA-N",
+   "tier": 1,
+   "reactions": [
+    "X003"
+   ],
+   "cas_number": null
+  },
+  {
+   "molecule_id": "M05",
+   "smiles": "CC(=O)OC(C)=O",
+   "name": "acetyl acetate",
+   "formula": "C4H6O3",
+   "molecular_weight": 102.089,
+   "formal_charge": 0,
+   "form": "free base / neutral",
+   "inchikey": "WFDIJRYMOXRFFG-UHFFFAOYSA-N",
+   "tier": 1,
+   "reactions": [
+    "X020"
+   ],
+   "cas_number": null
+  },
+  {
+   "molecule_id": "M06",
+   "smiles": "Nc1ccc(O)cc1Br",
+   "name": "4-amino-3-bromophenol",
+   "formula": "C6H6BrNO",
+   "molecular_weight": 188.024,
+   "formal_charge": 0,
+   "form": "free base / neutral",
+   "inchikey": "JIRZAMLWKLMYLD-UHFFFAOYSA-N",
+   "tier": 1,
+   "reactions": [
+    "X020"
+   ],
+   "cas_number": null
+  },
+  {
+   "molecule_id": "M07",
+   "smiles": "CC(=O)Nc1ccc(O)cc1Br",
+   "name": "N-(2-bromo-4-hydroxyphenyl)acetamide",
+   "formula": "C8H8BrNO2",
+   "molecular_weight": 230.061,
+   "formal_charge": 0,
+   "form": "free base / neutral",
+   "inchikey": "UWFVPIONPFBCMV-UHFFFAOYSA-N",
+   "tier": 1,
+   "reactions": [
+    "X020",
+    "X019"
+   ],
+   "cas_number": null
+  }
+ ],
+ "modules": [
+  {
+   "module": "MPBPWIN",
+   "executable": "MPBPNT.exe",
+   "exe_sha256": "5fe2cc0d624a4572e2bc096fe41847a58b32dfdda25dbcaf54d475ca3c10971a",
+   "properties": [
+    "boiling_point",
+    "melting_point",
+    "vapor_pressure"
+   ],
+   "priority": "required",
+   "invocation": "공식 BatchMode 메뉴 (SMILES 배치, 명령 ID 45)",
+   "status": "success",
+   "window_title": "Mpbpwin v1.44",
+   "batch_options": {
+    "Mark for Batch Output": false,
+    "Boiling Pt (estimated)": true,
+    "Melting Pt (estimated)": true,
+    "Vapor Pressure (estimated)": true,
+    "Boiling Pt (experimental)": true,
+    "Melting Pt (experimental)": true,
+    "Vapor Pressure (experimental)": true,
+    "Full Output": true
+   },
+   "output_files": [
+    {
+     "name": "MPBPWIN_BATCH01.OUT",
+     "relative_path": "raw/MPBPWIN_BATCH01.OUT",
+     "bytes": 18474,
+     "sha256": "affee9b525d7356718aca69b53997aaa6400215cf79d64bea4852e8adfd13694"
+    }
+   ],
+   "steps": [
+    "메인 창 확인: Mpbpwin v1.44",
+    "입력 형식: StringFormat",
+    "입력 파일 지정: True (경로 입력 후 확인)",
+    "배치 진행 확인",
+    "출력 항목 8개 선택",
+    "Start Batch"
+   ],
+   "error": null
+  },
+  {
+   "module": "KOWWIN",
+   "executable": "kowwinnt.exe",
+   "exe_sha256": "0cb61cfe4067fc59a505e8094df13c62905431109e5ed4d74b7aa26a39840887",
+   "properties": [
+    "log_kow"
+   ],
+   "priority": "recommended",
+   "invocation": "공식 BatchMode 메뉴 (SMILES 배치, 명령 ID 45)",
+   "status": "success",
+   "window_title": "KOWWIN v1.69",
+   "batch_options": {
+    "Mark for Batch Output": false,
+    "Estimated log P": true,
+    "Experimental log P": true,
+    "Summary Output": true,
+    "Full Output": true
+   },
+   "output_files": [
+    {
+     "name": "KOWWIN_BATCH01.OUT",
+     "relative_path": "raw/KOWWIN_BATCH01.OUT",
+     "bytes": 7093,
+     "sha256": "1d197606adf9c899a80749a27f6e0c2f05b362f951ff07e0fc26c1605520865b"
+    }
+   ],
+   "steps": [
+    "메인 창 확인: KOWWIN v1.69",
+    "입력 형식: StringFormat",
+    "입력 파일 지정: True (경로 입력 후 확인)",
+    "배치 진행 확인",
+    "출력 항목 5개 선택",
+    "Start Batch"
+   ],
+   "error": null
+  },
+  {
+   "module": "WSKOWWIN",
+   "executable": "WSKOWNT.exe",
+   "exe_sha256": "679a0b760da78c39e0ea123e71ecddbbdf0480d96950761f100f87f806efaf43",
+   "properties": [
+    "water_solubility"
+   ],
+   "priority": "recommended",
+   "invocation": "공식 BatchMode 메뉴 (SMILES 배치, 명령 ID 45)",
+   "status": "success",
+   "window_title": "Wskowwin v1.43",
+   "batch_options": {
+    "Mark for Batch Output": false,
+    "WSol (mg/L) estimated": true,
+    "log WSol (moles/L) estimated": true,
+    "log Kow value": true,
+    "Full Output": true,
+    "WSol (mg/L) experimental": true
+   },
+   "output_files": [
+    {
+     "name": "WSKOWWIN_BATCH01.OUT",
+     "relative_path": "raw/WSKOWWIN_BATCH01.OUT",
+     "bytes": 6293,
+     "sha256": "e2bfd619b06443f6f0b845dd08dc7be5559370b0b4db21eea18f8b15cc3f6e98"
+    }
+   ],
+   "steps": [
+    "메인 창 확인: Wskowwin v1.43",
+    "입력 형식: StringFormat",
+    "입력 파일 지정: True (경로 입력 후 확인)",
+    "배치 진행 확인",
+    "출력 항목 6개 선택",
+    "Start Batch"
+   ],
+   "error": null
+  }
+ ],
+ "success_criterion": "프로그램이 떴다는 사실이나 종료 코드만으로 성공으로 보지 않는다. 실제 출력 파일이 생성되고 내용이 파싱되어야 성공이다.",
+ "installation_status": "available",
+ "summary": {
+  "modules_run": 3,
+  "modules_succeeded": 3,
+  "required_succeeded": true
+ }
+}

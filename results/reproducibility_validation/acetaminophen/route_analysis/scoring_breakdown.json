@@ -1,0 +1,4340 @@
+{
+  "generated_at": "2026-12-17T10:52:34Z",
+  "weight_notice": "이 가중치는 실험적으로 검증된 최적 가중치가 아니라 프로젝트 목적에 따라 연구자가 정의한 분석 기준이다.",
+  "prefilter": {
+    "criteria": {
+      "target_matches_input": "목표 분자 일치",
+      "route_connectivity": "경로 연결성 검증",
+      "structurally_valid": "구조적으로 유효",
+      "stock_status_known": "Stock 기준 해결 상태 확인",
+      "no_major_data_defect": "중대한 데이터 결함 없음"
+    },
+    "passed_count": 50,
+    "failed_count": 0,
+    "failed_routes": []
+  },
+  "criteria": [
+    {
+      "key": "route_length",
+      "name": "반응 단계 수 및 LLS",
+      "weight": 0.25,
+      "rationale": "짧은 경로는 조작·정제 횟수와 누적 손실이 적다",
+      "limitation": "단계 수만으로 실제 수율이나 난이도를 알 수 없다. 짧은 경로가 복잡한 출발물질에 의존할 수 있어 출발물질 기준과 함께 보아야 한다",
+      "metrics": [
+        {
+          "variable": "total_reaction_count",
+          "direction": "lower_better",
+          "description": "전체 반응 단계 수"
+        },
+        {
+          "variable": "longest_linear_sequence",
+          "direction": "lower_better",
+          "description": "최장 선형 합성 단계 수"
+        }
+      ]
+    },
+    {
+      "key": "starting_materials",
+      "name": "출발물질의 복잡성과 Stock 근거",
+      "weight": 0.2,
+      "rationale": "단순하고 재고에서 확인되는 출발물질은 확보가 쉬울 가능성이 크다",
+      "limitation": "ZINC 재고 등재는 실제 구매 가능 여부·가격·재고를 뜻하지 않는다. 가격을 확인하지 않았다",
+      "metrics": [
+        {
+          "variable": "sm_sa_score_max",
+          "direction": "lower_better",
+          "description": "출발물질 중 합성 접근성 점수 최대값"
+        },
+        {
+          "variable": "sm_bertz_mean",
+          "direction": "lower_better",
+          "description": "출발물질 Bertz 복잡성 평균"
+        },
+        {
+          "variable": "largest_sm_heavy_atom_fraction_of_target",
+          "direction": "lower_better",
+          "description": "가장 큰 출발물질이 목표 분자 중원자에서 차지하는 비율"
+        },
+        {
+          "variable": "available_sm_fraction",
+          "direction": "higher_better",
+          "description": "재고에서 확인된 출발물질 비율"
+        }
+      ]
+    },
+    {
+      "key": "chemical_feasibility",
+      "name": "반응 분류 근거 및 화학적 타당성",
+      "weight": 0.25,
+      "rationale": "결합 변화 근거가 분명하고 검토 요인이 적을수록 구조적 신뢰도가 높다",
+      "limitation": "검토 요인은 구조적 근거에 따른 의견이며 실험 결과가 아니다. 어느 경로도 실험으로 검증되지 않았다",
+      "metrics": [
+        {
+          "variable": "severity_weighted_findings",
+          "direction": "lower_better",
+          "description": "검토 요인 심각도 가중 합 (high 3, medium 2, low 1)"
+        },
+        {
+          "variable": "high_severity_finding_count",
+          "direction": "lower_better",
+          "description": "중대한 검토 요인 수"
+        },
+        {
+          "variable": "severity_weighted_findings_per_step",
+          "direction": "lower_better",
+          "description": "단계당 검토 요인 심각도 가중 합"
+        },
+        {
+          "variable": "high_severity_findings_per_step",
+          "direction": "lower_better",
+          "description": "단계당 중대한 검토 요인 수"
+        },
+        {
+          "variable": "high_confidence_class_fraction",
+          "direction": "higher_better",
+          "description": "분류 신뢰도가 high 인 단계 비율"
+        },
+        {
+          "variable": "atom_mapped_fraction",
+          "direction": "higher_better",
+          "description": "원자 매핑이 있는 단계 비율"
+        }
+      ]
+    },
+    {
+      "key": "synthetic_strategy",
+      "name": "합성 전략 및 불필요한 변환 최소화",
+      "weight": 0.15,
+      "rationale": "핵심 골격 형성에 직접 기여하는 단계의 비중이 높고 보호기·중복 변환이 적을수록 효율적이다",
+      "limitation": "보호기 집계는 구조 motif 추정이다. 이번 데이터에서는 보호기 단계가 없어 이 지표가 경로를 구분하지 못한다",
+      "metrics": [
+        {
+          "variable": "core_step_fraction",
+          "direction": "higher_better",
+          "description": "핵심 결합 형성 단계 비율"
+        },
+        {
+          "variable": "protecting_group_step_count",
+          "direction": "lower_better",
+          "description": "보호기 도입·제거 단계 수"
+        },
+        {
+          "variable": "repeated_reaction_class_step_count",
+          "direction": "lower_better",
+          "description": "같은 반응 유형이 반복되는 단계 수"
+        }
+      ]
+    },
+    {
+      "key": "model_score",
+      "name": "AiZynthFinder 원본 경로 점수",
+      "weight": 0.1,
+      "rationale": "모델이 자체 기준으로 매긴 경로 평가를 참고로 반영한다",
+      "limitation": "이 점수는 합성 성공 확률이나 수율이 아니다. 재고 해결 여부와 단계 수를 이미 반영하므로 다른 기준과 정보가 겹칠 수 있다",
+      "metrics": [
+        {
+          "variable": "original_route_score",
+          "direction": "higher_better",
+          "description": "AiZynthFinder 경로 점수"
+        }
+      ]
+    },
+    {
+      "key": "data_completeness",
+      "name": "데이터 완전성 및 검증 가능성",
+      "weight": 0.05,
+      "rationale": "근거 데이터가 갖추어진 경로일수록 보고서에서 검증하기 쉽다",
+      "limitation": "데이터가 갖추어졌다는 것이 화학적 타당성을 뜻하지 않는다",
+      "metrics": [
+        {
+          "variable": "data_completeness_fraction",
+          "direction": "higher_better",
+          "description": "데이터 완전성 비율"
+        }
+      ]
+    }
+  ],
+  "weight_sum": 1.0,
+  "normalization": "지표별 min-max 정규화 후 방향에 따라 반전. 기준 점수는 그 기준에 속한 지표 점수의 단순 평균. 종합 점수는 계산 가능한 기준만 가중 평균한 뒤 유효 가중치 합으로 나눈다.",
+  "length_confound_correction": "검토 요인 총합은 단계 수가 많을수록 자연히 커지므로 경로 길이 정보가 타당성 기준에 섞인다. 이를 줄이려고 단계당 값(per_step)을 같은 기준에 함께 넣었다. 특정 경로를 유리하게 만들려는 조정이 아니라 기준 사이의 정보 혼입을 줄이기 위한 것이다.",
+  "missing_value_policy": [
+    "결측 지표에 0점이나 최대 점수를 주지 않는다",
+    "결측 지표는 해당 기준의 평균에서 빼고 남은 지표로 계산한다",
+    "기준 전체가 결측이면 그 기준을 빼고 유효 가중치를 다시 정규화한다",
+    "정규화 분모가 0이 되는(모든 경로가 같은 값인) 지표는 순위에 기여하지 않는다",
+    "보수적 결측 처리(결측에 최저점 부여) 결과를 함께 계산해 비교한다"
+  ],
+  "metric_status": {
+    "total_reaction_count": {
+      "criterion": "route_length",
+      "direction": "lower_better",
+      "status": "ok",
+      "missing_count": 0,
+      "distinct_value_count": 5,
+      "contributes_to_ranking": true
+    },
+    "longest_linear_sequence": {
+      "criterion": "route_length",
+      "direction": "lower_better",
+      "status": "ok",
+      "missing_count": 0,
+      "distinct_value_count": 5,
+      "contributes_to_ranking": true
+    },
+    "sm_sa_score_max": {
+      "criterion": "starting_materials",
+      "direction": "lower_better",
+      "status": "ok",
+      "missing_count": 0,
+      "distinct_value_count": 26,
+      "contributes_to_ranking": true
+    },
+    "sm_bertz_mean": {
+      "criterion": "starting_materials",
+      "direction": "lower_better",
+      "status": "ok",
+      "missing_count": 0,
+      "distinct_value_count": 41,
+      "contributes_to_ranking": true
+    },
+    "largest_sm_heavy_atom_fraction_of_target": {
+      "criterion": "starting_materials",
+      "direction": "lower_better",
+      "status": "ok",
+      "missing_count": 0,
+      "distinct_value_count": 11,
+      "contributes_to_ranking": true
+    },
+    "available_sm_fraction": {
+      "criterion": "starting_materials",
+      "direction": "higher_better",
+      "status": "ok",
+      "missing_count": 0,
+      "distinct_value_count": 3,
+      "contributes_to_ranking": true
+    },
+    "severity_weighted_findings": {
+      "criterion": "chemical_feasibility",
+      "direction": "lower_better",
+      "status": "ok",
+      "missing_count": 0,
+      "distinct_value_count": 3,
+      "contributes_to_ranking": true
+    },
+    "high_severity_finding_count": {
+      "criterion": "chemical_feasibility",
+      "direction": "lower_better",
+      "status": "no_variation",
+      "missing_count": 0,
+      "distinct_value_count": 1,
+      "contributes_to_ranking": false
+    },
+    "severity_weighted_findings_per_step": {
+      "criterion": "chemical_feasibility",
+      "direction": "lower_better",
+      "status": "ok",
+      "missing_count": 0,
+      "distinct_value_count": 6,
+      "contributes_to_ranking": true
+    },
+    "high_severity_findings_per_step": {
+      "criterion": "chemical_feasibility",
+      "direction": "lower_better",
+      "status": "no_variation",
+      "missing_count": 0,
+      "distinct_value_count": 1,
+      "contributes_to_ranking": false
+    },
+    "high_confidence_class_fraction": {
+      "criterion": "chemical_feasibility",
+      "direction": "higher_better",
+      "status": "ok",
+      "missing_count": 0,
+      "distinct_value_count": 8,
+      "contributes_to_ranking": true
+    },
+    "atom_mapped_fraction": {
+      "criterion": "chemical_feasibility",
+      "direction": "higher_better",
+      "status": "no_variation",
+      "missing_count": 0,
+      "distinct_value_count": 1,
+      "contributes_to_ranking": false
+    },
+    "core_step_fraction": {
+      "criterion": "synthetic_strategy",
+      "direction": "higher_better",
+      "status": "ok",
+      "missing_count": 0,
+      "distinct_value_count": 8,
+      "contributes_to_ranking": true
+    },
+    "protecting_group_step_count": {
+      "criterion": "synthetic_strategy",
+      "direction": "lower_better",
+      "status": "ok",
+      "missing_count": 0,
+      "distinct_value_count": 5,
+      "contributes_to_ranking": true
+    },
+    "repeated_reaction_class_step_count": {
+      "criterion": "synthetic_strategy",
+      "direction": "lower_better",
+      "status": "ok",
+      "missing_count": 0,
+      "distinct_value_count": 3,
+      "contributes_to_ranking": true
+    },
+    "original_route_score": {
+      "criterion": "model_score",
+      "direction": "higher_better",
+      "status": "ok",
+      "missing_count": 0,
+      "distinct_value_count": 10,
+      "contributes_to_ranking": true
+    },
+    "data_completeness_fraction": {
+      "criterion": "data_completeness",
+      "direction": "higher_better",
+      "status": "ok",
+      "missing_count": 0,
+      "distinct_value_count": 2,
+      "contributes_to_ranking": true
+    }
+  },
+  "non_contributing_metrics": [
+    "high_severity_finding_count",
+    "high_severity_findings_per_step",
+    "atom_mapped_fraction"
+  ],
+  "criterion_redundancy": [
+    {
+      "criterion_a": "route_length",
+      "criterion_b": "starting_materials",
+      "spearman_rho": 0.3939,
+      "p_value": 0.004651,
+      "pair_count": 50,
+      "interpretation": "대체로 독립적이다"
+    },
+    {
+      "criterion_a": "route_length",
+      "criterion_b": "chemical_feasibility",
+      "spearman_rho": 0.0616,
+      "p_value": 0.670856,
+      "pair_count": 50,
+      "interpretation": "대체로 독립적이다"
+    },
+    {
+      "criterion_a": "route_length",
+      "criterion_b": "synthetic_strategy",
+      "spearman_rho": 0.6012,
+      "p_value": 4e-06,
+      "pair_count": 50,
+      "interpretation": "어느 정도 겹친다"
+    },
+    {
+      "criterion_a": "route_length",
+      "criterion_b": "model_score",
+      "spearman_rho": 0.8284,
+      "p_value": 0.0,
+      "pair_count": 50,
+      "interpretation": "정보가 크게 겹친다"
+    },
+    {
+      "criterion_a": "route_length",
+      "criterion_b": "data_completeness",
+      "spearman_rho": 0.3343,
+      "p_value": 0.017654,
+      "pair_count": 50,
+      "interpretation": "대체로 독립적이다"
+    },
+    {
+      "criterion_a": "starting_materials",
+      "criterion_b": "chemical_feasibility",
+      "spearman_rho": 0.428,
+      "p_value": 0.001932,
+      "pair_count": 50,
+      "interpretation": "대체로 독립적이다"
+    },
+    {
+      "criterion_a": "starting_materials",
+      "criterion_b": "synthetic_strategy",
+      "spearman_rho": 0.3196,
+      "p_value": 0.023666,
+      "pair_count": 50,
+      "interpretation": "대체로 독립적이다"
+    },
+    {
+      "criterion_a": "starting_materials",
+      "criterion_b": "model_score",
+      "spearman_rho": 0.6719,
+      "p_value": 0.0,
+      "pair_count": 50,
+      "interpretation": "어느 정도 겹친다"
+    },
+    {
+      "criterion_a": "starting_materials",
+      "criterion_b": "data_completeness",
+      "spearman_rho": 0.7178,
+      "p_value": 0.0,
+      "pair_count": 50,
+      "interpretation": "어느 정도 겹친다"
+    },
+    {
+      "criterion_a": "chemical_feasibility",
+      "criterion_b": "synthetic_strategy",
+      "spearman_rho": 0.1907,
+      "p_value": 0.184545,
+      "pair_count": 50,
+      "interpretation": "대체로 독립적이다"
+    },
+    {
+      "criterion_a": "chemical_feasibility",
+      "criterion_b": "model_score",
+      "spearman_rho": 0.2638,
+      "p_value": 0.064199,
+      "pair_count": 50,
+      "interpretation": "대체로 독립적이다"
+    },
+    {
+      "criterion_a": "chemical_feasibility",
+      "criterion_b": "data_completeness",
+      "spearman_rho": 0.425,
+      "p_value": 0.002093,
+      "pair_count": 50,
+      "interpretation": "대체로 독립적이다"
+    },
+    {
+      "criterion_a": "synthetic_strategy",
+      "criterion_b": "model_score",
+      "spearman_rho": 0.3368,
+      "p_value": 0.016762,
+      "pair_count": 50,
+      "interpretation": "대체로 독립적이다"
+    },
+    {
+      "criterion_a": "synthetic_strategy",
+      "criterion_b": "data_completeness",
+      "spearman_rho": 0.0593,
+      "p_value": 0.682455,
+      "pair_count": 50,
+      "interpretation": "대체로 독립적이다"
+    },
+    {
+      "criterion_a": "model_score",
+      "criterion_b": "data_completeness",
+      "spearman_rho": 0.7375,
+      "p_value": 0.0,
+      "pair_count": 50,
+      "interpretation": "어느 정도 겹친다"
+    }
+  ],
+  "yield_policy": [
+    "유효한 수율 예측값이 없으므로 전체 수율을 계산하지 않았다",
+    "AiZynthFinder 점수를 수율로 대체하지 않았다",
+    "수율 모델 적용 가능성을 수율 점수로 쓰지 않았다",
+    "문헌의 다른 반응 수율을 경로에 대입하지 않았다"
+  ],
+  "routes": {
+    "R001": {
+      "route_id": "R001",
+      "criteria": {
+        "route_length": {
+          "score": 1.0,
+          "used_metrics": [
+            "total_reaction_count",
+            "longest_linear_sequence"
+          ],
+          "metric_scores": {
+            "total_reaction_count": 1.0,
+            "longest_linear_sequence": 1.0
+          }
+        },
+        "starting_materials": {
+          "score": 0.862924,
+          "used_metrics": [
+            "sm_sa_score_max",
+            "sm_bertz_mean",
+            "largest_sm_heavy_atom_fraction_of_target",
+            "available_sm_fraction"
+          ],
+          "metric_scores": {
+            "sm_sa_score_max": 0.516506,
+            "sm_bertz_mean": 0.935189,
+            "largest_sm_heavy_atom_fraction_of_target": 1.0,
+            "available_sm_fraction": 1.0
+          }
+        },
+        "chemical_feasibility": {
+          "score": 1.0,
+          "used_metrics": [
+            "severity_weighted_findings",
+            "severity_weighted_findings_per_step",
+            "high_confidence_class_fraction"
+          ],
+          "metric_scores": {
+            "severity_weighted_findings": 1.0,
+            "severity_weighted_findings_per_step": 1.0,
+            "high_confidence_class_fraction": 1.0
+          }
+        },
+        "synthetic_strategy": {
+          "score": 1.0,
+          "used_metrics": [
+            "core_step_fraction",
+            "protecting_group_step_count",
+            "repeated_reaction_class_step_count"
+          ],
+          "metric_scores": {
+            "core_step_fraction": 1.0,
+            "protecting_group_step_count": 1.0,
+            "repeated_reaction_class_step_count": 1.0
+          }
+        },
+        "model_score": {
+          "score": 1.0,
+          "used_metrics": [
+            "original_route_score"
+          ],
+          "metric_scores": {
+            "original_route_score": 1.0
+          }
+        },
+        "data_completeness": {
+          "score": 1.0,
+          "used_metrics": [
+            "data_completeness_fraction"
+          ],
+          "metric_scores": {
+            "data_completeness_fraction": 1.0
+          }
+        }
+      },
+      "effective_weight_sum": 1.0,
+      "total_score": 0.972585,
+      "comparable_criteria_count": 6
+    },
+    "R002": {
+      "route_id": "R002",
+      "criteria": {
+        "route_length": {
+          "score": 1.0,
+          "used_metrics": [
+            "total_reaction_count",
+            "longest_linear_sequence"
+          ],
+          "metric_scores": {
+            "total_reaction_count": 1.0,
+            "longest_linear_sequence": 1.0
+          }
+        },
+        "starting_materials": {
+          "score": 0.797105,
+          "used_metrics": [
+            "sm_sa_score_max",
+            "sm_bertz_mean",
+            "largest_sm_heavy_atom_fraction_of_target",
+            "available_sm_fraction"
+          ],
+          "metric_scores": {
+            "sm_sa_score_max": 0.516506,
+            "sm_bertz_mean": 0.825747,
+            "largest_sm_heavy_atom_fraction_of_target": 0.846167,
+            "available_sm_fraction": 1.0
+          }
+        },
+        "chemical_feasibility": {
+          "score": 1.0,
+          "used_metrics": [
+            "severity_weighted_findings",
+            "severity_weighted_findings_per_step",
+            "high_confidence_class_fraction"
+          ],
+          "metric_scores": {
+            "severity_weighted_findings": 1.0,
+            "severity_weighted_findings_per_step": 1.0,
+            "high_confidence_class_fraction": 1.0
+          }
+        },
+        "synthetic_strategy": {
+          "score": 1.0,
+          "used_metrics": [
+            "core_step_fraction",
+            "protecting_group_step_count",
+            "repeated_reaction_class_step_count"
+          ],
+          "metric_scores": {
+            "core_step_fraction": 1.0,
+            "protecting_group_step_count": 1.0,
+            "repeated_reaction_class_step_count": 1.0
+          }
+        },
+        "model_score": {
+          "score": 1.0,
+          "used_metrics": [
+            "original_route_score"
+          ],
+          "metric_scores": {
+            "original_route_score": 1.0
+          }
+        },
+        "data_completeness": {
+          "score": 1.0,
+          "used_metrics": [
+            "data_completeness_fraction"
+          ],
+          "metric_scores": {
+            "data_completeness_fraction": 1.0
+          }
+        }
+      },
+      "effective_weight_sum": 1.0,
+      "total_score": 0.959421,
+      "comparable_criteria_count": 6
+    },
+    "R003": {
+      "route_id": "R003",
+      "criteria": {
+        "route_length": {
+          "score": 1.0,
+          "used_metrics": [
+            "total_reaction_count",
+            "longest_linear_sequence"
+          ],
+          "metric_scores": {
+            "total_reaction_count": 1.0,
+            "longest_linear_sequence": 1.0
+          }
+        },
+        "starting_materials": {
+          "score": 0.817742,
+          "used_metrics": [
+            "sm_sa_score_max",
+            "sm_bertz_mean",
+            "largest_sm_heavy_atom_fraction_of_target",
+            "available_sm_fraction"
+          ],
+          "metric_scores": {
+            "sm_sa_score_max": 1.0,
+            "sm_bertz_mean": 0.578634,
+            "largest_sm_heavy_atom_fraction_of_target": 0.692334,
+            "available_sm_fraction": 1.0
+          }
+        },
+        "chemical_feasibility": {
+          "score": 0.666667,
+          "used_metrics": [
+            "severity_weighted_findings",
+            "severity_weighted_findings_per_step",
+            "high_confidence_class_fraction"
+          ],
+          "metric_scores": {
+            "severity_weighted_findings": 1.0,
+            "severity_weighted_findings_per_step": 1.0,
+            "high_confidence_class_fraction": 0.0
+          }
+        },
+        "synthetic_strategy": {
+          "score": 0.666667,
+          "used_metrics": [
+            "core_step_fraction",
+            "protecting_group_step_count",
+            "repeated_reaction_class_step_count"
+          ],
+          "metric_scores": {
+            "core_step_fraction": 0.0,
+            "protecting_group_step_count": 1.0,
+            "repeated_reaction_class_step_count": 1.0
+          }
+        },
+        "model_score": {
+          "score": 1.0,
+          "used_metrics": [
+            "original_route_score"
+          ],
+          "metric_scores": {
+            "original_route_score": 1.0
+          }
+        },
+        "data_completeness": {
+          "score": 1.0,
+          "used_metrics": [
+            "data_completeness_fraction"
+          ],
+          "metric_scores": {
+            "data_completeness_fraction": 1.0
+          }
+        }
+      },
+      "effective_weight_sum": 1.0,
+      "total_score": 0.830215,
+      "comparable_criteria_count": 6
+    },
+    "R004": {
+      "route_id": "R004",
+      "criteria": {
+        "route_length": {
+          "score": 1.0,
+          "used_metrics": [
+            "total_reaction_count",
+            "longest_linear_sequence"
+          ],
+          "metric_scores": {
+            "total_reaction_count": 1.0,
+            "longest_linear_sequence": 1.0
+          }
+        },
+        "starting_materials": {
+          "score": 0.885572,
+          "used_metrics": [
+            "sm_sa_score_max",
+            "sm_bertz_mean",
+            "largest_sm_heavy_atom_fraction_of_target",
+            "available_sm_fraction"
+          ],
+          "metric_scores": {
+            "sm_sa_score_max": 0.542289,
+            "sm_bertz_mean": 1.0,
+            "largest_sm_heavy_atom_fraction_of_target": 1.0,
+            "available_sm_fraction": 1.0
+          }
+        },
+        "chemical_feasibility": {
+          "score": 1.0,
+          "used_metrics": [
+            "severity_weighted_findings",
+            "severity_weighted_findings_per_step",
+            "high_confidence_class_fraction"
+          ],
+          "metric_scores": {
+            "severity_weighted_findings": 1.0,
+            "severity_weighted_findings_per_step": 1.0,
+            "high_confidence_class_fraction": 1.0
+          }
+        },
+        "synthetic_strategy": {
+          "score": 1.0,
+          "used_metrics": [
+            "core_step_fraction",
+            "protecting_group_step_count",
+            "repeated_reaction_class_step_count"
+          ],
+          "metric_scores": {
+            "core_step_fraction": 1.0,
+            "protecting_group_step_count": 1.0,
+            "repeated_reaction_class_step_count": 1.0
+          }
+        },
+        "model_score": {
+          "score": 1.0,
+          "used_metrics": [
+            "original_route_score"
+          ],
+          "metric_scores": {
+            "original_route_score": 1.0
+          }
+        },
+        "data_completeness": {
+          "score": 1.0,
+          "used_metrics": [
+            "data_completeness_fraction"
+          ],
+          "metric_scores": {
+            "data_completeness_fraction": 1.0
+          }
+        }
+      },
+      "effective_weight_sum": 1.0,
+      "total_score": 0.977114,
+      "comparable_criteria_count": 6
+    },
+    "R005": {
+      "route_id": "R005",
+      "criteria": {
+        "route_length": {
+          "score": 1.0,
+          "used_metrics": [
+            "total_reaction_count",
+            "longest_linear_sequence"
+          ],
+          "metric_scores": {
+            "total_reaction_count": 1.0,
+            "longest_linear_sequence": 1.0
+          }
+        },
+        "starting_materials": {
+          "score": 0.72366,
+          "used_metrics": [
+            "sm_sa_score_max",
+            "sm_bertz_mean",
+            "largest_sm_heavy_atom_fraction_of_target",
+            "available_sm_fraction"
+          ],
+          "metric_scores": {
+            "sm_sa_score_max": 0.871788,
+            "sm_bertz_mean": 0.484353,
+            "largest_sm_heavy_atom_fraction_of_target": 0.538501,
+            "available_sm_fraction": 1.0
+          }
+        },
+        "chemical_feasibility": {
+          "score": 0.666667,
+          "used_metrics": [
+            "severity_weighted_findings",
+            "severity_weighted_findings_per_step",
+            "high_confidence_class_fraction"
+          ],
+          "metric_scores": {
+            "severity_weighted_findings": 1.0,
+            "severity_weighted_findings_per_step": 1.0,
+            "high_confidence_class_fraction": 0.0
+          }
+        },
+        "synthetic_strategy": {
+          "score": 0.666667,
+          "used_metrics": [
+            "core_step_fraction",
+            "protecting_group_step_count",
+            "repeated_reaction_class_step_count"
+          ],
+          "metric_scores": {
+            "core_step_fraction": 0.0,
+            "protecting_group_step_count": 1.0,
+            "repeated_reaction_class_step_count": 1.0
+          }
+        },
+        "model_score": {
+          "score": 1.0,
+          "used_metrics": [
+            "original_route_score"
+          ],
+          "metric_scores": {
+            "original_route_score": 1.0
+          }
+        },
+        "data_completeness": {
+          "score": 1.0,
+          "used_metrics": [
+            "data_completeness_fraction"
+          ],
+          "metric_scores": {
+            "data_completeness_fraction": 1.0
+          }
+        }
+      },
+      "effective_weight_sum": 1.0,
+      "total_score": 0.811399,
+      "comparable_criteria_count": 6
+    },
+    "R006": {
+      "route_id": "R006",
+      "criteria": {
+        "route_length": {
+          "score": 1.0,
+          "used_metrics": [
+            "total_reaction_count",
+            "longest_linear_sequence"
+          ],
+          "metric_scores": {
+            "total_reaction_count": 1.0,
+            "longest_linear_sequence": 1.0
+          }
+        },
+        "starting_materials": {
+          "score": 0.545644,
+          "used_metrics": [
+            "sm_sa_score_max",
+            "sm_bertz_mean",
+            "largest_sm_heavy_atom_fraction_of_target",
+            "available_sm_fraction"
+          ],
+          "metric_scores": {
+            "sm_sa_score_max": 0.951827,
+            "sm_bertz_mean": 0.0,
+            "largest_sm_heavy_atom_fraction_of_target": 0.23075,
+            "available_sm_fraction": 1.0
+          }
+        },
+        "chemical_feasibility": {
+          "score": 0.666667,
+          "used_metrics": [
+            "severity_weighted_findings",
+            "severity_weighted_findings_per_step",
+            "high_confidence_class_fraction"
+          ],
+          "metric_scores": {
+            "severity_weighted_findings": 1.0,
+            "severity_weighted_findings_per_step": 1.0,
+            "high_confidence_class_fraction": 0.0
+          }
+        },
+        "synthetic_strategy": {
+          "score": 0.583333,
+          "used_metrics": [
+            "core_step_fraction",
+            "protecting_group_step_count",
+            "repeated_reaction_class_step_count"
+          ],
+          "metric_scores": {
+            "core_step_fraction": 0.0,
+            "protecting_group_step_count": 0.75,
+            "repeated_reaction_class_step_count": 1.0
+          }
+        },
+        "model_score": {
+          "score": 1.0,
+          "used_metrics": [
+            "original_route_score"
+          ],
+          "metric_scores": {
+            "original_route_score": 1.0
+          }
+        },
+        "data_completeness": {
+          "score": 1.0,
+          "used_metrics": [
+            "data_completeness_fraction"
+          ],
+          "metric_scores": {
+            "data_completeness_fraction": 1.0
+          }
+        }
+      },
+      "effective_weight_sum": 1.0,
+      "total_score": 0.763295,
+      "comparable_criteria_count": 6
+    },
+    "R007": {
+      "route_id": "R007",
+      "criteria": {
+        "route_length": {
+          "score": 1.0,
+          "used_metrics": [
+            "total_reaction_count",
+            "longest_linear_sequence"
+          ],
+          "metric_scores": {
+            "total_reaction_count": 1.0,
+            "longest_linear_sequence": 1.0
+          }
+        },
+        "starting_materials": {
+          "score": 0.719639,
+          "used_metrics": [
+            "sm_sa_score_max",
+            "sm_bertz_mean",
+            "largest_sm_heavy_atom_fraction_of_target",
+            "available_sm_fraction"
+          ],
+          "metric_scores": {
+            "sm_sa_score_max": 0.823659,
+            "sm_bertz_mean": 0.516397,
+            "largest_sm_heavy_atom_fraction_of_target": 0.538501,
+            "available_sm_fraction": 1.0
+          }
+        },
+        "chemical_feasibility": {
+          "score": 0.666667,
+          "used_metrics": [
+            "severity_weighted_findings",
+            "severity_weighted_findings_per_step",
+            "high_confidence_class_fraction"
+          ],
+          "metric_scores": {
+            "severity_weighted_findings": 1.0,
+            "severity_weighted_findings_per_step": 1.0,
+            "high_confidence_class_fraction": 0.0
+          }
+        },
+        "synthetic_strategy": {
+          "score": 0.666667,
+          "used_metrics": [
+            "core_step_fraction",
+            "protecting_group_step_count",
+            "repeated_reaction_class_step_count"
+          ],
+          "metric_scores": {
+            "core_step_fraction": 0.0,
+            "protecting_group_step_count": 1.0,
+            "repeated_reaction_class_step_count": 1.0
+          }
+        },
+        "model_score": {
+          "score": 1.0,
+          "used_metrics": [
+            "original_route_score"
+          ],
+          "metric_scores": {
+            "original_route_score": 1.0
+          }
+        },
+        "data_completeness": {
+          "score": 1.0,
+          "used_metrics": [
+            "data_completeness_fraction"
+          ],
+          "metric_scores": {
+            "data_completeness_fraction": 1.0
+          }
+        }
+      },
+      "effective_weight_sum": 1.0,
+      "total_score": 0.810594,
+      "comparable_criteria_count": 6
+    },
+    "R008": {
+      "route_id": "R008",
+      "criteria": {
+        "route_length": {
+          "score": 1.0,
+          "used_metrics": [
+            "total_reaction_count",
+            "longest_linear_sequence"
+          ],
+          "metric_scores": {
+            "total_reaction_count": 1.0,
+            "longest_linear_sequence": 1.0
+          }
+        },
+        "starting_materials": {
+          "score": 0.890922,
+          "used_metrics": [
+            "sm_sa_score_max",
+            "sm_bertz_mean",
+            "largest_sm_heavy_atom_fraction_of_target",
+            "available_sm_fraction"
+          ],
+          "metric_scores": {
+            "sm_sa_score_max": 0.826965,
+            "sm_bertz_mean": 0.890557,
+            "largest_sm_heavy_atom_fraction_of_target": 0.846167,
+            "available_sm_fraction": 1.0
+          }
+        },
+        "chemical_feasibility": {
+          "score": 0.5,
+          "used_metrics": [
+            "severity_weighted_findings",
+            "severity_weighted_findings_per_step",
+            "high_confidence_class_fraction"
+          ],
+          "metric_scores": {
+            "severity_weighted_findings": 0.5,
+            "severity_weighted_findings_per_step": 0.0,
+            "high_confidence_class_fraction": 1.0
+          }
+        },
+        "synthetic_strategy": {
+          "score": 1.0,
+          "used_metrics": [
+            "core_step_fraction",
+            "protecting_group_step_count",
+            "repeated_reaction_class_step_count"
+          ],
+          "metric_scores": {
+            "core_step_fraction": 1.0,
+            "protecting_group_step_count": 1.0,
+            "repeated_reaction_class_step_count": 1.0
+          }
+        },
+        "model_score": {
+          "score": 1.0,
+          "used_metrics": [
+            "original_route_score"
+          ],
+          "metric_scores": {
+            "original_route_score": 1.0
+          }
+        },
+        "data_completeness": {
+          "score": 1.0,
+          "used_metrics": [
+            "data_completeness_fraction"
+          ],
+          "metric_scores": {
+            "data_completeness_fraction": 1.0
+          }
+        }
+      },
+      "effective_weight_sum": 1.0,
+      "total_score": 0.853184,
+      "comparable_criteria_count": 6
+    },
+    "R009": {
+      "route_id": "R009",
+      "criteria": {
+        "route_length": {
+          "score": 1.0,
+          "used_metrics": [
+            "total_reaction_count",
+            "longest_linear_sequence"
+          ],
+          "metric_scores": {
+            "total_reaction_count": 1.0,
+            "longest_linear_sequence": 1.0
+          }
+        },
+        "starting_materials": {
+          "score": 0.958317,
+          "used_metrics": [
+            "sm_sa_score_max",
+            "sm_bertz_mean",
+            "largest_sm_heavy_atom_fraction_of_target",
+            "available_sm_fraction"
+          ],
+          "metric_scores": {
+            "sm_sa_score_max": 0.833267,
+            "sm_bertz_mean": 1.0,
+            "largest_sm_heavy_atom_fraction_of_target": 1.0,
+            "available_sm_fraction": 1.0
+          }
+        },
+        "chemical_feasibility": {
+          "score": 1.0,
+          "used_metrics": [
+            "severity_weighted_findings",
+            "severity_weighted_findings_per_step",
+            "high_confidence_class_fraction"
+          ],
+          "metric_scores": {
+            "severity_weighted_findings": 1.0,
+            "severity_weighted_findings_per_step": 1.0,
+            "high_confidence_class_fraction": 1.0
+          }
+        },
+        "synthetic_strategy": {
+          "score": 1.0,
+          "used_metrics": [
+            "core_step_fraction",
+            "protecting_group_step_count",
+            "repeated_reaction_class_step_count"
+          ],
+          "metric_scores": {
+            "core_step_fraction": 1.0,
+            "protecting_group_step_count": 1.0,
+            "repeated_reaction_class_step_count": 1.0
+          }
+        },
+        "model_score": {
+          "score": 1.0,
+          "used_metrics": [
+            "original_route_score"
+          ],
+          "metric_scores": {
+            "original_route_score": 1.0
+          }
+        },
+        "data_completeness": {
+          "score": 1.0,
+          "used_metrics": [
+            "data_completeness_fraction"
+          ],
+          "metric_scores": {
+            "data_completeness_fraction": 1.0
+          }
+        }
+      },
+      "effective_weight_sum": 1.0,
+      "total_score": 0.991663,
+      "comparable_criteria_count": 6
+    },
+    "R010": {
+      "route_id": "R010",
+      "criteria": {
+        "route_length": {
+          "score": 1.0,
+          "used_metrics": [
+            "total_reaction_count",
+            "longest_linear_sequence"
+          ],
+          "metric_scores": {
+            "total_reaction_count": 1.0,
+            "longest_linear_sequence": 1.0
+          }
+        },
+        "starting_materials": {
+          "score": 0.671745,
+          "used_metrics": [
+            "sm_sa_score_max",
+            "sm_bertz_mean",
+            "largest_sm_heavy_atom_fraction_of_target",
+            "available_sm_fraction"
+          ],
+          "metric_scores": {
+            "sm_sa_score_max": 0.812905,
+            "sm_bertz_mean": 0.412489,
+            "largest_sm_heavy_atom_fraction_of_target": 0.461584,
+            "available_sm_fraction": 1.0
+          }
+        },
+        "chemical_feasibility": {
+          "score": 0.666667,
+          "used_metrics": [
+            "severity_weighted_findings",
+            "severity_weighted_findings_per_step",
+            "high_confidence_class_fraction"
+          ],
+          "metric_scores": {
+            "severity_weighted_findings": 1.0,
+            "severity_weighted_findings_per_step": 1.0,
+            "high_confidence_class_fraction": 0.0
+          }
+        },
+        "synthetic_strategy": {
+          "score": 0.666667,
+          "used_metrics": [
+            "core_step_fraction",
+            "protecting_group_step_count",
+            "repeated_reaction_class_step_count"
+          ],
+          "metric_scores": {
+            "core_step_fraction": 0.0,
+            "protecting_group_step_count": 1.0,
+            "repeated_reaction_class_step_count": 1.0
+          }
+        },
+        "model_score": {
+          "score": 1.0,
+          "used_metrics": [
+            "original_route_score"
+          ],
+          "metric_scores": {
+            "original_route_score": 1.0
+          }
+        },
+        "data_completeness": {
+          "score": 1.0,
+          "used_metrics": [
+            "data_completeness_fraction"
+          ],
+          "metric_scores": {
+            "data_completeness_fraction": 1.0
+          }
+        }
+      },
+      "effective_weight_sum": 1.0,
+      "total_score": 0.801016,
+      "comparable_criteria_count": 6
+    },
+    "R011": {
+      "route_id": "R011",
+      "criteria": {
+        "route_length": {
+          "score": 1.0,
+          "used_metrics": [
+            "total_reaction_count",
+            "longest_linear_sequence"
+          ],
+          "metric_scores": {
+            "total_reaction_count": 1.0,
+            "longest_linear_sequence": 1.0
+          }
+        },
+        "starting_materials": {
+          "score": 0.932192,
+          "used_metrics": [
+            "sm_sa_score_max",
+            "sm_bertz_mean",
+            "largest_sm_heavy_atom_fraction_of_target",
+            "available_sm_fraction"
+          ],
+          "metric_scores": {
+            "sm_sa_score_max": 0.728767,
+            "sm_bertz_mean": 1.0,
+            "largest_sm_heavy_atom_fraction_of_target": 1.0,
+            "available_sm_fraction": 1.0
+          }
+        },
+        "chemical_feasibility": {
+          "score": 1.0,
+          "used_metrics": [
+            "severity_weighted_findings",
+            "severity_weighted_findings_per_step",
+            "high_confidence_class_fraction"
+          ],
+          "metric_scores": {
+            "severity_weighted_findings": 1.0,
+            "severity_weighted_findings_per_step": 1.0,
+            "high_confidence_class_fraction": 1.0
+          }
+        },
+        "synthetic_strategy": {
+          "score": 1.0,
+          "used_metrics": [
+            "core_step_fraction",
+            "protecting_group_step_count",
+            "repeated_reaction_class_step_count"
+          ],
+          "metric_scores": {
+            "core_step_fraction": 1.0,
+            "protecting_group_step_count": 1.0,
+            "repeated_reaction_class_step_count": 1.0
+          }
+        },
+        "model_score": {
+          "score": 1.0,
+          "used_metrics": [
+            "original_route_score"
+          ],
+          "metric_scores": {
+            "original_route_score": 1.0
+          }
+        },
+        "data_completeness": {
+          "score": 1.0,
+          "used_metrics": [
+            "data_completeness_fraction"
+          ],
+          "metric_scores": {
+            "data_completeness_fraction": 1.0
+          }
+        }
+      },
+      "effective_weight_sum": 1.0,
+      "total_score": 0.986438,
+      "comparable_criteria_count": 6
+    },
+    "R012": {
+      "route_id": "R012",
+      "criteria": {
+        "route_length": {
+          "score": 1.0,
+          "used_metrics": [
+            "total_reaction_count",
+            "longest_linear_sequence"
+          ],
+          "metric_scores": {
+            "total_reaction_count": 1.0,
+            "longest_linear_sequence": 1.0
+          }
+        },
+        "starting_materials": {
+          "score": 0.819753,
+          "used_metrics": [
+            "sm_sa_score_max",
+            "sm_bertz_mean",
+            "largest_sm_heavy_atom_fraction_of_target",
+            "available_sm_fraction"
+          ],
+          "metric_scores": {
+            "sm_sa_score_max": 0.542289,
+            "sm_bertz_mean": 0.890557,
+            "largest_sm_heavy_atom_fraction_of_target": 0.846167,
+            "available_sm_fraction": 1.0
+          }
+        },
+        "chemical_feasibility": {
+          "score": 0.5,
+          "used_metrics": [
+            "severity_weighted_findings",
+            "severity_weighted_findings_per_step",
+            "high_confidence_class_fraction"
+          ],
+          "metric_scores": {
+            "severity_weighted_findings": 0.5,
+            "severity_weighted_findings_per_step": 0.0,
+            "high_confidence_class_fraction": 1.0
+          }
+        },
+        "synthetic_strategy": {
+          "score": 1.0,
+          "used_metrics": [
+            "core_step_fraction",
+            "protecting_group_step_count",
+            "repeated_reaction_class_step_count"
+          ],
+          "metric_scores": {
+            "core_step_fraction": 1.0,
+            "protecting_group_step_count": 1.0,
+            "repeated_reaction_class_step_count": 1.0
+          }
+        },
+        "model_score": {
+          "score": 1.0,
+          "used_metrics": [
+            "original_route_score"
+          ],
+          "metric_scores": {
+            "original_route_score": 1.0
+          }
+        },
+        "data_completeness": {
+          "score": 1.0,
+          "used_metrics": [
+            "data_completeness_fraction"
+          ],
+          "metric_scores": {
+            "data_completeness_fraction": 1.0
+          }
+        }
+      },
+      "effective_weight_sum": 1.0,
+      "total_score": 0.838951,
+      "comparable_criteria_count": 6
+    },
+    "R013": {
+      "route_id": "R013",
+      "criteria": {
+        "route_length": {
+          "score": 1.0,
+          "used_metrics": [
+            "total_reaction_count",
+            "longest_linear_sequence"
+          ],
+          "metric_scores": {
+            "total_reaction_count": 1.0,
+            "longest_linear_sequence": 1.0
+          }
+        },
+        "starting_materials": {
+          "score": 0.701496,
+          "used_metrics": [
+            "sm_sa_score_max",
+            "sm_bertz_mean",
+            "largest_sm_heavy_atom_fraction_of_target",
+            "available_sm_fraction"
+          ],
+          "metric_scores": {
+            "sm_sa_score_max": 0.809335,
+            "sm_bertz_mean": 0.458147,
+            "largest_sm_heavy_atom_fraction_of_target": 0.538501,
+            "available_sm_fraction": 1.0
+          }
+        },
+        "chemical_feasibility": {
+          "score": 0.666667,
+          "used_metrics": [
+            "severity_weighted_findings",
+            "severity_weighted_findings_per_step",
+            "high_confidence_class_fraction"
+          ],
+          "metric_scores": {
+            "severity_weighted_findings": 1.0,
+            "severity_weighted_findings_per_step": 1.0,
+            "high_confidence_class_fraction": 0.0
+          }
+        },
+        "synthetic_strategy": {
+          "score": 0.666667,
+          "used_metrics": [
+            "core_step_fraction",
+            "protecting_group_step_count",
+            "repeated_reaction_class_step_count"
+          ],
+          "metric_scores": {
+            "core_step_fraction": 0.0,
+            "protecting_group_step_count": 1.0,
+            "repeated_reaction_class_step_count": 1.0
+          }
+        },
+        "model_score": {
+          "score": 1.0,
+          "used_metrics": [
+            "original_route_score"
+          ],
+          "metric_scores": {
+            "original_route_score": 1.0
+          }
+        },
+        "data_completeness": {
+          "score": 1.0,
+          "used_metrics": [
+            "data_completeness_fraction"
+          ],
+          "metric_scores": {
+            "data_completeness_fraction": 1.0
+          }
+        }
+      },
+      "effective_weight_sum": 1.0,
+      "total_score": 0.806966,
+      "comparable_criteria_count": 6
+    },
+    "R014": {
+      "route_id": "R014",
+      "criteria": {
+        "route_length": {
+          "score": 1.0,
+          "used_metrics": [
+            "total_reaction_count",
+            "longest_linear_sequence"
+          ],
+          "metric_scores": {
+            "total_reaction_count": 1.0,
+            "longest_linear_sequence": 1.0
+          }
+        },
+        "starting_materials": {
+          "score": 0.832618,
+          "used_metrics": [
+            "sm_sa_score_max",
+            "sm_bertz_mean",
+            "largest_sm_heavy_atom_fraction_of_target",
+            "available_sm_fraction"
+          ],
+          "metric_scores": {
+            "sm_sa_score_max": 0.685927,
+            "sm_bertz_mean": 0.875296,
+            "largest_sm_heavy_atom_fraction_of_target": 0.76925,
+            "available_sm_fraction": 1.0
+          }
+        },
+        "chemical_feasibility": {
+          "score": 1.0,
+          "used_metrics": [
+            "severity_weighted_findings",
+            "severity_weighted_findings_per_step",
+            "high_confidence_class_fraction"
+          ],
+          "metric_scores": {
+            "severity_weighted_findings": 1.0,
+            "severity_weighted_findings_per_step": 1.0,
+            "high_confidence_class_fraction": 1.0
+          }
+        },
+        "synthetic_strategy": {
+          "score": 1.0,
+          "used_metrics": [
+            "core_step_fraction",
+            "protecting_group_step_count",
+            "repeated_reaction_class_step_count"
+          ],
+          "metric_scores": {
+            "core_step_fraction": 1.0,
+            "protecting_group_step_count": 1.0,
+            "repeated_reaction_class_step_count": 1.0
+          }
+        },
+        "model_score": {
+          "score": 1.0,
+          "used_metrics": [
+            "original_route_score"
+          ],
+          "metric_scores": {
+            "original_route_score": 1.0
+          }
+        },
+        "data_completeness": {
+          "score": 1.0,
+          "used_metrics": [
+            "data_completeness_fraction"
+          ],
+          "metric_scores": {
+            "data_completeness_fraction": 1.0
+          }
+        }
+      },
+      "effective_weight_sum": 1.0,
+      "total_score": 0.966524,
+      "comparable_criteria_count": 6
+    },
+    "R015": {
+      "route_id": "R015",
+      "criteria": {
+        "route_length": {
+          "score": 1.0,
+          "used_metrics": [
+            "total_reaction_count",
+            "longest_linear_sequence"
+          ],
+          "metric_scores": {
+            "total_reaction_count": 1.0,
+            "longest_linear_sequence": 1.0
+          }
+        },
+        "starting_materials": {
+          "score": 0.76066,
+          "used_metrics": [
+            "sm_sa_score_max",
+            "sm_bertz_mean",
+            "largest_sm_heavy_atom_fraction_of_target",
+            "available_sm_fraction"
+          ],
+          "metric_scores": {
+            "sm_sa_score_max": 0.829036,
+            "sm_bertz_mean": 0.52127,
+            "largest_sm_heavy_atom_fraction_of_target": 0.692334,
+            "available_sm_fraction": 1.0
+          }
+        },
+        "chemical_feasibility": {
+          "score": 1.0,
+          "used_metrics": [
+            "severity_weighted_findings",
+            "severity_weighted_findings_per_step",
+            "high_confidence_class_fraction"
+          ],
+          "metric_scores": {
+            "severity_weighted_findings": 1.0,
+            "severity_weighted_findings_per_step": 1.0,
+            "high_confidence_class_fraction": 1.0
+          }
+        },
+        "synthetic_strategy": {
+          "score": 1.0,
+          "used_metrics": [
+            "core_step_fraction",
+            "protecting_group_step_count",
+            "repeated_reaction_class_step_count"
+          ],
+          "metric_scores": {
+            "core_step_fraction": 1.0,
+            "protecting_group_step_count": 1.0,
+            "repeated_reaction_class_step_count": 1.0
+          }
+        },
+        "model_score": {
+          "score": 1.0,
+          "used_metrics": [
+            "original_route_score"
+          ],
+          "metric_scores": {
+            "original_route_score": 1.0
+          }
+        },
+        "data_completeness": {
+          "score": 1.0,
+          "used_metrics": [
+            "data_completeness_fraction"
+          ],
+          "metric_scores": {
+            "data_completeness_fraction": 1.0
+          }
+        }
+      },
+      "effective_weight_sum": 1.0,
+      "total_score": 0.952132,
+      "comparable_criteria_count": 6
+    },
+    "R016": {
+      "route_id": "R016",
+      "criteria": {
+        "route_length": {
+          "score": 1.0,
+          "used_metrics": [
+            "total_reaction_count",
+            "longest_linear_sequence"
+          ],
+          "metric_scores": {
+            "total_reaction_count": 1.0,
+            "longest_linear_sequence": 1.0
+          }
+        },
+        "starting_materials": {
+          "score": 0.793986,
+          "used_metrics": [
+            "sm_sa_score_max",
+            "sm_bertz_mean",
+            "largest_sm_heavy_atom_fraction_of_target",
+            "available_sm_fraction"
+          ],
+          "metric_scores": {
+            "sm_sa_score_max": 0.352506,
+            "sm_bertz_mean": 0.823438,
+            "largest_sm_heavy_atom_fraction_of_target": 1.0,
+            "available_sm_fraction": 1.0
+          }
+        },
+        "chemical_feasibility": {
+          "score": 0.5,
+          "used_metrics": [
+            "severity_weighted_findings",
+            "severity_weighted_findings_per_step",
+            "high_confidence_class_fraction"
+          ],
+          "metric_scores": {
+            "severity_weighted_findings": 0.5,
+            "severity_weighted_findings_per_step": 0.0,
+            "high_confidence_class_fraction": 1.0
+          }
+        },
+        "synthetic_strategy": {
+          "score": 1.0,
+          "used_metrics": [
+            "core_step_fraction",
+            "protecting_group_step_count",
+            "repeated_reaction_class_step_count"
+          ],
+          "metric_scores": {
+            "core_step_fraction": 1.0,
+            "protecting_group_step_count": 1.0,
+            "repeated_reaction_class_step_count": 1.0
+          }
+        },
+        "model_score": {
+          "score": 1.0,
+          "used_metrics": [
+            "original_route_score"
+          ],
+          "metric_scores": {
+            "original_route_score": 1.0
+          }
+        },
+        "data_completeness": {
+          "score": 1.0,
+          "used_metrics": [
+            "data_completeness_fraction"
+          ],
+          "metric_scores": {
+            "data_completeness_fraction": 1.0
+          }
+        }
+      },
+      "effective_weight_sum": 1.0,
+      "total_score": 0.833797,
+      "comparable_criteria_count": 6
+    },
+    "R017": {
+      "route_id": "R017",
+      "criteria": {
+        "route_length": {
+          "score": 1.0,
+          "used_metrics": [
+            "total_reaction_count",
+            "longest_linear_sequence"
+          ],
+          "metric_scores": {
+            "total_reaction_count": 1.0,
+            "longest_linear_sequence": 1.0
+          }
+        },
+        "starting_materials": {
+          "score": 0.655294,
+          "used_metrics": [
+            "sm_sa_score_max",
+            "sm_bertz_mean",
+            "largest_sm_heavy_atom_fraction_of_target",
+            "available_sm_fraction"
+          ],
+          "metric_scores": {
+            "sm_sa_score_max": 0.792807,
+            "sm_bertz_mean": 0.366786,
+            "largest_sm_heavy_atom_fraction_of_target": 0.461584,
+            "available_sm_fraction": 1.0
+          }
+        },
+        "chemical_feasibility": {
+          "score": 0.666667,
+          "used_metrics": [
+            "severity_weighted_findings",
+            "severity_weighted_findings_per_step",
+            "high_confidence_class_fraction"
+          ],
+          "metric_scores": {
+            "severity_weighted_findings": 1.0,
+            "severity_weighted_findings_per_step": 1.0,
+            "high_confidence_class_fraction": 0.0
+          }
+        },
+        "synthetic_strategy": {
+          "score": 0.666667,
+          "used_metrics": [
+            "core_step_fraction",
+            "protecting_group_step_count",
+            "repeated_reaction_class_step_count"
+          ],
+          "metric_scores": {
+            "core_step_fraction": 0.0,
+            "protecting_group_step_count": 1.0,
+            "repeated_reaction_class_step_count": 1.0
+          }
+        },
+        "model_score": {
+          "score": 1.0,
+          "used_metrics": [
+            "original_route_score"
+          ],
+          "metric_scores": {
+            "original_route_score": 1.0
+          }
+        },
+        "data_completeness": {
+          "score": 1.0,
+          "used_metrics": [
+            "data_completeness_fraction"
+          ],
+          "metric_scores": {
+            "data_completeness_fraction": 1.0
+          }
+        }
+      },
+      "effective_weight_sum": 1.0,
+      "total_score": 0.797726,
+      "comparable_criteria_count": 6
+    },
+    "R018": {
+      "route_id": "R018",
+      "criteria": {
+        "route_length": {
+          "score": 1.0,
+          "used_metrics": [
+            "total_reaction_count",
+            "longest_linear_sequence"
+          ],
+          "metric_scores": {
+            "total_reaction_count": 1.0,
+            "longest_linear_sequence": 1.0
+          }
+        },
+        "starting_materials": {
+          "score": 0.726246,
+          "used_metrics": [
+            "sm_sa_score_max",
+            "sm_bertz_mean",
+            "largest_sm_heavy_atom_fraction_of_target",
+            "available_sm_fraction"
+          ],
+          "metric_scores": {
+            "sm_sa_score_max": 0.734012,
+            "sm_bertz_mean": 0.478637,
+            "largest_sm_heavy_atom_fraction_of_target": 0.692334,
+            "available_sm_fraction": 1.0
+          }
+        },
+        "chemical_feasibility": {
+          "score": 0.666667,
+          "used_metrics": [
+            "severity_weighted_findings",
+            "severity_weighted_findings_per_step",
+            "high_confidence_class_fraction"
+          ],
+          "metric_scores": {
+            "severity_weighted_findings": 1.0,
+            "severity_weighted_findings_per_step": 1.0,
+            "high_confidence_class_fraction": 0.0
+          }
+        },
+        "synthetic_strategy": {
+          "score": 0.666667,
+          "used_metrics": [
+            "core_step_fraction",
+            "protecting_group_step_count",
+            "repeated_reaction_class_step_count"
+          ],
+          "metric_scores": {
+            "core_step_fraction": 0.0,
+            "protecting_group_step_count": 1.0,
+            "repeated_reaction_class_step_count": 1.0
+          }
+        },
+        "model_score": {
+          "score": 1.0,
+          "used_metrics": [
+            "original_route_score"
+          ],
+          "metric_scores": {
+            "original_route_score": 1.0
+          }
+        },
+        "data_completeness": {
+          "score": 1.0,
+          "used_metrics": [
+            "data_completeness_fraction"
+          ],
+          "metric_scores": {
+            "data_completeness_fraction": 1.0
+          }
+        }
+      },
+      "effective_weight_sum": 1.0,
+      "total_score": 0.811916,
+      "comparable_criteria_count": 6
+    },
+    "R019": {
+      "route_id": "R019",
+      "criteria": {
+        "route_length": {
+          "score": 0.75,
+          "used_metrics": [
+            "total_reaction_count",
+            "longest_linear_sequence"
+          ],
+          "metric_scores": {
+            "total_reaction_count": 0.75,
+            "longest_linear_sequence": 0.75
+          }
+        },
+        "starting_materials": {
+          "score": 0.821647,
+          "used_metrics": [
+            "sm_sa_score_max",
+            "sm_bertz_mean",
+            "largest_sm_heavy_atom_fraction_of_target",
+            "available_sm_fraction"
+          ],
+          "metric_scores": {
+            "sm_sa_score_max": 0.516506,
+            "sm_bertz_mean": 0.846999,
+            "largest_sm_heavy_atom_fraction_of_target": 0.923083,
+            "available_sm_fraction": 1.0
+          }
+        },
+        "chemical_feasibility": {
+          "score": 0.833333,
+          "used_metrics": [
+            "severity_weighted_findings",
+            "severity_weighted_findings_per_step",
+            "high_confidence_class_fraction"
+          ],
+          "metric_scores": {
+            "severity_weighted_findings": 1.0,
+            "severity_weighted_findings_per_step": 1.0,
+            "high_confidence_class_fraction": 0.5
+          }
+        },
+        "synthetic_strategy": {
+          "score": 0.833333,
+          "used_metrics": [
+            "core_step_fraction",
+            "protecting_group_step_count",
+            "repeated_reaction_class_step_count"
+          ],
+          "metric_scores": {
+            "core_step_fraction": 0.5,
+            "protecting_group_step_count": 1.0,
+            "repeated_reaction_class_step_count": 1.0
+          }
+        },
+        "model_score": {
+          "score": 0.98905,
+          "used_metrics": [
+            "original_route_score"
+          ],
+          "metric_scores": {
+            "original_route_score": 0.98905
+          }
+        },
+        "data_completeness": {
+          "score": 1.0,
+          "used_metrics": [
+            "data_completeness_fraction"
+          ],
+          "metric_scores": {
+            "data_completeness_fraction": 1.0
+          }
+        }
+      },
+      "effective_weight_sum": 1.0,
+      "total_score": 0.834068,
+      "comparable_criteria_count": 6
+    },
+    "R020": {
+      "route_id": "R020",
+      "criteria": {
+        "route_length": {
+          "score": 0.75,
+          "used_metrics": [
+            "total_reaction_count",
+            "longest_linear_sequence"
+          ],
+          "metric_scores": {
+            "total_reaction_count": 0.75,
+            "longest_linear_sequence": 0.75
+          }
+        },
+        "starting_materials": {
+          "score": 0.844296,
+          "used_metrics": [
+            "sm_sa_score_max",
+            "sm_bertz_mean",
+            "largest_sm_heavy_atom_fraction_of_target",
+            "available_sm_fraction"
+          ],
+          "metric_scores": {
+            "sm_sa_score_max": 0.542289,
+            "sm_bertz_mean": 0.911809,
+            "largest_sm_heavy_atom_fraction_of_target": 0.923083,
+            "available_sm_fraction": 1.0
+          }
+        },
+        "chemical_feasibility": {
+          "score": 0.833333,
+          "used_metrics": [
+            "severity_weighted_findings",
+            "severity_weighted_findings_per_step",
+            "high_confidence_class_fraction"
+          ],
+          "metric_scores": {
+            "severity_weighted_findings": 1.0,
+            "severity_weighted_findings_per_step": 1.0,
+            "high_confidence_class_fraction": 0.5
+          }
+        },
+        "synthetic_strategy": {
+          "score": 0.833333,
+          "used_metrics": [
+            "core_step_fraction",
+            "protecting_group_step_count",
+            "repeated_reaction_class_step_count"
+          ],
+          "metric_scores": {
+            "core_step_fraction": 0.5,
+            "protecting_group_step_count": 1.0,
+            "repeated_reaction_class_step_count": 1.0
+          }
+        },
+        "model_score": {
+          "score": 0.98905,
+          "used_metrics": [
+            "original_route_score"
+          ],
+          "metric_scores": {
+            "original_route_score": 0.98905
+          }
+        },
+        "data_completeness": {
+          "score": 1.0,
+          "used_metrics": [
+            "data_completeness_fraction"
+          ],
+          "metric_scores": {
+            "data_completeness_fraction": 1.0
+          }
+        }
+      },
+      "effective_weight_sum": 1.0,
+      "total_score": 0.838597,
+      "comparable_criteria_count": 6
+    },
+    "R021": {
+      "route_id": "R021",
+      "criteria": {
+        "route_length": {
+          "score": 0.75,
+          "used_metrics": [
+            "total_reaction_count",
+            "longest_linear_sequence"
+          ],
+          "metric_scores": {
+            "total_reaction_count": 0.75,
+            "longest_linear_sequence": 0.75
+          }
+        },
+        "starting_materials": {
+          "score": 0.761619,
+          "used_metrics": [
+            "sm_sa_score_max",
+            "sm_bertz_mean",
+            "largest_sm_heavy_atom_fraction_of_target",
+            "available_sm_fraction"
+          ],
+          "metric_scores": {
+            "sm_sa_score_max": 0.516506,
+            "sm_bertz_mean": 0.760719,
+            "largest_sm_heavy_atom_fraction_of_target": 0.76925,
+            "available_sm_fraction": 1.0
+          }
+        },
+        "chemical_feasibility": {
+          "score": 0.833333,
+          "used_metrics": [
+            "severity_weighted_findings",
+            "severity_weighted_findings_per_step",
+            "high_confidence_class_fraction"
+          ],
+          "metric_scores": {
+            "severity_weighted_findings": 1.0,
+            "severity_weighted_findings_per_step": 1.0,
+            "high_confidence_class_fraction": 0.5
+          }
+        },
+        "synthetic_strategy": {
+          "score": 0.833333,
+          "used_metrics": [
+            "core_step_fraction",
+            "protecting_group_step_count",
+            "repeated_reaction_class_step_count"
+          ],
+          "metric_scores": {
+            "core_step_fraction": 0.5,
+            "protecting_group_step_count": 1.0,
+            "repeated_reaction_class_step_count": 1.0
+          }
+        },
+        "model_score": {
+          "score": 0.98905,
+          "used_metrics": [
+            "original_route_score"
+          ],
+          "metric_scores": {
+            "original_route_score": 0.98905
+          }
+        },
+        "data_completeness": {
+          "score": 1.0,
+          "used_metrics": [
+            "data_completeness_fraction"
+          ],
+          "metric_scores": {
+            "data_completeness_fraction": 1.0
+          }
+        }
+      },
+      "effective_weight_sum": 1.0,
+      "total_score": 0.822062,
+      "comparable_criteria_count": 6
+    },
+    "R022": {
+      "route_id": "R022",
+      "criteria": {
+        "route_length": {
+          "score": 0.75,
+          "used_metrics": [
+            "total_reaction_count",
+            "longest_linear_sequence"
+          ],
+          "metric_scores": {
+            "total_reaction_count": 0.75,
+            "longest_linear_sequence": 0.75
+          }
+        },
+        "starting_materials": {
+          "score": 0.716022,
+          "used_metrics": [
+            "sm_sa_score_max",
+            "sm_bertz_mean",
+            "largest_sm_heavy_atom_fraction_of_target",
+            "available_sm_fraction"
+          ],
+          "metric_scores": {
+            "sm_sa_score_max": 0.80149,
+            "sm_bertz_mean": 0.447182,
+            "largest_sm_heavy_atom_fraction_of_target": 0.615417,
+            "available_sm_fraction": 1.0
+          }
+        },
+        "chemical_feasibility": {
+          "score": 0.666667,
+          "used_metrics": [
+            "severity_weighted_findings",
+            "severity_weighted_findings_per_step",
+            "high_confidence_class_fraction"
+          ],
+          "metric_scores": {
+            "severity_weighted_findings": 1.0,
+            "severity_weighted_findings_per_step": 1.0,
+            "high_confidence_class_fraction": 0.0
+          }
+        },
+        "synthetic_strategy": {
+          "score": 0.5,
+          "used_metrics": [
+            "core_step_fraction",
+            "protecting_group_step_count",
+            "repeated_reaction_class_step_count"
+          ],
+          "metric_scores": {
+            "core_step_fraction": 0.0,
+            "protecting_group_step_count": 1.0,
+            "repeated_reaction_class_step_count": 0.5
+          }
+        },
+        "model_score": {
+          "score": 0.98905,
+          "used_metrics": [
+            "original_route_score"
+          ],
+          "metric_scores": {
+            "original_route_score": 0.98905
+          }
+        },
+        "data_completeness": {
+          "score": 1.0,
+          "used_metrics": [
+            "data_completeness_fraction"
+          ],
+          "metric_scores": {
+            "data_completeness_fraction": 1.0
+          }
+        }
+      },
+      "effective_weight_sum": 1.0,
+      "total_score": 0.721276,
+      "comparable_criteria_count": 6
+    },
+    "R023": {
+      "route_id": "R023",
+      "criteria": {
+        "route_length": {
+          "score": 0.75,
+          "used_metrics": [
+            "total_reaction_count",
+            "longest_linear_sequence"
+          ],
+          "metric_scores": {
+            "total_reaction_count": 0.75,
+            "longest_linear_sequence": 0.75
+          }
+        },
+        "starting_materials": {
+          "score": 0.772786,
+          "used_metrics": [
+            "sm_sa_score_max",
+            "sm_bertz_mean",
+            "largest_sm_heavy_atom_fraction_of_target",
+            "available_sm_fraction"
+          ],
+          "metric_scores": {
+            "sm_sa_score_max": 0.645731,
+            "sm_bertz_mean": 0.676163,
+            "largest_sm_heavy_atom_fraction_of_target": 0.76925,
+            "available_sm_fraction": 1.0
+          }
+        },
+        "chemical_feasibility": {
+          "score": 0.5,
+          "used_metrics": [
+            "severity_weighted_findings",
+            "severity_weighted_findings_per_step",
+            "high_confidence_class_fraction"
+          ],
+          "metric_scores": {
+            "severity_weighted_findings": 0.5,
+            "severity_weighted_findings_per_step": 0.5,
+            "high_confidence_class_fraction": 0.5
+          }
+        },
+        "synthetic_strategy": {
+          "score": 0.75,
+          "used_metrics": [
+            "core_step_fraction",
+            "protecting_group_step_count",
+            "repeated_reaction_class_step_count"
+          ],
+          "metric_scores": {
+            "core_step_fraction": 0.5,
+            "protecting_group_step_count": 0.75,
+            "repeated_reaction_class_step_count": 1.0
+          }
+        },
+        "model_score": {
+          "score": 0.98905,
+          "used_metrics": [
+            "original_route_score"
+          ],
+          "metric_scores": {
+            "original_route_score": 0.98905
+          }
+        },
+        "data_completeness": {
+          "score": 1.0,
+          "used_metrics": [
+            "data_completeness_fraction"
+          ],
+          "metric_scores": {
+            "data_completeness_fraction": 1.0
+          }
+        }
+      },
+      "effective_weight_sum": 1.0,
+      "total_score": 0.728462,
+      "comparable_criteria_count": 6
+    },
+    "R024": {
+      "route_id": "R024",
+      "criteria": {
+        "route_length": {
+          "score": 0.75,
+          "used_metrics": [
+            "total_reaction_count",
+            "longest_linear_sequence"
+          ],
+          "metric_scores": {
+            "total_reaction_count": 0.75,
+            "longest_linear_sequence": 0.75
+          }
+        },
+        "starting_materials": {
+          "score": 0.61032,
+          "used_metrics": [
+            "sm_sa_score_max",
+            "sm_bertz_mean",
+            "largest_sm_heavy_atom_fraction_of_target",
+            "available_sm_fraction"
+          ],
+          "metric_scores": {
+            "sm_sa_score_max": 0.516506,
+            "sm_bertz_mean": 0.540108,
+            "largest_sm_heavy_atom_fraction_of_target": 0.384667,
+            "available_sm_fraction": 1.0
+          }
+        },
+        "chemical_feasibility": {
+          "score": 0.833333,
+          "used_metrics": [
+            "severity_weighted_findings",
+            "severity_weighted_findings_per_step",
+            "high_confidence_class_fraction"
+          ],
+          "metric_scores": {
+            "severity_weighted_findings": 1.0,
+            "severity_weighted_findings_per_step": 1.0,
+            "high_confidence_class_fraction": 0.5
+          }
+        },
+        "synthetic_strategy": {
+          "score": 0.833333,
+          "used_metrics": [
+            "core_step_fraction",
+            "protecting_group_step_count",
+            "repeated_reaction_class_step_count"
+          ],
+          "metric_scores": {
+            "core_step_fraction": 0.5,
+            "protecting_group_step_count": 1.0,
+            "repeated_reaction_class_step_count": 1.0
+          }
+        },
+        "model_score": {
+          "score": 0.98905,
+          "used_metrics": [
+            "original_route_score"
+          ],
+          "metric_scores": {
+            "original_route_score": 0.98905
+          }
+        },
+        "data_completeness": {
+          "score": 1.0,
+          "used_metrics": [
+            "data_completeness_fraction"
+          ],
+          "metric_scores": {
+            "data_completeness_fraction": 1.0
+          }
+        }
+      },
+      "effective_weight_sum": 1.0,
+      "total_score": 0.791802,
+      "comparable_criteria_count": 6
+    },
+    "R025": {
+      "route_id": "R025",
+      "criteria": {
+        "route_length": {
+          "score": 0.75,
+          "used_metrics": [
+            "total_reaction_count",
+            "longest_linear_sequence"
+          ],
+          "metric_scores": {
+            "total_reaction_count": 0.75,
+            "longest_linear_sequence": 0.75
+          }
+        },
+        "starting_materials": {
+          "score": 0.632969,
+          "used_metrics": [
+            "sm_sa_score_max",
+            "sm_bertz_mean",
+            "largest_sm_heavy_atom_fraction_of_target",
+            "available_sm_fraction"
+          ],
+          "metric_scores": {
+            "sm_sa_score_max": 0.542289,
+            "sm_bertz_mean": 0.604918,
+            "largest_sm_heavy_atom_fraction_of_target": 0.384667,
+            "available_sm_fraction": 1.0
+          }
+        },
+        "chemical_feasibility": {
+          "score": 0.833333,
+          "used_metrics": [
+            "severity_weighted_findings",
+            "severity_weighted_findings_per_step",
+            "high_confidence_class_fraction"
+          ],
+          "metric_scores": {
+            "severity_weighted_findings": 1.0,
+            "severity_weighted_findings_per_step": 1.0,
+            "high_confidence_class_fraction": 0.5
+          }
+        },
+        "synthetic_strategy": {
+          "score": 0.833333,
+          "used_metrics": [
+            "core_step_fraction",
+            "protecting_group_step_count",
+            "repeated_reaction_class_step_count"
+          ],
+          "metric_scores": {
+            "core_step_fraction": 0.5,
+            "protecting_group_step_count": 1.0,
+            "repeated_reaction_class_step_count": 1.0
+          }
+        },
+        "model_score": {
+          "score": 0.98905,
+          "used_metrics": [
+            "original_route_score"
+          ],
+          "metric_scores": {
+            "original_route_score": 0.98905
+          }
+        },
+        "data_completeness": {
+          "score": 1.0,
+          "used_metrics": [
+            "data_completeness_fraction"
+          ],
+          "metric_scores": {
+            "data_completeness_fraction": 1.0
+          }
+        }
+      },
+      "effective_weight_sum": 1.0,
+      "total_score": 0.796332,
+      "comparable_criteria_count": 6
+    },
+    "R026": {
+      "route_id": "R026",
+      "criteria": {
+        "route_length": {
+          "score": 0.75,
+          "used_metrics": [
+            "total_reaction_count",
+            "longest_linear_sequence"
+          ],
+          "metric_scores": {
+            "total_reaction_count": 0.75,
+            "longest_linear_sequence": 0.75
+          }
+        },
+        "starting_materials": {
+          "score": 0.547106,
+          "used_metrics": [
+            "sm_sa_score_max",
+            "sm_bertz_mean",
+            "largest_sm_heavy_atom_fraction_of_target",
+            "available_sm_fraction"
+          ],
+          "metric_scores": {
+            "sm_sa_score_max": 0.516506,
+            "sm_bertz_mean": 0.44117,
+            "largest_sm_heavy_atom_fraction_of_target": 0.23075,
+            "available_sm_fraction": 1.0
+          }
+        },
+        "chemical_feasibility": {
+          "score": 0.833333,
+          "used_metrics": [
+            "severity_weighted_findings",
+            "severity_weighted_findings_per_step",
+            "high_confidence_class_fraction"
+          ],
+          "metric_scores": {
+            "severity_weighted_findings": 1.0,
+            "severity_weighted_findings_per_step": 1.0,
+            "high_confidence_class_fraction": 0.5
+          }
+        },
+        "synthetic_strategy": {
+          "score": 0.833333,
+          "used_metrics": [
+            "core_step_fraction",
+            "protecting_group_step_count",
+            "repeated_reaction_class_step_count"
+          ],
+          "metric_scores": {
+            "core_step_fraction": 0.5,
+            "protecting_group_step_count": 1.0,
+            "repeated_reaction_class_step_count": 1.0
+          }
+        },
+        "model_score": {
+          "score": 0.98905,
+          "used_metrics": [
+            "original_route_score"
+          ],
+          "metric_scores": {
+            "original_route_score": 0.98905
+          }
+        },
+        "data_completeness": {
+          "score": 1.0,
+          "used_metrics": [
+            "data_completeness_fraction"
+          ],
+          "metric_scores": {
+            "data_completeness_fraction": 1.0
+          }
+        }
+      },
+      "effective_weight_sum": 1.0,
+      "total_score": 0.77916,
+      "comparable_criteria_count": 6
+    },
+    "R027": {
+      "route_id": "R027",
+      "criteria": {
+        "route_length": {
+          "score": 0.5,
+          "used_metrics": [
+            "total_reaction_count",
+            "longest_linear_sequence"
+          ],
+          "metric_scores": {
+            "total_reaction_count": 0.5,
+            "longest_linear_sequence": 0.5
+          }
+        },
+        "starting_materials": {
+          "score": 0.68979,
+          "used_metrics": [
+            "sm_sa_score_max",
+            "sm_bertz_mean",
+            "largest_sm_heavy_atom_fraction_of_target",
+            "available_sm_fraction"
+          ],
+          "metric_scores": {
+            "sm_sa_score_max": 0.0,
+            "sm_bertz_mean": 0.912993,
+            "largest_sm_heavy_atom_fraction_of_target": 0.846167,
+            "available_sm_fraction": 1.0
+          }
+        },
+        "chemical_feasibility": {
+          "score": 0.888889,
+          "used_metrics": [
+            "severity_weighted_findings",
+            "severity_weighted_findings_per_step",
+            "high_confidence_class_fraction"
+          ],
+          "metric_scores": {
+            "severity_weighted_findings": 1.0,
+            "severity_weighted_findings_per_step": 1.0,
+            "high_confidence_class_fraction": 0.666667
+          }
+        },
+        "synthetic_strategy": {
+          "score": 0.888889,
+          "used_metrics": [
+            "core_step_fraction",
+            "protecting_group_step_count",
+            "repeated_reaction_class_step_count"
+          ],
+          "metric_scores": {
+            "core_step_fraction": 0.666667,
+            "protecting_group_step_count": 1.0,
+            "repeated_reaction_class_step_count": 1.0
+          }
+        },
+        "model_score": {
+          "score": 0.966206,
+          "used_metrics": [
+            "original_route_score"
+          ],
+          "metric_scores": {
+            "original_route_score": 0.966206
+          }
+        },
+        "data_completeness": {
+          "score": 1.0,
+          "used_metrics": [
+            "data_completeness_fraction"
+          ],
+          "metric_scores": {
+            "data_completeness_fraction": 1.0
+          }
+        }
+      },
+      "effective_weight_sum": 1.0,
+      "total_score": 0.765134,
+      "comparable_criteria_count": 6
+    },
+    "R028": {
+      "route_id": "R028",
+      "criteria": {
+        "route_length": {
+          "score": 0.5,
+          "used_metrics": [
+            "total_reaction_count",
+            "longest_linear_sequence"
+          ],
+          "metric_scores": {
+            "total_reaction_count": 0.5,
+            "longest_linear_sequence": 0.5
+          }
+        },
+        "starting_materials": {
+          "score": 0.700592,
+          "used_metrics": [
+            "sm_sa_score_max",
+            "sm_bertz_mean",
+            "largest_sm_heavy_atom_fraction_of_target",
+            "available_sm_fraction"
+          ],
+          "metric_scores": {
+            "sm_sa_score_max": 0.0,
+            "sm_bertz_mean": 0.9562,
+            "largest_sm_heavy_atom_fraction_of_target": 0.846167,
+            "available_sm_fraction": 1.0
+          }
+        },
+        "chemical_feasibility": {
+          "score": 0.611111,
+          "used_metrics": [
+            "severity_weighted_findings",
+            "severity_weighted_findings_per_step",
+            "high_confidence_class_fraction"
+          ],
+          "metric_scores": {
+            "severity_weighted_findings": 0.5,
+            "severity_weighted_findings_per_step": 0.666667,
+            "high_confidence_class_fraction": 0.666667
+          }
+        },
+        "synthetic_strategy": {
+          "score": 0.888889,
+          "used_metrics": [
+            "core_step_fraction",
+            "protecting_group_step_count",
+            "repeated_reaction_class_step_count"
+          ],
+          "metric_scores": {
+            "core_step_fraction": 0.666667,
+            "protecting_group_step_count": 1.0,
+            "repeated_reaction_class_step_count": 1.0
+          }
+        },
+        "model_score": {
+          "score": 0.966206,
+          "used_metrics": [
+            "original_route_score"
+          ],
+          "metric_scores": {
+            "original_route_score": 0.966206
+          }
+        },
+        "data_completeness": {
+          "score": 1.0,
+          "used_metrics": [
+            "data_completeness_fraction"
+          ],
+          "metric_scores": {
+            "data_completeness_fraction": 1.0
+          }
+        }
+      },
+      "effective_weight_sum": 1.0,
+      "total_score": 0.69785,
+      "comparable_criteria_count": 6
+    },
+    "R029": {
+      "route_id": "R029",
+      "criteria": {
+        "route_length": {
+          "score": 0.5,
+          "used_metrics": [
+            "total_reaction_count",
+            "longest_linear_sequence"
+          ],
+          "metric_scores": {
+            "total_reaction_count": 0.5,
+            "longest_linear_sequence": 0.5
+          }
+        },
+        "starting_materials": {
+          "score": 0.700592,
+          "used_metrics": [
+            "sm_sa_score_max",
+            "sm_bertz_mean",
+            "largest_sm_heavy_atom_fraction_of_target",
+            "available_sm_fraction"
+          ],
+          "metric_scores": {
+            "sm_sa_score_max": 0.0,
+            "sm_bertz_mean": 0.9562,
+            "largest_sm_heavy_atom_fraction_of_target": 0.846167,
+            "available_sm_fraction": 1.0
+          }
+        },
+        "chemical_feasibility": {
+          "score": 0.611111,
+          "used_metrics": [
+            "severity_weighted_findings",
+            "severity_weighted_findings_per_step",
+            "high_confidence_class_fraction"
+          ],
+          "metric_scores": {
+            "severity_weighted_findings": 0.5,
+            "severity_weighted_findings_per_step": 0.666667,
+            "high_confidence_class_fraction": 0.666667
+          }
+        },
+        "synthetic_strategy": {
+          "score": 0.888889,
+          "used_metrics": [
+            "core_step_fraction",
+            "protecting_group_step_count",
+            "repeated_reaction_class_step_count"
+          ],
+          "metric_scores": {
+            "core_step_fraction": 0.666667,
+            "protecting_group_step_count": 1.0,
+            "repeated_reaction_class_step_count": 1.0
+          }
+        },
+        "model_score": {
+          "score": 0.966206,
+          "used_metrics": [
+            "original_route_score"
+          ],
+          "metric_scores": {
+            "original_route_score": 0.966206
+          }
+        },
+        "data_completeness": {
+          "score": 1.0,
+          "used_metrics": [
+            "data_completeness_fraction"
+          ],
+          "metric_scores": {
+            "data_completeness_fraction": 1.0
+          }
+        }
+      },
+      "effective_weight_sum": 1.0,
+      "total_score": 0.69785,
+      "comparable_criteria_count": 6
+    },
+    "R030": {
+      "route_id": "R030",
+      "criteria": {
+        "route_length": {
+          "score": 0.5,
+          "used_metrics": [
+            "total_reaction_count",
+            "longest_linear_sequence"
+          ],
+          "metric_scores": {
+            "total_reaction_count": 0.5,
+            "longest_linear_sequence": 0.5
+          }
+        },
+        "starting_materials": {
+          "score": 0.889492,
+          "used_metrics": [
+            "sm_sa_score_max",
+            "sm_bertz_mean",
+            "largest_sm_heavy_atom_fraction_of_target",
+            "available_sm_fraction"
+          ],
+          "metric_scores": {
+            "sm_sa_score_max": 0.728767,
+            "sm_bertz_mean": 0.906116,
+            "largest_sm_heavy_atom_fraction_of_target": 0.923083,
+            "available_sm_fraction": 1.0
+          }
+        },
+        "chemical_feasibility": {
+          "score": 0.888889,
+          "used_metrics": [
+            "severity_weighted_findings",
+            "severity_weighted_findings_per_step",
+            "high_confidence_class_fraction"
+          ],
+          "metric_scores": {
+            "severity_weighted_findings": 1.0,
+            "severity_weighted_findings_per_step": 1.0,
+            "high_confidence_class_fraction": 0.666667
+          }
+        },
+        "synthetic_strategy": {
+          "score": 0.888889,
+          "used_metrics": [
+            "core_step_fraction",
+            "protecting_group_step_count",
+            "repeated_reaction_class_step_count"
+          ],
+          "metric_scores": {
+            "core_step_fraction": 0.666667,
+            "protecting_group_step_count": 1.0,
+            "repeated_reaction_class_step_count": 1.0
+          }
+        },
+        "model_score": {
+          "score": 0.966206,
+          "used_metrics": [
+            "original_route_score"
+          ],
+          "metric_scores": {
+            "original_route_score": 0.966206
+          }
+        },
+        "data_completeness": {
+          "score": 1.0,
+          "used_metrics": [
+            "data_completeness_fraction"
+          ],
+          "metric_scores": {
+            "data_completeness_fraction": 1.0
+          }
+        }
+      },
+      "effective_weight_sum": 1.0,
+      "total_score": 0.805074,
+      "comparable_criteria_count": 6
+    },
+    "R031": {
+      "route_id": "R031",
+      "criteria": {
+        "route_length": {
+          "score": 0.25,
+          "used_metrics": [
+            "total_reaction_count",
+            "longest_linear_sequence"
+          ],
+          "metric_scores": {
+            "total_reaction_count": 0.25,
+            "longest_linear_sequence": 0.25
+          }
+        },
+        "starting_materials": {
+          "score": 0.68979,
+          "used_metrics": [
+            "sm_sa_score_max",
+            "sm_bertz_mean",
+            "largest_sm_heavy_atom_fraction_of_target",
+            "available_sm_fraction"
+          ],
+          "metric_scores": {
+            "sm_sa_score_max": 0.0,
+            "sm_bertz_mean": 0.912993,
+            "largest_sm_heavy_atom_fraction_of_target": 0.846167,
+            "available_sm_fraction": 1.0
+          }
+        },
+        "chemical_feasibility": {
+          "score": 0.833333,
+          "used_metrics": [
+            "severity_weighted_findings",
+            "severity_weighted_findings_per_step",
+            "high_confidence_class_fraction"
+          ],
+          "metric_scores": {
+            "severity_weighted_findings": 1.0,
+            "severity_weighted_findings_per_step": 1.0,
+            "high_confidence_class_fraction": 0.5
+          }
+        },
+        "synthetic_strategy": {
+          "score": 0.666667,
+          "used_metrics": [
+            "core_step_fraction",
+            "protecting_group_step_count",
+            "repeated_reaction_class_step_count"
+          ],
+          "metric_scores": {
+            "core_step_fraction": 0.5,
+            "protecting_group_step_count": 1.0,
+            "repeated_reaction_class_step_count": 0.5
+          }
+        },
+        "model_score": {
+          "score": 0.930956,
+          "used_metrics": [
+            "original_route_score"
+          ],
+          "metric_scores": {
+            "original_route_score": 0.930956
+          }
+        },
+        "data_completeness": {
+          "score": 1.0,
+          "used_metrics": [
+            "data_completeness_fraction"
+          ],
+          "metric_scores": {
+            "data_completeness_fraction": 1.0
+          }
+        }
+      },
+      "effective_weight_sum": 1.0,
+      "total_score": 0.651887,
+      "comparable_criteria_count": 6
+    },
+    "R032": {
+      "route_id": "R032",
+      "criteria": {
+        "route_length": {
+          "score": 0.25,
+          "used_metrics": [
+            "total_reaction_count",
+            "longest_linear_sequence"
+          ],
+          "metric_scores": {
+            "total_reaction_count": 0.25,
+            "longest_linear_sequence": 0.25
+          }
+        },
+        "starting_materials": {
+          "score": 0.700592,
+          "used_metrics": [
+            "sm_sa_score_max",
+            "sm_bertz_mean",
+            "largest_sm_heavy_atom_fraction_of_target",
+            "available_sm_fraction"
+          ],
+          "metric_scores": {
+            "sm_sa_score_max": 0.0,
+            "sm_bertz_mean": 0.9562,
+            "largest_sm_heavy_atom_fraction_of_target": 0.846167,
+            "available_sm_fraction": 1.0
+          }
+        },
+        "chemical_feasibility": {
+          "score": 0.833333,
+          "used_metrics": [
+            "severity_weighted_findings",
+            "severity_weighted_findings_per_step",
+            "high_confidence_class_fraction"
+          ],
+          "metric_scores": {
+            "severity_weighted_findings": 1.0,
+            "severity_weighted_findings_per_step": 1.0,
+            "high_confidence_class_fraction": 0.5
+          }
+        },
+        "synthetic_strategy": {
+          "score": 0.666667,
+          "used_metrics": [
+            "core_step_fraction",
+            "protecting_group_step_count",
+            "repeated_reaction_class_step_count"
+          ],
+          "metric_scores": {
+            "core_step_fraction": 0.5,
+            "protecting_group_step_count": 1.0,
+            "repeated_reaction_class_step_count": 0.5
+          }
+        },
+        "model_score": {
+          "score": 0.930956,
+          "used_metrics": [
+            "original_route_score"
+          ],
+          "metric_scores": {
+            "original_route_score": 0.930956
+          }
+        },
+        "data_completeness": {
+          "score": 1.0,
+          "used_metrics": [
+            "data_completeness_fraction"
+          ],
+          "metric_scores": {
+            "data_completeness_fraction": 1.0
+          }
+        }
+      },
+      "effective_weight_sum": 1.0,
+      "total_score": 0.654047,
+      "comparable_criteria_count": 6
+    },
+    "R033": {
+      "route_id": "R033",
+      "criteria": {
+        "route_length": {
+          "score": 0.25,
+          "used_metrics": [
+            "total_reaction_count",
+            "longest_linear_sequence"
+          ],
+          "metric_scores": {
+            "total_reaction_count": 0.25,
+            "longest_linear_sequence": 0.25
+          }
+        },
+        "starting_materials": {
+          "score": 0.700592,
+          "used_metrics": [
+            "sm_sa_score_max",
+            "sm_bertz_mean",
+            "largest_sm_heavy_atom_fraction_of_target",
+            "available_sm_fraction"
+          ],
+          "metric_scores": {
+            "sm_sa_score_max": 0.0,
+            "sm_bertz_mean": 0.9562,
+            "largest_sm_heavy_atom_fraction_of_target": 0.846167,
+            "available_sm_fraction": 1.0
+          }
+        },
+        "chemical_feasibility": {
+          "score": 0.833333,
+          "used_metrics": [
+            "severity_weighted_findings",
+            "severity_weighted_findings_per_step",
+            "high_confidence_class_fraction"
+          ],
+          "metric_scores": {
+            "severity_weighted_findings": 1.0,
+            "severity_weighted_findings_per_step": 1.0,
+            "high_confidence_class_fraction": 0.5
+          }
+        },
+        "synthetic_strategy": {
+          "score": 0.666667,
+          "used_metrics": [
+            "core_step_fraction",
+            "protecting_group_step_count",
+            "repeated_reaction_class_step_count"
+          ],
+          "metric_scores": {
+            "core_step_fraction": 0.5,
+            "protecting_group_step_count": 1.0,
+            "repeated_reaction_class_step_count": 0.5
+          }
+        },
+        "model_score": {
+          "score": 0.930956,
+          "used_metrics": [
+            "original_route_score"
+          ],
+          "metric_scores": {
+            "original_route_score": 0.930956
+          }
+        },
+        "data_completeness": {
+          "score": 1.0,
+          "used_metrics": [
+            "data_completeness_fraction"
+          ],
+          "metric_scores": {
+            "data_completeness_fraction": 1.0
+          }
+        }
+      },
+      "effective_weight_sum": 1.0,
+      "total_score": 0.654047,
+      "comparable_criteria_count": 6
+    },
+    "R034": {
+      "route_id": "R034",
+      "criteria": {
+        "route_length": {
+          "score": 0.25,
+          "used_metrics": [
+            "total_reaction_count",
+            "longest_linear_sequence"
+          ],
+          "metric_scores": {
+            "total_reaction_count": 0.25,
+            "longest_linear_sequence": 0.25
+          }
+        },
+        "starting_materials": {
+          "score": 0.683378,
+          "used_metrics": [
+            "sm_sa_score_max",
+            "sm_bertz_mean",
+            "largest_sm_heavy_atom_fraction_of_target",
+            "available_sm_fraction"
+          ],
+          "metric_scores": {
+            "sm_sa_score_max": 0.687558,
+            "sm_bertz_mean": 0.507454,
+            "largest_sm_heavy_atom_fraction_of_target": 0.538501,
+            "available_sm_fraction": 1.0
+          }
+        },
+        "chemical_feasibility": {
+          "score": 0.75,
+          "used_metrics": [
+            "severity_weighted_findings",
+            "severity_weighted_findings_per_step",
+            "high_confidence_class_fraction"
+          ],
+          "metric_scores": {
+            "severity_weighted_findings": 1.0,
+            "severity_weighted_findings_per_step": 1.0,
+            "high_confidence_class_fraction": 0.25
+          }
+        },
+        "synthetic_strategy": {
+          "score": 0.416667,
+          "used_metrics": [
+            "core_step_fraction",
+            "protecting_group_step_count",
+            "repeated_reaction_class_step_count"
+          ],
+          "metric_scores": {
+            "core_step_fraction": 0.25,
+            "protecting_group_step_count": 1.0,
+            "repeated_reaction_class_step_count": 0.0
+          }
+        },
+        "model_score": {
+          "score": 0.930956,
+          "used_metrics": [
+            "original_route_score"
+          ],
+          "metric_scores": {
+            "original_route_score": 0.930956
+          }
+        },
+        "data_completeness": {
+          "score": 1.0,
+          "used_metrics": [
+            "data_completeness_fraction"
+          ],
+          "metric_scores": {
+            "data_completeness_fraction": 1.0
+          }
+        }
+      },
+      "effective_weight_sum": 1.0,
+      "total_score": 0.592271,
+      "comparable_criteria_count": 6
+    },
+    "R035": {
+      "route_id": "R035",
+      "criteria": {
+        "route_length": {
+          "score": 0.25,
+          "used_metrics": [
+            "total_reaction_count",
+            "longest_linear_sequence"
+          ],
+          "metric_scores": {
+            "total_reaction_count": 0.25,
+            "longest_linear_sequence": 0.25
+          }
+        },
+        "starting_materials": {
+          "score": 0.69151,
+          "used_metrics": [
+            "sm_sa_score_max",
+            "sm_bertz_mean",
+            "largest_sm_heavy_atom_fraction_of_target",
+            "available_sm_fraction"
+          ],
+          "metric_scores": {
+            "sm_sa_score_max": 0.720085,
+            "sm_bertz_mean": 0.507454,
+            "largest_sm_heavy_atom_fraction_of_target": 0.538501,
+            "available_sm_fraction": 1.0
+          }
+        },
+        "chemical_feasibility": {
+          "score": 0.75,
+          "used_metrics": [
+            "severity_weighted_findings",
+            "severity_weighted_findings_per_step",
+            "high_confidence_class_fraction"
+          ],
+          "metric_scores": {
+            "severity_weighted_findings": 1.0,
+            "severity_weighted_findings_per_step": 1.0,
+            "high_confidence_class_fraction": 0.25
+          }
+        },
+        "synthetic_strategy": {
+          "score": 0.416667,
+          "used_metrics": [
+            "core_step_fraction",
+            "protecting_group_step_count",
+            "repeated_reaction_class_step_count"
+          ],
+          "metric_scores": {
+            "core_step_fraction": 0.25,
+            "protecting_group_step_count": 1.0,
+            "repeated_reaction_class_step_count": 0.0
+          }
+        },
+        "model_score": {
+          "score": 0.930956,
+          "used_metrics": [
+            "original_route_score"
+          ],
+          "metric_scores": {
+            "original_route_score": 0.930956
+          }
+        },
+        "data_completeness": {
+          "score": 1.0,
+          "used_metrics": [
+            "data_completeness_fraction"
+          ],
+          "metric_scores": {
+            "data_completeness_fraction": 1.0
+          }
+        }
+      },
+      "effective_weight_sum": 1.0,
+      "total_score": 0.593898,
+      "comparable_criteria_count": 6
+    },
+    "R036": {
+      "route_id": "R036",
+      "criteria": {
+        "route_length": {
+          "score": 0.0,
+          "used_metrics": [
+            "total_reaction_count",
+            "longest_linear_sequence"
+          ],
+          "metric_scores": {
+            "total_reaction_count": 0.0,
+            "longest_linear_sequence": 0.0
+          }
+        },
+        "starting_materials": {
+          "score": 0.786536,
+          "used_metrics": [
+            "sm_sa_score_max",
+            "sm_bertz_mean",
+            "largest_sm_heavy_atom_fraction_of_target",
+            "available_sm_fraction"
+          ],
+          "metric_scores": {
+            "sm_sa_score_max": 0.542289,
+            "sm_bertz_mean": 0.834604,
+            "largest_sm_heavy_atom_fraction_of_target": 0.76925,
+            "available_sm_fraction": 1.0
+          }
+        },
+        "chemical_feasibility": {
+          "score": 0.8,
+          "used_metrics": [
+            "severity_weighted_findings",
+            "severity_weighted_findings_per_step",
+            "high_confidence_class_fraction"
+          ],
+          "metric_scores": {
+            "severity_weighted_findings": 1.0,
+            "severity_weighted_findings_per_step": 1.0,
+            "high_confidence_class_fraction": 0.4
+          }
+        },
+        "synthetic_strategy": {
+          "score": 0.383333,
+          "used_metrics": [
+            "core_step_fraction",
+            "protecting_group_step_count",
+            "repeated_reaction_class_step_count"
+          ],
+          "metric_scores": {
+            "core_step_fraction": 0.4,
+            "protecting_group_step_count": 0.75,
+            "repeated_reaction_class_step_count": 0.0
+          }
+        },
+        "model_score": {
+          "score": 0.895706,
+          "used_metrics": [
+            "original_route_score"
+          ],
+          "metric_scores": {
+            "original_route_score": 0.895706
+          }
+        },
+        "data_completeness": {
+          "score": 1.0,
+          "used_metrics": [
+            "data_completeness_fraction"
+          ],
+          "metric_scores": {
+            "data_completeness_fraction": 1.0
+          }
+        }
+      },
+      "effective_weight_sum": 1.0,
+      "total_score": 0.554378,
+      "comparable_criteria_count": 6
+    },
+    "R037": {
+      "route_id": "R037",
+      "criteria": {
+        "route_length": {
+          "score": 0.0,
+          "used_metrics": [
+            "total_reaction_count",
+            "longest_linear_sequence"
+          ],
+          "metric_scores": {
+            "total_reaction_count": 0.0,
+            "longest_linear_sequence": 0.0
+          }
+        },
+        "starting_materials": {
+          "score": 0.753361,
+          "used_metrics": [
+            "sm_sa_score_max",
+            "sm_bertz_mean",
+            "largest_sm_heavy_atom_fraction_of_target",
+            "available_sm_fraction"
+          ],
+          "metric_scores": {
+            "sm_sa_score_max": 0.516506,
+            "sm_bertz_mean": 0.804605,
+            "largest_sm_heavy_atom_fraction_of_target": 0.692334,
+            "available_sm_fraction": 1.0
+          }
+        },
+        "chemical_feasibility": {
+          "score": 0.8,
+          "used_metrics": [
+            "severity_weighted_findings",
+            "severity_weighted_findings_per_step",
+            "high_confidence_class_fraction"
+          ],
+          "metric_scores": {
+            "severity_weighted_findings": 1.0,
+            "severity_weighted_findings_per_step": 1.0,
+            "high_confidence_class_fraction": 0.4
+          }
+        },
+        "synthetic_strategy": {
+          "score": 0.466667,
+          "used_metrics": [
+            "core_step_fraction",
+            "protecting_group_step_count",
+            "repeated_reaction_class_step_count"
+          ],
+          "metric_scores": {
+            "core_step_fraction": 0.4,
+            "protecting_group_step_count": 1.0,
+            "repeated_reaction_class_step_count": 0.0
+          }
+        },
+        "model_score": {
+          "score": 0.895706,
+          "used_metrics": [
+            "original_route_score"
+          ],
+          "metric_scores": {
+            "original_route_score": 0.895706
+          }
+        },
+        "data_completeness": {
+          "score": 1.0,
+          "used_metrics": [
+            "data_completeness_fraction"
+          ],
+          "metric_scores": {
+            "data_completeness_fraction": 1.0
+          }
+        }
+      },
+      "effective_weight_sum": 1.0,
+      "total_score": 0.560243,
+      "comparable_criteria_count": 6
+    },
+    "R038": {
+      "route_id": "R038",
+      "criteria": {
+        "route_length": {
+          "score": 0.0,
+          "used_metrics": [
+            "total_reaction_count",
+            "longest_linear_sequence"
+          ],
+          "metric_scores": {
+            "total_reaction_count": 0.0,
+            "longest_linear_sequence": 0.0
+          }
+        },
+        "starting_materials": {
+          "score": 0.767106,
+          "used_metrics": [
+            "sm_sa_score_max",
+            "sm_bertz_mean",
+            "largest_sm_heavy_atom_fraction_of_target",
+            "available_sm_fraction"
+          ],
+          "metric_scores": {
+            "sm_sa_score_max": 0.542289,
+            "sm_bertz_mean": 0.8338,
+            "largest_sm_heavy_atom_fraction_of_target": 0.692334,
+            "available_sm_fraction": 1.0
+          }
+        },
+        "chemical_feasibility": {
+          "score": 0.8,
+          "used_metrics": [
+            "severity_weighted_findings",
+            "severity_weighted_findings_per_step",
+            "high_confidence_class_fraction"
+          ],
+          "metric_scores": {
+            "severity_weighted_findings": 1.0,
+            "severity_weighted_findings_per_step": 1.0,
+            "high_confidence_class_fraction": 0.4
+          }
+        },
+        "synthetic_strategy": {
+          "score": 0.466667,
+          "used_metrics": [
+            "core_step_fraction",
+            "protecting_group_step_count",
+            "repeated_reaction_class_step_count"
+          ],
+          "metric_scores": {
+            "core_step_fraction": 0.4,
+            "protecting_group_step_count": 1.0,
+            "repeated_reaction_class_step_count": 0.0
+          }
+        },
+        "model_score": {
+          "score": 0.895706,
+          "used_metrics": [
+            "original_route_score"
+          ],
+          "metric_scores": {
+            "original_route_score": 0.895706
+          }
+        },
+        "data_completeness": {
+          "score": 1.0,
+          "used_metrics": [
+            "data_completeness_fraction"
+          ],
+          "metric_scores": {
+            "data_completeness_fraction": 1.0
+          }
+        }
+      },
+      "effective_weight_sum": 1.0,
+      "total_score": 0.562992,
+      "comparable_criteria_count": 6
+    },
+    "R039": {
+      "route_id": "R039",
+      "criteria": {
+        "route_length": {
+          "score": 0.0,
+          "used_metrics": [
+            "total_reaction_count",
+            "longest_linear_sequence"
+          ],
+          "metric_scores": {
+            "total_reaction_count": 0.0,
+            "longest_linear_sequence": 0.0
+          }
+        },
+        "starting_materials": {
+          "score": 0.749097,
+          "used_metrics": [
+            "sm_sa_score_max",
+            "sm_bertz_mean",
+            "largest_sm_heavy_atom_fraction_of_target",
+            "available_sm_fraction"
+          ],
+          "metric_scores": {
+            "sm_sa_score_max": 0.516506,
+            "sm_bertz_mean": 0.787547,
+            "largest_sm_heavy_atom_fraction_of_target": 0.692334,
+            "available_sm_fraction": 1.0
+          }
+        },
+        "chemical_feasibility": {
+          "score": 0.8,
+          "used_metrics": [
+            "severity_weighted_findings",
+            "severity_weighted_findings_per_step",
+            "high_confidence_class_fraction"
+          ],
+          "metric_scores": {
+            "severity_weighted_findings": 1.0,
+            "severity_weighted_findings_per_step": 1.0,
+            "high_confidence_class_fraction": 0.4
+          }
+        },
+        "synthetic_strategy": {
+          "score": 0.466667,
+          "used_metrics": [
+            "core_step_fraction",
+            "protecting_group_step_count",
+            "repeated_reaction_class_step_count"
+          ],
+          "metric_scores": {
+            "core_step_fraction": 0.4,
+            "protecting_group_step_count": 1.0,
+            "repeated_reaction_class_step_count": 0.0
+          }
+        },
+        "model_score": {
+          "score": 0.895706,
+          "used_metrics": [
+            "original_route_score"
+          ],
+          "metric_scores": {
+            "original_route_score": 0.895706
+          }
+        },
+        "data_completeness": {
+          "score": 1.0,
+          "used_metrics": [
+            "data_completeness_fraction"
+          ],
+          "metric_scores": {
+            "data_completeness_fraction": 1.0
+          }
+        }
+      },
+      "effective_weight_sum": 1.0,
+      "total_score": 0.55939,
+      "comparable_criteria_count": 6
+    },
+    "R040": {
+      "route_id": "R040",
+      "criteria": {
+        "route_length": {
+          "score": 0.5,
+          "used_metrics": [
+            "total_reaction_count",
+            "longest_linear_sequence"
+          ],
+          "metric_scores": {
+            "total_reaction_count": 0.5,
+            "longest_linear_sequence": 0.5
+          }
+        },
+        "starting_materials": {
+          "score": 0.345674,
+          "used_metrics": [
+            "sm_sa_score_max",
+            "sm_bertz_mean",
+            "largest_sm_heavy_atom_fraction_of_target",
+            "available_sm_fraction"
+          ],
+          "metric_scores": {
+            "sm_sa_score_max": 0.564326,
+            "sm_bertz_mean": 0.587622,
+            "largest_sm_heavy_atom_fraction_of_target": 0.23075,
+            "available_sm_fraction": 0.0
+          }
+        },
+        "chemical_feasibility": {
+          "score": 0.722222,
+          "used_metrics": [
+            "severity_weighted_findings",
+            "severity_weighted_findings_per_step",
+            "high_confidence_class_fraction"
+          ],
+          "metric_scores": {
+            "severity_weighted_findings": 0.5,
+            "severity_weighted_findings_per_step": 0.666667,
+            "high_confidence_class_fraction": 1.0
+          }
+        },
+        "synthetic_strategy": {
+          "score": 0.833333,
+          "used_metrics": [
+            "core_step_fraction",
+            "protecting_group_step_count",
+            "repeated_reaction_class_step_count"
+          ],
+          "metric_scores": {
+            "core_step_fraction": 1.0,
+            "protecting_group_step_count": 1.0,
+            "repeated_reaction_class_step_count": 0.5
+          }
+        },
+        "model_score": {
+          "score": 0.241551,
+          "used_metrics": [
+            "original_route_score"
+          ],
+          "metric_scores": {
+            "original_route_score": 0.241551
+          }
+        },
+        "data_completeness": {
+          "score": 0.0,
+          "used_metrics": [
+            "data_completeness_fraction"
+          ],
+          "metric_scores": {
+            "data_completeness_fraction": 0.0
+          }
+        }
+      },
+      "effective_weight_sum": 1.0,
+      "total_score": 0.523846,
+      "comparable_criteria_count": 6
+    },
+    "R041": {
+      "route_id": "R041",
+      "criteria": {
+        "route_length": {
+          "score": 0.25,
+          "used_metrics": [
+            "total_reaction_count",
+            "longest_linear_sequence"
+          ],
+          "metric_scores": {
+            "total_reaction_count": 0.25,
+            "longest_linear_sequence": 0.25
+          }
+        },
+        "starting_materials": {
+          "score": 0.304679,
+          "used_metrics": [
+            "sm_sa_score_max",
+            "sm_bertz_mean",
+            "largest_sm_heavy_atom_fraction_of_target",
+            "available_sm_fraction"
+          ],
+          "metric_scores": {
+            "sm_sa_score_max": 0.516506,
+            "sm_bertz_mean": 0.471459,
+            "largest_sm_heavy_atom_fraction_of_target": 0.23075,
+            "available_sm_fraction": 0.0
+          }
+        },
+        "chemical_feasibility": {
+          "score": 0.666667,
+          "used_metrics": [
+            "severity_weighted_findings",
+            "severity_weighted_findings_per_step",
+            "high_confidence_class_fraction"
+          ],
+          "metric_scores": {
+            "severity_weighted_findings": 0.5,
+            "severity_weighted_findings_per_step": 0.75,
+            "high_confidence_class_fraction": 0.75
+          }
+        },
+        "synthetic_strategy": {
+          "score": 0.5,
+          "used_metrics": [
+            "core_step_fraction",
+            "protecting_group_step_count",
+            "repeated_reaction_class_step_count"
+          ],
+          "metric_scores": {
+            "core_step_fraction": 0.75,
+            "protecting_group_step_count": 0.25,
+            "repeated_reaction_class_step_count": 0.5
+          }
+        },
+        "model_score": {
+          "score": 0.206301,
+          "used_metrics": [
+            "original_route_score"
+          ],
+          "metric_scores": {
+            "original_route_score": 0.206301
+          }
+        },
+        "data_completeness": {
+          "score": 0.0,
+          "used_metrics": [
+            "data_completeness_fraction"
+          ],
+          "metric_scores": {
+            "data_completeness_fraction": 0.0
+          }
+        }
+      },
+      "effective_weight_sum": 1.0,
+      "total_score": 0.385733,
+      "comparable_criteria_count": 6
+    },
+    "R042": {
+      "route_id": "R042",
+      "criteria": {
+        "route_length": {
+          "score": 0.25,
+          "used_metrics": [
+            "total_reaction_count",
+            "longest_linear_sequence"
+          ],
+          "metric_scores": {
+            "total_reaction_count": 0.25,
+            "longest_linear_sequence": 0.25
+          }
+        },
+        "starting_materials": {
+          "score": 0.405841,
+          "used_metrics": [
+            "sm_sa_score_max",
+            "sm_bertz_mean",
+            "largest_sm_heavy_atom_fraction_of_target",
+            "available_sm_fraction"
+          ],
+          "metric_scores": {
+            "sm_sa_score_max": 0.516506,
+            "sm_bertz_mean": 0.62611,
+            "largest_sm_heavy_atom_fraction_of_target": 0.23075,
+            "available_sm_fraction": 0.25
+          }
+        },
+        "chemical_feasibility": {
+          "score": 0.666667,
+          "used_metrics": [
+            "severity_weighted_findings",
+            "severity_weighted_findings_per_step",
+            "high_confidence_class_fraction"
+          ],
+          "metric_scores": {
+            "severity_weighted_findings": 0.5,
+            "severity_weighted_findings_per_step": 0.75,
+            "high_confidence_class_fraction": 0.75
+          }
+        },
+        "synthetic_strategy": {
+          "score": 0.5,
+          "used_metrics": [
+            "core_step_fraction",
+            "protecting_group_step_count",
+            "repeated_reaction_class_step_count"
+          ],
+          "metric_scores": {
+            "core_step_fraction": 0.75,
+            "protecting_group_step_count": 0.25,
+            "repeated_reaction_class_step_count": 0.5
+          }
+        },
+        "model_score": {
+          "score": 0.206301,
+          "used_metrics": [
+            "original_route_score"
+          ],
+          "metric_scores": {
+            "original_route_score": 0.206301
+          }
+        },
+        "data_completeness": {
+          "score": 0.0,
+          "used_metrics": [
+            "data_completeness_fraction"
+          ],
+          "metric_scores": {
+            "data_completeness_fraction": 0.0
+          }
+        }
+      },
+      "effective_weight_sum": 1.0,
+      "total_score": 0.405965,
+      "comparable_criteria_count": 6
+    },
+    "R043": {
+      "route_id": "R043",
+      "criteria": {
+        "route_length": {
+          "score": 0.0,
+          "used_metrics": [
+            "total_reaction_count",
+            "longest_linear_sequence"
+          ],
+          "metric_scores": {
+            "total_reaction_count": 0.0,
+            "longest_linear_sequence": 0.0
+          }
+        },
+        "starting_materials": {
+          "score": 0.312397,
+          "used_metrics": [
+            "sm_sa_score_max",
+            "sm_bertz_mean",
+            "largest_sm_heavy_atom_fraction_of_target",
+            "available_sm_fraction"
+          ],
+          "metric_scores": {
+            "sm_sa_score_max": 0.516506,
+            "sm_bertz_mean": 0.502332,
+            "largest_sm_heavy_atom_fraction_of_target": 0.23075,
+            "available_sm_fraction": 0.0
+          }
+        },
+        "chemical_feasibility": {
+          "score": 0.633333,
+          "used_metrics": [
+            "severity_weighted_findings",
+            "severity_weighted_findings_per_step",
+            "high_confidence_class_fraction"
+          ],
+          "metric_scores": {
+            "severity_weighted_findings": 0.5,
+            "severity_weighted_findings_per_step": 0.8,
+            "high_confidence_class_fraction": 0.6
+          }
+        },
+        "synthetic_strategy": {
+          "score": 0.2,
+          "used_metrics": [
+            "core_step_fraction",
+            "protecting_group_step_count",
+            "repeated_reaction_class_step_count"
+          ],
+          "metric_scores": {
+            "core_step_fraction": 0.6,
+            "protecting_group_step_count": 0.0,
+            "repeated_reaction_class_step_count": 0.0
+          }
+        },
+        "model_score": {
+          "score": 0.171051,
+          "used_metrics": [
+            "original_route_score"
+          ],
+          "metric_scores": {
+            "original_route_score": 0.171051
+          }
+        },
+        "data_completeness": {
+          "score": 0.0,
+          "used_metrics": [
+            "data_completeness_fraction"
+          ],
+          "metric_scores": {
+            "data_completeness_fraction": 0.0
+          }
+        }
+      },
+      "effective_weight_sum": 1.0,
+      "total_score": 0.267918,
+      "comparable_criteria_count": 6
+    },
+    "R044": {
+      "route_id": "R044",
+      "criteria": {
+        "route_length": {
+          "score": 0.0,
+          "used_metrics": [
+            "total_reaction_count",
+            "longest_linear_sequence"
+          ],
+          "metric_scores": {
+            "total_reaction_count": 0.0,
+            "longest_linear_sequence": 0.0
+          }
+        },
+        "starting_materials": {
+          "score": 0.41163,
+          "used_metrics": [
+            "sm_sa_score_max",
+            "sm_bertz_mean",
+            "largest_sm_heavy_atom_fraction_of_target",
+            "available_sm_fraction"
+          ],
+          "metric_scores": {
+            "sm_sa_score_max": 0.516506,
+            "sm_bertz_mean": 0.649265,
+            "largest_sm_heavy_atom_fraction_of_target": 0.23075,
+            "available_sm_fraction": 0.25
+          }
+        },
+        "chemical_feasibility": {
+          "score": 0.633333,
+          "used_metrics": [
+            "severity_weighted_findings",
+            "severity_weighted_findings_per_step",
+            "high_confidence_class_fraction"
+          ],
+          "metric_scores": {
+            "severity_weighted_findings": 0.5,
+            "severity_weighted_findings_per_step": 0.8,
+            "high_confidence_class_fraction": 0.6
+          }
+        },
+        "synthetic_strategy": {
+          "score": 0.2,
+          "used_metrics": [
+            "core_step_fraction",
+            "protecting_group_step_count",
+            "repeated_reaction_class_step_count"
+          ],
+          "metric_scores": {
+            "core_step_fraction": 0.6,
+            "protecting_group_step_count": 0.0,
+            "repeated_reaction_class_step_count": 0.0
+          }
+        },
+        "model_score": {
+          "score": 0.171051,
+          "used_metrics": [
+            "original_route_score"
+          ],
+          "metric_scores": {
+            "original_route_score": 0.171051
+          }
+        },
+        "data_completeness": {
+          "score": 0.0,
+          "used_metrics": [
+            "data_completeness_fraction"
+          ],
+          "metric_scores": {
+            "data_completeness_fraction": 0.0
+          }
+        }
+      },
+      "effective_weight_sum": 1.0,
+      "total_score": 0.287765,
+      "comparable_criteria_count": 6
+    },
+    "R045": {
+      "route_id": "R045",
+      "criteria": {
+        "route_length": {
+          "score": 0.75,
+          "used_metrics": [
+            "total_reaction_count",
+            "longest_linear_sequence"
+          ],
+          "metric_scores": {
+            "total_reaction_count": 0.75,
+            "longest_linear_sequence": 0.75
+          }
+        },
+        "starting_materials": {
+          "score": 0.232106,
+          "used_metrics": [
+            "sm_sa_score_max",
+            "sm_bertz_mean",
+            "largest_sm_heavy_atom_fraction_of_target",
+            "available_sm_fraction"
+          ],
+          "metric_scores": {
+            "sm_sa_score_max": 0.516506,
+            "sm_bertz_mean": 0.411919,
+            "largest_sm_heavy_atom_fraction_of_target": 0.0,
+            "available_sm_fraction": 0.0
+          }
+        },
+        "chemical_feasibility": {
+          "score": 0.666667,
+          "used_metrics": [
+            "severity_weighted_findings",
+            "severity_weighted_findings_per_step",
+            "high_confidence_class_fraction"
+          ],
+          "metric_scores": {
+            "severity_weighted_findings": 0.5,
+            "severity_weighted_findings_per_step": 0.5,
+            "high_confidence_class_fraction": 1.0
+          }
+        },
+        "synthetic_strategy": {
+          "score": 0.916667,
+          "used_metrics": [
+            "core_step_fraction",
+            "protecting_group_step_count",
+            "repeated_reaction_class_step_count"
+          ],
+          "metric_scores": {
+            "core_step_fraction": 1.0,
+            "protecting_group_step_count": 0.75,
+            "repeated_reaction_class_step_count": 1.0
+          }
+        },
+        "model_score": {
+          "score": 0.022844,
+          "used_metrics": [
+            "original_route_score"
+          ],
+          "metric_scores": {
+            "original_route_score": 0.022844
+          }
+        },
+        "data_completeness": {
+          "score": 0.0,
+          "used_metrics": [
+            "data_completeness_fraction"
+          ],
+          "metric_scores": {
+            "data_completeness_fraction": 0.0
+          }
+        }
+      },
+      "effective_weight_sum": 1.0,
+      "total_score": 0.540372,
+      "comparable_criteria_count": 6
+    },
+    "R046": {
+      "route_id": "R046",
+      "criteria": {
+        "route_length": {
+          "score": 0.75,
+          "used_metrics": [
+            "total_reaction_count",
+            "longest_linear_sequence"
+          ],
+          "metric_scores": {
+            "total_reaction_count": 0.75,
+            "longest_linear_sequence": 0.75
+          }
+        },
+        "starting_materials": {
+          "score": 0.256902,
+          "used_metrics": [
+            "sm_sa_score_max",
+            "sm_bertz_mean",
+            "largest_sm_heavy_atom_fraction_of_target",
+            "available_sm_fraction"
+          ],
+          "metric_scores": {
+            "sm_sa_score_max": 0.57248,
+            "sm_bertz_mean": 0.455126,
+            "largest_sm_heavy_atom_fraction_of_target": 0.0,
+            "available_sm_fraction": 0.0
+          }
+        },
+        "chemical_feasibility": {
+          "score": 0.333333,
+          "used_metrics": [
+            "severity_weighted_findings",
+            "severity_weighted_findings_per_step",
+            "high_confidence_class_fraction"
+          ],
+          "metric_scores": {
+            "severity_weighted_findings": 0.0,
+            "severity_weighted_findings_per_step": 0.0,
+            "high_confidence_class_fraction": 1.0
+          }
+        },
+        "synthetic_strategy": {
+          "score": 1.0,
+          "used_metrics": [
+            "core_step_fraction",
+            "protecting_group_step_count",
+            "repeated_reaction_class_step_count"
+          ],
+          "metric_scores": {
+            "core_step_fraction": 1.0,
+            "protecting_group_step_count": 1.0,
+            "repeated_reaction_class_step_count": 1.0
+          }
+        },
+        "model_score": {
+          "score": 0.022844,
+          "used_metrics": [
+            "original_route_score"
+          ],
+          "metric_scores": {
+            "original_route_score": 0.022844
+          }
+        },
+        "data_completeness": {
+          "score": 0.0,
+          "used_metrics": [
+            "data_completeness_fraction"
+          ],
+          "metric_scores": {
+            "data_completeness_fraction": 0.0
+          }
+        }
+      },
+      "effective_weight_sum": 1.0,
+      "total_score": 0.474498,
+      "comparable_criteria_count": 6
+    },
+    "R047": {
+      "route_id": "R047",
+      "criteria": {
+        "route_length": {
+          "score": 0.75,
+          "used_metrics": [
+            "total_reaction_count",
+            "longest_linear_sequence"
+          ],
+          "metric_scores": {
+            "total_reaction_count": 0.75,
+            "longest_linear_sequence": 0.75
+          }
+        },
+        "starting_materials": {
+          "score": 0.252153,
+          "used_metrics": [
+            "sm_sa_score_max",
+            "sm_bertz_mean",
+            "largest_sm_heavy_atom_fraction_of_target",
+            "available_sm_fraction"
+          ],
+          "metric_scores": {
+            "sm_sa_score_max": 0.553484,
+            "sm_bertz_mean": 0.455126,
+            "largest_sm_heavy_atom_fraction_of_target": 0.0,
+            "available_sm_fraction": 0.0
+          }
+        },
+        "chemical_feasibility": {
+          "score": 0.666667,
+          "used_metrics": [
+            "severity_weighted_findings",
+            "severity_weighted_findings_per_step",
+            "high_confidence_class_fraction"
+          ],
+          "metric_scores": {
+            "severity_weighted_findings": 0.5,
+            "severity_weighted_findings_per_step": 0.5,
+            "high_confidence_class_fraction": 1.0
+          }
+        },
+        "synthetic_strategy": {
+          "score": 1.0,
+          "used_metrics": [
+            "core_step_fraction",
+            "protecting_group_step_count",
+            "repeated_reaction_class_step_count"
+          ],
+          "metric_scores": {
+            "core_step_fraction": 1.0,
+            "protecting_group_step_count": 1.0,
+            "repeated_reaction_class_step_count": 1.0
+          }
+        },
+        "model_score": {
+          "score": 0.022844,
+          "used_metrics": [
+            "original_route_score"
+          ],
+          "metric_scores": {
+            "original_route_score": 0.022844
+          }
+        },
+        "data_completeness": {
+          "score": 0.0,
+          "used_metrics": [
+            "data_completeness_fraction"
+          ],
+          "metric_scores": {
+            "data_completeness_fraction": 0.0
+          }
+        }
+      },
+      "effective_weight_sum": 1.0,
+      "total_score": 0.556882,
+      "comparable_criteria_count": 6
+    },
+    "R048": {
+      "route_id": "R048",
+      "criteria": {
+        "route_length": {
+          "score": 0.75,
+          "used_metrics": [
+            "total_reaction_count",
+            "longest_linear_sequence"
+          ],
+          "metric_scores": {
+            "total_reaction_count": 0.75,
+            "longest_linear_sequence": 0.75
+          }
+        },
+        "starting_materials": {
+          "score": 0.260156,
+          "used_metrics": [
+            "sm_sa_score_max",
+            "sm_bertz_mean",
+            "largest_sm_heavy_atom_fraction_of_target",
+            "available_sm_fraction"
+          ],
+          "metric_scores": {
+            "sm_sa_score_max": 0.602539,
+            "sm_bertz_mean": 0.438084,
+            "largest_sm_heavy_atom_fraction_of_target": 0.0,
+            "available_sm_fraction": 0.0
+          }
+        },
+        "chemical_feasibility": {
+          "score": 0.666667,
+          "used_metrics": [
+            "severity_weighted_findings",
+            "severity_weighted_findings_per_step",
+            "high_confidence_class_fraction"
+          ],
+          "metric_scores": {
+            "severity_weighted_findings": 0.5,
+            "severity_weighted_findings_per_step": 0.5,
+            "high_confidence_class_fraction": 1.0
+          }
+        },
+        "synthetic_strategy": {
+          "score": 0.916667,
+          "used_metrics": [
+            "core_step_fraction",
+            "protecting_group_step_count",
+            "repeated_reaction_class_step_count"
+          ],
+          "metric_scores": {
+            "core_step_fraction": 1.0,
+            "protecting_group_step_count": 0.75,
+            "repeated_reaction_class_step_count": 1.0
+          }
+        },
+        "model_score": {
+          "score": 0.022844,
+          "used_metrics": [
+            "original_route_score"
+          ],
+          "metric_scores": {
+            "original_route_score": 0.022844
+          }
+        },
+        "data_completeness": {
+          "score": 0.0,
+          "used_metrics": [
+            "data_completeness_fraction"
+          ],
+          "metric_scores": {
+            "data_completeness_fraction": 0.0
+          }
+        }
+      },
+      "effective_weight_sum": 1.0,
+      "total_score": 0.545982,
+      "comparable_criteria_count": 6
+    },
+    "R049": {
+      "route_id": "R049",
+      "criteria": {
+        "route_length": {
+          "score": 0.5,
+          "used_metrics": [
+            "total_reaction_count",
+            "longest_linear_sequence"
+          ],
+          "metric_scores": {
+            "total_reaction_count": 0.5,
+            "longest_linear_sequence": 0.5
+          }
+        },
+        "starting_materials": {
+          "score": 0.226337,
+          "used_metrics": [
+            "sm_sa_score_max",
+            "sm_bertz_mean",
+            "largest_sm_heavy_atom_fraction_of_target",
+            "available_sm_fraction"
+          ],
+          "metric_scores": {
+            "sm_sa_score_max": 0.516506,
+            "sm_bertz_mean": 0.388842,
+            "largest_sm_heavy_atom_fraction_of_target": 0.0,
+            "available_sm_fraction": 0.0
+          }
+        },
+        "chemical_feasibility": {
+          "score": 0.611111,
+          "used_metrics": [
+            "severity_weighted_findings",
+            "severity_weighted_findings_per_step",
+            "high_confidence_class_fraction"
+          ],
+          "metric_scores": {
+            "severity_weighted_findings": 0.5,
+            "severity_weighted_findings_per_step": 0.666667,
+            "high_confidence_class_fraction": 0.666667
+          }
+        },
+        "synthetic_strategy": {
+          "score": 0.722222,
+          "used_metrics": [
+            "core_step_fraction",
+            "protecting_group_step_count",
+            "repeated_reaction_class_step_count"
+          ],
+          "metric_scores": {
+            "core_step_fraction": 0.666667,
+            "protecting_group_step_count": 0.5,
+            "repeated_reaction_class_step_count": 1.0
+          }
+        },
+        "model_score": {
+          "score": 0.0,
+          "used_metrics": [
+            "original_route_score"
+          ],
+          "metric_scores": {
+            "original_route_score": 0.0
+          }
+        },
+        "data_completeness": {
+          "score": 0.0,
+          "used_metrics": [
+            "data_completeness_fraction"
+          ],
+          "metric_scores": {
+            "data_completeness_fraction": 0.0
+          }
+        }
+      },
+      "effective_weight_sum": 1.0,
+      "total_score": 0.431378,
+      "comparable_criteria_count": 6
+    },
+    "R050": {
+      "route_id": "R050",
+      "criteria": {
+        "route_length": {
+          "score": 0.5,
+          "used_metrics": [
+            "total_reaction_count",
+            "longest_linear_sequence"
+          ],
+          "metric_scores": {
+            "total_reaction_count": 0.5,
+            "longest_linear_sequence": 0.5
+          }
+        },
+        "starting_materials": {
+          "score": 0.248811,
+          "used_metrics": [
+            "sm_sa_score_max",
+            "sm_bertz_mean",
+            "largest_sm_heavy_atom_fraction_of_target",
+            "available_sm_fraction"
+          ],
+          "metric_scores": {
+            "sm_sa_score_max": 0.580237,
+            "sm_bertz_mean": 0.415007,
+            "largest_sm_heavy_atom_fraction_of_target": 0.0,
+            "available_sm_fraction": 0.0
+          }
+        },
+        "chemical_feasibility": {
+          "score": 0.611111,
+          "used_metrics": [
+            "severity_weighted_findings",
+            "severity_weighted_findings_per_step",
+            "high_confidence_class_fraction"
+          ],
+          "metric_scores": {
+            "severity_weighted_findings": 0.5,
+            "severity_weighted_findings_per_step": 0.666667,
+            "high_confidence_class_fraction": 0.666667
+          }
+        },
+        "synthetic_strategy": {
+          "score": 0.722222,
+          "used_metrics": [
+            "core_step_fraction",
+            "protecting_group_step_count",
+            "repeated_reaction_class_step_count"
+          ],
+          "metric_scores": {
+            "core_step_fraction": 0.666667,
+            "protecting_group_step_count": 0.5,
+            "repeated_reaction_class_step_count": 1.0
+          }
+        },
+        "model_score": {
+          "score": 0.0,
+          "used_metrics": [
+            "original_route_score"
+          ],
+          "metric_scores": {
+            "original_route_score": 0.0
+          }
+        },
+        "data_completeness": {
+          "score": 0.0,
+          "used_metrics": [
+            "data_completeness_fraction"
+          ],
+          "metric_scores": {
+            "data_completeness_fraction": 0.0
+          }
+        }
+      },
+      "effective_weight_sum": 1.0,
+      "total_score": 0.435873,
+      "comparable_criteria_count": 6
+    }
+  }
+}

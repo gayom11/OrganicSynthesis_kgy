@@ -1,0 +1,2685 @@
+{
+  "generated_at": "2026-12-17T10:52:33Z",
+  "model_domain": {
+    "yield_bert_model": "Yield-BERT (rxn_yields) Buchwald-Hartwig FullCV_01 checkpoint-1730-epoch-10",
+    "yield_bert_checkpoint": "trained_models/buchwald_hartwig/FullCV_01_split_2768/checkpoint-1730-epoch-10",
+    "training_data": "data/Buchwald-Hartwig/Dreher_and_Doyle_input_data.xlsx",
+    "training_data_sha256": "d7f318abfbb42eaadca482b1e9aa54540eeed60e0089b6a0eb4e75366c31ee2e",
+    "training_reaction_class": "Buchwald-Hartwig coupling",
+    "training_input_schema": "아릴 할로젠화물 . 4-메틸아닐린 . 팔라듐 촉매 . 리간드 . 염기 . 첨가제 >> 생성물",
+    "training_amine_is_fixed": "Cc1ccc(N)cc1",
+    "held_out_evaluation": {
+      "sheet": "FullCV_01",
+      "split_index": 2768,
+      "train_samples": 2767,
+      "heldout_samples": 1188,
+      "train_mean_percent": 32.70961316731369,
+      "train_std_percent": 27.162499161167496,
+      "mae_percentage_points": 4.251022137034291,
+      "rmse_percentage_points": 6.280794938726231,
+      "r2": 0.9480965130605192,
+      "overlap_with_training": 0,
+      "overlap_check": "학습은 iloc[:2767], 평가는 iloc[2767:] 로 행이 겹치지 않는다"
+    },
+    "drfp_dataset": "reymond-group/drfp 에 포함된 AstraZeneca ELN 수율 데이터",
+    "drfp_regressor": {
+      "trees": 1000,
+      "random_state": 42
+    },
+    "drfp_training_input_schema": "reactant_smiles . solvent_smiles . base_smiles >> product_smiles",
+    "held_out_performance_provenance": "Phase 1 에서 공개 체크포인트를 받아 이 프로젝트가 직접 계산한 값이다. 학습 2767행 / 평가 1188행으로 나누었고 겹침은 0 이다. 논문에 적힌 수치를 옮겨 적은 것이 아니다."
+  },
+  "training_substrate_scope": null,
+  "reaction_count": 71,
+  "status_counts": {
+    "likely_out_of_domain": 63,
+    "missing_required_inputs": 8
+  },
+  "candidate_count": 8,
+  "candidate_reaction_ids": [
+    "X004",
+    "X011",
+    "X012",
+    "X028",
+    "X034",
+    "X035",
+    "X039",
+    "X057"
+  ],
+  "notices": [
+    "이 단계는 후속 검증 후보를 선별하는 단계이며 적용 가능성을 확정하지 않는다.",
+    "반응 유형이 학습 데이터와 같다는 사실만으로 applicable 을 주지 않았다.",
+    "수율 예측값을 만들지 않았고 반응 성분을 임의로 추가하지 않았다.",
+    "Phase 1 대표 경로의 적용 불가 판정을 바꾸지 않았다.",
+    "특정 수율 모델이 적용될 가능성이 높다는 이유로 그 경로의 실제 수율이 높다고 판단하지 않는다."
+  ],
+  "reactions": [
+    {
+      "reaction_id": "X001",
+      "reaction_smiles": "CC(=O)OC(C)=O.Nc1ccc(O)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "reaction_class": "C-N 결합 형성",
+      "named_reaction_top": null,
+      "yield_bert_status": "likely_out_of_domain",
+      "drfp_status": "likely_out_of_domain",
+      "status_basis": "두 모델 모두 Dreher-Doyle Buchwald-Hartwig 데이터로 학습되어 적용 범위가 같다",
+      "screening_answers": {
+        "reaction_type_in_training_scope": false,
+        "electrophile_smiles": null,
+        "max_tanimoto_to_training_aryl_halides": null,
+        "nearest_training_aryl_halide": null,
+        "electrophile_has_ortho_substituent": null,
+        "training_set_has_ortho_substituted_substrate": false,
+        "substrate_contains_sulfur": false,
+        "contains_training_fixed_amine": false,
+        "input_component_count": 2,
+        "training_input_component_count": 6,
+        "input_schema_match": false,
+        "missing_required_inputs": [
+          "Pd 촉매",
+          "리간드",
+          "염기",
+          "첨가제"
+        ],
+        "required_inputs_available": false,
+        "reviewable_after_condition_prediction": false
+      },
+      "limitation_reasons": [
+        "학습 데이터의 반응 유형(Buchwald-Hartwig C-N 교차결합)과 다르다 (이 반응: C-N 결합 형성)",
+        "학습 데이터의 아민은 4-메틸아닐린(Cc1ccc(N)cc1)으로 고정되어 있으나 이 반응의 아민은 다르다",
+        "학습 입력은 '아릴 할로젠화물 . 아민 . Pd 촉매 . 리간드 . 염기 . 첨가제' 6개 성분이지만 이 반응에는 2개뿐이다"
+      ],
+      "predicted_yield": null,
+      "predicted_yield_note": "이 단계에서는 수율을 예측하지 않는다"
+    },
+    {
+      "reaction_id": "X002",
+      "reaction_smiles": "CC(=O)OC(C)=O.O=[N+]([O-])c1ccc(O)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "reaction_class": "C-N 결합 형성",
+      "named_reaction_top": null,
+      "yield_bert_status": "likely_out_of_domain",
+      "drfp_status": "likely_out_of_domain",
+      "status_basis": "두 모델 모두 Dreher-Doyle Buchwald-Hartwig 데이터로 학습되어 적용 범위가 같다",
+      "screening_answers": {
+        "reaction_type_in_training_scope": false,
+        "electrophile_smiles": null,
+        "max_tanimoto_to_training_aryl_halides": null,
+        "nearest_training_aryl_halide": null,
+        "electrophile_has_ortho_substituent": null,
+        "training_set_has_ortho_substituted_substrate": false,
+        "substrate_contains_sulfur": false,
+        "contains_training_fixed_amine": false,
+        "input_component_count": 2,
+        "training_input_component_count": 6,
+        "input_schema_match": false,
+        "missing_required_inputs": [
+          "Pd 촉매",
+          "리간드",
+          "염기",
+          "첨가제"
+        ],
+        "required_inputs_available": false,
+        "reviewable_after_condition_prediction": false
+      },
+      "limitation_reasons": [
+        "학습 데이터의 반응 유형(Buchwald-Hartwig C-N 교차결합)과 다르다 (이 반응: C-N 결합 형성)",
+        "학습 데이터의 아민은 4-메틸아닐린(Cc1ccc(N)cc1)으로 고정되어 있으나 이 반응의 아민은 다르다",
+        "학습 입력은 '아릴 할로젠화물 . 아민 . Pd 촉매 . 리간드 . 염기 . 첨가제' 6개 성분이지만 이 반응에는 2개뿐이다"
+      ],
+      "predicted_yield": null,
+      "predicted_yield_note": "이 단계에서는 수율을 예측하지 않는다"
+    },
+    {
+      "reaction_id": "X003",
+      "reaction_smiles": "COc1ccc(NC(C)=O)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "reaction_class": "작용기 변환",
+      "named_reaction_top": null,
+      "yield_bert_status": "likely_out_of_domain",
+      "drfp_status": "likely_out_of_domain",
+      "status_basis": "두 모델 모두 Dreher-Doyle Buchwald-Hartwig 데이터로 학습되어 적용 범위가 같다",
+      "screening_answers": {
+        "reaction_type_in_training_scope": false,
+        "electrophile_smiles": null,
+        "max_tanimoto_to_training_aryl_halides": null,
+        "nearest_training_aryl_halide": null,
+        "electrophile_has_ortho_substituent": null,
+        "training_set_has_ortho_substituted_substrate": false,
+        "substrate_contains_sulfur": false,
+        "contains_training_fixed_amine": false,
+        "input_component_count": 1,
+        "training_input_component_count": 6,
+        "input_schema_match": false,
+        "missing_required_inputs": [
+          "Pd 촉매",
+          "리간드",
+          "염기",
+          "첨가제"
+        ],
+        "required_inputs_available": false,
+        "reviewable_after_condition_prediction": false
+      },
+      "limitation_reasons": [
+        "학습 데이터의 반응 유형(Buchwald-Hartwig C-N 교차결합)과 다르다 (이 반응: 작용기 변환)",
+        "학습 데이터의 아민은 4-메틸아닐린(Cc1ccc(N)cc1)으로 고정되어 있으나 이 반응의 아민은 다르다",
+        "학습 입력은 '아릴 할로젠화물 . 아민 . Pd 촉매 . 리간드 . 염기 . 첨가제' 6개 성분이지만 이 반응에는 1개뿐이다"
+      ],
+      "predicted_yield": null,
+      "predicted_yield_note": "이 단계에서는 수율을 예측하지 않는다"
+    },
+    {
+      "reaction_id": "X004",
+      "reaction_smiles": "CC(=O)Cl.Nc1ccc(O)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "reaction_class": "C-N 결합 형성",
+      "named_reaction_top": null,
+      "yield_bert_status": "missing_required_inputs",
+      "drfp_status": "missing_required_inputs",
+      "status_basis": "두 모델 모두 Dreher-Doyle Buchwald-Hartwig 데이터로 학습되어 적용 범위가 같다",
+      "screening_answers": {
+        "reaction_type_in_training_scope": true,
+        "electrophile_smiles": null,
+        "max_tanimoto_to_training_aryl_halides": null,
+        "nearest_training_aryl_halide": null,
+        "electrophile_has_ortho_substituent": null,
+        "training_set_has_ortho_substituted_substrate": false,
+        "substrate_contains_sulfur": false,
+        "contains_training_fixed_amine": false,
+        "input_component_count": 2,
+        "training_input_component_count": 6,
+        "input_schema_match": false,
+        "missing_required_inputs": [
+          "Pd 촉매",
+          "리간드",
+          "염기",
+          "첨가제"
+        ],
+        "required_inputs_available": false,
+        "reviewable_after_condition_prediction": true
+      },
+      "limitation_reasons": [
+        "학습 데이터의 아민은 4-메틸아닐린(Cc1ccc(N)cc1)으로 고정되어 있으나 이 반응의 아민은 다르다",
+        "학습 입력은 '아릴 할로젠화물 . 아민 . Pd 촉매 . 리간드 . 염기 . 첨가제' 6개 성분이지만 이 반응에는 2개뿐이다"
+      ],
+      "predicted_yield": null,
+      "predicted_yield_note": "이 단계에서는 수율을 예측하지 않는다"
+    },
+    {
+      "reaction_id": "X005",
+      "reaction_smiles": "CC(=O)Nc1ccc(OC(C)=O)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "reaction_class": "작용기 변환",
+      "named_reaction_top": null,
+      "yield_bert_status": "likely_out_of_domain",
+      "drfp_status": "likely_out_of_domain",
+      "status_basis": "두 모델 모두 Dreher-Doyle Buchwald-Hartwig 데이터로 학습되어 적용 범위가 같다",
+      "screening_answers": {
+        "reaction_type_in_training_scope": false,
+        "electrophile_smiles": null,
+        "max_tanimoto_to_training_aryl_halides": null,
+        "nearest_training_aryl_halide": null,
+        "electrophile_has_ortho_substituent": null,
+        "training_set_has_ortho_substituted_substrate": false,
+        "substrate_contains_sulfur": false,
+        "contains_training_fixed_amine": false,
+        "input_component_count": 1,
+        "training_input_component_count": 6,
+        "input_schema_match": false,
+        "missing_required_inputs": [
+          "Pd 촉매",
+          "리간드",
+          "염기",
+          "첨가제"
+        ],
+        "required_inputs_available": false,
+        "reviewable_after_condition_prediction": false
+      },
+      "limitation_reasons": [
+        "학습 데이터의 반응 유형(Buchwald-Hartwig C-N 교차결합)과 다르다 (이 반응: 작용기 변환)",
+        "학습 데이터의 아민은 4-메틸아닐린(Cc1ccc(N)cc1)으로 고정되어 있으나 이 반응의 아민은 다르다",
+        "학습 입력은 '아릴 할로젠화물 . 아민 . Pd 촉매 . 리간드 . 염기 . 첨가제' 6개 성분이지만 이 반응에는 1개뿐이다"
+      ],
+      "predicted_yield": null,
+      "predicted_yield_note": "이 단계에서는 수율을 예측하지 않는다"
+    },
+    {
+      "reaction_id": "X006",
+      "reaction_smiles": "CC(=O)Nc1ccc(OCc2ccccc2)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "reaction_class": "작용기 변환",
+      "named_reaction_top": null,
+      "yield_bert_status": "likely_out_of_domain",
+      "drfp_status": "likely_out_of_domain",
+      "status_basis": "두 모델 모두 Dreher-Doyle Buchwald-Hartwig 데이터로 학습되어 적용 범위가 같다",
+      "screening_answers": {
+        "reaction_type_in_training_scope": false,
+        "electrophile_smiles": null,
+        "max_tanimoto_to_training_aryl_halides": null,
+        "nearest_training_aryl_halide": null,
+        "electrophile_has_ortho_substituent": null,
+        "training_set_has_ortho_substituted_substrate": false,
+        "substrate_contains_sulfur": false,
+        "contains_training_fixed_amine": false,
+        "input_component_count": 1,
+        "training_input_component_count": 6,
+        "input_schema_match": false,
+        "missing_required_inputs": [
+          "Pd 촉매",
+          "리간드",
+          "염기",
+          "첨가제"
+        ],
+        "required_inputs_available": false,
+        "reviewable_after_condition_prediction": false
+      },
+      "limitation_reasons": [
+        "학습 데이터의 반응 유형(Buchwald-Hartwig C-N 교차결합)과 다르다 (이 반응: 작용기 변환)",
+        "학습 데이터의 아민은 4-메틸아닐린(Cc1ccc(N)cc1)으로 고정되어 있으나 이 반응의 아민은 다르다",
+        "학습 입력은 '아릴 할로젠화물 . 아민 . Pd 촉매 . 리간드 . 염기 . 첨가제' 6개 성분이지만 이 반응에는 1개뿐이다"
+      ],
+      "predicted_yield": null,
+      "predicted_yield_note": "이 단계에서는 수율을 예측하지 않는다"
+    },
+    {
+      "reaction_id": "X007",
+      "reaction_smiles": "COCOc1ccc(NC(C)=O)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "reaction_class": "작용기 변환",
+      "named_reaction_top": null,
+      "yield_bert_status": "likely_out_of_domain",
+      "drfp_status": "likely_out_of_domain",
+      "status_basis": "두 모델 모두 Dreher-Doyle Buchwald-Hartwig 데이터로 학습되어 적용 범위가 같다",
+      "screening_answers": {
+        "reaction_type_in_training_scope": false,
+        "electrophile_smiles": null,
+        "max_tanimoto_to_training_aryl_halides": null,
+        "nearest_training_aryl_halide": null,
+        "electrophile_has_ortho_substituent": null,
+        "training_set_has_ortho_substituted_substrate": false,
+        "substrate_contains_sulfur": false,
+        "contains_training_fixed_amine": false,
+        "input_component_count": 1,
+        "training_input_component_count": 6,
+        "input_schema_match": false,
+        "missing_required_inputs": [
+          "Pd 촉매",
+          "리간드",
+          "염기",
+          "첨가제"
+        ],
+        "required_inputs_available": false,
+        "reviewable_after_condition_prediction": false
+      },
+      "limitation_reasons": [
+        "학습 데이터의 반응 유형(Buchwald-Hartwig C-N 교차결합)과 다르다 (이 반응: 작용기 변환)",
+        "학습 데이터의 아민은 4-메틸아닐린(Cc1ccc(N)cc1)으로 고정되어 있으나 이 반응의 아민은 다르다",
+        "학습 입력은 '아릴 할로젠화물 . 아민 . Pd 촉매 . 리간드 . 염기 . 첨가제' 6개 성분이지만 이 반응에는 1개뿐이다"
+      ],
+      "predicted_yield": null,
+      "predicted_yield_note": "이 단계에서는 수율을 예측하지 않는다"
+    },
+    {
+      "reaction_id": "X008",
+      "reaction_smiles": "CC(=O)O.O=[N+]([O-])c1ccc(O)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "reaction_class": "C-N 결합 형성",
+      "named_reaction_top": null,
+      "yield_bert_status": "likely_out_of_domain",
+      "drfp_status": "likely_out_of_domain",
+      "status_basis": "두 모델 모두 Dreher-Doyle Buchwald-Hartwig 데이터로 학습되어 적용 범위가 같다",
+      "screening_answers": {
+        "reaction_type_in_training_scope": false,
+        "electrophile_smiles": null,
+        "max_tanimoto_to_training_aryl_halides": null,
+        "nearest_training_aryl_halide": null,
+        "electrophile_has_ortho_substituent": null,
+        "training_set_has_ortho_substituted_substrate": false,
+        "substrate_contains_sulfur": false,
+        "contains_training_fixed_amine": false,
+        "input_component_count": 2,
+        "training_input_component_count": 6,
+        "input_schema_match": false,
+        "missing_required_inputs": [
+          "Pd 촉매",
+          "리간드",
+          "염기",
+          "첨가제"
+        ],
+        "required_inputs_available": false,
+        "reviewable_after_condition_prediction": false
+      },
+      "limitation_reasons": [
+        "학습 데이터의 반응 유형(Buchwald-Hartwig C-N 교차결합)과 다르다 (이 반응: C-N 결합 형성)",
+        "학습 데이터의 아민은 4-메틸아닐린(Cc1ccc(N)cc1)으로 고정되어 있으나 이 반응의 아민은 다르다",
+        "학습 입력은 '아릴 할로젠화물 . 아민 . Pd 촉매 . 리간드 . 염기 . 첨가제' 6개 성분이지만 이 반응에는 2개뿐이다"
+      ],
+      "predicted_yield": null,
+      "predicted_yield_note": "이 단계에서는 수율을 예측하지 않는다"
+    },
+    {
+      "reaction_id": "X009",
+      "reaction_smiles": "CC(=O)O.Nc1ccc(O)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "reaction_class": "C-N 결합 형성",
+      "named_reaction_top": null,
+      "yield_bert_status": "likely_out_of_domain",
+      "drfp_status": "likely_out_of_domain",
+      "status_basis": "두 모델 모두 Dreher-Doyle Buchwald-Hartwig 데이터로 학습되어 적용 범위가 같다",
+      "screening_answers": {
+        "reaction_type_in_training_scope": false,
+        "electrophile_smiles": null,
+        "max_tanimoto_to_training_aryl_halides": null,
+        "nearest_training_aryl_halide": null,
+        "electrophile_has_ortho_substituent": null,
+        "training_set_has_ortho_substituted_substrate": false,
+        "substrate_contains_sulfur": false,
+        "contains_training_fixed_amine": false,
+        "input_component_count": 2,
+        "training_input_component_count": 6,
+        "input_schema_match": false,
+        "missing_required_inputs": [
+          "Pd 촉매",
+          "리간드",
+          "염기",
+          "첨가제"
+        ],
+        "required_inputs_available": false,
+        "reviewable_after_condition_prediction": false
+      },
+      "limitation_reasons": [
+        "학습 데이터의 반응 유형(Buchwald-Hartwig C-N 교차결합)과 다르다 (이 반응: C-N 결합 형성)",
+        "학습 데이터의 아민은 4-메틸아닐린(Cc1ccc(N)cc1)으로 고정되어 있으나 이 반응의 아민은 다르다",
+        "학습 입력은 '아릴 할로젠화물 . 아민 . Pd 촉매 . 리간드 . 염기 . 첨가제' 6개 성분이지만 이 반응에는 2개뿐이다"
+      ],
+      "predicted_yield": null,
+      "predicted_yield_note": "이 단계에서는 수율을 예측하지 않는다"
+    },
+    {
+      "reaction_id": "X010",
+      "reaction_smiles": "CC(=O)Nc1ccc(OC(C)(C)C)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "reaction_class": "작용기 변환",
+      "named_reaction_top": null,
+      "yield_bert_status": "likely_out_of_domain",
+      "drfp_status": "likely_out_of_domain",
+      "status_basis": "두 모델 모두 Dreher-Doyle Buchwald-Hartwig 데이터로 학습되어 적용 범위가 같다",
+      "screening_answers": {
+        "reaction_type_in_training_scope": false,
+        "electrophile_smiles": null,
+        "max_tanimoto_to_training_aryl_halides": null,
+        "nearest_training_aryl_halide": null,
+        "electrophile_has_ortho_substituent": null,
+        "training_set_has_ortho_substituted_substrate": false,
+        "substrate_contains_sulfur": false,
+        "contains_training_fixed_amine": false,
+        "input_component_count": 1,
+        "training_input_component_count": 6,
+        "input_schema_match": false,
+        "missing_required_inputs": [
+          "Pd 촉매",
+          "리간드",
+          "염기",
+          "첨가제"
+        ],
+        "required_inputs_available": false,
+        "reviewable_after_condition_prediction": false
+      },
+      "limitation_reasons": [
+        "학습 데이터의 반응 유형(Buchwald-Hartwig C-N 교차결합)과 다르다 (이 반응: 작용기 변환)",
+        "학습 데이터의 아민은 4-메틸아닐린(Cc1ccc(N)cc1)으로 고정되어 있으나 이 반응의 아민은 다르다",
+        "학습 입력은 '아릴 할로젠화물 . 아민 . Pd 촉매 . 리간드 . 염기 . 첨가제' 6개 성분이지만 이 반응에는 1개뿐이다"
+      ],
+      "predicted_yield": null,
+      "predicted_yield_note": "이 단계에서는 수율을 예측하지 않는다"
+    },
+    {
+      "reaction_id": "X011",
+      "reaction_smiles": "CC(N)=O.Oc1ccc(Br)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "reaction_class": "C-N 결합 형성",
+      "named_reaction_top": "Buchwald-Hartwig amination (Pd 촉매 C-N 교차결합)",
+      "yield_bert_status": "missing_required_inputs",
+      "drfp_status": "missing_required_inputs",
+      "status_basis": "두 모델 모두 Dreher-Doyle Buchwald-Hartwig 데이터로 학습되어 적용 범위가 같다",
+      "screening_answers": {
+        "reaction_type_in_training_scope": true,
+        "electrophile_smiles": "Oc1ccc(Br)cc1",
+        "max_tanimoto_to_training_aryl_halides": null,
+        "nearest_training_aryl_halide": null,
+        "electrophile_has_ortho_substituent": false,
+        "training_set_has_ortho_substituted_substrate": false,
+        "substrate_contains_sulfur": false,
+        "contains_training_fixed_amine": false,
+        "input_component_count": 2,
+        "training_input_component_count": 6,
+        "input_schema_match": false,
+        "missing_required_inputs": [
+          "Pd 촉매",
+          "리간드",
+          "염기",
+          "첨가제"
+        ],
+        "required_inputs_available": false,
+        "reviewable_after_condition_prediction": true
+      },
+      "limitation_reasons": [
+        "학습 데이터의 아민은 4-메틸아닐린(Cc1ccc(N)cc1)으로 고정되어 있으나 이 반응의 아민은 다르다",
+        "학습 입력은 '아릴 할로젠화물 . 아민 . Pd 촉매 . 리간드 . 염기 . 첨가제' 6개 성분이지만 이 반응에는 2개뿐이다"
+      ],
+      "predicted_yield": null,
+      "predicted_yield_note": "이 단계에서는 수율을 예측하지 않는다"
+    },
+    {
+      "reaction_id": "X012",
+      "reaction_smiles": "CC(=O)Cl.O=[N+]([O-])c1ccc(O)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "reaction_class": "C-N 결합 형성",
+      "named_reaction_top": null,
+      "yield_bert_status": "missing_required_inputs",
+      "drfp_status": "missing_required_inputs",
+      "status_basis": "두 모델 모두 Dreher-Doyle Buchwald-Hartwig 데이터로 학습되어 적용 범위가 같다",
+      "screening_answers": {
+        "reaction_type_in_training_scope": true,
+        "electrophile_smiles": null,
+        "max_tanimoto_to_training_aryl_halides": null,
+        "nearest_training_aryl_halide": null,
+        "electrophile_has_ortho_substituent": null,
+        "training_set_has_ortho_substituted_substrate": false,
+        "substrate_contains_sulfur": false,
+        "contains_training_fixed_amine": false,
+        "input_component_count": 2,
+        "training_input_component_count": 6,
+        "input_schema_match": false,
+        "missing_required_inputs": [
+          "Pd 촉매",
+          "리간드",
+          "염기",
+          "첨가제"
+        ],
+        "required_inputs_available": false,
+        "reviewable_after_condition_prediction": true
+      },
+      "limitation_reasons": [
+        "학습 데이터의 아민은 4-메틸아닐린(Cc1ccc(N)cc1)으로 고정되어 있으나 이 반응의 아민은 다르다",
+        "학습 입력은 '아릴 할로젠화물 . 아민 . Pd 촉매 . 리간드 . 염기 . 첨가제' 6개 성분이지만 이 반응에는 2개뿐이다"
+      ],
+      "predicted_yield": null,
+      "predicted_yield_note": "이 단계에서는 수율을 예측하지 않는다"
+    },
+    {
+      "reaction_id": "X013",
+      "reaction_smiles": "C=CCOc1ccc(NC(C)=O)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "reaction_class": "작용기 변환",
+      "named_reaction_top": null,
+      "yield_bert_status": "likely_out_of_domain",
+      "drfp_status": "likely_out_of_domain",
+      "status_basis": "두 모델 모두 Dreher-Doyle Buchwald-Hartwig 데이터로 학습되어 적용 범위가 같다",
+      "screening_answers": {
+        "reaction_type_in_training_scope": false,
+        "electrophile_smiles": null,
+        "max_tanimoto_to_training_aryl_halides": null,
+        "nearest_training_aryl_halide": null,
+        "electrophile_has_ortho_substituent": null,
+        "training_set_has_ortho_substituted_substrate": false,
+        "substrate_contains_sulfur": false,
+        "contains_training_fixed_amine": false,
+        "input_component_count": 1,
+        "training_input_component_count": 6,
+        "input_schema_match": false,
+        "missing_required_inputs": [
+          "Pd 촉매",
+          "리간드",
+          "염기",
+          "첨가제"
+        ],
+        "required_inputs_available": false,
+        "reviewable_after_condition_prediction": false
+      },
+      "limitation_reasons": [
+        "학습 데이터의 반응 유형(Buchwald-Hartwig C-N 교차결합)과 다르다 (이 반응: 작용기 변환)",
+        "학습 데이터의 아민은 4-메틸아닐린(Cc1ccc(N)cc1)으로 고정되어 있으나 이 반응의 아민은 다르다",
+        "학습 입력은 '아릴 할로젠화물 . 아민 . Pd 촉매 . 리간드 . 염기 . 첨가제' 6개 성분이지만 이 반응에는 1개뿐이다"
+      ],
+      "predicted_yield": null,
+      "predicted_yield_note": "이 단계에서는 수율을 예측하지 않는다"
+    },
+    {
+      "reaction_id": "X014",
+      "reaction_smiles": "CC(=O)Nc1ccc(N)cc1.NC(N)=O>>CC(=O)Nc1ccc(O)cc1",
+      "reaction_class": "C-O 결합 형성",
+      "named_reaction_top": null,
+      "yield_bert_status": "likely_out_of_domain",
+      "drfp_status": "likely_out_of_domain",
+      "status_basis": "두 모델 모두 Dreher-Doyle Buchwald-Hartwig 데이터로 학습되어 적용 범위가 같다",
+      "screening_answers": {
+        "reaction_type_in_training_scope": false,
+        "electrophile_smiles": null,
+        "max_tanimoto_to_training_aryl_halides": null,
+        "nearest_training_aryl_halide": null,
+        "electrophile_has_ortho_substituent": null,
+        "training_set_has_ortho_substituted_substrate": false,
+        "substrate_contains_sulfur": false,
+        "contains_training_fixed_amine": false,
+        "input_component_count": 2,
+        "training_input_component_count": 6,
+        "input_schema_match": false,
+        "missing_required_inputs": [
+          "Pd 촉매",
+          "리간드",
+          "염기",
+          "첨가제"
+        ],
+        "required_inputs_available": false,
+        "reviewable_after_condition_prediction": false
+      },
+      "limitation_reasons": [
+        "학습 데이터의 반응 유형(Buchwald-Hartwig C-N 교차결합)과 다르다 (이 반응: C-O 결합 형성)",
+        "학습 데이터의 아민은 4-메틸아닐린(Cc1ccc(N)cc1)으로 고정되어 있으나 이 반응의 아민은 다르다",
+        "학습 입력은 '아릴 할로젠화물 . 아민 . Pd 촉매 . 리간드 . 염기 . 첨가제' 6개 성분이지만 이 반응에는 2개뿐이다"
+      ],
+      "predicted_yield": null,
+      "predicted_yield_note": "이 단계에서는 수율을 예측하지 않는다"
+    },
+    {
+      "reaction_id": "X015",
+      "reaction_smiles": "CC(=O)Nc1ccc(C=O)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "reaction_class": "C-O 결합 형성",
+      "named_reaction_top": null,
+      "yield_bert_status": "likely_out_of_domain",
+      "drfp_status": "likely_out_of_domain",
+      "status_basis": "두 모델 모두 Dreher-Doyle Buchwald-Hartwig 데이터로 학습되어 적용 범위가 같다",
+      "screening_answers": {
+        "reaction_type_in_training_scope": false,
+        "electrophile_smiles": null,
+        "max_tanimoto_to_training_aryl_halides": null,
+        "nearest_training_aryl_halide": null,
+        "electrophile_has_ortho_substituent": null,
+        "training_set_has_ortho_substituted_substrate": false,
+        "substrate_contains_sulfur": false,
+        "contains_training_fixed_amine": false,
+        "input_component_count": 1,
+        "training_input_component_count": 6,
+        "input_schema_match": false,
+        "missing_required_inputs": [
+          "Pd 촉매",
+          "리간드",
+          "염기",
+          "첨가제"
+        ],
+        "required_inputs_available": false,
+        "reviewable_after_condition_prediction": false
+      },
+      "limitation_reasons": [
+        "학습 데이터의 반응 유형(Buchwald-Hartwig C-N 교차결합)과 다르다 (이 반응: C-O 결합 형성)",
+        "학습 데이터의 아민은 4-메틸아닐린(Cc1ccc(N)cc1)으로 고정되어 있으나 이 반응의 아민은 다르다",
+        "학습 입력은 '아릴 할로젠화물 . 아민 . Pd 촉매 . 리간드 . 염기 . 첨가제' 6개 성분이지만 이 반응에는 1개뿐이다"
+      ],
+      "predicted_yield": null,
+      "predicted_yield_note": "이 단계에서는 수율을 예측하지 않는다"
+    },
+    {
+      "reaction_id": "X016",
+      "reaction_smiles": "CC(=O)n1ccnc1.Nc1ccc(O)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "reaction_class": "C-N 결합 형성",
+      "named_reaction_top": null,
+      "yield_bert_status": "likely_out_of_domain",
+      "drfp_status": "likely_out_of_domain",
+      "status_basis": "두 모델 모두 Dreher-Doyle Buchwald-Hartwig 데이터로 학습되어 적용 범위가 같다",
+      "screening_answers": {
+        "reaction_type_in_training_scope": false,
+        "electrophile_smiles": null,
+        "max_tanimoto_to_training_aryl_halides": null,
+        "nearest_training_aryl_halide": null,
+        "electrophile_has_ortho_substituent": null,
+        "training_set_has_ortho_substituted_substrate": false,
+        "substrate_contains_sulfur": false,
+        "contains_training_fixed_amine": false,
+        "input_component_count": 2,
+        "training_input_component_count": 6,
+        "input_schema_match": false,
+        "missing_required_inputs": [
+          "Pd 촉매",
+          "리간드",
+          "염기",
+          "첨가제"
+        ],
+        "required_inputs_available": false,
+        "reviewable_after_condition_prediction": false
+      },
+      "limitation_reasons": [
+        "학습 데이터의 반응 유형(Buchwald-Hartwig C-N 교차결합)과 다르다 (이 반응: C-N 결합 형성)",
+        "학습 데이터의 아민은 4-메틸아닐린(Cc1ccc(N)cc1)으로 고정되어 있으나 이 반응의 아민은 다르다",
+        "학습 입력은 '아릴 할로젠화물 . 아민 . Pd 촉매 . 리간드 . 염기 . 첨가제' 6개 성분이지만 이 반응에는 2개뿐이다"
+      ],
+      "predicted_yield": null,
+      "predicted_yield_note": "이 단계에서는 수율을 예측하지 않는다"
+    },
+    {
+      "reaction_id": "X017",
+      "reaction_smiles": "COC(=O)Oc1ccc(NC(C)=O)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "reaction_class": "작용기 변환",
+      "named_reaction_top": null,
+      "yield_bert_status": "likely_out_of_domain",
+      "drfp_status": "likely_out_of_domain",
+      "status_basis": "두 모델 모두 Dreher-Doyle Buchwald-Hartwig 데이터로 학습되어 적용 범위가 같다",
+      "screening_answers": {
+        "reaction_type_in_training_scope": false,
+        "electrophile_smiles": null,
+        "max_tanimoto_to_training_aryl_halides": null,
+        "nearest_training_aryl_halide": null,
+        "electrophile_has_ortho_substituent": null,
+        "training_set_has_ortho_substituted_substrate": false,
+        "substrate_contains_sulfur": false,
+        "contains_training_fixed_amine": false,
+        "input_component_count": 1,
+        "training_input_component_count": 6,
+        "input_schema_match": false,
+        "missing_required_inputs": [
+          "Pd 촉매",
+          "리간드",
+          "염기",
+          "첨가제"
+        ],
+        "required_inputs_available": false,
+        "reviewable_after_condition_prediction": false
+      },
+      "limitation_reasons": [
+        "학습 데이터의 반응 유형(Buchwald-Hartwig C-N 교차결합)과 다르다 (이 반응: 작용기 변환)",
+        "학습 데이터의 아민은 4-메틸아닐린(Cc1ccc(N)cc1)으로 고정되어 있으나 이 반응의 아민은 다르다",
+        "학습 입력은 '아릴 할로젠화물 . 아민 . Pd 촉매 . 리간드 . 염기 . 첨가제' 6개 성분이지만 이 반응에는 1개뿐이다"
+      ],
+      "predicted_yield": null,
+      "predicted_yield_note": "이 단계에서는 수율을 예측하지 않는다"
+    },
+    {
+      "reaction_id": "X018",
+      "reaction_smiles": "CC(=O)Nc1ccc(O)c(Br)c1>>CC(=O)Nc1ccc(O)cc1",
+      "reaction_class": "작용기 변환",
+      "named_reaction_top": null,
+      "yield_bert_status": "likely_out_of_domain",
+      "drfp_status": "likely_out_of_domain",
+      "status_basis": "두 모델 모두 Dreher-Doyle Buchwald-Hartwig 데이터로 학습되어 적용 범위가 같다",
+      "screening_answers": {
+        "reaction_type_in_training_scope": false,
+        "electrophile_smiles": "CC(=O)Nc1ccc(O)c(Br)c1",
+        "max_tanimoto_to_training_aryl_halides": null,
+        "nearest_training_aryl_halide": null,
+        "electrophile_has_ortho_substituent": true,
+        "training_set_has_ortho_substituted_substrate": false,
+        "substrate_contains_sulfur": false,
+        "contains_training_fixed_amine": false,
+        "input_component_count": 1,
+        "training_input_component_count": 6,
+        "input_schema_match": false,
+        "missing_required_inputs": [
+          "Pd 촉매",
+          "리간드",
+          "염기",
+          "첨가제"
+        ],
+        "required_inputs_available": false,
+        "reviewable_after_condition_prediction": false
+      },
+      "limitation_reasons": [
+        "학습 데이터의 반응 유형(Buchwald-Hartwig C-N 교차결합)과 다르다 (이 반응: 작용기 변환)",
+        "친전자체가 ortho 치환되어 있다. 학습 데이터의 아릴 할로젠화물에는 ortho 치환 기질이 없다",
+        "학습 데이터의 아민은 4-메틸아닐린(Cc1ccc(N)cc1)으로 고정되어 있으나 이 반응의 아민은 다르다",
+        "학습 입력은 '아릴 할로젠화물 . 아민 . Pd 촉매 . 리간드 . 염기 . 첨가제' 6개 성분이지만 이 반응에는 1개뿐이다"
+      ],
+      "predicted_yield": null,
+      "predicted_yield_note": "이 단계에서는 수율을 예측하지 않는다"
+    },
+    {
+      "reaction_id": "X019",
+      "reaction_smiles": "CC(=O)Nc1ccc(O)cc1Br>>CC(=O)Nc1ccc(O)cc1",
+      "reaction_class": "작용기 변환",
+      "named_reaction_top": null,
+      "yield_bert_status": "likely_out_of_domain",
+      "drfp_status": "likely_out_of_domain",
+      "status_basis": "두 모델 모두 Dreher-Doyle Buchwald-Hartwig 데이터로 학습되어 적용 범위가 같다",
+      "screening_answers": {
+        "reaction_type_in_training_scope": false,
+        "electrophile_smiles": "CC(=O)Nc1ccc(O)cc1Br",
+        "max_tanimoto_to_training_aryl_halides": null,
+        "nearest_training_aryl_halide": null,
+        "electrophile_has_ortho_substituent": true,
+        "training_set_has_ortho_substituted_substrate": false,
+        "substrate_contains_sulfur": false,
+        "contains_training_fixed_amine": false,
+        "input_component_count": 1,
+        "training_input_component_count": 6,
+        "input_schema_match": false,
+        "missing_required_inputs": [
+          "Pd 촉매",
+          "리간드",
+          "염기",
+          "첨가제"
+        ],
+        "required_inputs_available": false,
+        "reviewable_after_condition_prediction": false
+      },
+      "limitation_reasons": [
+        "학습 데이터의 반응 유형(Buchwald-Hartwig C-N 교차결합)과 다르다 (이 반응: 작용기 변환)",
+        "친전자체가 ortho 치환되어 있다. 학습 데이터의 아릴 할로젠화물에는 ortho 치환 기질이 없다",
+        "학습 데이터의 아민은 4-메틸아닐린(Cc1ccc(N)cc1)으로 고정되어 있으나 이 반응의 아민은 다르다",
+        "학습 입력은 '아릴 할로젠화물 . 아민 . Pd 촉매 . 리간드 . 염기 . 첨가제' 6개 성분이지만 이 반응에는 1개뿐이다"
+      ],
+      "predicted_yield": null,
+      "predicted_yield_note": "이 단계에서는 수율을 예측하지 않는다"
+    },
+    {
+      "reaction_id": "X020",
+      "reaction_smiles": "CC(=O)OC(C)=O.Nc1ccc(O)cc1Br>>CC(=O)Nc1ccc(O)cc1Br",
+      "reaction_class": "C-N 결합 형성",
+      "named_reaction_top": null,
+      "yield_bert_status": "likely_out_of_domain",
+      "drfp_status": "likely_out_of_domain",
+      "status_basis": "두 모델 모두 Dreher-Doyle Buchwald-Hartwig 데이터로 학습되어 적용 범위가 같다",
+      "screening_answers": {
+        "reaction_type_in_training_scope": false,
+        "electrophile_smiles": "Nc1ccc(O)cc1Br",
+        "max_tanimoto_to_training_aryl_halides": null,
+        "nearest_training_aryl_halide": null,
+        "electrophile_has_ortho_substituent": true,
+        "training_set_has_ortho_substituted_substrate": false,
+        "substrate_contains_sulfur": false,
+        "contains_training_fixed_amine": false,
+        "input_component_count": 2,
+        "training_input_component_count": 6,
+        "input_schema_match": false,
+        "missing_required_inputs": [
+          "Pd 촉매",
+          "리간드",
+          "염기",
+          "첨가제"
+        ],
+        "required_inputs_available": false,
+        "reviewable_after_condition_prediction": false
+      },
+      "limitation_reasons": [
+        "학습 데이터의 반응 유형(Buchwald-Hartwig C-N 교차결합)과 다르다 (이 반응: C-N 결합 형성)",
+        "친전자체가 ortho 치환되어 있다. 학습 데이터의 아릴 할로젠화물에는 ortho 치환 기질이 없다",
+        "학습 데이터의 아민은 4-메틸아닐린(Cc1ccc(N)cc1)으로 고정되어 있으나 이 반응의 아민은 다르다",
+        "학습 입력은 '아릴 할로젠화물 . 아민 . Pd 촉매 . 리간드 . 염기 . 첨가제' 6개 성분이지만 이 반응에는 2개뿐이다"
+      ],
+      "predicted_yield": null,
+      "predicted_yield_note": "이 단계에서는 수율을 예측하지 않는다"
+    },
+    {
+      "reaction_id": "X021",
+      "reaction_smiles": "CC(=O)Cl.Nc1ccc(O)cc1Br>>CC(=O)Nc1ccc(O)cc1Br",
+      "reaction_class": "C-N 결합 형성",
+      "named_reaction_top": null,
+      "yield_bert_status": "likely_out_of_domain",
+      "drfp_status": "likely_out_of_domain",
+      "status_basis": "두 모델 모두 Dreher-Doyle Buchwald-Hartwig 데이터로 학습되어 적용 범위가 같다",
+      "screening_answers": {
+        "reaction_type_in_training_scope": true,
+        "electrophile_smiles": "Nc1ccc(O)cc1Br",
+        "max_tanimoto_to_training_aryl_halides": null,
+        "nearest_training_aryl_halide": null,
+        "electrophile_has_ortho_substituent": true,
+        "training_set_has_ortho_substituted_substrate": false,
+        "substrate_contains_sulfur": false,
+        "contains_training_fixed_amine": false,
+        "input_component_count": 2,
+        "training_input_component_count": 6,
+        "input_schema_match": false,
+        "missing_required_inputs": [
+          "Pd 촉매",
+          "리간드",
+          "염기",
+          "첨가제"
+        ],
+        "required_inputs_available": false,
+        "reviewable_after_condition_prediction": true
+      },
+      "limitation_reasons": [
+        "친전자체가 ortho 치환되어 있다. 학습 데이터의 아릴 할로젠화물에는 ortho 치환 기질이 없다",
+        "학습 데이터의 아민은 4-메틸아닐린(Cc1ccc(N)cc1)으로 고정되어 있으나 이 반응의 아민은 다르다",
+        "학습 입력은 '아릴 할로젠화물 . 아민 . Pd 촉매 . 리간드 . 염기 . 첨가제' 6개 성분이지만 이 반응에는 2개뿐이다"
+      ],
+      "predicted_yield": null,
+      "predicted_yield_note": "이 단계에서는 수율을 예측하지 않는다"
+    },
+    {
+      "reaction_id": "X022",
+      "reaction_smiles": "CC(=O)OC(C)=O.O=[N+]([O-])c1ccc(O)cc1Br>>CC(=O)Nc1ccc(O)cc1Br",
+      "reaction_class": "C-N 결합 형성",
+      "named_reaction_top": null,
+      "yield_bert_status": "likely_out_of_domain",
+      "drfp_status": "likely_out_of_domain",
+      "status_basis": "두 모델 모두 Dreher-Doyle Buchwald-Hartwig 데이터로 학습되어 적용 범위가 같다",
+      "screening_answers": {
+        "reaction_type_in_training_scope": false,
+        "electrophile_smiles": "O=[N+]([O-])c1ccc(O)cc1Br",
+        "max_tanimoto_to_training_aryl_halides": null,
+        "nearest_training_aryl_halide": null,
+        "electrophile_has_ortho_substituent": true,
+        "training_set_has_ortho_substituted_substrate": false,
+        "substrate_contains_sulfur": false,
+        "contains_training_fixed_amine": false,
+        "input_component_count": 2,
+        "training_input_component_count": 6,
+        "input_schema_match": false,
+        "missing_required_inputs": [
+          "Pd 촉매",
+          "리간드",
+          "염기",
+          "첨가제"
+        ],
+        "required_inputs_available": false,
+        "reviewable_after_condition_prediction": false
+      },
+      "limitation_reasons": [
+        "학습 데이터의 반응 유형(Buchwald-Hartwig C-N 교차결합)과 다르다 (이 반응: C-N 결합 형성)",
+        "친전자체가 ortho 치환되어 있다. 학습 데이터의 아릴 할로젠화물에는 ortho 치환 기질이 없다",
+        "학습 데이터의 아민은 4-메틸아닐린(Cc1ccc(N)cc1)으로 고정되어 있으나 이 반응의 아민은 다르다",
+        "학습 입력은 '아릴 할로젠화물 . 아민 . Pd 촉매 . 리간드 . 염기 . 첨가제' 6개 성분이지만 이 반응에는 2개뿐이다"
+      ],
+      "predicted_yield": null,
+      "predicted_yield_note": "이 단계에서는 수율을 예측하지 않는다"
+    },
+    {
+      "reaction_id": "X023",
+      "reaction_smiles": "COc1ccc(NC(C)=O)c(Br)c1>>CC(=O)Nc1ccc(O)cc1Br",
+      "reaction_class": "작용기 변환",
+      "named_reaction_top": null,
+      "yield_bert_status": "likely_out_of_domain",
+      "drfp_status": "likely_out_of_domain",
+      "status_basis": "두 모델 모두 Dreher-Doyle Buchwald-Hartwig 데이터로 학습되어 적용 범위가 같다",
+      "screening_answers": {
+        "reaction_type_in_training_scope": false,
+        "electrophile_smiles": "COc1ccc(NC(C)=O)c(Br)c1",
+        "max_tanimoto_to_training_aryl_halides": null,
+        "nearest_training_aryl_halide": null,
+        "electrophile_has_ortho_substituent": true,
+        "training_set_has_ortho_substituted_substrate": false,
+        "substrate_contains_sulfur": false,
+        "contains_training_fixed_amine": false,
+        "input_component_count": 1,
+        "training_input_component_count": 6,
+        "input_schema_match": false,
+        "missing_required_inputs": [
+          "Pd 촉매",
+          "리간드",
+          "염기",
+          "첨가제"
+        ],
+        "required_inputs_available": false,
+        "reviewable_after_condition_prediction": false
+      },
+      "limitation_reasons": [
+        "학습 데이터의 반응 유형(Buchwald-Hartwig C-N 교차결합)과 다르다 (이 반응: 작용기 변환)",
+        "친전자체가 ortho 치환되어 있다. 학습 데이터의 아릴 할로젠화물에는 ortho 치환 기질이 없다",
+        "학습 데이터의 아민은 4-메틸아닐린(Cc1ccc(N)cc1)으로 고정되어 있으나 이 반응의 아민은 다르다",
+        "학습 입력은 '아릴 할로젠화물 . 아민 . Pd 촉매 . 리간드 . 염기 . 첨가제' 6개 성분이지만 이 반응에는 1개뿐이다"
+      ],
+      "predicted_yield": null,
+      "predicted_yield_note": "이 단계에서는 수율을 예측하지 않는다"
+    },
+    {
+      "reaction_id": "X024",
+      "reaction_smiles": "CC(=O)Nc1ccc(N)cc1.O=NO>>CC(=O)Nc1ccc(O)cc1",
+      "reaction_class": "C-O 결합 형성",
+      "named_reaction_top": null,
+      "yield_bert_status": "likely_out_of_domain",
+      "drfp_status": "likely_out_of_domain",
+      "status_basis": "두 모델 모두 Dreher-Doyle Buchwald-Hartwig 데이터로 학습되어 적용 범위가 같다",
+      "screening_answers": {
+        "reaction_type_in_training_scope": false,
+        "electrophile_smiles": null,
+        "max_tanimoto_to_training_aryl_halides": null,
+        "nearest_training_aryl_halide": null,
+        "electrophile_has_ortho_substituent": null,
+        "training_set_has_ortho_substituted_substrate": false,
+        "substrate_contains_sulfur": false,
+        "contains_training_fixed_amine": false,
+        "input_component_count": 2,
+        "training_input_component_count": 6,
+        "input_schema_match": false,
+        "missing_required_inputs": [
+          "Pd 촉매",
+          "리간드",
+          "염기",
+          "첨가제"
+        ],
+        "required_inputs_available": false,
+        "reviewable_after_condition_prediction": false
+      },
+      "limitation_reasons": [
+        "학습 데이터의 반응 유형(Buchwald-Hartwig C-N 교차결합)과 다르다 (이 반응: C-O 결합 형성)",
+        "학습 데이터의 아민은 4-메틸아닐린(Cc1ccc(N)cc1)으로 고정되어 있으나 이 반응의 아민은 다르다",
+        "학습 입력은 '아릴 할로젠화물 . 아민 . Pd 촉매 . 리간드 . 염기 . 첨가제' 6개 성분이지만 이 반응에는 2개뿐이다"
+      ],
+      "predicted_yield": null,
+      "predicted_yield_note": "이 단계에서는 수율을 예측하지 않는다"
+    },
+    {
+      "reaction_id": "X025",
+      "reaction_smiles": "O=NOCc1ccccc1>>O=NO",
+      "reaction_class": "작용기 변환",
+      "named_reaction_top": null,
+      "yield_bert_status": "likely_out_of_domain",
+      "drfp_status": "likely_out_of_domain",
+      "status_basis": "두 모델 모두 Dreher-Doyle Buchwald-Hartwig 데이터로 학습되어 적용 범위가 같다",
+      "screening_answers": {
+        "reaction_type_in_training_scope": false,
+        "electrophile_smiles": null,
+        "max_tanimoto_to_training_aryl_halides": null,
+        "nearest_training_aryl_halide": null,
+        "electrophile_has_ortho_substituent": null,
+        "training_set_has_ortho_substituted_substrate": false,
+        "substrate_contains_sulfur": false,
+        "contains_training_fixed_amine": false,
+        "input_component_count": 1,
+        "training_input_component_count": 6,
+        "input_schema_match": false,
+        "missing_required_inputs": [
+          "Pd 촉매",
+          "리간드",
+          "염기",
+          "첨가제"
+        ],
+        "required_inputs_available": false,
+        "reviewable_after_condition_prediction": false
+      },
+      "limitation_reasons": [
+        "학습 데이터의 반응 유형(Buchwald-Hartwig C-N 교차결합)과 다르다 (이 반응: 작용기 변환)",
+        "학습 데이터의 아민은 4-메틸아닐린(Cc1ccc(N)cc1)으로 고정되어 있으나 이 반응의 아민은 다르다",
+        "학습 입력은 '아릴 할로젠화물 . 아민 . Pd 촉매 . 리간드 . 염기 . 첨가제' 6개 성분이지만 이 반응에는 1개뿐이다"
+      ],
+      "predicted_yield": null,
+      "predicted_yield_note": "이 단계에서는 수율을 예측하지 않는다"
+    },
+    {
+      "reaction_id": "X026",
+      "reaction_smiles": "CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "reaction_class": "작용기 변환",
+      "named_reaction_top": null,
+      "yield_bert_status": "likely_out_of_domain",
+      "drfp_status": "likely_out_of_domain",
+      "status_basis": "두 모델 모두 Dreher-Doyle Buchwald-Hartwig 데이터로 학습되어 적용 범위가 같다",
+      "screening_answers": {
+        "reaction_type_in_training_scope": false,
+        "electrophile_smiles": null,
+        "max_tanimoto_to_training_aryl_halides": null,
+        "nearest_training_aryl_halide": null,
+        "electrophile_has_ortho_substituent": null,
+        "training_set_has_ortho_substituted_substrate": false,
+        "substrate_contains_sulfur": false,
+        "contains_training_fixed_amine": false,
+        "input_component_count": 1,
+        "training_input_component_count": 6,
+        "input_schema_match": false,
+        "missing_required_inputs": [
+          "Pd 촉매",
+          "리간드",
+          "염기",
+          "첨가제"
+        ],
+        "required_inputs_available": false,
+        "reviewable_after_condition_prediction": false
+      },
+      "limitation_reasons": [
+        "학습 데이터의 반응 유형(Buchwald-Hartwig C-N 교차결합)과 다르다 (이 반응: 작용기 변환)",
+        "학습 데이터의 아민은 4-메틸아닐린(Cc1ccc(N)cc1)으로 고정되어 있으나 이 반응의 아민은 다르다",
+        "학습 입력은 '아릴 할로젠화물 . 아민 . Pd 촉매 . 리간드 . 염기 . 첨가제' 6개 성분이지만 이 반응에는 1개뿐이다"
+      ],
+      "predicted_yield": null,
+      "predicted_yield_note": "이 단계에서는 수율을 예측하지 않는다"
+    },
+    {
+      "reaction_id": "X027",
+      "reaction_smiles": "CC(=O)OC(C)=O.Nc1ccc(OC(=O)c2ccccc2)cc1>>CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1",
+      "reaction_class": "C-N 결합 형성",
+      "named_reaction_top": null,
+      "yield_bert_status": "likely_out_of_domain",
+      "drfp_status": "likely_out_of_domain",
+      "status_basis": "두 모델 모두 Dreher-Doyle Buchwald-Hartwig 데이터로 학습되어 적용 범위가 같다",
+      "screening_answers": {
+        "reaction_type_in_training_scope": false,
+        "electrophile_smiles": null,
+        "max_tanimoto_to_training_aryl_halides": null,
+        "nearest_training_aryl_halide": null,
+        "electrophile_has_ortho_substituent": null,
+        "training_set_has_ortho_substituted_substrate": false,
+        "substrate_contains_sulfur": false,
+        "contains_training_fixed_amine": false,
+        "input_component_count": 2,
+        "training_input_component_count": 6,
+        "input_schema_match": false,
+        "missing_required_inputs": [
+          "Pd 촉매",
+          "리간드",
+          "염기",
+          "첨가제"
+        ],
+        "required_inputs_available": false,
+        "reviewable_after_condition_prediction": false
+      },
+      "limitation_reasons": [
+        "학습 데이터의 반응 유형(Buchwald-Hartwig C-N 교차결합)과 다르다 (이 반응: C-N 결합 형성)",
+        "학습 데이터의 아민은 4-메틸아닐린(Cc1ccc(N)cc1)으로 고정되어 있으나 이 반응의 아민은 다르다",
+        "학습 입력은 '아릴 할로젠화물 . 아민 . Pd 촉매 . 리간드 . 염기 . 첨가제' 6개 성분이지만 이 반응에는 2개뿐이다"
+      ],
+      "predicted_yield": null,
+      "predicted_yield_note": "이 단계에서는 수율을 예측하지 않는다"
+    },
+    {
+      "reaction_id": "X028",
+      "reaction_smiles": "CC(=O)Cl.Nc1ccc(OC(=O)c2ccccc2)cc1>>CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1",
+      "reaction_class": "C-N 결합 형성",
+      "named_reaction_top": null,
+      "yield_bert_status": "missing_required_inputs",
+      "drfp_status": "missing_required_inputs",
+      "status_basis": "두 모델 모두 Dreher-Doyle Buchwald-Hartwig 데이터로 학습되어 적용 범위가 같다",
+      "screening_answers": {
+        "reaction_type_in_training_scope": true,
+        "electrophile_smiles": null,
+        "max_tanimoto_to_training_aryl_halides": null,
+        "nearest_training_aryl_halide": null,
+        "electrophile_has_ortho_substituent": null,
+        "training_set_has_ortho_substituted_substrate": false,
+        "substrate_contains_sulfur": false,
+        "contains_training_fixed_amine": false,
+        "input_component_count": 2,
+        "training_input_component_count": 6,
+        "input_schema_match": false,
+        "missing_required_inputs": [
+          "Pd 촉매",
+          "리간드",
+          "염기",
+          "첨가제"
+        ],
+        "required_inputs_available": false,
+        "reviewable_after_condition_prediction": true
+      },
+      "limitation_reasons": [
+        "학습 데이터의 아민은 4-메틸아닐린(Cc1ccc(N)cc1)으로 고정되어 있으나 이 반응의 아민은 다르다",
+        "학습 입력은 '아릴 할로젠화물 . 아민 . Pd 촉매 . 리간드 . 염기 . 첨가제' 6개 성분이지만 이 반응에는 2개뿐이다"
+      ],
+      "predicted_yield": null,
+      "predicted_yield_note": "이 단계에서는 수율을 예측하지 않는다"
+    },
+    {
+      "reaction_id": "X029",
+      "reaction_smiles": "CC(=O)OC(C)=O.O=C(Oc1ccc([N+](=O)[O-])cc1)c1ccccc1>>CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1",
+      "reaction_class": "C-N 결합 형성",
+      "named_reaction_top": null,
+      "yield_bert_status": "likely_out_of_domain",
+      "drfp_status": "likely_out_of_domain",
+      "status_basis": "두 모델 모두 Dreher-Doyle Buchwald-Hartwig 데이터로 학습되어 적용 범위가 같다",
+      "screening_answers": {
+        "reaction_type_in_training_scope": false,
+        "electrophile_smiles": null,
+        "max_tanimoto_to_training_aryl_halides": null,
+        "nearest_training_aryl_halide": null,
+        "electrophile_has_ortho_substituent": null,
+        "training_set_has_ortho_substituted_substrate": false,
+        "substrate_contains_sulfur": false,
+        "contains_training_fixed_amine": false,
+        "input_component_count": 2,
+        "training_input_component_count": 6,
+        "input_schema_match": false,
+        "missing_required_inputs": [
+          "Pd 촉매",
+          "리간드",
+          "염기",
+          "첨가제"
+        ],
+        "required_inputs_available": false,
+        "reviewable_after_condition_prediction": false
+      },
+      "limitation_reasons": [
+        "학습 데이터의 반응 유형(Buchwald-Hartwig C-N 교차결합)과 다르다 (이 반응: C-N 결합 형성)",
+        "학습 데이터의 아민은 4-메틸아닐린(Cc1ccc(N)cc1)으로 고정되어 있으나 이 반응의 아민은 다르다",
+        "학습 입력은 '아릴 할로젠화물 . 아민 . Pd 촉매 . 리간드 . 염기 . 첨가제' 6개 성분이지만 이 반응에는 2개뿐이다"
+      ],
+      "predicted_yield": null,
+      "predicted_yield_note": "이 단계에서는 수율을 예측하지 않는다"
+    },
+    {
+      "reaction_id": "X030",
+      "reaction_smiles": "CC(=O)Nc1ccc(OC2CCCCO2)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "reaction_class": "작용기 변환",
+      "named_reaction_top": null,
+      "yield_bert_status": "likely_out_of_domain",
+      "drfp_status": "likely_out_of_domain",
+      "status_basis": "두 모델 모두 Dreher-Doyle Buchwald-Hartwig 데이터로 학습되어 적용 범위가 같다",
+      "screening_answers": {
+        "reaction_type_in_training_scope": false,
+        "electrophile_smiles": null,
+        "max_tanimoto_to_training_aryl_halides": null,
+        "nearest_training_aryl_halide": null,
+        "electrophile_has_ortho_substituent": null,
+        "training_set_has_ortho_substituted_substrate": false,
+        "substrate_contains_sulfur": false,
+        "contains_training_fixed_amine": false,
+        "input_component_count": 1,
+        "training_input_component_count": 6,
+        "input_schema_match": false,
+        "missing_required_inputs": [
+          "Pd 촉매",
+          "리간드",
+          "염기",
+          "첨가제"
+        ],
+        "required_inputs_available": false,
+        "reviewable_after_condition_prediction": false
+      },
+      "limitation_reasons": [
+        "학습 데이터의 반응 유형(Buchwald-Hartwig C-N 교차결합)과 다르다 (이 반응: 작용기 변환)",
+        "학습 데이터의 아민은 4-메틸아닐린(Cc1ccc(N)cc1)으로 고정되어 있으나 이 반응의 아민은 다르다",
+        "학습 입력은 '아릴 할로젠화물 . 아민 . Pd 촉매 . 리간드 . 염기 . 첨가제' 6개 성분이지만 이 반응에는 1개뿐이다"
+      ],
+      "predicted_yield": null,
+      "predicted_yield_note": "이 단계에서는 수율을 예측하지 않는다"
+    },
+    {
+      "reaction_id": "X031",
+      "reaction_smiles": "CC(=O)OC(C)=O.O=[N+]([O-])c1ccc(OC2CCCCO2)cc1>>CC(=O)Nc1ccc(OC2CCCCO2)cc1",
+      "reaction_class": "C-N 결합 형성",
+      "named_reaction_top": null,
+      "yield_bert_status": "likely_out_of_domain",
+      "drfp_status": "likely_out_of_domain",
+      "status_basis": "두 모델 모두 Dreher-Doyle Buchwald-Hartwig 데이터로 학습되어 적용 범위가 같다",
+      "screening_answers": {
+        "reaction_type_in_training_scope": false,
+        "electrophile_smiles": null,
+        "max_tanimoto_to_training_aryl_halides": null,
+        "nearest_training_aryl_halide": null,
+        "electrophile_has_ortho_substituent": null,
+        "training_set_has_ortho_substituted_substrate": false,
+        "substrate_contains_sulfur": false,
+        "contains_training_fixed_amine": false,
+        "input_component_count": 2,
+        "training_input_component_count": 6,
+        "input_schema_match": false,
+        "missing_required_inputs": [
+          "Pd 촉매",
+          "리간드",
+          "염기",
+          "첨가제"
+        ],
+        "required_inputs_available": false,
+        "reviewable_after_condition_prediction": false
+      },
+      "limitation_reasons": [
+        "학습 데이터의 반응 유형(Buchwald-Hartwig C-N 교차결합)과 다르다 (이 반응: C-N 결합 형성)",
+        "학습 데이터의 아민은 4-메틸아닐린(Cc1ccc(N)cc1)으로 고정되어 있으나 이 반응의 아민은 다르다",
+        "학습 입력은 '아릴 할로젠화물 . 아민 . Pd 촉매 . 리간드 . 염기 . 첨가제' 6개 성분이지만 이 반응에는 2개뿐이다"
+      ],
+      "predicted_yield": null,
+      "predicted_yield_note": "이 단계에서는 수율을 예측하지 않는다"
+    },
+    {
+      "reaction_id": "X032",
+      "reaction_smiles": "C1=COCCC1.O=[N+]([O-])c1ccc(O)cc1>>O=[N+]([O-])c1ccc(OC2CCCCO2)cc1",
+      "reaction_class": "C-O 결합 형성",
+      "named_reaction_top": null,
+      "yield_bert_status": "likely_out_of_domain",
+      "drfp_status": "likely_out_of_domain",
+      "status_basis": "두 모델 모두 Dreher-Doyle Buchwald-Hartwig 데이터로 학습되어 적용 범위가 같다",
+      "screening_answers": {
+        "reaction_type_in_training_scope": false,
+        "electrophile_smiles": null,
+        "max_tanimoto_to_training_aryl_halides": null,
+        "nearest_training_aryl_halide": null,
+        "electrophile_has_ortho_substituent": null,
+        "training_set_has_ortho_substituted_substrate": false,
+        "substrate_contains_sulfur": false,
+        "contains_training_fixed_amine": false,
+        "input_component_count": 2,
+        "training_input_component_count": 6,
+        "input_schema_match": false,
+        "missing_required_inputs": [
+          "Pd 촉매",
+          "리간드",
+          "염기",
+          "첨가제"
+        ],
+        "required_inputs_available": false,
+        "reviewable_after_condition_prediction": false
+      },
+      "limitation_reasons": [
+        "학습 데이터의 반응 유형(Buchwald-Hartwig C-N 교차결합)과 다르다 (이 반응: C-O 결합 형성)",
+        "학습 데이터의 아민은 4-메틸아닐린(Cc1ccc(N)cc1)으로 고정되어 있으나 이 반응의 아민은 다르다",
+        "학습 입력은 '아릴 할로젠화물 . 아민 . Pd 촉매 . 리간드 . 염기 . 첨가제' 6개 성분이지만 이 반응에는 2개뿐이다"
+      ],
+      "predicted_yield": null,
+      "predicted_yield_note": "이 단계에서는 수율을 예측하지 않는다"
+    },
+    {
+      "reaction_id": "X033",
+      "reaction_smiles": "CC(=O)O.O=[N+]([O-])c1ccc(OC2CCCCO2)cc1>>CC(=O)Nc1ccc(OC2CCCCO2)cc1",
+      "reaction_class": "C-N 결합 형성",
+      "named_reaction_top": null,
+      "yield_bert_status": "likely_out_of_domain",
+      "drfp_status": "likely_out_of_domain",
+      "status_basis": "두 모델 모두 Dreher-Doyle Buchwald-Hartwig 데이터로 학습되어 적용 범위가 같다",
+      "screening_answers": {
+        "reaction_type_in_training_scope": false,
+        "electrophile_smiles": null,
+        "max_tanimoto_to_training_aryl_halides": null,
+        "nearest_training_aryl_halide": null,
+        "electrophile_has_ortho_substituent": null,
+        "training_set_has_ortho_substituted_substrate": false,
+        "substrate_contains_sulfur": false,
+        "contains_training_fixed_amine": false,
+        "input_component_count": 2,
+        "training_input_component_count": 6,
+        "input_schema_match": false,
+        "missing_required_inputs": [
+          "Pd 촉매",
+          "리간드",
+          "염기",
+          "첨가제"
+        ],
+        "required_inputs_available": false,
+        "reviewable_after_condition_prediction": false
+      },
+      "limitation_reasons": [
+        "학습 데이터의 반응 유형(Buchwald-Hartwig C-N 교차결합)과 다르다 (이 반응: C-N 결합 형성)",
+        "학습 데이터의 아민은 4-메틸아닐린(Cc1ccc(N)cc1)으로 고정되어 있으나 이 반응의 아민은 다르다",
+        "학습 입력은 '아릴 할로젠화물 . 아민 . Pd 촉매 . 리간드 . 염기 . 첨가제' 6개 성분이지만 이 반응에는 2개뿐이다"
+      ],
+      "predicted_yield": null,
+      "predicted_yield_note": "이 단계에서는 수율을 예측하지 않는다"
+    },
+    {
+      "reaction_id": "X034",
+      "reaction_smiles": "CC(=O)Cl.O=[N+]([O-])c1ccc(OC2CCCCO2)cc1>>CC(=O)Nc1ccc(OC2CCCCO2)cc1",
+      "reaction_class": "C-N 결합 형성",
+      "named_reaction_top": null,
+      "yield_bert_status": "missing_required_inputs",
+      "drfp_status": "missing_required_inputs",
+      "status_basis": "두 모델 모두 Dreher-Doyle Buchwald-Hartwig 데이터로 학습되어 적용 범위가 같다",
+      "screening_answers": {
+        "reaction_type_in_training_scope": true,
+        "electrophile_smiles": null,
+        "max_tanimoto_to_training_aryl_halides": null,
+        "nearest_training_aryl_halide": null,
+        "electrophile_has_ortho_substituent": null,
+        "training_set_has_ortho_substituted_substrate": false,
+        "substrate_contains_sulfur": false,
+        "contains_training_fixed_amine": false,
+        "input_component_count": 2,
+        "training_input_component_count": 6,
+        "input_schema_match": false,
+        "missing_required_inputs": [
+          "Pd 촉매",
+          "리간드",
+          "염기",
+          "첨가제"
+        ],
+        "required_inputs_available": false,
+        "reviewable_after_condition_prediction": true
+      },
+      "limitation_reasons": [
+        "학습 데이터의 아민은 4-메틸아닐린(Cc1ccc(N)cc1)으로 고정되어 있으나 이 반응의 아민은 다르다",
+        "학습 입력은 '아릴 할로젠화물 . 아민 . Pd 촉매 . 리간드 . 염기 . 첨가제' 6개 성분이지만 이 반응에는 2개뿐이다"
+      ],
+      "predicted_yield": null,
+      "predicted_yield_note": "이 단계에서는 수율을 예측하지 않는다"
+    },
+    {
+      "reaction_id": "X035",
+      "reaction_smiles": "CC(N)=O.O=C(Oc1ccc(Br)cc1)c1ccccc1>>CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1",
+      "reaction_class": "C-N 결합 형성",
+      "named_reaction_top": "Buchwald-Hartwig amination (Pd 촉매 C-N 교차결합)",
+      "yield_bert_status": "missing_required_inputs",
+      "drfp_status": "missing_required_inputs",
+      "status_basis": "두 모델 모두 Dreher-Doyle Buchwald-Hartwig 데이터로 학습되어 적용 범위가 같다",
+      "screening_answers": {
+        "reaction_type_in_training_scope": true,
+        "electrophile_smiles": "O=C(Oc1ccc(Br)cc1)c1ccccc1",
+        "max_tanimoto_to_training_aryl_halides": null,
+        "nearest_training_aryl_halide": null,
+        "electrophile_has_ortho_substituent": false,
+        "training_set_has_ortho_substituted_substrate": false,
+        "substrate_contains_sulfur": false,
+        "contains_training_fixed_amine": false,
+        "input_component_count": 2,
+        "training_input_component_count": 6,
+        "input_schema_match": false,
+        "missing_required_inputs": [
+          "Pd 촉매",
+          "리간드",
+          "염기",
+          "첨가제"
+        ],
+        "required_inputs_available": false,
+        "reviewable_after_condition_prediction": true
+      },
+      "limitation_reasons": [
+        "학습 데이터의 아민은 4-메틸아닐린(Cc1ccc(N)cc1)으로 고정되어 있으나 이 반응의 아민은 다르다",
+        "학습 입력은 '아릴 할로젠화물 . 아민 . Pd 촉매 . 리간드 . 염기 . 첨가제' 6개 성분이지만 이 반응에는 2개뿐이다"
+      ],
+      "predicted_yield": null,
+      "predicted_yield_note": "이 단계에서는 수율을 예측하지 않는다"
+    },
+    {
+      "reaction_id": "X036",
+      "reaction_smiles": "O=C(Cl)c1ccccc1.Oc1ccc(Br)cc1>>O=C(Oc1ccc(Br)cc1)c1ccccc1",
+      "reaction_class": "C-O 결합 형성",
+      "named_reaction_top": null,
+      "yield_bert_status": "likely_out_of_domain",
+      "drfp_status": "likely_out_of_domain",
+      "status_basis": "두 모델 모두 Dreher-Doyle Buchwald-Hartwig 데이터로 학습되어 적용 범위가 같다",
+      "screening_answers": {
+        "reaction_type_in_training_scope": false,
+        "electrophile_smiles": "Oc1ccc(Br)cc1",
+        "max_tanimoto_to_training_aryl_halides": null,
+        "nearest_training_aryl_halide": null,
+        "electrophile_has_ortho_substituent": false,
+        "training_set_has_ortho_substituted_substrate": false,
+        "substrate_contains_sulfur": false,
+        "contains_training_fixed_amine": false,
+        "input_component_count": 2,
+        "training_input_component_count": 6,
+        "input_schema_match": false,
+        "missing_required_inputs": [
+          "Pd 촉매",
+          "리간드",
+          "염기",
+          "첨가제"
+        ],
+        "required_inputs_available": false,
+        "reviewable_after_condition_prediction": false
+      },
+      "limitation_reasons": [
+        "학습 데이터의 반응 유형(Buchwald-Hartwig C-N 교차결합)과 다르다 (이 반응: C-O 결합 형성)",
+        "학습 데이터의 아민은 4-메틸아닐린(Cc1ccc(N)cc1)으로 고정되어 있으나 이 반응의 아민은 다르다",
+        "학습 입력은 '아릴 할로젠화물 . 아민 . Pd 촉매 . 리간드 . 염기 . 첨가제' 6개 성분이지만 이 반응에는 2개뿐이다"
+      ],
+      "predicted_yield": null,
+      "predicted_yield_note": "이 단계에서는 수율을 예측하지 않는다"
+    },
+    {
+      "reaction_id": "X037",
+      "reaction_smiles": "CC(=O)OC(C)=O.Nc1ccc(OC2CCCCO2)cc1>>CC(=O)Nc1ccc(OC2CCCCO2)cc1",
+      "reaction_class": "C-N 결합 형성",
+      "named_reaction_top": null,
+      "yield_bert_status": "likely_out_of_domain",
+      "drfp_status": "likely_out_of_domain",
+      "status_basis": "두 모델 모두 Dreher-Doyle Buchwald-Hartwig 데이터로 학습되어 적용 범위가 같다",
+      "screening_answers": {
+        "reaction_type_in_training_scope": false,
+        "electrophile_smiles": null,
+        "max_tanimoto_to_training_aryl_halides": null,
+        "nearest_training_aryl_halide": null,
+        "electrophile_has_ortho_substituent": null,
+        "training_set_has_ortho_substituted_substrate": false,
+        "substrate_contains_sulfur": false,
+        "contains_training_fixed_amine": false,
+        "input_component_count": 2,
+        "training_input_component_count": 6,
+        "input_schema_match": false,
+        "missing_required_inputs": [
+          "Pd 촉매",
+          "리간드",
+          "염기",
+          "첨가제"
+        ],
+        "required_inputs_available": false,
+        "reviewable_after_condition_prediction": false
+      },
+      "limitation_reasons": [
+        "학습 데이터의 반응 유형(Buchwald-Hartwig C-N 교차결합)과 다르다 (이 반응: C-N 결합 형성)",
+        "학습 데이터의 아민은 4-메틸아닐린(Cc1ccc(N)cc1)으로 고정되어 있으나 이 반응의 아민은 다르다",
+        "학습 입력은 '아릴 할로젠화물 . 아민 . Pd 촉매 . 리간드 . 염기 . 첨가제' 6개 성분이지만 이 반응에는 2개뿐이다"
+      ],
+      "predicted_yield": null,
+      "predicted_yield_note": "이 단계에서는 수율을 예측하지 않는다"
+    },
+    {
+      "reaction_id": "X038",
+      "reaction_smiles": "O=[N+]([O-])c1ccc(OC2CCCCO2)cc1>>Nc1ccc(OC2CCCCO2)cc1",
+      "reaction_class": "작용기 변환",
+      "named_reaction_top": null,
+      "yield_bert_status": "likely_out_of_domain",
+      "drfp_status": "likely_out_of_domain",
+      "status_basis": "두 모델 모두 Dreher-Doyle Buchwald-Hartwig 데이터로 학습되어 적용 범위가 같다",
+      "screening_answers": {
+        "reaction_type_in_training_scope": false,
+        "electrophile_smiles": null,
+        "max_tanimoto_to_training_aryl_halides": null,
+        "nearest_training_aryl_halide": null,
+        "electrophile_has_ortho_substituent": null,
+        "training_set_has_ortho_substituted_substrate": false,
+        "substrate_contains_sulfur": false,
+        "contains_training_fixed_amine": false,
+        "input_component_count": 1,
+        "training_input_component_count": 6,
+        "input_schema_match": false,
+        "missing_required_inputs": [
+          "Pd 촉매",
+          "리간드",
+          "염기",
+          "첨가제"
+        ],
+        "required_inputs_available": false,
+        "reviewable_after_condition_prediction": false
+      },
+      "limitation_reasons": [
+        "학습 데이터의 반응 유형(Buchwald-Hartwig C-N 교차결합)과 다르다 (이 반응: 작용기 변환)",
+        "학습 데이터의 아민은 4-메틸아닐린(Cc1ccc(N)cc1)으로 고정되어 있으나 이 반응의 아민은 다르다",
+        "학습 입력은 '아릴 할로젠화물 . 아민 . Pd 촉매 . 리간드 . 염기 . 첨가제' 6개 성분이지만 이 반응에는 1개뿐이다"
+      ],
+      "predicted_yield": null,
+      "predicted_yield_note": "이 단계에서는 수율을 예측하지 않는다"
+    },
+    {
+      "reaction_id": "X039",
+      "reaction_smiles": "CC(=O)Cl.Nc1ccc(OC2CCCCO2)cc1>>CC(=O)Nc1ccc(OC2CCCCO2)cc1",
+      "reaction_class": "C-N 결합 형성",
+      "named_reaction_top": null,
+      "yield_bert_status": "missing_required_inputs",
+      "drfp_status": "missing_required_inputs",
+      "status_basis": "두 모델 모두 Dreher-Doyle Buchwald-Hartwig 데이터로 학습되어 적용 범위가 같다",
+      "screening_answers": {
+        "reaction_type_in_training_scope": true,
+        "electrophile_smiles": null,
+        "max_tanimoto_to_training_aryl_halides": null,
+        "nearest_training_aryl_halide": null,
+        "electrophile_has_ortho_substituent": null,
+        "training_set_has_ortho_substituted_substrate": false,
+        "substrate_contains_sulfur": false,
+        "contains_training_fixed_amine": false,
+        "input_component_count": 2,
+        "training_input_component_count": 6,
+        "input_schema_match": false,
+        "missing_required_inputs": [
+          "Pd 촉매",
+          "리간드",
+          "염기",
+          "첨가제"
+        ],
+        "required_inputs_available": false,
+        "reviewable_after_condition_prediction": true
+      },
+      "limitation_reasons": [
+        "학습 데이터의 아민은 4-메틸아닐린(Cc1ccc(N)cc1)으로 고정되어 있으나 이 반응의 아민은 다르다",
+        "학습 입력은 '아릴 할로젠화물 . 아민 . Pd 촉매 . 리간드 . 염기 . 첨가제' 6개 성분이지만 이 반응에는 2개뿐이다"
+      ],
+      "predicted_yield": null,
+      "predicted_yield_note": "이 단계에서는 수율을 예측하지 않는다"
+    },
+    {
+      "reaction_id": "X040",
+      "reaction_smiles": "CC(=O)O.Nc1ccc(OC2CCCCO2)cc1>>CC(=O)Nc1ccc(OC2CCCCO2)cc1",
+      "reaction_class": "C-N 결합 형성",
+      "named_reaction_top": null,
+      "yield_bert_status": "likely_out_of_domain",
+      "drfp_status": "likely_out_of_domain",
+      "status_basis": "두 모델 모두 Dreher-Doyle Buchwald-Hartwig 데이터로 학습되어 적용 범위가 같다",
+      "screening_answers": {
+        "reaction_type_in_training_scope": false,
+        "electrophile_smiles": null,
+        "max_tanimoto_to_training_aryl_halides": null,
+        "nearest_training_aryl_halide": null,
+        "electrophile_has_ortho_substituent": null,
+        "training_set_has_ortho_substituted_substrate": false,
+        "substrate_contains_sulfur": false,
+        "contains_training_fixed_amine": false,
+        "input_component_count": 2,
+        "training_input_component_count": 6,
+        "input_schema_match": false,
+        "missing_required_inputs": [
+          "Pd 촉매",
+          "리간드",
+          "염기",
+          "첨가제"
+        ],
+        "required_inputs_available": false,
+        "reviewable_after_condition_prediction": false
+      },
+      "limitation_reasons": [
+        "학습 데이터의 반응 유형(Buchwald-Hartwig C-N 교차결합)과 다르다 (이 반응: C-N 결합 형성)",
+        "학습 데이터의 아민은 4-메틸아닐린(Cc1ccc(N)cc1)으로 고정되어 있으나 이 반응의 아민은 다르다",
+        "학습 입력은 '아릴 할로젠화물 . 아민 . Pd 촉매 . 리간드 . 염기 . 첨가제' 6개 성분이지만 이 반응에는 2개뿐이다"
+      ],
+      "predicted_yield": null,
+      "predicted_yield_note": "이 단계에서는 수율을 예측하지 않는다"
+    },
+    {
+      "reaction_id": "X041",
+      "reaction_smiles": "CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1N>>CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1",
+      "reaction_class": "작용기 변환",
+      "named_reaction_top": null,
+      "yield_bert_status": "likely_out_of_domain",
+      "drfp_status": "likely_out_of_domain",
+      "status_basis": "두 모델 모두 Dreher-Doyle Buchwald-Hartwig 데이터로 학습되어 적용 범위가 같다",
+      "screening_answers": {
+        "reaction_type_in_training_scope": false,
+        "electrophile_smiles": null,
+        "max_tanimoto_to_training_aryl_halides": null,
+        "nearest_training_aryl_halide": null,
+        "electrophile_has_ortho_substituent": null,
+        "training_set_has_ortho_substituted_substrate": false,
+        "substrate_contains_sulfur": false,
+        "contains_training_fixed_amine": false,
+        "input_component_count": 1,
+        "training_input_component_count": 6,
+        "input_schema_match": false,
+        "missing_required_inputs": [
+          "Pd 촉매",
+          "리간드",
+          "염기",
+          "첨가제"
+        ],
+        "required_inputs_available": false,
+        "reviewable_after_condition_prediction": false
+      },
+      "limitation_reasons": [
+        "학습 데이터의 반응 유형(Buchwald-Hartwig C-N 교차결합)과 다르다 (이 반응: 작용기 변환)",
+        "학습 데이터의 아민은 4-메틸아닐린(Cc1ccc(N)cc1)으로 고정되어 있으나 이 반응의 아민은 다르다",
+        "학습 입력은 '아릴 할로젠화물 . 아민 . Pd 촉매 . 리간드 . 염기 . 첨가제' 6개 성분이지만 이 반응에는 1개뿐이다"
+      ],
+      "predicted_yield": null,
+      "predicted_yield_note": "이 단계에서는 수율을 예측하지 않는다"
+    },
+    {
+      "reaction_id": "X042",
+      "reaction_smiles": "CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1[N+](=O)[O-]>>CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1N",
+      "reaction_class": "작용기 변환",
+      "named_reaction_top": null,
+      "yield_bert_status": "likely_out_of_domain",
+      "drfp_status": "likely_out_of_domain",
+      "status_basis": "두 모델 모두 Dreher-Doyle Buchwald-Hartwig 데이터로 학습되어 적용 범위가 같다",
+      "screening_answers": {
+        "reaction_type_in_training_scope": false,
+        "electrophile_smiles": null,
+        "max_tanimoto_to_training_aryl_halides": null,
+        "nearest_training_aryl_halide": null,
+        "electrophile_has_ortho_substituent": null,
+        "training_set_has_ortho_substituted_substrate": false,
+        "substrate_contains_sulfur": false,
+        "contains_training_fixed_amine": false,
+        "input_component_count": 1,
+        "training_input_component_count": 6,
+        "input_schema_match": false,
+        "missing_required_inputs": [
+          "Pd 촉매",
+          "리간드",
+          "염기",
+          "첨가제"
+        ],
+        "required_inputs_available": false,
+        "reviewable_after_condition_prediction": false
+      },
+      "limitation_reasons": [
+        "학습 데이터의 반응 유형(Buchwald-Hartwig C-N 교차결합)과 다르다 (이 반응: 작용기 변환)",
+        "학습 데이터의 아민은 4-메틸아닐린(Cc1ccc(N)cc1)으로 고정되어 있으나 이 반응의 아민은 다르다",
+        "학습 입력은 '아릴 할로젠화물 . 아민 . Pd 촉매 . 리간드 . 염기 . 첨가제' 6개 성분이지만 이 반응에는 1개뿐이다"
+      ],
+      "predicted_yield": null,
+      "predicted_yield_note": "이 단계에서는 수율을 예측하지 않는다"
+    },
+    {
+      "reaction_id": "X043",
+      "reaction_smiles": "CC(=O)Nc1ccc(O)cc1[N+](=O)[O-].O=C(Cl)c1ccccc1>>CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1[N+](=O)[O-]",
+      "reaction_class": "C-O 결합 형성",
+      "named_reaction_top": null,
+      "yield_bert_status": "likely_out_of_domain",
+      "drfp_status": "likely_out_of_domain",
+      "status_basis": "두 모델 모두 Dreher-Doyle Buchwald-Hartwig 데이터로 학습되어 적용 범위가 같다",
+      "screening_answers": {
+        "reaction_type_in_training_scope": false,
+        "electrophile_smiles": null,
+        "max_tanimoto_to_training_aryl_halides": null,
+        "nearest_training_aryl_halide": null,
+        "electrophile_has_ortho_substituent": null,
+        "training_set_has_ortho_substituted_substrate": false,
+        "substrate_contains_sulfur": false,
+        "contains_training_fixed_amine": false,
+        "input_component_count": 2,
+        "training_input_component_count": 6,
+        "input_schema_match": false,
+        "missing_required_inputs": [
+          "Pd 촉매",
+          "리간드",
+          "염기",
+          "첨가제"
+        ],
+        "required_inputs_available": false,
+        "reviewable_after_condition_prediction": false
+      },
+      "limitation_reasons": [
+        "학습 데이터의 반응 유형(Buchwald-Hartwig C-N 교차결합)과 다르다 (이 반응: C-O 결합 형성)",
+        "학습 데이터의 아민은 4-메틸아닐린(Cc1ccc(N)cc1)으로 고정되어 있으나 이 반응의 아민은 다르다",
+        "학습 입력은 '아릴 할로젠화물 . 아민 . Pd 촉매 . 리간드 . 염기 . 첨가제' 6개 성분이지만 이 반응에는 2개뿐이다"
+      ],
+      "predicted_yield": null,
+      "predicted_yield_note": "이 단계에서는 수율을 예측하지 않는다"
+    },
+    {
+      "reaction_id": "X044",
+      "reaction_smiles": "CC(=O)Nc1ccc(OC(=O)c2ccccc2)c(N)c1>>CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1",
+      "reaction_class": "작용기 변환",
+      "named_reaction_top": null,
+      "yield_bert_status": "likely_out_of_domain",
+      "drfp_status": "likely_out_of_domain",
+      "status_basis": "두 모델 모두 Dreher-Doyle Buchwald-Hartwig 데이터로 학습되어 적용 범위가 같다",
+      "screening_answers": {
+        "reaction_type_in_training_scope": false,
+        "electrophile_smiles": null,
+        "max_tanimoto_to_training_aryl_halides": null,
+        "nearest_training_aryl_halide": null,
+        "electrophile_has_ortho_substituent": null,
+        "training_set_has_ortho_substituted_substrate": false,
+        "substrate_contains_sulfur": false,
+        "contains_training_fixed_amine": false,
+        "input_component_count": 1,
+        "training_input_component_count": 6,
+        "input_schema_match": false,
+        "missing_required_inputs": [
+          "Pd 촉매",
+          "리간드",
+          "염기",
+          "첨가제"
+        ],
+        "required_inputs_available": false,
+        "reviewable_after_condition_prediction": false
+      },
+      "limitation_reasons": [
+        "학습 데이터의 반응 유형(Buchwald-Hartwig C-N 교차결합)과 다르다 (이 반응: 작용기 변환)",
+        "학습 데이터의 아민은 4-메틸아닐린(Cc1ccc(N)cc1)으로 고정되어 있으나 이 반응의 아민은 다르다",
+        "학습 입력은 '아릴 할로젠화물 . 아민 . Pd 촉매 . 리간드 . 염기 . 첨가제' 6개 성분이지만 이 반응에는 1개뿐이다"
+      ],
+      "predicted_yield": null,
+      "predicted_yield_note": "이 단계에서는 수율을 예측하지 않는다"
+    },
+    {
+      "reaction_id": "X045",
+      "reaction_smiles": "CC(=O)Nc1ccc(OC(=O)c2ccccc2)c([N+](=O)[O-])c1>>CC(=O)Nc1ccc(OC(=O)c2ccccc2)c(N)c1",
+      "reaction_class": "작용기 변환",
+      "named_reaction_top": null,
+      "yield_bert_status": "likely_out_of_domain",
+      "drfp_status": "likely_out_of_domain",
+      "status_basis": "두 모델 모두 Dreher-Doyle Buchwald-Hartwig 데이터로 학습되어 적용 범위가 같다",
+      "screening_answers": {
+        "reaction_type_in_training_scope": false,
+        "electrophile_smiles": null,
+        "max_tanimoto_to_training_aryl_halides": null,
+        "nearest_training_aryl_halide": null,
+        "electrophile_has_ortho_substituent": null,
+        "training_set_has_ortho_substituted_substrate": false,
+        "substrate_contains_sulfur": false,
+        "contains_training_fixed_amine": false,
+        "input_component_count": 1,
+        "training_input_component_count": 6,
+        "input_schema_match": false,
+        "missing_required_inputs": [
+          "Pd 촉매",
+          "리간드",
+          "염기",
+          "첨가제"
+        ],
+        "required_inputs_available": false,
+        "reviewable_after_condition_prediction": false
+      },
+      "limitation_reasons": [
+        "학습 데이터의 반응 유형(Buchwald-Hartwig C-N 교차결합)과 다르다 (이 반응: 작용기 변환)",
+        "학습 데이터의 아민은 4-메틸아닐린(Cc1ccc(N)cc1)으로 고정되어 있으나 이 반응의 아민은 다르다",
+        "학습 입력은 '아릴 할로젠화물 . 아민 . Pd 촉매 . 리간드 . 염기 . 첨가제' 6개 성분이지만 이 반응에는 1개뿐이다"
+      ],
+      "predicted_yield": null,
+      "predicted_yield_note": "이 단계에서는 수율을 예측하지 않는다"
+    },
+    {
+      "reaction_id": "X046",
+      "reaction_smiles": "CC(=O)Nc1ccc(O)c([N+](=O)[O-])c1.O=C(Cl)c1ccccc1>>CC(=O)Nc1ccc(OC(=O)c2ccccc2)c([N+](=O)[O-])c1",
+      "reaction_class": "C-O 결합 형성",
+      "named_reaction_top": null,
+      "yield_bert_status": "likely_out_of_domain",
+      "drfp_status": "likely_out_of_domain",
+      "status_basis": "두 모델 모두 Dreher-Doyle Buchwald-Hartwig 데이터로 학습되어 적용 범위가 같다",
+      "screening_answers": {
+        "reaction_type_in_training_scope": false,
+        "electrophile_smiles": null,
+        "max_tanimoto_to_training_aryl_halides": null,
+        "nearest_training_aryl_halide": null,
+        "electrophile_has_ortho_substituent": null,
+        "training_set_has_ortho_substituted_substrate": false,
+        "substrate_contains_sulfur": false,
+        "contains_training_fixed_amine": false,
+        "input_component_count": 2,
+        "training_input_component_count": 6,
+        "input_schema_match": false,
+        "missing_required_inputs": [
+          "Pd 촉매",
+          "리간드",
+          "염기",
+          "첨가제"
+        ],
+        "required_inputs_available": false,
+        "reviewable_after_condition_prediction": false
+      },
+      "limitation_reasons": [
+        "학습 데이터의 반응 유형(Buchwald-Hartwig C-N 교차결합)과 다르다 (이 반응: C-O 결합 형성)",
+        "학습 데이터의 아민은 4-메틸아닐린(Cc1ccc(N)cc1)으로 고정되어 있으나 이 반응의 아민은 다르다",
+        "학습 입력은 '아릴 할로젠화물 . 아민 . Pd 촉매 . 리간드 . 염기 . 첨가제' 6개 성분이지만 이 반응에는 2개뿐이다"
+      ],
+      "predicted_yield": null,
+      "predicted_yield_note": "이 단계에서는 수율을 예측하지 않는다"
+    },
+    {
+      "reaction_id": "X047",
+      "reaction_smiles": "CC(=O)Nc1ccc(OCc2ccccc2)cc1Br>>CC(=O)Nc1ccc(O)cc1Br",
+      "reaction_class": "작용기 변환",
+      "named_reaction_top": null,
+      "yield_bert_status": "likely_out_of_domain",
+      "drfp_status": "likely_out_of_domain",
+      "status_basis": "두 모델 모두 Dreher-Doyle Buchwald-Hartwig 데이터로 학습되어 적용 범위가 같다",
+      "screening_answers": {
+        "reaction_type_in_training_scope": false,
+        "electrophile_smiles": "CC(=O)Nc1ccc(OCc2ccccc2)cc1Br",
+        "max_tanimoto_to_training_aryl_halides": null,
+        "nearest_training_aryl_halide": null,
+        "electrophile_has_ortho_substituent": true,
+        "training_set_has_ortho_substituted_substrate": false,
+        "substrate_contains_sulfur": false,
+        "contains_training_fixed_amine": false,
+        "input_component_count": 1,
+        "training_input_component_count": 6,
+        "input_schema_match": false,
+        "missing_required_inputs": [
+          "Pd 촉매",
+          "리간드",
+          "염기",
+          "첨가제"
+        ],
+        "required_inputs_available": false,
+        "reviewable_after_condition_prediction": false
+      },
+      "limitation_reasons": [
+        "학습 데이터의 반응 유형(Buchwald-Hartwig C-N 교차결합)과 다르다 (이 반응: 작용기 변환)",
+        "친전자체가 ortho 치환되어 있다. 학습 데이터의 아릴 할로젠화물에는 ortho 치환 기질이 없다",
+        "학습 데이터의 아민은 4-메틸아닐린(Cc1ccc(N)cc1)으로 고정되어 있으나 이 반응의 아민은 다르다",
+        "학습 입력은 '아릴 할로젠화물 . 아민 . Pd 촉매 . 리간드 . 염기 . 첨가제' 6개 성분이지만 이 반응에는 1개뿐이다"
+      ],
+      "predicted_yield": null,
+      "predicted_yield_note": "이 단계에서는 수율을 예측하지 않는다"
+    },
+    {
+      "reaction_id": "X048",
+      "reaction_smiles": "CC(=O)Cl.Nc1ccc(OCc2ccccc2)cc1Br>>CC(=O)Nc1ccc(OCc2ccccc2)cc1Br",
+      "reaction_class": "C-N 결합 형성",
+      "named_reaction_top": null,
+      "yield_bert_status": "likely_out_of_domain",
+      "drfp_status": "likely_out_of_domain",
+      "status_basis": "두 모델 모두 Dreher-Doyle Buchwald-Hartwig 데이터로 학습되어 적용 범위가 같다",
+      "screening_answers": {
+        "reaction_type_in_training_scope": true,
+        "electrophile_smiles": "Nc1ccc(OCc2ccccc2)cc1Br",
+        "max_tanimoto_to_training_aryl_halides": null,
+        "nearest_training_aryl_halide": null,
+        "electrophile_has_ortho_substituent": true,
+        "training_set_has_ortho_substituted_substrate": false,
+        "substrate_contains_sulfur": false,
+        "contains_training_fixed_amine": false,
+        "input_component_count": 2,
+        "training_input_component_count": 6,
+        "input_schema_match": false,
+        "missing_required_inputs": [
+          "Pd 촉매",
+          "리간드",
+          "염기",
+          "첨가제"
+        ],
+        "required_inputs_available": false,
+        "reviewable_after_condition_prediction": true
+      },
+      "limitation_reasons": [
+        "친전자체가 ortho 치환되어 있다. 학습 데이터의 아릴 할로젠화물에는 ortho 치환 기질이 없다",
+        "학습 데이터의 아민은 4-메틸아닐린(Cc1ccc(N)cc1)으로 고정되어 있으나 이 반응의 아민은 다르다",
+        "학습 입력은 '아릴 할로젠화물 . 아민 . Pd 촉매 . 리간드 . 염기 . 첨가제' 6개 성분이지만 이 반응에는 2개뿐이다"
+      ],
+      "predicted_yield": null,
+      "predicted_yield_note": "이 단계에서는 수율을 예측하지 않는다"
+    },
+    {
+      "reaction_id": "X049",
+      "reaction_smiles": "O=[N+]([O-])c1ccc(OCc2ccccc2)cc1Br>>Nc1ccc(OCc2ccccc2)cc1Br",
+      "reaction_class": "작용기 변환",
+      "named_reaction_top": null,
+      "yield_bert_status": "likely_out_of_domain",
+      "drfp_status": "likely_out_of_domain",
+      "status_basis": "두 모델 모두 Dreher-Doyle Buchwald-Hartwig 데이터로 학습되어 적용 범위가 같다",
+      "screening_answers": {
+        "reaction_type_in_training_scope": false,
+        "electrophile_smiles": "O=[N+]([O-])c1ccc(OCc2ccccc2)cc1Br",
+        "max_tanimoto_to_training_aryl_halides": null,
+        "nearest_training_aryl_halide": null,
+        "electrophile_has_ortho_substituent": true,
+        "training_set_has_ortho_substituted_substrate": false,
+        "substrate_contains_sulfur": false,
+        "contains_training_fixed_amine": false,
+        "input_component_count": 1,
+        "training_input_component_count": 6,
+        "input_schema_match": false,
+        "missing_required_inputs": [
+          "Pd 촉매",
+          "리간드",
+          "염기",
+          "첨가제"
+        ],
+        "required_inputs_available": false,
+        "reviewable_after_condition_prediction": false
+      },
+      "limitation_reasons": [
+        "학습 데이터의 반응 유형(Buchwald-Hartwig C-N 교차결합)과 다르다 (이 반응: 작용기 변환)",
+        "친전자체가 ortho 치환되어 있다. 학습 데이터의 아릴 할로젠화물에는 ortho 치환 기질이 없다",
+        "학습 데이터의 아민은 4-메틸아닐린(Cc1ccc(N)cc1)으로 고정되어 있으나 이 반응의 아민은 다르다",
+        "학습 입력은 '아릴 할로젠화물 . 아민 . Pd 촉매 . 리간드 . 염기 . 첨가제' 6개 성분이지만 이 반응에는 1개뿐이다"
+      ],
+      "predicted_yield": null,
+      "predicted_yield_note": "이 단계에서는 수율을 예측하지 않는다"
+    },
+    {
+      "reaction_id": "X050",
+      "reaction_smiles": "O=[N+]([O-])c1ccc(F)cc1Br.OCc1ccccc1>>O=[N+]([O-])c1ccc(OCc2ccccc2)cc1Br",
+      "reaction_class": "C-O 결합 형성",
+      "named_reaction_top": null,
+      "yield_bert_status": "likely_out_of_domain",
+      "drfp_status": "likely_out_of_domain",
+      "status_basis": "두 모델 모두 Dreher-Doyle Buchwald-Hartwig 데이터로 학습되어 적용 범위가 같다",
+      "screening_answers": {
+        "reaction_type_in_training_scope": false,
+        "electrophile_smiles": "O=[N+]([O-])c1ccc(F)cc1Br",
+        "max_tanimoto_to_training_aryl_halides": null,
+        "nearest_training_aryl_halide": null,
+        "electrophile_has_ortho_substituent": true,
+        "training_set_has_ortho_substituted_substrate": false,
+        "substrate_contains_sulfur": false,
+        "contains_training_fixed_amine": false,
+        "input_component_count": 2,
+        "training_input_component_count": 6,
+        "input_schema_match": false,
+        "missing_required_inputs": [
+          "Pd 촉매",
+          "리간드",
+          "염기",
+          "첨가제"
+        ],
+        "required_inputs_available": false,
+        "reviewable_after_condition_prediction": false
+      },
+      "limitation_reasons": [
+        "학습 데이터의 반응 유형(Buchwald-Hartwig C-N 교차결합)과 다르다 (이 반응: C-O 결합 형성)",
+        "친전자체가 ortho 치환되어 있다. 학습 데이터의 아릴 할로젠화물에는 ortho 치환 기질이 없다",
+        "학습 데이터의 아민은 4-메틸아닐린(Cc1ccc(N)cc1)으로 고정되어 있으나 이 반응의 아민은 다르다",
+        "학습 입력은 '아릴 할로젠화물 . 아민 . Pd 촉매 . 리간드 . 염기 . 첨가제' 6개 성분이지만 이 반응에는 2개뿐이다"
+      ],
+      "predicted_yield": null,
+      "predicted_yield_note": "이 단계에서는 수율을 예측하지 않는다"
+    },
+    {
+      "reaction_id": "X051",
+      "reaction_smiles": "CC(=O)Nc1ccc(OC(=O)c2ccc(N)cc2)cc1>>CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1",
+      "reaction_class": "작용기 변환",
+      "named_reaction_top": null,
+      "yield_bert_status": "likely_out_of_domain",
+      "drfp_status": "likely_out_of_domain",
+      "status_basis": "두 모델 모두 Dreher-Doyle Buchwald-Hartwig 데이터로 학습되어 적용 범위가 같다",
+      "screening_answers": {
+        "reaction_type_in_training_scope": false,
+        "electrophile_smiles": null,
+        "max_tanimoto_to_training_aryl_halides": null,
+        "nearest_training_aryl_halide": null,
+        "electrophile_has_ortho_substituent": null,
+        "training_set_has_ortho_substituted_substrate": false,
+        "substrate_contains_sulfur": false,
+        "contains_training_fixed_amine": false,
+        "input_component_count": 1,
+        "training_input_component_count": 6,
+        "input_schema_match": false,
+        "missing_required_inputs": [
+          "Pd 촉매",
+          "리간드",
+          "염기",
+          "첨가제"
+        ],
+        "required_inputs_available": false,
+        "reviewable_after_condition_prediction": false
+      },
+      "limitation_reasons": [
+        "학습 데이터의 반응 유형(Buchwald-Hartwig C-N 교차결합)과 다르다 (이 반응: 작용기 변환)",
+        "학습 데이터의 아민은 4-메틸아닐린(Cc1ccc(N)cc1)으로 고정되어 있으나 이 반응의 아민은 다르다",
+        "학습 입력은 '아릴 할로젠화물 . 아민 . Pd 촉매 . 리간드 . 염기 . 첨가제' 6개 성분이지만 이 반응에는 1개뿐이다"
+      ],
+      "predicted_yield": null,
+      "predicted_yield_note": "이 단계에서는 수율을 예측하지 않는다"
+    },
+    {
+      "reaction_id": "X052",
+      "reaction_smiles": "CC(=O)Nc1ccc(OC(=O)c2ccc([N+](=O)[O-])cc2)cc1>>CC(=O)Nc1ccc(OC(=O)c2ccc(N)cc2)cc1",
+      "reaction_class": "작용기 변환",
+      "named_reaction_top": null,
+      "yield_bert_status": "likely_out_of_domain",
+      "drfp_status": "likely_out_of_domain",
+      "status_basis": "두 모델 모두 Dreher-Doyle Buchwald-Hartwig 데이터로 학습되어 적용 범위가 같다",
+      "screening_answers": {
+        "reaction_type_in_training_scope": false,
+        "electrophile_smiles": null,
+        "max_tanimoto_to_training_aryl_halides": null,
+        "nearest_training_aryl_halide": null,
+        "electrophile_has_ortho_substituent": null,
+        "training_set_has_ortho_substituted_substrate": false,
+        "substrate_contains_sulfur": false,
+        "contains_training_fixed_amine": false,
+        "input_component_count": 1,
+        "training_input_component_count": 6,
+        "input_schema_match": false,
+        "missing_required_inputs": [
+          "Pd 촉매",
+          "리간드",
+          "염기",
+          "첨가제"
+        ],
+        "required_inputs_available": false,
+        "reviewable_after_condition_prediction": false
+      },
+      "limitation_reasons": [
+        "학습 데이터의 반응 유형(Buchwald-Hartwig C-N 교차결합)과 다르다 (이 반응: 작용기 변환)",
+        "학습 데이터의 아민은 4-메틸아닐린(Cc1ccc(N)cc1)으로 고정되어 있으나 이 반응의 아민은 다르다",
+        "학습 입력은 '아릴 할로젠화물 . 아민 . Pd 촉매 . 리간드 . 염기 . 첨가제' 6개 성분이지만 이 반응에는 1개뿐이다"
+      ],
+      "predicted_yield": null,
+      "predicted_yield_note": "이 단계에서는 수율을 예측하지 않는다"
+    },
+    {
+      "reaction_id": "X053",
+      "reaction_smiles": "CC(=O)OC(C)=O.Nc1ccc(OC(=O)c2ccc([N+](=O)[O-])cc2)cc1>>CC(=O)Nc1ccc(OC(=O)c2ccc([N+](=O)[O-])cc2)cc1",
+      "reaction_class": "C-N 결합 형성",
+      "named_reaction_top": null,
+      "yield_bert_status": "likely_out_of_domain",
+      "drfp_status": "likely_out_of_domain",
+      "status_basis": "두 모델 모두 Dreher-Doyle Buchwald-Hartwig 데이터로 학습되어 적용 범위가 같다",
+      "screening_answers": {
+        "reaction_type_in_training_scope": false,
+        "electrophile_smiles": null,
+        "max_tanimoto_to_training_aryl_halides": null,
+        "nearest_training_aryl_halide": null,
+        "electrophile_has_ortho_substituent": null,
+        "training_set_has_ortho_substituted_substrate": false,
+        "substrate_contains_sulfur": false,
+        "contains_training_fixed_amine": false,
+        "input_component_count": 2,
+        "training_input_component_count": 6,
+        "input_schema_match": false,
+        "missing_required_inputs": [
+          "Pd 촉매",
+          "리간드",
+          "염기",
+          "첨가제"
+        ],
+        "required_inputs_available": false,
+        "reviewable_after_condition_prediction": false
+      },
+      "limitation_reasons": [
+        "학습 데이터의 반응 유형(Buchwald-Hartwig C-N 교차결합)과 다르다 (이 반응: C-N 결합 형성)",
+        "학습 데이터의 아민은 4-메틸아닐린(Cc1ccc(N)cc1)으로 고정되어 있으나 이 반응의 아민은 다르다",
+        "학습 입력은 '아릴 할로젠화물 . 아민 . Pd 촉매 . 리간드 . 염기 . 첨가제' 6개 성분이지만 이 반응에는 2개뿐이다"
+      ],
+      "predicted_yield": null,
+      "predicted_yield_note": "이 단계에서는 수율을 예측하지 않는다"
+    },
+    {
+      "reaction_id": "X054",
+      "reaction_smiles": "Nc1ccc(O)cc1.O=C(O)c1ccc([N+](=O)[O-])cc1>>Nc1ccc(OC(=O)c2ccc([N+](=O)[O-])cc2)cc1",
+      "reaction_class": "C-O 결합 형성",
+      "named_reaction_top": null,
+      "yield_bert_status": "likely_out_of_domain",
+      "drfp_status": "likely_out_of_domain",
+      "status_basis": "두 모델 모두 Dreher-Doyle Buchwald-Hartwig 데이터로 학습되어 적용 범위가 같다",
+      "screening_answers": {
+        "reaction_type_in_training_scope": false,
+        "electrophile_smiles": null,
+        "max_tanimoto_to_training_aryl_halides": null,
+        "nearest_training_aryl_halide": null,
+        "electrophile_has_ortho_substituent": null,
+        "training_set_has_ortho_substituted_substrate": false,
+        "substrate_contains_sulfur": false,
+        "contains_training_fixed_amine": false,
+        "input_component_count": 2,
+        "training_input_component_count": 6,
+        "input_schema_match": false,
+        "missing_required_inputs": [
+          "Pd 촉매",
+          "리간드",
+          "염기",
+          "첨가제"
+        ],
+        "required_inputs_available": false,
+        "reviewable_after_condition_prediction": false
+      },
+      "limitation_reasons": [
+        "학습 데이터의 반응 유형(Buchwald-Hartwig C-N 교차결합)과 다르다 (이 반응: C-O 결합 형성)",
+        "학습 데이터의 아민은 4-메틸아닐린(Cc1ccc(N)cc1)으로 고정되어 있으나 이 반응의 아민은 다르다",
+        "학습 입력은 '아릴 할로젠화물 . 아민 . Pd 촉매 . 리간드 . 염기 . 첨가제' 6개 성분이지만 이 반응에는 2개뿐이다"
+      ],
+      "predicted_yield": null,
+      "predicted_yield_note": "이 단계에서는 수율을 예측하지 않는다"
+    },
+    {
+      "reaction_id": "X055",
+      "reaction_smiles": "CC(=O)Nc1ccc(OC(=O)c2ccccc2N)cc1>>CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1",
+      "reaction_class": "작용기 변환",
+      "named_reaction_top": null,
+      "yield_bert_status": "likely_out_of_domain",
+      "drfp_status": "likely_out_of_domain",
+      "status_basis": "두 모델 모두 Dreher-Doyle Buchwald-Hartwig 데이터로 학습되어 적용 범위가 같다",
+      "screening_answers": {
+        "reaction_type_in_training_scope": false,
+        "electrophile_smiles": null,
+        "max_tanimoto_to_training_aryl_halides": null,
+        "nearest_training_aryl_halide": null,
+        "electrophile_has_ortho_substituent": null,
+        "training_set_has_ortho_substituted_substrate": false,
+        "substrate_contains_sulfur": false,
+        "contains_training_fixed_amine": false,
+        "input_component_count": 1,
+        "training_input_component_count": 6,
+        "input_schema_match": false,
+        "missing_required_inputs": [
+          "Pd 촉매",
+          "리간드",
+          "염기",
+          "첨가제"
+        ],
+        "required_inputs_available": false,
+        "reviewable_after_condition_prediction": false
+      },
+      "limitation_reasons": [
+        "학습 데이터의 반응 유형(Buchwald-Hartwig C-N 교차결합)과 다르다 (이 반응: 작용기 변환)",
+        "학습 데이터의 아민은 4-메틸아닐린(Cc1ccc(N)cc1)으로 고정되어 있으나 이 반응의 아민은 다르다",
+        "학습 입력은 '아릴 할로젠화물 . 아민 . Pd 촉매 . 리간드 . 염기 . 첨가제' 6개 성분이지만 이 반응에는 1개뿐이다"
+      ],
+      "predicted_yield": null,
+      "predicted_yield_note": "이 단계에서는 수율을 예측하지 않는다"
+    },
+    {
+      "reaction_id": "X056",
+      "reaction_smiles": "CC(=O)Nc1ccc(OC(=O)c2ccccc2[N+](=O)[O-])cc1>>CC(=O)Nc1ccc(OC(=O)c2ccccc2N)cc1",
+      "reaction_class": "작용기 변환",
+      "named_reaction_top": null,
+      "yield_bert_status": "likely_out_of_domain",
+      "drfp_status": "likely_out_of_domain",
+      "status_basis": "두 모델 모두 Dreher-Doyle Buchwald-Hartwig 데이터로 학습되어 적용 범위가 같다",
+      "screening_answers": {
+        "reaction_type_in_training_scope": false,
+        "electrophile_smiles": null,
+        "max_tanimoto_to_training_aryl_halides": null,
+        "nearest_training_aryl_halide": null,
+        "electrophile_has_ortho_substituent": null,
+        "training_set_has_ortho_substituted_substrate": false,
+        "substrate_contains_sulfur": false,
+        "contains_training_fixed_amine": false,
+        "input_component_count": 1,
+        "training_input_component_count": 6,
+        "input_schema_match": false,
+        "missing_required_inputs": [
+          "Pd 촉매",
+          "리간드",
+          "염기",
+          "첨가제"
+        ],
+        "required_inputs_available": false,
+        "reviewable_after_condition_prediction": false
+      },
+      "limitation_reasons": [
+        "학습 데이터의 반응 유형(Buchwald-Hartwig C-N 교차결합)과 다르다 (이 반응: 작용기 변환)",
+        "학습 데이터의 아민은 4-메틸아닐린(Cc1ccc(N)cc1)으로 고정되어 있으나 이 반응의 아민은 다르다",
+        "학습 입력은 '아릴 할로젠화물 . 아민 . Pd 촉매 . 리간드 . 염기 . 첨가제' 6개 성분이지만 이 반응에는 1개뿐이다"
+      ],
+      "predicted_yield": null,
+      "predicted_yield_note": "이 단계에서는 수율을 예측하지 않는다"
+    },
+    {
+      "reaction_id": "X057",
+      "reaction_smiles": "CC(=O)Cl.Nc1ccc(OC(=O)c2ccccc2[N+](=O)[O-])cc1>>CC(=O)Nc1ccc(OC(=O)c2ccccc2[N+](=O)[O-])cc1",
+      "reaction_class": "C-N 결합 형성",
+      "named_reaction_top": null,
+      "yield_bert_status": "missing_required_inputs",
+      "drfp_status": "missing_required_inputs",
+      "status_basis": "두 모델 모두 Dreher-Doyle Buchwald-Hartwig 데이터로 학습되어 적용 범위가 같다",
+      "screening_answers": {
+        "reaction_type_in_training_scope": true,
+        "electrophile_smiles": null,
+        "max_tanimoto_to_training_aryl_halides": null,
+        "nearest_training_aryl_halide": null,
+        "electrophile_has_ortho_substituent": null,
+        "training_set_has_ortho_substituted_substrate": false,
+        "substrate_contains_sulfur": false,
+        "contains_training_fixed_amine": false,
+        "input_component_count": 2,
+        "training_input_component_count": 6,
+        "input_schema_match": false,
+        "missing_required_inputs": [
+          "Pd 촉매",
+          "리간드",
+          "염기",
+          "첨가제"
+        ],
+        "required_inputs_available": false,
+        "reviewable_after_condition_prediction": true
+      },
+      "limitation_reasons": [
+        "학습 데이터의 아민은 4-메틸아닐린(Cc1ccc(N)cc1)으로 고정되어 있으나 이 반응의 아민은 다르다",
+        "학습 입력은 '아릴 할로젠화물 . 아민 . Pd 촉매 . 리간드 . 염기 . 첨가제' 6개 성분이지만 이 반응에는 2개뿐이다"
+      ],
+      "predicted_yield": null,
+      "predicted_yield_note": "이 단계에서는 수율을 예측하지 않는다"
+    },
+    {
+      "reaction_id": "X058",
+      "reaction_smiles": "Nc1ccc(O)cc1.O=C(O)c1ccccc1[N+](=O)[O-]>>Nc1ccc(OC(=O)c2ccccc2[N+](=O)[O-])cc1",
+      "reaction_class": "C-O 결합 형성",
+      "named_reaction_top": null,
+      "yield_bert_status": "likely_out_of_domain",
+      "drfp_status": "likely_out_of_domain",
+      "status_basis": "두 모델 모두 Dreher-Doyle Buchwald-Hartwig 데이터로 학습되어 적용 범위가 같다",
+      "screening_answers": {
+        "reaction_type_in_training_scope": false,
+        "electrophile_smiles": null,
+        "max_tanimoto_to_training_aryl_halides": null,
+        "nearest_training_aryl_halide": null,
+        "electrophile_has_ortho_substituent": null,
+        "training_set_has_ortho_substituted_substrate": false,
+        "substrate_contains_sulfur": false,
+        "contains_training_fixed_amine": false,
+        "input_component_count": 2,
+        "training_input_component_count": 6,
+        "input_schema_match": false,
+        "missing_required_inputs": [
+          "Pd 촉매",
+          "리간드",
+          "염기",
+          "첨가제"
+        ],
+        "required_inputs_available": false,
+        "reviewable_after_condition_prediction": false
+      },
+      "limitation_reasons": [
+        "학습 데이터의 반응 유형(Buchwald-Hartwig C-N 교차결합)과 다르다 (이 반응: C-O 결합 형성)",
+        "학습 데이터의 아민은 4-메틸아닐린(Cc1ccc(N)cc1)으로 고정되어 있으나 이 반응의 아민은 다르다",
+        "학습 입력은 '아릴 할로젠화물 . 아민 . Pd 촉매 . 리간드 . 염기 . 첨가제' 6개 성분이지만 이 반응에는 2개뿐이다"
+      ],
+      "predicted_yield": null,
+      "predicted_yield_note": "이 단계에서는 수율을 예측하지 않는다"
+    },
+    {
+      "reaction_id": "X059",
+      "reaction_smiles": "CC(=O)Nc1ccc(OC(=O)c2cccc(N)c2)cc1>>CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1",
+      "reaction_class": "작용기 변환",
+      "named_reaction_top": null,
+      "yield_bert_status": "likely_out_of_domain",
+      "drfp_status": "likely_out_of_domain",
+      "status_basis": "두 모델 모두 Dreher-Doyle Buchwald-Hartwig 데이터로 학습되어 적용 범위가 같다",
+      "screening_answers": {
+        "reaction_type_in_training_scope": false,
+        "electrophile_smiles": null,
+        "max_tanimoto_to_training_aryl_halides": null,
+        "nearest_training_aryl_halide": null,
+        "electrophile_has_ortho_substituent": null,
+        "training_set_has_ortho_substituted_substrate": false,
+        "substrate_contains_sulfur": false,
+        "contains_training_fixed_amine": false,
+        "input_component_count": 1,
+        "training_input_component_count": 6,
+        "input_schema_match": false,
+        "missing_required_inputs": [
+          "Pd 촉매",
+          "리간드",
+          "염기",
+          "첨가제"
+        ],
+        "required_inputs_available": false,
+        "reviewable_after_condition_prediction": false
+      },
+      "limitation_reasons": [
+        "학습 데이터의 반응 유형(Buchwald-Hartwig C-N 교차결합)과 다르다 (이 반응: 작용기 변환)",
+        "학습 데이터의 아민은 4-메틸아닐린(Cc1ccc(N)cc1)으로 고정되어 있으나 이 반응의 아민은 다르다",
+        "학습 입력은 '아릴 할로젠화물 . 아민 . Pd 촉매 . 리간드 . 염기 . 첨가제' 6개 성분이지만 이 반응에는 1개뿐이다"
+      ],
+      "predicted_yield": null,
+      "predicted_yield_note": "이 단계에서는 수율을 예측하지 않는다"
+    },
+    {
+      "reaction_id": "X060",
+      "reaction_smiles": "CC(=O)Nc1ccc(OC(=O)c2cccc([N+](=O)[O-])c2)cc1>>CC(=O)Nc1ccc(OC(=O)c2cccc(N)c2)cc1",
+      "reaction_class": "작용기 변환",
+      "named_reaction_top": null,
+      "yield_bert_status": "likely_out_of_domain",
+      "drfp_status": "likely_out_of_domain",
+      "status_basis": "두 모델 모두 Dreher-Doyle Buchwald-Hartwig 데이터로 학습되어 적용 범위가 같다",
+      "screening_answers": {
+        "reaction_type_in_training_scope": false,
+        "electrophile_smiles": null,
+        "max_tanimoto_to_training_aryl_halides": null,
+        "nearest_training_aryl_halide": null,
+        "electrophile_has_ortho_substituent": null,
+        "training_set_has_ortho_substituted_substrate": false,
+        "substrate_contains_sulfur": false,
+        "contains_training_fixed_amine": false,
+        "input_component_count": 1,
+        "training_input_component_count": 6,
+        "input_schema_match": false,
+        "missing_required_inputs": [
+          "Pd 촉매",
+          "리간드",
+          "염기",
+          "첨가제"
+        ],
+        "required_inputs_available": false,
+        "reviewable_after_condition_prediction": false
+      },
+      "limitation_reasons": [
+        "학습 데이터의 반응 유형(Buchwald-Hartwig C-N 교차결합)과 다르다 (이 반응: 작용기 변환)",
+        "학습 데이터의 아민은 4-메틸아닐린(Cc1ccc(N)cc1)으로 고정되어 있으나 이 반응의 아민은 다르다",
+        "학습 입력은 '아릴 할로젠화물 . 아민 . Pd 촉매 . 리간드 . 염기 . 첨가제' 6개 성분이지만 이 반응에는 1개뿐이다"
+      ],
+      "predicted_yield": null,
+      "predicted_yield_note": "이 단계에서는 수율을 예측하지 않는다"
+    },
+    {
+      "reaction_id": "X061",
+      "reaction_smiles": "CC(=O)OC(C)=O.Nc1ccc(OC(=O)c2cccc([N+](=O)[O-])c2)cc1>>CC(=O)Nc1ccc(OC(=O)c2cccc([N+](=O)[O-])c2)cc1",
+      "reaction_class": "C-N 결합 형성",
+      "named_reaction_top": null,
+      "yield_bert_status": "likely_out_of_domain",
+      "drfp_status": "likely_out_of_domain",
+      "status_basis": "두 모델 모두 Dreher-Doyle Buchwald-Hartwig 데이터로 학습되어 적용 범위가 같다",
+      "screening_answers": {
+        "reaction_type_in_training_scope": false,
+        "electrophile_smiles": null,
+        "max_tanimoto_to_training_aryl_halides": null,
+        "nearest_training_aryl_halide": null,
+        "electrophile_has_ortho_substituent": null,
+        "training_set_has_ortho_substituted_substrate": false,
+        "substrate_contains_sulfur": false,
+        "contains_training_fixed_amine": false,
+        "input_component_count": 2,
+        "training_input_component_count": 6,
+        "input_schema_match": false,
+        "missing_required_inputs": [
+          "Pd 촉매",
+          "리간드",
+          "염기",
+          "첨가제"
+        ],
+        "required_inputs_available": false,
+        "reviewable_after_condition_prediction": false
+      },
+      "limitation_reasons": [
+        "학습 데이터의 반응 유형(Buchwald-Hartwig C-N 교차결합)과 다르다 (이 반응: C-N 결합 형성)",
+        "학습 데이터의 아민은 4-메틸아닐린(Cc1ccc(N)cc1)으로 고정되어 있으나 이 반응의 아민은 다르다",
+        "학습 입력은 '아릴 할로젠화물 . 아민 . Pd 촉매 . 리간드 . 염기 . 첨가제' 6개 성분이지만 이 반응에는 2개뿐이다"
+      ],
+      "predicted_yield": null,
+      "predicted_yield_note": "이 단계에서는 수율을 예측하지 않는다"
+    },
+    {
+      "reaction_id": "X062",
+      "reaction_smiles": "Nc1ccc(O)cc1.O=C(O)c1cccc([N+](=O)[O-])c1>>Nc1ccc(OC(=O)c2cccc([N+](=O)[O-])c2)cc1",
+      "reaction_class": "C-O 결합 형성",
+      "named_reaction_top": null,
+      "yield_bert_status": "likely_out_of_domain",
+      "drfp_status": "likely_out_of_domain",
+      "status_basis": "두 모델 모두 Dreher-Doyle Buchwald-Hartwig 데이터로 학습되어 적용 범위가 같다",
+      "screening_answers": {
+        "reaction_type_in_training_scope": false,
+        "electrophile_smiles": null,
+        "max_tanimoto_to_training_aryl_halides": null,
+        "nearest_training_aryl_halide": null,
+        "electrophile_has_ortho_substituent": null,
+        "training_set_has_ortho_substituted_substrate": false,
+        "substrate_contains_sulfur": false,
+        "contains_training_fixed_amine": false,
+        "input_component_count": 2,
+        "training_input_component_count": 6,
+        "input_schema_match": false,
+        "missing_required_inputs": [
+          "Pd 촉매",
+          "리간드",
+          "염기",
+          "첨가제"
+        ],
+        "required_inputs_available": false,
+        "reviewable_after_condition_prediction": false
+      },
+      "limitation_reasons": [
+        "학습 데이터의 반응 유형(Buchwald-Hartwig C-N 교차결합)과 다르다 (이 반응: C-O 결합 형성)",
+        "학습 데이터의 아민은 4-메틸아닐린(Cc1ccc(N)cc1)으로 고정되어 있으나 이 반응의 아민은 다르다",
+        "학습 입력은 '아릴 할로젠화물 . 아민 . Pd 촉매 . 리간드 . 염기 . 첨가제' 6개 성분이지만 이 반응에는 2개뿐이다"
+      ],
+      "predicted_yield": null,
+      "predicted_yield_note": "이 단계에서는 수율을 예측하지 않는다"
+    },
+    {
+      "reaction_id": "X063",
+      "reaction_smiles": "CC(=O)OCc1c2ccccc2c(COC(C)=O)c2ccccc12.Nc1ccc(O)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "reaction_class": "C-N 결합 형성",
+      "named_reaction_top": null,
+      "yield_bert_status": "likely_out_of_domain",
+      "drfp_status": "likely_out_of_domain",
+      "status_basis": "두 모델 모두 Dreher-Doyle Buchwald-Hartwig 데이터로 학습되어 적용 범위가 같다",
+      "screening_answers": {
+        "reaction_type_in_training_scope": false,
+        "electrophile_smiles": null,
+        "max_tanimoto_to_training_aryl_halides": null,
+        "nearest_training_aryl_halide": null,
+        "electrophile_has_ortho_substituent": null,
+        "training_set_has_ortho_substituted_substrate": false,
+        "substrate_contains_sulfur": false,
+        "contains_training_fixed_amine": false,
+        "input_component_count": 2,
+        "training_input_component_count": 6,
+        "input_schema_match": false,
+        "missing_required_inputs": [
+          "Pd 촉매",
+          "리간드",
+          "염기",
+          "첨가제"
+        ],
+        "required_inputs_available": false,
+        "reviewable_after_condition_prediction": false
+      },
+      "limitation_reasons": [
+        "학습 데이터의 반응 유형(Buchwald-Hartwig C-N 교차결합)과 다르다 (이 반응: C-N 결합 형성)",
+        "학습 데이터의 아민은 4-메틸아닐린(Cc1ccc(N)cc1)으로 고정되어 있으나 이 반응의 아민은 다르다",
+        "학습 입력은 '아릴 할로젠화물 . 아민 . Pd 촉매 . 리간드 . 염기 . 첨가제' 6개 성분이지만 이 반응에는 2개뿐이다"
+      ],
+      "predicted_yield": null,
+      "predicted_yield_note": "이 단계에서는 수율을 예측하지 않는다"
+    },
+    {
+      "reaction_id": "X064",
+      "reaction_smiles": "CC(=O)O.CC(=O)OCc1c2ccccc2c(CBr)c2ccccc12>>CC(=O)OCc1c2ccccc2c(COC(C)=O)c2ccccc12",
+      "reaction_class": "C-O 결합 형성",
+      "named_reaction_top": null,
+      "yield_bert_status": "likely_out_of_domain",
+      "drfp_status": "likely_out_of_domain",
+      "status_basis": "두 모델 모두 Dreher-Doyle Buchwald-Hartwig 데이터로 학습되어 적용 범위가 같다",
+      "screening_answers": {
+        "reaction_type_in_training_scope": false,
+        "electrophile_smiles": null,
+        "max_tanimoto_to_training_aryl_halides": null,
+        "nearest_training_aryl_halide": null,
+        "electrophile_has_ortho_substituent": null,
+        "training_set_has_ortho_substituted_substrate": false,
+        "substrate_contains_sulfur": false,
+        "contains_training_fixed_amine": false,
+        "input_component_count": 2,
+        "training_input_component_count": 6,
+        "input_schema_match": false,
+        "missing_required_inputs": [
+          "Pd 촉매",
+          "리간드",
+          "염기",
+          "첨가제"
+        ],
+        "required_inputs_available": false,
+        "reviewable_after_condition_prediction": false
+      },
+      "limitation_reasons": [
+        "학습 데이터의 반응 유형(Buchwald-Hartwig C-N 교차결합)과 다르다 (이 반응: C-O 결합 형성)",
+        "학습 데이터의 아민은 4-메틸아닐린(Cc1ccc(N)cc1)으로 고정되어 있으나 이 반응의 아민은 다르다",
+        "학습 입력은 '아릴 할로젠화물 . 아민 . Pd 촉매 . 리간드 . 염기 . 첨가제' 6개 성분이지만 이 반응에는 2개뿐이다"
+      ],
+      "predicted_yield": null,
+      "predicted_yield_note": "이 단계에서는 수율을 예측하지 않는다"
+    },
+    {
+      "reaction_id": "X065",
+      "reaction_smiles": "BrCc1c2ccccc2c(CBr)c2ccccc12.CC(=O)O>>CC(=O)OCc1c2ccccc2c(CBr)c2ccccc12",
+      "reaction_class": "C-O 결합 형성",
+      "named_reaction_top": null,
+      "yield_bert_status": "likely_out_of_domain",
+      "drfp_status": "likely_out_of_domain",
+      "status_basis": "두 모델 모두 Dreher-Doyle Buchwald-Hartwig 데이터로 학습되어 적용 범위가 같다",
+      "screening_answers": {
+        "reaction_type_in_training_scope": false,
+        "electrophile_smiles": null,
+        "max_tanimoto_to_training_aryl_halides": null,
+        "nearest_training_aryl_halide": null,
+        "electrophile_has_ortho_substituent": null,
+        "training_set_has_ortho_substituted_substrate": false,
+        "substrate_contains_sulfur": false,
+        "contains_training_fixed_amine": false,
+        "input_component_count": 2,
+        "training_input_component_count": 6,
+        "input_schema_match": false,
+        "missing_required_inputs": [
+          "Pd 촉매",
+          "리간드",
+          "염기",
+          "첨가제"
+        ],
+        "required_inputs_available": false,
+        "reviewable_after_condition_prediction": false
+      },
+      "limitation_reasons": [
+        "학습 데이터의 반응 유형(Buchwald-Hartwig C-N 교차결합)과 다르다 (이 반응: C-O 결합 형성)",
+        "학습 데이터의 아민은 4-메틸아닐린(Cc1ccc(N)cc1)으로 고정되어 있으나 이 반응의 아민은 다르다",
+        "학습 입력은 '아릴 할로젠화물 . 아민 . Pd 촉매 . 리간드 . 염기 . 첨가제' 6개 성분이지만 이 반응에는 2개뿐이다"
+      ],
+      "predicted_yield": null,
+      "predicted_yield_note": "이 단계에서는 수율을 예측하지 않는다"
+    },
+    {
+      "reaction_id": "X066",
+      "reaction_smiles": "CC(=O)OC(C)=O.CC(=O)OCc1c2ccccc2c(CO)c2ccccc12>>CC(=O)OCc1c2ccccc2c(COC(C)=O)c2ccccc12",
+      "reaction_class": "C-O 결합 형성",
+      "named_reaction_top": null,
+      "yield_bert_status": "likely_out_of_domain",
+      "drfp_status": "likely_out_of_domain",
+      "status_basis": "두 모델 모두 Dreher-Doyle Buchwald-Hartwig 데이터로 학습되어 적용 범위가 같다",
+      "screening_answers": {
+        "reaction_type_in_training_scope": false,
+        "electrophile_smiles": null,
+        "max_tanimoto_to_training_aryl_halides": null,
+        "nearest_training_aryl_halide": null,
+        "electrophile_has_ortho_substituent": null,
+        "training_set_has_ortho_substituted_substrate": false,
+        "substrate_contains_sulfur": false,
+        "contains_training_fixed_amine": false,
+        "input_component_count": 2,
+        "training_input_component_count": 6,
+        "input_schema_match": false,
+        "missing_required_inputs": [
+          "Pd 촉매",
+          "리간드",
+          "염기",
+          "첨가제"
+        ],
+        "required_inputs_available": false,
+        "reviewable_after_condition_prediction": false
+      },
+      "limitation_reasons": [
+        "학습 데이터의 반응 유형(Buchwald-Hartwig C-N 교차결합)과 다르다 (이 반응: C-O 결합 형성)",
+        "학습 데이터의 아민은 4-메틸아닐린(Cc1ccc(N)cc1)으로 고정되어 있으나 이 반응의 아민은 다르다",
+        "학습 입력은 '아릴 할로젠화물 . 아민 . Pd 촉매 . 리간드 . 염기 . 첨가제' 6개 성분이지만 이 반응에는 2개뿐이다"
+      ],
+      "predicted_yield": null,
+      "predicted_yield_note": "이 단계에서는 수율을 예측하지 않는다"
+    },
+    {
+      "reaction_id": "X067",
+      "reaction_smiles": "CC(=O)OCc1c2ccccc2c(C=O)c2ccccc12>>CC(=O)OCc1c2ccccc2c(CO)c2ccccc12",
+      "reaction_class": "작용기 변환",
+      "named_reaction_top": null,
+      "yield_bert_status": "likely_out_of_domain",
+      "drfp_status": "likely_out_of_domain",
+      "status_basis": "두 모델 모두 Dreher-Doyle Buchwald-Hartwig 데이터로 학습되어 적용 범위가 같다",
+      "screening_answers": {
+        "reaction_type_in_training_scope": false,
+        "electrophile_smiles": null,
+        "max_tanimoto_to_training_aryl_halides": null,
+        "nearest_training_aryl_halide": null,
+        "electrophile_has_ortho_substituent": null,
+        "training_set_has_ortho_substituted_substrate": false,
+        "substrate_contains_sulfur": false,
+        "contains_training_fixed_amine": false,
+        "input_component_count": 1,
+        "training_input_component_count": 6,
+        "input_schema_match": false,
+        "missing_required_inputs": [
+          "Pd 촉매",
+          "리간드",
+          "염기",
+          "첨가제"
+        ],
+        "required_inputs_available": false,
+        "reviewable_after_condition_prediction": false
+      },
+      "limitation_reasons": [
+        "학습 데이터의 반응 유형(Buchwald-Hartwig C-N 교차결합)과 다르다 (이 반응: 작용기 변환)",
+        "학습 데이터의 아민은 4-메틸아닐린(Cc1ccc(N)cc1)으로 고정되어 있으나 이 반응의 아민은 다르다",
+        "학습 입력은 '아릴 할로젠화물 . 아민 . Pd 촉매 . 리간드 . 염기 . 첨가제' 6개 성분이지만 이 반응에는 1개뿐이다"
+      ],
+      "predicted_yield": null,
+      "predicted_yield_note": "이 단계에서는 수율을 예측하지 않는다"
+    },
+    {
+      "reaction_id": "X068",
+      "reaction_smiles": "CC(=O)OC(C)=O.O=Cc1c2ccccc2c(CO)c2ccccc12>>CC(=O)OCc1c2ccccc2c(C=O)c2ccccc12",
+      "reaction_class": "C-O 결합 형성",
+      "named_reaction_top": null,
+      "yield_bert_status": "likely_out_of_domain",
+      "drfp_status": "likely_out_of_domain",
+      "status_basis": "두 모델 모두 Dreher-Doyle Buchwald-Hartwig 데이터로 학습되어 적용 범위가 같다",
+      "screening_answers": {
+        "reaction_type_in_training_scope": false,
+        "electrophile_smiles": null,
+        "max_tanimoto_to_training_aryl_halides": null,
+        "nearest_training_aryl_halide": null,
+        "electrophile_has_ortho_substituent": null,
+        "training_set_has_ortho_substituted_substrate": false,
+        "substrate_contains_sulfur": false,
+        "contains_training_fixed_amine": false,
+        "input_component_count": 2,
+        "training_input_component_count": 6,
+        "input_schema_match": false,
+        "missing_required_inputs": [
+          "Pd 촉매",
+          "리간드",
+          "염기",
+          "첨가제"
+        ],
+        "required_inputs_available": false,
+        "reviewable_after_condition_prediction": false
+      },
+      "limitation_reasons": [
+        "학습 데이터의 반응 유형(Buchwald-Hartwig C-N 교차결합)과 다르다 (이 반응: C-O 결합 형성)",
+        "학습 데이터의 아민은 4-메틸아닐린(Cc1ccc(N)cc1)으로 고정되어 있으나 이 반응의 아민은 다르다",
+        "학습 입력은 '아릴 할로젠화물 . 아민 . Pd 촉매 . 리간드 . 염기 . 첨가제' 6개 성분이지만 이 반응에는 2개뿐이다"
+      ],
+      "predicted_yield": null,
+      "predicted_yield_note": "이 단계에서는 수율을 예측하지 않는다"
+    },
+    {
+      "reaction_id": "X069",
+      "reaction_smiles": "CC(=O)OCc1c2ccccc2c(CO)c2ccccc12.CCOC(C)=O>>CC(=O)OCc1c2ccccc2c(COC(C)=O)c2ccccc12",
+      "reaction_class": "C-O 결합 형성",
+      "named_reaction_top": null,
+      "yield_bert_status": "likely_out_of_domain",
+      "drfp_status": "likely_out_of_domain",
+      "status_basis": "두 모델 모두 Dreher-Doyle Buchwald-Hartwig 데이터로 학습되어 적용 범위가 같다",
+      "screening_answers": {
+        "reaction_type_in_training_scope": false,
+        "electrophile_smiles": null,
+        "max_tanimoto_to_training_aryl_halides": null,
+        "nearest_training_aryl_halide": null,
+        "electrophile_has_ortho_substituent": null,
+        "training_set_has_ortho_substituted_substrate": false,
+        "substrate_contains_sulfur": false,
+        "contains_training_fixed_amine": false,
+        "input_component_count": 2,
+        "training_input_component_count": 6,
+        "input_schema_match": false,
+        "missing_required_inputs": [
+          "Pd 촉매",
+          "리간드",
+          "염기",
+          "첨가제"
+        ],
+        "required_inputs_available": false,
+        "reviewable_after_condition_prediction": false
+      },
+      "limitation_reasons": [
+        "학습 데이터의 반응 유형(Buchwald-Hartwig C-N 교차결합)과 다르다 (이 반응: C-O 결합 형성)",
+        "학습 데이터의 아민은 4-메틸아닐린(Cc1ccc(N)cc1)으로 고정되어 있으나 이 반응의 아민은 다르다",
+        "학습 입력은 '아릴 할로젠화물 . 아민 . Pd 촉매 . 리간드 . 염기 . 첨가제' 6개 성분이지만 이 반응에는 2개뿐이다"
+      ],
+      "predicted_yield": null,
+      "predicted_yield_note": "이 단계에서는 수율을 예측하지 않는다"
+    },
+    {
+      "reaction_id": "X070",
+      "reaction_smiles": "O=Cc1c2ccccc2c(C=O)c2ccccc12>>O=Cc1c2ccccc2c(CO)c2ccccc12",
+      "reaction_class": "작용기 변환",
+      "named_reaction_top": null,
+      "yield_bert_status": "likely_out_of_domain",
+      "drfp_status": "likely_out_of_domain",
+      "status_basis": "두 모델 모두 Dreher-Doyle Buchwald-Hartwig 데이터로 학습되어 적용 범위가 같다",
+      "screening_answers": {
+        "reaction_type_in_training_scope": false,
+        "electrophile_smiles": null,
+        "max_tanimoto_to_training_aryl_halides": null,
+        "nearest_training_aryl_halide": null,
+        "electrophile_has_ortho_substituent": null,
+        "training_set_has_ortho_substituted_substrate": false,
+        "substrate_contains_sulfur": false,
+        "contains_training_fixed_amine": false,
+        "input_component_count": 1,
+        "training_input_component_count": 6,
+        "input_schema_match": false,
+        "missing_required_inputs": [
+          "Pd 촉매",
+          "리간드",
+          "염기",
+          "첨가제"
+        ],
+        "required_inputs_available": false,
+        "reviewable_after_condition_prediction": false
+      },
+      "limitation_reasons": [
+        "학습 데이터의 반응 유형(Buchwald-Hartwig C-N 교차결합)과 다르다 (이 반응: 작용기 변환)",
+        "학습 데이터의 아민은 4-메틸아닐린(Cc1ccc(N)cc1)으로 고정되어 있으나 이 반응의 아민은 다르다",
+        "학습 입력은 '아릴 할로젠화물 . 아민 . Pd 촉매 . 리간드 . 염기 . 첨가제' 6개 성분이지만 이 반응에는 1개뿐이다"
+      ],
+      "predicted_yield": null,
+      "predicted_yield_note": "이 단계에서는 수율을 예측하지 않는다"
+    },
+    {
+      "reaction_id": "X071",
+      "reaction_smiles": "CC(=O)O.CC(=O)OCc1c2ccccc2c(CCl)c2ccccc12>>CC(=O)OCc1c2ccccc2c(COC(C)=O)c2ccccc12",
+      "reaction_class": "C-O 결합 형성",
+      "named_reaction_top": null,
+      "yield_bert_status": "likely_out_of_domain",
+      "drfp_status": "likely_out_of_domain",
+      "status_basis": "두 모델 모두 Dreher-Doyle Buchwald-Hartwig 데이터로 학습되어 적용 범위가 같다",
+      "screening_answers": {
+        "reaction_type_in_training_scope": false,
+        "electrophile_smiles": null,
+        "max_tanimoto_to_training_aryl_halides": null,
+        "nearest_training_aryl_halide": null,
+        "electrophile_has_ortho_substituent": null,
+        "training_set_has_ortho_substituted_substrate": false,
+        "substrate_contains_sulfur": false,
+        "contains_training_fixed_amine": false,
+        "input_component_count": 2,
+        "training_input_component_count": 6,
+        "input_schema_match": false,
+        "missing_required_inputs": [
+          "Pd 촉매",
+          "리간드",
+          "염기",
+          "첨가제"
+        ],
+        "required_inputs_available": false,
+        "reviewable_after_condition_prediction": false
+      },
+      "limitation_reasons": [
+        "학습 데이터의 반응 유형(Buchwald-Hartwig C-N 교차결합)과 다르다 (이 반응: C-O 결합 형성)",
+        "학습 데이터의 아민은 4-메틸아닐린(Cc1ccc(N)cc1)으로 고정되어 있으나 이 반응의 아민은 다르다",
+        "학습 입력은 '아릴 할로젠화물 . 아민 . Pd 촉매 . 리간드 . 염기 . 첨가제' 6개 성분이지만 이 반응에는 2개뿐이다"
+      ],
+      "predicted_yield": null,
+      "predicted_yield_note": "이 단계에서는 수율을 예측하지 않는다"
+    }
+  ]
+}

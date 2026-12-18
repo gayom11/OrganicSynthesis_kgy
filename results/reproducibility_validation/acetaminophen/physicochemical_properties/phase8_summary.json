@@ -1,0 +1,193 @@
+{
+ "generated_at": "2026-12-17T21:25:13",
+ "phase": 8,
+ "title": "EPI Suite 물리화학적 물성 분석",
+ "verdict": "GO",
+ "verdict_reasons": [
+  "EPI Suite 를 실제 실행했고 smoke test 를 통과했으며, 대상 분자 전부의 BP 와 MP 를 확보했다.",
+  "원본 출력을 보존했고 단위·조건을 검증했다."
+ ],
+ "software": {
+  "name": "US EPA EPI Suite",
+  "package_version": "v4.11 (2017년 7월 업데이트 적용)",
+  "module_versions": {
+   "MPBPWIN": "Mpbpwin v1.44",
+   "KOWWIN": "KOWWIN v1.69",
+   "WSKOWWIN": "Wskowwin v1.43"
+  },
+  "version_basis": "각 모듈 실행 창의 제목에서 읽은 값이다.",
+  "official_source": "https://www.epa.gov/tsca-screening-tools/download-epi-suitetm-estimation-program-interface-v411",
+  "license_note": "EPA 저작권물이다. 퍼블릭 도메인이 아니며 개작과 재배포가 허용되지 않는다. 저장소에 바이너리를 넣지 않고 설치 방법만 기록했다.",
+  "invocation": "공식 BatchMode 메뉴의 SMILES 배치 입력 (존재하지 않는 CLI 를 만들지 않았다)"
+ },
+ "smoke_test": {
+  "passed": 10,
+  "total": 10,
+  "all_passed": true,
+  "molecules": [
+   "M01",
+   "M02",
+   "M03",
+   "M04",
+   "M05",
+   "M06",
+   "M07"
+  ]
+ },
+ "scope": {
+  "molecules_analyzed": 7,
+  "selection_rule": "기록 없음 — phase8_targets.json 이 없다. Phase 7 의 phase8_input.json 에 실린 분자를 그대로 넣었다.",
+  "excluded": [],
+  "source": "Phase 7 의 phase8_input.json (구조를 새로 만들지 않았다)"
+ },
+ "modules": {
+  "MPBPWIN": {
+   "status": "success",
+   "properties": [
+    "boiling_point",
+    "melting_point",
+    "vapor_pressure"
+   ],
+   "priority": "required",
+   "output_files": 1
+  },
+  "KOWWIN": {
+   "status": "success",
+   "properties": [
+    "log_kow"
+   ],
+   "priority": "recommended",
+   "output_files": 1
+  },
+  "WSKOWWIN": {
+   "status": "success",
+   "properties": [
+    "water_solubility"
+   ],
+   "priority": "recommended",
+   "output_files": 1
+  }
+ },
+ "coverage": {
+  "boiling_point": 7,
+  "melting_point": 7,
+  "total_molecules": 7
+ },
+ "experimental_comparison": {
+  "episuite_internal_database_matches": 5,
+  "external_public_data": 0,
+  "external_reference_available": false,
+  "external_reference_note": "사람이 문헌·카탈로그에서 확인한 외부 실험값 참조 파일이 이 물질에는 없다. EPI Suite 가 제 내부 실험값 데이터베이스와 맞춘 비교는 그대로 들어 있다. 없는 실험값을 지어내지 않았다.",
+  "comparison_count": 18
+ },
+ "target_molecule": {
+  "molecule_id": "M03",
+  "name": "N-(4-hydroxyphenyl)acetamide",
+  "formula": "C8 H9 N1 O2",
+  "molecular_weight": 151.17,
+  "form": "free base / neutral",
+  "tier": 1,
+  "reactions": "X009,X003,X019",
+  "inchikey": "RZVAJINKPMORJF-UHFFFAOYSA-N",
+  "smiles": "CC(=O)Nc1ccc(O)cc1",
+  "smiles_sent": "CC(=O)Nc1ccc(O)cc1",
+  "structure_roundtrip_ok": true,
+  "structure_roundtrip_note": "SMILES 일치, 분자식 일치, 분자량 일치",
+  "structure_roundtrip_checks": {
+   "smiles": true,
+   "formula": true,
+   "molecular_weight": true
+  },
+  "bp_estimated_c": 340.65,
+  "bp_method": "Adapted Stein and Brown Method",
+  "mp_estimated_c": 119.92,
+  "mp_method": "Weighted Value",
+  "mp_joback_c": 258.63,
+  "mp_gold_ogle_c": 85.25,
+  "mp_method_spread_c": 173.38,
+  "vp_estimated_mmhg": 1.94e-06,
+  "vp_estimated_pa": 0.0002586454315851,
+  "vp_method": "Modified Grain Method",
+  "vp_temperature_c": 25.0,
+  "vp_bp_used_c": 340.65,
+  "vp_bp_used_source": "estimated",
+  "vp_mp_used_c": 170.0,
+  "vp_mp_used_source": "exp database",
+  "vp_subcooled_mmhg": 6.12e-05,
+  "log_kow_estimated": 0.2685,
+  "water_solubility_wskow_mg_l": 30350.0,
+  "water_solubility_wskow_equation": "Log S (mol/L) = 0.796 - 0.854 log Kow - 0.00728 MW + Correction",
+  "water_solubility_wskow_logkow_used": 0.46,
+  "water_solubility_waternt_mg_l": null,
+  "exp_db_matched": true,
+  "exp_db_name": "ACETAMIDE, N-(4-HYDROXYPHENYL)",
+  "exp_db_cas": "000103-90-2",
+  "exp_db_bp_c": null,
+  "exp_db_mp_c": 170.0,
+  "exp_db_log_kow": 0.46,
+  "exp_db_water_solubility_mg_l": 14000.0,
+  "exp_db_source": "EPI Suite 내장 실험값 데이터베이스"
+ },
+ "key_findings": [
+  "끓는점 오차는 -86.9 ~ +4.4 °C 인 반면 녹는점 오차는 -133.9 ~ -22.1 °C 로 훨씬 크다. 같은 프로그램 안에서도 물성에 따라 신뢰도가 다르다.",
+  "log Kow 오차는 -0.19 ~ +0.26 로 작다. 단편 기여법이 이 분자군에 잘 맞는다.",
+  "녹는점 추정의 두 내부 방법이 60 °C 넘게 어긋난 분자가 5종이다 (M02, M03, M04, M06, M07). MPBPWIN 은 이때 단순 평균 대신 가중값을 쓴다.",
+  "M03 는 BP 340.65 °C, MP 119.92 °C, log Kow 0.27, 물 용해도 3.04E+04 mg/L 로 끓는점이 높고 물에 잘 녹지 않는 지용성 고체로 예측된다."
+ ],
+ "figures": {
+  "generated": [
+   {
+    "figure_id": "P8-F1",
+    "title": "분자별 끓는점·녹는점 예측값과 실험값",
+    "actual_tool": "EPI Suite MPBPWIN v1.44 (값) / matplotlib (작도)",
+    "data_source": "property_registry.json, experimental_reference.json",
+    "files": [
+     "fig1_bp_mp_comparison.png",
+     "fig1_bp_mp_comparison.svg"
+    ],
+    "report_priority": "높음",
+    "caption_guidance": "막대는 EPI Suite 예측값, 마름모는 EPI Suite 내장 실험값 DB, 별은 M03 의 공개 실험 녹는점이다.",
+    "interpretation_limits": [
+     "예측 끓는점은 정상 끓는점이며 실제 증류 조건이 아니다.",
+     "녹는점 예측 오차가 끓는점보다 크다."
+    ]
+   },
+   {
+    "figure_id": "P8-F2",
+    "title": "실험값이 확인된 분자에서의 예측 오차",
+    "actual_tool": "EPI Suite (값) / matplotlib (작도)",
+    "data_source": "property_comparison.json",
+    "files": [
+     "fig2_prediction_error.png",
+     "fig2_prediction_error.svg"
+    ],
+    "report_priority": "중간",
+    "caption_guidance": "예측값에서 실험값을 뺀 차이다. 표본 수가 적다.",
+    "interpretation_limits": [
+     "비교 가능한 분자가 4종뿐이라 일반 정확도로 읽지 않는다."
+    ]
+   }
+  ],
+  "skipped": [],
+  "report_candidates": [
+   "P8-F1",
+   "P8-F2"
+  ],
+  "policy": "실제 계산값이 없는 항목은 그리지 않는다. 색과 함께 텍스트 라벨도 병기한다."
+ },
+ "interpretation_limits": [
+  "예측 끓는점은 정상 끓는점(1 atm)이며, 고온에서 분해되는 물질의 실제 증류 가능 온도가 아니다.",
+  "log Kow 는 중성 분자 기준이다. 특정 pH 에서의 분배(log D)와 다르다.",
+  "이온화 가능한 아민을 가진 분자의 실제 거동을 중성 분자 예측값만으로 확정하지 않는다.",
+  "물 용해도 예측은 녹는점 사용 여부에 따라 식이 달라지며, 예측 녹는점을 쓴 경우 불확실성이 누적된다.",
+  "증기압이 예측 BP/MP 를 입력으로 쓴 경우 두 단계의 오차가 함께 전파된다.",
+  "과냉각 액체 증기압은 고체 증기압과 다른 양이다.",
+  "계산된 물성만으로 실제 정제법, 공정 조건, 최적 반응 조건이 확정되지 않는다.",
+  "물성 예측값과 양자화학 계산값은 서로 다른 종류의 결과다. 같은 축에서 비교하지 않는다.",
+  "유리 염기의 예측값과 염의 실험값 차이를 모델의 예측 오차로 단정하지 않는다."
+ ],
+ "preserved": {
+  "phase1_to_7": "읽기만 했다. 기존 결과 파일을 바꾸지 않았다.",
+  "ranking_note": "물성 예측값을 기존 경로 순위에 새 점수로 더하지 않았다."
+ }
+}

@@ -1,0 +1,191 @@
+{
+  "generated_at": "2026-12-15T14:50:03Z",
+  "source_file": "routes.tree.json",
+  "source_stage": "routes",
+  "source_stage_note": "경로 구성 단계 산출물. Critic/Editor 검토와 말단 완성을 거치지 않았다.",
+  "run_status": "failed",
+  "completed_stages": [
+    "strategies",
+    "routes"
+  ],
+  "target_smiles": "Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+  "target_inchikey": "YQNWZWMKLDQSAC-UHFFFAOYSA-N",
+  "route_count": 3,
+  "duplicate_pairs": [],
+  "model": "gemini-3.7-flash",
+  "routes": [
+    {
+      "synthex_route_id": "SX001",
+      "strategy_prompt": "Palladium- or copper-catalyzed C-S cross-coupling between 2,4-dimethylbenzenethiol and 1-(2-bromophenyl)piperazine.",
+      "model_item_status": "failed",
+      "model_failure": {
+        "category": "ServerError",
+        "message": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+      },
+      "route_signature": null,
+      "route_hash": null,
+      "validation": {
+        "target_matches": false,
+        "root_smiles": "",
+        "molecule_count": 1,
+        "unparsable_smiles": [
+          null
+        ],
+        "all_smiles_parse": false,
+        "graph_consistent": true,
+        "graph_problems": [],
+        "has_cycle": false,
+        "cycle_molecules": [],
+        "leaf_count": 1,
+        "leaves_in_stock": 0,
+        "all_leaves_in_stock": false,
+        "reaction_count": 0,
+        "longest_linear_sequence": 0,
+        "status": "not_generated",
+        "status_reason": "모델이 이 전략에 대한 경로를 생성하지 못했다. 구조가 없다."
+      },
+      "steps": [],
+      "analysis": null,
+      "analysis_note": "SynthEx 의 feasibility_category 는 언어모델의 자체 평가다. 실험적 타당성이나 검증된 수율이 아니다.",
+      "tree": {
+        "type": "mol",
+        "smiles": null,
+        "in_stock": false,
+        "children": []
+      }
+    },
+    {
+      "synthex_route_id": "SX002",
+      "strategy_prompt": "Palladium-catalyzed Buchwald-Hartwig amination between piperazine and (2-bromophenyl)(2,4-dimethylphenyl)sulfane.",
+      "model_item_status": "ok",
+      "model_failure": null,
+      "route_signature": "Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1<[C1CNCCN1|Cc1ccc(Sc2ccccc2Br)c(C)c1]>",
+      "route_hash": "1b5ded2a63a1b70423b34b4d356f4b0e",
+      "validation": {
+        "target_matches": true,
+        "root_smiles": "Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+        "molecule_count": 3,
+        "unparsable_smiles": [],
+        "all_smiles_parse": true,
+        "graph_consistent": true,
+        "graph_problems": [],
+        "has_cycle": false,
+        "cycle_molecules": [],
+        "leaf_count": 2,
+        "leaves_in_stock": 0,
+        "all_leaves_in_stock": false,
+        "reaction_count": 1,
+        "longest_linear_sequence": 1,
+        "status": "partial",
+        "status_reason": "말단 중 재고에 없는 물질이 있다. 경로가 끝까지 내려가지 않았다."
+      },
+      "steps": [
+        {
+          "reaction_smiles": "Cc1ccc(Sc2ccccc2Br)c(C)c1.C1CNCCN1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+          "mapped_reaction_smiles": "[CH3:1][c:2]1[cH:3][cH:4][c:5]([S:6][c:7]2[cH:8][cH:9][cH:10][cH:11][c:12]2[Br:22])[c:19]([CH3:20])[cH:21]1.[NH:13]1[CH2:14][CH2:15][NH:16][CH2:17][CH2:18]1>>[CH3:1][c:2]1[cH:3][cH:4][c:5]([S:6][c:7]2[cH:8][cH:9][cH:10][cH:11][c:12]2[N:13]2[CH2:14][CH2:15][NH:16][CH2:17][CH2:18]2)[c:19]([CH3:20])[cH:21]1",
+          "depth": 1,
+          "kind": "key",
+          "strategy": "Buchwald-Hartwig amination of 1-(2-bromophenylthio)-2,4-dimethylbenzene with piperazine",
+          "reaction_class": "C-N 결합 형성",
+          "class_confidence": "high",
+          "atom_mapping_status": "available",
+          "formed_bond_types": [
+            "C-N"
+          ],
+          "broken_bond_types": []
+        }
+      ],
+      "analysis": null,
+      "analysis_note": "SynthEx 의 feasibility_category 는 언어모델의 자체 평가다. 실험적 타당성이나 검증된 수율이 아니다.",
+      "tree": {
+        "type": "mol",
+        "smiles": "Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+        "in_stock": false,
+        "children": [
+          {
+            "type": "reaction",
+            "smiles": "Cc1ccc(Sc2ccccc2Br)c(C)c1.C1CNCCN1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+            "metadata": {
+              "mapped_reaction_smiles": "[CH3:1][c:2]1[cH:3][cH:4][c:5]([S:6][c:7]2[cH:8][cH:9][cH:10][cH:11][c:12]2[Br:22])[c:19]([CH3:20])[cH:21]1.[NH:13]1[CH2:14][CH2:15][NH:16][CH2:17][CH2:18]1>>[CH3:1][c:2]1[cH:3][cH:4][c:5]([S:6][c:7]2[cH:8][cH:9][cH:10][cH:11][c:12]2[N:13]2[CH2:14][CH2:15][NH:16][CH2:17][CH2:18]2)[c:19]([CH3:20])[cH:21]1",
+              "strategy": "Buchwald-Hartwig amination of 1-(2-bromophenylthio)-2,4-dimethylbenzene with piperazine",
+              "kind": "key",
+              "ops": [
+                {
+                  "op": "break_bond",
+                  "map_a": 12,
+                  "map_b": 13
+                },
+                {
+                  "op": "add_group",
+                  "map_idx": 12,
+                  "fragment_smiles": "*Br",
+                  "order": 1
+                },
+                {
+                  "op": "set_explicit_h",
+                  "map_idx": 13,
+                  "n": 1
+                }
+              ],
+              "source": "synthex"
+            },
+            "children": [
+              {
+                "type": "mol",
+                "smiles": "Cc1ccc(Sc2ccccc2Br)c(C)c1",
+                "in_stock": false,
+                "children": []
+              },
+              {
+                "type": "mol",
+                "smiles": "C1CNCCN1",
+                "in_stock": false,
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "synthex_route_id": "SX003",
+      "strategy_prompt": "Piperazine ring construction via double nucleophilic displacement of bis(2-chloroethyl)amine hydrochloride with 2-((2,4-dimethylphenyl)thio)aniline.",
+      "model_item_status": "failed",
+      "model_failure": {
+        "category": "ServerError",
+        "message": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+      },
+      "route_signature": null,
+      "route_hash": null,
+      "validation": {
+        "target_matches": false,
+        "root_smiles": "",
+        "molecule_count": 1,
+        "unparsable_smiles": [
+          null
+        ],
+        "all_smiles_parse": false,
+        "graph_consistent": true,
+        "graph_problems": [],
+        "has_cycle": false,
+        "cycle_molecules": [],
+        "leaf_count": 1,
+        "leaves_in_stock": 0,
+        "all_leaves_in_stock": false,
+        "reaction_count": 0,
+        "longest_linear_sequence": 0,
+        "status": "not_generated",
+        "status_reason": "모델이 이 전략에 대한 경로를 생성하지 못했다. 구조가 없다."
+      },
+      "steps": [],
+      "analysis": null,
+      "analysis_note": "SynthEx 의 feasibility_category 는 언어모델의 자체 평가다. 실험적 타당성이나 검증된 수율이 아니다.",
+      "tree": {
+        "type": "mol",
+        "smiles": null,
+        "in_stock": false,
+        "children": []
+      }
+    }
+  ]
+}

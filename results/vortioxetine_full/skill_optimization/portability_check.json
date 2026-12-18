@@ -1,0 +1,32 @@
+{
+ "principle": "범용 실행 로직에 특정 물질·사용자·절대 경로를 기본값이나 강제 조건으로 쓰지 않는다. 분석 자료와 문서, 시험 자료에는 있어도 된다.",
+ "scanned_dirs": [
+  "skill/synthesis-report/scripts"
+ ],
+ "allowed_dirs": [
+  "results",
+  "docs",
+  "tests/fixtures",
+  "report",
+  "ai_synthesis_final_project_example",
+  "data",
+  "logs",
+  "benchmarks"
+ ],
+ "counts": {
+  "problem": 0,
+  "review": 1,
+  "allowed_default": 154
+ },
+ "problems": [],
+ "review": [
+  {
+   "file": "skill/synthesis-report/scripts/render_integration_summary.py",
+   "line": 12,
+   "kind": "물질_이름",
+   "match": "vortioxetine",
+   "text": "RESULTS_REL = sys.argv[2] if len(sys.argv) > 2 else \"results/vortioxetine_full\"",
+   "severity": "검토"
+  }
+ ]
+}

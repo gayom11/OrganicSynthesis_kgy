@@ -1,0 +1,60 @@
+{
+  "criteria_source": "Phase 3 §6",
+  "selected": [
+    {
+      "reaction_id": "X004",
+      "reason": "대표 경로 R004",
+      "reaction_class": "C-S 결합 형성"
+    },
+    {
+      "reaction_id": "X089",
+      "reason": "Pareto 경로",
+      "reaction_class": "작용기 변환"
+    },
+    {
+      "reaction_id": "X019",
+      "reason": "Pareto 경로",
+      "reaction_class": "고리 형성 (C-N 2개)"
+    },
+    {
+      "reaction_id": "X067",
+      "reason": "반응 유형 대표: C-N 결합 형성",
+      "reaction_class": "C-N 결합 형성"
+    },
+    {
+      "reaction_id": "X185",
+      "reason": "반응 유형 대표: C-O 결합 형성",
+      "reaction_class": "C-O 결합 형성"
+    },
+    {
+      "reaction_id": "X090",
+      "reason": "반응 유형 대표: C-S 결합 형성",
+      "reaction_class": "C-S 결합 형성"
+    },
+    {
+      "reaction_id": "X244",
+      "reason": "반응 유형 대표: 고리 형성 (C-N 2개)",
+      "reaction_class": "고리 형성 (C-N 2개)"
+    },
+    {
+      "reaction_id": "X245",
+      "reason": "반응 유형 대표: 기타 반응",
+      "reaction_class": "기타 반응"
+    },
+    {
+      "reaction_id": "X107",
+      "reason": "반응 유형 대표: 작용기 변환",
+      "reaction_class": "작용기 변환"
+    },
+    {
+      "reaction_id": "X091",
+      "reason": "긴 경로(6단계 이상)",
+      "reaction_class": "C-S 결합 형성"
+    },
+    {
+      "reaction_id": "X141",
+      "reason": "수율 모델 후보",
+      "reaction_class": "작용기 변환"
+    }
+  ]
+}

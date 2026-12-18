@@ -1,0 +1,288 @@
+{
+ "tool": "BIOVIA Discovery Studio Visualizer",
+ "interface": "DiscoveryScript (Perl)",
+ "mode": "headless",
+ "ds_root": "C:/Program Files/BIOVIA/Discovery Studio 2025",
+ "priority_reactions": [
+  "X004",
+  "X009",
+  "X019"
+ ],
+ "status": "success",
+ "dynaloader_shim": {
+  "path": "C:/Users/KKY/.claude/jobs/56bb45b7/tmp/ds_run\\perl_shim",
+  "modules": [
+   "PerlBinding",
+   "DiscoveryScript",
+   "MdmDiscoveryScript",
+   "DSScript",
+   "AcfDiscoveryScript",
+   "ChartDiscoveryScript"
+  ],
+  "reason": "Discovery Studio 설치본을 고치지 않고 XS 모듈을 읽게 하려고 작업 폴더에 auto/ 트리를 따로 만들었다."
+ },
+ "command": "\"C:/Program Files/BIOVIA/Discovery Studio 2025\\bin\\perl.exe\" -IC:/Users/KKY/.claude/jobs/56bb45b7/tmp/ds_run\\perl_shim \"-IC:/Program Files/BIOVIA/Discovery Studio 2025\\lib\\vendor_perl\\5.36.3\" \"C:\\Users\\KKY\\OneDrive - 덕성여자대학교\\바탕 화면\\organic_synthesis_kgy\\skill\\synthesis-report\\scripts\\ds_analyze.pl\" C:/Users/KKY/.claude/jobs/56bb45b7/tmp/ds_run\\ds_job.json C:/Users/KKY/.claude/jobs/56bb45b7/tmp/ds_run\\ds_raw.json",
+ "return_code": 0,
+ "molecules_requested": [
+  "M01",
+  "M02",
+  "M03",
+  "M04",
+  "M05",
+  "M06",
+  "M07"
+ ],
+ "molecules_returned": [
+  "M01",
+  "M02",
+  "M03",
+  "M04",
+  "M05",
+  "M06",
+  "M07"
+ ],
+ "targets": [
+  {
+   "molecule_id": "M01",
+   "name": "1-(2-bromophenyl)piperazine",
+   "canonical_smiles": "Brc1ccccc1N1CCNCC1",
+   "inchikey": "JVTRURBMYILQDA-UHFFFAOYSA-N",
+   "representative_conformer": "M01_c1",
+   "sdf_file": "structures/export/M01.sdf",
+   "xyz_file": "structures/export/M01.xyz",
+   "atom_count_phase7": 26,
+   "connectivity_preserved_phase7": true,
+   "site_atoms": [
+    {
+     "atom_id": 2,
+     "reaction_id": "X004",
+     "role": "reactant",
+     "element_phase7": "C",
+     "charge_e": -0.049285,
+     "homo_contribution_pct": 4.227,
+     "lumo_contribution_pct": 14.017,
+     "ambiguous_mapping": false,
+     "conformer_id": "M01_c1"
+    }
+   ],
+   "staged_file": "C:/Users/KKY/.claude/jobs/56bb45b7/tmp/ds_run\\in\\M01.sdf",
+   "source_file": "results/vortioxetine_full/quantum_chemistry\\structures\\export\\M01.sdf"
+  },
+  {
+   "molecule_id": "M02",
+   "name": "2,4-dimethylbenzenethiol",
+   "canonical_smiles": "Cc1ccc(S)c(C)c1",
+   "inchikey": "AMNLXDDJGGTIPL-UHFFFAOYSA-N",
+   "representative_conformer": "M02_c1",
+   "sdf_file": "structures/export/M02.sdf",
+   "xyz_file": "structures/export/M02.xyz",
+   "atom_count_phase7": 19,
+   "connectivity_preserved_phase7": true,
+   "site_atoms": [
+    {
+     "atom_id": 6,
+     "reaction_id": "X004",
+     "role": "reactant",
+     "element_phase7": "S",
+     "charge_e": -0.143612,
+     "homo_contribution_pct": 68.213,
+     "lumo_contribution_pct": 67.683,
+     "ambiguous_mapping": false,
+     "conformer_id": "M02_c1"
+    }
+   ],
+   "staged_file": "C:/Users/KKY/.claude/jobs/56bb45b7/tmp/ds_run\\in\\M02.sdf",
+   "source_file": "results/vortioxetine_full/quantum_chemistry\\structures\\export\\M02.sdf"
+  },
+  {
+   "molecule_id": "M03",
+   "name": "vortioxetine (free base)",
+   "canonical_smiles": "Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+   "inchikey": "YQNWZWMKLDQSAC-UHFFFAOYSA-N",
+   "representative_conformer": "M03_c3",
+   "sdf_file": "structures/export/M03.sdf",
+   "xyz_file": "structures/export/M03.xyz",
+   "atom_count_phase7": 43,
+   "connectivity_preserved_phase7": true,
+   "site_atoms": [
+    {
+     "atom_id": 6,
+     "reaction_id": "X004",
+     "role": "product",
+     "element_phase7": "S",
+     "charge_e": 0.048615,
+     "homo_contribution_pct": 69.343,
+     "lumo_contribution_pct": 21.016,
+     "ambiguous_mapping": false,
+     "conformer_id": "M03_c3"
+    },
+    {
+     "atom_id": 7,
+     "reaction_id": "X004",
+     "role": "product",
+     "element_phase7": "C",
+     "charge_e": -0.19655,
+     "homo_contribution_pct": 1.848,
+     "lumo_contribution_pct": 16.513,
+     "ambiguous_mapping": false,
+     "conformer_id": "M03_c3"
+    },
+    {
+     "atom_id": 12,
+     "reaction_id": "X009",
+     "role": "product",
+     "element_phase7": "C",
+     "charge_e": 0.201304,
+     "homo_contribution_pct": 2.3,
+     "lumo_contribution_pct": 11.019,
+     "ambiguous_mapping": false,
+     "conformer_id": "M03_c3"
+    },
+    {
+     "atom_id": 13,
+     "reaction_id": "X009",
+     "role": "product",
+     "element_phase7": "N",
+     "charge_e": -0.449062,
+     "homo_contribution_pct": 0.073,
+     "lumo_contribution_pct": 0.547,
+     "ambiguous_mapping": false,
+     "conformer_id": "M03_c3"
+    },
+    {
+     "atom_id": 13,
+     "reaction_id": "X019",
+     "role": "product",
+     "element_phase7": "N",
+     "charge_e": -0.449062,
+     "homo_contribution_pct": 0.073,
+     "lumo_contribution_pct": 0.547,
+     "ambiguous_mapping": false,
+     "conformer_id": "M03_c3"
+    },
+    {
+     "atom_id": 14,
+     "reaction_id": "X019",
+     "role": "product",
+     "element_phase7": "C",
+     "charge_e": -0.147813,
+     "homo_contribution_pct": 0.164,
+     "lumo_contribution_pct": 0.693,
+     "ambiguous_mapping": true,
+     "conformer_id": "M03_c3"
+    }
+   ],
+   "staged_file": "C:/Users/KKY/.claude/jobs/56bb45b7/tmp/ds_run\\in\\M03.sdf",
+   "source_file": "results/vortioxetine_full/quantum_chemistry\\structures\\export\\M03.sdf"
+  },
+  {
+   "molecule_id": "M04",
+   "name": "piperazine",
+   "canonical_smiles": "C1CNCCN1",
+   "inchikey": "GLUUGHFHXGJENI-UHFFFAOYSA-N",
+   "representative_conformer": "M04_c2",
+   "sdf_file": "structures/export/M04.sdf",
+   "xyz_file": "structures/export/M04.xyz",
+   "atom_count_phase7": 16,
+   "connectivity_preserved_phase7": true,
+   "site_atoms": [
+    {
+     "atom_id": 3,
+     "reaction_id": "X009",
+     "role": "reactant",
+     "element_phase7": "N",
+     "charge_e": -0.507794,
+     "homo_contribution_pct": 31.427,
+     "lumo_contribution_pct": 20.032,
+     "ambiguous_mapping": true,
+     "conformer_id": "M04_c2"
+    }
+   ],
+   "staged_file": "C:/Users/KKY/.claude/jobs/56bb45b7/tmp/ds_run\\in\\M04.sdf",
+   "source_file": "results/vortioxetine_full/quantum_chemistry\\structures\\export\\M04.sdf"
+  },
+  {
+   "molecule_id": "M05",
+   "name": "(2-bromophenyl)(2,4-dimethylphenyl)sulfane",
+   "canonical_smiles": "Cc1ccc(Sc2ccccc2Br)c(C)c1",
+   "inchikey": "FGTISJUBEGSYIP-UHFFFAOYSA-N",
+   "representative_conformer": "M05_c2",
+   "sdf_file": "structures/export/M05.sdf",
+   "xyz_file": "structures/export/M05.xyz",
+   "atom_count_phase7": 29,
+   "connectivity_preserved_phase7": true,
+   "site_atoms": [
+    {
+     "atom_id": 12,
+     "reaction_id": "X009",
+     "role": "reactant",
+     "element_phase7": "C",
+     "charge_e": -0.03025,
+     "homo_contribution_pct": 4.863,
+     "lumo_contribution_pct": 9.873,
+     "ambiguous_mapping": false,
+     "conformer_id": "M05_c2"
+    }
+   ],
+   "staged_file": "C:/Users/KKY/.claude/jobs/56bb45b7/tmp/ds_run\\in\\M05.sdf",
+   "source_file": "results/vortioxetine_full/quantum_chemistry\\structures\\export\\M05.sdf"
+  },
+  {
+   "molecule_id": "M06",
+   "name": "2-((2,4-dimethylphenyl)thio)aniline",
+   "canonical_smiles": "Cc1ccc(Sc2ccccc2N)c(C)c1",
+   "inchikey": "BJHMYQKFVFJZDC-UHFFFAOYSA-N",
+   "representative_conformer": "M06_c2",
+   "sdf_file": "structures/export/M06.sdf",
+   "xyz_file": "structures/export/M06.xyz",
+   "atom_count_phase7": 31,
+   "connectivity_preserved_phase7": true,
+   "site_atoms": [
+    {
+     "atom_id": 13,
+     "reaction_id": "X019",
+     "role": "reactant",
+     "element_phase7": "N",
+     "charge_e": -0.620855,
+     "homo_contribution_pct": 2.331,
+     "lumo_contribution_pct": 1.498,
+     "ambiguous_mapping": false,
+     "conformer_id": "M06_c2"
+    }
+   ],
+   "staged_file": "C:/Users/KKY/.claude/jobs/56bb45b7/tmp/ds_run\\in\\M06.sdf",
+   "source_file": "results/vortioxetine_full/quantum_chemistry\\structures\\export\\M06.sdf"
+  },
+  {
+   "molecule_id": "M07",
+   "name": "bis(2-chloroethyl)amine",
+   "canonical_smiles": "ClCCNCCCl",
+   "inchikey": "TXFLGZOGNOOEFZ-UHFFFAOYSA-N",
+   "representative_conformer": "M07_c3",
+   "sdf_file": "structures/export/M07.sdf",
+   "xyz_file": "structures/export/M07.xyz",
+   "atom_count_phase7": 16,
+   "connectivity_preserved_phase7": true,
+   "site_atoms": [
+    {
+     "atom_id": 2,
+     "reaction_id": "X019",
+     "role": "reactant",
+     "element_phase7": "C",
+     "charge_e": -0.183228,
+     "homo_contribution_pct": 0.31,
+     "lumo_contribution_pct": 28.55,
+     "ambiguous_mapping": true,
+     "conformer_id": "M07_c3"
+    }
+   ],
+   "staged_file": "C:/Users/KKY/.claude/jobs/56bb45b7/tmp/ds_run\\in\\M07.sdf",
+   "source_file": "results/vortioxetine_full/quantum_chemistry\\structures\\export\\M07.sdf"
+  }
+ ],
+ "image_capability": {
+  "save_image_headless": false,
+  "evidence": "SaveImage 호출 시 Discovery Studio 가 'only available to scripts run within the client' 경고와 함께 모든 형식 인자를 거부했다. 확인한 형식 인자를 logs/ 에 남겼다.",
+  "consequence": "보고서용 이미지는 클라이언트 안에서 ds_render.pl 로 만들어야 한다."
+ }
+}

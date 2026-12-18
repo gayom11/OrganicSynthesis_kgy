@@ -1,0 +1,16 @@
+{
+ "generated_at": "2026-12-17T12:26:57Z",
+ "phase": "Phase 5 - 문헌 및 특허 검증",
+ "status": "not_applicable",
+ "target": "CC(=O)Nc1ccc(O)cc1",
+ "registry_subject": {
+  "name": "vortioxetine",
+  "canonical_smiles": "Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+  "inchikey": "YQNWZWMKLDQSAC-UHFFFAOYSA-N"
+ },
+ "reason": "이 저장소의 문헌·특허 등록부는 vortioxetine 를 조사해 정리한 자료다. 지금 대상 물질은 다르므로 쓰지 않았다. 다른 물질의 문헌을 이 물질의 근거로 삼지 않는다.",
+ "what_to_do": "이 물질의 문헌 검증이 필요하면 사람이 직접 조사해 등록부를 따로 만든다. 값을 지어내지 않는다.",
+ "source_count": 0,
+ "patent_family_count": 0,
+ "compounds": []
+}

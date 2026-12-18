@@ -1,0 +1,43 @@
+{
+  "run_id": "synthex-20261214T161629Z",
+  "generated_at": "2026-12-14T16:16:29+00:00",
+  "repository": "https://github.com/schwallergroup/synthex/tree/submission",
+  "commit": "e4ff392ef0e9bdd58799922444901d6e76e5e6fd",
+  "branch": "submission",
+  "requires_external_llm": true,
+  "external_llm": "Google Gemini (google-genai)",
+  "installation_check": {
+    "status": "success",
+    "exit_code": 0,
+    "demo_summary": {
+      "target_id": "nature-demo",
+      "status": "complete",
+      "completed_stages": [
+        "strategies",
+        "routes",
+        "reviewed_routes",
+        "analyses",
+        "stitched_routes"
+      ],
+      "strategy_origin": "generated",
+      "strategy_count": 1,
+      "route_count": 1,
+      "route_steps": 1,
+      "critic_resolved": true,
+      "analysis_category": "acceptable",
+      "replayed_llm_calls": 5,
+      "leaf_completion": "disabled for offline demo"
+    },
+    "stdout_tail": "SynthEx offline demo: PASS\ntarget: nature-demo (CCCC)\ncompleted stages: strategies -> routes -> reviewed_routes -> analyses -> stitched_routes\nroute: 1 route with 1 step\nanalysis: acceptable\nsimulated LLM responses replayed: 5\noutput: C:\\Users\\KKY\\AppData\\Local\\organic_synthesis_kgy\\repos\\synthex\\runs\\_install_check\n",
+    "stderr_tail": "",
+    "windows_newline_fix": "체크포인트 digest 는 '\\n' 문자열에서 구하는데 Windows 의 write_text 가 '\\r\\n' 로 저장해 digest 가 어긋난다. write_text 의 줄바꿈 변환만 껐다. 내용은 바꾸지 않았다.",
+    "meaning": "설치와 파이프라인 동작만 확인한다. 응답은 저장소가 들고 있는 모의 응답이라 어떤 목표 물질의 예측도 아니다."
+  },
+  "target_inference": {
+    "status": "not_run",
+    "reason": "SynthEx 의 전략·경로 생성 단계는 Google Gemini API 를 부른다. 환경에 GEMINI_API_KEY 또는 GOOGLE_API_KEY 가 없어 새 목표 물질의 경로를 만들 수 없다. 저장소의 오프라인 데모 응답은 모의 응답이므로 목표 물질의 예측으로 쓰지 않는다.",
+    "api_key_env_present": []
+  },
+  "execution_status": "not_run",
+  "result_source": "not_run"
+}

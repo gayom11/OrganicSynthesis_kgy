@@ -1,0 +1,8 @@
+﻿conformer_id,molecule_id,status,reason,scf_converged,geometry_converged,convergence_criterion,gradient_norm,tight_convergence,wall_seconds,reused
+M01_c1,M01,success,"SCF 와 geometry 가 모두 수렴하고 정상 종료했다 (기준 'GEOMETRY OPTIMISED USING EIGENVECTOR FOLLOWING (EF)', gradient norm 0.04592)",True,True,GEOMETRY OPTIMISED USING EIGENVECTOR FOLLOWING (EF),0.04592,True,0.12,False
+M02_c1,M02,success,"SCF 와 geometry 가 모두 수렴하고 정상 종료했다 (기준 'GEOMETRY OPTIMISED USING EIGENVECTOR FOLLOWING (EF)', gradient norm 0.02907)",True,True,GEOMETRY OPTIMISED USING EIGENVECTOR FOLLOWING (EF),0.02907,True,0.29,False
+M03_c1,M03,success,"SCF 와 geometry 가 모두 수렴하고 정상 종료했다 (기준 'GEOMETRY OPTIMISED USING EIGENVECTOR FOLLOWING (EF)', gradient norm 0.01717)",True,True,GEOMETRY OPTIMISED USING EIGENVECTOR FOLLOWING (EF),0.01717,True,0.73,False
+M04_c1,M04,success,"SCF 와 geometry 가 모두 수렴하고 정상 종료했다 (기준 'GEOMETRY OPTIMISED USING EIGENVECTOR FOLLOWING (EF)', gradient norm 0.02775)",True,True,GEOMETRY OPTIMISED USING EIGENVECTOR FOLLOWING (EF),0.02775,True,0.99,False
+M05_c1,M05,success,"SCF 와 geometry 가 모두 수렴하고 정상 종료했다 (기준 'GEOMETRY OPTIMISED USING EIGENVECTOR FOLLOWING (EF)', gradient norm 0.02111)",True,True,GEOMETRY OPTIMISED USING EIGENVECTOR FOLLOWING (EF),0.02111,True,0.19,False
+M06_c1,M06,success,"SCF 와 geometry 가 모두 수렴하고 정상 종료했다 (기준 'GEOMETRY OPTIMISED USING EIGENVECTOR FOLLOWING (EF)', gradient norm 0.03560)",True,True,GEOMETRY OPTIMISED USING EIGENVECTOR FOLLOWING (EF),0.0356,True,0.4,False
+M07_c1,M07,success,"SCF 와 geometry 가 모두 수렴하고 정상 종료했다 (기준 'GEOMETRY OPTIMISED USING EIGENVECTOR FOLLOWING (EF)', gradient norm 0.04567)",True,True,GEOMETRY OPTIMISED USING EIGENVECTOR FOLLOWING (EF),0.04567,True,1.23,False

@@ -1,0 +1,7 @@
+name,name_ko,smiles,expected_form,note
+vortioxetine,보티옥세틴,CC1=CC(=C(C=C1)SC2=CC=CC=C2N3CCNCC3)C,free_base,이번 과제의 대상 물질. PubChem CID 9966051
+acetaminophen,아세트아미노펜,CC(=O)Nc1ccc(O)cc1,free_base,단순 구조. 하드코딩 여부 확인용. CID 1983
+propranolol,프로판올올,CC(C)NCC(O)COc1cccc2ccccc12,free_base,교수님 예제와 같은 물질. 비교용. CID 4946
+ibuprofen,이부프로펜,CC(C)Cc1ccc(cc1)C(C)C(=O)O,free_base,카복실산. CID 3672
+caffeine,카페인,Cn1cnc2c1c(=O)n(C)c(=O)n2C,free_base,고리가 붙은 구조. CID 2519
+vortioxetine_hbr,보티옥세틴 브로민화수소염,CC1=CC(=C(C=C1)SC2=CC=CC=C2N3CCNCC3)C.Br,salt,염 형태 판별 확인용. CID 56843850

@@ -1,0 +1,153 @@
+{
+ "image_path_fixes": [
+  {
+   "was": "results/vortioxetine_full/condition_prediction/figures/p3_fig10_plausibility.png",
+   "now": "../results/vortioxetine_full/condition_prediction/figures/p3_fig10_plausibility.png"
+  },
+  {
+   "was": "results/vortioxetine_full/literature_validation/figures/p5_fig03_three_values.png",
+   "now": "../results/vortioxetine_full/literature_validation/figures/p5_fig03_three_values.png"
+  },
+  {
+   "was": "results/vortioxetine_full/quantum_chemistry/figures/fig3_reaction_site_charges.png",
+   "now": "../results/vortioxetine_full/quantum_chemistry/figures/fig3_reaction_site_charges.png"
+  },
+  {
+   "was": "results/vortioxetine_full/physicochemical_properties/figures/fig1_bp_mp_comparison.png",
+   "now": "../results/vortioxetine_full/physicochemical_properties/figures/fig1_bp_mp_comparison.png"
+  },
+  {
+   "was": "results/vortioxetine_full/structure_visualization/figures/fig1_reaction_site_accessibility.png",
+   "now": "../results/vortioxetine_full/structure_visualization/figures/fig1_reaction_site_accessibility.png"
+  },
+  {
+   "was": "results/vortioxetine_full/structure_visualization/figures/fig3_dsv_3d_structures.png",
+   "now": "../results/vortioxetine_full/structure_visualization/figures/fig3_dsv_3d_structures.png"
+  }
+ ],
+ "image_width_fixes": [
+  {
+   "was": "14",
+   "now": 12.0
+  },
+  {
+   "was": "14",
+   "now": 12.0
+  },
+  {
+   "was": "14",
+   "now": 12.0
+  },
+  {
+   "was": "14",
+   "now": 12.0
+  },
+  {
+   "was": "14",
+   "now": 12.0
+  },
+  {
+   "was": "14",
+   "now": 12.0
+  },
+  {
+   "was": "14",
+   "now": 12.0
+  },
+  {
+   "was": "14",
+   "now": 12.0
+  }
+ ],
+ "figure_width_cm": 12.0,
+ "assembled_from": [
+  {
+   "section": 1,
+   "file": "section_01.md",
+   "chars": 2042
+  },
+  {
+   "section": 2,
+   "file": "section_02.md",
+   "chars": 1820
+  },
+  {
+   "section": 3,
+   "file": "section_03.md",
+   "chars": 3218
+  },
+  {
+   "section": 4,
+   "file": "section_04.md",
+   "chars": 2936
+  },
+  {
+   "section": 5,
+   "file": "solar_pro4_part1_sections_1_10.md",
+   "chars": 1703
+  },
+  {
+   "section": 6,
+   "file": "solar_pro4_part1_sections_1_10.md",
+   "chars": 2050
+  },
+  {
+   "section": 7,
+   "file": "solar_pro4_part1_sections_1_10.md",
+   "chars": 2758
+  },
+  {
+   "section": 8,
+   "file": "solar_pro4_part1_sections_1_10.md",
+   "chars": 2589
+  },
+  {
+   "section": 9,
+   "file": "solar_pro4_part1_sections_1_10.md",
+   "chars": 1668
+  },
+  {
+   "section": 10,
+   "file": "solar_pro4_part1_sections_1_10.md",
+   "chars": 2335
+  },
+  {
+   "section": 11,
+   "file": "section_11.md",
+   "chars": 1880
+  },
+  {
+   "section": 12,
+   "file": "section_12.md",
+   "chars": 1114
+  },
+  {
+   "section": 13,
+   "file": "section_13.md",
+   "chars": 3154
+  }
+ ],
+ "sections": 13,
+ "section_numbers": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13
+ ],
+ "missing_sections": [],
+ "chars": 29340,
+ "lines": 525,
+ "sha256": "fc44642fa84921776436620d7c7d4f4cda4669bfac90942f557f6b0daa55a6b8",
+ "output": "report/vortioxetine_synthesis_report.md",
+ "edited_by_coding_agent": false,
+ "note": "이어 붙이기만 했다. 글자를 고치지 않았다. 본문은 Solar Pro4 가 썼다."
+}

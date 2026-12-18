@@ -1,0 +1,5 @@
+﻿model,source,inference_ran,produces_percent_scale,independent_eval_set,independent_r2,independent_mae_pp,constant_baseline_mae_pp,applicability_verdict,verdict_basis
+ReactionT5v2-yield,"sagawa/ReactionT5v2-yield (HuggingFace, MIT)",True,True,ORD test 아릴 C-S 결합 형성 (n=1172),0.362929,16.766,21.78,not_applicable / uncertain,"독립 평가 R2 가 0.50 기준에 못 미치고, 음성 대조군에서 성립하지 않는 반응과 구분되지 않는다."
+Yield-BERT (Buchwald-Hartwig 전용),rxn_yields trained_models/buchwald_hartwig,True,True,Phase 1 에서 수행 (BH 전용 모델),,,,not_applicable,학습 범위가 단일 HTE 기판 집합이다. 대상 반응은 아릴 C-S 결합 형성과 피페라진 고리 형성이라 학습 범위 밖이다. Phase 1 판정을 유지한다.
+Yield-BERT (USPTO),rxn_yields trained_models/uspto (8종),True,False,수행 불가,,,,not_applicable,학습 데이터가 없어 train_mean / train_std 를 알 수 없다. 정규화를 되돌릴 수 없어 수율 퍼센트를 낼 수 없다. 저자 기록 r2 도 0.095~0.388 로 낮다.
+DRFP + 회귀,rxn_yields / drfp,False,False,수행 안 함,,,,not_evaluated,"대상 반응 유형의 수율 학습 데이터가 ORD 안에 피페라진 고리 형성 기준 19건뿐이라, 새로 회귀 모델을 학습해도 검증 가능한 성능을 얻을 수 없다. 확장을 수행하지 않은 근거를 남긴다."

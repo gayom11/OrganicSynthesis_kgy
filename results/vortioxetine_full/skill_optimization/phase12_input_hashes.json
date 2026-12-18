@@ -1,0 +1,53 @@
+{
+ "checked_on": "2026-12-16",
+ "hashes": {
+  "skill/synthesis-report/SKILL.md": "9edd8bd046cf3ec9a80bb41212398d19f0f76bbc9fe69ad949427b7fb616b2d9",
+  "results/vortioxetine_full/integrated_analysis/solar_pro4_report_prompt.md": "718440acd1e36a2bf2e9a7bb277c7da9084197b019d3cad44df711951f8ef8c7",
+  "results/vortioxetine_full/integrated_analysis/report_outline.json": "8639496e5cb61d5e41c79b3ea8e3da1aa435c2893deda4c729190f7b06a71208",
+  "results/vortioxetine_full/integrated_analysis/report_evidence.json": "5494f9732047f29a75f8ec332b50a54cb376f68fc6ee66039dd18f9ee8cace11",
+  "results/vortioxetine_full/integrated_analysis/figure_manifest.json": "b86e586a8653ae4c92d8954cf79e3e55debb44e53452aa681bd7c71e62a1f4f9",
+  "results/vortioxetine_full/integrated_analysis/table_manifest.json": "6c779eb4de8049beab0e8640c94d9885d5d92e00d2dc5f62ab3f3ba445be9334",
+  "results/vortioxetine_full/integrated_analysis/limitations_summary.json": "d166b9a6804686b795ac96ddcd28a824b43429e867e37c57645f2594b3f624ff",
+  "results/vortioxetine_full/integrated_analysis/integrated_summary.json": "785d0079f7e81c0d2bffcac4890a58e174bc24da483901b167014fe773de8aa0",
+  "results/vortioxetine_full/integrated_analysis/integrated_results.json": "473a6222460403ad0c5f4e918ce1c84e6e3b74e32a14a1d177a4c2d3c4dffac2",
+  "results/vortioxetine_full/integrated_analysis/integrated_evidence.json": "231f9a8fc8eeae7cf2758b1356ad8e9211cbe487ad005fe3d115552d3b86bdb2",
+  "results/vortioxetine_full/integrated_analysis/model_execution_manifest.json": "c4bcb2b1cf392dd01d99d5a05f94701dc5e6880e49328e0aef94052f92a79afb",
+  "results/vortioxetine_full/integrated_analysis/key_reaction_comparison.csv": "74c998ef47a7adb44679570c6de1e83806d22388e881ef7d0c7b769bbb7fc433",
+  "results/vortioxetine_full/integrated_analysis/unresolved_items.json": "efb273ea7ef73f3aa3f64535cee0ac695da26c4c6eb9d74a39af05a1d7a86af5",
+  "results/vortioxetine_full/integrated_analysis/frozen_baseline_hashes.json": "40da2fc9b47f9f1da2762076c36caf35b168ae0f69118441837cf7e59e898a07",
+  "results/vortioxetine_full/skill_optimization/phase12_handoff.json": "cfc2c0ca4f1748e69c65b20915422fd08395bb65c89dca1d4a77fd5e007a6d45",
+  "results/vortioxetine_full/skill_optimization/phase11_summary.json": "1e8097796d84bfd63e6ce25de1a06c2314c1a6d6afa404ce0b69f6cb006c48f4",
+  "skill/synthesis-report/scripts/check_numbers.py": "a57cbdda29cea97d43de88f1badd7dd8c4b2c57a8b89f2d0844a6675b49e00dc",
+  "skill/synthesis-report/scripts/md_to_docx.py": "288dea406a7145313fc5206b21d350b46cdd20b214fecce2a816efe653d81ba3",
+  "skill/synthesis-report/scripts/check_pages.py": "9c461d2be782d16eefe62e1848a4c3f7db907f88df7347eb53426902931220c0",
+  "skill/synthesis-report/scripts/run_pipeline.py": "582dbead0542379595386e65da734cfceb02589e2135fb4aa97af4d18906b1a7",
+  "README.md": "4b97e1e084c9c6641fa5287e414cedf3fd4bfd1b7ddbf5061377130277c4b178"
+ },
+ "missing": [],
+ "figures_missing": [
+  "F1",
+  "F2",
+  "F3",
+  "F4",
+  "F5",
+  "F6",
+  "F7",
+  "F8",
+  "F9"
+ ],
+ "tables_missing": [],
+ "references": [
+  "condition_prediction_methodology.md",
+  "environment_setup.md",
+  "integration_methodology.md",
+  "literature_validation_methodology.md",
+  "model_registry.md",
+  "physicochemical_property_methodology.md",
+  "quantum_chemistry_methodology.md",
+  "report_generation_rules.md",
+  "route_analysis_methodology.md",
+  "structure_visualization_methodology.md",
+  "synthex_comparison_methodology.md",
+  "yield_validation_methodology.md"
+ ]
+}

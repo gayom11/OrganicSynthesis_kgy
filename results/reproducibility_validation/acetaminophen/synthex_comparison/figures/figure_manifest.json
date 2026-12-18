@@ -1,0 +1,18 @@
+{
+ "generated": [],
+ "skipped": [
+  {
+   "figure": "fig1 전략 대조",
+   "reason": "전략 매핑 결과가 없다"
+  },
+  {
+   "figure": "fig2 반응 유형 분포",
+   "reason": "SynthEx 쪽 구조적 반응 단계가 없어 분포를 그릴 수 없다"
+  },
+  {
+   "figure": "fig3 경로 판정",
+   "reason": "SynthEx 경로가 생성되지 않아 그릴 대상이 없다"
+  }
+ ],
+ "policy": "존재하지 않는 결과에 대한 그림은 만들지 않는다 (§13)."
+}

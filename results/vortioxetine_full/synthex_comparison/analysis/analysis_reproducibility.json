@@ -1,0 +1,6 @@
+{
+ "checked_at": "2026-12-15T14:30:43Z",
+ "strategy_mapping_reproducible": true,
+ "content_sha256_excluding_timestamp": "4fc46a662c23d908baf60dfa475b85caf54e3c9455d556373bf49e2c6b05a123",
+ "method": "같은 레지스트리와 같은 해석 입력으로 다시 조회해 reaction_id 가 같은지 확인했다."
+}

@@ -1,0 +1,68 @@
+# SynthEx 실행 설정 (Phase 6)
+#
+# 비밀값을 적지 않는다. API 키는 저장소 바깥의 .env 또는 환경 변수로만 쓴다.
+# 사용자별 절대 경로도 적지 않는다. 경로는 환경 변수로 주입한다.
+
+model:
+  name: SynthEx
+  version: "0.1.0"
+  repository: https://github.com/schwallergroup/synthex
+  branch: submission
+  commit: e4ff392ef0e9bdd58799922444901d6e76e5e6fd
+  license: MIT
+  approach: LLM 에이전트 기반 전략 우선 합성 계획 (strategy-first)
+
+environment:
+  python: "3.11"
+  installer: uv
+  install_command: "uv sync --python 3.11 --frozen --extra manuscript"
+  # 저장소 경로는 환경 변수 SYNTHEX_REPO 로 주입한다.
+  repo_env_var: SYNTHEX_REPO
+
+llm:
+  provider: gemini
+  # 논문 기본값은 gemini-3.1-pro-preview 다. 비용을 고려해 Flash 를 쓸 수 있으며,
+  # 두 모델 모두 공식 지원 설정이다 (instructions.md §4).
+  default_model: gemini-3.7-flash
+  manuscript_model: gemini-3.1-pro-preview
+  api_key_env_var: GEMINI_API_KEY
+
+config_profile:
+  path: configs/synthex.manuscript.yml
+  strategy_count: 3
+  route_step_limit: 25
+  edit_iteration_limit: 6
+
+leaf_completion:
+  enabled: true
+  # SynthEx 공식 라이선스 자산은 별도 배포라 보유하지 않는다.
+  # Phase 1 에서 내려받은 AiZynthFinder 4.4.1 자산을 대신 쓴다 (버전 일치).
+  aizynthfinder_config_env_var: SYNTHEX_AIZYNTHFINDER_CONFIG
+  asset_manifest_env_var: SYNTHEX_ASSET_MANIFEST
+  uses_official_licensed_assets: false
+  substitute_assets: "Phase 1 AiZynthFinder 4.4.1 (uspto + ringbreaker 확장정책, filter 정책, zinc stock)"
+
+platform_adapter:
+  script: skill/synthesis-report/scripts/synthex_win_adapter.py
+  needed_on: win32
+  reason: >
+    artifacts.py 가 LF 기준으로 sha256 을 계산한 뒤 Path.write_text 로 저장하는데,
+    Windows 기본 줄바꿈 변환이 CRLF 로 바꿔 체크포인트 다이제스트가 어긋난다.
+    공식 코드를 수정하지 않고 어댑터에서 write_text 의 줄바꿈만 LF 로 고정한다.
+  upstream_modified: false
+
+failure_states:
+  - missing_api_key
+  - authentication_failed
+  - quota_exceeded
+  - unsupported_model
+  - network_unavailable
+  - dependency_error
+  - inference_failed
+  - invalid_output
+  - success
+
+fallback:
+  # SynthEx 실패가 전체 보고서 생성을 막지 않는다.
+  on_failure: AiZynthFinder 기존 결과로 계속 진행
+  mark_as_success: false

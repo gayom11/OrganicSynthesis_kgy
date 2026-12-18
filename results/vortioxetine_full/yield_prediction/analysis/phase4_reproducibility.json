@@ -1,0 +1,7 @@
+{
+  "deterministic_files": 11,
+  "identical": 11,
+  "differing": 0,
+  "differing_files": [],
+  "note": "적용 범위 판정과 결과 정리를 같은 입력으로 다시 실행해 바이트 단위로 대조했다."
+}

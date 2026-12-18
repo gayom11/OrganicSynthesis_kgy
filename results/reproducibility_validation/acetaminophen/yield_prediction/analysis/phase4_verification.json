@@ -1,0 +1,118 @@
+{
+  "total": 22,
+  "passed": 19,
+  "failed": 3,
+  "all_passed": false,
+  "checks": [
+    {
+      "check": "예측 행 수 = 적용성 판정 행 수",
+      "passed": true,
+      "detail": "142 vs 142"
+    },
+    {
+      "check": "채택 + 미채택 = 전체",
+      "passed": true,
+      "detail": "0 + 142 = 142"
+    },
+    {
+      "check": "예측 행 수 = 반응 종수 x 조건변형 종수",
+      "passed": true,
+      "detail": "142 = 71 x 2"
+    },
+    {
+      "check": "모든 반응 ID 가 Phase 3 목록에 있다",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "§25.2 적용 범위 밖 출력을 수율로 채택하지 않음",
+      "passed": true,
+      "detail": "0"
+    },
+    {
+      "check": "모델 출력값을 모두 보존",
+      "passed": true,
+      "detail": "0"
+    },
+    {
+      "check": "§25.14 미채택 사유를 모두 기록",
+      "passed": true,
+      "detail": "0"
+    },
+    {
+      "check": "§25.6 중복 확인된 집합을 판정 근거로 쓰지 않음",
+      "passed": true,
+      "detail": "0"
+    },
+    {
+      "check": "§25.6 BH 평가의 중복을 공개",
+      "passed": false,
+      "detail": "미확인 — bh_test1_heldout, bh_random400 가 돌지 않았다 (status=not_run)"
+    },
+    {
+      "check": "§25.8 판정 기준을 사후에 바꾸지 않음 (기준 R2 = 0.50)",
+      "passed": true,
+      "detail": "0.5"
+    },
+    {
+      "check": "독립 평가 R2 가 기준을 넘는 집합이 없다 (채택 0건과 일관)",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "check": "유효 단계 수율 없이 전체 경로 수율을 내지 않음",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "check": "§25.10 다른 반응의 결과를 연결하지 않음",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "check": "선정 경로가 상류 선정 결과와 같다",
+      "passed": true,
+      "detail": "수율쪽 ['R003', 'R009', 'R019'] / 경로분석쪽 ['R003', 'R009', 'R019']"
+    },
+    {
+      "check": "경로 수가 두 집계에서 일치",
+      "passed": true,
+      "detail": "50 / 50"
+    },
+    {
+      "check": "§25.1 모든 원시 모델 출력이 실재",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "check": "모델 호출 합계가 0보다 크다",
+      "passed": true,
+      "detail": "3303"
+    },
+    {
+      "check": "예측값이 서로 다르다 (추론이 실제로 돌았다)",
+      "passed": true,
+      "detail": "서로 다른 값 71 / 전체 71"
+    },
+    {
+      "check": "입력 절단 0건",
+      "passed": true,
+      "detail": "0"
+    },
+    {
+      "check": "§25.14 수행하지 않은 모델을 성공으로 적지 않음",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "§25.12 Phase 1~3 및 교수님 예제 무결",
+      "passed": false,
+      "detail": "미확인 — manifests/baseline_manifest.json 이 없다. 이 기록을 만드는 코드가 Skill 에 없다"
+    },
+    {
+      "check": "모델 카드 예시값 불일치를 숨기지 않음",
+      "passed": false,
+      "detail": "미확인 — manifests/smoke_test_results.json 이 없다. 모델 카드 재현 조사는 물질과 무관하며 이 실행에서 수행하지 않았다"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+[
+ {
+  "id": "X195::no_reagent",
+  "reaction_id": "X195",
+  "condition_variant": "no_reagent",
+  "reactant": "O=C(Cl)OCc1ccccc1.O=[N+]([O-])c1ccccc1N1CCNCC1",
+  "product": "O=C(OCc1ccccc1)N1CCN(c2ccccc2[N+](=O)[O-])CC1",
+  "reaction_class": "C-N 결합 형성",
+  "used_in_selected_route": false,
+  "used_in_route_count": 1,
+  "reagent": null,
+  "catalyst": null,
+  "condition_source": "없음 (REAGENT 슬롯 비움)"
+ },
+ {
+  "id": "X205::no_reagent",
+  "reaction_id": "X205",
+  "condition_variant": "no_reagent",
+  "reactant": "CCCCOC(=O)Cl.O=[N+]([O-])c1ccccc1N1CCNCC1",
+  "product": "CCCCOC(=O)N1CCN(c2ccccc2[N+](=O)[O-])CC1",
+  "reaction_class": "C-N 결합 형성",
+  "used_in_selected_route": false,
+  "used_in_route_count": 1,
+  "reagent": null,
+  "catalyst": null,
+  "condition_source": "없음 (REAGENT 슬롯 비움)"
+ },
+ {
+  "id": "X211::no_reagent",
+  "reaction_id": "X211",
+  "condition_variant": "no_reagent",
+  "reactant": "O=C(Cl)c1ccccc1.O=[N+]([O-])c1ccccc1N1CCNCC1",
+  "product": "O=C(c1ccccc1)N1CCN(c2ccccc2[N+](=O)[O-])CC1",
+  "reaction_class": "C-N 결합 형성",
+  "used_in_selected_route": false,
+  "used_in_route_count": 1,
+  "reagent": null,
+  "catalyst": null,
+  "condition_source": "없음 (REAGENT 슬롯 비움)"
+ },
+ {
+  "id": "X298::no_reagent",
+  "reaction_id": "X298",
+  "condition_variant": "no_reagent",
+  "reactant": "C1CNCCN1.N#CBr",
+  "product": "N#CN1CCNCC1",
+  "reaction_class": "C-N 결합 형성",
+  "used_in_selected_route": false,
+  "used_in_route_count": 1,
+  "reagent": null,
+  "catalyst": null,
+  "condition_source": "없음 (REAGENT 슬롯 비움)"
+ },
+ {
+  "id": "X351::no_reagent",
+  "reaction_id": "X351",
+  "condition_variant": "no_reagent",
+  "reactant": "Brc1ccccc1.O=C(O)N1CCNCC1",
+  "product": "O=C(O)N1CCN(c2ccccc2)CC1",
+  "reaction_class": "C-N 결합 형성",
+  "used_in_selected_route": false,
+  "used_in_route_count": 1,
+  "reagent": null,
+  "catalyst": null,
+  "condition_source": "없음 (REAGENT 슬롯 비움)"
+ }
+]

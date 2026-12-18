@@ -1,0 +1,142 @@
+{
+ "generated_at": "2026-12-15T14:54:47Z",
+ "phase": 6,
+ "title": "SynthEx 역합성 및 교차 모델 비교",
+ "target": {
+  "target_id": "vortioxetine",
+  "target_smiles": "Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+  "isomeric_smiles": "Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+  "inchikey": "YQNWZWMKLDQSAC-UHFFFAOYSA-N",
+  "molecular_formula": "C18H22N2S",
+  "form": "free base",
+  "hydrobromide_inchikey": "VNGRUFUIHGGOOM-UHFFFAOYSA-N",
+  "source": "results/vortioxetine_full/route_analysis/selected_routes.json",
+  "matches_phase2_routes": true,
+  "note": "Phase 1~5 와 동일한 free base 구조다. 염 형태를 입력하지 않았다."
+ },
+ "model_provenance": {
+  "repository": "https://github.com/schwallergroup/synthex",
+  "branch": "submission",
+  "commit": "e4ff392ef0e9bdd58799922444901d6e76e5e6fd",
+  "license": "MIT (Copyright 2025 LIAC@EPFL)",
+  "upstream_modified": false
+ },
+ "smoke_test": {
+  "total": 7,
+  "passed": 7,
+  "note": "오프라인 데모는 저장된 응답 5건을 재생한다. 실제 추론이 아니다."
+ },
+ "inference": {
+  "status": "inference_failed",
+  "run_status": "failed",
+  "completed_stages": [
+   "strategies",
+   "routes"
+  ],
+  "model": "gemini-3.7-flash",
+  "llm_usage": {
+   "calls": 3,
+   "input_tokens": 5769,
+   "cached_input_tokens": 0,
+   "output_tokens": 444,
+   "thought_tokens": 2466,
+   "total_tokens": 8679
+  },
+  "stage_durations_seconds": {
+   "strategies": 930.695705,
+   "routes": 1153.541483,
+   "reviewed_routes": 407.796551
+  },
+  "route_count": 1,
+  "route_items_attempted": 3,
+  "route_items_not_generated": 2,
+  "route_count_note": "route_count 는 구조가 실제로 생성된 경로 수다. 전략마다 한 항목이 만들어지지만 생성에 실패한 항목은 경로로 세지 않는다.",
+  "strategy_count": 3,
+  "used_fallback_as_success": false,
+  "failure": {
+   "stage": "reviewed_routes",
+   "state": "inference_failed",
+   "transient": true,
+   "retryable": true,
+   "message": "every item in stage 'reviewed_routes' failed; first failure was ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "completed_stages": [
+    "strategies",
+    "routes"
+   ],
+   "user_action": "제공자 쪽 일시적 용량 부족이다. --resume 으로 완료된 단계를 재사용하며 다시 시도한다.",
+   "report_can_continue": true,
+   "report_note": "SynthEx 없이 기존 AiZynthFinder 결과로 보고서 생성을 계속한다."
+  }
+ },
+ "aizynthfinder": {
+  "route_count": 359,
+  "source": "results/vortioxetine_full/route_analysis/normalized_routes.json",
+  "recomputed_in_phase6": false
+ },
+ "strategy_comparison": {
+  "strategy_count": 3,
+  "matched_count": 3,
+  "unmatched_count": 0,
+  "matched_reaction_ids": [
+   "X004",
+   "X009",
+   "X019"
+  ],
+  "method_note": "SynthEx 전략 단계는 자연어 문장을 낸다. 문장에 명시된 화합물명을 사람이 구조로 옮기고 RDKit 정규 SMILES 로 Phase 2 반응 레지스트리(357개)와 대조했다. 이 매핑은 사람의 해석이며 모델 출력 자체가 아니다.",
+  "caveat": "전략 문장은 언어모델의 제안이다. 실험적 타당성이나 수율의 근거가 아니다."
+ },
+ "route_comparison": {
+  "generated_at": "2026-12-15T14:50:03Z",
+  "source_file": "routes.tree.json",
+  "source_stage": "routes",
+  "source_stage_note": "경로 구성 단계 산출물. Critic/Editor 검토와 말단 완성을 거치지 않았다.",
+  "run_status": "failed",
+  "completed_stages": [
+   "strategies",
+   "routes"
+  ],
+  "synthex_route_count": 3,
+  "status_counts": {
+   "not_generated": 2,
+   "partial": 1
+  },
+  "duplicate_pairs": [],
+  "exact_route_matches": 0,
+  "partial_matches": 1,
+  "not_found_in_aizynth": 0,
+  "not_comparable": 2,
+  "not_generated": 2,
+  "structurally_present": 1,
+  "generation_note": "모델이 경로를 내지 못한 항목은 not_generated 다. 구조 검증 실패와 구분한다."
+ },
+ "novelty_scope": "'기존 359개에서 찾지 못함' 은 이 프로젝트의 AiZynthFinder 계산 결과 대비 상대적 신규성이다. 문헌에 없다는 뜻이 아니고 신규 합성법이라는 뜻도 아니다 (§11).",
+ "model_characteristics_available": true,
+ "figures": {
+  "generated": [
+   {
+    "figure": "fig1 전략 대조",
+    "file": "fig1_strategy_mapping.png"
+   },
+   {
+    "figure": "fig3 경로 판정",
+    "file": "fig3_route_relation.png"
+   }
+  ],
+  "skipped": [
+   {
+    "figure": "fig2 반응 유형 분포",
+    "reason": "ValueError: SynthEx 쪽 단계가 1개뿐이라 분포로 제시하지 않는다 (최소 3개 필요). 1~2개를 비율로 그리면 치우침을 과장한다."
+   }
+  ],
+  "policy": "존재하지 않는 결과에 대한 그림은 만들지 않는다 (§13)."
+ },
+ "yield": {
+  "accepted_any": false,
+  "note": "Phase 4 에서 유효한 수율 예측값을 얻지 못했다. Phase 6 가 이를 바꾸지 않는다."
+ },
+ "regression": {
+  "phase1to5_results_identical": true,
+  "checked_files": 288,
+  "results_and_example_changes": 0
+ }
+}

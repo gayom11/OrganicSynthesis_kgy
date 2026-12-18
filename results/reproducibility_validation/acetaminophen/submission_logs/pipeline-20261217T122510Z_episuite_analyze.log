@@ -1,0 +1,9 @@
+$ <PYTHON_ENV:core>\python.exe <PROJECT_ROOT>\skill\synthesis-report\scripts\analyze_properties.py --parsed results\reproducibility_validation\acetaminophen\physicochemical_properties\parsed\parsed_properties.json --run-manifest results\reproducibility_validation\acetaminophen\physicochemical_properties\run_manifest.json --targets results\reproducibility_validation\acetaminophen\quantum_chemistry\phase8_input.json --out-dir results\reproducibility_validation\acetaminophen\physicochemical_properties
+
+--- stdout ---
+분자 7종 정리 / 비교 18건
+  내장 DB 일치: 5종
+  녹는점 방법 불일치 60 °C 초과: 5종 (M02, M03, M04, M06, M07)
+  저장: results\reproducibility_validation\acetaminophen\physicochemical_properties\property_registry.csv
+
+--- stderr ---

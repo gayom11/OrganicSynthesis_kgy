@@ -1,0 +1,117 @@
+{
+  "run_id": "drfp-20261214T155037Z",
+  "generated_at": "2026-12-14T15:50:37+00:00",
+  "model": "DRFP 2048/radius-3/rings/H-포함 + 랜덤 포레스트 1000그루",
+  "model_role": "이 경로 입력에 대해서는 분포 밖 진단 출력일 뿐이다",
+  "repository": "https://github.com/reymond-group/drfp",
+  "dataset": "reymond-group/drfp 에 포함된 AstraZeneca ELN 수율 데이터",
+  "dataset_path": "data/az/az-2048-3-true.pkl.gz",
+  "dataset_sha256": "478a89e504dabe78cc4bc862a1efddb38b47d9bc51fb2f0b5ad342ba02552e50",
+  "official_split_index": 0,
+  "encoding": {
+    "n_folded_length": 2048,
+    "radius": 3,
+    "rings": true,
+    "include_hydrogens": true
+  },
+  "random_forest": {
+    "trees": 1000,
+    "random_state": 42
+  },
+  "training_input_schema": "reactant_smiles . solvent_smiles . base_smiles >> product_smiles",
+  "held_out_control": {
+    "samples": 225,
+    "mae_percentage_points": 20.804731441654567,
+    "rmse_percentage_points": 25.63743640745975,
+    "r2": 0.23152238299185635
+  },
+  "route_step_results": [
+    {
+      "step_id": "U2",
+      "forward_step": 1,
+      "reaction_smiles": "Sc1ccccc1Br.Cc1ccc(I)c(C)c1>>Cc1ccc(Sc2ccccc2Br)c(C)c1",
+      "model_input_reaction_smiles": "Sc1ccccc1Br.Cc1ccc(I)c(C)c1>>Cc1ccc(Sc2ccccc2Br)c(C)c1",
+      "model_input_variant": "structure_only_original",
+      "nonzero_fingerprint_bits": 40,
+      "conditions_present_in_route_input": false,
+      "input_schema_match": false,
+      "substrate_similarity": {
+        "metric": "DRFP 2048비트 이진 Tanimoto",
+        "max_similarity_to_training": 0.08695652335882187,
+        "nearest_training_reactions": [
+          {
+            "similarity": 0.08695652335882187,
+            "training_reaction_smiles": "C1COCCN1.COC(=O)C1=C(C=CC(=C1)Br)I.C1=CC=C(C=C1)P(C2=CC=CC=C2)C3=C(C4=CC=CC=C4C=C3)C5=C(C=CC6=CC=CC=C65)P(C7=CC=CC=C7)C8=CC=CC=C8.COCCOC.C(=O)([O-])[O-].[Cs+].[Cs+]>>COC(=O)C1=C(C=CC(=C1)Br)N2CCOCC2",
+            "training_yield_percent": 17.85
+          },
+          {
+            "similarity": 0.06593406945466995,
+            "training_reaction_smiles": "CC(C)(C)OC(=O)NCCC1CCNCC1.C1=CC=C(C=C1)I.CC(C)(C)P(C(C)(C)C)C(C)(C)C.COCCOC.[O-]P(=O)([O-])[O-].[K+].[K+].[K+]>>CC(C)(C)OC(=O)NCCC1CCN(CC1)C2=CC=CC=C2",
+            "training_yield_percent": 0.0
+          },
+          {
+            "similarity": 0.0634920671582222,
+            "training_reaction_smiles": "COC1=C2C(=CC=C1)SC(=N2)N.C1=CC=C(C=C1)I.CC1(C2=C(C(=CC=C2)P(C3=CC=CC=C3)C4=CC=CC=C4)OC5=C1C=CC=C5P(C6=CC=CC=C6)C7=CC=CC=C7)C.CC1=CC=CC=C1.CC(C)(C)[O-].[Na+]>>COC1=C2C(=CC=C1)SC(=N2)NC3=CC=CC=C3",
+            "training_yield_percent": 15.22
+          }
+        ]
+      },
+      "raw_model_output_percent": 39.422838649822346,
+      "tree_prediction_standard_deviation_percentage_points": 29.812107928239033,
+      "tree_std_interpretation": "랜덤 포레스트 나무 사이의 예측 분산이며 검증된 신뢰구간이나 실제 수율 오차가 아니다.",
+      "applicable_as_yield_prediction": false,
+      "accepted_yield_percent": null,
+      "applicability_reason": "AZ 모델은 반응물·용매·염기를 모두 담은 반응 SMILES로 학습했다. 이 단계의 입력은 전구체와 생성물뿐이라 학습 입력 구성과 다르다. 따라서 숫자는 분포 밖 진단값이며 수율 추정값이 아니다. 학습 데이터와의 최대 Tanimoto 유사도는 0.0870다.",
+      "result_source": "diagnostic_only",
+      "status": "success"
+    },
+    {
+      "step_id": "U1",
+      "forward_step": 2,
+      "reaction_smiles": "C1CNCCN1.Cc1ccc(Sc2ccccc2Br)c(C)c1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+      "model_input_reaction_smiles": "C1CNCCN1.Cc1ccc(Sc2ccccc2Br)c(C)c1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+      "model_input_variant": "structure_only_original",
+      "nonzero_fingerprint_bits": 34,
+      "conditions_present_in_route_input": false,
+      "input_schema_match": false,
+      "substrate_similarity": {
+        "metric": "DRFP 2048비트 이진 Tanimoto",
+        "max_similarity_to_training": 0.1702127605676651,
+        "nearest_training_reactions": [
+          {
+            "similarity": 0.1702127605676651,
+            "training_reaction_smiles": "C1CNCCN1.CC1=C(C=C(C=C1)Br)[N+](=O)[O-].C1=CC=C(C=C1)P(C2=CC=CC=C2)C3=C(C4=CC=CC=C4C=C3)C5=C(C=CC6=CC=CC=C65)P(C7=CC=CC=C7)C8=CC=CC=C8.CC1=CC=CC=C1.C(=O)([O-])[O-].[Cs+].[Cs+]>>CC1=C(C=C(C=C1)N2CCNCC2)[N+](=O)[O-]",
+            "training_yield_percent": 39.25
+          },
+          {
+            "similarity": 0.15294118225574493,
+            "training_reaction_smiles": "C1CNCCN1.C1=CC2=C(C=C1Br)OC(O2)(F)F.CC(C)(C)P(C(C)(C)C)C(C)(C)C.C1COCCO1.CC(C)(C)[O-].[K+]>>C1CN(CCN1)C2=CC3=C(C=C2)OC(O3)(F)F",
+            "training_yield_percent": 50.68
+          },
+          {
+            "similarity": 0.14772726595401764,
+            "training_reaction_smiles": "C1CNCCN1.C1=CC(=CN=C1)Br.CC(C)(C)P(C(C)(C)C)C(C)(C)C.CC1=CC=C(C=C1)C.CC(C)(C)[O-].[Na+]>>C1CN(CCN1)C2=CN=CC=C2",
+            "training_yield_percent": 0.0
+          }
+        ]
+      },
+      "raw_model_output_percent": 28.398806837912094,
+      "tree_prediction_standard_deviation_percentage_points": 28.76812483661335,
+      "tree_std_interpretation": "랜덤 포레스트 나무 사이의 예측 분산이며 검증된 신뢰구간이나 실제 수율 오차가 아니다.",
+      "applicable_as_yield_prediction": false,
+      "accepted_yield_percent": null,
+      "applicability_reason": "AZ 모델은 반응물·용매·염기를 모두 담은 반응 SMILES로 학습했다. 이 단계의 입력은 전구체와 생성물뿐이라 학습 입력 구성과 다르다. 따라서 숫자는 분포 밖 진단값이며 수율 추정값이 아니다. 학습 데이터와의 최대 Tanimoto 유사도는 0.1702다.",
+      "result_source": "diagnostic_only",
+      "status": "success"
+    }
+  ],
+  "applicable_route_step_count": 0,
+  "route_ranking_permitted": false,
+  "versions": {
+    "python": "3.11.18",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "drfp": "0.3.7",
+    "scikit_learn": "1.9.1",
+    "numpy": "2.4.6"
+  }
+}

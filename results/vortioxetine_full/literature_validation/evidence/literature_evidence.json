@@ -1,0 +1,1023 @@
+{
+ "generated_at": "2026-12-15T13:42:36Z",
+ "retrieval_date": "2026-12-15",
+ "phase": "Phase 5 - 문헌 및 특허 검증",
+ "how_to_read": {
+  "evidence_grade": {
+   "verbatim": "원문 페이지 텍스트에서 그대로 확인한 값. 검증된 근거로 채택 가능.",
+   "verbatim_but_not_an_example": "원문 그대로지만 개별 실험 예시가 아니라 명세서의 일반적 서술. 실시예 수율과 구분한다 (§9).",
+   "summary_only": "페이지 전체를 읽지 못해 요약본을 경유한 값. 미확인이므로 검증된 실험 근거로 채택하지 않는다 (§6, §22.2)."
+  },
+  "yield_warning": "reported_yield 는 원문이 보고한 값이며, isolated_form 과 yield_basis 가 다르면 서로 직접 비교할 수 없다. HBr 염 기준 84% 와 유리 염기 기준 84% 는 다른 값이다.",
+  "purity_warning": "HPLC 순도, 전환율, 선택성은 수율이 아니다. reported_yield 에 넣지 않았다 (§12)."
+ },
+ "source_count": 11,
+ "patent_family_count": 9,
+ "patent_families": [
+  "FAM-DIPHARMA-2014 (EP3023417A1/B1; US9550743B2 등)",
+  "FAM-FUDE-2020 (PCT/CN2021/070481; WO2022052391A1; US20220251055A1)",
+  "FAM-LEK-2013 (EP13162296.1; WO2014161976A1; EP2981520; CN105283442)",
+  "FAM-LEK-2014A (EP14151147.7; WO2015107057A1; CN106103419A)",
+  "FAM-LEK-2014B (EP14163774.4; WO2015155153A1; CN106458943B)",
+  "FAM-LUNDBECK-2006 (PCT/DK2007/050075; 31개국 패밀리)",
+  "FAM-LUNDBECK-2012 (PCT/EP2012/076377; EP2800746, US9133144 등)",
+  "FAM-PIRAMAL-2017 (US15/896,193; US20180230116A1)",
+  "FAM-ZENTIVA-2014 (PCT/CZ2015/000071; WO2016004908A1; US20170204074A1)"
+ ],
+ "full_text_confirmed_count": 2,
+ "access_failed": [
+  {
+   "evidence_id": "L10",
+   "identifier": "10.1021/jm101459g",
+   "status": "전문 미확보. DOI 는 Crossref 에서 실존 확인 (J. Med. Chem. 54(9), 3206-3221). 본문은 ACS 403 Forbidden, PubMed 쿠키 스텁, PMC 미수록, Europe PMC 403 으로 접근 실패. 우회 시도하지 않음 (§6)."
+  },
+  {
+   "evidence_id": "L11",
+   "identifier": "10.1039/D3RA06391G",
+   "status": "전문 미확보. DOI 는 Crossref 에서 실존 확인 (RSC Adv. 14(10), 6948-6971, 2024, CC-BY 3.0, 참고문헌 217건). pubs.rsc.org 가 403 Forbidden 을 반환. 라이선스는 오픈액세스이므로 유료 장벽이 아니라 자동 접근 차단으로 판단된다. 우회 시도하지 않음."
+  }
+ ],
+ "compounds": {
+  "dmtp": {
+   "key": "dmtp",
+   "name": "2,4-dimethylbenzenethiol",
+   "input_smiles": "Cc1ccc(S)c(C)c1",
+   "canonical_smiles": "Cc1ccc(S)c(C)c1",
+   "inchikey": "AMNLXDDJGGTIPL-UHFFFAOYSA-N"
+  },
+  "2-iodoaniline": {
+   "key": "2-iodoaniline",
+   "name": "2-iodoaniline",
+   "input_smiles": "Nc1ccccc1I",
+   "canonical_smiles": "Nc1ccccc1I",
+   "inchikey": "UBPDKIDWEADHPP-UHFFFAOYSA-N"
+  },
+  "2-bromoaniline": {
+   "key": "2-bromoaniline",
+   "name": "2-bromoaniline",
+   "input_smiles": "Nc1ccccc1Br",
+   "canonical_smiles": "Nc1ccccc1Br",
+   "inchikey": "AOPBDRUWRLBSDB-UHFFFAOYSA-N"
+  },
+  "1-iodo-24-dmb": {
+   "key": "1-iodo-24-dmb",
+   "name": "1-iodo-2,4-dimethylbenzene",
+   "input_smiles": "Cc1ccc(I)c(C)c1",
+   "canonical_smiles": "Cc1ccc(I)c(C)c1",
+   "inchikey": "BUNKQJAMHYKQIM-UHFFFAOYSA-N"
+  },
+  "2-aminothiophenol": {
+   "key": "2-aminothiophenol",
+   "name": "2-aminobenzenethiol",
+   "input_smiles": "Nc1ccccc1S",
+   "canonical_smiles": "Nc1ccccc1S",
+   "inchikey": "VRVRGVPWCUEOGV-UHFFFAOYSA-N"
+  },
+  "2-cl-nitrobenzene": {
+   "key": "2-cl-nitrobenzene",
+   "name": "1-chloro-2-nitrobenzene",
+   "input_smiles": "O=[N+]([O-])c1ccccc1Cl",
+   "canonical_smiles": "O=[N+]([O-])c1ccccc1Cl",
+   "inchikey": "BFCFYVKQTRLZHA-UHFFFAOYSA-N"
+  },
+  "2-f-nitrobenzene": {
+   "key": "2-f-nitrobenzene",
+   "name": "1-fluoro-2-nitrobenzene",
+   "input_smiles": "O=[N+]([O-])c1ccccc1F",
+   "canonical_smiles": "O=[N+]([O-])c1ccccc1F",
+   "inchikey": "PWKNBLFSJAVFAB-UHFFFAOYSA-N"
+  },
+  "nitro-thioether": {
+   "key": "nitro-thioether",
+   "name": "2-nitrophenyl 2,4-dimethylphenyl sulfide",
+   "input_smiles": "Cc1ccc(Sc2ccccc2[N+](=O)[O-])c(C)c1",
+   "canonical_smiles": "Cc1ccc(Sc2ccccc2[N+](=O)[O-])c(C)c1",
+   "inchikey": "SHBWPKLGXVSPIP-UHFFFAOYSA-N"
+  },
+  "amino-thioether": {
+   "key": "amino-thioether",
+   "name": "2-[(2,4-dimethylphenyl)sulfanyl]aniline",
+   "input_smiles": "Cc1ccc(Sc2ccccc2N)c(C)c1",
+   "canonical_smiles": "Cc1ccc(Sc2ccccc2N)c(C)c1",
+   "inchikey": "BJHMYQKFVFJZDC-UHFFFAOYSA-N"
+  },
+  "bcea": {
+   "key": "bcea",
+   "name": "bis(2-chloroethyl)amine",
+   "input_smiles": "ClCCNCCCl",
+   "canonical_smiles": "ClCCNCCCl",
+   "inchikey": "TXFLGZOGNOOEFZ-UHFFFAOYSA-N"
+  },
+  "vortioxetine": {
+   "key": "vortioxetine",
+   "name": "vortioxetine (free base)",
+   "input_smiles": "Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+   "canonical_smiles": "Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+   "inchikey": "YQNWZWMKLDQSAC-UHFFFAOYSA-N"
+  },
+  "2-br-iodobenzene": {
+   "key": "2-br-iodobenzene",
+   "name": "1-bromo-2-iodobenzene",
+   "input_smiles": "Brc1ccccc1I",
+   "canonical_smiles": "Brc1ccccc1I",
+   "inchikey": "OIRHKGBNGGSCGS-UHFFFAOYSA-N"
+  },
+  "12-dibromobenzene": {
+   "key": "12-dibromobenzene",
+   "name": "1,2-dibromobenzene",
+   "input_smiles": "Brc1ccccc1Br",
+   "canonical_smiles": "Brc1ccccc1Br",
+   "inchikey": "WQONPSCCEXUXTQ-UHFFFAOYSA-N"
+  },
+  "12-diiodobenzene": {
+   "key": "12-diiodobenzene",
+   "name": "1,2-diiodobenzene",
+   "input_smiles": "Ic1ccccc1I",
+   "canonical_smiles": "Ic1ccccc1I",
+   "inchikey": "BBOLNFYSRZVALD-UHFFFAOYSA-N"
+  },
+  "12-dichlorobenzene": {
+   "key": "12-dichlorobenzene",
+   "name": "1,2-dichlorobenzene",
+   "input_smiles": "Clc1ccccc1Cl",
+   "canonical_smiles": "Clc1ccccc1Cl",
+   "inchikey": "RFFLAFLAYFXFSW-UHFFFAOYSA-N"
+  },
+  "1-br-2-cl-benzene": {
+   "key": "1-br-2-cl-benzene",
+   "name": "1-bromo-2-chlorobenzene",
+   "input_smiles": "Clc1ccccc1Br",
+   "canonical_smiles": "Clc1ccccc1Br",
+   "inchikey": "QBELEDRHMPMKHP-UHFFFAOYSA-N"
+  },
+  "1-cl-2-iodobenzene": {
+   "key": "1-cl-2-iodobenzene",
+   "name": "1-chloro-2-iodobenzene",
+   "input_smiles": "Clc1ccccc1I",
+   "canonical_smiles": "Clc1ccccc1I",
+   "inchikey": "MPEOPBCQHNWNFB-UHFFFAOYSA-N"
+  },
+  "piperazine": {
+   "key": "piperazine",
+   "name": "piperazine",
+   "input_smiles": "C1CNCCN1",
+   "canonical_smiles": "C1CNCCN1",
+   "inchikey": "GLUUGHFHXGJENI-UHFFFAOYSA-N"
+  },
+  "boc-piperazine": {
+   "key": "boc-piperazine",
+   "name": "tert-butyl piperazine-1-carboxylate",
+   "input_smiles": "CC(C)(C)OC(=O)N1CCNCC1",
+   "canonical_smiles": "CC(C)(C)OC(=O)N1CCNCC1",
+   "inchikey": "CWXPZXBSDSIRCS-UHFFFAOYSA-N"
+  },
+  "bromo-thioether": {
+   "key": "bromo-thioether",
+   "name": "(2-bromophenyl)(2,4-dimethylphenyl)sulfane",
+   "input_smiles": "Cc1ccc(Sc2ccccc2Br)c(C)c1",
+   "canonical_smiles": "Cc1ccc(Sc2ccccc2Br)c(C)c1",
+   "inchikey": "FGTISJUBEGSYIP-UHFFFAOYSA-N"
+  },
+  "iodo-thioether": {
+   "key": "iodo-thioether",
+   "name": "(2,4-dimethylphenyl)(2-iodophenyl)sulfane",
+   "input_smiles": "Cc1ccc(Sc2ccccc2I)c(C)c1",
+   "canonical_smiles": "Cc1ccc(Sc2ccccc2I)c(C)c1",
+   "inchikey": "ILSSPHBNHOZNHZ-UHFFFAOYSA-N"
+  },
+  "2-iodothiophenol": {
+   "key": "2-iodothiophenol",
+   "name": "2-iodobenzenethiol",
+   "input_smiles": "Sc1ccccc1I",
+   "canonical_smiles": "Sc1ccccc1I",
+   "inchikey": "QZOCQWGVJOPBDK-UHFFFAOYSA-N"
+  },
+  "24-dimethylaniline": {
+   "key": "24-dimethylaniline",
+   "name": "2,4-dimethylaniline",
+   "input_smiles": "Cc1ccc(N)c(C)c1",
+   "canonical_smiles": "Cc1ccc(N)c(C)c1",
+   "inchikey": "CZZZABOKJQXEBO-UHFFFAOYSA-N"
+  },
+  "2-br-phenylpiperazine": {
+   "key": "2-br-phenylpiperazine",
+   "name": "1-(2-bromophenyl)piperazine",
+   "input_smiles": "Brc1ccccc1N1CCNCC1",
+   "canonical_smiles": "Brc1ccccc1N1CCNCC1",
+   "inchikey": "JVTRURBMYILQDA-UHFFFAOYSA-N"
+  },
+  "boc-2-br-phenylpiperazine": {
+   "key": "boc-2-br-phenylpiperazine",
+   "name": "tert-butyl 4-(2-bromophenyl)piperazine-1-carboxylate",
+   "input_smiles": "CC(C)(C)OC(=O)N1CCN(c2ccccc2Br)CC1",
+   "canonical_smiles": "CC(C)(C)OC(=O)N1CCN(c2ccccc2Br)CC1",
+   "inchikey": "QEKMJBDSLYRIKY-UHFFFAOYSA-N"
+  },
+  "2-piperazinylaniline": {
+   "key": "2-piperazinylaniline",
+   "name": "2-(piperazin-1-yl)aniline",
+   "input_smiles": "Nc1ccccc1N1CCNCC1",
+   "canonical_smiles": "Nc1ccccc1N1CCNCC1",
+   "inchikey": "TZWRXFPFRACRLO-UHFFFAOYSA-N"
+  },
+  "2-piperazinylthiophenol": {
+   "key": "2-piperazinylthiophenol",
+   "name": "2-(piperazin-1-yl)benzenethiol",
+   "input_smiles": "Sc1ccccc1N1CCNCC1",
+   "canonical_smiles": "Sc1ccccc1N1CCNCC1",
+   "inchikey": "WCHSYALJKNUPHT-UHFFFAOYSA-N"
+  },
+  "boc-amino-thioether": {
+   "key": "boc-amino-thioether",
+   "name": "tert-butyl 4-[2-(2,4-dimethylphenylsulfanyl)phenyl]piperazine-1-carboxylate",
+   "input_smiles": "CC(C)(C)OC(=O)N1CCN(c2ccccc2Sc2ccc(C)cc2C)CC1",
+   "canonical_smiles": "Cc1ccc(Sc2ccccc2N2CCN(C(=O)OC(C)(C)C)CC2)c(C)c1",
+   "inchikey": "ODELUUDFRPTTTC-UHFFFAOYSA-N"
+  }
+ },
+ "sources": [
+  {
+   "evidence_id": "L01",
+   "source_type": "patent",
+   "doi_or_patent_number": "WO2007144005A1",
+   "title": "1-[2-(2,4-dimethylphenylsulfanyl)-phenyl]piperazine as a compound with combined serotonin reuptake, 5-HT3 and 5-HT1A activity for the treatment of cognitive impairment",
+   "authors_or_applicant": "H. Lundbeck A/S",
+   "publication_year": 2007,
+   "priority_date": "2006-06-16",
+   "publication_date": "2007-12-21",
+   "source_url": "https://patents.google.com/patent/WO2007144005A1/en",
+   "patent_family_identifier": "FAM-LUNDBECK-2006 (PCT/DK2007/050075; 31개국 패밀리)",
+   "full_text_access_status": "전문 확인 (305,214자 중 0~279,700자 verbatim; 명세서 전체, Example 3a~25, 청구항 1~43 포함)",
+   "role": "오리지네이터 특허. 보티옥세틴 물질/염/용도 + Pd 촉매 합성 공정.",
+   "notes": "세 EP 특허가 공통으로 선행기술로 인용하는 문서. 대표 경로 X004 의 선례 여부를 확인하기 위한 1순위 출처였다."
+  },
+  {
+   "evidence_id": "L02",
+   "source_type": "patent",
+   "doi_or_patent_number": "WO2013102573A1",
+   "title": "Process for the manufacture of 1-[2-(2,4-dimethyl-phenylsulfanyl)-phenyl]-piperazine",
+   "authors_or_applicant": "H. Lundbeck A/S (inventor: Kim Lasse Christensen)",
+   "publication_year": 2013,
+   "priority_date": "2012-01-03",
+   "publication_date": "2013-07-11",
+   "source_url": "https://patents.google.com/patent/WO2013102573A1/en",
+   "patent_family_identifier": "FAM-LUNDBECK-2012 (PCT/EP2012/076377; EP2800746, US9133144 등)",
+   "full_text_access_status": "부분 확인 (89,919자 중 0~39,940자 verbatim; 배경/요약/상세설명 일부. 실시예 1~4 와 청구항은 요약본 경유, 미확인)",
+   "role": "Pd 촉매 3성분 커플링 공정 특허.",
+   "notes": "Definitions 절에 1-(2-브로모페닐)피페라진이 '불순물 C' 로 명시되어 있다. 즉 이 공정에서 해당 화합물은 시약이 아니라 부산물이다."
+  },
+  {
+   "evidence_id": "L03",
+   "source_type": "patent",
+   "doi_or_patent_number": "EP3023417B1",
+   "title": "Process for the preparation of an antidepressant and the intermediates thereof",
+   "authors_or_applicant": "Dipharma Francis S.r.l. (Giannotti, Graziosi, Attolino, Allegrini)",
+   "publication_year": 2017,
+   "priority_date": "2014-11-21",
+   "publication_date": "2017-06-28",
+   "source_url": "https://patents.google.com/patent/EP3023417B1/en",
+   "patent_family_identifier": "FAM-DIPHARMA-2014 (EP3023417A1/B1; US9550743B2 등)",
+   "full_text_access_status": "부분 확인 (약 40,000자 verbatim; Example 1 Step B, 4, 5 및 6~7 서두 포함. Example 1 Step A, 2, 3, 6, 8 의 수율은 요약본 경유, 미확인)",
+   "role": "니트로 경유 + 비스메실레이트/암모니아 고리화 공정.",
+   "notes": "피페라진 고리를 비스(2-클로로에틸)아민이 아니라 비스메실레이트 + NH3 로 닫는다. 즉 X019 와 전략은 같고 시약이 다르다."
+  },
+  {
+   "evidence_id": "L04",
+   "source_type": "patent",
+   "doi_or_patent_number": "EP2894154A1",
+   "title": "Synthesis of vortioxetine via (2-(piperazine-1-yl)phenyl)aniline intermediates",
+   "authors_or_applicant": "Lek Pharmaceuticals d.d.",
+   "publication_year": 2015,
+   "priority_date": "2014-01-14",
+   "publication_date": "2015-07-15",
+   "source_url": "https://patents.google.com/patent/EP2894154A1/en",
+   "patent_family_identifier": "FAM-LEK-2014A (EP14151147.7; WO2015107057A1; CN106103419A)",
+   "full_text_access_status": "부분 확인 (약 40,000자 verbatim; 배경/요약/상세설명. Example 1~15 와 청구항은 요약본 경유, 미확인)",
+   "role": "Sandmeyer 형 다이아조늄 경유 C-S 결합 형성 공정.",
+   "notes": "EP 출원은 거절되어 소멸(Ceased). 특허성 여부와 실험 기재의 사실 여부는 별개다."
+  },
+  {
+   "evidence_id": "L05",
+   "source_type": "patent",
+   "doi_or_patent_number": "EP2930171A1",
+   "title": "Synthesis of vortioxetine via (2,4-dimethylphenyl)(2-iodophenyl)sulfane intermediate",
+   "authors_or_applicant": "Lek Pharmaceuticals d.d.",
+   "publication_year": 2015,
+   "priority_date": "2014-04-07",
+   "publication_date": "2015-10-14",
+   "source_url": "https://patents.google.com/patent/EP2930171A1/en",
+   "patent_family_identifier": "FAM-LEK-2014B (EP14163774.4; WO2015155153A1; CN106458943B)",
+   "full_text_access_status": "부분 확인 (약 40,000자 verbatim; 배경/요약/상세설명. Example 1~9 및 참고예와 청구항은 요약본 경유, 미확인)",
+   "role": "Cu 촉매 아릴 요오다이드 + 피페라진 커플링 공정.",
+   "notes": "FAM-LEK-2014A 와 우선일이 다른 별개 출원이므로 독립 출처로 센다. EP 출원은 소멸."
+  },
+  {
+   "evidence_id": "L06",
+   "source_type": "patent",
+   "doi_or_patent_number": "US9493409B2",
+   "title": "Process for the synthesis of 1-(2-((2,4-dimethylphenyl)thio)phenyl)piperazine",
+   "authors_or_applicant": "Lek Pharmaceuticals d.d. (inventor: Borut Zupancic)",
+   "publication_year": 2016,
+   "priority_date": "2013-04-04",
+   "publication_date": "2016-11-15",
+   "source_url": "https://patents.google.com/patent/US9493409B2/en",
+   "patent_family_identifier": "FAM-LEK-2013 (EP13162296.1; WO2014161976A1; EP2981520; CN105283442)",
+   "full_text_access_status": "부분 확인 (72,341자 중 0~39,943자 verbatim; 배경/정의/요약 및 Embodiment 1~59 일부. Example 1~6 과 청구항은 요약본 경유, 미확인)",
+   "role": "팔라듐 비사용 니트로 경유 공정. 최종 단계는 비스(2-클로로에틸)아민 염산염.",
+   "notes": "배경 절에 Boc 보호된 1-(2-브로모페닐)피페라진 + 2,4-다이메틸싸이오페놀 Pd 커플링이 선행기술로 verbatim 기재되어 있고, 출처를 J. Med. Chem. 2011, 54, 3206-3221 로 지목한다. 이것이 대표 경로 X004 추적의 결정적 단서였다."
+  },
+  {
+   "evidence_id": "L07",
+   "source_type": "patent",
+   "doi_or_patent_number": "US9920021B2",
+   "title": "Method of preparing vortioxetine",
+   "authors_or_applicant": "Zentiva k.s. (Klvana, Radl, Richter)",
+   "publication_year": 2018,
+   "priority_date": "2014-07-08",
+   "publication_date": "2018-03-20",
+   "source_url": "https://patents.google.com/patent/US9920021B2/en",
+   "patent_family_identifier": "FAM-ZENTIVA-2014 (PCT/CZ2015/000071; WO2016004908A1; US20170204074A1)",
+   "full_text_access_status": "부분 확인 (70,559자 중 0~39,943자 verbatim; 명세서, 절차 서술, Example 1~3 전체와 Example 4 서두, 그리고 보티옥세틴 4-클로로벤조에이트 제조 절차. Example 7~14 와 청구항은 요약본 경유, 미확인)",
+   "role": "니트로 경유 + 비스(2-클로로에틸)아민 고리화 공정.",
+   "notes": "X019 와 동일한 변환의 실험 수율을 원문 그대로 확보한 유일한 출처다."
+  },
+  {
+   "evidence_id": "L08",
+   "source_type": "patent",
+   "doi_or_patent_number": "US10428033B2",
+   "title": "Process for the preparation of vortioxetine and salts thereof",
+   "authors_or_applicant": "Piramal Enterprises Ltd. (Gharpure, Sharma, Kansagara)",
+   "publication_year": 2019,
+   "priority_date": "2017-02-15",
+   "publication_date": "2019-10-01",
+   "source_url": "https://patents.google.com/patent/US10428033B2/en",
+   "patent_family_identifier": "FAM-PIRAMAL-2017 (US15/896,193; US20180230116A1)",
+   "full_text_access_status": "부분 확인 (63,932자 중 0~39,942자 verbatim; 배경/요약/상세설명 일부. Example 1~2 와 청구항은 요약본 경유, 미확인)",
+   "role": "고리형 아마이드(NMP) 용매에서의 비스(2-클로로에틸)아민 고리화 공정.",
+   "notes": "명세서 본문에 'about 70% yield' 가 verbatim 으로 있으나 이는 실시예 수율이 아니라 발명의 일반적 서술이다. 둘을 구분해 기록한다 (§9)."
+  },
+  {
+   "evidence_id": "L09",
+   "source_type": "patent",
+   "doi_or_patent_number": "US12281088B2",
+   "title": "Process for the synthesis of vortioxetine",
+   "authors_or_applicant": "Suzhou Fude Zhaofeng Biochemical Technology Co. Ltd. (Lihua Zhou)",
+   "publication_year": 2025,
+   "priority_date": "2020-09-10",
+   "publication_date": "2025-04-22",
+   "source_url": "https://patents.google.com/patent/US12281088B2/en",
+   "patent_family_identifier": "FAM-FUDE-2020 (PCT/CN2021/070481; WO2022052391A1; US20220251055A1)",
+   "full_text_access_status": "전문 확인 (48,065자 중 0~39,942자 verbatim; 명세서 전체, Example 1~6 전체, 청구항 1~5 포함)",
+   "role": "Cu 촉매 원팟 C-S/C-N 동시 커플링 공정.",
+   "notes": "가장 최근(2025년 등록) 공정. 6개 실시예의 수율이 모두 verbatim 으로 확인된다."
+  },
+  {
+   "evidence_id": "L10",
+   "source_type": "journal_article",
+   "doi_or_patent_number": "10.1021/jm101459g",
+   "title": "Discovery of 1-[2-(2,4-Dimethylphenylsulfanyl)phenyl]piperazine (Lu AA21004): A Novel Multimodal Compound for the Treatment of Major Depressive Disorder",
+   "authors_or_applicant": "Benny Bang-Andersen, Thomas Ruhland, Morten Jorgensen, Garrick Smith 외",
+   "publication_year": 2011,
+   "priority_date": null,
+   "publication_date": "2011-05-12",
+   "source_url": "https://doi.org/10.1021/jm101459g",
+   "patent_family_identifier": null,
+   "full_text_access_status": "전문 미확보. DOI 는 Crossref 에서 실존 확인 (J. Med. Chem. 54(9), 3206-3221). 본문은 ACS 403 Forbidden, PubMed 쿠키 스텁, PMC 미수록, Europe PMC 403 으로 접근 실패. 우회 시도하지 않음 (§6).",
+   "role": "보티옥세틴 최초 보고 논문. L06 이 Boc 경로의 출처로 지목한 1차 문헌.",
+   "notes": "실험 절 미확인. 따라서 이 문헌을 근거로 X004 의 수율이나 조건을 주장하지 않는다 (§22.2)."
+  },
+  {
+   "evidence_id": "L11",
+   "source_type": "review_article",
+   "doi_or_patent_number": "10.1039/D3RA06391G",
+   "title": "Synthesis of anti-depressant molecules via metal-catalyzed reactions: a review",
+   "authors_or_applicant": "Aqsa Kanwal, Uzma Afzal, Muhammad Zubair, Muhammad Imran, Nasir Rasool",
+   "publication_year": 2024,
+   "priority_date": null,
+   "publication_date": "2024",
+   "source_url": "https://doi.org/10.1039/D3RA06391G",
+   "patent_family_identifier": null,
+   "full_text_access_status": "전문 미확보. DOI 는 Crossref 에서 실존 확인 (RSC Adv. 14(10), 6948-6971, 2024, CC-BY 3.0, 참고문헌 217건). pubs.rsc.org 가 403 Forbidden 을 반환. 라이선스는 오픈액세스이므로 유료 장벽이 아니라 자동 접근 차단으로 판단된다. 우회 시도하지 않음.",
+   "role": "금속 촉매 항우울제 합성 리뷰. 1차 문헌 추적용 후보였다.",
+   "notes": "본문 미확인이므로 이 리뷰에서 어떤 수율도 인용하지 않는다. 리뷰의 수율 재기술은 어차피 1차 실험 근거가 아니다 (§7)."
+  }
+ ],
+ "examples": [
+  {
+   "example_id": "L01-EX23",
+   "source": "L01",
+   "locator": "Example 23",
+   "reactants": [
+    "2-br-iodobenzene",
+    "dmtp",
+    "piperazine"
+   ],
+   "product": "vortioxetine",
+   "conditions": "Pd(dba)2 6.6 g / rac-BINAP 13.6 g / NaOtBu 815 g / 톨루엔 4 L / 환류 5 h (원팟)",
+   "reported_yield": 84.0,
+   "yield_quote": "producing 895 g (84 % yield).",
+   "yield_definition": "isolated",
+   "isolated_form": "hydrobromide salt",
+   "yield_basis": "HBr 염 기준",
+   "evidence_grade": "verbatim",
+   "scale": "2.83 mol (싸이올 기준)",
+   "reactant_names": [
+    "1-bromo-2-iodobenzene",
+    "2,4-dimethylbenzenethiol",
+    "piperazine"
+   ],
+   "reactant_smiles": [
+    "Brc1ccccc1I",
+    "Cc1ccc(S)c(C)c1",
+    "C1CNCCN1"
+   ],
+   "product_name": "vortioxetine (free base)",
+   "product_smiles": "Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+   "product_inchikey": "YQNWZWMKLDQSAC-UHFFFAOYSA-N",
+   "source_url": "https://patents.google.com/patent/WO2007144005A1/en",
+   "doi_or_patent_number": "WO2007144005A1",
+   "patent_family_identifier": "FAM-LUNDBECK-2006 (PCT/DK2007/050075; 31개국 패밀리)",
+   "retrieval_date": "2026-12-15"
+  },
+  {
+   "example_id": "L01-EX25",
+   "source": "L01",
+   "locator": "Example 25",
+   "reactants": [
+    "2-br-iodobenzene",
+    "dmtp",
+    "piperazine"
+   ],
+   "product": "vortioxetine",
+   "conditions": "Pd(dba)2 / rac-BINAP / NaOtBu / 톨루엔 / 환류 밤새 후 피페라진 추가, 환류 4 h (순차, 단일 반응기)",
+   "reported_yield": 87.0,
+   "yield_quote": "producing 46,8 g (87 % yield).",
+   "yield_definition": "isolated",
+   "isolated_form": "hydrobromide salt",
+   "yield_basis": "HBr 염 기준",
+   "evidence_grade": "verbatim",
+   "scale": "141.4 mmol (싸이올 기준)",
+   "reactant_names": [
+    "1-bromo-2-iodobenzene",
+    "2,4-dimethylbenzenethiol",
+    "piperazine"
+   ],
+   "reactant_smiles": [
+    "Brc1ccccc1I",
+    "Cc1ccc(S)c(C)c1",
+    "C1CNCCN1"
+   ],
+   "product_name": "vortioxetine (free base)",
+   "product_smiles": "Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+   "product_inchikey": "YQNWZWMKLDQSAC-UHFFFAOYSA-N",
+   "source_url": "https://patents.google.com/patent/WO2007144005A1/en",
+   "doi_or_patent_number": "WO2007144005A1",
+   "patent_family_identifier": "FAM-LUNDBECK-2006 (PCT/DK2007/050075; 31개국 패밀리)",
+   "retrieval_date": "2026-12-15"
+  },
+  {
+   "example_id": "L01-EX24",
+   "source": "L01",
+   "locator": "Example 24",
+   "reactants": [
+    "2-br-iodobenzene",
+    "dmtp",
+    "piperazine"
+   ],
+   "product": "vortioxetine",
+   "conditions": "Example 25 와 동일 시약, 여과 후 여액을 새 NaOtBu/피페라진/Pd 에 옮김, 환류 2 h",
+   "reported_yield": 75.0,
+   "yield_quote": "producing 40,18 g of off-white powder (75 % yield)",
+   "yield_definition": "isolated",
+   "isolated_form": "hydrobromide salt",
+   "yield_basis": "HBr 염 기준",
+   "evidence_grade": "verbatim",
+   "scale": "141.4 mmol (싸이올 기준)",
+   "reactant_names": [
+    "1-bromo-2-iodobenzene",
+    "2,4-dimethylbenzenethiol",
+    "piperazine"
+   ],
+   "reactant_smiles": [
+    "Brc1ccccc1I",
+    "Cc1ccc(S)c(C)c1",
+    "C1CNCCN1"
+   ],
+   "product_name": "vortioxetine (free base)",
+   "product_smiles": "Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+   "product_inchikey": "YQNWZWMKLDQSAC-UHFFFAOYSA-N",
+   "source_url": "https://patents.google.com/patent/WO2007144005A1/en",
+   "doi_or_patent_number": "WO2007144005A1",
+   "patent_family_identifier": "FAM-LUNDBECK-2006 (PCT/DK2007/050075; 31개국 패밀리)",
+   "retrieval_date": "2026-12-15"
+  },
+  {
+   "example_id": "L01-EX20",
+   "source": "L01",
+   "locator": "Example 20",
+   "reactants": [
+    "12-dibromobenzene",
+    "dmtp",
+    "boc-piperazine"
+   ],
+   "product": "vortioxetine",
+   "conditions": "Pd(dba)2 4.6 g / rac-BINAP 13.1 g / NaOtBu 61 g / 톨루엔 800 mL / 80 C 10 h 후 110 C 6 h, 이어서 HBr 탈보호",
+   "reported_yield": 61.0,
+   "yield_quote": "produced 98 g of 4-[2-(2,4- Dimethyl-phenylsulfanyl)-phenyl]-piperazine hydrobromide (61 %).",
+   "yield_definition": "isolated",
+   "isolated_form": "hydrobromide salt",
+   "yield_basis": "HBr 염 기준",
+   "evidence_grade": "verbatim",
+   "scale": "424 mmol (아릴 다이할라이드 기준)",
+   "reactant_names": [
+    "1,2-dibromobenzene",
+    "2,4-dimethylbenzenethiol",
+    "tert-butyl piperazine-1-carboxylate"
+   ],
+   "reactant_smiles": [
+    "Brc1ccccc1Br",
+    "Cc1ccc(S)c(C)c1",
+    "CC(C)(C)OC(=O)N1CCNCC1"
+   ],
+   "product_name": "vortioxetine (free base)",
+   "product_smiles": "Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+   "product_inchikey": "YQNWZWMKLDQSAC-UHFFFAOYSA-N",
+   "source_url": "https://patents.google.com/patent/WO2007144005A1/en",
+   "doi_or_patent_number": "WO2007144005A1",
+   "patent_family_identifier": "FAM-LUNDBECK-2006 (PCT/DK2007/050075; 31개국 패밀리)",
+   "retrieval_date": "2026-12-15"
+  },
+  {
+   "example_id": "L01-EX21",
+   "source": "L01",
+   "locator": "Example 21",
+   "reactants": [
+    "2-br-iodobenzene",
+    "dmtp",
+    "boc-piperazine"
+   ],
+   "product": "vortioxetine",
+   "conditions": "Pd(dba)2 2.08 g / rac-BINAP 4.51 g / NaOtBu 87 g / 톨루엔 1 L / 100 C 밤새 후 환류 24 h, 이어서 HBr 탈보호 18 h",
+   "reported_yield": 36.0,
+   "yield_quote": "produced 49 g of 4-[2-(2,4-Dimethyl-phenylsulfanyl)- phenylj-piperazine hydrobromide (36 %)",
+   "yield_definition": "isolated",
+   "isolated_form": "hydrobromide salt",
+   "yield_basis": "HBr 염 기준",
+   "evidence_grade": "verbatim",
+   "scale": "362 mmol",
+   "reactant_names": [
+    "1-bromo-2-iodobenzene",
+    "2,4-dimethylbenzenethiol",
+    "tert-butyl piperazine-1-carboxylate"
+   ],
+   "reactant_smiles": [
+    "Brc1ccccc1I",
+    "Cc1ccc(S)c(C)c1",
+    "CC(C)(C)OC(=O)N1CCNCC1"
+   ],
+   "product_name": "vortioxetine (free base)",
+   "product_smiles": "Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+   "product_inchikey": "YQNWZWMKLDQSAC-UHFFFAOYSA-N",
+   "source_url": "https://patents.google.com/patent/WO2007144005A1/en",
+   "doi_or_patent_number": "WO2007144005A1",
+   "patent_family_identifier": "FAM-LUNDBECK-2006 (PCT/DK2007/050075; 31개국 패밀리)",
+   "retrieval_date": "2026-12-15"
+  },
+  {
+   "example_id": "L01-EX19",
+   "source": "L01",
+   "locator": "Example 19",
+   "reactants": [
+    "bromo-thioether",
+    "boc-piperazine"
+   ],
+   "product": "vortioxetine",
+   "conditions": "Pd2(dba)3 312 mg / rac-BINAP 637 mg / NaOtBu 3.9 g / 톨루엔 50 mL / 80 C 15 h, 이어서 HCl 탈보호",
+   "reported_yield": 66.0,
+   "yield_quote": "...(22 mmol) as a white powder in 66 % overall yield having a purity of 99.5 % by LC-MS.",
+   "yield_definition": "overall (2단계)",
+   "isolated_form": "fumarate salt",
+   "yield_basis": "푸마르산염 기준, 2단계 합산",
+   "evidence_grade": "verbatim",
+   "scale": "34 mmol",
+   "reactant_names": [
+    "(2-bromophenyl)(2,4-dimethylphenyl)sulfane",
+    "tert-butyl piperazine-1-carboxylate"
+   ],
+   "reactant_smiles": [
+    "Cc1ccc(Sc2ccccc2Br)c(C)c1",
+    "CC(C)(C)OC(=O)N1CCNCC1"
+   ],
+   "product_name": "vortioxetine (free base)",
+   "product_smiles": "Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+   "product_inchikey": "YQNWZWMKLDQSAC-UHFFFAOYSA-N",
+   "source_url": "https://patents.google.com/patent/WO2007144005A1/en",
+   "doi_or_patent_number": "WO2007144005A1",
+   "patent_family_identifier": "FAM-LUNDBECK-2006 (PCT/DK2007/050075; 31개국 패밀리)",
+   "retrieval_date": "2026-12-15"
+  },
+  {
+   "example_id": "L01-EX17",
+   "source": "L01",
+   "locator": "Example 17",
+   "reactants": [
+    "2-br-iodobenzene",
+    "dmtp"
+   ],
+   "product": "bromo-thioether",
+   "conditions": "Pd2(dba)3 324 mg / DPEPhos 381 mg / KOtBu 8.7 g / 톨루엔 100 mL / 100 C 1 h",
+   "reported_yield": 99.0,
+   "yield_quote": "evaporated to 21 g of a orange-reddish oil (99 % yield)",
+   "yield_definition": "조생성물 (정제 전)",
+   "isolated_form": "free base (oil)",
+   "yield_basis": "유리 염기 기준",
+   "evidence_grade": "verbatim",
+   "scale": "71 mmol",
+   "reactant_names": [
+    "1-bromo-2-iodobenzene",
+    "2,4-dimethylbenzenethiol"
+   ],
+   "reactant_smiles": [
+    "Brc1ccccc1I",
+    "Cc1ccc(S)c(C)c1"
+   ],
+   "product_name": "(2-bromophenyl)(2,4-dimethylphenyl)sulfane",
+   "product_smiles": "Cc1ccc(Sc2ccccc2Br)c(C)c1",
+   "product_inchikey": "FGTISJUBEGSYIP-UHFFFAOYSA-N",
+   "source_url": "https://patents.google.com/patent/WO2007144005A1/en",
+   "doi_or_patent_number": "WO2007144005A1",
+   "patent_family_identifier": "FAM-LUNDBECK-2006 (PCT/DK2007/050075; 31개국 패밀리)",
+   "retrieval_date": "2026-12-15"
+  },
+  {
+   "example_id": "L07-CB",
+   "source": "L07",
+   "locator": "보티옥세틴 4-클로로벤조에이트 제조 절차 (명세서 본문)",
+   "reactants": [
+    "amino-thioether",
+    "bcea"
+   ],
+   "product": "vortioxetine",
+   "conditions": "비스(2-클로로에틸)아민 염산염 10.95 g (61.35 mmol) / KI 7.03 g / Na2CO3 12 g / 톨루엔 37 mL + 물 60 mL / N2 환류 30 h, 이후 4-클로로벤조산 8.44 g 으로 염 형성",
+   "reported_yield": 50.0,
+   "yield_quote": "12.8 g of white crystals are obtained (50%); HPLC purity 99.8%.",
+   "yield_definition": "isolated",
+   "isolated_form": "4-chlorobenzoate salt",
+   "yield_basis": "4-클로로벤조산염 기준",
+   "evidence_grade": "verbatim",
+   "scale": "56.43 mmol (아닐린 염산염 기준)",
+   "extra_note": "HPLC 99.8% 는 순도이지 수율이 아니다. 별도 항목으로 분리해 기록한다 (§12).",
+   "reactant_names": [
+    "2-[(2,4-dimethylphenyl)sulfanyl]aniline",
+    "bis(2-chloroethyl)amine"
+   ],
+   "reactant_smiles": [
+    "Cc1ccc(Sc2ccccc2N)c(C)c1",
+    "ClCCNCCCl"
+   ],
+   "product_name": "vortioxetine (free base)",
+   "product_smiles": "Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+   "product_inchikey": "YQNWZWMKLDQSAC-UHFFFAOYSA-N",
+   "source_url": "https://patents.google.com/patent/US9920021B2/en",
+   "doi_or_patent_number": "US9920021B2",
+   "patent_family_identifier": "FAM-ZENTIVA-2014 (PCT/CZ2015/000071; WO2016004908A1; US20170204074A1)",
+   "retrieval_date": "2026-12-15"
+  },
+  {
+   "example_id": "L07-EX1",
+   "source": "L07",
+   "locator": "Example 1",
+   "reactants": [
+    "2-cl-nitrobenzene",
+    "dmtp"
+   ],
+   "product": "nitro-thioether",
+   "conditions": "NaOH 30 g / 에탄올 550 mL / 50 C",
+   "reported_yield": 100.0,
+   "yield_quote": "The yield of the bright yellow product is 191 g (100%).",
+   "yield_definition": "isolated",
+   "isolated_form": "neutral",
+   "yield_basis": "유리 화합물 기준",
+   "evidence_grade": "verbatim",
+   "scale": "739 mmol",
+   "reactant_names": [
+    "1-chloro-2-nitrobenzene",
+    "2,4-dimethylbenzenethiol"
+   ],
+   "reactant_smiles": [
+    "O=[N+]([O-])c1ccccc1Cl",
+    "Cc1ccc(S)c(C)c1"
+   ],
+   "product_name": "2-nitrophenyl 2,4-dimethylphenyl sulfide",
+   "product_smiles": "Cc1ccc(Sc2ccccc2[N+](=O)[O-])c(C)c1",
+   "product_inchikey": "SHBWPKLGXVSPIP-UHFFFAOYSA-N",
+   "source_url": "https://patents.google.com/patent/US9920021B2/en",
+   "doi_or_patent_number": "US9920021B2",
+   "patent_family_identifier": "FAM-ZENTIVA-2014 (PCT/CZ2015/000071; WO2016004908A1; US20170204074A1)",
+   "retrieval_date": "2026-12-15"
+  },
+  {
+   "example_id": "L07-EX4",
+   "source": "L07",
+   "locator": "Example 4",
+   "reactants": [
+    "nitro-thioether"
+   ],
+   "product": "amino-thioether",
+   "conditions": "Pd/C / 아세트산에틸 / H2 300-400 kPa / 20 C 24 h, 이어서 HCl/에탄올",
+   "reported_yield": 94.0,
+   "yield_quote": "7.73 g of white crystals are obtained (yield 94%), HPLC purity 99.3%.",
+   "yield_definition": "isolated",
+   "isolated_form": "hydrochloride salt",
+   "yield_basis": "염산염 기준",
+   "evidence_grade": "verbatim",
+   "scale": "30.85 mmol",
+   "reactant_names": [
+    "2-nitrophenyl 2,4-dimethylphenyl sulfide"
+   ],
+   "reactant_smiles": [
+    "Cc1ccc(Sc2ccccc2[N+](=O)[O-])c(C)c1"
+   ],
+   "product_name": "2-[(2,4-dimethylphenyl)sulfanyl]aniline",
+   "product_smiles": "Cc1ccc(Sc2ccccc2N)c(C)c1",
+   "product_inchikey": "BJHMYQKFVFJZDC-UHFFFAOYSA-N",
+   "source_url": "https://patents.google.com/patent/US9920021B2/en",
+   "doi_or_patent_number": "US9920021B2",
+   "patent_family_identifier": "FAM-ZENTIVA-2014 (PCT/CZ2015/000071; WO2016004908A1; US20170204074A1)",
+   "retrieval_date": "2026-12-15"
+  },
+  {
+   "example_id": "L08-DESC",
+   "source": "L08",
+   "locator": "명세서 본문 (실시예 아님)",
+   "reactants": [
+    "amino-thioether",
+    "bcea"
+   ],
+   "product": "vortioxetine",
+   "conditions": "NMP 등 고리형 아마이드 용매 / 80-180 C (바람직하게는 100-150 C)",
+   "reported_yield": 70.0,
+   "yield_quote": "to provide vortioxetine hydrochloride with about 70% yield and a purity of at least 99% HPLC purity.",
+   "yield_definition": "발명의 일반적 서술 (specification statement)",
+   "isolated_form": "hydrochloride salt",
+   "yield_basis": "염산염 기준",
+   "evidence_grade": "verbatim_but_not_an_example",
+   "scale": null,
+   "extra_note": "이 값은 개별 실험 예시의 수율이 아니라 명세서가 주장하는 공정 수율이다. §9 에 따라 실시예 수율과 구분한다.",
+   "reactant_names": [
+    "2-[(2,4-dimethylphenyl)sulfanyl]aniline",
+    "bis(2-chloroethyl)amine"
+   ],
+   "reactant_smiles": [
+    "Cc1ccc(Sc2ccccc2N)c(C)c1",
+    "ClCCNCCCl"
+   ],
+   "product_name": "vortioxetine (free base)",
+   "product_smiles": "Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+   "product_inchikey": "YQNWZWMKLDQSAC-UHFFFAOYSA-N",
+   "source_url": "https://patents.google.com/patent/US10428033B2/en",
+   "doi_or_patent_number": "US10428033B2",
+   "patent_family_identifier": "FAM-PIRAMAL-2017 (US15/896,193; US20180230116A1)",
+   "retrieval_date": "2026-12-15"
+  },
+  {
+   "example_id": "L09-EX1",
+   "source": "L09",
+   "locator": "Example 1",
+   "reactants": [
+    "12-diiodobenzene",
+    "dmtp",
+    "piperazine"
+   ],
+   "product": "vortioxetine",
+   "conditions": "CuI 1.9 g / 리간드 L1 3 g / K3PO4 23.3 g / DMF 100 mL / 100 C 10 h",
+   "reported_yield": 74.0,
+   "yield_quote": "Yield: 28 g, 74%.",
+   "yield_definition": "isolated",
+   "isolated_form": "hydrobromide salt",
+   "yield_basis": "HBr 염 기준",
+   "evidence_grade": "verbatim",
+   "scale": "100 mmol",
+   "reactant_names": [
+    "1,2-diiodobenzene",
+    "2,4-dimethylbenzenethiol",
+    "piperazine"
+   ],
+   "reactant_smiles": [
+    "Ic1ccccc1I",
+    "Cc1ccc(S)c(C)c1",
+    "C1CNCCN1"
+   ],
+   "product_name": "vortioxetine (free base)",
+   "product_smiles": "Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+   "product_inchikey": "YQNWZWMKLDQSAC-UHFFFAOYSA-N",
+   "source_url": "https://patents.google.com/patent/US12281088B2/en",
+   "doi_or_patent_number": "US12281088B2",
+   "patent_family_identifier": "FAM-FUDE-2020 (PCT/CN2021/070481; WO2022052391A1; US20220251055A1)",
+   "retrieval_date": "2026-12-15"
+  },
+  {
+   "example_id": "L09-EX3",
+   "source": "L09",
+   "locator": "Example 3",
+   "reactants": [
+    "12-dichlorobenzene",
+    "dmtp",
+    "piperazine"
+   ],
+   "product": "vortioxetine",
+   "conditions": "Cu(OTf)2 3.6 g / 리간드 L6 2.9 g / K2CO3 15.2 g / DMSO 100 mL / 120 C 12 h",
+   "reported_yield": 77.0,
+   "yield_quote": "Yield: 29 g, 77%.",
+   "yield_definition": "isolated",
+   "isolated_form": "hydrobromide salt",
+   "yield_basis": "HBr 염 기준",
+   "evidence_grade": "verbatim",
+   "scale": "100 mmol",
+   "reactant_names": [
+    "1,2-dichlorobenzene",
+    "2,4-dimethylbenzenethiol",
+    "piperazine"
+   ],
+   "reactant_smiles": [
+    "Clc1ccccc1Cl",
+    "Cc1ccc(S)c(C)c1",
+    "C1CNCCN1"
+   ],
+   "product_name": "vortioxetine (free base)",
+   "product_smiles": "Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+   "product_inchikey": "YQNWZWMKLDQSAC-UHFFFAOYSA-N",
+   "source_url": "https://patents.google.com/patent/US12281088B2/en",
+   "doi_or_patent_number": "US12281088B2",
+   "patent_family_identifier": "FAM-FUDE-2020 (PCT/CN2021/070481; WO2022052391A1; US20220251055A1)",
+   "retrieval_date": "2026-12-15"
+  },
+  {
+   "example_id": "L09-EX6",
+   "source": "L09",
+   "locator": "Example 6",
+   "reactants": [
+    "2-br-iodobenzene",
+    "dmtp",
+    "piperazine"
+   ],
+   "product": "vortioxetine",
+   "conditions": "CuCl 1.0 g / 리간드 L5 3.1 g / K2CO3 15.2 g / DMF 100 mL / 100 C 9 h",
+   "reported_yield": 77.0,
+   "yield_quote": "Yield: 29 g, 77%.",
+   "yield_definition": "isolated",
+   "isolated_form": "hydrobromide salt",
+   "yield_basis": "HBr 염 기준",
+   "evidence_grade": "verbatim",
+   "scale": "100 mmol",
+   "reactant_names": [
+    "1-bromo-2-iodobenzene",
+    "2,4-dimethylbenzenethiol",
+    "piperazine"
+   ],
+   "reactant_smiles": [
+    "Brc1ccccc1I",
+    "Cc1ccc(S)c(C)c1",
+    "C1CNCCN1"
+   ],
+   "product_name": "vortioxetine (free base)",
+   "product_smiles": "Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+   "product_inchikey": "YQNWZWMKLDQSAC-UHFFFAOYSA-N",
+   "source_url": "https://patents.google.com/patent/US12281088B2/en",
+   "doi_or_patent_number": "US12281088B2",
+   "patent_family_identifier": "FAM-FUDE-2020 (PCT/CN2021/070481; WO2022052391A1; US20220251055A1)",
+   "retrieval_date": "2026-12-15"
+  },
+  {
+   "example_id": "L05-EX2",
+   "source": "L05",
+   "locator": "Example 2",
+   "reactants": [
+    "2-aminothiophenol",
+    "1-iodo-24-dmb"
+   ],
+   "product": "amino-thioether",
+   "conditions": "CuI 0.19 g / K2CO3 6.90 g / DMSO 50 mL / 120 C / N2 / 16 h",
+   "reported_yield": 94.0,
+   "yield_quote": "(2.15 g, 94% yield)",
+   "yield_definition": "isolated",
+   "isolated_form": "free base (oil)",
+   "yield_basis": "유리 염기 기준",
+   "evidence_grade": "summary_only",
+   "scale": "10.0 mmol",
+   "reactant_names": [
+    "2-aminobenzenethiol",
+    "1-iodo-2,4-dimethylbenzene"
+   ],
+   "reactant_smiles": [
+    "Nc1ccccc1S",
+    "Cc1ccc(I)c(C)c1"
+   ],
+   "product_name": "2-[(2,4-dimethylphenyl)sulfanyl]aniline",
+   "product_smiles": "Cc1ccc(Sc2ccccc2N)c(C)c1",
+   "product_inchikey": "BJHMYQKFVFJZDC-UHFFFAOYSA-N",
+   "source_url": "https://patents.google.com/patent/EP2930171A1/en",
+   "doi_or_patent_number": "EP2930171A1",
+   "patent_family_identifier": "FAM-LEK-2014B (EP14163774.4; WO2015155153A1; CN106458943B)",
+   "retrieval_date": "2026-12-15"
+  },
+  {
+   "example_id": "L05-EX6",
+   "source": "L05",
+   "locator": "Example 6",
+   "reactants": [
+    "24-dimethylaniline",
+    "2-iodothiophenol"
+   ],
+   "product": "iodo-thioether",
+   "conditions": "NaNO2 로 다이아조화 후 KOH 5.6 g / MeCN / 70 C 16 h",
+   "reported_yield": 61.0,
+   "yield_quote": "(2.60 g, 61% yield)",
+   "yield_definition": "isolated",
+   "isolated_form": "free base",
+   "yield_basis": "유리 염기 기준",
+   "evidence_grade": "summary_only",
+   "scale": "12.5 mmol",
+   "extra_note": "2,4-다이메틸아닐린이 다이아조늄을 거쳐 C-S 결합의 아릴 공여체로 쓰인 유일한 사례. X005 의 절단 방식과 관련된다.",
+   "reactant_names": [
+    "2,4-dimethylaniline",
+    "2-iodobenzenethiol"
+   ],
+   "reactant_smiles": [
+    "Cc1ccc(N)c(C)c1",
+    "Sc1ccccc1I"
+   ],
+   "product_name": "(2,4-dimethylphenyl)(2-iodophenyl)sulfane",
+   "product_smiles": "Cc1ccc(Sc2ccccc2I)c(C)c1",
+   "product_inchikey": "ILSSPHBNHOZNHZ-UHFFFAOYSA-N",
+   "source_url": "https://patents.google.com/patent/EP2930171A1/en",
+   "doi_or_patent_number": "EP2930171A1",
+   "patent_family_identifier": "FAM-LEK-2014B (EP14163774.4; WO2015155153A1; CN106458943B)",
+   "retrieval_date": "2026-12-15"
+  },
+  {
+   "example_id": "L05-EX7",
+   "source": "L05",
+   "locator": "Example 7",
+   "reactants": [
+    "iodo-thioether",
+    "piperazine"
+   ],
+   "product": "vortioxetine",
+   "conditions": "CuI 19 mg / 2-페닐페놀 68 mg / K3PO4 0.42 g / DMSO 2 mL / 120 C / N2 / 20 h",
+   "reported_yield": null,
+   "yield_quote": "수율 기재 없음 (MS 299 로 생성 확인만)",
+   "yield_definition": "not_reported",
+   "isolated_form": "free base",
+   "yield_basis": null,
+   "evidence_grade": "summary_only",
+   "scale": "1.0 mmol",
+   "reactant_names": [
+    "(2,4-dimethylphenyl)(2-iodophenyl)sulfane",
+    "piperazine"
+   ],
+   "reactant_smiles": [
+    "Cc1ccc(Sc2ccccc2I)c(C)c1",
+    "C1CNCCN1"
+   ],
+   "product_name": "vortioxetine (free base)",
+   "product_smiles": "Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+   "product_inchikey": "YQNWZWMKLDQSAC-UHFFFAOYSA-N",
+   "source_url": "https://patents.google.com/patent/EP2930171A1/en",
+   "doi_or_patent_number": "EP2930171A1",
+   "patent_family_identifier": "FAM-LEK-2014B (EP14163774.4; WO2015155153A1; CN106458943B)",
+   "retrieval_date": "2026-12-15"
+  },
+  {
+   "example_id": "L03-EX5",
+   "source": "L03",
+   "locator": "Example 5",
+   "reactants": [
+    "amino-thioether"
+   ],
+   "product": "vortioxetine",
+   "conditions": "비스메실레이트 2 g (4.23 mmol) 를 18.3% NH3/MeOH 10 mL, 40 C 4 h (다단계 중 최종 고리화)",
+   "reported_yield": null,
+   "yield_quote": "concentrated to give 1.38 g of vortioxetine free base. (백분율 수율 기재 없음)",
+   "yield_definition": "not_reported",
+   "isolated_form": "free base",
+   "yield_basis": null,
+   "evidence_grade": "verbatim",
+   "scale": "4.23 mmol",
+   "extra_note": "1.38 g 은 이론량(약 1.26 g) 의 약 109% 로, 정제 전 조생성물로 보인다. 백분율 수율이 기재되지 않았으므로 수율 근거로 채택하지 않는다. 반응물 란의 amino-thioether 는 이 경로의 출발 중간체이며 실제 직전 기질은 비스메실레이트다. 따라서 X019 와 1:1 대응이 아니다.",
+   "reactant_names": [
+    "2-[(2,4-dimethylphenyl)sulfanyl]aniline"
+   ],
+   "reactant_smiles": [
+    "Cc1ccc(Sc2ccccc2N)c(C)c1"
+   ],
+   "product_name": "vortioxetine (free base)",
+   "product_smiles": "Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+   "product_inchikey": "YQNWZWMKLDQSAC-UHFFFAOYSA-N",
+   "source_url": "https://patents.google.com/patent/EP3023417B1/en",
+   "doi_or_patent_number": "EP3023417B1",
+   "patent_family_identifier": "FAM-DIPHARMA-2014 (EP3023417A1/B1; US9550743B2 등)",
+   "retrieval_date": "2026-12-15"
+  }
+ ]
+}

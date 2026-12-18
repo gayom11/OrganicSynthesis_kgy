@@ -1,0 +1,59 @@
+{
+  "run_id": "pipeline-20261217T020705Z",
+  "target": "vortioxetine",
+  "smiles": "CC1=CC(=C(C=C1)SC2=CC=CC=C2N3CCNCC3)C",
+  "started_at": "2026-12-17T02:07:05+00:00",
+  "stages": [
+    {
+      "stage": "integrate",
+      "env": "core",
+      "status": "success",
+      "exit_code": 0,
+      "seconds": 1.47,
+      "log": "logs\\pipeline-20261217T020705Z_integrate.log",
+      "stderr_tail": ""
+    },
+    {
+      "stage": "report_package",
+      "env": "core",
+      "status": "success",
+      "exit_code": 0,
+      "seconds": 1.31,
+      "log": "logs\\pipeline-20261217T020705Z_report_package.log",
+      "stderr_tail": ""
+    },
+    {
+      "stage": "evidence_package",
+      "env": "core",
+      "status": "success",
+      "exit_code": 0,
+      "seconds": 0.08,
+      "log": "logs\\pipeline-20261217T020705Z_evidence_package.log",
+      "stderr_tail": ""
+    },
+    {
+      "stage": "report_prompt",
+      "env": "core",
+      "status": "success",
+      "exit_code": 0,
+      "seconds": 0.09,
+      "log": "logs\\pipeline-20261217T020705Z_report_prompt.log",
+      "stderr_tail": ""
+    },
+    {
+      "stage": "opencode_package",
+      "env": "core",
+      "status": "success",
+      "exit_code": 0,
+      "seconds": 0.13,
+      "log": "logs\\pipeline-20261217T020705Z_opencode_package.log",
+      "stderr_tail": ""
+    }
+  ],
+  "finished_at": "2026-12-17T02:07:08+00:00",
+  "summary": {
+    "total": 5,
+    "success": 5,
+    "stopped_at": null
+  }
+}

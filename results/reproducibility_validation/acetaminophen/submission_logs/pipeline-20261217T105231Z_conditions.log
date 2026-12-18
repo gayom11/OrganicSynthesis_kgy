@@ -1,0 +1,21 @@
+$ <PYTHON_ENV:core>\python.exe <PROJECT_ROOT>\skill\synthesis-report\scripts\run_phase3.py --input-dir results\reproducibility_validation\acetaminophen\route_analysis --output-dir results\reproducibility_validation\acetaminophen\condition_prediction --repo <ORGSYN_DATA>\repos\Parrot --python <PYTHON_ENV:parrot39>\python.exe --adapter <PROJECT_ROOT>\skill\synthesis-report\scripts\parrot_windows_adapter.py
+
+--- stdout ---
+
+[1/8] validate_inputs
+
+--- stderr ---
+Traceback (most recent call last):
+  File "<PROJECT_ROOT>\skill\synthesis-report\scripts\run_phase3.py", line 85, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "<PROJECT_ROOT>\skill\synthesis-report\scripts\run_phase3.py", line 74, in main
+    rc = importlib.import_module(mod).main(argv_s)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<PROJECT_ROOT>\skill\synthesis-report\scripts\validate_phase3_inputs.py", line 86, in main
+    lst = R.read_json(os.path.join(ra, "phase3_reaction_list.json"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<PROJECT_ROOT>\skill\synthesis-report\scripts\routelib.py", line 49, in read_json
+    with open(path, "r", encoding="utf-8") as fh:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '<PROJECT_ROOT>\\results\\reproducibility_validation\\acetaminophen\\route_analysis\\route_analysis\\phase3_reaction_list.json'

@@ -1,0 +1,14 @@
+$ <PYTHON_ENV:drfp>\python.exe <PROJECT_ROOT>\skill\synthesis-report\scripts\run_drfp.py --dir results\reproducibility_validation\acetaminophen --repo <ORGSYN_DATA>\repos\drfp --seed 42
+
+--- stdout ---
+학습+검증 577건, 시험 225건, 반응 SMILES 중복 58건
+   원본 750행 중 고유 반응 551개. 시험 225행 가운데 74행의 반응이 학습에도 있다.
+랜덤 포레스트 1000그루 학습 중 ...
+   MAE 20.80 %p, RMSE 25.64 %p, R² 0.2315 (평균 예측 기준 MAE 26.36 %p)
+
+경로 단계 판정:
+  U2 1단계 원시출력 33.61% (나무 표준편차 27.74 %p) 최대유사도 0.0916 -> 적용 False
+  U1 2단계 원시출력 35.76% (나무 표준편차 30.23 %p) 최대유사도 0.0769 -> 적용 False
+저장: results\reproducibility_validation\acetaminophen\raw
+
+--- stderr ---

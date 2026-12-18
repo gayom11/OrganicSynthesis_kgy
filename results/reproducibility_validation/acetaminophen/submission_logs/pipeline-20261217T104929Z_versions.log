@@ -1,0 +1,12 @@
+$ <PYTHON_ENV:core>\python.exe <PROJECT_ROOT>\skill\synthesis-report\scripts\write_model_versions.py --dir results\reproducibility_validation\acetaminophen
+
+--- stdout ---
+model_versions.json 생성: results\reproducibility_validation\acetaminophen\raw\model_versions.json
+  aizynthfinder                실행 success  적용 applicable
+  synthex                      실행 not_run  적용 not_evaluated
+  askcos_context_recommender   실행 unreachable 적용 not_evaluated
+  parrot                       실행 success  적용 applicable
+  yield_bert                   실행 success  적용 not_applicable
+  drfp                         실행 success  적용 not_applicable
+
+--- stderr ---

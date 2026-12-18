@@ -1,0 +1,1281 @@
+[
+ {
+  "id": "X019::phase3_top1",
+  "reaction_id": "X019",
+  "condition_variant": "phase3_top1",
+  "reactant": "CC(=O)Nc1ccc(O)cc1Br",
+  "product": "CC(=O)Nc1ccc(O)cc1",
+  "reaction_class": "작용기 변환",
+  "used_in_selected_route": true,
+  "used_in_route_count": 5,
+  "catalyst": "[Pd]",
+  "reagent": null,
+  "condition_source": "Phase 3 Parrot top-1 (조건 예측값이며 실험으로 확인된 조건이 아니다)",
+  "phase3_solvents_dropped": [
+   "CCO"
+  ],
+  "solvent_note": "ReactionT5v2-yield 공식 입력 형식에 용매 자리가 없어 Phase 3 예측 용매는 모델에 전달되지 않는다.",
+  "phase3_top1_model_score": -1.8103
+ },
+ {
+  "id": "X003::phase3_top1",
+  "reaction_id": "X003",
+  "condition_variant": "phase3_top1",
+  "reactant": "COc1ccc(NC(C)=O)cc1",
+  "product": "CC(=O)Nc1ccc(O)cc1",
+  "reaction_class": "작용기 변환",
+  "used_in_selected_route": true,
+  "used_in_route_count": 1,
+  "catalyst": null,
+  "reagent": "BrB(Br)Br",
+  "condition_source": "Phase 3 Parrot top-1 (조건 예측값이며 실험으로 확인된 조건이 아니다)",
+  "phase3_solvents_dropped": [
+   "ClCCl"
+  ],
+  "solvent_note": "ReactionT5v2-yield 공식 입력 형식에 용매 자리가 없어 Phase 3 예측 용매는 모델에 전달되지 않는다.",
+  "phase3_top1_model_score": -0.6716
+ },
+ {
+  "id": "X009::phase3_top1",
+  "reaction_id": "X009",
+  "condition_variant": "phase3_top1",
+  "reactant": "CC(=O)O.Nc1ccc(O)cc1",
+  "product": "CC(=O)Nc1ccc(O)cc1",
+  "reaction_class": "C-N 결합 형성",
+  "used_in_selected_route": true,
+  "used_in_route_count": 1,
+  "catalyst": null,
+  "reagent": "CC(=O)OC(C)=O",
+  "condition_source": "Phase 3 Parrot top-1 (조건 예측값이며 실험으로 확인된 조건이 아니다)",
+  "phase3_solvents_dropped": [
+   "CC(=O)O"
+  ],
+  "solvent_note": "ReactionT5v2-yield 공식 입력 형식에 용매 자리가 없어 Phase 3 예측 용매는 모델에 전달되지 않는다.",
+  "phase3_top1_model_score": -0.2393
+ },
+ {
+  "id": "X020::phase3_top1",
+  "reaction_id": "X020",
+  "condition_variant": "phase3_top1",
+  "reactant": "CC(=O)OC(C)=O.Nc1ccc(O)cc1Br",
+  "product": "CC(=O)Nc1ccc(O)cc1Br",
+  "reaction_class": "C-N 결합 형성",
+  "used_in_selected_route": true,
+  "used_in_route_count": 1,
+  "catalyst": null,
+  "reagent": null,
+  "condition_source": "Phase 3 Parrot top-1 (조건 예측값이며 실험으로 확인된 조건이 아니다)",
+  "phase3_solvents_dropped": [
+   "O"
+  ],
+  "solvent_note": "ReactionT5v2-yield 공식 입력 형식에 용매 자리가 없어 Phase 3 예측 용매는 모델에 전달되지 않는다.",
+  "phase3_top1_model_score": -1.5788
+ },
+ {
+  "id": "X063::phase3_top1",
+  "reaction_id": "X063",
+  "condition_variant": "phase3_top1",
+  "reactant": "CC(=O)OCc1c2ccccc2c(COC(C)=O)c2ccccc12.Nc1ccc(O)cc1",
+  "product": "CC(=O)Nc1ccc(O)cc1",
+  "reaction_class": "C-N 결합 형성",
+  "used_in_selected_route": false,
+  "used_in_route_count": 11,
+  "catalyst": null,
+  "reagent": null,
+  "condition_source": "Phase 3 Parrot top-1 (조건 예측값이며 실험으로 확인된 조건이 아니다)",
+  "phase3_solvents_dropped": [
+   "c1ccncc1"
+  ],
+  "solvent_note": "ReactionT5v2-yield 공식 입력 형식에 용매 자리가 없어 Phase 3 예측 용매는 모델에 전달되지 않는다.",
+  "phase3_top1_model_score": -2.4606
+ },
+ {
+  "id": "X026::phase3_top1",
+  "reaction_id": "X026",
+  "condition_variant": "phase3_top1",
+  "reactant": "CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1",
+  "product": "CC(=O)Nc1ccc(O)cc1",
+  "reaction_class": "작용기 변환",
+  "used_in_selected_route": false,
+  "used_in_route_count": 9,
+  "catalyst": null,
+  "reagent": "[Na+].[OH-]",
+  "condition_source": "Phase 3 Parrot top-1 (조건 예측값이며 실험으로 확인된 조건이 아니다)",
+  "phase3_solvents_dropped": [
+   "CO"
+  ],
+  "solvent_note": "ReactionT5v2-yield 공식 입력 형식에 용매 자리가 없어 Phase 3 예측 용매는 모델에 전달되지 않는다.",
+  "phase3_top1_model_score": -2.5005
+ },
+ {
+  "id": "X030::phase3_top1",
+  "reaction_id": "X030",
+  "condition_variant": "phase3_top1",
+  "reactant": "CC(=O)Nc1ccc(OC2CCCCO2)cc1",
+  "product": "CC(=O)Nc1ccc(O)cc1",
+  "reaction_class": "작용기 변환",
+  "used_in_selected_route": false,
+  "used_in_route_count": 6,
+  "catalyst": null,
+  "reagent": "Cc1ccc(S(=O)(=O)[O-])cc1.c1cc[nH+]cc1",
+  "condition_source": "Phase 3 Parrot top-1 (조건 예측값이며 실험으로 확인된 조건이 아니다)",
+  "phase3_solvents_dropped": [
+   "CCO"
+  ],
+  "solvent_note": "ReactionT5v2-yield 공식 입력 형식에 용매 자리가 없어 Phase 3 예측 용매는 모델에 전달되지 않는다.",
+  "phase3_top1_model_score": -1.8159
+ },
+ {
+  "id": "X032::phase3_top1",
+  "reaction_id": "X032",
+  "condition_variant": "phase3_top1",
+  "reactant": "C1=COCCC1.O=[N+]([O-])c1ccc(O)cc1",
+  "product": "O=[N+]([O-])c1ccc(OC2CCCCO2)cc1",
+  "reaction_class": "C-O 결합 형성",
+  "used_in_selected_route": false,
+  "used_in_route_count": 6,
+  "catalyst": null,
+  "reagent": "Cc1ccc(S(=O)(=O)[O-])cc1.c1cc[nH+]cc1",
+  "condition_source": "Phase 3 Parrot top-1 (조건 예측값이며 실험으로 확인된 조건이 아니다)",
+  "phase3_solvents_dropped": [
+   "ClCCl"
+  ],
+  "solvent_note": "ReactionT5v2-yield 공식 입력 형식에 용매 자리가 없어 Phase 3 예측 용매는 모델에 전달되지 않는다.",
+  "phase3_top1_model_score": -0.963
+ },
+ {
+  "id": "X067::phase3_top1",
+  "reaction_id": "X067",
+  "condition_variant": "phase3_top1",
+  "reactant": "CC(=O)OCc1c2ccccc2c(C=O)c2ccccc12",
+  "product": "CC(=O)OCc1c2ccccc2c(CO)c2ccccc12",
+  "reaction_class": "작용기 변환",
+  "used_in_selected_route": false,
+  "used_in_route_count": 6,
+  "catalyst": null,
+  "reagent": "[BH4-].[Na+]",
+  "condition_source": "Phase 3 Parrot top-1 (조건 예측값이며 실험으로 확인된 조건이 아니다)",
+  "phase3_solvents_dropped": [
+   "CCO"
+  ],
+  "solvent_note": "ReactionT5v2-yield 공식 입력 형식에 용매 자리가 없어 Phase 3 예측 용매는 모델에 전달되지 않는다.",
+  "phase3_top1_model_score": -1.8476
+ },
+ {
+  "id": "X066::phase3_top1",
+  "reaction_id": "X066",
+  "condition_variant": "phase3_top1",
+  "reactant": "CC(=O)OC(C)=O.CC(=O)OCc1c2ccccc2c(CO)c2ccccc12",
+  "product": "CC(=O)OCc1c2ccccc2c(COC(C)=O)c2ccccc12",
+  "reaction_class": "C-O 결합 형성",
+  "used_in_selected_route": false,
+  "used_in_route_count": 4,
+  "catalyst": null,
+  "reagent": null,
+  "condition_source": "Phase 3 Parrot top-1 (조건 예측값이며 실험으로 확인된 조건이 아니다)",
+  "phase3_solvents_dropped": [
+   "c1ccncc1"
+  ],
+  "solvent_note": "ReactionT5v2-yield 공식 입력 형식에 용매 자리가 없어 Phase 3 예측 용매는 모델에 전달되지 않는다.",
+  "phase3_top1_model_score": -1.4336
+ },
+ {
+  "id": "X068::phase3_top1",
+  "reaction_id": "X068",
+  "condition_variant": "phase3_top1",
+  "reactant": "CC(=O)OC(C)=O.O=Cc1c2ccccc2c(CO)c2ccccc12",
+  "product": "CC(=O)OCc1c2ccccc2c(C=O)c2ccccc12",
+  "reaction_class": "C-O 결합 형성",
+  "used_in_selected_route": false,
+  "used_in_route_count": 4,
+  "catalyst": null,
+  "reagent": null,
+  "condition_source": "Phase 3 Parrot top-1 (조건 예측값이며 실험으로 확인된 조건이 아니다)",
+  "phase3_solvents_dropped": [
+   "c1ccncc1"
+  ],
+  "solvent_note": "ReactionT5v2-yield 공식 입력 형식에 용매 자리가 없어 Phase 3 예측 용매는 모델에 전달되지 않는다.",
+  "phase3_top1_model_score": -1.2417
+ },
+ {
+  "id": "X069::phase3_top1",
+  "reaction_id": "X069",
+  "condition_variant": "phase3_top1",
+  "reactant": "CC(=O)OCc1c2ccccc2c(CO)c2ccccc12.CCOC(C)=O",
+  "product": "CC(=O)OCc1c2ccccc2c(COC(C)=O)c2ccccc12",
+  "reaction_class": "C-O 결합 형성",
+  "used_in_selected_route": false,
+  "used_in_route_count": 4,
+  "catalyst": null,
+  "reagent": null,
+  "condition_source": "Phase 3 Parrot top-1 (조건 예측값이며 실험으로 확인된 조건이 아니다)",
+  "phase3_solvents_dropped": [
+   "CCOC(C)=O"
+  ],
+  "solvent_note": "ReactionT5v2-yield 공식 입력 형식에 용매 자리가 없어 Phase 3 예측 용매는 모델에 전달되지 않는다.",
+  "phase3_top1_model_score": -2.4432
+ },
+ {
+  "id": "X038::phase3_top1",
+  "reaction_id": "X038",
+  "condition_variant": "phase3_top1",
+  "reactant": "O=[N+]([O-])c1ccc(OC2CCCCO2)cc1",
+  "product": "Nc1ccc(OC2CCCCO2)cc1",
+  "reaction_class": "작용기 변환",
+  "used_in_selected_route": false,
+  "used_in_route_count": 3,
+  "catalyst": "[Pd]",
+  "reagent": null,
+  "condition_source": "Phase 3 Parrot top-1 (조건 예측값이며 실험으로 확인된 조건이 아니다)",
+  "phase3_solvents_dropped": [
+   "CO"
+  ],
+  "solvent_note": "ReactionT5v2-yield 공식 입력 형식에 용매 자리가 없어 Phase 3 예측 용매는 모델에 전달되지 않는다.",
+  "phase3_top1_model_score": -1.6639
+ },
+ {
+  "id": "X064::phase3_top1",
+  "reaction_id": "X064",
+  "condition_variant": "phase3_top1",
+  "reactant": "CC(=O)O.CC(=O)OCc1c2ccccc2c(CBr)c2ccccc12",
+  "product": "CC(=O)OCc1c2ccccc2c(COC(C)=O)c2ccccc12",
+  "reaction_class": "C-O 결합 형성",
+  "used_in_selected_route": false,
+  "used_in_route_count": 2,
+  "catalyst": null,
+  "reagent": "CC(=O)[O-].[K+]",
+  "condition_source": "Phase 3 Parrot top-1 (조건 예측값이며 실험으로 확인된 조건이 아니다)",
+  "phase3_solvents_dropped": [
+   "CC(=O)O"
+  ],
+  "solvent_note": "ReactionT5v2-yield 공식 입력 형식에 용매 자리가 없어 Phase 3 예측 용매는 모델에 전달되지 않는다.",
+  "phase3_top1_model_score": -0.3522
+ },
+ {
+  "id": "X070::phase3_top1",
+  "reaction_id": "X070",
+  "condition_variant": "phase3_top1",
+  "reactant": "O=Cc1c2ccccc2c(C=O)c2ccccc12",
+  "product": "O=Cc1c2ccccc2c(CO)c2ccccc12",
+  "reaction_class": "작용기 변환",
+  "used_in_selected_route": false,
+  "used_in_route_count": 2,
+  "catalyst": null,
+  "reagent": "[BH4-].[Na+]",
+  "condition_source": "Phase 3 Parrot top-1 (조건 예측값이며 실험으로 확인된 조건이 아니다)",
+  "phase3_solvents_dropped": [
+   "CO"
+  ],
+  "solvent_note": "ReactionT5v2-yield 공식 입력 형식에 용매 자리가 없어 Phase 3 예측 용매는 모델에 전달되지 않는다.",
+  "phase3_top1_model_score": -1.9254
+ },
+ {
+  "id": "X001::phase3_top1",
+  "reaction_id": "X001",
+  "condition_variant": "phase3_top1",
+  "reactant": "CC(=O)OC(C)=O.Nc1ccc(O)cc1",
+  "product": "CC(=O)Nc1ccc(O)cc1",
+  "reaction_class": "C-N 결합 형성",
+  "used_in_selected_route": false,
+  "used_in_route_count": 1,
+  "catalyst": null,
+  "reagent": null,
+  "condition_source": "Phase 3 Parrot top-1 (조건 예측값이며 실험으로 확인된 조건이 아니다)",
+  "phase3_solvents_dropped": [
+   "O"
+  ],
+  "solvent_note": "ReactionT5v2-yield 공식 입력 형식에 용매 자리가 없어 Phase 3 예측 용매는 모델에 전달되지 않는다.",
+  "phase3_top1_model_score": -0.8899
+ },
+ {
+  "id": "X002::phase3_top1",
+  "reaction_id": "X002",
+  "condition_variant": "phase3_top1",
+  "reactant": "CC(=O)OC(C)=O.O=[N+]([O-])c1ccc(O)cc1",
+  "product": "CC(=O)Nc1ccc(O)cc1",
+  "reaction_class": "C-N 결합 형성",
+  "used_in_selected_route": false,
+  "used_in_route_count": 1,
+  "catalyst": "[Pd]",
+  "reagent": null,
+  "condition_source": "Phase 3 Parrot top-1 (조건 예측값이며 실험으로 확인된 조건이 아니다)",
+  "phase3_solvents_dropped": [
+   "CO"
+  ],
+  "solvent_note": "ReactionT5v2-yield 공식 입력 형식에 용매 자리가 없어 Phase 3 예측 용매는 모델에 전달되지 않는다.",
+  "phase3_top1_model_score": -2.7008
+ },
+ {
+  "id": "X004::phase3_top1",
+  "reaction_id": "X004",
+  "condition_variant": "phase3_top1",
+  "reactant": "CC(=O)Cl.Nc1ccc(O)cc1",
+  "product": "CC(=O)Nc1ccc(O)cc1",
+  "reaction_class": "C-N 결합 형성",
+  "used_in_selected_route": false,
+  "used_in_route_count": 1,
+  "catalyst": null,
+  "reagent": "CCN(CC)CC",
+  "condition_source": "Phase 3 Parrot top-1 (조건 예측값이며 실험으로 확인된 조건이 아니다)",
+  "phase3_solvents_dropped": [
+   "ClCCl"
+  ],
+  "solvent_note": "ReactionT5v2-yield 공식 입력 형식에 용매 자리가 없어 Phase 3 예측 용매는 모델에 전달되지 않는다.",
+  "phase3_top1_model_score": -2.2055
+ },
+ {
+  "id": "X005::phase3_top1",
+  "reaction_id": "X005",
+  "condition_variant": "phase3_top1",
+  "reactant": "CC(=O)Nc1ccc(OC(C)=O)cc1",
+  "product": "CC(=O)Nc1ccc(O)cc1",
+  "reaction_class": "작용기 변환",
+  "used_in_selected_route": false,
+  "used_in_route_count": 1,
+  "catalyst": null,
+  "reagent": "O=C([O-])[O-].[K+].[K+]",
+  "condition_source": "Phase 3 Parrot top-1 (조건 예측값이며 실험으로 확인된 조건이 아니다)",
+  "phase3_solvents_dropped": [
+   "CO"
+  ],
+  "solvent_note": "ReactionT5v2-yield 공식 입력 형식에 용매 자리가 없어 Phase 3 예측 용매는 모델에 전달되지 않는다.",
+  "phase3_top1_model_score": -2.4152
+ },
+ {
+  "id": "X006::phase3_top1",
+  "reaction_id": "X006",
+  "condition_variant": "phase3_top1",
+  "reactant": "CC(=O)Nc1ccc(OCc2ccccc2)cc1",
+  "product": "CC(=O)Nc1ccc(O)cc1",
+  "reaction_class": "작용기 변환",
+  "used_in_selected_route": false,
+  "used_in_route_count": 1,
+  "catalyst": "[Pd]",
+  "reagent": null,
+  "condition_source": "Phase 3 Parrot top-1 (조건 예측값이며 실험으로 확인된 조건이 아니다)",
+  "phase3_solvents_dropped": [
+   "CCO"
+  ],
+  "solvent_note": "ReactionT5v2-yield 공식 입력 형식에 용매 자리가 없어 Phase 3 예측 용매는 모델에 전달되지 않는다.",
+  "phase3_top1_model_score": -1.5072
+ },
+ {
+  "id": "X007::phase3_top1",
+  "reaction_id": "X007",
+  "condition_variant": "phase3_top1",
+  "reactant": "COCOc1ccc(NC(C)=O)cc1",
+  "product": "CC(=O)Nc1ccc(O)cc1",
+  "reaction_class": "작용기 변환",
+  "used_in_selected_route": false,
+  "used_in_route_count": 1,
+  "catalyst": null,
+  "reagent": "Cl",
+  "condition_source": "Phase 3 Parrot top-1 (조건 예측값이며 실험으로 확인된 조건이 아니다)",
+  "phase3_solvents_dropped": [
+   "CO"
+  ],
+  "solvent_note": "ReactionT5v2-yield 공식 입력 형식에 용매 자리가 없어 Phase 3 예측 용매는 모델에 전달되지 않는다.",
+  "phase3_top1_model_score": -1.871
+ },
+ {
+  "id": "X008::phase3_top1",
+  "reaction_id": "X008",
+  "condition_variant": "phase3_top1",
+  "reactant": "CC(=O)O.O=[N+]([O-])c1ccc(O)cc1",
+  "product": "CC(=O)Nc1ccc(O)cc1",
+  "reaction_class": "C-N 결합 형성",
+  "used_in_selected_route": false,
+  "used_in_route_count": 1,
+  "catalyst": "[Fe]",
+  "reagent": "CC(=O)OC(C)=O",
+  "condition_source": "Phase 3 Parrot top-1 (조건 예측값이며 실험으로 확인된 조건이 아니다)",
+  "phase3_solvents_dropped": [
+   "CC(=O)O"
+  ],
+  "solvent_note": "ReactionT5v2-yield 공식 입력 형식에 용매 자리가 없어 Phase 3 예측 용매는 모델에 전달되지 않는다.",
+  "phase3_top1_model_score": -1.5166
+ },
+ {
+  "id": "X010::phase3_top1",
+  "reaction_id": "X010",
+  "condition_variant": "phase3_top1",
+  "reactant": "CC(=O)Nc1ccc(OC(C)(C)C)cc1",
+  "product": "CC(=O)Nc1ccc(O)cc1",
+  "reaction_class": "작용기 변환",
+  "used_in_selected_route": false,
+  "used_in_route_count": 1,
+  "catalyst": null,
+  "reagent": "O=C(O)C(F)(F)F",
+  "condition_source": "Phase 3 Parrot top-1 (조건 예측값이며 실험으로 확인된 조건이 아니다)",
+  "phase3_solvents_dropped": [
+   "ClCCl"
+  ],
+  "solvent_note": "ReactionT5v2-yield 공식 입력 형식에 용매 자리가 없어 Phase 3 예측 용매는 모델에 전달되지 않는다.",
+  "phase3_top1_model_score": -1.5242
+ },
+ {
+  "id": "X011::phase3_top1",
+  "reaction_id": "X011",
+  "condition_variant": "phase3_top1",
+  "reactant": "CC(N)=O.Oc1ccc(Br)cc1",
+  "product": "CC(=O)Nc1ccc(O)cc1",
+  "reaction_class": "C-N 결합 형성",
+  "used_in_selected_route": false,
+  "used_in_route_count": 1,
+  "catalyst": "[Cu]I",
+  "reagent": "CNCCNC.O=P([O-])([O-])[O-].[K+].[K+].[K+]",
+  "condition_source": "Phase 3 Parrot top-1 (조건 예측값이며 실험으로 확인된 조건이 아니다)",
+  "phase3_solvents_dropped": [
+   "C1COCCO1"
+  ],
+  "solvent_note": "ReactionT5v2-yield 공식 입력 형식에 용매 자리가 없어 Phase 3 예측 용매는 모델에 전달되지 않는다.",
+  "phase3_top1_model_score": -2.35
+ },
+ {
+  "id": "X012::phase3_top1",
+  "reaction_id": "X012",
+  "condition_variant": "phase3_top1",
+  "reactant": "CC(=O)Cl.O=[N+]([O-])c1ccc(O)cc1",
+  "product": "CC(=O)Nc1ccc(O)cc1",
+  "reaction_class": "C-N 결합 형성",
+  "used_in_selected_route": false,
+  "used_in_route_count": 1,
+  "catalyst": "[Pd]",
+  "reagent": "CCN(CC)CC",
+  "condition_source": "Phase 3 Parrot top-1 (조건 예측값이며 실험으로 확인된 조건이 아니다)",
+  "phase3_solvents_dropped": [
+   "C1CCOC1"
+  ],
+  "solvent_note": "ReactionT5v2-yield 공식 입력 형식에 용매 자리가 없어 Phase 3 예측 용매는 모델에 전달되지 않는다.",
+  "phase3_top1_model_score": -3.3358
+ },
+ {
+  "id": "X013::phase3_top1",
+  "reaction_id": "X013",
+  "condition_variant": "phase3_top1",
+  "reactant": "C=CCOc1ccc(NC(C)=O)cc1",
+  "product": "CC(=O)Nc1ccc(O)cc1",
+  "reaction_class": "작용기 변환",
+  "used_in_selected_route": false,
+  "used_in_route_count": 1,
+  "catalyst": null,
+  "reagent": "CC(C)(C#N)N=NC(C)(C)C#N.CCCC[SnH](CCCC)CCCC",
+  "condition_source": "Phase 3 Parrot top-1 (조건 예측값이며 실험으로 확인된 조건이 아니다)",
+  "phase3_solvents_dropped": [
+   "Cc1ccccc1"
+  ],
+  "solvent_note": "ReactionT5v2-yield 공식 입력 형식에 용매 자리가 없어 Phase 3 예측 용매는 모델에 전달되지 않는다.",
+  "phase3_top1_model_score": -3.0403
+ },
+ {
+  "id": "X014::phase3_top1",
+  "reaction_id": "X014",
+  "condition_variant": "phase3_top1",
+  "reactant": "CC(=O)Nc1ccc(N)cc1.NC(N)=O",
+  "product": "CC(=O)Nc1ccc(O)cc1",
+  "reaction_class": "C-O 결합 형성",
+  "used_in_selected_route": false,
+  "used_in_route_count": 1,
+  "catalyst": null,
+  "reagent": null,
+  "condition_source": "Phase 3 Parrot top-1 (조건 예측값이며 실험으로 확인된 조건이 아니다)",
+  "phase3_solvents_dropped": [
+   "CC(=O)O"
+  ],
+  "solvent_note": "ReactionT5v2-yield 공식 입력 형식에 용매 자리가 없어 Phase 3 예측 용매는 모델에 전달되지 않는다.",
+  "phase3_top1_model_score": -1.6262
+ },
+ {
+  "id": "X015::phase3_top1",
+  "reaction_id": "X015",
+  "condition_variant": "phase3_top1",
+  "reactant": "CC(=O)Nc1ccc(C=O)cc1",
+  "product": "CC(=O)Nc1ccc(O)cc1",
+  "reaction_class": "C-O 결합 형성",
+  "used_in_selected_route": false,
+  "used_in_route_count": 1,
+  "catalyst": null,
+  "reagent": "[BH4-].[Na+]",
+  "condition_source": "Phase 3 Parrot top-1 (조건 예측값이며 실험으로 확인된 조건이 아니다)",
+  "phase3_solvents_dropped": [
+   "O"
+  ],
+  "solvent_note": "ReactionT5v2-yield 공식 입력 형식에 용매 자리가 없어 Phase 3 예측 용매는 모델에 전달되지 않는다.",
+  "phase3_top1_model_score": -2.2259
+ },
+ {
+  "id": "X016::phase3_top1",
+  "reaction_id": "X016",
+  "condition_variant": "phase3_top1",
+  "reactant": "CC(=O)n1ccnc1.Nc1ccc(O)cc1",
+  "product": "CC(=O)Nc1ccc(O)cc1",
+  "reaction_class": "C-N 결합 형성",
+  "used_in_selected_route": false,
+  "used_in_route_count": 1,
+  "catalyst": null,
+  "reagent": null,
+  "condition_source": "Phase 3 Parrot top-1 (조건 예측값이며 실험으로 확인된 조건이 아니다)",
+  "phase3_solvents_dropped": [
+   "C1CCOC1"
+  ],
+  "solvent_note": "ReactionT5v2-yield 공식 입력 형식에 용매 자리가 없어 Phase 3 예측 용매는 모델에 전달되지 않는다.",
+  "phase3_top1_model_score": -1.4359
+ },
+ {
+  "id": "X017::phase3_top1",
+  "reaction_id": "X017",
+  "condition_variant": "phase3_top1",
+  "reactant": "COC(=O)Oc1ccc(NC(C)=O)cc1",
+  "product": "CC(=O)Nc1ccc(O)cc1",
+  "reaction_class": "작용기 변환",
+  "used_in_selected_route": false,
+  "used_in_route_count": 1,
+  "catalyst": null,
+  "reagent": "O=C([O-])[O-].[K+].[K+]",
+  "condition_source": "Phase 3 Parrot top-1 (조건 예측값이며 실험으로 확인된 조건이 아니다)",
+  "phase3_solvents_dropped": [
+   "CO"
+  ],
+  "solvent_note": "ReactionT5v2-yield 공식 입력 형식에 용매 자리가 없어 Phase 3 예측 용매는 모델에 전달되지 않는다.",
+  "phase3_top1_model_score": -2.2906
+ },
+ {
+  "id": "X018::phase3_top1",
+  "reaction_id": "X018",
+  "condition_variant": "phase3_top1",
+  "reactant": "CC(=O)Nc1ccc(O)c(Br)c1",
+  "product": "CC(=O)Nc1ccc(O)cc1",
+  "reaction_class": "작용기 변환",
+  "used_in_selected_route": false,
+  "used_in_route_count": 1,
+  "catalyst": "[Pd]",
+  "reagent": null,
+  "condition_source": "Phase 3 Parrot top-1 (조건 예측값이며 실험으로 확인된 조건이 아니다)",
+  "phase3_solvents_dropped": [
+   "CCO"
+  ],
+  "solvent_note": "ReactionT5v2-yield 공식 입력 형식에 용매 자리가 없어 Phase 3 예측 용매는 모델에 전달되지 않는다.",
+  "phase3_top1_model_score": -1.5085
+ },
+ {
+  "id": "X021::phase3_top1",
+  "reaction_id": "X021",
+  "condition_variant": "phase3_top1",
+  "reactant": "CC(=O)Cl.Nc1ccc(O)cc1Br",
+  "product": "CC(=O)Nc1ccc(O)cc1Br",
+  "reaction_class": "C-N 결합 형성",
+  "used_in_selected_route": false,
+  "used_in_route_count": 1,
+  "catalyst": null,
+  "reagent": "c1ccncc1",
+  "condition_source": "Phase 3 Parrot top-1 (조건 예측값이며 실험으로 확인된 조건이 아니다)",
+  "phase3_solvents_dropped": [
+   "ClCCl"
+  ],
+  "solvent_note": "ReactionT5v2-yield 공식 입력 형식에 용매 자리가 없어 Phase 3 예측 용매는 모델에 전달되지 않는다.",
+  "phase3_top1_model_score": -2.0851
+ },
+ {
+  "id": "X022::phase3_top1",
+  "reaction_id": "X022",
+  "condition_variant": "phase3_top1",
+  "reactant": "CC(=O)OC(C)=O.O=[N+]([O-])c1ccc(O)cc1Br",
+  "product": "CC(=O)Nc1ccc(O)cc1Br",
+  "reaction_class": "C-N 결합 형성",
+  "used_in_selected_route": false,
+  "used_in_route_count": 1,
+  "catalyst": "[Fe]",
+  "reagent": null,
+  "condition_source": "Phase 3 Parrot top-1 (조건 예측값이며 실험으로 확인된 조건이 아니다)",
+  "phase3_solvents_dropped": [
+   "CC(=O)O"
+  ],
+  "solvent_note": "ReactionT5v2-yield 공식 입력 형식에 용매 자리가 없어 Phase 3 예측 용매는 모델에 전달되지 않는다.",
+  "phase3_top1_model_score": -2.4552
+ },
+ {
+  "id": "X023::phase3_top1",
+  "reaction_id": "X023",
+  "condition_variant": "phase3_top1",
+  "reactant": "COc1ccc(NC(C)=O)c(Br)c1",
+  "product": "CC(=O)Nc1ccc(O)cc1Br",
+  "reaction_class": "작용기 변환",
+  "used_in_selected_route": false,
+  "used_in_route_count": 1,
+  "catalyst": null,
+  "reagent": "BrB(Br)Br",
+  "condition_source": "Phase 3 Parrot top-1 (조건 예측값이며 실험으로 확인된 조건이 아니다)",
+  "phase3_solvents_dropped": [
+   "ClCCl"
+  ],
+  "solvent_note": "ReactionT5v2-yield 공식 입력 형식에 용매 자리가 없어 Phase 3 예측 용매는 모델에 전달되지 않는다.",
+  "phase3_top1_model_score": -0.6265
+ },
+ {
+  "id": "X024::phase3_top1",
+  "reaction_id": "X024",
+  "condition_variant": "phase3_top1",
+  "reactant": "CC(=O)Nc1ccc(N)cc1.O=NO",
+  "product": "CC(=O)Nc1ccc(O)cc1",
+  "reaction_class": "C-O 결합 형성",
+  "used_in_selected_route": false,
+  "used_in_route_count": 1,
+  "catalyst": "[Pd]",
+  "reagent": null,
+  "condition_source": "Phase 3 Parrot top-1 (조건 예측값이며 실험으로 확인된 조건이 아니다)",
+  "phase3_solvents_dropped": [
+   "CCOC(C)=O"
+  ],
+  "solvent_note": "ReactionT5v2-yield 공식 입력 형식에 용매 자리가 없어 Phase 3 예측 용매는 모델에 전달되지 않는다.",
+  "phase3_top1_model_score": -3.1341
+ },
+ {
+  "id": "X025::phase3_top1",
+  "reaction_id": "X025",
+  "condition_variant": "phase3_top1",
+  "reactant": "O=NOCc1ccccc1",
+  "product": "O=NO",
+  "reaction_class": "작용기 변환",
+  "used_in_selected_route": false,
+  "used_in_route_count": 1,
+  "catalyst": "[Pd]",
+  "reagent": null,
+  "condition_source": "Phase 3 Parrot top-1 (조건 예측값이며 실험으로 확인된 조건이 아니다)",
+  "phase3_solvents_dropped": [
+   "CO"
+  ],
+  "solvent_note": "ReactionT5v2-yield 공식 입력 형식에 용매 자리가 없어 Phase 3 예측 용매는 모델에 전달되지 않는다.",
+  "phase3_top1_model_score": -1.1847
+ },
+ {
+  "id": "X027::phase3_top1",
+  "reaction_id": "X027",
+  "condition_variant": "phase3_top1",
+  "reactant": "CC(=O)OC(C)=O.Nc1ccc(OC(=O)c2ccccc2)cc1",
+  "product": "CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1",
+  "reaction_class": "C-N 결합 형성",
+  "used_in_selected_route": false,
+  "used_in_route_count": 1,
+  "catalyst": null,
+  "reagent": null,
+  "condition_source": "Phase 3 Parrot top-1 (조건 예측값이며 실험으로 확인된 조건이 아니다)",
+  "phase3_solvents_dropped": [
+   "c1ccncc1"
+  ],
+  "solvent_note": "ReactionT5v2-yield 공식 입력 형식에 용매 자리가 없어 Phase 3 예측 용매는 모델에 전달되지 않는다.",
+  "phase3_top1_model_score": -1.8841
+ },
+ {
+  "id": "X028::phase3_top1",
+  "reaction_id": "X028",
+  "condition_variant": "phase3_top1",
+  "reactant": "CC(=O)Cl.Nc1ccc(OC(=O)c2ccccc2)cc1",
+  "product": "CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1",
+  "reaction_class": "C-N 결합 형성",
+  "used_in_selected_route": false,
+  "used_in_route_count": 1,
+  "catalyst": null,
+  "reagent": "CCN(CC)CC",
+  "condition_source": "Phase 3 Parrot top-1 (조건 예측값이며 실험으로 확인된 조건이 아니다)",
+  "phase3_solvents_dropped": [
+   "ClCCl"
+  ],
+  "solvent_note": "ReactionT5v2-yield 공식 입력 형식에 용매 자리가 없어 Phase 3 예측 용매는 모델에 전달되지 않는다.",
+  "phase3_top1_model_score": -1.4964
+ },
+ {
+  "id": "X029::phase3_top1",
+  "reaction_id": "X029",
+  "condition_variant": "phase3_top1",
+  "reactant": "CC(=O)OC(C)=O.O=C(Oc1ccc([N+](=O)[O-])cc1)c1ccccc1",
+  "product": "CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1",
+  "reaction_class": "C-N 결합 형성",
+  "used_in_selected_route": false,
+  "used_in_route_count": 1,
+  "catalyst": null,
+  "reagent": null,
+  "condition_source": "Phase 3 Parrot top-1 (조건 예측값이며 실험으로 확인된 조건이 아니다)",
+  "phase3_solvents_dropped": [
+   "c1ccncc1"
+  ],
+  "solvent_note": "ReactionT5v2-yield 공식 입력 형식에 용매 자리가 없어 Phase 3 예측 용매는 모델에 전달되지 않는다.",
+  "phase3_top1_model_score": -2.3517
+ },
+ {
+  "id": "X031::phase3_top1",
+  "reaction_id": "X031",
+  "condition_variant": "phase3_top1",
+  "reactant": "CC(=O)OC(C)=O.O=[N+]([O-])c1ccc(OC2CCCCO2)cc1",
+  "product": "CC(=O)Nc1ccc(OC2CCCCO2)cc1",
+  "reaction_class": "C-N 결합 형성",
+  "used_in_selected_route": false,
+  "used_in_route_count": 1,
+  "catalyst": "[Pd]",
+  "reagent": null,
+  "condition_source": "Phase 3 Parrot top-1 (조건 예측값이며 실험으로 확인된 조건이 아니다)",
+  "phase3_solvents_dropped": [
+   "CO"
+  ],
+  "solvent_note": "ReactionT5v2-yield 공식 입력 형식에 용매 자리가 없어 Phase 3 예측 용매는 모델에 전달되지 않는다.",
+  "phase3_top1_model_score": -2.0034
+ },
+ {
+  "id": "X033::phase3_top1",
+  "reaction_id": "X033",
+  "condition_variant": "phase3_top1",
+  "reactant": "CC(=O)O.O=[N+]([O-])c1ccc(OC2CCCCO2)cc1",
+  "product": "CC(=O)Nc1ccc(OC2CCCCO2)cc1",
+  "reaction_class": "C-N 결합 형성",
+  "used_in_selected_route": false,
+  "used_in_route_count": 1,
+  "catalyst": "[Fe]",
+  "reagent": "CC(=O)OC(C)=O",
+  "condition_source": "Phase 3 Parrot top-1 (조건 예측값이며 실험으로 확인된 조건이 아니다)",
+  "phase3_solvents_dropped": [
+   "CC(=O)O"
+  ],
+  "solvent_note": "ReactionT5v2-yield 공식 입력 형식에 용매 자리가 없어 Phase 3 예측 용매는 모델에 전달되지 않는다.",
+  "phase3_top1_model_score": -1.2014
+ },
+ {
+  "id": "X034::phase3_top1",
+  "reaction_id": "X034",
+  "condition_variant": "phase3_top1",
+  "reactant": "CC(=O)Cl.O=[N+]([O-])c1ccc(OC2CCCCO2)cc1",
+  "product": "CC(=O)Nc1ccc(OC2CCCCO2)cc1",
+  "reaction_class": "C-N 결합 형성",
+  "used_in_selected_route": false,
+  "used_in_route_count": 1,
+  "catalyst": "[Pd]",
+  "reagent": "CCN(CC)CC",
+  "condition_source": "Phase 3 Parrot top-1 (조건 예측값이며 실험으로 확인된 조건이 아니다)",
+  "phase3_solvents_dropped": [
+   "C1CCOC1"
+  ],
+  "solvent_note": "ReactionT5v2-yield 공식 입력 형식에 용매 자리가 없어 Phase 3 예측 용매는 모델에 전달되지 않는다.",
+  "phase3_top1_model_score": -3.0247
+ },
+ {
+  "id": "X035::phase3_top1",
+  "reaction_id": "X035",
+  "condition_variant": "phase3_top1",
+  "reactant": "CC(N)=O.O=C(Oc1ccc(Br)cc1)c1ccccc1",
+  "product": "CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1",
+  "reaction_class": "C-N 결합 형성",
+  "used_in_selected_route": false,
+  "used_in_route_count": 1,
+  "catalyst": "[Cu]I",
+  "reagent": "CNCCNC.O=P([O-])([O-])[O-].[K+].[K+].[K+]",
+  "condition_source": "Phase 3 Parrot top-1 (조건 예측값이며 실험으로 확인된 조건이 아니다)",
+  "phase3_solvents_dropped": [
+   "Cc1ccccc1"
+  ],
+  "solvent_note": "ReactionT5v2-yield 공식 입력 형식에 용매 자리가 없어 Phase 3 예측 용매는 모델에 전달되지 않는다.",
+  "phase3_top1_model_score": -1.4276
+ },
+ {
+  "id": "X036::phase3_top1",
+  "reaction_id": "X036",
+  "condition_variant": "phase3_top1",
+  "reactant": "O=C(Cl)c1ccccc1.Oc1ccc(Br)cc1",
+  "product": "O=C(Oc1ccc(Br)cc1)c1ccccc1",
+  "reaction_class": "C-O 결합 형성",
+  "used_in_selected_route": false,
+  "used_in_route_count": 1,
+  "catalyst": null,
+  "reagent": "CCN(CC)CC",
+  "condition_source": "Phase 3 Parrot top-1 (조건 예측값이며 실험으로 확인된 조건이 아니다)",
+  "phase3_solvents_dropped": [
+   "ClCCl"
+  ],
+  "solvent_note": "ReactionT5v2-yield 공식 입력 형식에 용매 자리가 없어 Phase 3 예측 용매는 모델에 전달되지 않는다.",
+  "phase3_top1_model_score": -2.017
+ },
+ {
+  "id": "X037::phase3_top1",
+  "reaction_id": "X037",
+  "condition_variant": "phase3_top1",
+  "reactant": "CC(=O)OC(C)=O.Nc1ccc(OC2CCCCO2)cc1",
+  "product": "CC(=O)Nc1ccc(OC2CCCCO2)cc1",
+  "reaction_class": "C-N 결합 형성",
+  "used_in_selected_route": false,
+  "used_in_route_count": 1,
+  "catalyst": null,
+  "reagent": null,
+  "condition_source": "Phase 3 Parrot top-1 (조건 예측값이며 실험으로 확인된 조건이 아니다)",
+  "phase3_solvents_dropped": [
+   "c1ccncc1"
+  ],
+  "solvent_note": "ReactionT5v2-yield 공식 입력 형식에 용매 자리가 없어 Phase 3 예측 용매는 모델에 전달되지 않는다.",
+  "phase3_top1_model_score": -1.5845
+ },
+ {
+  "id": "X039::phase3_top1",
+  "reaction_id": "X039",
+  "condition_variant": "phase3_top1",
+  "reactant": "CC(=O)Cl.Nc1ccc(OC2CCCCO2)cc1",
+  "product": "CC(=O)Nc1ccc(OC2CCCCO2)cc1",
+  "reaction_class": "C-N 결합 형성",
+  "used_in_selected_route": false,
+  "used_in_route_count": 1,
+  "catalyst": null,
+  "reagent": "CCN(CC)CC",
+  "condition_source": "Phase 3 Parrot top-1 (조건 예측값이며 실험으로 확인된 조건이 아니다)",
+  "phase3_solvents_dropped": [
+   "ClCCl"
+  ],
+  "solvent_note": "ReactionT5v2-yield 공식 입력 형식에 용매 자리가 없어 Phase 3 예측 용매는 모델에 전달되지 않는다.",
+  "phase3_top1_model_score": -1.6063
+ },
+ {
+  "id": "X040::phase3_top1",
+  "reaction_id": "X040",
+  "condition_variant": "phase3_top1",
+  "reactant": "CC(=O)O.Nc1ccc(OC2CCCCO2)cc1",
+  "product": "CC(=O)Nc1ccc(OC2CCCCO2)cc1",
+  "reaction_class": "C-N 결합 형성",
+  "used_in_selected_route": false,
+  "used_in_route_count": 1,
+  "catalyst": null,
+  "reagent": "CC(=O)OC(C)=O",
+  "condition_source": "Phase 3 Parrot top-1 (조건 예측값이며 실험으로 확인된 조건이 아니다)",
+  "phase3_solvents_dropped": [
+   "CC(=O)O"
+  ],
+  "solvent_note": "ReactionT5v2-yield 공식 입력 형식에 용매 자리가 없어 Phase 3 예측 용매는 모델에 전달되지 않는다.",
+  "phase3_top1_model_score": -0.5168
+ },
+ {
+  "id": "X041::phase3_top1",
+  "reaction_id": "X041",
+  "condition_variant": "phase3_top1",
+  "reactant": "CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1N",
+  "product": "CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1",
+  "reaction_class": "작용기 변환",
+  "used_in_selected_route": false,
+  "used_in_route_count": 1,
+  "catalyst": null,
+  "reagent": "Cl",
+  "condition_source": "Phase 3 Parrot top-1 (조건 예측값이며 실험으로 확인된 조건이 아니다)",
+  "phase3_solvents_dropped": [
+   "c1ccncc1"
+  ],
+  "solvent_note": "ReactionT5v2-yield 공식 입력 형식에 용매 자리가 없어 Phase 3 예측 용매는 모델에 전달되지 않는다.",
+  "phase3_top1_model_score": -2.528
+ },
+ {
+  "id": "X042::phase3_top1",
+  "reaction_id": "X042",
+  "condition_variant": "phase3_top1",
+  "reactant": "CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1[N+](=O)[O-]",
+  "product": "CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1N",
+  "reaction_class": "작용기 변환",
+  "used_in_selected_route": false,
+  "used_in_route_count": 1,
+  "catalyst": "[Pd]",
+  "reagent": null,
+  "condition_source": "Phase 3 Parrot top-1 (조건 예측값이며 실험으로 확인된 조건이 아니다)",
+  "phase3_solvents_dropped": [
+   "CCOC(C)=O"
+  ],
+  "solvent_note": "ReactionT5v2-yield 공식 입력 형식에 용매 자리가 없어 Phase 3 예측 용매는 모델에 전달되지 않는다.",
+  "phase3_top1_model_score": -2.0616
+ },
+ {
+  "id": "X043::phase3_top1",
+  "reaction_id": "X043",
+  "condition_variant": "phase3_top1",
+  "reactant": "CC(=O)Nc1ccc(O)cc1[N+](=O)[O-].O=C(Cl)c1ccccc1",
+  "product": "CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1[N+](=O)[O-]",
+  "reaction_class": "C-O 결합 형성",
+  "used_in_selected_route": false,
+  "used_in_route_count": 1,
+  "catalyst": null,
+  "reagent": null,
+  "condition_source": "Phase 3 Parrot top-1 (조건 예측값이며 실험으로 확인된 조건이 아니다)",
+  "phase3_solvents_dropped": [
+   "c1ccncc1"
+  ],
+  "solvent_note": "ReactionT5v2-yield 공식 입력 형식에 용매 자리가 없어 Phase 3 예측 용매는 모델에 전달되지 않는다.",
+  "phase3_top1_model_score": -2.2642
+ },
+ {
+  "id": "X044::phase3_top1",
+  "reaction_id": "X044",
+  "condition_variant": "phase3_top1",
+  "reactant": "CC(=O)Nc1ccc(OC(=O)c2ccccc2)c(N)c1",
+  "product": "CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1",
+  "reaction_class": "작용기 변환",
+  "used_in_selected_route": false,
+  "used_in_route_count": 1,
+  "catalyst": null,
+  "reagent": "Cl.O=N[O-].[Na+]",
+  "condition_source": "Phase 3 Parrot top-1 (조건 예측값이며 실험으로 확인된 조건이 아니다)",
+  "phase3_solvents_dropped": [
+   "CN(C)C=O"
+  ],
+  "solvent_note": "ReactionT5v2-yield 공식 입력 형식에 용매 자리가 없어 Phase 3 예측 용매는 모델에 전달되지 않는다.",
+  "phase3_top1_model_score": -2.4708
+ },
+ {
+  "id": "X045::phase3_top1",
+  "reaction_id": "X045",
+  "condition_variant": "phase3_top1",
+  "reactant": "CC(=O)Nc1ccc(OC(=O)c2ccccc2)c([N+](=O)[O-])c1",
+  "product": "CC(=O)Nc1ccc(OC(=O)c2ccccc2)c(N)c1",
+  "reaction_class": "작용기 변환",
+  "used_in_selected_route": false,
+  "used_in_route_count": 1,
+  "catalyst": "[Pd]",
+  "reagent": null,
+  "condition_source": "Phase 3 Parrot top-1 (조건 예측값이며 실험으로 확인된 조건이 아니다)",
+  "phase3_solvents_dropped": [
+   "CCOC(C)=O"
+  ],
+  "solvent_note": "ReactionT5v2-yield 공식 입력 형식에 용매 자리가 없어 Phase 3 예측 용매는 모델에 전달되지 않는다.",
+  "phase3_top1_model_score": -2.2128
+ },
+ {
+  "id": "X046::phase3_top1",
+  "reaction_id": "X046",
+  "condition_variant": "phase3_top1",
+  "reactant": "CC(=O)Nc1ccc(O)c([N+](=O)[O-])c1.O=C(Cl)c1ccccc1",
+  "product": "CC(=O)Nc1ccc(OC(=O)c2ccccc2)c([N+](=O)[O-])c1",
+  "reaction_class": "C-O 결합 형성",
+  "used_in_selected_route": false,
+  "used_in_route_count": 1,
+  "catalyst": null,
+  "reagent": "CCN(CC)CC",
+  "condition_source": "Phase 3 Parrot top-1 (조건 예측값이며 실험으로 확인된 조건이 아니다)",
+  "phase3_solvents_dropped": [
+   "ClCCl"
+  ],
+  "solvent_note": "ReactionT5v2-yield 공식 입력 형식에 용매 자리가 없어 Phase 3 예측 용매는 모델에 전달되지 않는다.",
+  "phase3_top1_model_score": -2.6516
+ },
+ {
+  "id": "X047::phase3_top1",
+  "reaction_id": "X047",
+  "condition_variant": "phase3_top1",
+  "reactant": "CC(=O)Nc1ccc(OCc2ccccc2)cc1Br",
+  "product": "CC(=O)Nc1ccc(O)cc1Br",
+  "reaction_class": "작용기 변환",
+  "used_in_selected_route": false,
+  "used_in_route_count": 1,
+  "catalyst": null,
+  "reagent": "ClB(Cl)Cl",
+  "condition_source": "Phase 3 Parrot top-1 (조건 예측값이며 실험으로 확인된 조건이 아니다)",
+  "phase3_solvents_dropped": [
+   "ClCCl"
+  ],
+  "solvent_note": "ReactionT5v2-yield 공식 입력 형식에 용매 자리가 없어 Phase 3 예측 용매는 모델에 전달되지 않는다.",
+  "phase3_top1_model_score": -0.8098
+ },
+ {
+  "id": "X048::phase3_top1",
+  "reaction_id": "X048",
+  "condition_variant": "phase3_top1",
+  "reactant": "CC(=O)Cl.Nc1ccc(OCc2ccccc2)cc1Br",
+  "product": "CC(=O)Nc1ccc(OCc2ccccc2)cc1Br",
+  "reaction_class": "C-N 결합 형성",
+  "used_in_selected_route": false,
+  "used_in_route_count": 1,
+  "catalyst": null,
+  "reagent": "CCN(CC)CC",
+  "condition_source": "Phase 3 Parrot top-1 (조건 예측값이며 실험으로 확인된 조건이 아니다)",
+  "phase3_solvents_dropped": [
+   "ClCCl"
+  ],
+  "solvent_note": "ReactionT5v2-yield 공식 입력 형식에 용매 자리가 없어 Phase 3 예측 용매는 모델에 전달되지 않는다.",
+  "phase3_top1_model_score": -1.6276
+ },
+ {
+  "id": "X049::phase3_top1",
+  "reaction_id": "X049",
+  "condition_variant": "phase3_top1",
+  "reactant": "O=[N+]([O-])c1ccc(OCc2ccccc2)cc1Br",
+  "product": "Nc1ccc(OCc2ccccc2)cc1Br",
+  "reaction_class": "작용기 변환",
+  "used_in_selected_route": false,
+  "used_in_route_count": 1,
+  "catalyst": "[Fe]",
+  "reagent": "[Cl-].[NH4+]",
+  "condition_source": "Phase 3 Parrot top-1 (조건 예측값이며 실험으로 확인된 조건이 아니다)",
+  "phase3_solvents_dropped": [
+   "CCO",
+   "O"
+  ],
+  "solvent_note": "ReactionT5v2-yield 공식 입력 형식에 용매 자리가 없어 Phase 3 예측 용매는 모델에 전달되지 않는다.",
+  "phase3_top1_model_score": -2.603
+ },
+ {
+  "id": "X050::phase3_top1",
+  "reaction_id": "X050",
+  "condition_variant": "phase3_top1",
+  "reactant": "O=[N+]([O-])c1ccc(F)cc1Br.OCc1ccccc1",
+  "product": "O=[N+]([O-])c1ccc(OCc2ccccc2)cc1Br",
+  "reaction_class": "C-O 결합 형성",
+  "used_in_selected_route": false,
+  "used_in_route_count": 1,
+  "catalyst": null,
+  "reagent": "[H-].[Na+]",
+  "condition_source": "Phase 3 Parrot top-1 (조건 예측값이며 실험으로 확인된 조건이 아니다)",
+  "phase3_solvents_dropped": [
+   "CN(C)C=O"
+  ],
+  "solvent_note": "ReactionT5v2-yield 공식 입력 형식에 용매 자리가 없어 Phase 3 예측 용매는 모델에 전달되지 않는다.",
+  "phase3_top1_model_score": -2.1944
+ },
+ {
+  "id": "X051::phase3_top1",
+  "reaction_id": "X051",
+  "condition_variant": "phase3_top1",
+  "reactant": "CC(=O)Nc1ccc(OC(=O)c2ccc(N)cc2)cc1",
+  "product": "CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1",
+  "reaction_class": "작용기 변환",
+  "used_in_selected_route": false,
+  "used_in_route_count": 1,
+  "catalyst": null,
+  "reagent": "Cl",
+  "condition_source": "Phase 3 Parrot top-1 (조건 예측값이며 실험으로 확인된 조건이 아니다)",
+  "phase3_solvents_dropped": [
+   "c1ccncc1"
+  ],
+  "solvent_note": "ReactionT5v2-yield 공식 입력 형식에 용매 자리가 없어 Phase 3 예측 용매는 모델에 전달되지 않는다.",
+  "phase3_top1_model_score": -2.0952
+ },
+ {
+  "id": "X052::phase3_top1",
+  "reaction_id": "X052",
+  "condition_variant": "phase3_top1",
+  "reactant": "CC(=O)Nc1ccc(OC(=O)c2ccc([N+](=O)[O-])cc2)cc1",
+  "product": "CC(=O)Nc1ccc(OC(=O)c2ccc(N)cc2)cc1",
+  "reaction_class": "작용기 변환",
+  "used_in_selected_route": false,
+  "used_in_route_count": 1,
+  "catalyst": "[Pd]",
+  "reagent": null,
+  "condition_source": "Phase 3 Parrot top-1 (조건 예측값이며 실험으로 확인된 조건이 아니다)",
+  "phase3_solvents_dropped": [
+   "CCOC(C)=O"
+  ],
+  "solvent_note": "ReactionT5v2-yield 공식 입력 형식에 용매 자리가 없어 Phase 3 예측 용매는 모델에 전달되지 않는다.",
+  "phase3_top1_model_score": -2.0493
+ },
+ {
+  "id": "X053::phase3_top1",
+  "reaction_id": "X053",
+  "condition_variant": "phase3_top1",
+  "reactant": "CC(=O)OC(C)=O.Nc1ccc(OC(=O)c2ccc([N+](=O)[O-])cc2)cc1",
+  "product": "CC(=O)Nc1ccc(OC(=O)c2ccc([N+](=O)[O-])cc2)cc1",
+  "reaction_class": "C-N 결합 형성",
+  "used_in_selected_route": false,
+  "used_in_route_count": 1,
+  "catalyst": null,
+  "reagent": null,
+  "condition_source": "Phase 3 Parrot top-1 (조건 예측값이며 실험으로 확인된 조건이 아니다)",
+  "phase3_solvents_dropped": [
+   "c1ccncc1"
+  ],
+  "solvent_note": "ReactionT5v2-yield 공식 입력 형식에 용매 자리가 없어 Phase 3 예측 용매는 모델에 전달되지 않는다.",
+  "phase3_top1_model_score": -1.9755
+ },
+ {
+  "id": "X054::phase3_top1",
+  "reaction_id": "X054",
+  "condition_variant": "phase3_top1",
+  "reactant": "Nc1ccc(O)cc1.O=C(O)c1ccc([N+](=O)[O-])cc1",
+  "product": "Nc1ccc(OC(=O)c2ccc([N+](=O)[O-])cc2)cc1",
+  "reaction_class": "C-O 결합 형성",
+  "used_in_selected_route": false,
+  "used_in_route_count": 1,
+  "catalyst": "CN(C)c1ccncc1",
+  "reagent": "CCN=C=NCCCN(C)C.Cl",
+  "condition_source": "Phase 3 Parrot top-1 (조건 예측값이며 실험으로 확인된 조건이 아니다)",
+  "phase3_solvents_dropped": [
+   "ClCCl"
+  ],
+  "solvent_note": "ReactionT5v2-yield 공식 입력 형식에 용매 자리가 없어 Phase 3 예측 용매는 모델에 전달되지 않는다.",
+  "phase3_top1_model_score": -2.6753
+ },
+ {
+  "id": "X055::phase3_top1",
+  "reaction_id": "X055",
+  "condition_variant": "phase3_top1",
+  "reactant": "CC(=O)Nc1ccc(OC(=O)c2ccccc2N)cc1",
+  "product": "CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1",
+  "reaction_class": "작용기 변환",
+  "used_in_selected_route": false,
+  "used_in_route_count": 1,
+  "catalyst": null,
+  "reagent": "Cl",
+  "condition_source": "Phase 3 Parrot top-1 (조건 예측값이며 실험으로 확인된 조건이 아니다)",
+  "phase3_solvents_dropped": [
+   "c1ccncc1"
+  ],
+  "solvent_note": "ReactionT5v2-yield 공식 입력 형식에 용매 자리가 없어 Phase 3 예측 용매는 모델에 전달되지 않는다.",
+  "phase3_top1_model_score": -2.0589
+ },
+ {
+  "id": "X056::phase3_top1",
+  "reaction_id": "X056",
+  "condition_variant": "phase3_top1",
+  "reactant": "CC(=O)Nc1ccc(OC(=O)c2ccccc2[N+](=O)[O-])cc1",
+  "product": "CC(=O)Nc1ccc(OC(=O)c2ccccc2N)cc1",
+  "reaction_class": "작용기 변환",
+  "used_in_selected_route": false,
+  "used_in_route_count": 1,
+  "catalyst": "[Pd]",
+  "reagent": null,
+  "condition_source": "Phase 3 Parrot top-1 (조건 예측값이며 실험으로 확인된 조건이 아니다)",
+  "phase3_solvents_dropped": [
+   "CCOC(C)=O"
+  ],
+  "solvent_note": "ReactionT5v2-yield 공식 입력 형식에 용매 자리가 없어 Phase 3 예측 용매는 모델에 전달되지 않는다.",
+  "phase3_top1_model_score": -1.8688
+ },
+ {
+  "id": "X057::phase3_top1",
+  "reaction_id": "X057",
+  "condition_variant": "phase3_top1",
+  "reactant": "CC(=O)Cl.Nc1ccc(OC(=O)c2ccccc2[N+](=O)[O-])cc1",
+  "product": "CC(=O)Nc1ccc(OC(=O)c2ccccc2[N+](=O)[O-])cc1",
+  "reaction_class": "C-N 결합 형성",
+  "used_in_selected_route": false,
+  "used_in_route_count": 1,
+  "catalyst": null,
+  "reagent": "CCN(CC)CC",
+  "condition_source": "Phase 3 Parrot top-1 (조건 예측값이며 실험으로 확인된 조건이 아니다)",
+  "phase3_solvents_dropped": [
+   "ClCCl"
+  ],
+  "solvent_note": "ReactionT5v2-yield 공식 입력 형식에 용매 자리가 없어 Phase 3 예측 용매는 모델에 전달되지 않는다.",
+  "phase3_top1_model_score": -2.3552
+ },
+ {
+  "id": "X058::phase3_top1",
+  "reaction_id": "X058",
+  "condition_variant": "phase3_top1",
+  "reactant": "Nc1ccc(O)cc1.O=C(O)c1ccccc1[N+](=O)[O-]",
+  "product": "Nc1ccc(OC(=O)c2ccccc2[N+](=O)[O-])cc1",
+  "reaction_class": "C-O 결합 형성",
+  "used_in_selected_route": false,
+  "used_in_route_count": 1,
+  "catalyst": "CN(C)c1ccncc1",
+  "reagent": "CCN=C=NCCCN(C)C.Cl",
+  "condition_source": "Phase 3 Parrot top-1 (조건 예측값이며 실험으로 확인된 조건이 아니다)",
+  "phase3_solvents_dropped": [
+   "ClCCl"
+  ],
+  "solvent_note": "ReactionT5v2-yield 공식 입력 형식에 용매 자리가 없어 Phase 3 예측 용매는 모델에 전달되지 않는다.",
+  "phase3_top1_model_score": -2.5249
+ },
+ {
+  "id": "X059::phase3_top1",
+  "reaction_id": "X059",
+  "condition_variant": "phase3_top1",
+  "reactant": "CC(=O)Nc1ccc(OC(=O)c2cccc(N)c2)cc1",
+  "product": "CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1",
+  "reaction_class": "작용기 변환",
+  "used_in_selected_route": false,
+  "used_in_route_count": 1,
+  "catalyst": null,
+  "reagent": "Cl",
+  "condition_source": "Phase 3 Parrot top-1 (조건 예측값이며 실험으로 확인된 조건이 아니다)",
+  "phase3_solvents_dropped": [
+   "c1ccncc1"
+  ],
+  "solvent_note": "ReactionT5v2-yield 공식 입력 형식에 용매 자리가 없어 Phase 3 예측 용매는 모델에 전달되지 않는다.",
+  "phase3_top1_model_score": -2.1341
+ },
+ {
+  "id": "X060::phase3_top1",
+  "reaction_id": "X060",
+  "condition_variant": "phase3_top1",
+  "reactant": "CC(=O)Nc1ccc(OC(=O)c2cccc([N+](=O)[O-])c2)cc1",
+  "product": "CC(=O)Nc1ccc(OC(=O)c2cccc(N)c2)cc1",
+  "reaction_class": "작용기 변환",
+  "used_in_selected_route": false,
+  "used_in_route_count": 1,
+  "catalyst": "[Pd]",
+  "reagent": null,
+  "condition_source": "Phase 3 Parrot top-1 (조건 예측값이며 실험으로 확인된 조건이 아니다)",
+  "phase3_solvents_dropped": [
+   "CCOC(C)=O"
+  ],
+  "solvent_note": "ReactionT5v2-yield 공식 입력 형식에 용매 자리가 없어 Phase 3 예측 용매는 모델에 전달되지 않는다.",
+  "phase3_top1_model_score": -2.0878
+ },
+ {
+  "id": "X061::phase3_top1",
+  "reaction_id": "X061",
+  "condition_variant": "phase3_top1",
+  "reactant": "CC(=O)OC(C)=O.Nc1ccc(OC(=O)c2cccc([N+](=O)[O-])c2)cc1",
+  "product": "CC(=O)Nc1ccc(OC(=O)c2cccc([N+](=O)[O-])c2)cc1",
+  "reaction_class": "C-N 결합 형성",
+  "used_in_selected_route": false,
+  "used_in_route_count": 1,
+  "catalyst": null,
+  "reagent": null,
+  "condition_source": "Phase 3 Parrot top-1 (조건 예측값이며 실험으로 확인된 조건이 아니다)",
+  "phase3_solvents_dropped": [
+   "c1ccncc1"
+  ],
+  "solvent_note": "ReactionT5v2-yield 공식 입력 형식에 용매 자리가 없어 Phase 3 예측 용매는 모델에 전달되지 않는다.",
+  "phase3_top1_model_score": -1.9744
+ },
+ {
+  "id": "X062::phase3_top1",
+  "reaction_id": "X062",
+  "condition_variant": "phase3_top1",
+  "reactant": "Nc1ccc(O)cc1.O=C(O)c1cccc([N+](=O)[O-])c1",
+  "product": "Nc1ccc(OC(=O)c2cccc([N+](=O)[O-])c2)cc1",
+  "reaction_class": "C-O 결합 형성",
+  "used_in_selected_route": false,
+  "used_in_route_count": 1,
+  "catalyst": "CN(C)c1ccncc1",
+  "reagent": "CCN=C=NCCCN(C)C.Cl",
+  "condition_source": "Phase 3 Parrot top-1 (조건 예측값이며 실험으로 확인된 조건이 아니다)",
+  "phase3_solvents_dropped": [
+   "ClCCl"
+  ],
+  "solvent_note": "ReactionT5v2-yield 공식 입력 형식에 용매 자리가 없어 Phase 3 예측 용매는 모델에 전달되지 않는다.",
+  "phase3_top1_model_score": -2.6433
+ },
+ {
+  "id": "X065::phase3_top1",
+  "reaction_id": "X065",
+  "condition_variant": "phase3_top1",
+  "reactant": "BrCc1c2ccccc2c(CBr)c2ccccc12.CC(=O)O",
+  "product": "CC(=O)OCc1c2ccccc2c(CBr)c2ccccc12",
+  "reaction_class": "C-O 결합 형성",
+  "used_in_selected_route": false,
+  "used_in_route_count": 1,
+  "catalyst": null,
+  "reagent": "O.CC(=O)[O-].[K+]",
+  "condition_source": "Phase 3 Parrot top-1 (조건 예측값이며 실험으로 확인된 조건이 아니다)",
+  "phase3_solvents_dropped": [
+   "CC(=O)O"
+  ],
+  "solvent_note": "ReactionT5v2-yield 공식 입력 형식에 용매 자리가 없어 Phase 3 예측 용매는 모델에 전달되지 않는다.",
+  "phase3_top1_model_score": -1.439
+ },
+ {
+  "id": "X071::phase3_top1",
+  "reaction_id": "X071",
+  "condition_variant": "phase3_top1",
+  "reactant": "CC(=O)O.CC(=O)OCc1c2ccccc2c(CCl)c2ccccc12",
+  "product": "CC(=O)OCc1c2ccccc2c(COC(C)=O)c2ccccc12",
+  "reaction_class": "C-O 결합 형성",
+  "used_in_selected_route": false,
+  "used_in_route_count": 1,
+  "catalyst": null,
+  "reagent": "CC(=O)[O-].[Na+]",
+  "condition_source": "Phase 3 Parrot top-1 (조건 예측값이며 실험으로 확인된 조건이 아니다)",
+  "phase3_solvents_dropped": [
+   "CC(=O)O"
+  ],
+  "solvent_note": "ReactionT5v2-yield 공식 입력 형식에 용매 자리가 없어 Phase 3 예측 용매는 모델에 전달되지 않는다.",
+  "phase3_top1_model_score": -0.4236
+ }
+]

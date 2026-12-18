@@ -1,0 +1,72 @@
+{
+ "generated_at": "2026-12-17T15:09:24Z",
+ "phase": "Phase 15 로 넘기는 것",
+ "from": "Phase 14 - 범용화·재현성 검증",
+ "phase14_verdict": "CONDITIONAL GO",
+ "what_is_done": [
+  "아세트아미노펜 검증 보고서를 Solar Pro4 가 작성했다. 8쪽, 그림 7장, 표 6개 (목표 4~8쪽 충족). DOCX·PDF 변환 완료.",
+  "기존 Skill 로 새 물질(아세트아미노펜) end-to-end 실행 완료.",
+  "범용 코드 결함 20건 수정, 회귀 테스트 561개 통과.",
+  "보티옥세틴 최종 결과와 교수님 예제는 그대로임을 해시로 확인."
+ ],
+ "what_remains": [
+  "GitHub 저장소 생성 및 push (사용자 승인 필요).",
+  "최종 제출물 묶기: 보고서 DOCX/PDF, Skill, 저장소."
+ ],
+ "must_not_do": [
+  "보티옥세틴 최종 보고서와 계산 결과를 바꾸지 않는다.",
+  "교수님 예제 폴더를 건드리지 않는다.",
+  "EPI Suite 실행 파일을 저장소에 넣지 않는다 (EPA 저작권).",
+  "사용자 승인 없이 원격 저장소에 push 하지 않는다.",
+  "API 키를 저장소·로그·보고서에 넣지 않는다."
+ ],
+ "open_items": [
+  {
+   "id": "P14-O1",
+   "분류": "재현 불가 — 생산 코드 없음",
+   "상태": "미해결",
+   "내용": "수율 모델의 통제군·보유 평가 입력(eval_input_controls.json, eval_input_bh400.json, eval_input_bh_test1_heldout.json, eval_input_bh_test1to4_heldout.json)과 manifests/baseline_manifest.json, smoke_test_results.json 은 프로젝트 어디에도 만드는 코드가 없다. Phase 4 때 손으로 만들어졌다.",
+   "영향": "controls / audit / similarity 단계가 새 물질에서 돌지 않는다. 수율 검사 22개 중 3개가 미확인으로 남는다 (19/22).",
+   "왜 지금 고치지 않았나": "smoke_test_results 는 모델 카드 재현 결과로 물질과 무관한 모델의 성질이며, Phase 14 §13·§24 가 재조사를 금지한다. 통제군 입력은 Buchwald-Hartwig 자료에서 뽑은 벤치마크 세트로 §11 이 금지한 '대규모 benchmark 재평가' 에 해당한다. 값을 지어내지 않고 미확인으로 남겼다."
+  },
+  {
+   "id": "P14-O2",
+   "분류": "환경 — 자료 없음",
+   "상태": "미해결",
+   "내용": "USPTO 미세조정 체크포인트(uspto_gram_smooth_random_test_epochs_2_pretrained, uspto_milligram_...)가 이 기계에 없고, ReactionT5 저장소도 repos/ 에 복제돼 있지 않다 (모델은 HuggingFace 허브로 직접 받아 쓴다).",
+   "영향": "통제군 2개 단계가 FileNotFoundError 로 실패한다.",
+   "왜 지금 고치지 않았나": "내려받기는 사용자 승인 사항이고, §24 가 추가 모델 설치를 금지한다."
+  },
+  {
+   "id": "P14-O3",
+   "분류": "외부 서비스",
+   "상태": "미해결",
+   "내용": "ASKCOS 호출이 WinError 10061 (연결 거부) 로 실패했다. askcos_raw.json 을 만들지 않았다.",
+   "영향": "역합성 비교에서 ASKCOS 항목이 빠진다.",
+   "왜 지금 고치지 않았나": "지역 서버가 떠 있지 않다. 실패를 그대로 기록했다."
+  },
+  {
+   "id": "P14-O4",
+   "분류": "기록 방식",
+   "상태": "보완함",
+   "내용": "Phase 14 시작 때 적은 baseline_integrity.json 은 폴더마다 트리 해시 한 개만 담았고 계산 방법을 남기지 않아 똑같이 다시 계산할 수 없었다. 파일 수와 바이트 합계는 네 폴더 모두 정확히 일치하는데 해시만 달라 '바뀐 것처럼' 보였다.",
+   "영향": "없음. 프로젝트 자체 검사기 check_integrity.py 로 8묶음 156 파일 전부 동일, 교수님 예제 31/31 그대로임을 확정했다.",
+   "보완": "validation/hash_tree.py 와 preserved_files.json 으로 파일별 SHA-256 과 계산 방법을 남겼다. 앞으로는 무엇이 바뀌었는지 바로 집어낼 수 있다."
+  },
+  {
+   "id": "P14-O5",
+   "분류": "범용성 한계 (고쳐야 하나 이번에 고치지 않음)",
+   "상태": "고지하고 남김",
+   "내용": "보고서 그림 설명과 한계 문구는 보티옥세틴 결과를 보고 사람이 쓴 글이다. 다른 물질로 돌리면 그 설명이 들어맞지 않을 수 있다.",
+   "영향": "figure_manifest.json 과 Solar Pro4 지시문에 '이 설명은 results/vortioxetine_full 의 결과를 보고 쓴 글이라 지금 분석하는 물질에는 맞지 않을 수 있다' 는 경고가 그대로 실려 나간다. Solar Pro4 가 본문을 쓸 때 이 경고를 보고 판단한다.",
+   "왜 지금 고치지 않았나": "그림 설명을 물질마다 자동으로 다시 쓰려면 설명문 생성기가 필요하다. Phase 14 §3 은 최소 수정만 하라고 정했고, §24 는 불필요한 범위 확장을 금지한다. 경고를 지우는 것이 더 나쁘다 — 사실을 감추게 된다. 그래서 경고를 남기는 쪽을 택했고, 혼입 검사 테스트도 이 고지 문구는 오염으로 세지 않도록 예외로 두었다."
+  }
+ ],
+ "key_paths": {
+  "new_substance_results": "results/reproducibility_validation/acetaminophen",
+  "vortioxetine_final": "results/vortioxetine_full",
+  "final_report": "report/",
+  "skill": "skill/synthesis-report",
+  "tests": "tests"
+ }
+}

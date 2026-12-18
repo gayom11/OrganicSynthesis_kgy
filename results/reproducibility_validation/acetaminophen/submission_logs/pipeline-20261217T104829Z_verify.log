@@ -1,0 +1,26 @@
+$ <PYTHON_ENV:core>\python.exe <PROJECT_ROOT>\skill\synthesis-report\scripts\verify_route.py --dir results\reproducibility_validation\acetaminophen
+
+--- stdout ---
+목표: CC(=O)Nc1ccc(O)cc1
+
+1단계 U2  정책확률 0.30070000886917114  템플릿라벨 '0.0 Unrecognized'
+   CC(=O)OC(C)=O.Nc1ccc(O)cc1Br>>CC(=O)Nc1ccc(O)cc1Br
+   반응물: CC(=O)OC(C)=O (C4H6O3), Nc1ccc(O)cc1Br (C6H6BrNO)
+   생성물: CC(=O)Nc1ccc(O)cc1Br (C8H8BrNO2)
+   생기는 결합: {'C-N-1.0': 1}
+   끊기는 결합: {'C-C-1.0': 1, 'C-O-2.0': 1, 'C-O-1.0': 2}
+   원자 보존: True
+
+2단계 U1  정책확률 0.0007999999797903001  템플릿라벨 '0.0 Unrecognized'
+   CC(=O)Nc1ccc(O)cc1Br>>CC(=O)Nc1ccc(O)cc1
+   반응물: CC(=O)Nc1ccc(O)cc1Br (C8H8BrNO2)
+   생성물: CC(=O)Nc1ccc(O)cc1 (C8H9NO2)
+   생기는 결합: 없음
+   끊기는 결합: {'Br-C-1.0': 1}
+   원자 보존: True
+   앞 단계 생성물과 연결: ['CC(=O)Nc1ccc(O)cc1Br']
+
+최종 생성물이 목표와 일치: True
+검증 통과: True
+
+--- stderr ---

@@ -1,0 +1,92 @@
+{
+ "principle": "SKILL.md 는 범용 실행 지침서다. 연구 결과를 쌓는 문서가 아니다. 상세 방법론은 references 로 옮기고 핵심 실행 지침만 남긴다.",
+ "skill_md": {
+  "before": {
+   "label": "Phase 11 이전",
+   "path": "results/vortioxetine_full/skill_optimization/SKILL_before_phase11.md",
+   "lines": 1034,
+   "chars": 30245,
+   "utf8_bytes": 55143,
+   "sha256": "6d1e42c73be8eeceb1e44b0eeb04d82402fab101951c24013e1a3117db896fcd",
+   "sections": 31,
+   "numbered_items": 134,
+   "estimated_tokens": 22057
+  },
+  "after": {
+   "label": "Phase 11 이후",
+   "path": "skill/synthesis-report/SKILL.md",
+   "lines": 511,
+   "chars": 14107,
+   "utf8_bytes": 24495,
+   "sha256": "6a5f04bf2f9381409010cfb1475e8e694bb4bcdb236e1460f9e78f138b44495b",
+   "sections": 9,
+   "numbered_items": 58,
+   "estimated_tokens": 9798,
+   "has_frontmatter": true,
+   "frontmatter_keys": [
+    "name",
+    "description"
+   ]
+  },
+  "current": {
+   "label": "Phase 12 이후 (현재 파일)",
+   "path": "skill/synthesis-report/SKILL.md",
+   "lines": 516,
+   "chars": 13773,
+   "utf8_bytes": 24879,
+   "sha256": "1e90a962567ff494ddba0a85ea137cd604a259db5ca519baff4d7a68ab68c783",
+   "why_changed": "F.5 에 그림 번호 규칙 두 줄을 더했다. 매니페스트의 F-id 를 표시 번호로 쓰면 차례가 어긋나고, 번호를 고칠 때는 파일 이름으로 찾아야 한다는 내용이다. 실제로 4절에서 그림 3이 그림 2보다 먼저 나왔다.",
+   "still_shorter_than_before": true
+  }
+ },
+ "change": {
+  "lines": -523,
+  "chars": -16138,
+  "utf8_bytes": -30648,
+  "estimated_tokens": -12259,
+  "reduction_percent": 55.6
+ },
+ "references": {
+  "files": 12,
+  "names": [
+   "condition_prediction_methodology.md",
+   "environment_setup.md",
+   "integration_methodology.md",
+   "literature_validation_methodology.md",
+   "model_registry.md",
+   "physicochemical_property_methodology.md",
+   "quantum_chemistry_methodology.md",
+   "report_generation_rules.md",
+   "route_analysis_methodology.md",
+   "structure_visualization_methodology.md",
+   "synthex_comparison_methodology.md",
+   "yield_validation_methodology.md"
+  ],
+  "total_lines": 1473,
+  "total_utf8_bytes": 72606,
+  "note": "이 분량은 매번 읽지 않는다. 해당 단계를 수행할 때만 읽는다."
+ },
+ "rule_preservation": {
+  "old_numbered_items": 134,
+  "mapping_status": {
+   "review": 19,
+   "kept_merged": 50,
+   "kept": 65
+  },
+  "mapping_file": "results/vortioxetine_full/skill_optimization/rule_mapping.csv",
+  "note": "kept 는 문장이 거의 그대로 남은 것, kept_merged 는 같은 주제의 다른 규칙과 합쳐진 것이다. review 는 표로 바꾼 설명 항목이 대부분이다."
+ },
+ "reference_validation": {
+  "documents": 13,
+  "references_found": 75,
+  "produced_by_analysis": 21,
+  "missing": 0,
+  "orphans": []
+ },
+ "portability": {
+  "problem": 0,
+  "review": 1,
+  "allowed_default": 153
+ },
+ "frontmatter_note": "Phase 11 재작성에서 떨어뜨렸던 frontmatter 를 Phase 12 에서 복구했다. 하네스가 Skill 을 인식하려면 name 과 description 이 필요하다."
+}

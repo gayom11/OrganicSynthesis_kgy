@@ -1,0 +1,7 @@
+$ <PYTHON_ENV:core>\python.exe <PROJECT_ROOT>\skill\synthesis-report\scripts\build_literature_evidence.py --out-dir results\reproducibility_validation\acetaminophen\literature_validation --target CC(=O)Nc1ccc(O)cc1
+
+--- stdout ---
+문헌 등록부는 vortioxetine 의 자료다. 대상이 달라 쓰지 않았다.
+  기록: results\reproducibility_validation\acetaminophen\literature_validation\evidence\literature_evidence.json
+
+--- stderr ---

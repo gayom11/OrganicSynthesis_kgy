@@ -1,0 +1,140 @@
+Experimental Database Structure Match:
+  Name     :  ACETIC ACID
+  CAS Num  :  000064-19-7
+  Exp Log P:  -0.17 
+  Exp Ref  :  HANSCH,C ET AL. (1995) 
+ 
+SMILES : CC(=O)O
+CHEM   : M01
+MOL FOR: C2 H4 O2 
+MOL WT : 60.05
+-------+-----+--------------------------------------------+---------+--------
+ TYPE  | NUM |        LOGKOW FRAGMENT DESCRIPTION         |  COEFF  |  VALUE 
+-------+-----+--------------------------------------------+---------+--------
+ Frag  |  1  |  -CH3    [aliphatic carbon]                | 0.5473  |  0.5473
+ Frag  |  1  |  -COOH   [acid, aliphatic attach]          |-0.6895  | -0.6895
+ Const |     |  Equation Constant                         |         |  0.2290
+-------+-----+--------------------------------------------+---------+--------
+                                                         Log Kow   =   0.0868
+
+
+Experimental Database Structure Match:
+  Name     :  PHENOL, 4-AMINO-
+  CAS Num  :  000123-30-8
+  Exp Log P:  0.04 
+  Exp Ref  :  HANSCH,C ET AL. (1995) 
+ 
+SMILES : Nc1ccc(O)cc1
+CHEM   : M02
+MOL FOR: C6 H7 N1 O1 
+MOL WT : 109.13
+-------+-----+--------------------------------------------+---------+--------
+ TYPE  | NUM |        LOGKOW FRAGMENT DESCRIPTION         |  COEFF  |  VALUE 
+-------+-----+--------------------------------------------+---------+--------
+ Frag  |  6  |  Aromatic Carbon                           | 0.2940  |  1.7640
+ Frag  |  1  |  -OH     [hydroxy, aromatic attach]        |-0.4802  | -0.4802
+ Frag  |  1  |  -N    [aliphatic N, one aromatic attach]  |-0.9170  | -0.9170
+ Factor|  1  |  Ring reaction ->  -N< / -OH  (non-ortho)  |-0.3510  | -0.3510
+ Const |     |  Equation Constant                         |         |  0.2290
+-------+-----+--------------------------------------------+---------+--------
+                                                         Log Kow   =   0.2448
+
+
+Experimental Database Structure Match:
+  Name     :  ACETAMIDE, N-(4-HYDROXYPHENYL)
+  CAS Num  :  000103-90-2
+  Exp Log P:  0.46 
+  Exp Ref  :  SANGSTER (1994) 
+ 
+SMILES : CC(=O)Nc1ccc(O)cc1
+CHEM   : M03
+MOL FOR: C8 H9 N1 O2 
+MOL WT : 151.17
+-------+-----+--------------------------------------------+---------+--------
+ TYPE  | NUM |        LOGKOW FRAGMENT DESCRIPTION         |  COEFF  |  VALUE 
+-------+-----+--------------------------------------------+---------+--------
+ Frag  |  1  |  -CH3    [aliphatic carbon]                | 0.5473  |  0.5473
+ Frag  |  6  |  Aromatic Carbon                           | 0.2940  |  1.7640
+ Frag  |  1  |  -OH     [hydroxy, aromatic attach]        |-0.4802  | -0.4802
+ Frag  |  1  |  -N    [aliphatic N, one aromatic attach]  |-0.9170  | -0.9170
+ Frag  |  1  |  -C(=O)N  [aliphatic attach]               |-0.5236  | -0.5236
+ Factor|  1  |  Ring reaction ->  -N< / -OH  (non-ortho)  |-0.3510  | -0.3510
+ Const |     |  Equation Constant                         |         |  0.2290
+-------+-----+--------------------------------------------+---------+--------
+                                                         Log Kow   =   0.2685
+
+
+Experimental Database Structure Match:
+  Name     :  P-METHOXYACETANILIDE
+  CAS Num  :  000051-66-1
+  Exp Log P:  1.03 
+  Exp Ref  :  HANSCH,C ET AL. (1995) 
+ 
+SMILES : COc1ccc(NC(=O)(C))cc1
+CHEM   : M04
+MOL FOR: C9 H11 N1 O2 
+MOL WT : 165.19
+-------+-----+--------------------------------------------+---------+--------
+ TYPE  | NUM |        LOGKOW FRAGMENT DESCRIPTION         |  COEFF  |  VALUE 
+-------+-----+--------------------------------------------+---------+--------
+ Frag  |  2  |  -CH3    [aliphatic carbon]                | 0.5473  |  1.0946
+ Frag  |  6  |  Aromatic Carbon                           | 0.2940  |  1.7640
+ Frag  |  1  |  -N    [aliphatic N, one aromatic attach]  |-0.9170  | -0.9170
+ Frag  |  1  |  -O-   [oxygen, one aromatic attach]       |-0.4664  | -0.4664
+ Frag  |  1  |  -C(=O)N  [aliphatic attach]               |-0.5236  | -0.5236
+ Const |     |  Equation Constant                         |         |  0.2290
+-------+-----+--------------------------------------------+---------+--------
+                                                         Log Kow   =   1.1806
+
+
+SMILES : CC(=O)OC(=O)(C)
+CHEM   : M05
+MOL FOR: C4 H6 O3 
+MOL WT : 102.09
+-------+-----+--------------------------------------------+---------+--------
+ TYPE  | NUM |        LOGKOW FRAGMENT DESCRIPTION         |  COEFF  |  VALUE 
+-------+-----+--------------------------------------------+---------+--------
+ Frag  |  2  |  -CH3    [aliphatic carbon]                | 0.5473  |  1.0946
+ Frag  |  2  |  -C(=O)O  [ester, aliphatic attach]        |-0.9505  | -1.9010
+ Const |     |  Equation Constant                         |         |  0.2290
+-------+-----+--------------------------------------------+---------+--------
+                                                         Log Kow   =  -0.5774
+
+
+SMILES : Nc1ccc(O)cc1Br
+CHEM   : M06
+MOL FOR: C6 H6 Br1 N1 O1 
+MOL WT : 188.02
+-------+-----+--------------------------------------------+---------+--------
+ TYPE  | NUM |        LOGKOW FRAGMENT DESCRIPTION         |  COEFF  |  VALUE 
+-------+-----+--------------------------------------------+---------+--------
+ Frag  |  6  |  Aromatic Carbon                           | 0.2940  |  1.7640
+ Frag  |  1  |  -Br     [bromine, aromatic attach]        | 0.8900  |  0.8900
+ Frag  |  1  |  -OH     [hydroxy, aromatic attach]        |-0.4802  | -0.4802
+ Frag  |  1  |  -N    [aliphatic N, one aromatic attach]  |-0.9170  | -0.9170
+ Factor|  1  |  Ring reaction ->  -N< / -OH  (non-ortho)  |-0.3510  | -0.3510
+ Const |     |  Equation Constant                         |         |  0.2290
+-------+-----+--------------------------------------------+---------+--------
+                                                         Log Kow   =   1.1348
+
+
+SMILES : CC(=O)Nc1ccc(O)cc1Br
+CHEM   : M07
+MOL FOR: C8 H8 Br1 N1 O2 
+MOL WT : 230.06
+-------+-----+--------------------------------------------+---------+--------
+ TYPE  | NUM |        LOGKOW FRAGMENT DESCRIPTION         |  COEFF  |  VALUE 
+-------+-----+--------------------------------------------+---------+--------
+ Frag  |  1  |  -CH3    [aliphatic carbon]                | 0.5473  |  0.5473
+ Frag  |  6  |  Aromatic Carbon                           | 0.2940  |  1.7640
+ Frag  |  1  |  -Br     [bromine, aromatic attach]        | 0.8900  |  0.8900
+ Frag  |  1  |  -OH     [hydroxy, aromatic attach]        |-0.4802  | -0.4802
+ Frag  |  1  |  -N    [aliphatic N, one aromatic attach]  |-0.9170  | -0.9170
+ Frag  |  1  |  -C(=O)N  [aliphatic attach]               |-0.5236  | -0.5236
+ Factor|  1  |  Ring reaction ->  -N< / -OH  (non-ortho)  |-0.3510  | -0.3510
+ Factor|  1  |  Ring reaction ->  ortho to -NHC(=O) type  |-0.5634  | -0.5634
+ Const |     |  Equation Constant                         |         |  0.2290
+-------+-----+--------------------------------------------+---------+--------
+                                                         Log Kow   =   0.5951
+
+

@@ -1,0 +1,9 @@
+$ <PYTHON_ENV:core>\python.exe <PROJECT_ROOT>\skill\synthesis-report\scripts\make_figures.py --dir results\reproducibility_validation\acetaminophen --out results\reproducibility_validation\acetaminophen\figures
+
+--- stdout ---
+저장: results\reproducibility_validation\acetaminophen\figures\fig1_route.png
+저장: results\reproducibility_validation\acetaminophen\figures\fig2_conditions.png
+저장: results\reproducibility_validation\acetaminophen\figures\fig3_yieldbert.png
+저장: results\reproducibility_validation\acetaminophen\figures\fig4_yield_applicability.png
+
+--- stderr ---

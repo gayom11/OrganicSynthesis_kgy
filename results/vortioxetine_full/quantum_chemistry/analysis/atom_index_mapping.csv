@@ -1,0 +1,131 @@
+﻿ambiguous_mapping,atom_map_number,conformer_id,element,is_reaction_center,molecule_id,mopac_index,name,rdkit_index,reaction_id,role
+False,1,M02_c1,C,False,M02,1,"2,4-dimethylbenzenethiol",0,X004,reactant
+False,2,M02_c1,C,False,M02,2,"2,4-dimethylbenzenethiol",1,X004,reactant
+False,3,M02_c1,C,False,M02,3,"2,4-dimethylbenzenethiol",2,X004,reactant
+False,4,M02_c1,C,False,M02,4,"2,4-dimethylbenzenethiol",3,X004,reactant
+False,5,M02_c1,C,False,M02,5,"2,4-dimethylbenzenethiol",4,X004,reactant
+False,6,M02_c1,S,True,M02,6,"2,4-dimethylbenzenethiol",5,X004,reactant
+False,19,M02_c1,C,False,M02,7,"2,4-dimethylbenzenethiol",6,X004,reactant
+False,20,M02_c1,C,False,M02,8,"2,4-dimethylbenzenethiol",7,X004,reactant
+False,21,M02_c1,C,False,M02,9,"2,4-dimethylbenzenethiol",8,X004,reactant
+False,7,M01_c1,C,True,M01,2,1-(2-bromophenyl)piperazine,1,X004,reactant
+False,8,M01_c1,C,False,M01,3,1-(2-bromophenyl)piperazine,2,X004,reactant
+False,9,M01_c1,C,False,M01,4,1-(2-bromophenyl)piperazine,3,X004,reactant
+False,10,M01_c1,C,False,M01,5,1-(2-bromophenyl)piperazine,4,X004,reactant
+False,11,M01_c1,C,False,M01,6,1-(2-bromophenyl)piperazine,5,X004,reactant
+False,12,M01_c1,C,False,M01,7,1-(2-bromophenyl)piperazine,6,X004,reactant
+False,13,M01_c1,N,False,M01,8,1-(2-bromophenyl)piperazine,7,X004,reactant
+True,14,M01_c1,C,False,M01,9,1-(2-bromophenyl)piperazine,8,X004,reactant
+True,15,M01_c1,C,False,M01,10,1-(2-bromophenyl)piperazine,9,X004,reactant
+False,16,M01_c1,N,False,M01,11,1-(2-bromophenyl)piperazine,10,X004,reactant
+True,17,M01_c1,C,False,M01,10,1-(2-bromophenyl)piperazine,9,X004,reactant
+True,18,M01_c1,C,False,M01,9,1-(2-bromophenyl)piperazine,8,X004,reactant
+False,22,M01_c1,Br,False,M01,1,1-(2-bromophenyl)piperazine,0,X004,reactant
+False,1,M03_c3,C,False,M03,1,vortioxetine (free base),0,X004,product
+False,2,M03_c3,C,False,M03,2,vortioxetine (free base),1,X004,product
+False,3,M03_c3,C,False,M03,3,vortioxetine (free base),2,X004,product
+False,4,M03_c3,C,False,M03,4,vortioxetine (free base),3,X004,product
+False,5,M03_c3,C,False,M03,5,vortioxetine (free base),4,X004,product
+False,6,M03_c3,S,True,M03,6,vortioxetine (free base),5,X004,product
+False,7,M03_c3,C,True,M03,7,vortioxetine (free base),6,X004,product
+False,8,M03_c3,C,False,M03,8,vortioxetine (free base),7,X004,product
+False,9,M03_c3,C,False,M03,9,vortioxetine (free base),8,X004,product
+False,10,M03_c3,C,False,M03,10,vortioxetine (free base),9,X004,product
+False,11,M03_c3,C,False,M03,11,vortioxetine (free base),10,X004,product
+False,12,M03_c3,C,False,M03,12,vortioxetine (free base),11,X004,product
+False,13,M03_c3,N,False,M03,13,vortioxetine (free base),12,X004,product
+True,14,M03_c3,C,False,M03,14,vortioxetine (free base),13,X004,product
+True,15,M03_c3,C,False,M03,15,vortioxetine (free base),14,X004,product
+False,16,M03_c3,N,False,M03,16,vortioxetine (free base),15,X004,product
+True,17,M03_c3,C,False,M03,15,vortioxetine (free base),14,X004,product
+True,18,M03_c3,C,False,M03,14,vortioxetine (free base),13,X004,product
+False,19,M03_c3,C,False,M03,19,vortioxetine (free base),18,X004,product
+False,20,M03_c3,C,False,M03,20,vortioxetine (free base),19,X004,product
+False,21,M03_c3,C,False,M03,21,vortioxetine (free base),20,X004,product
+False,1,M05_c2,C,False,M05,1,"(2-bromophenyl)(2,4-dimethylphenyl)sulfane",0,X009,reactant
+False,2,M05_c2,C,False,M05,2,"(2-bromophenyl)(2,4-dimethylphenyl)sulfane",1,X009,reactant
+False,3,M05_c2,C,False,M05,3,"(2-bromophenyl)(2,4-dimethylphenyl)sulfane",2,X009,reactant
+False,4,M05_c2,C,False,M05,4,"(2-bromophenyl)(2,4-dimethylphenyl)sulfane",3,X009,reactant
+False,5,M05_c2,C,False,M05,5,"(2-bromophenyl)(2,4-dimethylphenyl)sulfane",4,X009,reactant
+False,6,M05_c2,S,False,M05,6,"(2-bromophenyl)(2,4-dimethylphenyl)sulfane",5,X009,reactant
+False,7,M05_c2,C,False,M05,7,"(2-bromophenyl)(2,4-dimethylphenyl)sulfane",6,X009,reactant
+False,8,M05_c2,C,False,M05,8,"(2-bromophenyl)(2,4-dimethylphenyl)sulfane",7,X009,reactant
+False,9,M05_c2,C,False,M05,9,"(2-bromophenyl)(2,4-dimethylphenyl)sulfane",8,X009,reactant
+False,10,M05_c2,C,False,M05,10,"(2-bromophenyl)(2,4-dimethylphenyl)sulfane",9,X009,reactant
+False,11,M05_c2,C,False,M05,11,"(2-bromophenyl)(2,4-dimethylphenyl)sulfane",10,X009,reactant
+False,12,M05_c2,C,True,M05,12,"(2-bromophenyl)(2,4-dimethylphenyl)sulfane",11,X009,reactant
+False,19,M05_c2,C,False,M05,14,"(2-bromophenyl)(2,4-dimethylphenyl)sulfane",13,X009,reactant
+False,20,M05_c2,C,False,M05,15,"(2-bromophenyl)(2,4-dimethylphenyl)sulfane",14,X009,reactant
+False,21,M05_c2,C,False,M05,16,"(2-bromophenyl)(2,4-dimethylphenyl)sulfane",15,X009,reactant
+False,22,M05_c2,Br,False,M05,13,"(2-bromophenyl)(2,4-dimethylphenyl)sulfane",12,X009,reactant
+True,13,M04_c2,N,True,M04,3,piperazine,2,X009,reactant
+True,14,M04_c2,C,False,M04,1,piperazine,0,X009,reactant
+True,15,M04_c2,C,False,M04,1,piperazine,0,X009,reactant
+True,16,M04_c2,N,False,M04,3,piperazine,2,X009,reactant
+True,17,M04_c2,C,False,M04,1,piperazine,0,X009,reactant
+True,18,M04_c2,C,False,M04,1,piperazine,0,X009,reactant
+False,1,M03_c3,C,False,M03,1,vortioxetine (free base),0,X009,product
+False,2,M03_c3,C,False,M03,2,vortioxetine (free base),1,X009,product
+False,3,M03_c3,C,False,M03,3,vortioxetine (free base),2,X009,product
+False,4,M03_c3,C,False,M03,4,vortioxetine (free base),3,X009,product
+False,5,M03_c3,C,False,M03,5,vortioxetine (free base),4,X009,product
+False,6,M03_c3,S,False,M03,6,vortioxetine (free base),5,X009,product
+False,7,M03_c3,C,False,M03,7,vortioxetine (free base),6,X009,product
+False,8,M03_c3,C,False,M03,8,vortioxetine (free base),7,X009,product
+False,9,M03_c3,C,False,M03,9,vortioxetine (free base),8,X009,product
+False,10,M03_c3,C,False,M03,10,vortioxetine (free base),9,X009,product
+False,11,M03_c3,C,False,M03,11,vortioxetine (free base),10,X009,product
+False,12,M03_c3,C,True,M03,12,vortioxetine (free base),11,X009,product
+False,13,M03_c3,N,True,M03,13,vortioxetine (free base),12,X009,product
+True,14,M03_c3,C,False,M03,14,vortioxetine (free base),13,X009,product
+True,15,M03_c3,C,False,M03,15,vortioxetine (free base),14,X009,product
+False,16,M03_c3,N,False,M03,16,vortioxetine (free base),15,X009,product
+True,17,M03_c3,C,False,M03,15,vortioxetine (free base),14,X009,product
+True,18,M03_c3,C,False,M03,14,vortioxetine (free base),13,X009,product
+False,19,M03_c3,C,False,M03,19,vortioxetine (free base),18,X009,product
+False,20,M03_c3,C,False,M03,20,vortioxetine (free base),19,X009,product
+False,21,M03_c3,C,False,M03,21,vortioxetine (free base),20,X009,product
+True,14,M07_c3,C,True,M07,2,bis(2-chloroethyl)amine,1,X019,reactant
+True,15,M07_c3,C,False,M07,3,bis(2-chloroethyl)amine,2,X019,reactant
+False,16,M07_c3,N,False,M07,4,bis(2-chloroethyl)amine,3,X019,reactant
+True,17,M07_c3,C,False,M07,3,bis(2-chloroethyl)amine,2,X019,reactant
+True,18,M07_c3,C,True,M07,2,bis(2-chloroethyl)amine,1,X019,reactant
+True,22,M07_c3,Cl,False,M07,1,bis(2-chloroethyl)amine,0,X019,reactant
+True,23,M07_c3,Cl,False,M07,1,bis(2-chloroethyl)amine,0,X019,reactant
+False,1,M06_c2,C,False,M06,1,"2-((2,4-dimethylphenyl)thio)aniline",0,X019,reactant
+False,2,M06_c2,C,False,M06,2,"2-((2,4-dimethylphenyl)thio)aniline",1,X019,reactant
+False,3,M06_c2,C,False,M06,3,"2-((2,4-dimethylphenyl)thio)aniline",2,X019,reactant
+False,4,M06_c2,C,False,M06,4,"2-((2,4-dimethylphenyl)thio)aniline",3,X019,reactant
+False,5,M06_c2,C,False,M06,5,"2-((2,4-dimethylphenyl)thio)aniline",4,X019,reactant
+False,6,M06_c2,S,False,M06,6,"2-((2,4-dimethylphenyl)thio)aniline",5,X019,reactant
+False,7,M06_c2,C,False,M06,7,"2-((2,4-dimethylphenyl)thio)aniline",6,X019,reactant
+False,8,M06_c2,C,False,M06,8,"2-((2,4-dimethylphenyl)thio)aniline",7,X019,reactant
+False,9,M06_c2,C,False,M06,9,"2-((2,4-dimethylphenyl)thio)aniline",8,X019,reactant
+False,10,M06_c2,C,False,M06,10,"2-((2,4-dimethylphenyl)thio)aniline",9,X019,reactant
+False,11,M06_c2,C,False,M06,11,"2-((2,4-dimethylphenyl)thio)aniline",10,X019,reactant
+False,12,M06_c2,C,False,M06,12,"2-((2,4-dimethylphenyl)thio)aniline",11,X019,reactant
+False,13,M06_c2,N,True,M06,13,"2-((2,4-dimethylphenyl)thio)aniline",12,X019,reactant
+False,19,M06_c2,C,False,M06,14,"2-((2,4-dimethylphenyl)thio)aniline",13,X019,reactant
+False,20,M06_c2,C,False,M06,15,"2-((2,4-dimethylphenyl)thio)aniline",14,X019,reactant
+False,21,M06_c2,C,False,M06,16,"2-((2,4-dimethylphenyl)thio)aniline",15,X019,reactant
+False,1,M03_c3,C,False,M03,1,vortioxetine (free base),0,X019,product
+False,2,M03_c3,C,False,M03,2,vortioxetine (free base),1,X019,product
+False,3,M03_c3,C,False,M03,3,vortioxetine (free base),2,X019,product
+False,4,M03_c3,C,False,M03,4,vortioxetine (free base),3,X019,product
+False,5,M03_c3,C,False,M03,5,vortioxetine (free base),4,X019,product
+False,6,M03_c3,S,False,M03,6,vortioxetine (free base),5,X019,product
+False,7,M03_c3,C,False,M03,7,vortioxetine (free base),6,X019,product
+False,8,M03_c3,C,False,M03,8,vortioxetine (free base),7,X019,product
+False,9,M03_c3,C,False,M03,9,vortioxetine (free base),8,X019,product
+False,10,M03_c3,C,False,M03,10,vortioxetine (free base),9,X019,product
+False,11,M03_c3,C,False,M03,11,vortioxetine (free base),10,X019,product
+False,12,M03_c3,C,False,M03,12,vortioxetine (free base),11,X019,product
+False,13,M03_c3,N,True,M03,13,vortioxetine (free base),12,X019,product
+True,14,M03_c3,C,True,M03,14,vortioxetine (free base),13,X019,product
+True,15,M03_c3,C,False,M03,15,vortioxetine (free base),14,X019,product
+False,16,M03_c3,N,False,M03,16,vortioxetine (free base),15,X019,product
+True,17,M03_c3,C,False,M03,15,vortioxetine (free base),14,X019,product
+True,18,M03_c3,C,True,M03,14,vortioxetine (free base),13,X019,product
+False,19,M03_c3,C,False,M03,19,vortioxetine (free base),18,X019,product
+False,20,M03_c3,C,False,M03,20,vortioxetine (free base),19,X019,product
+False,21,M03_c3,C,False,M03,21,vortioxetine (free base),20,X019,product

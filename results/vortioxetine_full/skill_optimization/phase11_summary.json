@@ -1,0 +1,268 @@
+{
+ "phase": 11,
+ "title": "Skill 최적화, 범용화, 보고서 작성 준비",
+ "completed_on": "2026-12-16",
+ "skill_optimization": {
+  "before": {
+   "label": "Phase 11 이전",
+   "path": "results/vortioxetine_full/skill_optimization/SKILL_before_phase11.md",
+   "lines": 1034,
+   "chars": 30245,
+   "utf8_bytes": 55143,
+   "sha256": "6d1e42c73be8eeceb1e44b0eeb04d82402fab101951c24013e1a3117db896fcd",
+   "sections": 31,
+   "numbered_items": 134,
+   "estimated_tokens": 22057
+  },
+  "after": {
+   "label": "Phase 11 이후",
+   "path": "skill/synthesis-report/SKILL.md",
+   "lines": 506,
+   "chars": 13889,
+   "utf8_bytes": 24063,
+   "sha256": "9edd8bd046cf3ec9a80bb41212398d19f0f76bbc9fe69ad949427b7fb616b2d9",
+   "sections": 9,
+   "numbered_items": 58,
+   "estimated_tokens": 9625
+  },
+  "change": {
+   "lines": -528,
+   "chars": -16356,
+   "utf8_bytes": -31080,
+   "estimated_tokens": -12432,
+   "reduction_percent": 56.4
+  },
+  "rule_preservation": {
+   "old_numbered_items": 134,
+   "mapping_status": {
+    "review": 19,
+    "kept_merged": 50,
+    "kept": 65
+   },
+   "mapping_file": "results/vortioxetine_full/skill_optimization/rule_mapping.csv",
+   "note": "kept 는 문장이 거의 그대로 남은 것, kept_merged 는 같은 주제의 다른 규칙과 합쳐진 것이다. review 는 표로 바꾼 설명 항목이 대부분이다."
+  },
+  "references_created": [
+   "condition_prediction_methodology.md",
+   "environment_setup.md",
+   "integration_methodology.md",
+   "literature_validation_methodology.md",
+   "model_registry.md",
+   "physicochemical_property_methodology.md",
+   "quantum_chemistry_methodology.md",
+   "report_generation_rules.md",
+   "route_analysis_methodology.md",
+   "structure_visualization_methodology.md",
+   "synthex_comparison_methodology.md",
+   "yield_validation_methodology.md"
+  ],
+  "reference_count": 12,
+  "reference_lines": 1473,
+  "note": "규칙을 줄인 것이 아니라 합치고 주제별로 묶었다. 옛 규칙이 어디로 갔는지 rule_mapping.csv 에서 하나씩 대조할 수 있다."
+ },
+ "generalization": {
+  "entry_point": "skill/synthesis-report/scripts/run_pipeline.py",
+  "stages": 23,
+  "modes": [
+   "preflight",
+   "full",
+   "resume",
+   "report-only"
+  ],
+  "substance_input": [
+   "--name",
+   "--name-ko",
+   "--smiles",
+   "--output-dir"
+  ],
+  "portability_check": {
+   "problem": 0,
+   "review": 1,
+   "allowed_default": 153
+  },
+  "what_was_de_hardcoded": [
+   "핵심 비교 반응 — 코드에 적던 3개를 자료에서 고르도록 바꿨다. 고른 결과가 기존 기록(X004, X009, X019)과 정확히 일치했다.",
+   "수율 예측 우선 대상 반응 — 경로 분석이 고른 경로들에서 뽑는다. 산출물 7개가 기존과 바이트 단위로 같았다.",
+   "물성 보고 대상 분자 — 분자 ID 대신 자료의 역할·구조로 찾는다.",
+   "반응별 색 — 반응 ID 대신 나오는 순서대로 매긴다. 그림 PNG 가 기존과 바이트 단위로 같았다.",
+   "전략 해석 모듈 — 이름을 적어 두지 않고 strategy_*.py 를 찾아 각 모듈의 applies_to() 에게 물어본다.",
+   "결과 폴더 경로 — 검사·작도·요약 스크립트에 --results-dir 을 붙였다.",
+   "입력 기록 — 확인한 분자식·분자량·InChIKey·PubChem 대조 결과를 input.json 에 남긴다. 예전 기록은 validation.json 에서 읽는다."
+  ],
+  "verified_with": "아세트아미노펜으로 입력 검증 단계를 실제로 돌렸다. PubChem CID 1983 과 분자식·InChIKey 가 일치했다.",
+  "not_verified": "새 물질로 전체 23단계를 끝까지 돌리지는 않았다. Phase 11 은 추가 연구를 하지 않기로 했기 때문이다."
+ },
+ "environment_reproducibility": {
+  "lock_files": [
+   "aizynth.requirements.txt",
+   "core.requirements.txt",
+   "drfp.requirements.txt",
+   "parrot.requirements.txt",
+   "parrot39.requirements.txt",
+   "synthex.requirements.txt",
+   "yieldbert.requirements.txt"
+  ],
+  "python_envs": {
+   "core": "3.11.18",
+   "aizynth": "3.11.18",
+   "parrot": "3.10.22",
+   "parrot39": "3.9.23",
+   "yieldbert": "3.11.18",
+   "drfp": "3.11.18",
+   "synthex": "3.11.18 (인터프리터만)",
+   "mopac": "없음 (네이티브 실행 파일)"
+  },
+  "fixed": [
+   "mopac 단계가 python.exe 없는 env 를 쓰고 있었다. core 로 옮겼다.",
+   "synthex 의 pip freeze 는 꾸러미 1개뿐이라 재현되지 않는다. uv.lock 이 정본임을 파일에 적었다."
+  ],
+  "env_example": ".env.example"
+ },
+ "report_generation_readiness": {
+  "writer": "Solar Pro4",
+  "written_by_coding_agent": false,
+  "prompt": "results/vortioxetine_full/integrated_analysis/solar_pro4_report_prompt.md",
+  "prompt_lines": 358,
+  "contents": {
+   "evidence_items": 26,
+   "figures": 9,
+   "tables": 5,
+   "limitations": 9,
+   "models": 10,
+   "sections": 11,
+   "target_pages": 20,
+   "target_name": "보티옥세틴"
+  },
+  "converter": "md_to_docx.py (교수님 예제 원본 그대로, 해시 일치)",
+  "page_limit": 20,
+  "page_counting": "PDF 쪽수가 가장 정확하다. 변환 직후 DOCX 에 적힌 쪽수는 믿지 않는다. 어림값은 어림값으로 쓴다.",
+  "converter_verified": "교수님 예제 report.md 를 변환해 원본 DOCX 와 같은 구조(문단 52, 표 7, 그림 3)를 얻었고 원본 PDF 6쪽과 맞췄다."
+ },
+ "harness_readiness": {
+  "portable": true,
+  "tested": [
+   "Claude Code"
+  ],
+  "not_tested": [
+   "OpenCode",
+   "Pi",
+   "Feynman"
+  ],
+  "why": "이 환경에 설치되어 있지 않다. 설치하지 않았으므로 실제로 돌려 보지 않았다. 돌려 봤다고 쓰지 않는다."
+ },
+ "verification": {
+  "tests_total": 483,
+  "test_suites": {
+   "condition_prediction": {
+    "tests": 52,
+    "skipped": 0,
+    "ok": true
+   },
+   "fixtures": {
+    "tests": 0,
+    "skipped": 0,
+    "ok": true
+   },
+   "integrated_analysis": {
+    "tests": 54,
+    "skipped": 0,
+    "ok": true
+   },
+   "literature_validation": {
+    "tests": 35,
+    "skipped": 0,
+    "ok": true
+   },
+   "physicochemical_properties": {
+    "tests": 52,
+    "skipped": 0,
+    "ok": true
+   },
+   "quantum_chemistry": {
+    "tests": 73,
+    "skipped": 1,
+    "ok": true
+   },
+   "route_analysis": {
+    "tests": 59,
+    "skipped": 5,
+    "ok": true
+   },
+   "skill_optimization": {
+    "tests": 29,
+    "skipped": 0,
+    "ok": true
+   },
+   "structure_visualization": {
+    "tests": 47,
+    "skipped": 0,
+    "ok": true
+   },
+   "synthex_comparison": {
+    "tests": 38,
+    "skipped": 1,
+    "ok": true
+   },
+   "yield_prediction": {
+    "tests": 44,
+    "skipped": 0,
+    "ok": true
+   }
+  },
+  "all_passed": true,
+  "reference_validation": {
+   "missing": 0,
+   "orphans": []
+  },
+  "portability": {
+   "problem": 0,
+   "review": 1,
+   "allowed_default": 153
+  },
+  "frozen_baseline": "7개 묶음 156개 파일 모두 그대로",
+  "preserved": {
+   "route_ranking_unchanged": true,
+   "yield_verdict_unchanged": true,
+   "literature_levels_unchanged": true,
+   "accepted_yield_percent": null,
+   "note": "Phase 2 순위, Phase 4 수율 판정, Phase 5 문헌 등급을 바꾸지 않았다."
+  },
+  "tests_skipped": 7,
+  "how_counted": "unittest 종료 코드로 판정한다. 'OK (skipped=N)' 를 실패로 잘못 읽었던 것을 고쳤다."
+ },
+ "what_was_not_done": [
+  "새 물질로 전체 23단계 완주 — 추가 연구를 하지 않기로 했다",
+  "OpenCode / Pi / Feynman 에서 실제 실행 — 설치하지 않았다",
+  "Phase 12 보고서 본문 작성 — Solar Pro4 의 일이다",
+  "GitHub 푸시 — 사용자 승인이 필요하다"
+ ],
+ "verdict": {
+  "technical_implementation": "GO",
+  "objective_achievement": "GO",
+  "basis": "SKILL.md 를 56.4% 줄이면서 규칙을 잃지 않았고(대조표로 확인), 범용 실행 코드의 물질 하드코딩이 0건이며, 자료 기반으로 바꾼 선정이 기존 기록과 일치함을 바이트 단위로 확인했고, 시험 483건이 모두 통과했다."
+ },
+ "secret_and_pii_scan": {
+  "performed_on": "2026-12-16",
+  "method": "저장소 전체를 정규식으로 훑었다. grep -rIn 로 키 형태, 사용자 이메일, 계정명이 든 경로를 찾고, find 로 .env 와 실행 파일이 들어왔는지 봤다.",
+  "patterns": [
+   "AIza[0-9A-Za-z_-]{30,}",
+   "sk-[0-9A-Za-z]{20,}",
+   "up_[0-9A-Za-z]{20,}",
+   "사용자 이메일",
+   "C:/Users/<계정>"
+  ],
+  "findings": {
+   "api_key_shaped_strings": 0,
+   "user_email": 0,
+   "user_account_in_paths": 0,
+   "env_file_in_repo": 0,
+   "executables_in_repo": 0
+  },
+  "env_example_contains_real_keys": false,
+  "notes": [
+   ".env.example 의 키 항목은 모두 값이 비어 있다. 시험 test_E4_env_예시에_실제_키가_없다 가 매번 확인한다.",
+   "이전에 노출됐던 Gemini 키는 저장소 밖 (AppData/Local/organic_synthesis_kgy/repos/synthex/.env) 에 있고 git 에서 제외된다. 사용자에게 폐기·재발급을 권고했다.",
+   "EPI Suite 실행 파일은 EPA 저작권이라 저장소에 넣지 않았다."
+  ]
+ }
+}

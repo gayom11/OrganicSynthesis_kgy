@@ -1,0 +1,285 @@
+{
+  "generated_at": "2026-12-15T10:27:38Z",
+  "purpose": "Phase 4 수율 모델 적용성 평가 입력. 이번 단계에서 수율 추론을 수행하지 않았다.",
+  "candidate_count": 5,
+  "source": "route_analysis/phase4_yield_candidates.json",
+  "all_yield_values_status": "not_run",
+  "prohibition_note": "모든 수율값은 not_run 또는 null 로 둔다. 조건 예측으로 일부 입력을 얻었다고 해서 수율 모델 적용성이 자동으로 확보되는 것은 아니다.",
+  "candidates": [
+    {
+      "reaction_id": "X195",
+      "yield_model_candidate": true,
+      "forward_reaction_smiles": "O=C(Cl)OCc1ccccc1.O=[N+]([O-])c1ccccc1N1CCNCC1>>O=C(OCc1ccccc1)N1CCN(c2ccccc2[N+](=O)[O-])CC1",
+      "reaction_class": "C-N 결합 형성",
+      "phase2_status": "missing_required_inputs",
+      "required_input_fields": [
+        "아릴 할로젠화물",
+        "아민",
+        "Pd 촉매",
+        "리간드",
+        "염기",
+        "첨가제"
+      ],
+      "available_input_fields": [
+        "아릴 할로젠화물",
+        "아민",
+        "염기"
+      ],
+      "missing_input_fields": [
+        "Pd 촉매",
+        "리간드",
+        "첨가제"
+      ],
+      "predicted_condition_source": {
+        "model": "Parrot",
+        "checkpoint": "outputs/Parrot_train_in_USPTO_Condition_enhance",
+        "file": "predictions/condition_predictions.json",
+        "rank_used": 1,
+        "catalyst1": null,
+        "solvent1": "ClCCl",
+        "reagent1": "CCN(CC)CC",
+        "reagent2": null,
+        "note": "Parrot 은 리간드와 첨가제를 별도 슬롯으로 내놓지 않는다. 촉매 슬롯의 값이 리간드를 포함한 착물일 수 있으나 자동으로 나눠 넣지 않았다."
+      },
+      "domain_limitations": [
+        "학습 데이터의 아민은 4-메틸아닐린(Cc1ccc(N)cc1)으로 고정되어 있으나 이 반응의 아민은 다르다",
+        "학습 입력은 '아릴 할로젠화물 . 아민 . Pd 촉매 . 리간드 . 염기 . 첨가제' 6개 성분이지만 이 반응에는 2개뿐이다"
+      ],
+      "training_fixed_substrate": {
+        "field": "아민",
+        "fixed_value": "Cc1ccc(N)cc1",
+        "this_reaction_matches": false,
+        "consequence": "학습 아민이 고정된 모델이므로 다른 아민 기질에 대한 적용 가능성은 별도로 검토해야 한다."
+      },
+      "preliminary_applicability": "still_not_applicable",
+      "reasons": [
+        "조건 예측으로 촉매·염기 후보를 얻었어도 학습 아민 고정 제약이 풀리지 않는다.",
+        "리간드와 첨가제 슬롯은 모델 출력에 없어 여전히 비어 있다.",
+        "빈 입력 항목을 임의로 채우지 않는다."
+      ],
+      "next_required_action": "Dreher-Doyle 학습 범위와 이 반응의 기질 차이를 정량적으로 기술하고, 모델 적용 불가를 근거와 함께 보고한다. 수율을 예측하지 않는다.",
+      "predicted_yield": null,
+      "predicted_yield_status": "not_run"
+    },
+    {
+      "reaction_id": "X205",
+      "yield_model_candidate": true,
+      "forward_reaction_smiles": "CCCCOC(=O)Cl.O=[N+]([O-])c1ccccc1N1CCNCC1>>CCCCOC(=O)N1CCN(c2ccccc2[N+](=O)[O-])CC1",
+      "reaction_class": "C-N 결합 형성",
+      "phase2_status": "missing_required_inputs",
+      "required_input_fields": [
+        "아릴 할로젠화물",
+        "아민",
+        "Pd 촉매",
+        "리간드",
+        "염기",
+        "첨가제"
+      ],
+      "available_input_fields": [
+        "아릴 할로젠화물",
+        "아민",
+        "염기"
+      ],
+      "missing_input_fields": [
+        "Pd 촉매",
+        "리간드",
+        "첨가제"
+      ],
+      "predicted_condition_source": {
+        "model": "Parrot",
+        "checkpoint": "outputs/Parrot_train_in_USPTO_Condition_enhance",
+        "file": "predictions/condition_predictions.json",
+        "rank_used": 1,
+        "catalyst1": null,
+        "solvent1": "ClCCl",
+        "reagent1": "CCN(CC)CC",
+        "reagent2": null,
+        "note": "Parrot 은 리간드와 첨가제를 별도 슬롯으로 내놓지 않는다. 촉매 슬롯의 값이 리간드를 포함한 착물일 수 있으나 자동으로 나눠 넣지 않았다."
+      },
+      "domain_limitations": [
+        "학습 데이터의 아민은 4-메틸아닐린(Cc1ccc(N)cc1)으로 고정되어 있으나 이 반응의 아민은 다르다",
+        "학습 입력은 '아릴 할로젠화물 . 아민 . Pd 촉매 . 리간드 . 염기 . 첨가제' 6개 성분이지만 이 반응에는 2개뿐이다"
+      ],
+      "training_fixed_substrate": {
+        "field": "아민",
+        "fixed_value": "Cc1ccc(N)cc1",
+        "this_reaction_matches": false,
+        "consequence": "학습 아민이 고정된 모델이므로 다른 아민 기질에 대한 적용 가능성은 별도로 검토해야 한다."
+      },
+      "preliminary_applicability": "still_not_applicable",
+      "reasons": [
+        "조건 예측으로 촉매·염기 후보를 얻었어도 학습 아민 고정 제약이 풀리지 않는다.",
+        "리간드와 첨가제 슬롯은 모델 출력에 없어 여전히 비어 있다.",
+        "빈 입력 항목을 임의로 채우지 않는다."
+      ],
+      "next_required_action": "Dreher-Doyle 학습 범위와 이 반응의 기질 차이를 정량적으로 기술하고, 모델 적용 불가를 근거와 함께 보고한다. 수율을 예측하지 않는다.",
+      "predicted_yield": null,
+      "predicted_yield_status": "not_run"
+    },
+    {
+      "reaction_id": "X211",
+      "yield_model_candidate": true,
+      "forward_reaction_smiles": "O=C(Cl)c1ccccc1.O=[N+]([O-])c1ccccc1N1CCNCC1>>O=C(c1ccccc1)N1CCN(c2ccccc2[N+](=O)[O-])CC1",
+      "reaction_class": "C-N 결합 형성",
+      "phase2_status": "missing_required_inputs",
+      "required_input_fields": [
+        "아릴 할로젠화물",
+        "아민",
+        "Pd 촉매",
+        "리간드",
+        "염기",
+        "첨가제"
+      ],
+      "available_input_fields": [
+        "아릴 할로젠화물",
+        "아민",
+        "염기"
+      ],
+      "missing_input_fields": [
+        "Pd 촉매",
+        "리간드",
+        "첨가제"
+      ],
+      "predicted_condition_source": {
+        "model": "Parrot",
+        "checkpoint": "outputs/Parrot_train_in_USPTO_Condition_enhance",
+        "file": "predictions/condition_predictions.json",
+        "rank_used": 1,
+        "catalyst1": null,
+        "solvent1": "ClCCl",
+        "reagent1": "CCN(CC)CC",
+        "reagent2": null,
+        "note": "Parrot 은 리간드와 첨가제를 별도 슬롯으로 내놓지 않는다. 촉매 슬롯의 값이 리간드를 포함한 착물일 수 있으나 자동으로 나눠 넣지 않았다."
+      },
+      "domain_limitations": [
+        "학습 데이터의 아민은 4-메틸아닐린(Cc1ccc(N)cc1)으로 고정되어 있으나 이 반응의 아민은 다르다",
+        "학습 입력은 '아릴 할로젠화물 . 아민 . Pd 촉매 . 리간드 . 염기 . 첨가제' 6개 성분이지만 이 반응에는 2개뿐이다"
+      ],
+      "training_fixed_substrate": {
+        "field": "아민",
+        "fixed_value": "Cc1ccc(N)cc1",
+        "this_reaction_matches": false,
+        "consequence": "학습 아민이 고정된 모델이므로 다른 아민 기질에 대한 적용 가능성은 별도로 검토해야 한다."
+      },
+      "preliminary_applicability": "still_not_applicable",
+      "reasons": [
+        "조건 예측으로 촉매·염기 후보를 얻었어도 학습 아민 고정 제약이 풀리지 않는다.",
+        "리간드와 첨가제 슬롯은 모델 출력에 없어 여전히 비어 있다.",
+        "빈 입력 항목을 임의로 채우지 않는다."
+      ],
+      "next_required_action": "Dreher-Doyle 학습 범위와 이 반응의 기질 차이를 정량적으로 기술하고, 모델 적용 불가를 근거와 함께 보고한다. 수율을 예측하지 않는다.",
+      "predicted_yield": null,
+      "predicted_yield_status": "not_run"
+    },
+    {
+      "reaction_id": "X298",
+      "yield_model_candidate": true,
+      "forward_reaction_smiles": "C1CNCCN1.N#CBr>>N#CN1CCNCC1",
+      "reaction_class": "C-N 결합 형성",
+      "phase2_status": "missing_required_inputs",
+      "required_input_fields": [
+        "아릴 할로젠화물",
+        "아민",
+        "Pd 촉매",
+        "리간드",
+        "염기",
+        "첨가제"
+      ],
+      "available_input_fields": [
+        "아릴 할로젠화물",
+        "아민"
+      ],
+      "missing_input_fields": [
+        "Pd 촉매",
+        "리간드",
+        "염기",
+        "첨가제"
+      ],
+      "predicted_condition_source": {
+        "model": "Parrot",
+        "checkpoint": "outputs/Parrot_train_in_USPTO_Condition_enhance",
+        "file": "predictions/condition_predictions.json",
+        "rank_used": 1,
+        "catalyst1": null,
+        "solvent1": "ClCCl",
+        "reagent1": null,
+        "reagent2": null,
+        "note": "Parrot 은 리간드와 첨가제를 별도 슬롯으로 내놓지 않는다. 촉매 슬롯의 값이 리간드를 포함한 착물일 수 있으나 자동으로 나눠 넣지 않았다."
+      },
+      "domain_limitations": [
+        "학습 데이터의 아민은 4-메틸아닐린(Cc1ccc(N)cc1)으로 고정되어 있으나 이 반응의 아민은 다르다",
+        "학습 입력은 '아릴 할로젠화물 . 아민 . Pd 촉매 . 리간드 . 염기 . 첨가제' 6개 성분이지만 이 반응에는 2개뿐이다"
+      ],
+      "training_fixed_substrate": {
+        "field": "아민",
+        "fixed_value": "Cc1ccc(N)cc1",
+        "this_reaction_matches": false,
+        "consequence": "학습 아민이 고정된 모델이므로 다른 아민 기질에 대한 적용 가능성은 별도로 검토해야 한다."
+      },
+      "preliminary_applicability": "still_not_applicable",
+      "reasons": [
+        "조건 예측으로 촉매·염기 후보를 얻었어도 학습 아민 고정 제약이 풀리지 않는다.",
+        "리간드와 첨가제 슬롯은 모델 출력에 없어 여전히 비어 있다.",
+        "빈 입력 항목을 임의로 채우지 않는다."
+      ],
+      "next_required_action": "Dreher-Doyle 학습 범위와 이 반응의 기질 차이를 정량적으로 기술하고, 모델 적용 불가를 근거와 함께 보고한다. 수율을 예측하지 않는다.",
+      "predicted_yield": null,
+      "predicted_yield_status": "not_run"
+    },
+    {
+      "reaction_id": "X351",
+      "yield_model_candidate": true,
+      "forward_reaction_smiles": "Brc1ccccc1.O=C(O)N1CCNCC1>>O=C(O)N1CCN(c2ccccc2)CC1",
+      "reaction_class": "C-N 결합 형성",
+      "phase2_status": "missing_required_inputs",
+      "required_input_fields": [
+        "아릴 할로젠화물",
+        "아민",
+        "Pd 촉매",
+        "리간드",
+        "염기",
+        "첨가제"
+      ],
+      "available_input_fields": [
+        "아릴 할로젠화물",
+        "아민",
+        "염기"
+      ],
+      "missing_input_fields": [
+        "Pd 촉매",
+        "리간드",
+        "첨가제"
+      ],
+      "predicted_condition_source": {
+        "model": "Parrot",
+        "checkpoint": "outputs/Parrot_train_in_USPTO_Condition_enhance",
+        "file": "predictions/condition_predictions.json",
+        "rank_used": 1,
+        "catalyst1": null,
+        "solvent1": "CN(C)C=O",
+        "reagent1": "Cl",
+        "reagent2": "O=C([O-])[O-].[K+].[K+]",
+        "note": "Parrot 은 리간드와 첨가제를 별도 슬롯으로 내놓지 않는다. 촉매 슬롯의 값이 리간드를 포함한 착물일 수 있으나 자동으로 나눠 넣지 않았다."
+      },
+      "domain_limitations": [
+        "학습 데이터의 아민은 4-메틸아닐린(Cc1ccc(N)cc1)으로 고정되어 있으나 이 반응의 아민은 다르다",
+        "학습 입력은 '아릴 할로젠화물 . 아민 . Pd 촉매 . 리간드 . 염기 . 첨가제' 6개 성분이지만 이 반응에는 2개뿐이다"
+      ],
+      "training_fixed_substrate": {
+        "field": "아민",
+        "fixed_value": "Cc1ccc(N)cc1",
+        "this_reaction_matches": false,
+        "consequence": "학습 아민이 고정된 모델이므로 다른 아민 기질에 대한 적용 가능성은 별도로 검토해야 한다."
+      },
+      "preliminary_applicability": "still_not_applicable",
+      "reasons": [
+        "조건 예측으로 촉매·염기 후보를 얻었어도 학습 아민 고정 제약이 풀리지 않는다.",
+        "리간드와 첨가제 슬롯은 모델 출력에 없어 여전히 비어 있다.",
+        "빈 입력 항목을 임의로 채우지 않는다."
+      ],
+      "next_required_action": "Dreher-Doyle 학습 범위와 이 반응의 기질 차이를 정량적으로 기술하고, 모델 적용 불가를 근거와 함께 보고한다. 수율을 예측하지 않는다.",
+      "predicted_yield": null,
+      "predicted_yield_status": "not_run"
+    }
+  ]
+}

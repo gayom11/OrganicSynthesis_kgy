@@ -1,0 +1,3674 @@
+{
+  "generated_at": "2026-12-17T10:52:33Z",
+  "unique_reaction_count": 71,
+  "total_step_count": 121,
+  "reaction_class_distribution": {
+    "작용기 변환": 28,
+    "C-N 결합 형성": 26,
+    "C-O 결합 형성": 17
+  },
+  "classification_confidence_distribution": {
+    "high": 43,
+    "low": 28
+  },
+  "named_reaction_candidate_distribution": {
+    "Buchwald-Hartwig amination (Pd 촉매 C-N 교차결합)": 2
+  },
+  "protecting_group_action_distribution": {
+    "none": 63,
+    "protecting_group_removed": 6,
+    "protecting_group_introduced": 2
+  },
+  "notice": "구체적 반응명은 근거가 맞는 후보이며 실험으로 확인된 반응이 아니다. 결합 변화는 AiZynthFinder 가 제공한 원자 매핑에 근거한다.",
+  "reactions": [
+    {
+      "reaction_id": "X001",
+      "reaction_smiles": "CC(=O)OC(C)=O.Nc1ccc(O)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "canonical_reactants": [
+        "CC(=O)OC(C)=O",
+        "Nc1ccc(O)cc1"
+      ],
+      "canonical_product": "CC(=O)Nc1ccc(O)cc1",
+      "template_identifier": "0369ae539e46c014412d711fd0eb800c91672a02053a9e5c2c96588fde89fc9e",
+      "reaction_template": "[C;D1;H3:2]-[C;H0;D3;+0:1](=[O;D1;H0:3])-[NH;D2;+0:4]-[c:5]>>C-C(=O)-O-[C;H0;D3;+0:1](-[C;D1;H3:2])=[O;D1;H0:3].[NH2;D1;+0:4]-[c:5]",
+      "template_library_occurrence": 1706,
+      "policy_probability": 0.4668999910354614,
+      "policy_name": "uspto",
+      "model_classification": "0.0 Unrecognized",
+      "model_classification_note": "AiZynthFinder 의 반응 분류기가 유형을 인식하지 못했다",
+      "reaction_class": "C-N 결합 형성",
+      "classification_confidence": "high",
+      "classification_evidence": "형성 결합 C-N / 절단 결합 없음 (원자 매핑 기반)",
+      "classification_basis": "atom_mapped_bond_change",
+      "aromatic_reaction_center": false,
+      "formed_bond_types": [
+        "C-N"
+      ],
+      "broken_bond_types": [],
+      "bond_change_signature": "form:C-N|break:-",
+      "leaving_group_signature": "O",
+      "reaction_center_atoms": [
+        2,
+        4
+      ],
+      "atom_mapping_status": "available",
+      "atom_mapping_note": null,
+      "protecting_group_action": "none",
+      "protecting_group_introduced": [],
+      "protecting_group_removed": [],
+      "protecting_group_confidence": "medium",
+      "protecting_group_note": null,
+      "protecting_group_target_motif_note": "N-acetyl (amide) 는 목표 분자에도 들어 있어 보호기가 아니라 목표 구조의 일부로 보았다",
+      "motifs_present_in_target": [
+        "N-acetyl (amide)"
+      ],
+      "named_reaction_candidates": [],
+      "named_reaction_top": null,
+      "named_reaction_confidence": "unknown",
+      "occurrence_step_count": 1,
+      "occurrence_step_ids": [
+        "R001-S01"
+      ],
+      "occurrence_route_ids": [
+        "R001"
+      ],
+      "occurrence_route_count": 1
+    },
+    {
+      "reaction_id": "X002",
+      "reaction_smiles": "CC(=O)OC(C)=O.O=[N+]([O-])c1ccc(O)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "canonical_reactants": [
+        "CC(=O)OC(C)=O",
+        "O=[N+]([O-])c1ccc(O)cc1"
+      ],
+      "canonical_product": "CC(=O)Nc1ccc(O)cc1",
+      "template_identifier": "68425f55c3da098de15119060f947d7c5624b7c2c9ea33efb3a90a8052220da8",
+      "reaction_template": "[C;D1;H3:2]-[C;H0;D3;+0:1](=[O;D1;H0:3])-[NH;D2;+0:4]-[c:5]>>C-C(=O)-O-[C;H0;D3;+0:1](-[C;D1;H3:2])=[O;D1;H0:3].O=[N+;H0;D3:4](-[O-])-[c:5]",
+      "template_library_occurrence": 170,
+      "policy_probability": 0.1324000060558319,
+      "policy_name": "uspto",
+      "model_classification": "0.0 Unrecognized",
+      "model_classification_note": "AiZynthFinder 의 반응 분류기가 유형을 인식하지 못했다",
+      "reaction_class": "C-N 결합 형성",
+      "classification_confidence": "high",
+      "classification_evidence": "형성 결합 C-N / 절단 결합 없음 (원자 매핑 기반)",
+      "classification_basis": "atom_mapped_bond_change",
+      "aromatic_reaction_center": false,
+      "formed_bond_types": [
+        "C-N"
+      ],
+      "broken_bond_types": [],
+      "bond_change_signature": "form:C-N|break:-",
+      "leaving_group_signature": "O,O",
+      "reaction_center_atoms": [
+        2,
+        4
+      ],
+      "atom_mapping_status": "available",
+      "atom_mapping_note": null,
+      "protecting_group_action": "none",
+      "protecting_group_introduced": [],
+      "protecting_group_removed": [],
+      "protecting_group_confidence": "medium",
+      "protecting_group_note": null,
+      "protecting_group_target_motif_note": "N-acetyl (amide) 는 목표 분자에도 들어 있어 보호기가 아니라 목표 구조의 일부로 보았다",
+      "motifs_present_in_target": [
+        "N-acetyl (amide)"
+      ],
+      "named_reaction_candidates": [],
+      "named_reaction_top": null,
+      "named_reaction_confidence": "unknown",
+      "occurrence_step_count": 1,
+      "occurrence_step_ids": [
+        "R002-S01"
+      ],
+      "occurrence_route_ids": [
+        "R002"
+      ],
+      "occurrence_route_count": 1
+    },
+    {
+      "reaction_id": "X003",
+      "reaction_smiles": "COc1ccc(NC(C)=O)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "canonical_reactants": [
+        "COc1ccc(NC(C)=O)cc1"
+      ],
+      "canonical_product": "CC(=O)Nc1ccc(O)cc1",
+      "template_identifier": "aaca3370f94c9d26c15a5b89a303163d4c8dbb3725b65c3755e36aedda74170f",
+      "reaction_template": "[OH;D1;+0:1]-[c:2]>>C-[O;H0;D2;+0:1]-[c:2]",
+      "template_library_occurrence": 13100,
+      "policy_probability": 0.08399999886751175,
+      "policy_name": "uspto",
+      "model_classification": "0.0 Unrecognized",
+      "model_classification_note": "AiZynthFinder 의 반응 분류기가 유형을 인식하지 못했다",
+      "reaction_class": "작용기 변환",
+      "classification_confidence": "low",
+      "classification_evidence": "형성 결합 없음 / 절단 결합 없음 (원자 매핑 기반); 매핑된 원자 사이의 결합 변화가 없다",
+      "classification_basis": "atom_mapped_bond_change",
+      "aromatic_reaction_center": null,
+      "formed_bond_types": [],
+      "broken_bond_types": [],
+      "bond_change_signature": "form:-|break:-",
+      "leaving_group_signature": null,
+      "reaction_center_atoms": [],
+      "atom_mapping_status": "available",
+      "atom_mapping_note": null,
+      "protecting_group_action": "none",
+      "protecting_group_introduced": [],
+      "protecting_group_removed": [],
+      "protecting_group_confidence": "medium",
+      "protecting_group_note": null,
+      "protecting_group_target_motif_note": null,
+      "motifs_present_in_target": [],
+      "named_reaction_candidates": [],
+      "named_reaction_top": null,
+      "named_reaction_confidence": "unknown",
+      "occurrence_step_count": 1,
+      "occurrence_step_ids": [
+        "R003-S01"
+      ],
+      "occurrence_route_ids": [
+        "R003"
+      ],
+      "occurrence_route_count": 1
+    },
+    {
+      "reaction_id": "X004",
+      "reaction_smiles": "CC(=O)Cl.Nc1ccc(O)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "canonical_reactants": [
+        "CC(=O)Cl",
+        "Nc1ccc(O)cc1"
+      ],
+      "canonical_product": "CC(=O)Nc1ccc(O)cc1",
+      "template_identifier": "b12cae7f7da913000dcdba7def39559511339ce3330a7426c5ca0d488d1da652",
+      "reaction_template": "[C:2]-[C;H0;D3;+0:1](=[O;D1;H0:3])-[NH;D2;+0:4]-[c:5]>>Cl-[C;H0;D3;+0:1](-[C:2])=[O;D1;H0:3].[NH2;D1;+0:4]-[c:5]",
+      "template_library_occurrence": 5220,
+      "policy_probability": 0.0722000002861023,
+      "policy_name": "uspto",
+      "model_classification": "0.0 Unrecognized",
+      "model_classification_note": "AiZynthFinder 의 반응 분류기가 유형을 인식하지 못했다",
+      "reaction_class": "C-N 결합 형성",
+      "classification_confidence": "high",
+      "classification_evidence": "형성 결합 C-N / 절단 결합 없음 (원자 매핑 기반)",
+      "classification_basis": "atom_mapped_bond_change",
+      "aromatic_reaction_center": false,
+      "formed_bond_types": [
+        "C-N"
+      ],
+      "broken_bond_types": [],
+      "bond_change_signature": "form:C-N|break:-",
+      "leaving_group_signature": "Cl",
+      "reaction_center_atoms": [
+        2,
+        4
+      ],
+      "atom_mapping_status": "available",
+      "atom_mapping_note": null,
+      "protecting_group_action": "none",
+      "protecting_group_introduced": [],
+      "protecting_group_removed": [],
+      "protecting_group_confidence": "medium",
+      "protecting_group_note": null,
+      "protecting_group_target_motif_note": "N-acetyl (amide) 는 목표 분자에도 들어 있어 보호기가 아니라 목표 구조의 일부로 보았다",
+      "motifs_present_in_target": [
+        "N-acetyl (amide)"
+      ],
+      "named_reaction_candidates": [],
+      "named_reaction_top": null,
+      "named_reaction_confidence": "unknown",
+      "occurrence_step_count": 1,
+      "occurrence_step_ids": [
+        "R004-S01"
+      ],
+      "occurrence_route_ids": [
+        "R004"
+      ],
+      "occurrence_route_count": 1
+    },
+    {
+      "reaction_id": "X005",
+      "reaction_smiles": "CC(=O)Nc1ccc(OC(C)=O)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "canonical_reactants": [
+        "CC(=O)Nc1ccc(OC(C)=O)cc1"
+      ],
+      "canonical_product": "CC(=O)Nc1ccc(O)cc1",
+      "template_identifier": "ba9cf922694c22786e94d6562607c5b880cd83d9f9ace2090b7b33f921f84f06",
+      "reaction_template": "[OH;D1;+0:1]-[c:2]>>C-C(=O)-[O;H0;D2;+0:1]-[c:2]",
+      "template_library_occurrence": 964,
+      "policy_probability": 0.06989999860525131,
+      "policy_name": "uspto",
+      "model_classification": "0.0 Unrecognized",
+      "model_classification_note": "AiZynthFinder 의 반응 분류기가 유형을 인식하지 못했다",
+      "reaction_class": "작용기 변환",
+      "classification_confidence": "low",
+      "classification_evidence": "형성 결합 없음 / 절단 결합 없음 (원자 매핑 기반); 매핑된 원자 사이의 결합 변화가 없다",
+      "classification_basis": "atom_mapped_bond_change",
+      "aromatic_reaction_center": null,
+      "formed_bond_types": [],
+      "broken_bond_types": [],
+      "bond_change_signature": "form:-|break:-",
+      "leaving_group_signature": null,
+      "reaction_center_atoms": [],
+      "atom_mapping_status": "available",
+      "atom_mapping_note": null,
+      "protecting_group_action": "none",
+      "protecting_group_introduced": [],
+      "protecting_group_removed": [],
+      "protecting_group_confidence": "medium",
+      "protecting_group_note": null,
+      "protecting_group_target_motif_note": null,
+      "motifs_present_in_target": [],
+      "named_reaction_candidates": [],
+      "named_reaction_top": null,
+      "named_reaction_confidence": "unknown",
+      "occurrence_step_count": 1,
+      "occurrence_step_ids": [
+        "R005-S01"
+      ],
+      "occurrence_route_ids": [
+        "R005"
+      ],
+      "occurrence_route_count": 1
+    },
+    {
+      "reaction_id": "X006",
+      "reaction_smiles": "CC(=O)Nc1ccc(OCc2ccccc2)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "canonical_reactants": [
+        "CC(=O)Nc1ccc(OCc2ccccc2)cc1"
+      ],
+      "canonical_product": "CC(=O)Nc1ccc(O)cc1",
+      "template_identifier": "69a58578a3918c6cc67c5d5ac4a9bb4396706cbfeeccebc3be07c7134dbfc78f",
+      "reaction_template": "[OH;D1;+0:2]-[c:1]>>[c:1]-[O;H0;D2;+0:2]-C-c1:c:c:c:c:c:1",
+      "template_library_occurrence": 6005,
+      "policy_probability": 0.04019999876618385,
+      "policy_name": "uspto",
+      "model_classification": "0.0 Unrecognized",
+      "model_classification_note": "AiZynthFinder 의 반응 분류기가 유형을 인식하지 못했다",
+      "reaction_class": "작용기 변환",
+      "classification_confidence": "low",
+      "classification_evidence": "형성 결합 없음 / 절단 결합 없음 (원자 매핑 기반); 매핑된 원자 사이의 결합 변화가 없다",
+      "classification_basis": "atom_mapped_bond_change",
+      "aromatic_reaction_center": null,
+      "formed_bond_types": [],
+      "broken_bond_types": [],
+      "bond_change_signature": "form:-|break:-",
+      "leaving_group_signature": null,
+      "reaction_center_atoms": [],
+      "atom_mapping_status": "available",
+      "atom_mapping_note": null,
+      "protecting_group_action": "protecting_group_removed",
+      "protecting_group_introduced": [],
+      "protecting_group_removed": [
+        "benzyl ether"
+      ],
+      "protecting_group_confidence": "medium",
+      "protecting_group_note": "보호기 motif 의 등장·소멸로 추정한 결과이며, 해당 작용기가 실제로 보호 목적으로 쓰였는지는 확인하지 않았다",
+      "protecting_group_target_motif_note": null,
+      "motifs_present_in_target": [],
+      "named_reaction_candidates": [],
+      "named_reaction_top": null,
+      "named_reaction_confidence": "unknown",
+      "occurrence_step_count": 1,
+      "occurrence_step_ids": [
+        "R006-S01"
+      ],
+      "occurrence_route_ids": [
+        "R006"
+      ],
+      "occurrence_route_count": 1
+    },
+    {
+      "reaction_id": "X007",
+      "reaction_smiles": "COCOc1ccc(NC(C)=O)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "canonical_reactants": [
+        "COCOc1ccc(NC(C)=O)cc1"
+      ],
+      "canonical_product": "CC(=O)Nc1ccc(O)cc1",
+      "template_identifier": "ad4fd11c0e3e807e25a4b82d57d2edcc9ae8820fa0ff9b6daa23481455fbaa23",
+      "reaction_template": "[OH;D1;+0:1]-[c:2]>>C-O-C-[O;H0;D2;+0:1]-[c:2]",
+      "template_library_occurrence": 634,
+      "policy_probability": 0.005900000222027302,
+      "policy_name": "uspto",
+      "model_classification": "0.0 Unrecognized",
+      "model_classification_note": "AiZynthFinder 의 반응 분류기가 유형을 인식하지 못했다",
+      "reaction_class": "작용기 변환",
+      "classification_confidence": "low",
+      "classification_evidence": "형성 결합 없음 / 절단 결합 없음 (원자 매핑 기반); 매핑된 원자 사이의 결합 변화가 없다",
+      "classification_basis": "atom_mapped_bond_change",
+      "aromatic_reaction_center": null,
+      "formed_bond_types": [],
+      "broken_bond_types": [],
+      "bond_change_signature": "form:-|break:-",
+      "leaving_group_signature": null,
+      "reaction_center_atoms": [],
+      "atom_mapping_status": "available",
+      "atom_mapping_note": null,
+      "protecting_group_action": "none",
+      "protecting_group_introduced": [],
+      "protecting_group_removed": [],
+      "protecting_group_confidence": "medium",
+      "protecting_group_note": null,
+      "protecting_group_target_motif_note": null,
+      "motifs_present_in_target": [],
+      "named_reaction_candidates": [],
+      "named_reaction_top": null,
+      "named_reaction_confidence": "unknown",
+      "occurrence_step_count": 1,
+      "occurrence_step_ids": [
+        "R007-S01"
+      ],
+      "occurrence_route_ids": [
+        "R007"
+      ],
+      "occurrence_route_count": 1
+    },
+    {
+      "reaction_id": "X008",
+      "reaction_smiles": "CC(=O)O.O=[N+]([O-])c1ccc(O)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "canonical_reactants": [
+        "CC(=O)O",
+        "O=[N+]([O-])c1ccc(O)cc1"
+      ],
+      "canonical_product": "CC(=O)Nc1ccc(O)cc1",
+      "template_identifier": "dfae229b6ec60348eed110d47a67f590bc37f0bdef52a8a3a9fa3c5cfa390a1e",
+      "reaction_template": "[C;D1;H3:2]-[C;H0;D3;+0:1](=[O;D1;H0:3])-[NH;D2;+0:4]-[c:5]>>O-[C;H0;D3;+0:1](-[C;D1;H3:2])=[O;D1;H0:3].O=[N+;H0;D3:4](-[O-])-[c:5]",
+      "template_library_occurrence": 32,
+      "policy_probability": 0.004900000058114529,
+      "policy_name": "uspto",
+      "model_classification": "0.0 Unrecognized",
+      "model_classification_note": "AiZynthFinder 의 반응 분류기가 유형을 인식하지 못했다",
+      "reaction_class": "C-N 결합 형성",
+      "classification_confidence": "high",
+      "classification_evidence": "형성 결합 C-N / 절단 결합 없음 (원자 매핑 기반)",
+      "classification_basis": "atom_mapped_bond_change",
+      "aromatic_reaction_center": false,
+      "formed_bond_types": [
+        "C-N"
+      ],
+      "broken_bond_types": [],
+      "bond_change_signature": "form:C-N|break:-",
+      "leaving_group_signature": "O,O",
+      "reaction_center_atoms": [
+        2,
+        4
+      ],
+      "atom_mapping_status": "available",
+      "atom_mapping_note": null,
+      "protecting_group_action": "none",
+      "protecting_group_introduced": [],
+      "protecting_group_removed": [],
+      "protecting_group_confidence": "medium",
+      "protecting_group_note": null,
+      "protecting_group_target_motif_note": "N-acetyl (amide) 는 목표 분자에도 들어 있어 보호기가 아니라 목표 구조의 일부로 보았다",
+      "motifs_present_in_target": [
+        "N-acetyl (amide)"
+      ],
+      "named_reaction_candidates": [],
+      "named_reaction_top": null,
+      "named_reaction_confidence": "unknown",
+      "occurrence_step_count": 1,
+      "occurrence_step_ids": [
+        "R008-S01"
+      ],
+      "occurrence_route_ids": [
+        "R008"
+      ],
+      "occurrence_route_count": 1
+    },
+    {
+      "reaction_id": "X009",
+      "reaction_smiles": "CC(=O)O.Nc1ccc(O)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "canonical_reactants": [
+        "CC(=O)O",
+        "Nc1ccc(O)cc1"
+      ],
+      "canonical_product": "CC(=O)Nc1ccc(O)cc1",
+      "template_identifier": "5033401a123ed029a23f35f82c948171d7c614e0d4ff2cbf90eb0d88664d2f1f",
+      "reaction_template": "[C;D1;H3:2]-[C;H0;D3;+0:1](=[O;D1;H0:3])-[NH;D2;+0:4]-[c:5]>>O-[C;H0;D3;+0:1](-[C;D1;H3:2])=[O;D1;H0:3].[NH2;D1;+0:4]-[c:5]",
+      "template_library_occurrence": 5693,
+      "policy_probability": 0.003100000089034438,
+      "policy_name": "uspto",
+      "model_classification": "0.0 Unrecognized",
+      "model_classification_note": "AiZynthFinder 의 반응 분류기가 유형을 인식하지 못했다",
+      "reaction_class": "C-N 결합 형성",
+      "classification_confidence": "high",
+      "classification_evidence": "형성 결합 C-N / 절단 결합 없음 (원자 매핑 기반)",
+      "classification_basis": "atom_mapped_bond_change",
+      "aromatic_reaction_center": false,
+      "formed_bond_types": [
+        "C-N"
+      ],
+      "broken_bond_types": [],
+      "bond_change_signature": "form:C-N|break:-",
+      "leaving_group_signature": "O",
+      "reaction_center_atoms": [
+        2,
+        4
+      ],
+      "atom_mapping_status": "available",
+      "atom_mapping_note": null,
+      "protecting_group_action": "none",
+      "protecting_group_introduced": [],
+      "protecting_group_removed": [],
+      "protecting_group_confidence": "medium",
+      "protecting_group_note": null,
+      "protecting_group_target_motif_note": "N-acetyl (amide) 는 목표 분자에도 들어 있어 보호기가 아니라 목표 구조의 일부로 보았다",
+      "motifs_present_in_target": [
+        "N-acetyl (amide)"
+      ],
+      "named_reaction_candidates": [],
+      "named_reaction_top": null,
+      "named_reaction_confidence": "unknown",
+      "occurrence_step_count": 1,
+      "occurrence_step_ids": [
+        "R009-S01"
+      ],
+      "occurrence_route_ids": [
+        "R009"
+      ],
+      "occurrence_route_count": 1
+    },
+    {
+      "reaction_id": "X010",
+      "reaction_smiles": "CC(=O)Nc1ccc(OC(C)(C)C)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "canonical_reactants": [
+        "CC(=O)Nc1ccc(OC(C)(C)C)cc1"
+      ],
+      "canonical_product": "CC(=O)Nc1ccc(O)cc1",
+      "template_identifier": "bd5a5428bb96e639834c25ef168c6e2a5c43185876f2cda4fb753569dfb736a2",
+      "reaction_template": "[OH;D1;+0:1]-[c:2]>>C-C(-C)(-C)-[O;H0;D2;+0:1]-[c:2]",
+      "template_library_occurrence": 61,
+      "policy_probability": 0.001500000013038516,
+      "policy_name": "uspto",
+      "model_classification": "0.0 Unrecognized",
+      "model_classification_note": "AiZynthFinder 의 반응 분류기가 유형을 인식하지 못했다",
+      "reaction_class": "작용기 변환",
+      "classification_confidence": "low",
+      "classification_evidence": "형성 결합 없음 / 절단 결합 없음 (원자 매핑 기반); 매핑된 원자 사이의 결합 변화가 없다",
+      "classification_basis": "atom_mapped_bond_change",
+      "aromatic_reaction_center": null,
+      "formed_bond_types": [],
+      "broken_bond_types": [],
+      "bond_change_signature": "form:-|break:-",
+      "leaving_group_signature": null,
+      "reaction_center_atoms": [],
+      "atom_mapping_status": "available",
+      "atom_mapping_note": null,
+      "protecting_group_action": "none",
+      "protecting_group_introduced": [],
+      "protecting_group_removed": [],
+      "protecting_group_confidence": "medium",
+      "protecting_group_note": null,
+      "protecting_group_target_motif_note": null,
+      "motifs_present_in_target": [],
+      "named_reaction_candidates": [],
+      "named_reaction_top": null,
+      "named_reaction_confidence": "unknown",
+      "occurrence_step_count": 1,
+      "occurrence_step_ids": [
+        "R010-S01"
+      ],
+      "occurrence_route_ids": [
+        "R010"
+      ],
+      "occurrence_route_count": 1
+    },
+    {
+      "reaction_id": "X011",
+      "reaction_smiles": "CC(N)=O.Oc1ccc(Br)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "canonical_reactants": [
+        "CC(N)=O",
+        "Oc1ccc(Br)cc1"
+      ],
+      "canonical_product": "CC(=O)Nc1ccc(O)cc1",
+      "template_identifier": "ccf61dcf40ab3929500421bd93097e6e7e7e813336af99046c40a9c0ff4c4e76",
+      "reaction_template": "[C;D1;H3:4]-[C:5](=[O;D1;H0:7])-[NH;D2;+0:6]-[c;H0;D3;+0:1](:[c:2]):[c:3]>>Br-[c;H0;D3;+0:1](:[c:2]):[c:3].[C;D1;H3:4]-[C:5](-[NH2;D1;+0:6])=[O;D1;H0:7]",
+      "template_library_occurrence": 117,
+      "policy_probability": 0.001500000013038516,
+      "policy_name": "uspto",
+      "model_classification": "0.0 Unrecognized",
+      "model_classification_note": "AiZynthFinder 의 반응 분류기가 유형을 인식하지 못했다",
+      "reaction_class": "C-N 결합 형성",
+      "classification_confidence": "high",
+      "classification_evidence": "형성 결합 C-N / 절단 결합 없음 (원자 매핑 기반)",
+      "classification_basis": "atom_mapped_bond_change",
+      "aromatic_reaction_center": true,
+      "formed_bond_types": [
+        "C-N"
+      ],
+      "broken_bond_types": [],
+      "bond_change_signature": "form:C-N|break:-",
+      "leaving_group_signature": "Br",
+      "reaction_center_atoms": [
+        4,
+        5
+      ],
+      "atom_mapping_status": "available",
+      "atom_mapping_note": null,
+      "protecting_group_action": "none",
+      "protecting_group_introduced": [],
+      "protecting_group_removed": [],
+      "protecting_group_confidence": "medium",
+      "protecting_group_note": null,
+      "protecting_group_target_motif_note": null,
+      "motifs_present_in_target": [],
+      "named_reaction_candidates": [
+        {
+          "name": "Buchwald-Hartwig amination (Pd 촉매 C-N 교차결합)",
+          "confidence": "medium",
+          "evidence": "방향족 반응 중심에서 C-N 결합 형성; 친전자체는 아릴 할라이드(이탈기 Br); 친핵체는 아민",
+          "caveat": "템플릿은 결합 변화만 규정하며 촉매·리간드·염기를 포함하지 않는다. 같은 결합을 Ullmann 형 Cu 촉매 반응이나 활성화된 고리에서의 SNAr 로도 만들 수 있으므로 단정할 수 없다."
+        },
+        {
+          "name": "Ullmann 형 Cu 촉매 C-N 결합 형성",
+          "confidence": "low",
+          "evidence": "방향족 반응 중심에서 C-N 결합 형성; 친전자체는 아릴 할라이드(이탈기 Br); 친핵체는 아민",
+          "caveat": "조건 예측 결과 없이는 Pd 계와 구분할 수 없다."
+        }
+      ],
+      "named_reaction_top": "Buchwald-Hartwig amination (Pd 촉매 C-N 교차결합)",
+      "named_reaction_confidence": "medium",
+      "occurrence_step_count": 1,
+      "occurrence_step_ids": [
+        "R011-S01"
+      ],
+      "occurrence_route_ids": [
+        "R011"
+      ],
+      "occurrence_route_count": 1
+    },
+    {
+      "reaction_id": "X012",
+      "reaction_smiles": "CC(=O)Cl.O=[N+]([O-])c1ccc(O)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "canonical_reactants": [
+        "CC(=O)Cl",
+        "O=[N+]([O-])c1ccc(O)cc1"
+      ],
+      "canonical_product": "CC(=O)Nc1ccc(O)cc1",
+      "template_identifier": "a74d05a38f2dbcebc98366389678d9b741c4a421575ac66495b5cd64d848cf56",
+      "reaction_template": "[C;D1;H3:2]-[C;H0;D3;+0:1](=[O;D1;H0:3])-[NH;D2;+0:4]-[c:5]>>Cl-[C;H0;D3;+0:1](-[C;D1;H3:2])=[O;D1;H0:3].O=[N+;H0;D3:4](-[O-])-[c:5]",
+      "template_library_occurrence": 27,
+      "policy_probability": 0.0013000000035390258,
+      "policy_name": "uspto",
+      "model_classification": "0.0 Unrecognized",
+      "model_classification_note": "AiZynthFinder 의 반응 분류기가 유형을 인식하지 못했다",
+      "reaction_class": "C-N 결합 형성",
+      "classification_confidence": "high",
+      "classification_evidence": "형성 결합 C-N / 절단 결합 없음 (원자 매핑 기반)",
+      "classification_basis": "atom_mapped_bond_change",
+      "aromatic_reaction_center": false,
+      "formed_bond_types": [
+        "C-N"
+      ],
+      "broken_bond_types": [],
+      "bond_change_signature": "form:C-N|break:-",
+      "leaving_group_signature": "Cl,O",
+      "reaction_center_atoms": [
+        2,
+        4
+      ],
+      "atom_mapping_status": "available",
+      "atom_mapping_note": null,
+      "protecting_group_action": "none",
+      "protecting_group_introduced": [],
+      "protecting_group_removed": [],
+      "protecting_group_confidence": "medium",
+      "protecting_group_note": null,
+      "protecting_group_target_motif_note": "N-acetyl (amide) 는 목표 분자에도 들어 있어 보호기가 아니라 목표 구조의 일부로 보았다",
+      "motifs_present_in_target": [
+        "N-acetyl (amide)"
+      ],
+      "named_reaction_candidates": [],
+      "named_reaction_top": null,
+      "named_reaction_confidence": "unknown",
+      "occurrence_step_count": 1,
+      "occurrence_step_ids": [
+        "R012-S01"
+      ],
+      "occurrence_route_ids": [
+        "R012"
+      ],
+      "occurrence_route_count": 1
+    },
+    {
+      "reaction_id": "X013",
+      "reaction_smiles": "C=CCOc1ccc(NC(C)=O)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "canonical_reactants": [
+        "C=CCOc1ccc(NC(C)=O)cc1"
+      ],
+      "canonical_product": "CC(=O)Nc1ccc(O)cc1",
+      "template_identifier": "4a3cadfaf9bb195a7702464aa9cf2ff8fa21d0018598f75e272a18f4b77be4bd",
+      "reaction_template": "[OH;D1;+0:1]-[c:2]>>C=C-C-[O;H0;D2;+0:1]-[c:2]",
+      "template_library_occurrence": 133,
+      "policy_probability": 0.0007999999797903001,
+      "policy_name": "uspto",
+      "model_classification": "0.0 Unrecognized",
+      "model_classification_note": "AiZynthFinder 의 반응 분류기가 유형을 인식하지 못했다",
+      "reaction_class": "작용기 변환",
+      "classification_confidence": "low",
+      "classification_evidence": "형성 결합 없음 / 절단 결합 없음 (원자 매핑 기반); 매핑된 원자 사이의 결합 변화가 없다",
+      "classification_basis": "atom_mapped_bond_change",
+      "aromatic_reaction_center": null,
+      "formed_bond_types": [],
+      "broken_bond_types": [],
+      "bond_change_signature": "form:-|break:-",
+      "leaving_group_signature": null,
+      "reaction_center_atoms": [],
+      "atom_mapping_status": "available",
+      "atom_mapping_note": null,
+      "protecting_group_action": "none",
+      "protecting_group_introduced": [],
+      "protecting_group_removed": [],
+      "protecting_group_confidence": "medium",
+      "protecting_group_note": null,
+      "protecting_group_target_motif_note": null,
+      "motifs_present_in_target": [],
+      "named_reaction_candidates": [],
+      "named_reaction_top": null,
+      "named_reaction_confidence": "unknown",
+      "occurrence_step_count": 1,
+      "occurrence_step_ids": [
+        "R013-S01"
+      ],
+      "occurrence_route_ids": [
+        "R013"
+      ],
+      "occurrence_route_count": 1
+    },
+    {
+      "reaction_id": "X014",
+      "reaction_smiles": "CC(=O)Nc1ccc(N)cc1.NC(N)=O>>CC(=O)Nc1ccc(O)cc1",
+      "canonical_reactants": [
+        "CC(=O)Nc1ccc(N)cc1",
+        "NC(N)=O"
+      ],
+      "canonical_product": "CC(=O)Nc1ccc(O)cc1",
+      "template_identifier": "2e08919733cbc89d59c40e27985aff480d1b38b534aba08b295e46689cba3907",
+      "reaction_template": "[OH;D1;+0:1]-[c;H0;D3;+0:2](:[c:3]):[c:4]>>N-C(-N)=[O;H0;D1;+0:1].N-[c;H0;D3;+0:2](:[c:3]):[c:4]",
+      "template_library_occurrence": 65,
+      "policy_probability": 0.000699999975040555,
+      "policy_name": "uspto",
+      "model_classification": "0.0 Unrecognized",
+      "model_classification_note": "AiZynthFinder 의 반응 분류기가 유형을 인식하지 못했다",
+      "reaction_class": "C-O 결합 형성",
+      "classification_confidence": "high",
+      "classification_evidence": "형성 결합 C-O / 절단 결합 없음 (원자 매핑 기반)",
+      "classification_basis": "atom_mapped_bond_change",
+      "aromatic_reaction_center": true,
+      "formed_bond_types": [
+        "C-O"
+      ],
+      "broken_bond_types": [],
+      "bond_change_signature": "form:C-O|break:-",
+      "leaving_group_signature": "C,N",
+      "reaction_center_atoms": [
+        8,
+        9
+      ],
+      "atom_mapping_status": "available",
+      "atom_mapping_note": null,
+      "protecting_group_action": "none",
+      "protecting_group_introduced": [],
+      "protecting_group_removed": [],
+      "protecting_group_confidence": "medium",
+      "protecting_group_note": null,
+      "protecting_group_target_motif_note": null,
+      "motifs_present_in_target": [],
+      "named_reaction_candidates": [],
+      "named_reaction_top": null,
+      "named_reaction_confidence": "unknown",
+      "occurrence_step_count": 1,
+      "occurrence_step_ids": [
+        "R014-S01"
+      ],
+      "occurrence_route_ids": [
+        "R014"
+      ],
+      "occurrence_route_count": 1
+    },
+    {
+      "reaction_id": "X015",
+      "reaction_smiles": "CC(=O)Nc1ccc(C=O)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "canonical_reactants": [
+        "CC(=O)Nc1ccc(C=O)cc1"
+      ],
+      "canonical_product": "CC(=O)Nc1ccc(O)cc1",
+      "template_identifier": "03c6390a51dd9a6b3956bf271bfcbb2c16f9629b358d57c94dd8fc7c17e2c51b",
+      "reaction_template": "[OH;D1;+0:1]-[c;H0;D3;+0:2](:[c:3]):[c:4]>>[O;H0;D1;+0:1]=C-[c;H0;D3;+0:2](:[c:3]):[c:4]",
+      "template_library_occurrence": 137,
+      "policy_probability": 0.0006000000284984708,
+      "policy_name": "uspto",
+      "model_classification": "0.0 Unrecognized",
+      "model_classification_note": "AiZynthFinder 의 반응 분류기가 유형을 인식하지 못했다",
+      "reaction_class": "C-O 결합 형성",
+      "classification_confidence": "high",
+      "classification_evidence": "형성 결합 C-O / 절단 결합 없음 (원자 매핑 기반)",
+      "classification_basis": "atom_mapped_bond_change",
+      "aromatic_reaction_center": true,
+      "formed_bond_types": [
+        "C-O"
+      ],
+      "broken_bond_types": [],
+      "bond_change_signature": "form:C-O|break:-",
+      "leaving_group_signature": "C,C",
+      "reaction_center_atoms": [
+        8,
+        9
+      ],
+      "atom_mapping_status": "available",
+      "atom_mapping_note": null,
+      "protecting_group_action": "none",
+      "protecting_group_introduced": [],
+      "protecting_group_removed": [],
+      "protecting_group_confidence": "medium",
+      "protecting_group_note": null,
+      "protecting_group_target_motif_note": null,
+      "motifs_present_in_target": [],
+      "named_reaction_candidates": [],
+      "named_reaction_top": null,
+      "named_reaction_confidence": "unknown",
+      "occurrence_step_count": 1,
+      "occurrence_step_ids": [
+        "R015-S01"
+      ],
+      "occurrence_route_ids": [
+        "R015"
+      ],
+      "occurrence_route_count": 1
+    },
+    {
+      "reaction_id": "X016",
+      "reaction_smiles": "CC(=O)n1ccnc1.Nc1ccc(O)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "canonical_reactants": [
+        "CC(=O)n1ccnc1",
+        "Nc1ccc(O)cc1"
+      ],
+      "canonical_product": "CC(=O)Nc1ccc(O)cc1",
+      "template_identifier": "e87e34b588c190de10f3608de877155106e417d6cfa84106832df15bc41ee8a7",
+      "reaction_template": "[C;D1;H3:1]-[C;H0;D3;+0:2](=[O;D1;H0:3])-[NH;D2;+0:4]-[c:5]>>[C;D1;H3:1]-[C;H0;D3;+0:2](=[O;D1;H0:3])-n1:c:c:n:c:1.[NH2;D1;+0:4]-[c:5]",
+      "template_library_occurrence": 4,
+      "policy_probability": 0.00039999998989515007,
+      "policy_name": "uspto",
+      "model_classification": "0.0 Unrecognized",
+      "model_classification_note": "AiZynthFinder 의 반응 분류기가 유형을 인식하지 못했다",
+      "reaction_class": "C-N 결합 형성",
+      "classification_confidence": "high",
+      "classification_evidence": "형성 결합 C-N / 절단 결합 없음 (원자 매핑 기반)",
+      "classification_basis": "atom_mapped_bond_change",
+      "aromatic_reaction_center": false,
+      "formed_bond_types": [
+        "C-N"
+      ],
+      "broken_bond_types": [],
+      "bond_change_signature": "form:C-N|break:-",
+      "leaving_group_signature": "N",
+      "reaction_center_atoms": [
+        2,
+        4
+      ],
+      "atom_mapping_status": "available",
+      "atom_mapping_note": null,
+      "protecting_group_action": "none",
+      "protecting_group_introduced": [],
+      "protecting_group_removed": [],
+      "protecting_group_confidence": "medium",
+      "protecting_group_note": null,
+      "protecting_group_target_motif_note": "N-acetyl (amide) 는 목표 분자에도 들어 있어 보호기가 아니라 목표 구조의 일부로 보았다",
+      "motifs_present_in_target": [
+        "N-acetyl (amide)"
+      ],
+      "named_reaction_candidates": [],
+      "named_reaction_top": null,
+      "named_reaction_confidence": "unknown",
+      "occurrence_step_count": 1,
+      "occurrence_step_ids": [
+        "R016-S01"
+      ],
+      "occurrence_route_ids": [
+        "R016"
+      ],
+      "occurrence_route_count": 1
+    },
+    {
+      "reaction_id": "X017",
+      "reaction_smiles": "COC(=O)Oc1ccc(NC(C)=O)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "canonical_reactants": [
+        "COC(=O)Oc1ccc(NC(C)=O)cc1"
+      ],
+      "canonical_product": "CC(=O)Nc1ccc(O)cc1",
+      "template_identifier": "8c5e284b645ba09b487c6b629ea26496fa5081059c161a1ac638fdc6d38f88e0",
+      "reaction_template": "[OH;D1;+0:1]-[c:2]>>C-O-C(=O)-[O;H0;D2;+0:1]-[c:2]",
+      "template_library_occurrence": 174,
+      "policy_probability": 0.0003000000142492354,
+      "policy_name": "uspto",
+      "model_classification": "0.0 Unrecognized",
+      "model_classification_note": "AiZynthFinder 의 반응 분류기가 유형을 인식하지 못했다",
+      "reaction_class": "작용기 변환",
+      "classification_confidence": "low",
+      "classification_evidence": "형성 결합 없음 / 절단 결합 없음 (원자 매핑 기반); 매핑된 원자 사이의 결합 변화가 없다",
+      "classification_basis": "atom_mapped_bond_change",
+      "aromatic_reaction_center": null,
+      "formed_bond_types": [],
+      "broken_bond_types": [],
+      "bond_change_signature": "form:-|break:-",
+      "leaving_group_signature": null,
+      "reaction_center_atoms": [],
+      "atom_mapping_status": "available",
+      "atom_mapping_note": null,
+      "protecting_group_action": "none",
+      "protecting_group_introduced": [],
+      "protecting_group_removed": [],
+      "protecting_group_confidence": "medium",
+      "protecting_group_note": null,
+      "protecting_group_target_motif_note": null,
+      "motifs_present_in_target": [],
+      "named_reaction_candidates": [],
+      "named_reaction_top": null,
+      "named_reaction_confidence": "unknown",
+      "occurrence_step_count": 1,
+      "occurrence_step_ids": [
+        "R017-S01"
+      ],
+      "occurrence_route_ids": [
+        "R017"
+      ],
+      "occurrence_route_count": 1
+    },
+    {
+      "reaction_id": "X018",
+      "reaction_smiles": "CC(=O)Nc1ccc(O)c(Br)c1>>CC(=O)Nc1ccc(O)cc1",
+      "canonical_reactants": [
+        "CC(=O)Nc1ccc(O)c(Br)c1"
+      ],
+      "canonical_product": "CC(=O)Nc1ccc(O)cc1",
+      "template_identifier": "040c343ae717783bc69afe6e7eaa5a804411379ffa7cc87f54ca07b0443dfdc1",
+      "reaction_template": "[c:2]:[cH;D2;+0:1]:[c:3]>>Br-[c;H0;D3;+0:1](:[c:2]):[c:3]",
+      "template_library_occurrence": 433,
+      "policy_probability": 0.0007999999797903001,
+      "policy_name": "uspto",
+      "model_classification": "0.0 Unrecognized",
+      "model_classification_note": "AiZynthFinder 의 반응 분류기가 유형을 인식하지 못했다",
+      "reaction_class": "작용기 변환",
+      "classification_confidence": "low",
+      "classification_evidence": "형성 결합 없음 / 절단 결합 없음 (원자 매핑 기반); 매핑된 원자 사이의 결합 변화가 없다",
+      "classification_basis": "atom_mapped_bond_change",
+      "aromatic_reaction_center": null,
+      "formed_bond_types": [],
+      "broken_bond_types": [],
+      "bond_change_signature": "form:-|break:-",
+      "leaving_group_signature": null,
+      "reaction_center_atoms": [],
+      "atom_mapping_status": "available",
+      "atom_mapping_note": null,
+      "protecting_group_action": "none",
+      "protecting_group_introduced": [],
+      "protecting_group_removed": [],
+      "protecting_group_confidence": "medium",
+      "protecting_group_note": null,
+      "protecting_group_target_motif_note": null,
+      "motifs_present_in_target": [],
+      "named_reaction_candidates": [],
+      "named_reaction_top": null,
+      "named_reaction_confidence": "unknown",
+      "occurrence_step_count": 1,
+      "occurrence_step_ids": [
+        "R018-S01"
+      ],
+      "occurrence_route_ids": [
+        "R018"
+      ],
+      "occurrence_route_count": 1
+    },
+    {
+      "reaction_id": "X019",
+      "reaction_smiles": "CC(=O)Nc1ccc(O)cc1Br>>CC(=O)Nc1ccc(O)cc1",
+      "canonical_reactants": [
+        "CC(=O)Nc1ccc(O)cc1Br"
+      ],
+      "canonical_product": "CC(=O)Nc1ccc(O)cc1",
+      "template_identifier": "040c343ae717783bc69afe6e7eaa5a804411379ffa7cc87f54ca07b0443dfdc1",
+      "reaction_template": "[c:2]:[cH;D2;+0:1]:[c:3]>>Br-[c;H0;D3;+0:1](:[c:2]):[c:3]",
+      "template_library_occurrence": 433,
+      "policy_probability": 0.0007999999797903001,
+      "policy_name": "uspto",
+      "model_classification": "0.0 Unrecognized",
+      "model_classification_note": "AiZynthFinder 의 반응 분류기가 유형을 인식하지 못했다",
+      "reaction_class": "작용기 변환",
+      "classification_confidence": "low",
+      "classification_evidence": "형성 결합 없음 / 절단 결합 없음 (원자 매핑 기반); 매핑된 원자 사이의 결합 변화가 없다",
+      "classification_basis": "atom_mapped_bond_change",
+      "aromatic_reaction_center": null,
+      "formed_bond_types": [],
+      "broken_bond_types": [],
+      "bond_change_signature": "form:-|break:-",
+      "leaving_group_signature": null,
+      "reaction_center_atoms": [],
+      "atom_mapping_status": "available",
+      "atom_mapping_note": null,
+      "protecting_group_action": "none",
+      "protecting_group_introduced": [],
+      "protecting_group_removed": [],
+      "protecting_group_confidence": "medium",
+      "protecting_group_note": null,
+      "protecting_group_target_motif_note": null,
+      "motifs_present_in_target": [],
+      "named_reaction_candidates": [],
+      "named_reaction_top": null,
+      "named_reaction_confidence": "unknown",
+      "occurrence_step_count": 5,
+      "occurrence_step_ids": [
+        "R019-S01",
+        "R020-S01",
+        "R021-S01",
+        "R022-S01",
+        "R036-S01"
+      ],
+      "occurrence_route_ids": [
+        "R019",
+        "R020",
+        "R021",
+        "R022",
+        "R036"
+      ],
+      "occurrence_route_count": 5
+    },
+    {
+      "reaction_id": "X020",
+      "reaction_smiles": "CC(=O)OC(C)=O.Nc1ccc(O)cc1Br>>CC(=O)Nc1ccc(O)cc1Br",
+      "canonical_reactants": [
+        "CC(=O)OC(C)=O",
+        "Nc1ccc(O)cc1Br"
+      ],
+      "canonical_product": "CC(=O)Nc1ccc(O)cc1Br",
+      "template_identifier": "0369ae539e46c014412d711fd0eb800c91672a02053a9e5c2c96588fde89fc9e",
+      "reaction_template": "[C;D1;H3:2]-[C;H0;D3;+0:1](=[O;D1;H0:3])-[NH;D2;+0:4]-[c:5]>>C-C(=O)-O-[C;H0;D3;+0:1](-[C;D1;H3:2])=[O;D1;H0:3].[NH2;D1;+0:4]-[c:5]",
+      "template_library_occurrence": 1706,
+      "policy_probability": 0.30070000886917114,
+      "policy_name": "uspto",
+      "model_classification": "0.0 Unrecognized",
+      "model_classification_note": "AiZynthFinder 의 반응 분류기가 유형을 인식하지 못했다",
+      "reaction_class": "C-N 결합 형성",
+      "classification_confidence": "high",
+      "classification_evidence": "형성 결합 C-N / 절단 결합 없음 (원자 매핑 기반)",
+      "classification_basis": "atom_mapped_bond_change",
+      "aromatic_reaction_center": false,
+      "formed_bond_types": [
+        "C-N"
+      ],
+      "broken_bond_types": [],
+      "bond_change_signature": "form:C-N|break:-",
+      "leaving_group_signature": "O",
+      "reaction_center_atoms": [
+        2,
+        4
+      ],
+      "atom_mapping_status": "available",
+      "atom_mapping_note": null,
+      "protecting_group_action": "none",
+      "protecting_group_introduced": [],
+      "protecting_group_removed": [],
+      "protecting_group_confidence": "medium",
+      "protecting_group_note": null,
+      "protecting_group_target_motif_note": "N-acetyl (amide) 는 목표 분자에도 들어 있어 보호기가 아니라 목표 구조의 일부로 보았다",
+      "motifs_present_in_target": [
+        "N-acetyl (amide)"
+      ],
+      "named_reaction_candidates": [],
+      "named_reaction_top": null,
+      "named_reaction_confidence": "unknown",
+      "occurrence_step_count": 1,
+      "occurrence_step_ids": [
+        "R019-S02"
+      ],
+      "occurrence_route_ids": [
+        "R019"
+      ],
+      "occurrence_route_count": 1
+    },
+    {
+      "reaction_id": "X021",
+      "reaction_smiles": "CC(=O)Cl.Nc1ccc(O)cc1Br>>CC(=O)Nc1ccc(O)cc1Br",
+      "canonical_reactants": [
+        "CC(=O)Cl",
+        "Nc1ccc(O)cc1Br"
+      ],
+      "canonical_product": "CC(=O)Nc1ccc(O)cc1Br",
+      "template_identifier": "b12cae7f7da913000dcdba7def39559511339ce3330a7426c5ca0d488d1da652",
+      "reaction_template": "[C:2]-[C;H0;D3;+0:1](=[O;D1;H0:3])-[NH;D2;+0:4]-[c:5]>>Cl-[C;H0;D3;+0:1](-[C:2])=[O;D1;H0:3].[NH2;D1;+0:4]-[c:5]",
+      "template_library_occurrence": 5220,
+      "policy_probability": 0.11760000139474869,
+      "policy_name": "uspto",
+      "model_classification": "0.0 Unrecognized",
+      "model_classification_note": "AiZynthFinder 의 반응 분류기가 유형을 인식하지 못했다",
+      "reaction_class": "C-N 결합 형성",
+      "classification_confidence": "high",
+      "classification_evidence": "형성 결합 C-N / 절단 결합 없음 (원자 매핑 기반)",
+      "classification_basis": "atom_mapped_bond_change",
+      "aromatic_reaction_center": false,
+      "formed_bond_types": [
+        "C-N"
+      ],
+      "broken_bond_types": [],
+      "bond_change_signature": "form:C-N|break:-",
+      "leaving_group_signature": "Cl",
+      "reaction_center_atoms": [
+        2,
+        4
+      ],
+      "atom_mapping_status": "available",
+      "atom_mapping_note": null,
+      "protecting_group_action": "none",
+      "protecting_group_introduced": [],
+      "protecting_group_removed": [],
+      "protecting_group_confidence": "medium",
+      "protecting_group_note": null,
+      "protecting_group_target_motif_note": "N-acetyl (amide) 는 목표 분자에도 들어 있어 보호기가 아니라 목표 구조의 일부로 보았다",
+      "motifs_present_in_target": [
+        "N-acetyl (amide)"
+      ],
+      "named_reaction_candidates": [],
+      "named_reaction_top": null,
+      "named_reaction_confidence": "unknown",
+      "occurrence_step_count": 1,
+      "occurrence_step_ids": [
+        "R020-S02"
+      ],
+      "occurrence_route_ids": [
+        "R020"
+      ],
+      "occurrence_route_count": 1
+    },
+    {
+      "reaction_id": "X022",
+      "reaction_smiles": "CC(=O)OC(C)=O.O=[N+]([O-])c1ccc(O)cc1Br>>CC(=O)Nc1ccc(O)cc1Br",
+      "canonical_reactants": [
+        "CC(=O)OC(C)=O",
+        "O=[N+]([O-])c1ccc(O)cc1Br"
+      ],
+      "canonical_product": "CC(=O)Nc1ccc(O)cc1Br",
+      "template_identifier": "68425f55c3da098de15119060f947d7c5624b7c2c9ea33efb3a90a8052220da8",
+      "reaction_template": "[C;D1;H3:2]-[C;H0;D3;+0:1](=[O;D1;H0:3])-[NH;D2;+0:4]-[c:5]>>C-C(=O)-O-[C;H0;D3;+0:1](-[C;D1;H3:2])=[O;D1;H0:3].O=[N+;H0;D3:4](-[O-])-[c:5]",
+      "template_library_occurrence": 170,
+      "policy_probability": 0.05510000139474869,
+      "policy_name": "uspto",
+      "model_classification": "0.0 Unrecognized",
+      "model_classification_note": "AiZynthFinder 의 반응 분류기가 유형을 인식하지 못했다",
+      "reaction_class": "C-N 결합 형성",
+      "classification_confidence": "high",
+      "classification_evidence": "형성 결합 C-N / 절단 결합 없음 (원자 매핑 기반)",
+      "classification_basis": "atom_mapped_bond_change",
+      "aromatic_reaction_center": false,
+      "formed_bond_types": [
+        "C-N"
+      ],
+      "broken_bond_types": [],
+      "bond_change_signature": "form:C-N|break:-",
+      "leaving_group_signature": "O,O",
+      "reaction_center_atoms": [
+        2,
+        4
+      ],
+      "atom_mapping_status": "available",
+      "atom_mapping_note": null,
+      "protecting_group_action": "none",
+      "protecting_group_introduced": [],
+      "protecting_group_removed": [],
+      "protecting_group_confidence": "medium",
+      "protecting_group_note": null,
+      "protecting_group_target_motif_note": "N-acetyl (amide) 는 목표 분자에도 들어 있어 보호기가 아니라 목표 구조의 일부로 보았다",
+      "motifs_present_in_target": [
+        "N-acetyl (amide)"
+      ],
+      "named_reaction_candidates": [],
+      "named_reaction_top": null,
+      "named_reaction_confidence": "unknown",
+      "occurrence_step_count": 1,
+      "occurrence_step_ids": [
+        "R021-S02"
+      ],
+      "occurrence_route_ids": [
+        "R021"
+      ],
+      "occurrence_route_count": 1
+    },
+    {
+      "reaction_id": "X023",
+      "reaction_smiles": "COc1ccc(NC(C)=O)c(Br)c1>>CC(=O)Nc1ccc(O)cc1Br",
+      "canonical_reactants": [
+        "COc1ccc(NC(C)=O)c(Br)c1"
+      ],
+      "canonical_product": "CC(=O)Nc1ccc(O)cc1Br",
+      "template_identifier": "aaca3370f94c9d26c15a5b89a303163d4c8dbb3725b65c3755e36aedda74170f",
+      "reaction_template": "[OH;D1;+0:1]-[c:2]>>C-[O;H0;D2;+0:1]-[c:2]",
+      "template_library_occurrence": 13100,
+      "policy_probability": 0.03530000150203705,
+      "policy_name": "uspto",
+      "model_classification": "0.0 Unrecognized",
+      "model_classification_note": "AiZynthFinder 의 반응 분류기가 유형을 인식하지 못했다",
+      "reaction_class": "작용기 변환",
+      "classification_confidence": "low",
+      "classification_evidence": "형성 결합 없음 / 절단 결합 없음 (원자 매핑 기반); 매핑된 원자 사이의 결합 변화가 없다",
+      "classification_basis": "atom_mapped_bond_change",
+      "aromatic_reaction_center": null,
+      "formed_bond_types": [],
+      "broken_bond_types": [],
+      "bond_change_signature": "form:-|break:-",
+      "leaving_group_signature": null,
+      "reaction_center_atoms": [],
+      "atom_mapping_status": "available",
+      "atom_mapping_note": null,
+      "protecting_group_action": "none",
+      "protecting_group_introduced": [],
+      "protecting_group_removed": [],
+      "protecting_group_confidence": "medium",
+      "protecting_group_note": null,
+      "protecting_group_target_motif_note": null,
+      "motifs_present_in_target": [],
+      "named_reaction_candidates": [],
+      "named_reaction_top": null,
+      "named_reaction_confidence": "unknown",
+      "occurrence_step_count": 1,
+      "occurrence_step_ids": [
+        "R022-S02"
+      ],
+      "occurrence_route_ids": [
+        "R022"
+      ],
+      "occurrence_route_count": 1
+    },
+    {
+      "reaction_id": "X024",
+      "reaction_smiles": "CC(=O)Nc1ccc(N)cc1.O=NO>>CC(=O)Nc1ccc(O)cc1",
+      "canonical_reactants": [
+        "CC(=O)Nc1ccc(N)cc1",
+        "O=NO"
+      ],
+      "canonical_product": "CC(=O)Nc1ccc(O)cc1",
+      "template_identifier": "49ebd549e417fc9bef261e86d67602eb5a0904364d94f7810486119cd81bbbbf",
+      "reaction_template": "[OH;D1;+0:4]-[c;H0;D3;+0:1](:[c:2]):[c:3]>>N-[c;H0;D3;+0:1](:[c:2]):[c:3].O=N-[OH;D1;+0:4]",
+      "template_library_occurrence": 223,
+      "policy_probability": 0.0006000000284984708,
+      "policy_name": "uspto",
+      "model_classification": "0.0 Unrecognized",
+      "model_classification_note": "AiZynthFinder 의 반응 분류기가 유형을 인식하지 못했다",
+      "reaction_class": "C-O 결합 형성",
+      "classification_confidence": "high",
+      "classification_evidence": "형성 결합 C-O / 절단 결합 없음 (원자 매핑 기반)",
+      "classification_basis": "atom_mapped_bond_change",
+      "aromatic_reaction_center": true,
+      "formed_bond_types": [
+        "C-O"
+      ],
+      "broken_bond_types": [],
+      "bond_change_signature": "form:C-O|break:-",
+      "leaving_group_signature": "N,N",
+      "reaction_center_atoms": [
+        8,
+        9
+      ],
+      "atom_mapping_status": "available",
+      "atom_mapping_note": null,
+      "protecting_group_action": "none",
+      "protecting_group_introduced": [],
+      "protecting_group_removed": [],
+      "protecting_group_confidence": "medium",
+      "protecting_group_note": null,
+      "protecting_group_target_motif_note": null,
+      "motifs_present_in_target": [],
+      "named_reaction_candidates": [],
+      "named_reaction_top": null,
+      "named_reaction_confidence": "unknown",
+      "occurrence_step_count": 1,
+      "occurrence_step_ids": [
+        "R023-S01"
+      ],
+      "occurrence_route_ids": [
+        "R023"
+      ],
+      "occurrence_route_count": 1
+    },
+    {
+      "reaction_id": "X025",
+      "reaction_smiles": "O=NOCc1ccccc1>>O=NO",
+      "canonical_reactants": [
+        "O=NOCc1ccccc1"
+      ],
+      "canonical_product": "O=NO",
+      "template_identifier": "59b6a1e16499e96b581ed9e9b4c0337ceb0192aa537738cdf83eec8368fabddf",
+      "reaction_template": "[#7:1]-[OH;D1;+0:2]>>[#7:1]-[O;H0;D2;+0:2]-C-c1:c:c:c:c:c:1",
+      "template_library_occurrence": 16,
+      "policy_probability": 0.001500000013038516,
+      "policy_name": "uspto",
+      "model_classification": "0.0 Unrecognized",
+      "model_classification_note": "AiZynthFinder 의 반응 분류기가 유형을 인식하지 못했다",
+      "reaction_class": "작용기 변환",
+      "classification_confidence": "low",
+      "classification_evidence": "형성 결합 없음 / 절단 결합 없음 (원자 매핑 기반); 매핑된 원자 사이의 결합 변화가 없다",
+      "classification_basis": "atom_mapped_bond_change",
+      "aromatic_reaction_center": null,
+      "formed_bond_types": [],
+      "broken_bond_types": [],
+      "bond_change_signature": "form:-|break:-",
+      "leaving_group_signature": null,
+      "reaction_center_atoms": [],
+      "atom_mapping_status": "available",
+      "atom_mapping_note": null,
+      "protecting_group_action": "protecting_group_removed",
+      "protecting_group_introduced": [],
+      "protecting_group_removed": [
+        "benzyl ether"
+      ],
+      "protecting_group_confidence": "medium",
+      "protecting_group_note": "보호기 motif 의 등장·소멸로 추정한 결과이며, 해당 작용기가 실제로 보호 목적으로 쓰였는지는 확인하지 않았다",
+      "protecting_group_target_motif_note": null,
+      "motifs_present_in_target": [],
+      "named_reaction_candidates": [],
+      "named_reaction_top": null,
+      "named_reaction_confidence": "unknown",
+      "occurrence_step_count": 1,
+      "occurrence_step_ids": [
+        "R023-S02"
+      ],
+      "occurrence_route_ids": [
+        "R023"
+      ],
+      "occurrence_route_count": 1
+    },
+    {
+      "reaction_id": "X026",
+      "reaction_smiles": "CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "canonical_reactants": [
+        "CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1"
+      ],
+      "canonical_product": "CC(=O)Nc1ccc(O)cc1",
+      "template_identifier": "90cf434086f31ef3f4e25d75689315d71f8485620169976213f974c8445c525e",
+      "reaction_template": "[OH;D1;+0:1]-[c:2]>>O=C(-[O;H0;D2;+0:1]-[c:2])-c1:c:c:c:c:c:1",
+      "template_library_occurrence": 111,
+      "policy_probability": 0.00039999998989515007,
+      "policy_name": "uspto",
+      "model_classification": "0.0 Unrecognized",
+      "model_classification_note": "AiZynthFinder 의 반응 분류기가 유형을 인식하지 못했다",
+      "reaction_class": "작용기 변환",
+      "classification_confidence": "low",
+      "classification_evidence": "형성 결합 없음 / 절단 결합 없음 (원자 매핑 기반); 매핑된 원자 사이의 결합 변화가 없다",
+      "classification_basis": "atom_mapped_bond_change",
+      "aromatic_reaction_center": null,
+      "formed_bond_types": [],
+      "broken_bond_types": [],
+      "bond_change_signature": "form:-|break:-",
+      "leaving_group_signature": null,
+      "reaction_center_atoms": [],
+      "atom_mapping_status": "available",
+      "atom_mapping_note": null,
+      "protecting_group_action": "none",
+      "protecting_group_introduced": [],
+      "protecting_group_removed": [],
+      "protecting_group_confidence": "medium",
+      "protecting_group_note": null,
+      "protecting_group_target_motif_note": null,
+      "motifs_present_in_target": [],
+      "named_reaction_candidates": [],
+      "named_reaction_top": null,
+      "named_reaction_confidence": "unknown",
+      "occurrence_step_count": 9,
+      "occurrence_step_ids": [
+        "R024-S01",
+        "R025-S01",
+        "R026-S01",
+        "R030-S01",
+        "R034-S01",
+        "R035-S01",
+        "R037-S01",
+        "R038-S01",
+        "R039-S01"
+      ],
+      "occurrence_route_ids": [
+        "R024",
+        "R025",
+        "R026",
+        "R030",
+        "R034",
+        "R035",
+        "R037",
+        "R038",
+        "R039"
+      ],
+      "occurrence_route_count": 9
+    },
+    {
+      "reaction_id": "X027",
+      "reaction_smiles": "CC(=O)OC(C)=O.Nc1ccc(OC(=O)c2ccccc2)cc1>>CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1",
+      "canonical_reactants": [
+        "CC(=O)OC(C)=O",
+        "Nc1ccc(OC(=O)c2ccccc2)cc1"
+      ],
+      "canonical_product": "CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1",
+      "template_identifier": "0369ae539e46c014412d711fd0eb800c91672a02053a9e5c2c96588fde89fc9e",
+      "reaction_template": "[C;D1;H3:2]-[C;H0;D3;+0:1](=[O;D1;H0:3])-[NH;D2;+0:4]-[c:5]>>C-C(=O)-O-[C;H0;D3;+0:1](-[C;D1;H3:2])=[O;D1;H0:3].[NH2;D1;+0:4]-[c:5]",
+      "template_library_occurrence": 1706,
+      "policy_probability": 0.02539999969303608,
+      "policy_name": "uspto",
+      "model_classification": "0.0 Unrecognized",
+      "model_classification_note": "AiZynthFinder 의 반응 분류기가 유형을 인식하지 못했다",
+      "reaction_class": "C-N 결합 형성",
+      "classification_confidence": "high",
+      "classification_evidence": "형성 결합 C-N / 절단 결합 없음 (원자 매핑 기반)",
+      "classification_basis": "atom_mapped_bond_change",
+      "aromatic_reaction_center": false,
+      "formed_bond_types": [
+        "C-N"
+      ],
+      "broken_bond_types": [],
+      "bond_change_signature": "form:C-N|break:-",
+      "leaving_group_signature": "O",
+      "reaction_center_atoms": [
+        2,
+        4
+      ],
+      "atom_mapping_status": "available",
+      "atom_mapping_note": null,
+      "protecting_group_action": "none",
+      "protecting_group_introduced": [],
+      "protecting_group_removed": [],
+      "protecting_group_confidence": "medium",
+      "protecting_group_note": null,
+      "protecting_group_target_motif_note": "N-acetyl (amide) 는 목표 분자에도 들어 있어 보호기가 아니라 목표 구조의 일부로 보았다",
+      "motifs_present_in_target": [
+        "N-acetyl (amide)"
+      ],
+      "named_reaction_candidates": [],
+      "named_reaction_top": null,
+      "named_reaction_confidence": "unknown",
+      "occurrence_step_count": 1,
+      "occurrence_step_ids": [
+        "R024-S02"
+      ],
+      "occurrence_route_ids": [
+        "R024"
+      ],
+      "occurrence_route_count": 1
+    },
+    {
+      "reaction_id": "X028",
+      "reaction_smiles": "CC(=O)Cl.Nc1ccc(OC(=O)c2ccccc2)cc1>>CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1",
+      "canonical_reactants": [
+        "CC(=O)Cl",
+        "Nc1ccc(OC(=O)c2ccccc2)cc1"
+      ],
+      "canonical_product": "CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1",
+      "template_identifier": "b12cae7f7da913000dcdba7def39559511339ce3330a7426c5ca0d488d1da652",
+      "reaction_template": "[C:2]-[C;H0;D3;+0:1](=[O;D1;H0:3])-[NH;D2;+0:4]-[c:5]>>Cl-[C;H0;D3;+0:1](-[C:2])=[O;D1;H0:3].[NH2;D1;+0:4]-[c:5]",
+      "template_library_occurrence": 5220,
+      "policy_probability": 0.007400000002235174,
+      "policy_name": "uspto",
+      "model_classification": "0.0 Unrecognized",
+      "model_classification_note": "AiZynthFinder 의 반응 분류기가 유형을 인식하지 못했다",
+      "reaction_class": "C-N 결합 형성",
+      "classification_confidence": "high",
+      "classification_evidence": "형성 결합 C-N / 절단 결합 없음 (원자 매핑 기반)",
+      "classification_basis": "atom_mapped_bond_change",
+      "aromatic_reaction_center": false,
+      "formed_bond_types": [
+        "C-N"
+      ],
+      "broken_bond_types": [],
+      "bond_change_signature": "form:C-N|break:-",
+      "leaving_group_signature": "Cl",
+      "reaction_center_atoms": [
+        2,
+        4
+      ],
+      "atom_mapping_status": "available",
+      "atom_mapping_note": null,
+      "protecting_group_action": "none",
+      "protecting_group_introduced": [],
+      "protecting_group_removed": [],
+      "protecting_group_confidence": "medium",
+      "protecting_group_note": null,
+      "protecting_group_target_motif_note": "N-acetyl (amide) 는 목표 분자에도 들어 있어 보호기가 아니라 목표 구조의 일부로 보았다",
+      "motifs_present_in_target": [
+        "N-acetyl (amide)"
+      ],
+      "named_reaction_candidates": [],
+      "named_reaction_top": null,
+      "named_reaction_confidence": "unknown",
+      "occurrence_step_count": 1,
+      "occurrence_step_ids": [
+        "R025-S02"
+      ],
+      "occurrence_route_ids": [
+        "R025"
+      ],
+      "occurrence_route_count": 1
+    },
+    {
+      "reaction_id": "X029",
+      "reaction_smiles": "CC(=O)OC(C)=O.O=C(Oc1ccc([N+](=O)[O-])cc1)c1ccccc1>>CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1",
+      "canonical_reactants": [
+        "CC(=O)OC(C)=O",
+        "O=C(Oc1ccc([N+](=O)[O-])cc1)c1ccccc1"
+      ],
+      "canonical_product": "CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1",
+      "template_identifier": "68425f55c3da098de15119060f947d7c5624b7c2c9ea33efb3a90a8052220da8",
+      "reaction_template": "[C;D1;H3:2]-[C;H0;D3;+0:1](=[O;D1;H0:3])-[NH;D2;+0:4]-[c:5]>>C-C(=O)-O-[C;H0;D3;+0:1](-[C;D1;H3:2])=[O;D1;H0:3].O=[N+;H0;D3:4](-[O-])-[c:5]",
+      "template_library_occurrence": 170,
+      "policy_probability": 0.0035000001080334187,
+      "policy_name": "uspto",
+      "model_classification": "0.0 Unrecognized",
+      "model_classification_note": "AiZynthFinder 의 반응 분류기가 유형을 인식하지 못했다",
+      "reaction_class": "C-N 결합 형성",
+      "classification_confidence": "high",
+      "classification_evidence": "형성 결합 C-N / 절단 결합 없음 (원자 매핑 기반)",
+      "classification_basis": "atom_mapped_bond_change",
+      "aromatic_reaction_center": false,
+      "formed_bond_types": [
+        "C-N"
+      ],
+      "broken_bond_types": [],
+      "bond_change_signature": "form:C-N|break:-",
+      "leaving_group_signature": "O,O",
+      "reaction_center_atoms": [
+        2,
+        4
+      ],
+      "atom_mapping_status": "available",
+      "atom_mapping_note": null,
+      "protecting_group_action": "none",
+      "protecting_group_introduced": [],
+      "protecting_group_removed": [],
+      "protecting_group_confidence": "medium",
+      "protecting_group_note": null,
+      "protecting_group_target_motif_note": "N-acetyl (amide) 는 목표 분자에도 들어 있어 보호기가 아니라 목표 구조의 일부로 보았다",
+      "motifs_present_in_target": [
+        "N-acetyl (amide)"
+      ],
+      "named_reaction_candidates": [],
+      "named_reaction_top": null,
+      "named_reaction_confidence": "unknown",
+      "occurrence_step_count": 1,
+      "occurrence_step_ids": [
+        "R026-S02"
+      ],
+      "occurrence_route_ids": [
+        "R026"
+      ],
+      "occurrence_route_count": 1
+    },
+    {
+      "reaction_id": "X030",
+      "reaction_smiles": "CC(=O)Nc1ccc(OC2CCCCO2)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "canonical_reactants": [
+        "CC(=O)Nc1ccc(OC2CCCCO2)cc1"
+      ],
+      "canonical_product": "CC(=O)Nc1ccc(O)cc1",
+      "template_identifier": "19880e4672223218b5d99e1335027b8db84bd0b393431645b33e60f032099fb6",
+      "reaction_template": "[OH;D1;+0:2]-[c:1]>>[c:1]-[O;H0;D2;+0:2]-C1-C-C-C-C-O-1",
+      "template_library_occurrence": 176,
+      "policy_probability": 0.0013000000035390258,
+      "policy_name": "uspto",
+      "model_classification": "0.0 Unrecognized",
+      "model_classification_note": "AiZynthFinder 의 반응 분류기가 유형을 인식하지 못했다",
+      "reaction_class": "작용기 변환",
+      "classification_confidence": "low",
+      "classification_evidence": "형성 결합 없음 / 절단 결합 없음 (원자 매핑 기반); 매핑된 원자 사이의 결합 변화가 없다",
+      "classification_basis": "atom_mapped_bond_change",
+      "aromatic_reaction_center": null,
+      "formed_bond_types": [],
+      "broken_bond_types": [],
+      "bond_change_signature": "form:-|break:-",
+      "leaving_group_signature": null,
+      "reaction_center_atoms": [],
+      "atom_mapping_status": "available",
+      "atom_mapping_note": null,
+      "protecting_group_action": "none",
+      "protecting_group_introduced": [],
+      "protecting_group_removed": [],
+      "protecting_group_confidence": "medium",
+      "protecting_group_note": null,
+      "protecting_group_target_motif_note": null,
+      "motifs_present_in_target": [],
+      "named_reaction_candidates": [],
+      "named_reaction_top": null,
+      "named_reaction_confidence": "unknown",
+      "occurrence_step_count": 6,
+      "occurrence_step_ids": [
+        "R027-S01",
+        "R028-S01",
+        "R029-S01",
+        "R031-S01",
+        "R032-S01",
+        "R033-S01"
+      ],
+      "occurrence_route_ids": [
+        "R027",
+        "R028",
+        "R029",
+        "R031",
+        "R032",
+        "R033"
+      ],
+      "occurrence_route_count": 6
+    },
+    {
+      "reaction_id": "X031",
+      "reaction_smiles": "CC(=O)OC(C)=O.O=[N+]([O-])c1ccc(OC2CCCCO2)cc1>>CC(=O)Nc1ccc(OC2CCCCO2)cc1",
+      "canonical_reactants": [
+        "CC(=O)OC(C)=O",
+        "O=[N+]([O-])c1ccc(OC2CCCCO2)cc1"
+      ],
+      "canonical_product": "CC(=O)Nc1ccc(OC2CCCCO2)cc1",
+      "template_identifier": "68425f55c3da098de15119060f947d7c5624b7c2c9ea33efb3a90a8052220da8",
+      "reaction_template": "[C;D1;H3:2]-[C;H0;D3;+0:1](=[O;D1;H0:3])-[NH;D2;+0:4]-[c:5]>>C-C(=O)-O-[C;H0;D3;+0:1](-[C;D1;H3:2])=[O;D1;H0:3].O=[N+;H0;D3:4](-[O-])-[c:5]",
+      "template_library_occurrence": 170,
+      "policy_probability": 0.0008999999845400453,
+      "policy_name": "uspto",
+      "model_classification": "0.0 Unrecognized",
+      "model_classification_note": "AiZynthFinder 의 반응 분류기가 유형을 인식하지 못했다",
+      "reaction_class": "C-N 결합 형성",
+      "classification_confidence": "high",
+      "classification_evidence": "형성 결합 C-N / 절단 결합 없음 (원자 매핑 기반)",
+      "classification_basis": "atom_mapped_bond_change",
+      "aromatic_reaction_center": false,
+      "formed_bond_types": [
+        "C-N"
+      ],
+      "broken_bond_types": [],
+      "bond_change_signature": "form:C-N|break:-",
+      "leaving_group_signature": "O,O",
+      "reaction_center_atoms": [
+        2,
+        4
+      ],
+      "atom_mapping_status": "available",
+      "atom_mapping_note": null,
+      "protecting_group_action": "none",
+      "protecting_group_introduced": [],
+      "protecting_group_removed": [],
+      "protecting_group_confidence": "medium",
+      "protecting_group_note": null,
+      "protecting_group_target_motif_note": "N-acetyl (amide) 는 목표 분자에도 들어 있어 보호기가 아니라 목표 구조의 일부로 보았다",
+      "motifs_present_in_target": [
+        "N-acetyl (amide)"
+      ],
+      "named_reaction_candidates": [],
+      "named_reaction_top": null,
+      "named_reaction_confidence": "unknown",
+      "occurrence_step_count": 1,
+      "occurrence_step_ids": [
+        "R027-S02"
+      ],
+      "occurrence_route_ids": [
+        "R027"
+      ],
+      "occurrence_route_count": 1
+    },
+    {
+      "reaction_id": "X032",
+      "reaction_smiles": "C1=COCCC1.O=[N+]([O-])c1ccc(O)cc1>>O=[N+]([O-])c1ccc(OC2CCCCO2)cc1",
+      "canonical_reactants": [
+        "C1=COCCC1",
+        "O=[N+]([O-])c1ccc(O)cc1"
+      ],
+      "canonical_product": "O=[N+]([O-])c1ccc(OC2CCCCO2)cc1",
+      "template_identifier": "6ff96f2bcc9c5fa4bcc998e614090b1f68ba208f1ebffdc550016e2c17394ba5",
+      "reaction_template": "[#8:1]-[CH;D3;+0:2](-[CH2;D2;+0:3]-[C:4])-[O;H0;D2;+0:5]-[c:6]>>[#8:1]-[CH;D2;+0:2]=[CH;D2;+0:3]-[C:4].[OH;D1;+0:5]-[c:6]",
+      "template_library_occurrence": 293,
+      "policy_probability": 0.9383000135421753,
+      "policy_name": "uspto",
+      "model_classification": "0.0 Unrecognized",
+      "model_classification_note": "AiZynthFinder 의 반응 분류기가 유형을 인식하지 못했다",
+      "reaction_class": "C-O 결합 형성",
+      "classification_confidence": "high",
+      "classification_evidence": "형성 결합 C-O / 절단 결합 없음 (원자 매핑 기반)",
+      "classification_basis": "atom_mapped_bond_change",
+      "aromatic_reaction_center": false,
+      "formed_bond_types": [
+        "C-O"
+      ],
+      "broken_bond_types": [],
+      "bond_change_signature": "form:C-O|break:-",
+      "leaving_group_signature": "-",
+      "reaction_center_atoms": [
+        9,
+        12,
+        13
+      ],
+      "atom_mapping_status": "available",
+      "atom_mapping_note": null,
+      "protecting_group_action": "none",
+      "protecting_group_introduced": [],
+      "protecting_group_removed": [],
+      "protecting_group_confidence": "medium",
+      "protecting_group_note": null,
+      "protecting_group_target_motif_note": null,
+      "motifs_present_in_target": [],
+      "named_reaction_candidates": [],
+      "named_reaction_top": null,
+      "named_reaction_confidence": "unknown",
+      "occurrence_step_count": 6,
+      "occurrence_step_ids": [
+        "R027-S03",
+        "R028-S03",
+        "R029-S03",
+        "R031-S04",
+        "R032-S04",
+        "R033-S04"
+      ],
+      "occurrence_route_ids": [
+        "R027",
+        "R028",
+        "R029",
+        "R031",
+        "R032",
+        "R033"
+      ],
+      "occurrence_route_count": 6
+    },
+    {
+      "reaction_id": "X033",
+      "reaction_smiles": "CC(=O)O.O=[N+]([O-])c1ccc(OC2CCCCO2)cc1>>CC(=O)Nc1ccc(OC2CCCCO2)cc1",
+      "canonical_reactants": [
+        "CC(=O)O",
+        "O=[N+]([O-])c1ccc(OC2CCCCO2)cc1"
+      ],
+      "canonical_product": "CC(=O)Nc1ccc(OC2CCCCO2)cc1",
+      "template_identifier": "eae32ddeb48d2f013cd68ddd1cf565990f7ed749f6e1dd29392e51954eade57b",
+      "reaction_template": "[C:10]-[#8:9]-[c:8]1:[c:7]:[c:6]:[c:5](-[NH;D2;+0:4]-[C;H0;D3;+0:1](-[C;D1;H3:2])=[O;D1;H0:3]):[c:12]:[c:11]:1>>O-[C;H0;D3;+0:1](-[C;D1;H3:2])=[O;D1;H0:3].O=[N+;H0;D3:4](-[O-])-[c:5]1:[c:6]:[c:7]:[c:8](-[#8:9]-[C:10]):[c:11]:[c:12]:1",
+      "template_library_occurrence": 7,
+      "policy_probability": 0.0003000000142492354,
+      "policy_name": "uspto",
+      "model_classification": "0.0 Unrecognized",
+      "model_classification_note": "AiZynthFinder 의 반응 분류기가 유형을 인식하지 못했다",
+      "reaction_class": "C-N 결합 형성",
+      "classification_confidence": "high",
+      "classification_evidence": "형성 결합 C-N / 절단 결합 없음 (원자 매핑 기반)",
+      "classification_basis": "atom_mapped_bond_change",
+      "aromatic_reaction_center": false,
+      "formed_bond_types": [
+        "C-N"
+      ],
+      "broken_bond_types": [],
+      "bond_change_signature": "form:C-N|break:-",
+      "leaving_group_signature": "O,O",
+      "reaction_center_atoms": [
+        2,
+        4
+      ],
+      "atom_mapping_status": "available",
+      "atom_mapping_note": null,
+      "protecting_group_action": "none",
+      "protecting_group_introduced": [],
+      "protecting_group_removed": [],
+      "protecting_group_confidence": "medium",
+      "protecting_group_note": null,
+      "protecting_group_target_motif_note": "N-acetyl (amide) 는 목표 분자에도 들어 있어 보호기가 아니라 목표 구조의 일부로 보았다",
+      "motifs_present_in_target": [
+        "N-acetyl (amide)"
+      ],
+      "named_reaction_candidates": [],
+      "named_reaction_top": null,
+      "named_reaction_confidence": "unknown",
+      "occurrence_step_count": 1,
+      "occurrence_step_ids": [
+        "R028-S02"
+      ],
+      "occurrence_route_ids": [
+        "R028"
+      ],
+      "occurrence_route_count": 1
+    },
+    {
+      "reaction_id": "X034",
+      "reaction_smiles": "CC(=O)Cl.O=[N+]([O-])c1ccc(OC2CCCCO2)cc1>>CC(=O)Nc1ccc(OC2CCCCO2)cc1",
+      "canonical_reactants": [
+        "CC(=O)Cl",
+        "O=[N+]([O-])c1ccc(OC2CCCCO2)cc1"
+      ],
+      "canonical_product": "CC(=O)Nc1ccc(OC2CCCCO2)cc1",
+      "template_identifier": "a74d05a38f2dbcebc98366389678d9b741c4a421575ac66495b5cd64d848cf56",
+      "reaction_template": "[C;D1;H3:2]-[C;H0;D3;+0:1](=[O;D1;H0:3])-[NH;D2;+0:4]-[c:5]>>Cl-[C;H0;D3;+0:1](-[C;D1;H3:2])=[O;D1;H0:3].O=[N+;H0;D3:4](-[O-])-[c:5]",
+      "template_library_occurrence": 27,
+      "policy_probability": 0.00019999999494757503,
+      "policy_name": "uspto",
+      "model_classification": "0.0 Unrecognized",
+      "model_classification_note": "AiZynthFinder 의 반응 분류기가 유형을 인식하지 못했다",
+      "reaction_class": "C-N 결합 형성",
+      "classification_confidence": "high",
+      "classification_evidence": "형성 결합 C-N / 절단 결합 없음 (원자 매핑 기반)",
+      "classification_basis": "atom_mapped_bond_change",
+      "aromatic_reaction_center": false,
+      "formed_bond_types": [
+        "C-N"
+      ],
+      "broken_bond_types": [],
+      "bond_change_signature": "form:C-N|break:-",
+      "leaving_group_signature": "Cl,O",
+      "reaction_center_atoms": [
+        2,
+        4
+      ],
+      "atom_mapping_status": "available",
+      "atom_mapping_note": null,
+      "protecting_group_action": "none",
+      "protecting_group_introduced": [],
+      "protecting_group_removed": [],
+      "protecting_group_confidence": "medium",
+      "protecting_group_note": null,
+      "protecting_group_target_motif_note": "N-acetyl (amide) 는 목표 분자에도 들어 있어 보호기가 아니라 목표 구조의 일부로 보았다",
+      "motifs_present_in_target": [
+        "N-acetyl (amide)"
+      ],
+      "named_reaction_candidates": [],
+      "named_reaction_top": null,
+      "named_reaction_confidence": "unknown",
+      "occurrence_step_count": 1,
+      "occurrence_step_ids": [
+        "R029-S02"
+      ],
+      "occurrence_route_ids": [
+        "R029"
+      ],
+      "occurrence_route_count": 1
+    },
+    {
+      "reaction_id": "X035",
+      "reaction_smiles": "CC(N)=O.O=C(Oc1ccc(Br)cc1)c1ccccc1>>CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1",
+      "canonical_reactants": [
+        "CC(N)=O",
+        "O=C(Oc1ccc(Br)cc1)c1ccccc1"
+      ],
+      "canonical_product": "CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1",
+      "template_identifier": "ccf61dcf40ab3929500421bd93097e6e7e7e813336af99046c40a9c0ff4c4e76",
+      "reaction_template": "[C;D1;H3:4]-[C:5](=[O;D1;H0:7])-[NH;D2;+0:6]-[c;H0;D3;+0:1](:[c:2]):[c:3]>>Br-[c;H0;D3;+0:1](:[c:2]):[c:3].[C;D1;H3:4]-[C:5](-[NH2;D1;+0:6])=[O;D1;H0:7]",
+      "template_library_occurrence": 117,
+      "policy_probability": 0.0006000000284984708,
+      "policy_name": "uspto",
+      "model_classification": "0.0 Unrecognized",
+      "model_classification_note": "AiZynthFinder 의 반응 분류기가 유형을 인식하지 못했다",
+      "reaction_class": "C-N 결합 형성",
+      "classification_confidence": "high",
+      "classification_evidence": "형성 결합 C-N / 절단 결합 없음 (원자 매핑 기반)",
+      "classification_basis": "atom_mapped_bond_change",
+      "aromatic_reaction_center": true,
+      "formed_bond_types": [
+        "C-N"
+      ],
+      "broken_bond_types": [],
+      "bond_change_signature": "form:C-N|break:-",
+      "leaving_group_signature": "Br",
+      "reaction_center_atoms": [
+        4,
+        5
+      ],
+      "atom_mapping_status": "available",
+      "atom_mapping_note": null,
+      "protecting_group_action": "none",
+      "protecting_group_introduced": [],
+      "protecting_group_removed": [],
+      "protecting_group_confidence": "medium",
+      "protecting_group_note": null,
+      "protecting_group_target_motif_note": null,
+      "motifs_present_in_target": [],
+      "named_reaction_candidates": [
+        {
+          "name": "Buchwald-Hartwig amination (Pd 촉매 C-N 교차결합)",
+          "confidence": "medium",
+          "evidence": "방향족 반응 중심에서 C-N 결합 형성; 친전자체는 아릴 할라이드(이탈기 Br); 친핵체는 아민",
+          "caveat": "템플릿은 결합 변화만 규정하며 촉매·리간드·염기를 포함하지 않는다. 같은 결합을 Ullmann 형 Cu 촉매 반응이나 활성화된 고리에서의 SNAr 로도 만들 수 있으므로 단정할 수 없다."
+        },
+        {
+          "name": "Ullmann 형 Cu 촉매 C-N 결합 형성",
+          "confidence": "low",
+          "evidence": "방향족 반응 중심에서 C-N 결합 형성; 친전자체는 아릴 할라이드(이탈기 Br); 친핵체는 아민",
+          "caveat": "조건 예측 결과 없이는 Pd 계와 구분할 수 없다."
+        }
+      ],
+      "named_reaction_top": "Buchwald-Hartwig amination (Pd 촉매 C-N 교차결합)",
+      "named_reaction_confidence": "medium",
+      "occurrence_step_count": 1,
+      "occurrence_step_ids": [
+        "R030-S02"
+      ],
+      "occurrence_route_ids": [
+        "R030"
+      ],
+      "occurrence_route_count": 1
+    },
+    {
+      "reaction_id": "X036",
+      "reaction_smiles": "O=C(Cl)c1ccccc1.Oc1ccc(Br)cc1>>O=C(Oc1ccc(Br)cc1)c1ccccc1",
+      "canonical_reactants": [
+        "O=C(Cl)c1ccccc1",
+        "Oc1ccc(Br)cc1"
+      ],
+      "canonical_product": "O=C(Oc1ccc(Br)cc1)c1ccccc1",
+      "template_identifier": "17eb5934fb27c0a46a174866f863ca3583b80cbf5c003fe262d6b0228750e88e",
+      "reaction_template": "[O;D1;H0:2]=[C;H0;D3;+0:1](-[c:3])-[O;H0;D2;+0:4]-[c:5]>>Cl-[C;H0;D3;+0:1](=[O;D1;H0:2])-[c:3].[OH;D1;+0:4]-[c:5]",
+      "template_library_occurrence": 455,
+      "policy_probability": 0.879800021648407,
+      "policy_name": "uspto",
+      "model_classification": "0.0 Unrecognized",
+      "model_classification_note": "AiZynthFinder 의 반응 분류기가 유형을 인식하지 못했다",
+      "reaction_class": "C-O 결합 형성",
+      "classification_confidence": "high",
+      "classification_evidence": "형성 결합 C-O / 절단 결합 없음 (원자 매핑 기반)",
+      "classification_basis": "atom_mapped_bond_change",
+      "aromatic_reaction_center": false,
+      "formed_bond_types": [
+        "C-O"
+      ],
+      "broken_bond_types": [],
+      "bond_change_signature": "form:C-O|break:-",
+      "leaving_group_signature": "Cl",
+      "reaction_center_atoms": [
+        9,
+        12
+      ],
+      "atom_mapping_status": "available",
+      "atom_mapping_note": null,
+      "protecting_group_action": "none",
+      "protecting_group_introduced": [],
+      "protecting_group_removed": [],
+      "protecting_group_confidence": "medium",
+      "protecting_group_note": null,
+      "protecting_group_target_motif_note": null,
+      "motifs_present_in_target": [],
+      "named_reaction_candidates": [],
+      "named_reaction_top": null,
+      "named_reaction_confidence": "unknown",
+      "occurrence_step_count": 1,
+      "occurrence_step_ids": [
+        "R030-S03"
+      ],
+      "occurrence_route_ids": [
+        "R030"
+      ],
+      "occurrence_route_count": 1
+    },
+    {
+      "reaction_id": "X037",
+      "reaction_smiles": "CC(=O)OC(C)=O.Nc1ccc(OC2CCCCO2)cc1>>CC(=O)Nc1ccc(OC2CCCCO2)cc1",
+      "canonical_reactants": [
+        "CC(=O)OC(C)=O",
+        "Nc1ccc(OC2CCCCO2)cc1"
+      ],
+      "canonical_product": "CC(=O)Nc1ccc(OC2CCCCO2)cc1",
+      "template_identifier": "7889623f9334e344b389098590cd20d60a5d9461ea18c73d18d1d3d370e427a8",
+      "reaction_template": "[C:4]-[#8:5]-[c:6]1:[c:7]:[c:8]:[c:9](-[NH;D2;+0:10]-[C;H0;D3;+0:1](-[C;D1;H3:2])=[O;D1;H0:3]):[c:11]:[c:12]:1>>C-C(=O)-O-[C;H0;D3;+0:1](-[C;D1;H3:2])=[O;D1;H0:3].[C:4]-[#8:5]-[c:6]1:[c:7]:[c:8]:[c:9](-[NH2;D1;+0:10]):[c:11]:[c:12]:1",
+      "template_library_occurrence": 101,
+      "policy_probability": 0.012400000356137753,
+      "policy_name": "uspto",
+      "model_classification": "0.0 Unrecognized",
+      "model_classification_note": "AiZynthFinder 의 반응 분류기가 유형을 인식하지 못했다",
+      "reaction_class": "C-N 결합 형성",
+      "classification_confidence": "high",
+      "classification_evidence": "형성 결합 C-N / 절단 결합 없음 (원자 매핑 기반)",
+      "classification_basis": "atom_mapped_bond_change",
+      "aromatic_reaction_center": false,
+      "formed_bond_types": [
+        "C-N"
+      ],
+      "broken_bond_types": [],
+      "bond_change_signature": "form:C-N|break:-",
+      "leaving_group_signature": "O",
+      "reaction_center_atoms": [
+        2,
+        4
+      ],
+      "atom_mapping_status": "available",
+      "atom_mapping_note": null,
+      "protecting_group_action": "none",
+      "protecting_group_introduced": [],
+      "protecting_group_removed": [],
+      "protecting_group_confidence": "medium",
+      "protecting_group_note": null,
+      "protecting_group_target_motif_note": "N-acetyl (amide) 는 목표 분자에도 들어 있어 보호기가 아니라 목표 구조의 일부로 보았다",
+      "motifs_present_in_target": [
+        "N-acetyl (amide)"
+      ],
+      "named_reaction_candidates": [],
+      "named_reaction_top": null,
+      "named_reaction_confidence": "unknown",
+      "occurrence_step_count": 1,
+      "occurrence_step_ids": [
+        "R031-S02"
+      ],
+      "occurrence_route_ids": [
+        "R031"
+      ],
+      "occurrence_route_count": 1
+    },
+    {
+      "reaction_id": "X038",
+      "reaction_smiles": "O=[N+]([O-])c1ccc(OC2CCCCO2)cc1>>Nc1ccc(OC2CCCCO2)cc1",
+      "canonical_reactants": [
+        "O=[N+]([O-])c1ccc(OC2CCCCO2)cc1"
+      ],
+      "canonical_product": "Nc1ccc(OC2CCCCO2)cc1",
+      "template_identifier": "42a738aca4ab2298731929ab08534a56f3cdf89361df00adccbbda9a0557b273",
+      "reaction_template": "[C:7]-[#8:6]-[c:5]1:[c:4]:[c:3]:[c:2](-[NH2;D1;+0:1]):[c:9]:[c:8]:1>>O=[N+;H0;D3:1](-[O-])-[c:2]1:[c:3]:[c:4]:[c:5](-[#8:6]-[C:7]):[c:8]:[c:9]:1",
+      "template_library_occurrence": 3763,
+      "policy_probability": 0.6297000050544739,
+      "policy_name": "uspto",
+      "model_classification": "0.0 Unrecognized",
+      "model_classification_note": "AiZynthFinder 의 반응 분류기가 유형을 인식하지 못했다",
+      "reaction_class": "작용기 변환",
+      "classification_confidence": "low",
+      "classification_evidence": "형성 결합 없음 / 절단 결합 없음 (원자 매핑 기반); 매핑된 원자 사이의 결합 변화가 없다",
+      "classification_basis": "atom_mapped_bond_change",
+      "aromatic_reaction_center": null,
+      "formed_bond_types": [],
+      "broken_bond_types": [],
+      "bond_change_signature": "form:-|break:-",
+      "leaving_group_signature": null,
+      "reaction_center_atoms": [],
+      "atom_mapping_status": "available",
+      "atom_mapping_note": null,
+      "protecting_group_action": "none",
+      "protecting_group_introduced": [],
+      "protecting_group_removed": [],
+      "protecting_group_confidence": "medium",
+      "protecting_group_note": null,
+      "protecting_group_target_motif_note": null,
+      "motifs_present_in_target": [],
+      "named_reaction_candidates": [],
+      "named_reaction_top": null,
+      "named_reaction_confidence": "unknown",
+      "occurrence_step_count": 3,
+      "occurrence_step_ids": [
+        "R031-S03",
+        "R032-S03",
+        "R033-S03"
+      ],
+      "occurrence_route_ids": [
+        "R031",
+        "R032",
+        "R033"
+      ],
+      "occurrence_route_count": 3
+    },
+    {
+      "reaction_id": "X039",
+      "reaction_smiles": "CC(=O)Cl.Nc1ccc(OC2CCCCO2)cc1>>CC(=O)Nc1ccc(OC2CCCCO2)cc1",
+      "canonical_reactants": [
+        "CC(=O)Cl",
+        "Nc1ccc(OC2CCCCO2)cc1"
+      ],
+      "canonical_product": "CC(=O)Nc1ccc(OC2CCCCO2)cc1",
+      "template_identifier": "b12cae7f7da913000dcdba7def39559511339ce3330a7426c5ca0d488d1da652",
+      "reaction_template": "[C:2]-[C;H0;D3;+0:1](=[O;D1;H0:3])-[NH;D2;+0:4]-[c:5]>>Cl-[C;H0;D3;+0:1](-[C:2])=[O;D1;H0:3].[NH2;D1;+0:4]-[c:5]",
+      "template_library_occurrence": 5220,
+      "policy_probability": 0.0031999999191612005,
+      "policy_name": "uspto",
+      "model_classification": "0.0 Unrecognized",
+      "model_classification_note": "AiZynthFinder 의 반응 분류기가 유형을 인식하지 못했다",
+      "reaction_class": "C-N 결합 형성",
+      "classification_confidence": "high",
+      "classification_evidence": "형성 결합 C-N / 절단 결합 없음 (원자 매핑 기반)",
+      "classification_basis": "atom_mapped_bond_change",
+      "aromatic_reaction_center": false,
+      "formed_bond_types": [
+        "C-N"
+      ],
+      "broken_bond_types": [],
+      "bond_change_signature": "form:C-N|break:-",
+      "leaving_group_signature": "Cl",
+      "reaction_center_atoms": [
+        2,
+        4
+      ],
+      "atom_mapping_status": "available",
+      "atom_mapping_note": null,
+      "protecting_group_action": "none",
+      "protecting_group_introduced": [],
+      "protecting_group_removed": [],
+      "protecting_group_confidence": "medium",
+      "protecting_group_note": null,
+      "protecting_group_target_motif_note": "N-acetyl (amide) 는 목표 분자에도 들어 있어 보호기가 아니라 목표 구조의 일부로 보았다",
+      "motifs_present_in_target": [
+        "N-acetyl (amide)"
+      ],
+      "named_reaction_candidates": [],
+      "named_reaction_top": null,
+      "named_reaction_confidence": "unknown",
+      "occurrence_step_count": 1,
+      "occurrence_step_ids": [
+        "R032-S02"
+      ],
+      "occurrence_route_ids": [
+        "R032"
+      ],
+      "occurrence_route_count": 1
+    },
+    {
+      "reaction_id": "X040",
+      "reaction_smiles": "CC(=O)O.Nc1ccc(OC2CCCCO2)cc1>>CC(=O)Nc1ccc(OC2CCCCO2)cc1",
+      "canonical_reactants": [
+        "CC(=O)O",
+        "Nc1ccc(OC2CCCCO2)cc1"
+      ],
+      "canonical_product": "CC(=O)Nc1ccc(OC2CCCCO2)cc1",
+      "template_identifier": "5033401a123ed029a23f35f82c948171d7c614e0d4ff2cbf90eb0d88664d2f1f",
+      "reaction_template": "[C;D1;H3:2]-[C;H0;D3;+0:1](=[O;D1;H0:3])-[NH;D2;+0:4]-[c:5]>>O-[C;H0;D3;+0:1](-[C;D1;H3:2])=[O;D1;H0:3].[NH2;D1;+0:4]-[c:5]",
+      "template_library_occurrence": 5693,
+      "policy_probability": 0.00039999998989515007,
+      "policy_name": "uspto",
+      "model_classification": "0.0 Unrecognized",
+      "model_classification_note": "AiZynthFinder 의 반응 분류기가 유형을 인식하지 못했다",
+      "reaction_class": "C-N 결합 형성",
+      "classification_confidence": "high",
+      "classification_evidence": "형성 결합 C-N / 절단 결합 없음 (원자 매핑 기반)",
+      "classification_basis": "atom_mapped_bond_change",
+      "aromatic_reaction_center": false,
+      "formed_bond_types": [
+        "C-N"
+      ],
+      "broken_bond_types": [],
+      "bond_change_signature": "form:C-N|break:-",
+      "leaving_group_signature": "O",
+      "reaction_center_atoms": [
+        2,
+        4
+      ],
+      "atom_mapping_status": "available",
+      "atom_mapping_note": null,
+      "protecting_group_action": "none",
+      "protecting_group_introduced": [],
+      "protecting_group_removed": [],
+      "protecting_group_confidence": "medium",
+      "protecting_group_note": null,
+      "protecting_group_target_motif_note": "N-acetyl (amide) 는 목표 분자에도 들어 있어 보호기가 아니라 목표 구조의 일부로 보았다",
+      "motifs_present_in_target": [
+        "N-acetyl (amide)"
+      ],
+      "named_reaction_candidates": [],
+      "named_reaction_top": null,
+      "named_reaction_confidence": "unknown",
+      "occurrence_step_count": 1,
+      "occurrence_step_ids": [
+        "R033-S02"
+      ],
+      "occurrence_route_ids": [
+        "R033"
+      ],
+      "occurrence_route_count": 1
+    },
+    {
+      "reaction_id": "X041",
+      "reaction_smiles": "CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1N>>CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1",
+      "canonical_reactants": [
+        "CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1N"
+      ],
+      "canonical_product": "CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1",
+      "template_identifier": "5d53925ee80a51c4cd04bad6c1aa5828cada3f2184a5422b48e53c93c2dfe691",
+      "reaction_template": "[c:2]:[cH;D2;+0:1]:[c:3]>>N-[c;H0;D3;+0:1](:[c:2]):[c:3]",
+      "template_library_occurrence": 326,
+      "policy_probability": 0.00019999999494757503,
+      "policy_name": "uspto",
+      "model_classification": "0.0 Unrecognized",
+      "model_classification_note": "AiZynthFinder 의 반응 분류기가 유형을 인식하지 못했다",
+      "reaction_class": "작용기 변환",
+      "classification_confidence": "low",
+      "classification_evidence": "형성 결합 없음 / 절단 결합 없음 (원자 매핑 기반); 매핑된 원자 사이의 결합 변화가 없다",
+      "classification_basis": "atom_mapped_bond_change",
+      "aromatic_reaction_center": null,
+      "formed_bond_types": [],
+      "broken_bond_types": [],
+      "bond_change_signature": "form:-|break:-",
+      "leaving_group_signature": null,
+      "reaction_center_atoms": [],
+      "atom_mapping_status": "available",
+      "atom_mapping_note": null,
+      "protecting_group_action": "none",
+      "protecting_group_introduced": [],
+      "protecting_group_removed": [],
+      "protecting_group_confidence": "medium",
+      "protecting_group_note": null,
+      "protecting_group_target_motif_note": null,
+      "motifs_present_in_target": [],
+      "named_reaction_candidates": [],
+      "named_reaction_top": null,
+      "named_reaction_confidence": "unknown",
+      "occurrence_step_count": 1,
+      "occurrence_step_ids": [
+        "R034-S02"
+      ],
+      "occurrence_route_ids": [
+        "R034"
+      ],
+      "occurrence_route_count": 1
+    },
+    {
+      "reaction_id": "X042",
+      "reaction_smiles": "CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1[N+](=O)[O-]>>CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1N",
+      "canonical_reactants": [
+        "CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1[N+](=O)[O-]"
+      ],
+      "canonical_product": "CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1N",
+      "template_identifier": "664f7756f7526ad6c07e82dd3b3c15f7aabccbc99837dd22105068a2cfc385b5",
+      "reaction_template": "[NH2;D1;+0:1]-[c:2]>>O=[N+;H0;D3:1](-[O-])-[c:2]",
+      "template_library_occurrence": 33350,
+      "policy_probability": 0.05339999869465828,
+      "policy_name": "uspto",
+      "model_classification": "0.0 Unrecognized",
+      "model_classification_note": "AiZynthFinder 의 반응 분류기가 유형을 인식하지 못했다",
+      "reaction_class": "작용기 변환",
+      "classification_confidence": "low",
+      "classification_evidence": "형성 결합 없음 / 절단 결합 없음 (원자 매핑 기반); 매핑된 원자 사이의 결합 변화가 없다",
+      "classification_basis": "atom_mapped_bond_change",
+      "aromatic_reaction_center": null,
+      "formed_bond_types": [],
+      "broken_bond_types": [],
+      "bond_change_signature": "form:-|break:-",
+      "leaving_group_signature": null,
+      "reaction_center_atoms": [],
+      "atom_mapping_status": "available",
+      "atom_mapping_note": null,
+      "protecting_group_action": "none",
+      "protecting_group_introduced": [],
+      "protecting_group_removed": [],
+      "protecting_group_confidence": "medium",
+      "protecting_group_note": null,
+      "protecting_group_target_motif_note": null,
+      "motifs_present_in_target": [],
+      "named_reaction_candidates": [],
+      "named_reaction_top": null,
+      "named_reaction_confidence": "unknown",
+      "occurrence_step_count": 1,
+      "occurrence_step_ids": [
+        "R034-S03"
+      ],
+      "occurrence_route_ids": [
+        "R034"
+      ],
+      "occurrence_route_count": 1
+    },
+    {
+      "reaction_id": "X043",
+      "reaction_smiles": "CC(=O)Nc1ccc(O)cc1[N+](=O)[O-].O=C(Cl)c1ccccc1>>CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1[N+](=O)[O-]",
+      "canonical_reactants": [
+        "CC(=O)Nc1ccc(O)cc1[N+](=O)[O-]",
+        "O=C(Cl)c1ccccc1"
+      ],
+      "canonical_product": "CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1[N+](=O)[O-]",
+      "template_identifier": "17eb5934fb27c0a46a174866f863ca3583b80cbf5c003fe262d6b0228750e88e",
+      "reaction_template": "[O;D1;H0:2]=[C;H0;D3;+0:1](-[c:3])-[O;H0;D2;+0:4]-[c:5]>>Cl-[C;H0;D3;+0:1](=[O;D1;H0:2])-[c:3].[OH;D1;+0:4]-[c:5]",
+      "template_library_occurrence": 455,
+      "policy_probability": 0.8446999788284302,
+      "policy_name": "uspto",
+      "model_classification": "0.0 Unrecognized",
+      "model_classification_note": "AiZynthFinder 의 반응 분류기가 유형을 인식하지 못했다",
+      "reaction_class": "C-O 결합 형성",
+      "classification_confidence": "high",
+      "classification_evidence": "형성 결합 C-O / 절단 결합 없음 (원자 매핑 기반)",
+      "classification_basis": "atom_mapped_bond_change",
+      "aromatic_reaction_center": false,
+      "formed_bond_types": [
+        "C-O"
+      ],
+      "broken_bond_types": [],
+      "bond_change_signature": "form:C-O|break:-",
+      "leaving_group_signature": "Cl",
+      "reaction_center_atoms": [
+        9,
+        12
+      ],
+      "atom_mapping_status": "available",
+      "atom_mapping_note": null,
+      "protecting_group_action": "none",
+      "protecting_group_introduced": [],
+      "protecting_group_removed": [],
+      "protecting_group_confidence": "medium",
+      "protecting_group_note": null,
+      "protecting_group_target_motif_note": null,
+      "motifs_present_in_target": [],
+      "named_reaction_candidates": [],
+      "named_reaction_top": null,
+      "named_reaction_confidence": "unknown",
+      "occurrence_step_count": 1,
+      "occurrence_step_ids": [
+        "R034-S04"
+      ],
+      "occurrence_route_ids": [
+        "R034"
+      ],
+      "occurrence_route_count": 1
+    },
+    {
+      "reaction_id": "X044",
+      "reaction_smiles": "CC(=O)Nc1ccc(OC(=O)c2ccccc2)c(N)c1>>CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1",
+      "canonical_reactants": [
+        "CC(=O)Nc1ccc(OC(=O)c2ccccc2)c(N)c1"
+      ],
+      "canonical_product": "CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1",
+      "template_identifier": "5d53925ee80a51c4cd04bad6c1aa5828cada3f2184a5422b48e53c93c2dfe691",
+      "reaction_template": "[c:2]:[cH;D2;+0:1]:[c:3]>>N-[c;H0;D3;+0:1](:[c:2]):[c:3]",
+      "template_library_occurrence": 326,
+      "policy_probability": 0.00019999999494757503,
+      "policy_name": "uspto",
+      "model_classification": "0.0 Unrecognized",
+      "model_classification_note": "AiZynthFinder 의 반응 분류기가 유형을 인식하지 못했다",
+      "reaction_class": "작용기 변환",
+      "classification_confidence": "low",
+      "classification_evidence": "형성 결합 없음 / 절단 결합 없음 (원자 매핑 기반); 매핑된 원자 사이의 결합 변화가 없다",
+      "classification_basis": "atom_mapped_bond_change",
+      "aromatic_reaction_center": null,
+      "formed_bond_types": [],
+      "broken_bond_types": [],
+      "bond_change_signature": "form:-|break:-",
+      "leaving_group_signature": null,
+      "reaction_center_atoms": [],
+      "atom_mapping_status": "available",
+      "atom_mapping_note": null,
+      "protecting_group_action": "none",
+      "protecting_group_introduced": [],
+      "protecting_group_removed": [],
+      "protecting_group_confidence": "medium",
+      "protecting_group_note": null,
+      "protecting_group_target_motif_note": null,
+      "motifs_present_in_target": [],
+      "named_reaction_candidates": [],
+      "named_reaction_top": null,
+      "named_reaction_confidence": "unknown",
+      "occurrence_step_count": 1,
+      "occurrence_step_ids": [
+        "R035-S02"
+      ],
+      "occurrence_route_ids": [
+        "R035"
+      ],
+      "occurrence_route_count": 1
+    },
+    {
+      "reaction_id": "X045",
+      "reaction_smiles": "CC(=O)Nc1ccc(OC(=O)c2ccccc2)c([N+](=O)[O-])c1>>CC(=O)Nc1ccc(OC(=O)c2ccccc2)c(N)c1",
+      "canonical_reactants": [
+        "CC(=O)Nc1ccc(OC(=O)c2ccccc2)c([N+](=O)[O-])c1"
+      ],
+      "canonical_product": "CC(=O)Nc1ccc(OC(=O)c2ccccc2)c(N)c1",
+      "template_identifier": "664f7756f7526ad6c07e82dd3b3c15f7aabccbc99837dd22105068a2cfc385b5",
+      "reaction_template": "[NH2;D1;+0:1]-[c:2]>>O=[N+;H0;D3:1](-[O-])-[c:2]",
+      "template_library_occurrence": 33350,
+      "policy_probability": 0.7480000257492065,
+      "policy_name": "uspto",
+      "model_classification": "0.0 Unrecognized",
+      "model_classification_note": "AiZynthFinder 의 반응 분류기가 유형을 인식하지 못했다",
+      "reaction_class": "작용기 변환",
+      "classification_confidence": "low",
+      "classification_evidence": "형성 결합 없음 / 절단 결합 없음 (원자 매핑 기반); 매핑된 원자 사이의 결합 변화가 없다",
+      "classification_basis": "atom_mapped_bond_change",
+      "aromatic_reaction_center": null,
+      "formed_bond_types": [],
+      "broken_bond_types": [],
+      "bond_change_signature": "form:-|break:-",
+      "leaving_group_signature": null,
+      "reaction_center_atoms": [],
+      "atom_mapping_status": "available",
+      "atom_mapping_note": null,
+      "protecting_group_action": "none",
+      "protecting_group_introduced": [],
+      "protecting_group_removed": [],
+      "protecting_group_confidence": "medium",
+      "protecting_group_note": null,
+      "protecting_group_target_motif_note": null,
+      "motifs_present_in_target": [],
+      "named_reaction_candidates": [],
+      "named_reaction_top": null,
+      "named_reaction_confidence": "unknown",
+      "occurrence_step_count": 1,
+      "occurrence_step_ids": [
+        "R035-S03"
+      ],
+      "occurrence_route_ids": [
+        "R035"
+      ],
+      "occurrence_route_count": 1
+    },
+    {
+      "reaction_id": "X046",
+      "reaction_smiles": "CC(=O)Nc1ccc(O)c([N+](=O)[O-])c1.O=C(Cl)c1ccccc1>>CC(=O)Nc1ccc(OC(=O)c2ccccc2)c([N+](=O)[O-])c1",
+      "canonical_reactants": [
+        "CC(=O)Nc1ccc(O)c([N+](=O)[O-])c1",
+        "O=C(Cl)c1ccccc1"
+      ],
+      "canonical_product": "CC(=O)Nc1ccc(OC(=O)c2ccccc2)c([N+](=O)[O-])c1",
+      "template_identifier": "17eb5934fb27c0a46a174866f863ca3583b80cbf5c003fe262d6b0228750e88e",
+      "reaction_template": "[O;D1;H0:2]=[C;H0;D3;+0:1](-[c:3])-[O;H0;D2;+0:4]-[c:5]>>Cl-[C;H0;D3;+0:1](=[O;D1;H0:2])-[c:3].[OH;D1;+0:4]-[c:5]",
+      "template_library_occurrence": 455,
+      "policy_probability": 0.7764999866485596,
+      "policy_name": "uspto",
+      "model_classification": "0.0 Unrecognized",
+      "model_classification_note": "AiZynthFinder 의 반응 분류기가 유형을 인식하지 못했다",
+      "reaction_class": "C-O 결합 형성",
+      "classification_confidence": "high",
+      "classification_evidence": "형성 결합 C-O / 절단 결합 없음 (원자 매핑 기반)",
+      "classification_basis": "atom_mapped_bond_change",
+      "aromatic_reaction_center": false,
+      "formed_bond_types": [
+        "C-O"
+      ],
+      "broken_bond_types": [],
+      "bond_change_signature": "form:C-O|break:-",
+      "leaving_group_signature": "Cl",
+      "reaction_center_atoms": [
+        9,
+        12
+      ],
+      "atom_mapping_status": "available",
+      "atom_mapping_note": null,
+      "protecting_group_action": "none",
+      "protecting_group_introduced": [],
+      "protecting_group_removed": [],
+      "protecting_group_confidence": "medium",
+      "protecting_group_note": null,
+      "protecting_group_target_motif_note": null,
+      "motifs_present_in_target": [],
+      "named_reaction_candidates": [],
+      "named_reaction_top": null,
+      "named_reaction_confidence": "unknown",
+      "occurrence_step_count": 1,
+      "occurrence_step_ids": [
+        "R035-S04"
+      ],
+      "occurrence_route_ids": [
+        "R035"
+      ],
+      "occurrence_route_count": 1
+    },
+    {
+      "reaction_id": "X047",
+      "reaction_smiles": "CC(=O)Nc1ccc(OCc2ccccc2)cc1Br>>CC(=O)Nc1ccc(O)cc1Br",
+      "canonical_reactants": [
+        "CC(=O)Nc1ccc(OCc2ccccc2)cc1Br"
+      ],
+      "canonical_product": "CC(=O)Nc1ccc(O)cc1Br",
+      "template_identifier": "69a58578a3918c6cc67c5d5ac4a9bb4396706cbfeeccebc3be07c7134dbfc78f",
+      "reaction_template": "[OH;D1;+0:2]-[c:1]>>[c:1]-[O;H0;D2;+0:2]-C-c1:c:c:c:c:c:1",
+      "template_library_occurrence": 6005,
+      "policy_probability": 0.010499999858438969,
+      "policy_name": "uspto",
+      "model_classification": "0.0 Unrecognized",
+      "model_classification_note": "AiZynthFinder 의 반응 분류기가 유형을 인식하지 못했다",
+      "reaction_class": "작용기 변환",
+      "classification_confidence": "low",
+      "classification_evidence": "형성 결합 없음 / 절단 결합 없음 (원자 매핑 기반); 매핑된 원자 사이의 결합 변화가 없다",
+      "classification_basis": "atom_mapped_bond_change",
+      "aromatic_reaction_center": null,
+      "formed_bond_types": [],
+      "broken_bond_types": [],
+      "bond_change_signature": "form:-|break:-",
+      "leaving_group_signature": null,
+      "reaction_center_atoms": [],
+      "atom_mapping_status": "available",
+      "atom_mapping_note": null,
+      "protecting_group_action": "protecting_group_removed",
+      "protecting_group_introduced": [],
+      "protecting_group_removed": [
+        "benzyl ether"
+      ],
+      "protecting_group_confidence": "medium",
+      "protecting_group_note": "보호기 motif 의 등장·소멸로 추정한 결과이며, 해당 작용기가 실제로 보호 목적으로 쓰였는지는 확인하지 않았다",
+      "protecting_group_target_motif_note": null,
+      "motifs_present_in_target": [],
+      "named_reaction_candidates": [],
+      "named_reaction_top": null,
+      "named_reaction_confidence": "unknown",
+      "occurrence_step_count": 1,
+      "occurrence_step_ids": [
+        "R036-S02"
+      ],
+      "occurrence_route_ids": [
+        "R036"
+      ],
+      "occurrence_route_count": 1
+    },
+    {
+      "reaction_id": "X048",
+      "reaction_smiles": "CC(=O)Cl.Nc1ccc(OCc2ccccc2)cc1Br>>CC(=O)Nc1ccc(OCc2ccccc2)cc1Br",
+      "canonical_reactants": [
+        "CC(=O)Cl",
+        "Nc1ccc(OCc2ccccc2)cc1Br"
+      ],
+      "canonical_product": "CC(=O)Nc1ccc(OCc2ccccc2)cc1Br",
+      "template_identifier": "b12cae7f7da913000dcdba7def39559511339ce3330a7426c5ca0d488d1da652",
+      "reaction_template": "[C:2]-[C;H0;D3;+0:1](=[O;D1;H0:3])-[NH;D2;+0:4]-[c:5]>>Cl-[C;H0;D3;+0:1](-[C:2])=[O;D1;H0:3].[NH2;D1;+0:4]-[c:5]",
+      "template_library_occurrence": 5220,
+      "policy_probability": 0.08500000089406967,
+      "policy_name": "uspto",
+      "model_classification": "0.0 Unrecognized",
+      "model_classification_note": "AiZynthFinder 의 반응 분류기가 유형을 인식하지 못했다",
+      "reaction_class": "C-N 결합 형성",
+      "classification_confidence": "high",
+      "classification_evidence": "형성 결합 C-N / 절단 결합 없음 (원자 매핑 기반)",
+      "classification_basis": "atom_mapped_bond_change",
+      "aromatic_reaction_center": false,
+      "formed_bond_types": [
+        "C-N"
+      ],
+      "broken_bond_types": [],
+      "bond_change_signature": "form:C-N|break:-",
+      "leaving_group_signature": "Cl",
+      "reaction_center_atoms": [
+        2,
+        4
+      ],
+      "atom_mapping_status": "available",
+      "atom_mapping_note": null,
+      "protecting_group_action": "none",
+      "protecting_group_introduced": [],
+      "protecting_group_removed": [],
+      "protecting_group_confidence": "medium",
+      "protecting_group_note": null,
+      "protecting_group_target_motif_note": "N-acetyl (amide) 는 목표 분자에도 들어 있어 보호기가 아니라 목표 구조의 일부로 보았다",
+      "motifs_present_in_target": [
+        "N-acetyl (amide)"
+      ],
+      "named_reaction_candidates": [],
+      "named_reaction_top": null,
+      "named_reaction_confidence": "unknown",
+      "occurrence_step_count": 1,
+      "occurrence_step_ids": [
+        "R036-S03"
+      ],
+      "occurrence_route_ids": [
+        "R036"
+      ],
+      "occurrence_route_count": 1
+    },
+    {
+      "reaction_id": "X049",
+      "reaction_smiles": "O=[N+]([O-])c1ccc(OCc2ccccc2)cc1Br>>Nc1ccc(OCc2ccccc2)cc1Br",
+      "canonical_reactants": [
+        "O=[N+]([O-])c1ccc(OCc2ccccc2)cc1Br"
+      ],
+      "canonical_product": "Nc1ccc(OCc2ccccc2)cc1Br",
+      "template_identifier": "42a738aca4ab2298731929ab08534a56f3cdf89361df00adccbbda9a0557b273",
+      "reaction_template": "[C:7]-[#8:6]-[c:5]1:[c:4]:[c:3]:[c:2](-[NH2;D1;+0:1]):[c:9]:[c:8]:1>>O=[N+;H0;D3:1](-[O-])-[c:2]1:[c:3]:[c:4]:[c:5](-[#8:6]-[C:7]):[c:8]:[c:9]:1",
+      "template_library_occurrence": 3763,
+      "policy_probability": 0.3871999979019165,
+      "policy_name": "uspto",
+      "model_classification": "0.0 Unrecognized",
+      "model_classification_note": "AiZynthFinder 의 반응 분류기가 유형을 인식하지 못했다",
+      "reaction_class": "작용기 변환",
+      "classification_confidence": "low",
+      "classification_evidence": "형성 결합 없음 / 절단 결합 없음 (원자 매핑 기반); 매핑된 원자 사이의 결합 변화가 없다",
+      "classification_basis": "atom_mapped_bond_change",
+      "aromatic_reaction_center": null,
+      "formed_bond_types": [],
+      "broken_bond_types": [],
+      "bond_change_signature": "form:-|break:-",
+      "leaving_group_signature": null,
+      "reaction_center_atoms": [],
+      "atom_mapping_status": "available",
+      "atom_mapping_note": null,
+      "protecting_group_action": "none",
+      "protecting_group_introduced": [],
+      "protecting_group_removed": [],
+      "protecting_group_confidence": "medium",
+      "protecting_group_note": null,
+      "protecting_group_target_motif_note": null,
+      "motifs_present_in_target": [],
+      "named_reaction_candidates": [],
+      "named_reaction_top": null,
+      "named_reaction_confidence": "unknown",
+      "occurrence_step_count": 1,
+      "occurrence_step_ids": [
+        "R036-S04"
+      ],
+      "occurrence_route_ids": [
+        "R036"
+      ],
+      "occurrence_route_count": 1
+    },
+    {
+      "reaction_id": "X050",
+      "reaction_smiles": "O=[N+]([O-])c1ccc(F)cc1Br.OCc1ccccc1>>O=[N+]([O-])c1ccc(OCc2ccccc2)cc1Br",
+      "canonical_reactants": [
+        "O=[N+]([O-])c1ccc(F)cc1Br",
+        "OCc1ccccc1"
+      ],
+      "canonical_product": "O=[N+]([O-])c1ccc(OCc2ccccc2)cc1Br",
+      "template_identifier": "2cde0dcf08a184cfd07545c7d186ce1c5af318c28be21626ebd0fbbe4b6e3e7f",
+      "reaction_template": "[C:4]-[O;H0;D2;+0:5]-[c;H0;D3;+0:1](:[c:2]):[c:3]>>F-[c;H0;D3;+0:1](:[c:2]):[c:3].[C:4]-[OH;D1;+0:5]",
+      "template_library_occurrence": 4045,
+      "policy_probability": 0.3921999931335449,
+      "policy_name": "uspto",
+      "model_classification": "0.0 Unrecognized",
+      "model_classification_note": "AiZynthFinder 의 반응 분류기가 유형을 인식하지 못했다",
+      "reaction_class": "C-O 결합 형성",
+      "classification_confidence": "high",
+      "classification_evidence": "형성 결합 C-O / 절단 결합 없음 (원자 매핑 기반)",
+      "classification_basis": "atom_mapped_bond_change",
+      "aromatic_reaction_center": true,
+      "formed_bond_types": [
+        "C-O"
+      ],
+      "broken_bond_types": [],
+      "bond_change_signature": "form:C-O|break:-",
+      "leaving_group_signature": "F",
+      "reaction_center_atoms": [
+        8,
+        9
+      ],
+      "atom_mapping_status": "available",
+      "atom_mapping_note": null,
+      "protecting_group_action": "none",
+      "protecting_group_introduced": [],
+      "protecting_group_removed": [],
+      "protecting_group_confidence": "medium",
+      "protecting_group_note": null,
+      "protecting_group_target_motif_note": null,
+      "motifs_present_in_target": [],
+      "named_reaction_candidates": [],
+      "named_reaction_top": null,
+      "named_reaction_confidence": "unknown",
+      "occurrence_step_count": 1,
+      "occurrence_step_ids": [
+        "R036-S05"
+      ],
+      "occurrence_route_ids": [
+        "R036"
+      ],
+      "occurrence_route_count": 1
+    },
+    {
+      "reaction_id": "X051",
+      "reaction_smiles": "CC(=O)Nc1ccc(OC(=O)c2ccc(N)cc2)cc1>>CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1",
+      "canonical_reactants": [
+        "CC(=O)Nc1ccc(OC(=O)c2ccc(N)cc2)cc1"
+      ],
+      "canonical_product": "CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1",
+      "template_identifier": "5d53925ee80a51c4cd04bad6c1aa5828cada3f2184a5422b48e53c93c2dfe691",
+      "reaction_template": "[c:2]:[cH;D2;+0:1]:[c:3]>>N-[c;H0;D3;+0:1](:[c:2]):[c:3]",
+      "template_library_occurrence": 326,
+      "policy_probability": 0.00019999999494757503,
+      "policy_name": "uspto",
+      "model_classification": "0.0 Unrecognized",
+      "model_classification_note": "AiZynthFinder 의 반응 분류기가 유형을 인식하지 못했다",
+      "reaction_class": "작용기 변환",
+      "classification_confidence": "low",
+      "classification_evidence": "형성 결합 없음 / 절단 결합 없음 (원자 매핑 기반); 매핑된 원자 사이의 결합 변화가 없다",
+      "classification_basis": "atom_mapped_bond_change",
+      "aromatic_reaction_center": null,
+      "formed_bond_types": [],
+      "broken_bond_types": [],
+      "bond_change_signature": "form:-|break:-",
+      "leaving_group_signature": null,
+      "reaction_center_atoms": [],
+      "atom_mapping_status": "available",
+      "atom_mapping_note": null,
+      "protecting_group_action": "none",
+      "protecting_group_introduced": [],
+      "protecting_group_removed": [],
+      "protecting_group_confidence": "medium",
+      "protecting_group_note": null,
+      "protecting_group_target_motif_note": null,
+      "motifs_present_in_target": [],
+      "named_reaction_candidates": [],
+      "named_reaction_top": null,
+      "named_reaction_confidence": "unknown",
+      "occurrence_step_count": 1,
+      "occurrence_step_ids": [
+        "R037-S02"
+      ],
+      "occurrence_route_ids": [
+        "R037"
+      ],
+      "occurrence_route_count": 1
+    },
+    {
+      "reaction_id": "X052",
+      "reaction_smiles": "CC(=O)Nc1ccc(OC(=O)c2ccc([N+](=O)[O-])cc2)cc1>>CC(=O)Nc1ccc(OC(=O)c2ccc(N)cc2)cc1",
+      "canonical_reactants": [
+        "CC(=O)Nc1ccc(OC(=O)c2ccc([N+](=O)[O-])cc2)cc1"
+      ],
+      "canonical_product": "CC(=O)Nc1ccc(OC(=O)c2ccc(N)cc2)cc1",
+      "template_identifier": "664f7756f7526ad6c07e82dd3b3c15f7aabccbc99837dd22105068a2cfc385b5",
+      "reaction_template": "[NH2;D1;+0:1]-[c:2]>>O=[N+;H0;D3:1](-[O-])-[c:2]",
+      "template_library_occurrence": 33350,
+      "policy_probability": 0.6187000274658203,
+      "policy_name": "uspto",
+      "model_classification": "0.0 Unrecognized",
+      "model_classification_note": "AiZynthFinder 의 반응 분류기가 유형을 인식하지 못했다",
+      "reaction_class": "작용기 변환",
+      "classification_confidence": "low",
+      "classification_evidence": "형성 결합 없음 / 절단 결합 없음 (원자 매핑 기반); 매핑된 원자 사이의 결합 변화가 없다",
+      "classification_basis": "atom_mapped_bond_change",
+      "aromatic_reaction_center": null,
+      "formed_bond_types": [],
+      "broken_bond_types": [],
+      "bond_change_signature": "form:-|break:-",
+      "leaving_group_signature": null,
+      "reaction_center_atoms": [],
+      "atom_mapping_status": "available",
+      "atom_mapping_note": null,
+      "protecting_group_action": "none",
+      "protecting_group_introduced": [],
+      "protecting_group_removed": [],
+      "protecting_group_confidence": "medium",
+      "protecting_group_note": null,
+      "protecting_group_target_motif_note": null,
+      "motifs_present_in_target": [],
+      "named_reaction_candidates": [],
+      "named_reaction_top": null,
+      "named_reaction_confidence": "unknown",
+      "occurrence_step_count": 1,
+      "occurrence_step_ids": [
+        "R037-S03"
+      ],
+      "occurrence_route_ids": [
+        "R037"
+      ],
+      "occurrence_route_count": 1
+    },
+    {
+      "reaction_id": "X053",
+      "reaction_smiles": "CC(=O)OC(C)=O.Nc1ccc(OC(=O)c2ccc([N+](=O)[O-])cc2)cc1>>CC(=O)Nc1ccc(OC(=O)c2ccc([N+](=O)[O-])cc2)cc1",
+      "canonical_reactants": [
+        "CC(=O)OC(C)=O",
+        "Nc1ccc(OC(=O)c2ccc([N+](=O)[O-])cc2)cc1"
+      ],
+      "canonical_product": "CC(=O)Nc1ccc(OC(=O)c2ccc([N+](=O)[O-])cc2)cc1",
+      "template_identifier": "0369ae539e46c014412d711fd0eb800c91672a02053a9e5c2c96588fde89fc9e",
+      "reaction_template": "[C;D1;H3:2]-[C;H0;D3;+0:1](=[O;D1;H0:3])-[NH;D2;+0:4]-[c:5]>>C-C(=O)-O-[C;H0;D3;+0:1](-[C;D1;H3:2])=[O;D1;H0:3].[NH2;D1;+0:4]-[c:5]",
+      "template_library_occurrence": 1706,
+      "policy_probability": 0.007199999876320362,
+      "policy_name": "uspto",
+      "model_classification": "0.0 Unrecognized",
+      "model_classification_note": "AiZynthFinder 의 반응 분류기가 유형을 인식하지 못했다",
+      "reaction_class": "C-N 결합 형성",
+      "classification_confidence": "high",
+      "classification_evidence": "형성 결합 C-N / 절단 결합 없음 (원자 매핑 기반)",
+      "classification_basis": "atom_mapped_bond_change",
+      "aromatic_reaction_center": false,
+      "formed_bond_types": [
+        "C-N"
+      ],
+      "broken_bond_types": [],
+      "bond_change_signature": "form:C-N|break:-",
+      "leaving_group_signature": "O",
+      "reaction_center_atoms": [
+        2,
+        4
+      ],
+      "atom_mapping_status": "available",
+      "atom_mapping_note": null,
+      "protecting_group_action": "none",
+      "protecting_group_introduced": [],
+      "protecting_group_removed": [],
+      "protecting_group_confidence": "medium",
+      "protecting_group_note": null,
+      "protecting_group_target_motif_note": "N-acetyl (amide) 는 목표 분자에도 들어 있어 보호기가 아니라 목표 구조의 일부로 보았다",
+      "motifs_present_in_target": [
+        "N-acetyl (amide)"
+      ],
+      "named_reaction_candidates": [],
+      "named_reaction_top": null,
+      "named_reaction_confidence": "unknown",
+      "occurrence_step_count": 1,
+      "occurrence_step_ids": [
+        "R037-S04"
+      ],
+      "occurrence_route_ids": [
+        "R037"
+      ],
+      "occurrence_route_count": 1
+    },
+    {
+      "reaction_id": "X054",
+      "reaction_smiles": "Nc1ccc(O)cc1.O=C(O)c1ccc([N+](=O)[O-])cc1>>Nc1ccc(OC(=O)c2ccc([N+](=O)[O-])cc2)cc1",
+      "canonical_reactants": [
+        "Nc1ccc(O)cc1",
+        "O=C(O)c1ccc([N+](=O)[O-])cc1"
+      ],
+      "canonical_product": "Nc1ccc(OC(=O)c2ccc([N+](=O)[O-])cc2)cc1",
+      "template_identifier": "4af293754194d4293822dac15dffac886aafe5cce7291212bae7605614f9968a",
+      "reaction_template": "[O;D1;H0:4]=[C:5]-[O;H0;D2;+0:6]-[c;H0;D3;+0:1](:[c:2]):[c:3]>>O-[c;H0;D3;+0:1](:[c:2]):[c:3].[O;D1;H0:4]=[C:5]-[OH;D1;+0:6]",
+      "template_library_occurrence": 737,
+      "policy_probability": 0.7120000123977661,
+      "policy_name": "uspto",
+      "model_classification": "0.0 Unrecognized",
+      "model_classification_note": "AiZynthFinder 의 반응 분류기가 유형을 인식하지 못했다",
+      "reaction_class": "C-O 결합 형성",
+      "classification_confidence": "high",
+      "classification_evidence": "형성 결합 C-O / 절단 결합 없음 (원자 매핑 기반)",
+      "classification_basis": "atom_mapped_bond_change",
+      "aromatic_reaction_center": true,
+      "formed_bond_types": [
+        "C-O"
+      ],
+      "broken_bond_types": [],
+      "bond_change_signature": "form:C-O|break:-",
+      "leaving_group_signature": "O",
+      "reaction_center_atoms": [
+        8,
+        9
+      ],
+      "atom_mapping_status": "available",
+      "atom_mapping_note": null,
+      "protecting_group_action": "none",
+      "protecting_group_introduced": [],
+      "protecting_group_removed": [],
+      "protecting_group_confidence": "medium",
+      "protecting_group_note": null,
+      "protecting_group_target_motif_note": null,
+      "motifs_present_in_target": [],
+      "named_reaction_candidates": [],
+      "named_reaction_top": null,
+      "named_reaction_confidence": "unknown",
+      "occurrence_step_count": 1,
+      "occurrence_step_ids": [
+        "R037-S05"
+      ],
+      "occurrence_route_ids": [
+        "R037"
+      ],
+      "occurrence_route_count": 1
+    },
+    {
+      "reaction_id": "X055",
+      "reaction_smiles": "CC(=O)Nc1ccc(OC(=O)c2ccccc2N)cc1>>CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1",
+      "canonical_reactants": [
+        "CC(=O)Nc1ccc(OC(=O)c2ccccc2N)cc1"
+      ],
+      "canonical_product": "CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1",
+      "template_identifier": "5d53925ee80a51c4cd04bad6c1aa5828cada3f2184a5422b48e53c93c2dfe691",
+      "reaction_template": "[c:2]:[cH;D2;+0:1]:[c:3]>>N-[c;H0;D3;+0:1](:[c:2]):[c:3]",
+      "template_library_occurrence": 326,
+      "policy_probability": 0.00019999999494757503,
+      "policy_name": "uspto",
+      "model_classification": "0.0 Unrecognized",
+      "model_classification_note": "AiZynthFinder 의 반응 분류기가 유형을 인식하지 못했다",
+      "reaction_class": "작용기 변환",
+      "classification_confidence": "low",
+      "classification_evidence": "형성 결합 없음 / 절단 결합 없음 (원자 매핑 기반); 매핑된 원자 사이의 결합 변화가 없다",
+      "classification_basis": "atom_mapped_bond_change",
+      "aromatic_reaction_center": null,
+      "formed_bond_types": [],
+      "broken_bond_types": [],
+      "bond_change_signature": "form:-|break:-",
+      "leaving_group_signature": null,
+      "reaction_center_atoms": [],
+      "atom_mapping_status": "available",
+      "atom_mapping_note": null,
+      "protecting_group_action": "none",
+      "protecting_group_introduced": [],
+      "protecting_group_removed": [],
+      "protecting_group_confidence": "medium",
+      "protecting_group_note": null,
+      "protecting_group_target_motif_note": null,
+      "motifs_present_in_target": [],
+      "named_reaction_candidates": [],
+      "named_reaction_top": null,
+      "named_reaction_confidence": "unknown",
+      "occurrence_step_count": 1,
+      "occurrence_step_ids": [
+        "R038-S02"
+      ],
+      "occurrence_route_ids": [
+        "R038"
+      ],
+      "occurrence_route_count": 1
+    },
+    {
+      "reaction_id": "X056",
+      "reaction_smiles": "CC(=O)Nc1ccc(OC(=O)c2ccccc2[N+](=O)[O-])cc1>>CC(=O)Nc1ccc(OC(=O)c2ccccc2N)cc1",
+      "canonical_reactants": [
+        "CC(=O)Nc1ccc(OC(=O)c2ccccc2[N+](=O)[O-])cc1"
+      ],
+      "canonical_product": "CC(=O)Nc1ccc(OC(=O)c2ccccc2N)cc1",
+      "template_identifier": "664f7756f7526ad6c07e82dd3b3c15f7aabccbc99837dd22105068a2cfc385b5",
+      "reaction_template": "[NH2;D1;+0:1]-[c:2]>>O=[N+;H0;D3:1](-[O-])-[c:2]",
+      "template_library_occurrence": 33350,
+      "policy_probability": 0.3776000142097473,
+      "policy_name": "uspto",
+      "model_classification": "0.0 Unrecognized",
+      "model_classification_note": "AiZynthFinder 의 반응 분류기가 유형을 인식하지 못했다",
+      "reaction_class": "작용기 변환",
+      "classification_confidence": "low",
+      "classification_evidence": "형성 결합 없음 / 절단 결합 없음 (원자 매핑 기반); 매핑된 원자 사이의 결합 변화가 없다",
+      "classification_basis": "atom_mapped_bond_change",
+      "aromatic_reaction_center": null,
+      "formed_bond_types": [],
+      "broken_bond_types": [],
+      "bond_change_signature": "form:-|break:-",
+      "leaving_group_signature": null,
+      "reaction_center_atoms": [],
+      "atom_mapping_status": "available",
+      "atom_mapping_note": null,
+      "protecting_group_action": "none",
+      "protecting_group_introduced": [],
+      "protecting_group_removed": [],
+      "protecting_group_confidence": "medium",
+      "protecting_group_note": null,
+      "protecting_group_target_motif_note": null,
+      "motifs_present_in_target": [],
+      "named_reaction_candidates": [],
+      "named_reaction_top": null,
+      "named_reaction_confidence": "unknown",
+      "occurrence_step_count": 1,
+      "occurrence_step_ids": [
+        "R038-S03"
+      ],
+      "occurrence_route_ids": [
+        "R038"
+      ],
+      "occurrence_route_count": 1
+    },
+    {
+      "reaction_id": "X057",
+      "reaction_smiles": "CC(=O)Cl.Nc1ccc(OC(=O)c2ccccc2[N+](=O)[O-])cc1>>CC(=O)Nc1ccc(OC(=O)c2ccccc2[N+](=O)[O-])cc1",
+      "canonical_reactants": [
+        "CC(=O)Cl",
+        "Nc1ccc(OC(=O)c2ccccc2[N+](=O)[O-])cc1"
+      ],
+      "canonical_product": "CC(=O)Nc1ccc(OC(=O)c2ccccc2[N+](=O)[O-])cc1",
+      "template_identifier": "b12cae7f7da913000dcdba7def39559511339ce3330a7426c5ca0d488d1da652",
+      "reaction_template": "[C:2]-[C;H0;D3;+0:1](=[O;D1;H0:3])-[NH;D2;+0:4]-[c:5]>>Cl-[C;H0;D3;+0:1](-[C:2])=[O;D1;H0:3].[NH2;D1;+0:4]-[c:5]",
+      "template_library_occurrence": 5220,
+      "policy_probability": 0.028300000354647636,
+      "policy_name": "uspto",
+      "model_classification": "0.0 Unrecognized",
+      "model_classification_note": "AiZynthFinder 의 반응 분류기가 유형을 인식하지 못했다",
+      "reaction_class": "C-N 결합 형성",
+      "classification_confidence": "high",
+      "classification_evidence": "형성 결합 C-N / 절단 결합 없음 (원자 매핑 기반)",
+      "classification_basis": "atom_mapped_bond_change",
+      "aromatic_reaction_center": false,
+      "formed_bond_types": [
+        "C-N"
+      ],
+      "broken_bond_types": [],
+      "bond_change_signature": "form:C-N|break:-",
+      "leaving_group_signature": "Cl",
+      "reaction_center_atoms": [
+        2,
+        4
+      ],
+      "atom_mapping_status": "available",
+      "atom_mapping_note": null,
+      "protecting_group_action": "none",
+      "protecting_group_introduced": [],
+      "protecting_group_removed": [],
+      "protecting_group_confidence": "medium",
+      "protecting_group_note": null,
+      "protecting_group_target_motif_note": "N-acetyl (amide) 는 목표 분자에도 들어 있어 보호기가 아니라 목표 구조의 일부로 보았다",
+      "motifs_present_in_target": [
+        "N-acetyl (amide)"
+      ],
+      "named_reaction_candidates": [],
+      "named_reaction_top": null,
+      "named_reaction_confidence": "unknown",
+      "occurrence_step_count": 1,
+      "occurrence_step_ids": [
+        "R038-S04"
+      ],
+      "occurrence_route_ids": [
+        "R038"
+      ],
+      "occurrence_route_count": 1
+    },
+    {
+      "reaction_id": "X058",
+      "reaction_smiles": "Nc1ccc(O)cc1.O=C(O)c1ccccc1[N+](=O)[O-]>>Nc1ccc(OC(=O)c2ccccc2[N+](=O)[O-])cc1",
+      "canonical_reactants": [
+        "Nc1ccc(O)cc1",
+        "O=C(O)c1ccccc1[N+](=O)[O-]"
+      ],
+      "canonical_product": "Nc1ccc(OC(=O)c2ccccc2[N+](=O)[O-])cc1",
+      "template_identifier": "4af293754194d4293822dac15dffac886aafe5cce7291212bae7605614f9968a",
+      "reaction_template": "[O;D1;H0:4]=[C:5]-[O;H0;D2;+0:6]-[c;H0;D3;+0:1](:[c:2]):[c:3]>>O-[c;H0;D3;+0:1](:[c:2]):[c:3].[O;D1;H0:4]=[C:5]-[OH;D1;+0:6]",
+      "template_library_occurrence": 737,
+      "policy_probability": 0.6195999979972839,
+      "policy_name": "uspto",
+      "model_classification": "0.0 Unrecognized",
+      "model_classification_note": "AiZynthFinder 의 반응 분류기가 유형을 인식하지 못했다",
+      "reaction_class": "C-O 결합 형성",
+      "classification_confidence": "high",
+      "classification_evidence": "형성 결합 C-O / 절단 결합 없음 (원자 매핑 기반)",
+      "classification_basis": "atom_mapped_bond_change",
+      "aromatic_reaction_center": true,
+      "formed_bond_types": [
+        "C-O"
+      ],
+      "broken_bond_types": [],
+      "bond_change_signature": "form:C-O|break:-",
+      "leaving_group_signature": "O",
+      "reaction_center_atoms": [
+        8,
+        9
+      ],
+      "atom_mapping_status": "available",
+      "atom_mapping_note": null,
+      "protecting_group_action": "none",
+      "protecting_group_introduced": [],
+      "protecting_group_removed": [],
+      "protecting_group_confidence": "medium",
+      "protecting_group_note": null,
+      "protecting_group_target_motif_note": null,
+      "motifs_present_in_target": [],
+      "named_reaction_candidates": [],
+      "named_reaction_top": null,
+      "named_reaction_confidence": "unknown",
+      "occurrence_step_count": 1,
+      "occurrence_step_ids": [
+        "R038-S05"
+      ],
+      "occurrence_route_ids": [
+        "R038"
+      ],
+      "occurrence_route_count": 1
+    },
+    {
+      "reaction_id": "X059",
+      "reaction_smiles": "CC(=O)Nc1ccc(OC(=O)c2cccc(N)c2)cc1>>CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1",
+      "canonical_reactants": [
+        "CC(=O)Nc1ccc(OC(=O)c2cccc(N)c2)cc1"
+      ],
+      "canonical_product": "CC(=O)Nc1ccc(OC(=O)c2ccccc2)cc1",
+      "template_identifier": "5d53925ee80a51c4cd04bad6c1aa5828cada3f2184a5422b48e53c93c2dfe691",
+      "reaction_template": "[c:2]:[cH;D2;+0:1]:[c:3]>>N-[c;H0;D3;+0:1](:[c:2]):[c:3]",
+      "template_library_occurrence": 326,
+      "policy_probability": 0.00019999999494757503,
+      "policy_name": "uspto",
+      "model_classification": "0.0 Unrecognized",
+      "model_classification_note": "AiZynthFinder 의 반응 분류기가 유형을 인식하지 못했다",
+      "reaction_class": "작용기 변환",
+      "classification_confidence": "low",
+      "classification_evidence": "형성 결합 없음 / 절단 결합 없음 (원자 매핑 기반); 매핑된 원자 사이의 결합 변화가 없다",
+      "classification_basis": "atom_mapped_bond_change",
+      "aromatic_reaction_center": null,
+      "formed_bond_types": [],
+      "broken_bond_types": [],
+      "bond_change_signature": "form:-|break:-",
+      "leaving_group_signature": null,
+      "reaction_center_atoms": [],
+      "atom_mapping_status": "available",
+      "atom_mapping_note": null,
+      "protecting_group_action": "none",
+      "protecting_group_introduced": [],
+      "protecting_group_removed": [],
+      "protecting_group_confidence": "medium",
+      "protecting_group_note": null,
+      "protecting_group_target_motif_note": null,
+      "motifs_present_in_target": [],
+      "named_reaction_candidates": [],
+      "named_reaction_top": null,
+      "named_reaction_confidence": "unknown",
+      "occurrence_step_count": 1,
+      "occurrence_step_ids": [
+        "R039-S02"
+      ],
+      "occurrence_route_ids": [
+        "R039"
+      ],
+      "occurrence_route_count": 1
+    },
+    {
+      "reaction_id": "X060",
+      "reaction_smiles": "CC(=O)Nc1ccc(OC(=O)c2cccc([N+](=O)[O-])c2)cc1>>CC(=O)Nc1ccc(OC(=O)c2cccc(N)c2)cc1",
+      "canonical_reactants": [
+        "CC(=O)Nc1ccc(OC(=O)c2cccc([N+](=O)[O-])c2)cc1"
+      ],
+      "canonical_product": "CC(=O)Nc1ccc(OC(=O)c2cccc(N)c2)cc1",
+      "template_identifier": "664f7756f7526ad6c07e82dd3b3c15f7aabccbc99837dd22105068a2cfc385b5",
+      "reaction_template": "[NH2;D1;+0:1]-[c:2]>>O=[N+;H0;D3:1](-[O-])-[c:2]",
+      "template_library_occurrence": 33350,
+      "policy_probability": 0.6032999753952026,
+      "policy_name": "uspto",
+      "model_classification": "0.0 Unrecognized",
+      "model_classification_note": "AiZynthFinder 의 반응 분류기가 유형을 인식하지 못했다",
+      "reaction_class": "작용기 변환",
+      "classification_confidence": "low",
+      "classification_evidence": "형성 결합 없음 / 절단 결합 없음 (원자 매핑 기반); 매핑된 원자 사이의 결합 변화가 없다",
+      "classification_basis": "atom_mapped_bond_change",
+      "aromatic_reaction_center": null,
+      "formed_bond_types": [],
+      "broken_bond_types": [],
+      "bond_change_signature": "form:-|break:-",
+      "leaving_group_signature": null,
+      "reaction_center_atoms": [],
+      "atom_mapping_status": "available",
+      "atom_mapping_note": null,
+      "protecting_group_action": "none",
+      "protecting_group_introduced": [],
+      "protecting_group_removed": [],
+      "protecting_group_confidence": "medium",
+      "protecting_group_note": null,
+      "protecting_group_target_motif_note": null,
+      "motifs_present_in_target": [],
+      "named_reaction_candidates": [],
+      "named_reaction_top": null,
+      "named_reaction_confidence": "unknown",
+      "occurrence_step_count": 1,
+      "occurrence_step_ids": [
+        "R039-S03"
+      ],
+      "occurrence_route_ids": [
+        "R039"
+      ],
+      "occurrence_route_count": 1
+    },
+    {
+      "reaction_id": "X061",
+      "reaction_smiles": "CC(=O)OC(C)=O.Nc1ccc(OC(=O)c2cccc([N+](=O)[O-])c2)cc1>>CC(=O)Nc1ccc(OC(=O)c2cccc([N+](=O)[O-])c2)cc1",
+      "canonical_reactants": [
+        "CC(=O)OC(C)=O",
+        "Nc1ccc(OC(=O)c2cccc([N+](=O)[O-])c2)cc1"
+      ],
+      "canonical_product": "CC(=O)Nc1ccc(OC(=O)c2cccc([N+](=O)[O-])c2)cc1",
+      "template_identifier": "0369ae539e46c014412d711fd0eb800c91672a02053a9e5c2c96588fde89fc9e",
+      "reaction_template": "[C;D1;H3:2]-[C;H0;D3;+0:1](=[O;D1;H0:3])-[NH;D2;+0:4]-[c:5]>>C-C(=O)-O-[C;H0;D3;+0:1](-[C;D1;H3:2])=[O;D1;H0:3].[NH2;D1;+0:4]-[c:5]",
+      "template_library_occurrence": 1706,
+      "policy_probability": 0.04340000078082085,
+      "policy_name": "uspto",
+      "model_classification": "0.0 Unrecognized",
+      "model_classification_note": "AiZynthFinder 의 반응 분류기가 유형을 인식하지 못했다",
+      "reaction_class": "C-N 결합 형성",
+      "classification_confidence": "high",
+      "classification_evidence": "형성 결합 C-N / 절단 결합 없음 (원자 매핑 기반)",
+      "classification_basis": "atom_mapped_bond_change",
+      "aromatic_reaction_center": false,
+      "formed_bond_types": [
+        "C-N"
+      ],
+      "broken_bond_types": [],
+      "bond_change_signature": "form:C-N|break:-",
+      "leaving_group_signature": "O",
+      "reaction_center_atoms": [
+        2,
+        4
+      ],
+      "atom_mapping_status": "available",
+      "atom_mapping_note": null,
+      "protecting_group_action": "none",
+      "protecting_group_introduced": [],
+      "protecting_group_removed": [],
+      "protecting_group_confidence": "medium",
+      "protecting_group_note": null,
+      "protecting_group_target_motif_note": "N-acetyl (amide) 는 목표 분자에도 들어 있어 보호기가 아니라 목표 구조의 일부로 보았다",
+      "motifs_present_in_target": [
+        "N-acetyl (amide)"
+      ],
+      "named_reaction_candidates": [],
+      "named_reaction_top": null,
+      "named_reaction_confidence": "unknown",
+      "occurrence_step_count": 1,
+      "occurrence_step_ids": [
+        "R039-S04"
+      ],
+      "occurrence_route_ids": [
+        "R039"
+      ],
+      "occurrence_route_count": 1
+    },
+    {
+      "reaction_id": "X062",
+      "reaction_smiles": "Nc1ccc(O)cc1.O=C(O)c1cccc([N+](=O)[O-])c1>>Nc1ccc(OC(=O)c2cccc([N+](=O)[O-])c2)cc1",
+      "canonical_reactants": [
+        "Nc1ccc(O)cc1",
+        "O=C(O)c1cccc([N+](=O)[O-])c1"
+      ],
+      "canonical_product": "Nc1ccc(OC(=O)c2cccc([N+](=O)[O-])c2)cc1",
+      "template_identifier": "4af293754194d4293822dac15dffac886aafe5cce7291212bae7605614f9968a",
+      "reaction_template": "[O;D1;H0:4]=[C:5]-[O;H0;D2;+0:6]-[c;H0;D3;+0:1](:[c:2]):[c:3]>>O-[c;H0;D3;+0:1](:[c:2]):[c:3].[O;D1;H0:4]=[C:5]-[OH;D1;+0:6]",
+      "template_library_occurrence": 737,
+      "policy_probability": 0.44110000133514404,
+      "policy_name": "uspto",
+      "model_classification": "0.0 Unrecognized",
+      "model_classification_note": "AiZynthFinder 의 반응 분류기가 유형을 인식하지 못했다",
+      "reaction_class": "C-O 결합 형성",
+      "classification_confidence": "high",
+      "classification_evidence": "형성 결합 C-O / 절단 결합 없음 (원자 매핑 기반)",
+      "classification_basis": "atom_mapped_bond_change",
+      "aromatic_reaction_center": true,
+      "formed_bond_types": [
+        "C-O"
+      ],
+      "broken_bond_types": [],
+      "bond_change_signature": "form:C-O|break:-",
+      "leaving_group_signature": "O",
+      "reaction_center_atoms": [
+        8,
+        9
+      ],
+      "atom_mapping_status": "available",
+      "atom_mapping_note": null,
+      "protecting_group_action": "none",
+      "protecting_group_introduced": [],
+      "protecting_group_removed": [],
+      "protecting_group_confidence": "medium",
+      "protecting_group_note": null,
+      "protecting_group_target_motif_note": null,
+      "motifs_present_in_target": [],
+      "named_reaction_candidates": [],
+      "named_reaction_top": null,
+      "named_reaction_confidence": "unknown",
+      "occurrence_step_count": 1,
+      "occurrence_step_ids": [
+        "R039-S05"
+      ],
+      "occurrence_route_ids": [
+        "R039"
+      ],
+      "occurrence_route_count": 1
+    },
+    {
+      "reaction_id": "X063",
+      "reaction_smiles": "CC(=O)OCc1c2ccccc2c(COC(C)=O)c2ccccc12.Nc1ccc(O)cc1>>CC(=O)Nc1ccc(O)cc1",
+      "canonical_reactants": [
+        "CC(=O)OCc1c2ccccc2c(COC(C)=O)c2ccccc12",
+        "Nc1ccc(O)cc1"
+      ],
+      "canonical_product": "CC(=O)Nc1ccc(O)cc1",
+      "template_identifier": "5fede0872200cef18fe70cdc1888faf61e61bed5fafe22790c0a0f09ba04aec4",
+      "reaction_template": "[C;D1;H3:2]-[C;H0;D3;+0:1](=[O;D1;H0:3])-[NH;D2;+0:4]-[c:5]>>C-C(=O)-O-C-c1:c2:c:c:c:c:c:2:c(-C-O-[C;H0;D3;+0:1](-[C;D1;H3:2])=[O;D1;H0:3]):c2:c:c:c:c:c:1:2.[NH2;D1;+0:4]-[c:5]",
+      "template_library_occurrence": 6,
+      "policy_probability": 0.0010999999940395355,
+      "policy_name": "uspto",
+      "model_classification": "0.0 Unrecognized",
+      "model_classification_note": "AiZynthFinder 의 반응 분류기가 유형을 인식하지 못했다",
+      "reaction_class": "C-N 결합 형성",
+      "classification_confidence": "high",
+      "classification_evidence": "형성 결합 C-N / 절단 결합 없음 (원자 매핑 기반)",
+      "classification_basis": "atom_mapped_bond_change",
+      "aromatic_reaction_center": false,
+      "formed_bond_types": [
+        "C-N"
+      ],
+      "broken_bond_types": [],
+      "bond_change_signature": "form:C-N|break:-",
+      "leaving_group_signature": "O",
+      "reaction_center_atoms": [
+        2,
+        4
+      ],
+      "atom_mapping_status": "available",
+      "atom_mapping_note": null,
+      "protecting_group_action": "none",
+      "protecting_group_introduced": [],
+      "protecting_group_removed": [],
+      "protecting_group_confidence": "medium",
+      "protecting_group_note": null,
+      "protecting_group_target_motif_note": "N-acetyl (amide) 는 목표 분자에도 들어 있어 보호기가 아니라 목표 구조의 일부로 보았다",
+      "motifs_present_in_target": [
+        "N-acetyl (amide)"
+      ],
+      "named_reaction_candidates": [],
+      "named_reaction_top": null,
+      "named_reaction_confidence": "unknown",
+      "occurrence_step_count": 11,
+      "occurrence_step_ids": [
+        "R040-S01",
+        "R041-S01",
+        "R042-S01",
+        "R043-S01",
+        "R044-S01",
+        "R045-S01",
+        "R046-S01",
+        "R047-S01",
+        "R048-S01",
+        "R049-S01",
+        "R050-S01"
+      ],
+      "occurrence_route_ids": [
+        "R040",
+        "R041",
+        "R042",
+        "R043",
+        "R044",
+        "R045",
+        "R046",
+        "R047",
+        "R048",
+        "R049",
+        "R050"
+      ],
+      "occurrence_route_count": 11
+    },
+    {
+      "reaction_id": "X064",
+      "reaction_smiles": "CC(=O)O.CC(=O)OCc1c2ccccc2c(CBr)c2ccccc12>>CC(=O)OCc1c2ccccc2c(COC(C)=O)c2ccccc12",
+      "canonical_reactants": [
+        "CC(=O)O",
+        "CC(=O)OCc1c2ccccc2c(CBr)c2ccccc12"
+      ],
+      "canonical_product": "CC(=O)OCc1c2ccccc2c(COC(C)=O)c2ccccc12",
+      "template_identifier": "ab1b9f0e0183773d385acee0b72bb9b8271d0d8b7c7966db1457b5504444bf1b",
+      "reaction_template": "[C;D1;H3:3]-[C:4](=[O;D1;H0:5])-[O;H0;D2;+0:6]-[CH2;D2;+0:1]-[c:2]>>Br-[CH2;D2;+0:1]-[c:2].[C;D1;H3:3]-[C:4](=[O;D1;H0:5])-[OH;D1;+0:6]",
+      "template_library_occurrence": 141,
+      "policy_probability": 0.038600001484155655,
+      "policy_name": "uspto",
+      "model_classification": "0.0 Unrecognized",
+      "model_classification_note": "AiZynthFinder 의 반응 분류기가 유형을 인식하지 못했다",
+      "reaction_class": "C-O 결합 형성",
+      "classification_confidence": "high",
+      "classification_evidence": "형성 결합 C-O / 절단 결합 없음 (원자 매핑 기반)",
+      "classification_basis": "atom_mapped_bond_change",
+      "aromatic_reaction_center": false,
+      "formed_bond_types": [
+        "C-O"
+      ],
+      "broken_bond_types": [],
+      "bond_change_signature": "form:C-O|break:-",
+      "leaving_group_signature": "Br",
+      "reaction_center_atoms": [
+        12,
+        13
+      ],
+      "atom_mapping_status": "available",
+      "atom_mapping_note": null,
+      "protecting_group_action": "none",
+      "protecting_group_introduced": [],
+      "protecting_group_removed": [],
+      "protecting_group_confidence": "medium",
+      "protecting_group_note": null,
+      "protecting_group_target_motif_note": null,
+      "motifs_present_in_target": [],
+      "named_reaction_candidates": [],
+      "named_reaction_top": null,
+      "named_reaction_confidence": "unknown",
+      "occurrence_step_count": 2,
+      "occurrence_step_ids": [
+        "R040-S02",
+        "R047-S02"
+      ],
+      "occurrence_route_ids": [
+        "R040",
+        "R047"
+      ],
+      "occurrence_route_count": 2
+    },
+    {
+      "reaction_id": "X065",
+      "reaction_smiles": "BrCc1c2ccccc2c(CBr)c2ccccc12.CC(=O)O>>CC(=O)OCc1c2ccccc2c(CBr)c2ccccc12",
+      "canonical_reactants": [
+        "BrCc1c2ccccc2c(CBr)c2ccccc12",
+        "CC(=O)O"
+      ],
+      "canonical_product": "CC(=O)OCc1c2ccccc2c(CBr)c2ccccc12",
+      "template_identifier": "ab1b9f0e0183773d385acee0b72bb9b8271d0d8b7c7966db1457b5504444bf1b",
+      "reaction_template": "[C;D1;H3:3]-[C:4](=[O;D1;H0:5])-[O;H0;D2;+0:6]-[CH2;D2;+0:1]-[c:2]>>Br-[CH2;D2;+0:1]-[c:2].[C;D1;H3:3]-[C:4](=[O;D1;H0:5])-[OH;D1;+0:6]",
+      "template_library_occurrence": 141,
+      "policy_probability": 0.18449999392032623,
+      "policy_name": "uspto",
+      "model_classification": "0.0 Unrecognized",
+      "model_classification_note": "AiZynthFinder 의 반응 분류기가 유형을 인식하지 못했다",
+      "reaction_class": "C-O 결합 형성",
+      "classification_confidence": "high",
+      "classification_evidence": "형성 결합 C-O / 절단 결합 없음 (원자 매핑 기반)",
+      "classification_basis": "atom_mapped_bond_change",
+      "aromatic_reaction_center": false,
+      "formed_bond_types": [
+        "C-O"
+      ],
+      "broken_bond_types": [],
+      "bond_change_signature": "form:C-O|break:-",
+      "leaving_group_signature": "Br",
+      "reaction_center_atoms": [
+        18,
+        19
+      ],
+      "atom_mapping_status": "available",
+      "atom_mapping_note": null,
+      "protecting_group_action": "none",
+      "protecting_group_introduced": [],
+      "protecting_group_removed": [],
+      "protecting_group_confidence": "medium",
+      "protecting_group_note": null,
+      "protecting_group_target_motif_note": null,
+      "motifs_present_in_target": [],
+      "named_reaction_candidates": [],
+      "named_reaction_top": null,
+      "named_reaction_confidence": "unknown",
+      "occurrence_step_count": 1,
+      "occurrence_step_ids": [
+        "R040-S03"
+      ],
+      "occurrence_route_ids": [
+        "R040"
+      ],
+      "occurrence_route_count": 1
+    },
+    {
+      "reaction_id": "X066",
+      "reaction_smiles": "CC(=O)OC(C)=O.CC(=O)OCc1c2ccccc2c(CO)c2ccccc12>>CC(=O)OCc1c2ccccc2c(COC(C)=O)c2ccccc12",
+      "canonical_reactants": [
+        "CC(=O)OC(C)=O",
+        "CC(=O)OCc1c2ccccc2c(CO)c2ccccc12"
+      ],
+      "canonical_product": "CC(=O)OCc1c2ccccc2c(COC(C)=O)c2ccccc12",
+      "template_identifier": "f388b9ae68760cceebac1ffb451da0d99ece81faca55723aee198c8da8b813f3",
+      "reaction_template": "[C:4]-[O;H0;D2;+0:5]-[C;H0;D3;+0:1](-[C;D1;H3:2])=[O;D1;H0:3]>>C-C(=O)-O-[C;H0;D3;+0:1](-[C;D1;H3:2])=[O;D1;H0:3].[C:4]-[OH;D1;+0:5]",
+      "template_library_occurrence": 2220,
+      "policy_probability": 0.27889999747276306,
+      "policy_name": "uspto",
+      "model_classification": "0.0 Unrecognized",
+      "model_classification_note": "AiZynthFinder 의 반응 분류기가 유형을 인식하지 못했다",
+      "reaction_class": "C-O 결합 형성",
+      "classification_confidence": "high",
+      "classification_evidence": "형성 결합 C-O / 절단 결합 없음 (원자 매핑 기반)",
+      "classification_basis": "atom_mapped_bond_change",
+      "aromatic_reaction_center": false,
+      "formed_bond_types": [
+        "C-O"
+      ],
+      "broken_bond_types": [],
+      "bond_change_signature": "form:C-O|break:-",
+      "leaving_group_signature": "O",
+      "reaction_center_atoms": [
+        2,
+        12
+      ],
+      "atom_mapping_status": "available",
+      "atom_mapping_note": null,
+      "protecting_group_action": "protecting_group_removed",
+      "protecting_group_introduced": [],
+      "protecting_group_removed": [
+        "benzyl ether"
+      ],
+      "protecting_group_confidence": "medium",
+      "protecting_group_note": "보호기 motif 의 등장·소멸로 추정한 결과이며, 해당 작용기가 실제로 보호 목적으로 쓰였는지는 확인하지 않았다",
+      "protecting_group_target_motif_note": null,
+      "motifs_present_in_target": [],
+      "named_reaction_candidates": [],
+      "named_reaction_top": null,
+      "named_reaction_confidence": "unknown",
+      "occurrence_step_count": 4,
+      "occurrence_step_ids": [
+        "R041-S02",
+        "R043-S02",
+        "R045-S02",
+        "R049-S02"
+      ],
+      "occurrence_route_ids": [
+        "R041",
+        "R043",
+        "R045",
+        "R049"
+      ],
+      "occurrence_route_count": 4
+    },
+    {
+      "reaction_id": "X067",
+      "reaction_smiles": "CC(=O)OCc1c2ccccc2c(C=O)c2ccccc12>>CC(=O)OCc1c2ccccc2c(CO)c2ccccc12",
+      "canonical_reactants": [
+        "CC(=O)OCc1c2ccccc2c(C=O)c2ccccc12"
+      ],
+      "canonical_product": "CC(=O)OCc1c2ccccc2c(CO)c2ccccc12",
+      "template_identifier": "5168419636a1f679b83d61fc353e455085e43b6460777dfdc0e4fbcd717e2b61",
+      "reaction_template": "[OH;D1;+0:1]-[CH2;D2;+0:2]-[c:3]>>[O;H0;D1;+0:1]=[CH;D2;+0:2]-[c:3]",
+      "template_library_occurrence": 3261,
+      "policy_probability": 0.1712999939918518,
+      "policy_name": "uspto",
+      "model_classification": "0.0 Unrecognized",
+      "model_classification_note": "AiZynthFinder 의 반응 분류기가 유형을 인식하지 못했다",
+      "reaction_class": "작용기 변환",
+      "classification_confidence": "low",
+      "classification_evidence": "형성 결합 없음 / 절단 결합 없음 (원자 매핑 기반); 매핑된 원자 사이의 결합 변화가 없다",
+      "classification_basis": "atom_mapped_bond_change",
+      "aromatic_reaction_center": false,
+      "formed_bond_types": [],
+      "broken_bond_types": [],
+      "bond_change_signature": "form:-|break:-",
+      "leaving_group_signature": "-",
+      "reaction_center_atoms": [
+        12,
+        13
+      ],
+      "atom_mapping_status": "available",
+      "atom_mapping_note": null,
+      "protecting_group_action": "protecting_group_introduced",
+      "protecting_group_introduced": [
+        "benzyl ether"
+      ],
+      "protecting_group_removed": [],
+      "protecting_group_confidence": "medium",
+      "protecting_group_note": "보호기 motif 의 등장·소멸로 추정한 결과이며, 해당 작용기가 실제로 보호 목적으로 쓰였는지는 확인하지 않았다",
+      "protecting_group_target_motif_note": null,
+      "motifs_present_in_target": [],
+      "named_reaction_candidates": [],
+      "named_reaction_top": null,
+      "named_reaction_confidence": "unknown",
+      "occurrence_step_count": 6,
+      "occurrence_step_ids": [
+        "R041-S03",
+        "R042-S03",
+        "R043-S03",
+        "R044-S03",
+        "R049-S03",
+        "R050-S03"
+      ],
+      "occurrence_route_ids": [
+        "R041",
+        "R042",
+        "R043",
+        "R044",
+        "R049",
+        "R050"
+      ],
+      "occurrence_route_count": 6
+    },
+    {
+      "reaction_id": "X068",
+      "reaction_smiles": "CC(=O)OC(C)=O.O=Cc1c2ccccc2c(CO)c2ccccc12>>CC(=O)OCc1c2ccccc2c(C=O)c2ccccc12",
+      "canonical_reactants": [
+        "CC(=O)OC(C)=O",
+        "O=Cc1c2ccccc2c(CO)c2ccccc12"
+      ],
+      "canonical_product": "CC(=O)OCc1c2ccccc2c(C=O)c2ccccc12",
+      "template_identifier": "f388b9ae68760cceebac1ffb451da0d99ece81faca55723aee198c8da8b813f3",
+      "reaction_template": "[C:4]-[O;H0;D2;+0:5]-[C;H0;D3;+0:1](-[C;D1;H3:2])=[O;D1;H0:3]>>C-C(=O)-O-[C;H0;D3;+0:1](-[C;D1;H3:2])=[O;D1;H0:3].[C:4]-[OH;D1;+0:5]",
+      "template_library_occurrence": 2220,
+      "policy_probability": 0.3111000061035156,
+      "policy_name": "uspto",
+      "model_classification": "0.0 Unrecognized",
+      "model_classification_note": "AiZynthFinder 의 반응 분류기가 유형을 인식하지 못했다",
+      "reaction_class": "C-O 결합 형성",
+      "classification_confidence": "high",
+      "classification_evidence": "형성 결합 C-O / 절단 결합 없음 (원자 매핑 기반)",
+      "classification_basis": "atom_mapped_bond_change",
+      "aromatic_reaction_center": false,
+      "formed_bond_types": [
+        "C-O"
+      ],
+      "broken_bond_types": [],
+      "bond_change_signature": "form:C-O|break:-",
+      "leaving_group_signature": "O",
+      "reaction_center_atoms": [
+        19,
+        20
+      ],
+      "atom_mapping_status": "available",
+      "atom_mapping_note": null,
+      "protecting_group_action": "protecting_group_removed",
+      "protecting_group_introduced": [],
+      "protecting_group_removed": [
+        "benzyl ether"
+      ],
+      "protecting_group_confidence": "medium",
+      "protecting_group_note": "보호기 motif 의 등장·소멸로 추정한 결과이며, 해당 작용기가 실제로 보호 목적으로 쓰였는지는 확인하지 않았다",
+      "protecting_group_target_motif_note": null,
+      "motifs_present_in_target": [],
+      "named_reaction_candidates": [],
+      "named_reaction_top": null,
+      "named_reaction_confidence": "unknown",
+      "occurrence_step_count": 4,
+      "occurrence_step_ids": [
+        "R041-S04",
+        "R042-S04",
+        "R043-S04",
+        "R044-S04"
+      ],
+      "occurrence_route_ids": [
+        "R041",
+        "R042",
+        "R043",
+        "R044"
+      ],
+      "occurrence_route_count": 4
+    },
+    {
+      "reaction_id": "X069",
+      "reaction_smiles": "CC(=O)OCc1c2ccccc2c(CO)c2ccccc12.CCOC(C)=O>>CC(=O)OCc1c2ccccc2c(COC(C)=O)c2ccccc12",
+      "canonical_reactants": [
+        "CC(=O)OCc1c2ccccc2c(CO)c2ccccc12",
+        "CCOC(C)=O"
+      ],
+      "canonical_product": "CC(=O)OCc1c2ccccc2c(COC(C)=O)c2ccccc12",
+      "template_identifier": "34cc28e6c9adb65bc6b4bce88a8d39534c8535e5d655fe7a445d2892c896c583",
+      "reaction_template": "[C:2]-[C;H0;D3;+0:1](=[O;D1;H0:3])-[O;H0;D2;+0:5]-[C:4]>>C-C-O-[C;H0;D3;+0:1](-[C:2])=[O;D1;H0:3].[C:4]-[OH;D1;+0:5]",
+      "template_library_occurrence": 165,
+      "policy_probability": 0.027899999171495438,
+      "policy_name": "uspto",
+      "model_classification": "0.0 Unrecognized",
+      "model_classification_note": "AiZynthFinder 의 반응 분류기가 유형을 인식하지 못했다",
+      "reaction_class": "C-O 결합 형성",
+      "classification_confidence": "high",
+      "classification_evidence": "형성 결합 C-O / 절단 결합 없음 (원자 매핑 기반)",
+      "classification_basis": "atom_mapped_bond_change",
+      "aromatic_reaction_center": false,
+      "formed_bond_types": [
+        "C-O"
+      ],
+      "broken_bond_types": [],
+      "bond_change_signature": "form:C-O|break:-",
+      "leaving_group_signature": "O",
+      "reaction_center_atoms": [
+        2,
+        12
+      ],
+      "atom_mapping_status": "available",
+      "atom_mapping_note": null,
+      "protecting_group_action": "protecting_group_removed",
+      "protecting_group_introduced": [],
+      "protecting_group_removed": [
+        "benzyl ether"
+      ],
+      "protecting_group_confidence": "medium",
+      "protecting_group_note": "보호기 motif 의 등장·소멸로 추정한 결과이며, 해당 작용기가 실제로 보호 목적으로 쓰였는지는 확인하지 않았다",
+      "protecting_group_target_motif_note": null,
+      "motifs_present_in_target": [],
+      "named_reaction_candidates": [],
+      "named_reaction_top": null,
+      "named_reaction_confidence": "unknown",
+      "occurrence_step_count": 4,
+      "occurrence_step_ids": [
+        "R042-S02",
+        "R044-S02",
+        "R048-S02",
+        "R050-S02"
+      ],
+      "occurrence_route_ids": [
+        "R042",
+        "R044",
+        "R048",
+        "R050"
+      ],
+      "occurrence_route_count": 4
+    },
+    {
+      "reaction_id": "X070",
+      "reaction_smiles": "O=Cc1c2ccccc2c(C=O)c2ccccc12>>O=Cc1c2ccccc2c(CO)c2ccccc12",
+      "canonical_reactants": [
+        "O=Cc1c2ccccc2c(C=O)c2ccccc12"
+      ],
+      "canonical_product": "O=Cc1c2ccccc2c(CO)c2ccccc12",
+      "template_identifier": "5168419636a1f679b83d61fc353e455085e43b6460777dfdc0e4fbcd717e2b61",
+      "reaction_template": "[OH;D1;+0:1]-[CH2;D2;+0:2]-[c:3]>>[O;H0;D1;+0:1]=[CH;D2;+0:2]-[c:3]",
+      "template_library_occurrence": 3261,
+      "policy_probability": 0.12189999967813492,
+      "policy_name": "uspto",
+      "model_classification": "0.0 Unrecognized",
+      "model_classification_note": "AiZynthFinder 의 반응 분류기가 유형을 인식하지 못했다",
+      "reaction_class": "작용기 변환",
+      "classification_confidence": "low",
+      "classification_evidence": "형성 결합 없음 / 절단 결합 없음 (원자 매핑 기반); 매핑된 원자 사이의 결합 변화가 없다",
+      "classification_basis": "atom_mapped_bond_change",
+      "aromatic_reaction_center": false,
+      "formed_bond_types": [],
+      "broken_bond_types": [],
+      "bond_change_signature": "form:-|break:-",
+      "leaving_group_signature": "-",
+      "reaction_center_atoms": [
+        18,
+        19
+      ],
+      "atom_mapping_status": "available",
+      "atom_mapping_note": null,
+      "protecting_group_action": "protecting_group_introduced",
+      "protecting_group_introduced": [
+        "benzyl ether"
+      ],
+      "protecting_group_removed": [],
+      "protecting_group_confidence": "medium",
+      "protecting_group_note": "보호기 motif 의 등장·소멸로 추정한 결과이며, 해당 작용기가 실제로 보호 목적으로 쓰였는지는 확인하지 않았다",
+      "protecting_group_target_motif_note": null,
+      "motifs_present_in_target": [],
+      "named_reaction_candidates": [],
+      "named_reaction_top": null,
+      "named_reaction_confidence": "unknown",
+      "occurrence_step_count": 2,
+      "occurrence_step_ids": [
+        "R043-S05",
+        "R044-S05"
+      ],
+      "occurrence_route_ids": [
+        "R043",
+        "R044"
+      ],
+      "occurrence_route_count": 2
+    },
+    {
+      "reaction_id": "X071",
+      "reaction_smiles": "CC(=O)O.CC(=O)OCc1c2ccccc2c(CCl)c2ccccc12>>CC(=O)OCc1c2ccccc2c(COC(C)=O)c2ccccc12",
+      "canonical_reactants": [
+        "CC(=O)O",
+        "CC(=O)OCc1c2ccccc2c(CCl)c2ccccc12"
+      ],
+      "canonical_product": "CC(=O)OCc1c2ccccc2c(COC(C)=O)c2ccccc12",
+      "template_identifier": "cafff20b9d2aac361e6f0fda1b7509eb620a216e0f9cc747c4322c53a7d785f5",
+      "reaction_template": "[C;D1;H3:3]-[C:4](=[O;D1;H0:5])-[O;H0;D2;+0:6]-[CH2;D2;+0:1]-[c:2]>>Cl-[CH2;D2;+0:1]-[c:2].[C;D1;H3:3]-[C:4](=[O;D1;H0:5])-[OH;D1;+0:6]",
+      "template_library_occurrence": 28,
+      "policy_probability": 0.09600000083446503,
+      "policy_name": "uspto",
+      "model_classification": "0.0 Unrecognized",
+      "model_classification_note": "AiZynthFinder 의 반응 분류기가 유형을 인식하지 못했다",
+      "reaction_class": "C-O 결합 형성",
+      "classification_confidence": "high",
+      "classification_evidence": "형성 결합 C-O / 절단 결합 없음 (원자 매핑 기반)",
+      "classification_basis": "atom_mapped_bond_change",
+      "aromatic_reaction_center": false,
+      "formed_bond_types": [
+        "C-O"
+      ],
+      "broken_bond_types": [],
+      "bond_change_signature": "form:C-O|break:-",
+      "leaving_group_signature": "Cl",
+      "reaction_center_atoms": [
+        18,
+        19
+      ],
+      "atom_mapping_status": "available",
+      "atom_mapping_note": null,
+      "protecting_group_action": "none",
+      "protecting_group_introduced": [],
+      "protecting_group_removed": [],
+      "protecting_group_confidence": "medium",
+      "protecting_group_note": null,
+      "protecting_group_target_motif_note": null,
+      "motifs_present_in_target": [],
+      "named_reaction_candidates": [],
+      "named_reaction_top": null,
+      "named_reaction_confidence": "unknown",
+      "occurrence_step_count": 1,
+      "occurrence_step_ids": [
+        "R046-S02"
+      ],
+      "occurrence_route_ids": [
+        "R046"
+      ],
+      "occurrence_route_count": 1
+    }
+  ]
+}

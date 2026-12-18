@@ -1,0 +1,13 @@
+$ <PYTHON_ENV:core>\python.exe <PROJECT_ROOT>\skill\synthesis-report\scripts\run_episuite.py --episuite-dir <ORGSYN_DATA>/episuite --input-json results\reproducibility_validation\acetaminophen\quantum_chemistry\phase8_input.json --out-dir results\reproducibility_validation\acetaminophen\physicochemical_properties
+
+--- stdout ---
+[MPBPWIN] 끓는점, 녹는점, 증기압 ...
+   상태: success | 출력 1개
+[KOWWIN] 옥탄올-물 분배계수 (log Kow) ...
+   상태: success | 출력 1개
+[WSKOWWIN] 물 용해도 (log Kow 기반) ...
+   상태: success | 출력 1개
+
+모듈 3개 중 3개 성공
+
+--- stderr ---

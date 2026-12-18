@@ -1,0 +1,16 @@
+{
+ "file": "results/vortioxetine_full/report_generation/raw/solar_pro4_part2_sections_11_13.md",
+ "written_by": "Solar Pro4 (upstage/solar-pro4)",
+ "how": "2차 실행에서 모델이 write 로 직접 저장했다. raw/section_11.md 로 저장됐고, 한 파일 안에 11·12·13절이 함께 들어 있다. 지시는 세 파일이었으나 한 파일에 썼다.",
+ "edited_by_coding_agent": false,
+ "note": "section_11.md 를 그대로 복사했다. 3차 실행이 section_11.md 를 덮어쓰면 12·13절이 사라지므로 미리 남긴다. 글자는 고치지 않았다.",
+ "lines": 101,
+ "chars": 6628,
+ "bytes": 11292,
+ "sha256": "b90d4b4fd965859f9ef21f696d67c5af2fedbb1aef6d6950987aabedb2e40a55",
+ "sections": [
+  11,
+  12,
+  13
+ ]
+}

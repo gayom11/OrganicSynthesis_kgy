@@ -1,0 +1,37 @@
+{
+  "run_id": "drfp-20261214T155037Z",
+  "generated_at": "2026-12-14T15:50:37+00:00",
+  "model": "DRFP 2048/radius-3/rings/H-포함 + 랜덤 포레스트 1000그루",
+  "repository": "https://github.com/reymond-group/drfp",
+  "dataset": "reymond-group/drfp 에 포함된 AstraZeneca ELN 수율 데이터",
+  "dataset_path": "data/az/az-2048-3-true.pkl.gz",
+  "dataset_sha256": "478a89e504dabe78cc4bc862a1efddb38b47d9bc51fb2f0b5ad342ba02552e50",
+  "official_split_index": 0,
+  "train_plus_validation_samples": 577,
+  "test_samples": 225,
+  "train_test_reaction_smiles_overlap": 58,
+  "leakage_check": "학습+검증과 시험의 반응 SMILES 교집합 수를 센다. 0이면 중복 없음.",
+  "fingerprint_dimensions": 2048,
+  "encoding": {
+    "n_folded_length": 2048,
+    "radius": 3,
+    "rings": true,
+    "include_hydrogens": true
+  },
+  "random_forest_trees": 1000,
+  "random_state": 42,
+  "drfp_random_forest_mae_percentage_points": 20.804731441654567,
+  "drfp_random_forest_rmse_percentage_points": 25.63743640745975,
+  "drfp_random_forest_r2": 0.23152238299185635,
+  "mean_baseline_prediction_percent": 41.112946273830154,
+  "mean_baseline_mae_percentage_points": 26.362973387252072,
+  "target_definition": "az_no_rdkit.csv 의 yield 열(%)",
+  "training_input_schema": "reactant_smiles . solvent_smiles . base_smiles >> product_smiles",
+  "versions": {
+    "python": "3.11.18",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "drfp": "0.3.7",
+    "scikit_learn": "1.9.1",
+    "numpy": "2.4.6"
+  }
+}

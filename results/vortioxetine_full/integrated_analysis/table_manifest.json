@@ -1,0 +1,70 @@
+{
+ "table_count": 5,
+ "missing_files": [],
+ "tables": [
+  {
+   "table_id": "T1",
+   "title": "모델별 실행 현황",
+   "file": "results/vortioxetine_full/integrated_analysis/cross_model_comparison.csv",
+   "report_priority": "high",
+   "caption_guidance": "모델 10종의 공식 출처, 입력 형식, 실행 성공 여부, 유효 결과 확보 여부, 한계를 적는다.",
+   "interpretation_limits": [
+    "실행 성공, 유효 결과 확보, 실험 검증은 서로 다른 것이다."
+   ],
+   "file_exists": true,
+   "row_count": 10
+  },
+  {
+   "table_id": "T2",
+   "title": "핵심 반응 세 건의 통합 비교",
+   "file": "results/vortioxetine_full/integrated_analysis/key_reaction_comparison.csv",
+   "report_priority": "high",
+   "caption_guidance": "X004(대표 경로), X009(모델 간 공통 반응), X019(문헌 근거 확보)를 같은 항목으로 비교한다.",
+   "interpretation_limits": [
+    "빈 항목은 not_available / not_run / not_applicable 로 두었고 다른 반응의 값으로 채우지 않았다.",
+    "채택된 AI 수율은 세 반응 모두 없다."
+   ],
+   "file_exists": true,
+   "row_count": 3
+  },
+  {
+   "table_id": "T3",
+   "title": "분자별 계산·추정 물성",
+   "file": "results/vortioxetine_full/integrated_analysis/molecule_properties_comparison.csv",
+   "report_priority": "medium",
+   "caption_guidance": "MOPAC 전자 구조, EPI Suite 추정 물성, Discovery Studio 표면적을 분자별로 모았다.",
+   "interpretation_limits": [
+    "MOPAC 값은 계산값, EPI Suite 값은 추정값이다.",
+    "물성 분석을 하지 않은 분자는 not_run 이다.",
+    "모두 유리 염기 기준이며 염 형태가 아니다."
+   ],
+   "file_exists": true,
+   "row_count": 13
+  },
+  {
+   "table_id": "T4",
+   "title": "문헌·특허 근거 목록",
+   "file": "results/vortioxetine_full/literature_validation/evidence/literature_registry.csv",
+   "report_priority": "high",
+   "caption_guidance": "특허 9건과 논문 2건의 식별자, 출원인, 연도, URL 이다. 식별자 11건의 실존을 모두 확인했다.",
+   "interpretation_limits": [
+    "원문 접근에 실패한 출처가 2건 있다."
+   ],
+   "file_exists": true,
+   "row_count": 11
+  },
+  {
+   "table_id": "T5",
+   "title": "반응 부위 접근성",
+   "file": "results/vortioxetine_full/structure_visualization/reaction_site_accessibility.csv",
+   "report_priority": "medium",
+   "caption_guidance": "Discovery Studio 가 읽은 좌표에서 구한 원자 사이 거리와, 그 값에서 산술로 센 이웃 원자 수다.",
+   "interpretation_limits": [
+    "Discovery Studio 가 직접 계산한 값과 거기서 산술로 센 값이 구분돼 있다.",
+    "정성적 비교이며 반응성 예측이 아니다."
+   ],
+   "file_exists": true,
+   "row_count": 12
+  }
+ ]
+}

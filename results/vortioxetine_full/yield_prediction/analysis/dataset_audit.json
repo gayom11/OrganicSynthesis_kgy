@@ -1,0 +1,308 @@
+{
+  "dataset": {
+    "name": "ORD preprocessed (ReactionT5v2 학습용)",
+    "source_url": "https://drive.google.com/file/d/1JozA2OlByfZ-ILt5H5YrTjLJvSvD8xdL/view",
+    "source_note": "ReactionT5v2 저장소 README 의 Dataset 절이 가리키는 파일이다.",
+    "file_prefix": "all_ord_reaction_uniq_with_attr20240506_v3",
+    "columns": [
+      "id",
+      "CATALYST",
+      "REACTANT",
+      "REAGENT",
+      "SOLVENT",
+      "INTERNAL_STANDARD",
+      "NoData",
+      "PRODUCT",
+      "YIELD",
+      "TEMP"
+    ]
+  },
+  "classification_basis": "생성물·반응물의 부분구조(SMARTS) 기반 후보 분류다. 실험으로 확정된 반응명이 아니다.",
+  "product_smarts": {
+    "aryl_thioether": "c-[SX2]-[#6]",
+    "diaryl_thioether": "c-[SX2]-c",
+    "piperazine_ring": "C1CN([#1,#6])CCN1",
+    "n_aryl_piperazine": "c-N1CCNCC1",
+    "biaryl_amine": "c-[NX3]-c",
+    "amide": "[CX3](=O)[NX3]"
+  },
+  "reactant_smarts": {
+    "free_thiol": "[SX2H1]",
+    "aryl_halide": "c-[F,Cl,Br,I]",
+    "bis_chloroethyl_amine": "ClCC[NX3]CCCl",
+    "primary_aryl_amine": "c-[NX3;H2]"
+  },
+  "splits": {
+    "train": {
+      "rows": 1819521,
+      "rows_with_yield": 548502,
+      "yield_fraction": 0.301454,
+      "unparsable_rows": 18324,
+      "yield_stats": {
+        "min": -1.0,
+        "max": 69365.0,
+        "mean": 64.2043,
+        "sd": 98.1346,
+        "p25": 45.0,
+        "median": 69.0,
+        "p75": 86.0
+      },
+      "yield_histogram_10pct": [
+        16023,
+        24067,
+        31183,
+        39202,
+        47432,
+        55608,
+        65108,
+        75594,
+        85354,
+        92852,
+        16078
+      ],
+      "substructure_counts": {
+        "aryl_thioether": 57591,
+        "diaryl_thioether": 12060,
+        "piperazine_ring": 84831,
+        "n_aryl_piperazine": 48274,
+        "biaryl_amine": 85016,
+        "amide": 661057,
+        "free_thiol": 26811,
+        "aryl_halide": 779875,
+        "bis_chloroethyl_amine": 966,
+        "primary_aryl_amine": 242038
+      },
+      "substructure_counts_with_yield": {
+        "aryl_thioether": 15759,
+        "diaryl_thioether": 3452,
+        "piperazine_ring": 24407,
+        "n_aryl_piperazine": 14430,
+        "biaryl_amine": 29997,
+        "amide": 198040,
+        "free_thiol": 7621,
+        "aryl_halide": 246797,
+        "bis_chloroethyl_amine": 239,
+        "primary_aryl_amine": 78483
+      },
+      "reaction_type_candidates": {
+        "aryl_CS_coupling_candidate": 33755,
+        "piperazine_ring_formation_candidate": 378,
+        "n_aryl_piperazine_formation_candidate": 26964
+      },
+      "reaction_type_candidates_with_yield": {
+        "aryl_CS_coupling_candidate": 9462,
+        "piperazine_ring_formation_candidate": 94,
+        "n_aryl_piperazine_formation_candidate": 7893
+      },
+      "reaction_type_yield_stats": {
+        "aryl_CS_coupling_candidate": {
+          "n": 9462,
+          "mean": 64.2745,
+          "min": 0.0,
+          "max": 530.0
+        },
+        "piperazine_ring_formation_candidate": {
+          "n": 94,
+          "mean": 44.7872,
+          "min": 4.0,
+          "max": 98.0
+        },
+        "n_aryl_piperazine_formation_candidate": {
+          "n": 7893,
+          "mean": 59.402,
+          "min": 0.0,
+          "max": 160.0
+        }
+      }
+    },
+    "valid": {
+      "rows": 227439,
+      "rows_with_yield": 68492,
+      "yield_fraction": 0.301144,
+      "unparsable_rows": 2222,
+      "yield_stats": {
+        "min": 0.0,
+        "max": 984.0,
+        "mean": 63.9927,
+        "sd": 27.953,
+        "p25": 45.0,
+        "median": 69.0,
+        "p75": 86.0
+      },
+      "yield_histogram_10pct": [
+        2095,
+        2911,
+        3904,
+        4966,
+        5878,
+        7017,
+        8164,
+        9355,
+        10636,
+        11590,
+        1976
+      ],
+      "substructure_counts": {
+        "aryl_thioether": 7166,
+        "diaryl_thioether": 1484,
+        "piperazine_ring": 10907,
+        "n_aryl_piperazine": 6132,
+        "biaryl_amine": 10745,
+        "amide": 82725,
+        "free_thiol": 3350,
+        "aryl_halide": 97592,
+        "bis_chloroethyl_amine": 135,
+        "primary_aryl_amine": 30293
+      },
+      "substructure_counts_with_yield": {
+        "aryl_thioether": 1970,
+        "diaryl_thioether": 424,
+        "piperazine_ring": 3072,
+        "n_aryl_piperazine": 1813,
+        "biaryl_amine": 3790,
+        "amide": 24688,
+        "free_thiol": 938,
+        "aryl_halide": 30933,
+        "bis_chloroethyl_amine": 36,
+        "primary_aryl_amine": 9691
+      },
+      "reaction_type_candidates": {
+        "aryl_CS_coupling_candidate": 4207,
+        "piperazine_ring_formation_candidate": 63,
+        "n_aryl_piperazine_formation_candidate": 3336
+      },
+      "reaction_type_candidates_with_yield": {
+        "aryl_CS_coupling_candidate": 1170,
+        "piperazine_ring_formation_candidate": 16,
+        "n_aryl_piperazine_formation_candidate": 988
+      },
+      "reaction_type_yield_stats": {
+        "aryl_CS_coupling_candidate": {
+          "n": 1170,
+          "mean": 62.953,
+          "min": 0.0,
+          "max": 111.0
+        },
+        "piperazine_ring_formation_candidate": {
+          "n": 16,
+          "mean": 46.625,
+          "min": 12.0,
+          "max": 90.0
+        },
+        "n_aryl_piperazine_formation_candidate": {
+          "n": 988,
+          "mean": 59.0364,
+          "min": 0.0,
+          "max": 100.0
+        }
+      }
+    },
+    "test": {
+      "rows": 227439,
+      "rows_with_yield": 68544,
+      "yield_fraction": 0.301373,
+      "unparsable_rows": 2175,
+      "yield_stats": {
+        "min": 0.0,
+        "max": 990.0,
+        "mean": 63.9538,
+        "sd": 27.2276,
+        "p25": 45.0,
+        "median": 69.0,
+        "p75": 86.0
+      },
+      "yield_histogram_10pct": [
+        1999,
+        2970,
+        3974,
+        4927,
+        5906,
+        7019,
+        8110,
+        9481,
+        10668,
+        11528,
+        1962
+      ],
+      "substructure_counts": {
+        "aryl_thioether": 7230,
+        "diaryl_thioether": 1540,
+        "piperazine_ring": 10675,
+        "n_aryl_piperazine": 6074,
+        "biaryl_amine": 10550,
+        "amide": 83074,
+        "free_thiol": 3261,
+        "aryl_halide": 97163,
+        "bis_chloroethyl_amine": 129,
+        "primary_aryl_amine": 30109
+      },
+      "substructure_counts_with_yield": {
+        "aryl_thioether": 1986,
+        "diaryl_thioether": 465,
+        "piperazine_ring": 2995,
+        "n_aryl_piperazine": 1766,
+        "biaryl_amine": 3666,
+        "amide": 24786,
+        "free_thiol": 922,
+        "aryl_halide": 30527,
+        "bis_chloroethyl_amine": 45,
+        "primary_aryl_amine": 9782
+      },
+      "reaction_type_candidates": {
+        "aryl_CS_coupling_candidate": 4205,
+        "piperazine_ring_formation_candidate": 56,
+        "n_aryl_piperazine_formation_candidate": 3335
+      },
+      "reaction_type_candidates_with_yield": {
+        "aryl_CS_coupling_candidate": 1176,
+        "piperazine_ring_formation_candidate": 19,
+        "n_aryl_piperazine_formation_candidate": 949
+      },
+      "reaction_type_yield_stats": {
+        "aryl_CS_coupling_candidate": {
+          "n": 1176,
+          "mean": 63.5323,
+          "min": 0.0,
+          "max": 410.0
+        },
+        "piperazine_ring_formation_candidate": {
+          "n": 19,
+          "mean": 39.5263,
+          "min": 6.0,
+          "max": 90.0
+        },
+        "n_aryl_piperazine_formation_candidate": {
+          "n": 949,
+          "mean": 58.8188,
+          "min": 0.0,
+          "max": 111.0
+        }
+      }
+    }
+  },
+  "target_overlap": {
+    "target_keys": 356,
+    "matched_keys": 1,
+    "matches": {
+      "O=CN1CCN(c2ccccc2[N+](=O)[O-])CC1>>Nc1ccccc1N1CCN(C=O)CC1": {
+        "reaction_ids": [
+          "X189"
+        ],
+        "rows": [
+          {
+            "split": "test",
+            "id": "ord-4319c727595e495d9eb5363a76d12416",
+            "yield": null
+          }
+        ]
+      }
+    },
+    "note": "대상 반응이 학습/검증/시험 분할에 그대로 들어 있는지 확인한 결과다."
+  },
+  "bh_overlap": {
+    "reference_keys": 15,
+    "matched_keys": 15,
+    "matched_rows": 4312,
+    "note": "Buchwald-Hartwig 평가셋이 학습 분할과 겹치는지 확인한 결과다. 겹친다면 그 평가를 독립 검증이라 부를 수 없다."
+  }
+}

@@ -1,0 +1,24 @@
+{
+ "writer": "Solar Pro4",
+ "written_by_coding_agent": false,
+ "note": "이 파일은 지시문과 근거 묶음이다. 본문이 아니다.",
+ "prompt_file": "results/vortioxetine_full/integrated_analysis/solar_pro4_report_prompt.md",
+ "prompt_chars": 16293,
+ "prompt_lines": 498,
+ "contents": {
+  "evidence_items": 26,
+  "figures": 9,
+  "tables": 5,
+  "limitations": 9,
+  "models": 10,
+  "sections": 13,
+  "target_pages": 20,
+  "target_name": "보티옥세틴"
+ },
+ "ready": true,
+ "verification_commands": [
+  "python scripts/md_to_docx.py <보고서.md> <보고서.docx>",
+  "python scripts/check_pages.py --docx <보고서.docx> --limit 20",
+  "python scripts/check_numbers.py --report <보고서.md> --dir results/vortioxetine_full"
+ ]
+}

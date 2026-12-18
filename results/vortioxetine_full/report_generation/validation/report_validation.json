@@ -1,0 +1,119 @@
+{
+ "report": "report/vortioxetine_synthesis_report.md",
+ "report_sha256": "9d5e38d0f72ddf5d45c92d64e1312b4fb17d16e46a66aa8615634aeffb0b479c",
+ "report_lines": 525,
+ "images": {
+  "images_referenced": 9,
+  "details": [
+   {
+    "caption": "그림 1. 모델·프로그램 10종의 실행 현황과 유효 결과 여부. 실행 성공은 설치·파일 변환·스크립트 종료를 뜻하며 예측 정확",
+    "path": "../results/vortioxetine_full/integrated_analysis/figures/F1_pipeline_overview.png",
+    "exists": true,
+    "figure_id": "F1",
+    "in_manifest": true
+   },
+   {
+    "caption": "그림 2. 고유 경로 359개와 고유 반응 357종의 분포. 359는 경로 수이고 357은 반응 수다. 두 숫자를 섞어 쓰지 ",
+    "path": "../results/vortioxetine_full/route_analysis/figures/fig06_reaction_class_distribution.png",
+    "exists": true,
+    "figure_id": "F3",
+    "in_manifest": true
+   },
+   {
+    "caption": "그림 3. 대표 경로 R004와 비교 경로 R017의 2D 구조. AiZynthFinder가 제안한 AI 예측 경로이며, 실험",
+    "path": "../results/vortioxetine_full/route_analysis/figures/fig17_representative_route_comparison.png",
+    "exists": true,
+    "figure_id": "F2",
+    "in_manifest": true
+   },
+   {
+    "caption": "그림 4. Parrot 조건 후보 5,355개 중 모순이 발견되지 않은 73건과 검토가 필요한 284건. '모순 없음'은 '맞",
+    "path": "../results/vortioxetine_full/condition_prediction/figures/p3_fig10_plausibility.png",
+    "exists": true,
+    "figure_id": "F4",
+    "in_manifest": true
+   },
+   {
+    "caption": "그림 5. AI 원시 출력, 채택 수율(없음), 문헌 실험 수율을 서로 다른 종류의 값으로 나란히 둔 그림. 하나의 수치로 합",
+    "path": "../results/vortioxetine_full/literature_validation/figures/p5_fig03_three_values.png",
+    "exists": true,
+    "figure_id": "F5",
+    "in_manifest": true
+   },
+   {
+    "caption": "그림 6. PM7으로 구한 HOMO/LUMO와 반응 부위 원자의 부분 전하. 반준경험적 계산값이며 활성화 에너지가 아니다.",
+    "path": "../results/vortioxetine_full/quantum_chemistry/figures/fig3_reaction_site_charges.png",
+    "exists": true,
+    "figure_id": "F6",
+    "in_manifest": true
+   },
+   {
+    "caption": "그림 7. EPI Suite 추정 물성 — 분자 11종의 끓는점·녹는점. 추정값이며 측정값이 아니다. 유리 염기 기준이며 브로",
+    "path": "../results/vortioxetine_full/physicochemical_properties/figures/fig1_bp_mp_comparison.png",
+    "exists": true,
+    "figure_id": "F7",
+    "in_manifest": true
+   },
+   {
+    "caption": "그림 8. 반응 부위의 3D 입체 환경. Discovery Studio가 MOPAC 최적화 좌표에서 직접 읽은 원자 사이 거리",
+    "path": "../results/vortioxetine_full/structure_visualization/figures/fig1_reaction_site_accessibility.png",
+    "exists": true,
+    "figure_id": "F8",
+    "in_manifest": true
+   },
+   {
+    "caption": "그림 9. Discovery Studio Visualizer로 본 3D 구조. MOPAC PM7 최적화 좌표를 읽은 공-막대 ",
+    "path": "../results/vortioxetine_full/structure_visualization/figures/fig3_dsv_3d_structures.png",
+    "exists": true,
+    "figure_id": "F9",
+    "in_manifest": true
+   }
+  ],
+  "missing_files": [],
+  "not_in_manifest": [],
+  "figure_ids_used": [
+   "F1",
+   "F2",
+   "F3",
+   "F4",
+   "F5",
+   "F6",
+   "F7",
+   "F8",
+   "F9"
+  ],
+  "figure_ids_unused": [],
+  "numbers_out_of_order": [],
+  "numbers_duplicated": [],
+  "captions_without_number": [],
+  "note": "매니페스트에 없는 그림은 어디서 왔는지 확인한다. 쓰지 않은 그림이 있는 것은 잘못이 아니다."
+ },
+ "references": {
+  "registry_found": true,
+  "registry_identifiers": 11,
+  "dois_in_report": [
+   "10.1021/jm101459g",
+   "10.1039/d3ra06391g"
+  ],
+  "patents_in_report": [
+   "EP2894154A1",
+   "EP2930171A1",
+   "EP3023417B1",
+   "US10428033B2",
+   "US12281088B2",
+   "US9493409B2",
+   "US9920021B2",
+   "WO2007144005A1",
+   "WO2013102573A1"
+  ],
+  "dois_not_in_registry": [],
+  "patents_not_in_registry": [],
+  "verdict": "확인됨",
+  "note": "등록부에 없는 식별자는 날조이거나 표기가 다른 것이다. 원문과 대조해 확인한다."
+ },
+ "number_check": {
+  "problems": 14,
+  "exit_code": 1,
+  "output_file": "report_generation/validation/check_numbers_output.txt"
+ }
+}

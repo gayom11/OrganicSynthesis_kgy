@@ -1,0 +1,113 @@
+{
+ "generated_at": "2026-12-15T15:37:44Z",
+ "reactions": {
+  "X004": {
+   "status": "mapped",
+   "reaction_smiles": "Brc1ccccc1N1CCNCC1.Cc1ccc(S)c(C)c1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+   "formed_bonds": [
+    "C-S"
+   ],
+   "broken_bonds": [],
+   "reaction_center_atom_map_numbers": [
+    6,
+    7
+   ],
+   "atom_map_number_basis": "reaction_center_atoms 는 매핑된 반응 SMILES 의 atom map 번호다. canonical SMILES 의 RDKit 인덱스가 아니므로 대응표를 거쳐 변환했다.",
+   "molecules_resolved": [
+    {
+     "molecule_id": "M02",
+     "role": "reactant",
+     "name": "2,4-dimethylbenzenethiol"
+    },
+    {
+     "molecule_id": "M01",
+     "role": "reactant",
+     "name": "1-(2-bromophenyl)piperazine"
+    },
+    {
+     "molecule_id": "M03",
+     "role": "product",
+     "name": "vortioxetine (free base)"
+    }
+   ],
+   "molecules_unresolved": [],
+   "interpretation_limit": "반응 자리의 부분 전하 분포는 친전자·친핵 성향을 정성적으로 보여줄 뿐이다. 이 반응이 실제로 일어난다거나 수율이 얼마라는 근거가 아니며, 촉매 메커니즘을 증명하지도 않는다."
+  },
+  "X009": {
+   "status": "mapped",
+   "reaction_smiles": "C1CNCCN1.Cc1ccc(Sc2ccccc2Br)c(C)c1>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+   "formed_bonds": [
+    "C-N"
+   ],
+   "broken_bonds": [],
+   "reaction_center_atom_map_numbers": [
+    12,
+    13
+   ],
+   "atom_map_number_basis": "reaction_center_atoms 는 매핑된 반응 SMILES 의 atom map 번호다. canonical SMILES 의 RDKit 인덱스가 아니므로 대응표를 거쳐 변환했다.",
+   "molecules_resolved": [
+    {
+     "molecule_id": "M05",
+     "role": "reactant",
+     "name": "(2-bromophenyl)(2,4-dimethylphenyl)sulfane"
+    },
+    {
+     "molecule_id": "M04",
+     "role": "reactant",
+     "name": "piperazine"
+    },
+    {
+     "molecule_id": "M03",
+     "role": "product",
+     "name": "vortioxetine (free base)"
+    }
+   ],
+   "molecules_unresolved": [],
+   "interpretation_limit": "반응 자리의 부분 전하 분포는 친전자·친핵 성향을 정성적으로 보여줄 뿐이다. 이 반응이 실제로 일어난다거나 수율이 얼마라는 근거가 아니며, 촉매 메커니즘을 증명하지도 않는다."
+  },
+  "X019": {
+   "status": "mapped",
+   "reaction_smiles": "Cc1ccc(Sc2ccccc2N)c(C)c1.ClCCNCCCl>>Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1",
+   "formed_bonds": [
+    "C-N",
+    "C-N"
+   ],
+   "broken_bonds": [],
+   "reaction_center_atom_map_numbers": [
+    13,
+    14,
+    18
+   ],
+   "atom_map_number_basis": "reaction_center_atoms 는 매핑된 반응 SMILES 의 atom map 번호다. canonical SMILES 의 RDKit 인덱스가 아니므로 대응표를 거쳐 변환했다.",
+   "molecules_resolved": [
+    {
+     "molecule_id": "M07",
+     "role": "reactant",
+     "name": "bis(2-chloroethyl)amine"
+    },
+    {
+     "molecule_id": "M06",
+     "role": "reactant",
+     "name": "2-((2,4-dimethylphenyl)thio)aniline"
+    },
+    {
+     "molecule_id": "M03",
+     "role": "product",
+     "name": "vortioxetine (free base)"
+    }
+   ],
+   "molecules_unresolved": [],
+   "interpretation_limit": "반응 자리의 부분 전하 분포는 친전자·친핵 성향을 정성적으로 보여줄 뿐이다. 이 반응이 실제로 일어난다거나 수율이 얼마라는 근거가 아니며, 촉매 메커니즘을 증명하지도 않는다."
+  }
+ },
+ "charge_definition": "MOPAC 출력의 NET ATOMIC CHARGES 를 그대로 썼다. 형식 전하가 아니다.",
+ "interpretation_limits": [
+  "HOMO/LUMO 에너지는 정성적인 전자 주개·받개 지표다. 실제 이온화 에너지, 전자 친화도, 광학 여기 에너지와 같지 않다.",
+  "HOMO-LUMO gap 은 활성화 에너지가 아니다. gap 이 작다고 반응이 빠르거나 수율이 높다는 뜻이 아니다.",
+  "단일 분자의 전자구조 계산은 촉매 반응 메커니즘을 증명하지 않는다. 전이상태와 활성화 장벽은 계산하지 않았다.",
+  "PM7 은 반경험적 방법이다. DFT 나 ab initio 수준의 정확도를 주장하지 않는다.",
+  "진동수 계산을 하지 않았으므로 최적화 구조가 local minimum 임이 완전히 검증된 것은 아니며, 전역 최저 에너지 구조라고 단정할 수 없다.",
+  "모든 계산은 기체상이다. 실제 반응 용매 효과는 반영되어 있지 않다.",
+  "부분 전하는 MOPAC 출력의 net atomic charge 정의를 따른다. 형식 전하와 다르고, 전하 정의에 따라 값이 달라진다."
+ ]
+}

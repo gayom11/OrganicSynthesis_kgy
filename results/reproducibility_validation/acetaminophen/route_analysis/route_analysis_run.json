@@ -1,0 +1,143 @@
+{
+  "generated_at": "2026-12-17T10:57:45Z",
+  "input_dir": "acetaminophen",
+  "output_dir": "route_analysis",
+  "seed": 42,
+  "top_k": 5,
+  "strict_validation": false,
+  "cluster_threshold": null,
+  "monte_carlo_samples": null,
+  "bh_dataset_provided": false,
+  "environment": {
+    "python": "3.11.18",
+    "platform": "Windows",
+    "rdkit": "2024.09.6",
+    "numpy": "2.2.6",
+    "scipy": "1.14.1",
+    "networkx": "3.4.2",
+    "matplotlib": "3.9.4",
+    "pandas": "3.1.2"
+  },
+  "stage_count": 17,
+  "success_count": 2,
+  "skipped_count": 15,
+  "failed_count": 0,
+  "total_seconds": 0.858,
+  "stages": [
+    {
+      "stage": "normalize",
+      "module": "normalize_routes",
+      "status": "skipped_resume",
+      "seconds": 0.0
+    },
+    {
+      "stage": "validate",
+      "module": "validate_routes",
+      "status": "skipped_resume",
+      "seconds": 0.0
+    },
+    {
+      "stage": "classify",
+      "module": "classify_reactions",
+      "status": "skipped_resume",
+      "seconds": 0.0
+    },
+    {
+      "stage": "deduplicate",
+      "module": "deduplicate_routes",
+      "status": "skipped_resume",
+      "seconds": 0.0
+    },
+    {
+      "stage": "strategy",
+      "module": "classify_strategies",
+      "status": "skipped_resume",
+      "seconds": 0.0
+    },
+    {
+      "stage": "metrics",
+      "module": "calculate_route_metrics",
+      "status": "skipped_resume",
+      "seconds": 0.0
+    },
+    {
+      "stage": "feasibility",
+      "module": "assess_feasibility",
+      "status": "skipped_resume",
+      "seconds": 0.0
+    },
+    {
+      "stage": "cluster",
+      "module": "cluster_routes",
+      "status": "skipped_resume",
+      "seconds": 0.0
+    },
+    {
+      "stage": "yield_screen",
+      "module": "screen_yield_domain",
+      "status": "skipped_resume",
+      "seconds": 0.0
+    },
+    {
+      "stage": "score",
+      "module": "score_routes",
+      "status": "skipped_resume",
+      "seconds": 0.0
+    },
+    {
+      "stage": "sensitivity",
+      "module": "analyze_sensitivity",
+      "status": "skipped_resume",
+      "seconds": 0.0
+    },
+    {
+      "stage": "pareto",
+      "module": "analyze_pareto",
+      "status": "skipped_resume",
+      "seconds": 0.0
+    },
+    {
+      "stage": "select",
+      "module": "select_routes",
+      "status": "skipped_resume",
+      "seconds": 0.0
+    },
+    {
+      "stage": "figures",
+      "module": "make_route_figures",
+      "status": "skipped_resume",
+      "seconds": 0.0
+    },
+    {
+      "stage": "package",
+      "module": "build_phase2_package",
+      "status": "skipped_resume",
+      "seconds": 0.0
+    },
+    {
+      "stage": "next_phase",
+      "module": "prepare_next_phase",
+      "status": "success",
+      "exit_code": 0,
+      "seconds": 0.195,
+      "products": [
+        "phase3_reaction_list.json",
+        "phase4_yield_candidates.json",
+        "phase5_literature_targets.json",
+        "phase7_9_molecule_list.json"
+      ],
+      "products_present": true
+    },
+    {
+      "stage": "verify",
+      "module": "verify_phase2",
+      "status": "success",
+      "exit_code": 0,
+      "seconds": 0.027,
+      "products": [
+        "phase2_consistency.json"
+      ],
+      "products_present": true
+    }
+  ]
+}

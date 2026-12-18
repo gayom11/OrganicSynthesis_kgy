@@ -1,0 +1,16 @@
+$ <PYTHON_ENV:core>\python.exe <PROJECT_ROOT>\skill\synthesis-report\scripts\build_phase9_package.py --dir results\reproducibility_validation\acetaminophen\structure_visualization --qc-dir results\reproducibility_validation\acetaminophen\quantum_chemistry --ds-root C:/Program Files/BIOVIA/Discovery Studio 2025 --work-dir <ORGSYN_DATA>\ds_work
+
+--- stdout ---
+
+--- stderr ---
+Traceback (most recent call last):
+  File "<PROJECT_ROOT>\skill\synthesis-report\scripts\build_phase9_package.py", line 349, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "<PROJECT_ROOT>\skill\synthesis-report\scripts\build_phase9_package.py", line 56, in main
+    figs = load(os.path.join(d, "figures", "figure_manifest.json"))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<PROJECT_ROOT>\skill\synthesis-report\scripts\build_phase9_package.py", line 16, in load
+    with open(path, encoding="utf-8") as fh:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'results\\reproducibility_validation\\acetaminophen\\structure_visualization\\figures\\figure_manifest.json'
