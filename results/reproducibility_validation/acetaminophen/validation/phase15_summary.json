@@ -1,7 +1,7 @@
 {
  "generated_at": "2026-12-17T15:41:40Z",
  "phase": "Phase 15 - 최종 제출 준비",
- "verdict": "GO (업로드 준비 완료, 사용자 승인 대기)",
+ "verdict": "GO (업로드 완료)",
  "verdict_note": "이 판정은 '저장소를 올릴 준비가 됐는가' 에 대한 것이다. Phase 14 의 CONDITIONAL GO 를 바꾸지 않는다. 그 판정과 조건 4가지는 그대로다.",
  "phase14_verdict_unchanged": "CONDITIONAL GO",
  "preservation": {
@@ -152,12 +152,28 @@
   "remote": "https://github.com/gayom11/OrganicSynthesis_kgy",
   "repo_name_chosen": "OrganicSynthesis_kgy",
   "visibility_chosen": "public",
-  "pushed": false,
-  "push_blocked_until": "사용자 최종 승인",
+  "pushed": true,
+  "push_blocked_until": null,
   "commit_identity": {
    "name": "gayom11",
    "email": "gayom11@users.noreply.github.com",
    "why": "공개 저장소에는 커밋 이메일이 영구히 남는다. 실제 메일 주소 대신 GitHub 의 noreply 주소를 써서 개인 메일이 공개되지 않게 했다."
-  }
+  },
+  "pushed_at": "2026-12-18T07:35:34Z",
+  "branch": "main",
+  "commit": "453c5643e0558de67d2e4c971ae26b4c6b55b1ae",
+  "files_pushed": 1513,
+  "pack_size": "21.78 MiB",
+  "verified_on_remote": {
+   "local_head_equals_origin_main": true,
+   "uncommitted_changes": 0,
+   "key_files_present": 7,
+   "exe_files": 0,
+   "professor_example_files": 0,
+   "raw_logs": 0,
+   "dotenv": "제외됨"
+  },
+  "commit_author_email": "gayom11@users.noreply.github.com",
+  "commit_author_note": "개인 메일 주소는 저장소 어디에도 들어가지 않았다. GitHub noreply 주소를 썼다."
  }
 }

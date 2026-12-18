@@ -6,7 +6,7 @@ AI 신약 유기합성학 기말 프로젝트 제출물 목록과 확인 방법�
 
 | 항목 | 위치 | 비고 |
 |---|---|---|
-| GitHub 저장소 | `organic-synthesis-kgy` | 생성 후 URL 확정 |
+| GitHub 저장소 | https://github.com/gayom11/OrganicSynthesis_kgy | 공개 |
 | **최종 과제 보고서 (PDF)** | `report/vortioxetine_synthesis_report.pdf` | **평가 대상 본체** |
 | **최종 과제 보고서 (DOCX)** | `report/vortioxetine_synthesis_report.docx` | 같은 내용 |
 | 재현성 검증 보고서 | `results/reproducibility_validation/acetaminophen/report/acetaminophen_validation_report.pdf` | **추가 자료** |
